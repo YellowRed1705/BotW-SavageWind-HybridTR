@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.IO.Compression;
 using System.Reflection;
 using System.Runtime.Loader;
@@ -25,25 +25,61 @@ internal static class Program
 }
 
 internal enum UiLanguage { Turkish, English }
-internal enum InstallMode { Standalone, SwmmExport }
+internal sealed class ThemedProgressBar : Control
+{
+    private int _value;
+    public int Value
+    {
+        get => _value;
+        set
+        {
+            int next = Math.Clamp(value, 0, 100);
+            if (_value == next) return;
+            _value = next;
+            Invalidate();
+        }
+    }
+
+    public ThemedProgressBar()
+    {
+        Height = 16;
+        MinimumSize = new Size(0, 16);
+        BackColor = Color.FromArgb(13, 25, 20);
+        SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint |
+                 ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
+    }
+
+    protected override void OnPaint(PaintEventArgs e)
+    {
+        base.OnPaint(e);
+        var bounds = ClientRectangle;
+        if (bounds.Width <= 1 || bounds.Height <= 1) return;
+        using var track = new SolidBrush(Color.FromArgb(20, 36, 28));
+        e.Graphics.FillRectangle(track, bounds);
+        int fillWidth = (int)Math.Round((bounds.Width - 2) * (_value / 100.0));
+        if (fillWidth > 0)
+        {
+            using var fill = new SolidBrush(Color.FromArgb(137, 164, 91));
+            e.Graphics.FillRectangle(fill, 1, 1, fillWidth, bounds.Height - 2);
+        }
+        using var border = new Pen(Color.FromArgb(63, 91, 70));
+        e.Graphics.DrawRectangle(border, 0, 0, bounds.Width - 1, bounds.Height - 1);
+    }
+}
 
 internal sealed class MainForm : Form
 {
     private readonly TextBox _gamePath = new() { ReadOnly = true, Dock = DockStyle.Fill };
-    private readonly TextBox _exportPath = new() { ReadOnly = true, Dock = DockStyle.Fill };
-    private readonly RadioButton _standalone = new() { Text = "SavageWind'e kur", Checked = true, AutoSize = true };
-    private readonly RadioButton _swmm = new() { Text = "SWMM+ / UKMM için dışa aktar", AutoSize = true };
     private readonly ComboBox _launcherLanguage = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 180 };
     private readonly ComboBox _uiLanguage = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 120 };
     private readonly Label _status = new() { AutoSize = true, Text = "SavageWind klasörünü seçin veya otomatik arayın." };
-    private readonly ProgressBar _progress = new() { Dock = DockStyle.Fill, Height = 8, Style = ProgressBarStyle.Continuous };
+    private readonly ThemedProgressBar _progress = new();
     private readonly Button _installButton = new() { Text = "Kurulumu Başlat", Enabled = false, Width = 160, Height = 42 };
     private readonly Button _restoreButton = new() { Text = "Geri Al / Kaldır", Width = 160, Height = 42 };
     private readonly Button _launchButton = new() { Text = "Oyunu Başlat", Enabled = false, Width = 130, Height = 42 };
     private readonly Button _updateButton = new() { Text = "Güncellemeleri kontrol et", Width = 170, Height = 42 };
     private readonly Button _detectButton = new() { Text = "Oyunu Bul", Width = 120, Height = 34 };
     private readonly Button _browseGameButton = new() { Text = "Gözat", Width = 90, Height = 34 };
-    private readonly Button _browseExportButton = new() { Text = "Klasör Seç", Width = 105, Height = 34 };
     private readonly TextBox _log = new() { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, Dock = DockStyle.Fill };
     private readonly Label _launcherDescription = new() { AutoSize = true, ForeColor = Color.FromArgb(181, 196, 185) };
     private readonly Label _gameHint = new() { AutoSize = true, ForeColor = Color.FromArgb(170, 188, 174), Anchor = AnchorStyles.Left };
@@ -65,13 +101,14 @@ internal sealed class MainForm : Form
         Text = "BotW-SavageWind-HybridTR";
         AutoScaleMode = AutoScaleMode.Dpi;
         AutoScaleDimensions = new SizeF(96F, 96F);
-        ClientSize = new Size(1120, 820);
-        MinimumSize = new Size(640, 480);
+        ClientSize = new Size(1420, 980);
+        MinimumSize = new Size(980, 700);
         StartPosition = FormStartPosition.CenterScreen;
         WindowState = FormWindowState.Maximized;
-        BackColor = Color.FromArgb(10, 17, 15);
-        ForeColor = Color.FromArgb(235, 241, 235);
-        Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+        BackColor = Color.FromArgb(9, 17, 14);
+        ForeColor = Color.FromArgb(240, 244, 237);
+        Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath) ?? SystemIcons.Application;
         BuildUi();
         _uiLanguage.Items.AddRange(new object[] { "Türkçe", "English" });
         _uiLanguage.SelectedIndex = 0;
@@ -81,13 +118,11 @@ internal sealed class MainForm : Form
             ApplyUiLanguage();
             SavePreferences();
         };
-        _launcherLanguage.Items.AddRange(new object[] { "Türkçe", "English (varsayılan)" });
+        _launcherLanguage.Items.AddRange(new object[] { "Türkçe", "İngilizce (varsayılan)" });
         _launcherLanguage.SelectedIndex = 0;
         _launcherLanguage.SelectedIndexChanged += (_, _) => SavePreferences();
-        _standalone.CheckedChanged += (_, _) => { UpdateModeControls(); SavePreferences(); };
         _detectButton.Click += async (_, _) => await DetectGameAsync();
         _browseGameButton.Click += (_, _) => BrowseGame();
-        _browseExportButton.Click += (_, _) => BrowseExport();
         _installButton.Click += async (_, _) => await InstallAsync();
         _restoreButton.Click += async (_, _) => await RestoreAsync();
         _launchButton.Click += (_, _) => LaunchGame();
@@ -105,75 +140,65 @@ internal sealed class MainForm : Form
 
     private void BuildUi()
     {
-        // Modern, content-first layout. No fixed-height page rows: the content
-        // determines each section's height, and the page scrolls vertically
-        // when Windows text/DPI scaling or a smaller window needs more room.
         StyleInput(_gamePath);
-        StyleInput(_exportPath);
         StyleInput(_log);
         StyleCombo(_launcherLanguage);
         StyleCombo(_uiLanguage);
 
-        _standalone.AutoSize = true;
-        _swmm.AutoSize = true;
-        _standalone.ForeColor = ForeColor;
-        _swmm.ForeColor = ForeColor;
-        _standalone.Font = Font;
-        _swmm.Font = Font;
         _status.AutoSize = true;
-        _status.ForeColor = Color.FromArgb(196, 211, 201);
-        _status.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point);
-        _log.Font = new Font("Cascadia Mono", 9.5F, FontStyle.Regular, GraphicsUnit.Point);
-        _log.WordWrap = true;
-        _log.Height = 230;
-        _log.MinimumSize = new Size(0, 180);
+        _status.ForeColor = Color.FromArgb(205, 217, 205);
+        _status.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
+        _log.Font = new Font("Cascadia Mono", 10.5F, FontStyle.Regular, GraphicsUnit.Point);
+        _log.WordWrap = false;
+        _log.Height = 300;
+        _log.MinimumSize = new Size(0, 220);
         _log.Dock = DockStyle.Top;
-        _log.Margin = new Padding(0, 6, 0, 0);
+        _log.Margin = new Padding(0, 9, 0, 0);
 
         _gameHint.AutoSize = true;
-        _gameHint.ForeColor = Color.FromArgb(157, 178, 164);
-        _gameHint.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-        _gameHint.Margin = new Padding(2, 6, 2, 0);
+        _gameHint.ForeColor = Color.FromArgb(165, 184, 169);
+        _gameHint.Font = new Font("Segoe UI", 10.5F, FontStyle.Regular, GraphicsUnit.Point);
+        _gameHint.Margin = new Padding(2, 9, 2, 0);
         _launcherDescription.AutoSize = true;
-        _launcherDescription.ForeColor = Color.FromArgb(157, 178, 164);
-        _launcherDescription.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-        _launcherDescription.Margin = new Padding(2, 6, 2, 0);
+        _launcherDescription.ForeColor = Color.FromArgb(165, 184, 169);
+        _launcherDescription.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+        _launcherDescription.Margin = new Padding(2, 9, 2, 0);
         _launcherLabel.AutoSize = true;
         _appLabel.AutoSize = true;
-        _launcherLabel.ForeColor = Color.FromArgb(211, 222, 214);
-        _appLabel.ForeColor = Color.FromArgb(211, 222, 214);
+        _launcherLabel.ForeColor = Color.FromArgb(219, 228, 218);
+        _appLabel.ForeColor = Color.FromArgb(219, 228, 218);
         _versionLabel.AutoSize = true;
         _versionLabel.Dock = DockStyle.None;
-        _versionLabel.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-        _versionLabel.ForeColor = Color.FromArgb(174, 191, 179);
+        _versionLabel.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+        _versionLabel.ForeColor = Color.FromArgb(177, 195, 181);
 
         var viewport = new Panel
         {
             Dock = DockStyle.Fill,
             AutoScroll = true,
             BackColor = BackColor,
-            Padding = new Padding(18, 16, 18, 16),
+            Padding = new Padding(22, 20, 22, 22),
             Margin = new Padding(0)
         };
         Controls.Add(viewport);
 
         var page = new TableLayoutPanel
         {
-            Dock = DockStyle.Top,
             AutoSize = true,
             AutoSizeMode = AutoSizeMode.GrowAndShrink,
             ColumnCount = 1,
-            RowCount = 7,
+            RowCount = 6,
             BackColor = BackColor,
             Padding = new Padding(0),
             Margin = new Padding(0),
-            GrowStyle = TableLayoutPanelGrowStyle.FixedSize
+            GrowStyle = TableLayoutPanelGrowStyle.FixedSize,
+            Anchor = AnchorStyles.Top
         };
         page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
-        for (int i = 0; i < 7; i++) page.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        for (int i = 0; i < 6; i++) page.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         viewport.Controls.Add(page);
 
-        // Header / brand area
+        // Brand header: large title, concise subtitle and a clear beta marker.
         var header = new TableLayoutPanel
         {
             Dock = DockStyle.Top,
@@ -181,9 +206,9 @@ internal sealed class MainForm : Form
             AutoSizeMode = AutoSizeMode.GrowAndShrink,
             ColumnCount = 2,
             RowCount = 2,
-            BackColor = Color.FromArgb(20, 39, 31),
-            Padding = new Padding(18, 14, 18, 14),
-            Margin = new Padding(0, 0, 0, 12)
+            BackColor = Color.FromArgb(19, 42, 32),
+            Padding = new Padding(24, 22, 24, 20),
+            Margin = new Padding(0, 0, 0, 16)
         };
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
         header.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
@@ -192,27 +217,27 @@ internal sealed class MainForm : Form
         var name = new Label
         {
             Text = "BotW-SavageWind-HybridTR",
-            Font = new Font("Segoe UI Semibold", 21F, FontStyle.Bold, GraphicsUnit.Point),
-            ForeColor = Color.FromArgb(238, 220, 164),
+            Font = new Font("Segoe UI Semibold", 27F, FontStyle.Bold, GraphicsUnit.Point),
+            ForeColor = Color.FromArgb(245, 223, 165),
             AutoSize = true,
-            Margin = new Padding(0, 0, 12, 3)
+            Margin = new Padding(0, 0, 14, 7)
         };
         var versionBadge = new Label
         {
             Text = "BETA",
             AutoSize = true,
-            BackColor = Color.FromArgb(45, 75, 57),
-            ForeColor = Color.FromArgb(225, 235, 221),
-            Font = new Font("Segoe UI Semibold", 8.5F, FontStyle.Bold, GraphicsUnit.Point),
-            Padding = new Padding(10, 5, 10, 5),
-            Margin = new Padding(8, 4, 0, 0),
+            BackColor = Color.FromArgb(53, 91, 66),
+            ForeColor = Color.FromArgb(240, 246, 235),
+            Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold, GraphicsUnit.Point),
+            Padding = new Padding(13, 7, 13, 7),
+            Margin = new Padding(10, 5, 0, 0),
             Anchor = AnchorStyles.Top | AnchorStyles.Right
         };
         var sub = new Label
         {
-            Text = "The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama",
-            ForeColor = Color.FromArgb(183, 201, 188),
-            Font = new Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point),
+            Text = "The Legend of Zelda: Breath of the Wild  ·  Savage Wind için Türkçe yama",
+            ForeColor = Color.FromArgb(193, 211, 195),
+            Font = new Font("Segoe UI", 11.5F, FontStyle.Regular, GraphicsUnit.Point),
             AutoSize = true,
             Margin = new Padding(1, 1, 0, 0)
         };
@@ -222,8 +247,8 @@ internal sealed class MainForm : Form
         header.SetColumnSpan(sub, 2);
         page.Controls.Add(header, 0, 0);
 
-        // Game folder
-        var game = Card("OYUN KLASÖRÜ");
+        // Savage Wind game folder.
+        var game = Card("SAVAGE WIND KLASÖRÜ");
         var gameGrid = new TableLayoutPanel
         {
             Dock = DockStyle.Top,
@@ -240,13 +265,14 @@ internal sealed class MainForm : Form
         gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
         gameGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         gameGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-        _gamePath.MinimumSize = new Size(0, 36);
-        _gamePath.Margin = new Padding(0, 3, 8, 3);
+        _gamePath.MinimumSize = new Size(0, 48);
+        _gamePath.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+        _gamePath.Margin = new Padding(0, 4, 10, 4);
         _gamePath.Dock = DockStyle.Fill;
-        ConfigureActionButton(_browseGameButton, minimumWidth: 92);
-        ConfigureActionButton(_detectButton, minimumWidth: 116);
-        _gameHint.Text = "savagewind.exe ve extracted\\romfs\\Pack\\Bootup_EUen.pack aranır.";
-        _gameHint.MaximumSize = new Size(1050, 0);
+        ConfigureActionButton(_browseGameButton, minimumWidth: 118, primary: false);
+        ConfigureActionButton(_detectButton, minimumWidth: 176, primary: true);
+        _gameHint.Text = "Bulucu Recomp Library, Games, Downloads, Documents, Steam kütüphaneleri ve Windows kısayollarını tarar.";
+        _gameHint.MaximumSize = new Size(1200, 0);
         gameGrid.Controls.Add(_gamePath, 0, 0);
         gameGrid.Controls.Add(_browseGameButton, 1, 0);
         gameGrid.Controls.Add(_detectButton, 2, 0);
@@ -255,51 +281,7 @@ internal sealed class MainForm : Form
         game.Body.Controls.Add(gameGrid, 0, 0);
         page.Controls.Add(game, 0, 1);
 
-        // Installation mode and export target
-        var mode = Card("KURULUM TÜRÜ");
-        var modeGrid = new TableLayoutPanel
-        {
-            Dock = DockStyle.Top,
-            AutoSize = true,
-            AutoSizeMode = AutoSizeMode.GrowAndShrink,
-            ColumnCount = 1,
-            RowCount = 4,
-            Margin = new Padding(0),
-            Padding = new Padding(0),
-            GrowStyle = TableLayoutPanelGrowStyle.FixedSize
-        };
-        modeGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
-        for (int i = 0; i < 4; i++) modeGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-        _standalone.Margin = new Padding(0, 2, 0, 5);
-        _swmm.Margin = new Padding(0, 2, 0, 8);
-        var exportRow = new TableLayoutPanel
-        {
-            Dock = DockStyle.Top,
-            AutoSize = true,
-            AutoSizeMode = AutoSizeMode.GrowAndShrink,
-            ColumnCount = 2,
-            RowCount = 1,
-            Margin = new Padding(0),
-            Padding = new Padding(0)
-        };
-        exportRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
-        exportRow.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-        exportRow.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-        _exportPath.MinimumSize = new Size(0, 36);
-        _exportPath.Margin = new Padding(0, 3, 8, 3);
-        _exportPath.Dock = DockStyle.Fill;
-        ConfigureActionButton(_browseExportButton, minimumWidth: 116);
-        exportRow.Controls.Add(_exportPath, 0, 0);
-        exportRow.Controls.Add(_browseExportButton, 1, 0);
-        _launcherDescription.MaximumSize = new Size(1050, 0);
-        modeGrid.Controls.Add(_standalone, 0, 0);
-        modeGrid.Controls.Add(_swmm, 0, 1);
-        modeGrid.Controls.Add(exportRow, 0, 2);
-        modeGrid.Controls.Add(_launcherDescription, 0, 3);
-        mode.Body.Controls.Add(modeGrid, 0, 0);
-        page.Controls.Add(mode, 0, 2);
-
-        // Preferences: two equal responsive columns, labels above their inputs
+        // Savage Wind standalone only: language preferences remain.
         var settings = Card("TERCİHLER");
         var settingsGrid = new TableLayoutPanel
         {
@@ -307,23 +289,26 @@ internal sealed class MainForm : Form
             AutoSize = true,
             AutoSizeMode = AutoSizeMode.GrowAndShrink,
             ColumnCount = 2,
-            RowCount = 1,
+            RowCount = 2,
             Margin = new Padding(0),
             Padding = new Padding(0)
         };
         settingsGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
         settingsGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
         settingsGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-        var launcherPref = PreferenceItem(_launcherLabel, _launcherLanguage, "SavageWind arayüzü");
-        var appPref = PreferenceItem(_appLabel, _uiLanguage, "Uygulama dili");
-        launcherPref.Margin = new Padding(0, 0, 12, 0);
-        appPref.Margin = new Padding(12, 0, 0, 0);
+        settingsGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        var launcherPref = PreferenceItem(_launcherLabel, _launcherLanguage, "SavageWind arayüz dili");
+        var appPref = PreferenceItem(_appLabel, _uiLanguage, "Kurulum aracı dili");
+        launcherPref.Margin = new Padding(0, 0, 16, 0);
+        appPref.Margin = new Padding(16, 0, 0, 0);
         settingsGrid.Controls.Add(launcherPref, 0, 0);
         settingsGrid.Controls.Add(appPref, 1, 0);
+        settingsGrid.Controls.Add(_launcherDescription, 0, 1);
+        settingsGrid.SetColumnSpan(_launcherDescription, 2);
         settings.Body.Controls.Add(settingsGrid, 0, 0);
-        page.Controls.Add(settings, 0, 3);
+        page.Controls.Add(settings, 0, 2);
 
-        // Main actions wrap naturally rather than being clipped horizontally.
+        // Primary actions; each button has an explicit dark-theme palette.
         var actions = new FlowLayoutPanel
         {
             Dock = DockStyle.Top,
@@ -333,7 +318,7 @@ internal sealed class MainForm : Form
             WrapContents = true,
             AutoScroll = false,
             Padding = new Padding(0),
-            Margin = new Padding(0, 0, 0, 12),
+            Margin = new Padding(0, 1, 0, 16),
             BackColor = BackColor
         };
         StyleButton(_installButton, true);
@@ -344,9 +329,9 @@ internal sealed class MainForm : Form
         actions.Controls.Add(_restoreButton);
         actions.Controls.Add(_launchButton);
         actions.Controls.Add(_updateButton);
-        page.Controls.Add(actions, 0, 4);
+        page.Controls.Add(actions, 0, 3);
 
-        // Activity panel stays readable and gets a stable, content-driven height.
+        // Status and activity log.
         var logCard = Card("İŞLEM DURUMU");
         var logGrid = new TableLayoutPanel
         {
@@ -364,9 +349,9 @@ internal sealed class MainForm : Form
         logGrid.Controls.Add(_status, 0, 0);
         logGrid.Controls.Add(_log, 0, 1);
         logCard.Body.Controls.Add(logGrid, 0, 0);
-        page.Controls.Add(logCard, 0, 5);
+        page.Controls.Add(logCard, 0, 4);
 
-        // Footer
+        // Footer.
         var footer = new TableLayoutPanel
         {
             Dock = DockStyle.Top,
@@ -374,36 +359,55 @@ internal sealed class MainForm : Form
             AutoSizeMode = AutoSizeMode.GrowAndShrink,
             ColumnCount = 2,
             RowCount = 1,
-            Margin = new Padding(0, 10, 0, 0),
+            Margin = new Padding(0, 14, 0, 0),
             Padding = new Padding(0)
         };
         footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
         footer.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
         footer.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-        _progress.MinimumSize = new Size(0, 12);
-        _progress.Margin = new Padding(0, 6, 12, 4);
+        _progress.MinimumSize = new Size(0, 15);
+        _progress.Margin = new Padding(0, 8, 14, 4);
         _progress.Dock = DockStyle.Fill;
         footer.Controls.Add(_progress, 0, 0);
         _versionLabel.Text = "Beta v" + AppBuildInfo.CurrentVersion + " · Çevrimdışı kurulum";
-        _versionLabel.Margin = new Padding(4, 2, 0, 0);
+        _versionLabel.Margin = new Padding(4, 3, 0, 0);
         footer.Controls.Add(_versionLabel, 1, 0);
-        page.Controls.Add(footer, 0, 6);
+        page.Controls.Add(footer, 0, 5);
 
-        // Keep wrapped helper text within the visible page width. Only the
-        // vertical scrollbar is used; this avoids the previous bottom bar.
         void UpdateResponsiveWidths(object? sender, EventArgs e)
         {
-            int available = Math.Max(320, viewport.ClientSize.Width - viewport.Padding.Horizontal - SystemInformation.VerticalScrollBarWidth - 8);
-            page.Width = available;
-            int textWidth = Math.Max(280, available - page.Padding.Horizontal - 40);
+            int available = Math.Max(520, viewport.ClientSize.Width - viewport.Padding.Horizontal - SystemInformation.VerticalScrollBarWidth - 8);
+            int width = Math.Min(1460, available);
+            page.Width = width;
+            page.Left = viewport.Padding.Left + Math.Max(0, (available - width) / 2);
+            int textWidth = Math.Max(420, width - 64);
             _gameHint.MaximumSize = new Size(textWidth, 0);
             _launcherDescription.MaximumSize = new Size(textWidth, 0);
-            name.MaximumSize = new Size(Math.Max(260, textWidth - 74), 0);
-            sub.MaximumSize = new Size(Math.Max(260, textWidth - 8), 0);
+            name.MaximumSize = new Size(Math.Max(360, textWidth - 120), 0);
+            sub.MaximumSize = new Size(textWidth, 0);
             page.PerformLayout();
+            viewport.AutoScrollMinSize = new Size(page.Left + page.Width + viewport.Padding.Right, page.Bottom + viewport.Padding.Bottom);
         }
+        void UpdateActivityHeight(object? sender, EventArgs e)
+        {
+            // Let the activity log use the otherwise-empty lower part of larger screens.
+            // On compact windows the page grows naturally and the viewport scrolls vertically.
+            int desired = Math.Clamp(ClientSize.Height - 610, 220, 560);
+            if (_log.Height != desired)
+            {
+                _log.Height = desired;
+                page.PerformLayout();
+                viewport.PerformLayout();
+            }
+        }
+
         viewport.ClientSizeChanged += UpdateResponsiveWidths;
-        Shown += (_, _) => UpdateResponsiveWidths(this, EventArgs.Empty);
+        Resize += UpdateActivityHeight;
+        Shown += (_, _) =>
+        {
+            UpdateResponsiveWidths(this, EventArgs.Empty);
+            UpdateActivityHeight(this, EventArgs.Empty);
+        };
         UpdateResponsiveWidths(this, EventArgs.Empty);
     }
 
@@ -411,11 +415,11 @@ internal sealed class MainForm : Form
     {
         label.Text = caption;
         label.AutoSize = true;
-        label.ForeColor = Color.FromArgb(196, 212, 201);
-        label.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-        label.Margin = new Padding(0, 0, 0, 6);
+        label.ForeColor = Color.FromArgb(205, 218, 207);
+        label.Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold, GraphicsUnit.Point);
+        label.Margin = new Padding(0, 0, 0, 8);
         combo.Dock = DockStyle.Fill;
-        combo.MinimumSize = new Size(0, 36);
+        combo.MinimumSize = new Size(0, 46);
         combo.Margin = new Padding(0);
         var item = new TableLayoutPanel
         {
@@ -438,12 +442,13 @@ internal sealed class MainForm : Form
     private static void StyleInput(TextBox input)
     {
         input.BorderStyle = BorderStyle.FixedSingle;
-        input.BackColor = Color.FromArgb(11, 22, 19);
-        input.ForeColor = Color.FromArgb(232, 239, 232);
-        input.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+        input.BackColor = Color.FromArgb(12, 24, 19);
+        input.ForeColor = Color.FromArgb(242, 246, 240);
+        input.Font = new Font("Segoe UI", 11.5F, FontStyle.Regular, GraphicsUnit.Point);
         input.Margin = new Padding(0);
-        input.WordWrap = true;
+        input.WordWrap = false;
         input.ShortcutsEnabled = true;
+        input.UseSystemPasswordChar = false;
         if (input.Multiline)
         {
             input.ScrollBars = ScrollBars.Vertical;
@@ -456,22 +461,50 @@ internal sealed class MainForm : Form
     {
         combo.DropDownStyle = ComboBoxStyle.DropDownList;
         combo.FlatStyle = FlatStyle.Flat;
-        combo.BackColor = Color.FromArgb(11, 22, 19);
-        combo.ForeColor = Color.FromArgb(232, 239, 232);
-        combo.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+        combo.DrawMode = DrawMode.OwnerDrawFixed;
+        combo.ItemHeight = 34;
+        combo.BackColor = Color.FromArgb(12, 24, 19);
+        combo.ForeColor = Color.FromArgb(243, 247, 240);
+        combo.Font = new Font("Segoe UI", 11.5F, FontStyle.Regular, GraphicsUnit.Point);
         combo.Margin = new Padding(0);
         combo.IntegralHeight = true;
         combo.MaxDropDownItems = 12;
+        combo.DrawItem += (_, e) =>
+        {
+            if (e.Index < 0) return;
+            bool selected = (e.State & DrawItemState.Selected) == DrawItemState.Selected;
+            Color back = selected ? Color.FromArgb(50, 82, 61) : Color.FromArgb(12, 24, 19);
+            using (var brush = new SolidBrush(back)) e.Graphics.FillRectangle(brush, e.Bounds);
+            TextRenderer.DrawText(e.Graphics, combo.GetItemText(combo.Items[e.Index]), combo.Font, e.Bounds,
+                Color.FromArgb(243, 247, 240), TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+            if ((e.State & DrawItemState.Focus) == DrawItemState.Focus) e.DrawFocusRectangle();
+        };
     }
 
-    private static void ConfigureActionButton(Button button, int minimumWidth)
+    private static void ConfigureActionButton(Button button, int minimumWidth, bool primary)
     {
+        button.FlatStyle = FlatStyle.Flat;
+        button.UseVisualStyleBackColor = false;
+        button.FlatAppearance.BorderSize = 1;
+        button.FlatAppearance.BorderColor = primary ? Color.FromArgb(199, 171, 104) : Color.FromArgb(78, 112, 89);
+        button.FlatAppearance.MouseOverBackColor = primary ? Color.FromArgb(131, 153, 91) : Color.FromArgb(45, 70, 55);
+        button.FlatAppearance.MouseDownBackColor = Color.FromArgb(33, 59, 44);
+        button.BackColor = primary ? Color.FromArgb(102, 128, 73) : Color.FromArgb(28, 49, 39);
+        button.ForeColor = Color.FromArgb(248, 249, 244);
+        button.Font = new Font("Segoe UI Semibold", 11.5F, FontStyle.Bold, GraphicsUnit.Point);
+        button.Cursor = Cursors.Hand;
         button.AutoSize = true;
         button.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-        button.MinimumSize = new Size(minimumWidth, 40);
-        button.Padding = new Padding(12, 7, 12, 7);
-        button.Margin = new Padding(3, 2, 3, 2);
-        button.Anchor = AnchorStyles.Left;
+        button.MinimumSize = new Size(minimumWidth, 50);
+        button.Padding = new Padding(18, 9, 18, 9);
+        button.Margin = new Padding(0, 3, 10, 3);
+        button.EnabledChanged += (_, _) =>
+        {
+            button.BackColor = button.Enabled
+                ? (primary ? Color.FromArgb(102, 128, 73) : Color.FromArgb(28, 49, 39))
+                : Color.FromArgb(35, 43, 38);
+            button.ForeColor = button.Enabled ? Color.FromArgb(248, 249, 244) : Color.FromArgb(160, 169, 160);
+        };
     }
 
     private static string PreferencesFile => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "BotW-SavageWind-HybridTR", "preferences.json");
@@ -488,8 +521,6 @@ internal sealed class MainForm : Form
                 {
                     _uiLanguage.SelectedIndex = Math.Clamp(pref.UiLanguage, 0, 1);
                     _launcherLanguage.SelectedIndex = Math.Clamp(pref.LauncherLanguage, 0, 1);
-                    _standalone.Checked = pref.Standalone;
-                    if (!string.IsNullOrWhiteSpace(pref.LastExportPath)) _exportPath.Text = pref.LastExportPath;
                     if (!string.IsNullOrWhiteSpace(pref.LastGameExe) && GameLocator.Validate(pref.LastGameExe, out _))
                     {
                         _selectedExe = Path.GetFullPath(pref.LastGameExe);
@@ -514,7 +545,7 @@ internal sealed class MainForm : Form
         {
             string dir = Path.GetDirectoryName(PreferencesFile)!;
             Directory.CreateDirectory(dir);
-            var pref = new AppPreferences(_selectedExe, _exportPath.Text, _uiLanguage.SelectedIndex, _launcherLanguage.SelectedIndex, _standalone.Checked);
+            var pref = new AppPreferences(_selectedExe, _uiLanguage.SelectedIndex, _launcherLanguage.SelectedIndex);
             string temp = PreferencesFile + ".tmp";
             File.WriteAllText(temp, JsonSerializer.Serialize(pref, new JsonSerializerOptions { WriteIndented = true }), new UTF8Encoding(false));
             File.Move(temp, PreferencesFile, true);
@@ -554,9 +585,9 @@ internal sealed class MainForm : Form
             {
                 Text = title,
                 AutoSize = true,
-                Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point),
-                ForeColor = Color.FromArgb(222, 194, 119),
-                Margin = new Padding(0, 0, 0, 11)
+                Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold, GraphicsUnit.Point),
+                ForeColor = Color.FromArgb(235, 205, 129),
+                Margin = new Padding(0, 0, 0, 14)
             };
             Body = new TableLayoutPanel
             {
@@ -580,74 +611,82 @@ internal sealed class MainForm : Form
     private void StyleButton(Button button, bool primary)
     {
         button.FlatStyle = FlatStyle.Flat;
+        button.UseVisualStyleBackColor = false;
         button.FlatAppearance.BorderSize = 1;
-        button.FlatAppearance.BorderColor = primary ? Color.FromArgb(191, 162, 92) : Color.FromArgb(66, 96, 77);
-        button.BackColor = primary ? Color.FromArgb(108, 132, 78) : Color.FromArgb(31, 52, 43);
-        button.ForeColor = Color.FromArgb(245, 247, 241);
-        button.Font = new Font("Segoe UI Semibold", 9.5F, FontStyle.Bold, GraphicsUnit.Point);
+        button.FlatAppearance.BorderColor = primary ? Color.FromArgb(199, 171, 104) : Color.FromArgb(78, 112, 89);
+        button.FlatAppearance.MouseOverBackColor = primary ? Color.FromArgb(131, 153, 91) : Color.FromArgb(45, 70, 55);
+        button.FlatAppearance.MouseDownBackColor = Color.FromArgb(33, 59, 44);
+        button.BackColor = primary ? Color.FromArgb(102, 128, 73) : Color.FromArgb(28, 49, 39);
+        button.ForeColor = Color.FromArgb(248, 249, 244);
+        button.Font = new Font("Segoe UI Semibold", 11.5F, FontStyle.Bold, GraphicsUnit.Point);
         button.Cursor = Cursors.Hand;
         button.AutoSize = true;
         button.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-        button.MinimumSize = new Size(126, 42);
-        button.Margin = new Padding(0, 2, 8, 2);
-        button.Padding = new Padding(14, 8, 14, 8);
+        button.MinimumSize = new Size(primary ? 190 : 158, 50);
+        button.Margin = new Padding(0, 3, 10, 3);
+        button.Padding = new Padding(18, 10, 18, 10);
+        button.EnabledChanged += (_, _) =>
+        {
+            button.BackColor = button.Enabled
+                ? (primary ? Color.FromArgb(102, 128, 73) : Color.FromArgb(28, 49, 39))
+                : Color.FromArgb(35, 43, 38);
+            button.ForeColor = button.Enabled ? Color.FromArgb(248, 249, 244) : Color.FromArgb(160, 169, 160);
+        };
     }
 
     private void ApplyUiLanguage()
     {
         bool tr = _language == UiLanguage.Turkish;
-        _standalone.Text = tr ? "SavageWind'e kur" : "Install into SavageWind";
-        _swmm.Text = tr ? "SWMM+ / UKMM için dışa aktar" : "Export for SWMM+ / UKMM";
-        _detectButton.Text = tr ? "Oyunu Bul" : "Find Game";
+        _detectButton.Text = tr ? "Oyunu Otomatik Bul" : "Find Game Automatically";
         _browseGameButton.Text = tr ? "Gözat" : "Browse";
-        _browseExportButton.Text = tr ? "Klasör Seç" : "Choose Folder";
-        _installButton.Text = tr ? "Kurulumu Başlat" : "Install";
+        _installButton.Text = tr ? "Türkçe Yamayı Kur" : "Install Turkish Patch";
         _restoreButton.Text = tr ? "Geri Al / Kaldır" : "Restore / Uninstall";
         _launchButton.Text = tr ? "Oyunu Başlat" : "Launch Game";
         _updateButton.Text = _availableRelease is null
-            ? (tr ? "Güncellemeleri kontrol et" : "Check for updates")
+            ? (tr ? "Güncellemeleri Kontrol Et" : "Check for Updates")
             : (tr ? "Güncelle" : "Update");
-        _launcherDescription.Text = tr ? "Bu seçim SavageWind menü dilini değiştirir; BOTW mod dilinden bağımsızdır." : "This changes the SavageWind UI language, separately from BOTW mod language.";
-        _gameHint.Text = tr ? "savagewind.exe ve extracted\\romfs\\Pack\\Bootup_EUen.pack aranır." : "Looks for savagewind.exe and extracted\\romfs\\Pack\\Bootup_EUen.pack.";
-        _launcherLabel.Text = tr ? "SavageWind arayüzü" : "SavageWind UI";
-        _appLabel.Text = tr ? "Uygulama" : "App";
+        _launcherDescription.Text = tr
+            ? "SavageWind arayüz dili, bu kurulum aracının dilinden bağımsızdır."
+            : "SavageWind's interface language is independent from this installer language.";
+        _gameHint.Text = tr
+            ? "Otomatik bulucu Recomp Library, Games, Downloads, Documents, Steam kütüphaneleri ve Windows kısayollarını tarar."
+            : "Auto-detect searches Recomp Library, Games, Downloads, Documents, Steam libraries and Windows shortcuts.";
+        _launcherLabel.Text = tr ? "SavageWind arayüz dili" : "SavageWind UI language";
+        _appLabel.Text = tr ? "Kurulum aracı dili" : "Installer language";
         int launcherChoice = Math.Clamp(_launcherLanguage.SelectedIndex, 0, 1);
-        _launcherLanguage.Items.Clear(); _launcherLanguage.Items.AddRange(tr ? new object[] { "Türkçe", "İngilizce (varsayılan)" } : new object[] { "Turkish", "English (default)" });
+        _launcherLanguage.Items.Clear();
+        _launcherLanguage.Items.AddRange(tr ? new object[] { "Türkçe", "İngilizce (varsayılan)" } : new object[] { "Turkish", "English (default)" });
         _launcherLanguage.SelectedIndex = launcherChoice;
         _versionLabel.Text = tr ? "Beta v" + AppBuildInfo.CurrentVersion + " · Çevrimdışı kurulum" : "Beta v" + AppBuildInfo.CurrentVersion + " · Offline installation";
         var headers = tr
-            ? new Dictionary<string, string> { ["OYUN KLASÖRÜ"] = "OYUN KLASÖRÜ", ["KURULUM TÜRÜ"] = "KURULUM TÜRÜ", ["TERCİHLER"] = "TERCİHLER", ["İŞLEM DURUMU"] = "İŞLEM DURUMU" }
-            : new Dictionary<string, string> { ["OYUN KLASÖRÜ"] = "GAME FOLDER", ["KURULUM TÜRÜ"] = "INSTALL MODE", ["TERCİHLER"] = "PREFERENCES", ["İŞLEM DURUMU"] = "STATUS" };
+            ? new Dictionary<string, string> { ["SAVAGE WIND KLASÖRÜ"] = "SAVAGE WIND KLASÖRÜ", ["TERCİHLER"] = "TERCİHLER", ["İŞLEM DURUMU"] = "İŞLEM DURUMU" }
+            : new Dictionary<string, string> { ["SAVAGE WIND KLASÖRÜ"] = "SAVAGE WIND FOLDER", ["TERCİHLER"] = "PREFERENCES", ["İŞLEM DURUMU"] = "ACTIVITY" };
         foreach (var pair in headers) if (_sectionHeaders.TryGetValue(pair.Key, out var label)) label.Text = pair.Value;
-        if (!_busy) _status.Text = tr ? "SavageWind klasörünü seçin veya otomatik arayın." : "Select or detect your SavageWind folder.";
+        if (!_busy) _status.Text = tr ? "SavageWind klasörünü seçin veya otomatik arayın." : "Select or automatically find your SavageWind folder.";
     }
 
     private void UpdateModeControls()
     {
-        bool standalone = _standalone.Checked;
-        _exportPath.Enabled = !standalone; _browseExportButton.Enabled = !standalone;
-        // Both deployment modes need the user's local game packs to build the hybrid overlay.
-        _gamePath.Enabled = true; _browseGameButton.Enabled = true; _detectButton.Enabled = true;
-        _launcherLanguage.Enabled = standalone;
-        if (!standalone && string.IsNullOrWhiteSpace(_exportPath.Text)) _exportPath.Text = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "SWMMPlus-Import");
+        // This build intentionally supports Savage Wind standalone only.
+        _launcherLanguage.Enabled = true;
         RefreshInstallAvailability();
     }
 
     private void RefreshInstallAvailability()
     {
-        _installButton.Enabled = !_busy && _selectedExe is not null && (_standalone.Checked || !string.IsNullOrWhiteSpace(_exportPath.Text));
+        _installButton.Enabled = !_busy && _selectedExe is not null;
     }
 
     private async Task DetectGameAsync()
     {
-        SetBusy(true, "Bilinen SavageWind konumları aranıyor...");
+        SetBusy(true, "RecompLauncher kütüphaneleri ve Windows oyun konumları taranıyor...");
         try
         {
             var found = await Task.Run(GameLocator.FindCandidates);
             if (found.Count == 0)
             {
-                Log("Otomatik tespit bulunamadı. savagewind.exe dosyasını Gözat ile seçebilirsiniz.");
-                SetStatus("Oyun bulunamadı; manuel seçim yapabilirsiniz.");
+                Log("Doğrulanmış kurulum bulunamadı. Recomp Library, Games, kullanıcı klasörleri, Steam kütüphaneleri, Windows kısayolları ve kayıtlı uygulama yolları tarandı.");
+                SetStatus("SavageWind bulunamadı. Gözat ile savagewind.exe dosyasını seçebilirsiniz.");
             }
             else if (found.Count == 1)
             {
@@ -656,12 +695,12 @@ internal sealed class MainForm : Form
             }
             else
             {
-                using var dialog = new Form { Text = "SavageWind kurulumu seçin", Width = 650, Height = 360, StartPosition = FormStartPosition.CenterParent, BackColor = BackColor, ForeColor = ForeColor };
-                var list = new ListBox { Dock = DockStyle.Fill, BackColor = Color.FromArgb(24, 37, 32), ForeColor = ForeColor };
+                using var dialog = new Form { Text = "SavageWind kurulumu seçin", Width = 900, Height = 520, MinimumSize = new Size(760, 420), StartPosition = FormStartPosition.CenterParent, BackColor = BackColor, ForeColor = ForeColor, Font = new Font("Segoe UI", 11F) };
+                var list = new ListBox { Dock = DockStyle.Fill, BackColor = Color.FromArgb(12, 24, 19), ForeColor = Color.FromArgb(240, 245, 238), Font = new Font("Segoe UI", 11F), IntegralHeight = false, ItemHeight = 32 };
                 foreach (var item in found) list.Items.Add(item);
                 list.SelectedIndex = 0;
-                var ok = new Button { Text = "Seç", DialogResult = DialogResult.OK, Dock = DockStyle.Right, Width = 110 };
-                var bottom = new Panel { Dock = DockStyle.Bottom, Height = 45 }; bottom.Controls.Add(ok);
+                var ok = new Button { Text = "Bu kurulumu seç", DialogResult = DialogResult.OK, Dock = DockStyle.Right, Width = 180, Height = 44, FlatStyle = FlatStyle.Flat, UseVisualStyleBackColor = false, BackColor = Color.FromArgb(102, 128, 73), ForeColor = Color.White, Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold), Margin = new Padding(8) };
+                var bottom = new Panel { Dock = DockStyle.Bottom, Height = 62, Padding = new Padding(8) }; bottom.Controls.Add(ok);
                 dialog.Controls.Add(list); dialog.Controls.Add(bottom); dialog.AcceptButton = ok;
                 if (dialog.ShowDialog(this) == DialogResult.OK && list.SelectedItem is string path) SetGame(path);
             }
@@ -674,13 +713,6 @@ internal sealed class MainForm : Form
     {
         using var dialog = new OpenFileDialog { Title = "SavageWind.exe dosyasını seçin", Filter = "SavageWind (savagewind.exe)|savagewind.exe|Tüm dosyalar (*.*)|*.*", CheckFileExists = true, Multiselect = false };
         if (dialog.ShowDialog(this) == DialogResult.OK) SetGame(dialog.FileName);
-    }
-
-    private void BrowseExport()
-    {
-        using var dialog = new FolderBrowserDialog { Description = "SWMM+ / UKMM dışa aktarım klasörünü seçin", UseDescriptionForTitle = true, ShowNewFolderButton = true };
-        if (Directory.Exists(_exportPath.Text)) dialog.SelectedPath = _exportPath.Text;
-        if (dialog.ShowDialog(this) == DialogResult.OK) { _exportPath.Text = Path.Combine(dialog.SelectedPath, "SWMMPlus-Import"); SavePreferences(); }
     }
 
     private void SetGame(string exePath)
@@ -701,26 +733,22 @@ internal sealed class MainForm : Form
     private async Task InstallAsync()
     {
         if (_busy) return;
-        InstallMode mode = _standalone.Checked ? InstallMode.Standalone : InstallMode.SwmmExport;
         string? target = _selectedExe;
         if (string.IsNullOrWhiteSpace(target)) { MessageBox.Show(this, "Önce SavageWind oyun klasörünü seçin."); return; }
         if (!GameLocator.Validate(target, out var reason))
         {
             MessageBox.Show(this, reason, "Kurulum doğrulanamadı", MessageBoxButtons.OK, MessageBoxIcon.Warning); return;
         }
-        if (mode == InstallMode.SwmmExport && string.IsNullOrWhiteSpace(_exportPath.Text)) return;
-        string summary = mode == InstallMode.Standalone
-            ? "Orijinal Türkçe mod ve Hibrit mod kurulacak. Mevcut iki mod klasörü ve mods.txt yedeklenecek."
-            : "İki bağımsız mod klasörü SWMM+ / UKMM için dışa aktarılacak. Oyun klasörüne ve SavageWind ayarlarına dokunulmayacak.";
+        string summary = "Orijinal Türkçe mod ve Hibrit mod Savage Wind klasörüne kurulacak. Mevcut mod klasörleri ve mods.txt güvenli biçimde yedeklenecek.";
         if (MessageBox.Show(this, summary + "\n\nDevam edilsin mi?", "Kurulum özeti", MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes) return;
         SetBusy(true, "Kaynaklar doğrulanıyor ve hibrit paketler hazırlanıyor...");
         _progress.Value = 5;
         try
         {
-            var result = await Task.Run(() => InstallerEngine.Install(target, mode, _launcherLanguage.SelectedIndex == 0, _exportPath.Text, p => BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))), m => BeginInvoke(new Action(() => Log(m)))));
+            var result = await Task.Run(() => InstallerEngine.Install(target, _launcherLanguage.SelectedIndex == 0, p => BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))), m => BeginInvoke(new Action(() => Log(m)))));
             _progress.Value = 100;
             Log(result.Message);
-            if (result.Success && mode == InstallMode.Standalone)
+            if (result.Success)
             {
                 try { CreateStartMenuShortcut(); Log("Başlat Menüsü kısayolu oluşturuldu."); }
                 catch (Exception shortcutError) { Log("Başlat Menüsü kısayolu oluşturulamadı: " + shortcutError.Message); }
@@ -823,9 +851,7 @@ internal sealed class MainForm : Form
             return;
         }
 
-        bool shouldRebuild = _standalone.Checked
-            ? InstallerEngine.HasExistingStandaloneInstall(_selectedExe)
-            : InstallerEngine.HasExistingSwmmExport(_exportPath.Text);
+        bool shouldRebuild = InstallerEngine.HasExistingStandaloneInstall(_selectedExe);
         if (!shouldRebuild)
         {
             SetStatus(_language == UiLanguage.Turkish ? "Uygulama güncellendi." : "App updated.");
@@ -836,9 +862,8 @@ internal sealed class MainForm : Form
         SetBusy(true, _language == UiLanguage.Turkish ? "Kurulu Türkçe yama güncelleniyor..." : "Updating installed translation...");
         try
         {
-            var mode = _standalone.Checked ? InstallMode.Standalone : InstallMode.SwmmExport;
             var result = await Task.Run(() => InstallerEngine.Install(
-                _selectedExe, mode, _launcherLanguage.SelectedIndex == 0, _exportPath.Text,
+                _selectedExe, _launcherLanguage.SelectedIndex == 0,
                 p => { if (!IsDisposed) BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))); },
                 m => { if (!IsDisposed) BeginInvoke(new Action(() => Log(m))); }));
             Log(result.Message);
@@ -892,6 +917,7 @@ internal sealed class MainForm : Form
             link.TargetPath = Application.ExecutablePath;
             link.WorkingDirectory = Path.GetDirectoryName(Application.ExecutablePath)!;
             link.Description = "BotW-SavageWind-HybridTR kurulum ve yönetim uygulaması";
+            link.IconLocation = Application.ExecutablePath + ",0";
             link.Save();
         }
         finally
@@ -904,7 +930,7 @@ internal sealed class MainForm : Form
     private void SetBusy(bool busy, string? status = null)
     {
         _busy = busy;
-        _detectButton.Enabled = !busy; _browseGameButton.Enabled = !busy; _browseExportButton.Enabled = !busy;
+        _detectButton.Enabled = !busy; _browseGameButton.Enabled = !busy;
         _restoreButton.Enabled = !busy;
         _launchButton.Enabled = !busy && _selectedExe is not null;
         _updateButton.Enabled = !busy && !_updateCheckInProgress;
@@ -921,7 +947,7 @@ internal sealed class MainForm : Form
 }
 
 internal sealed record OperationResult(bool Success, string Message);
-internal sealed record AppPreferences(string? LastGameExe, string? LastExportPath, int UiLanguage, int LauncherLanguage, bool Standalone);
+internal sealed record AppPreferences(string? LastGameExe, int UiLanguage, int LauncherLanguage);
 
 internal static class GameLocator
 {
@@ -932,14 +958,22 @@ internal static class GameLocator
         {
             if (!File.Exists(exePath) || !string.Equals(Path.GetFileName(exePath), "savagewind.exe", StringComparison.OrdinalIgnoreCase))
             { reason = "Seçilen dosya savagewind.exe değil veya bulunamadı."; return false; }
-            if ((File.GetAttributes(exePath) & FileAttributes.ReparsePoint) != 0) { reason = "savagewind.exe bir bağlantı noktası; güvenlik için kullanılmadı."; return false; }
+            if ((File.GetAttributes(exePath) & FileAttributes.ReparsePoint) != 0)
+            { reason = "savagewind.exe bir bağlantı noktası; güvenlik için kullanılmadı."; return false; }
+
             string root = Path.GetDirectoryName(Path.GetFullPath(exePath))!;
-            string eu = Path.Combine(root, "extracted", "romfs", "Pack", "Bootup_EUen.pack");
-            if (!File.Exists(eu)) { reason = "Bu SavageWind klasöründe extracted\\romfs\\Pack\\Bootup_EUen.pack bulunamadı. Önce SavageWind içinden oyun dosyalarını çıkartın."; return false; }
-            var fi = new FileInfo(eu);
-            if (fi.Length < 100_000) { reason = "Bootup_EUen.pack dosyası beklenenden küçük; oyun dosyası doğrulanamadı."; return false; }
-            string rstb = Path.Combine(root, "extracted", "romfs", "System", "Resource", "ResourceSizeTable.product.srsizetable");
-            if (!File.Exists(rstb) || new FileInfo(rstb).Length < 100) { reason = "ResourceSizeTable.product.srsizetable bulunamadı. SavageWind içinden oyun dosyalarını yeniden çıkartın."; return false; }
+            string dataRoot = Path.Combine(root, "extracted");
+            string main = Path.Combine(dataRoot, "exefs", "main");
+            if (!File.Exists(main) || new FileInfo(main).Length < 1024)
+            { reason = "extracted\\exefs\\main bulunamadı. Savage Wind için çıkarılmış BOTW 1.9.0 oyun dosyaları gerekli."; return false; }
+
+            string eu = Path.Combine(dataRoot, "romfs", "Pack", "Bootup_EUen.pack");
+            if (!File.Exists(eu) || new FileInfo(eu).Length < 100_000)
+            { reason = "extracted\\romfs\\Pack\\Bootup_EUen.pack bulunamadı veya eksik. Savage Wind içindeki oyun dosyalarını yeniden hazırlayın."; return false; }
+
+            string rstb = Path.Combine(dataRoot, "romfs", "System", "Resource", "ResourceSizeTable.product.srsizetable");
+            if (!File.Exists(rstb) || new FileInfo(rstb).Length < 100)
+            { reason = "ResourceSizeTable.product.srsizetable bulunamadı. Oyun verisi tamamlanmamış olabilir."; return false; }
             return true;
         }
         catch (Exception ex) { reason = "Klasör doğrulanamadı: " + ex.Message; return false; }
@@ -947,30 +981,327 @@ internal static class GameLocator
 
     public static List<string> FindCandidates()
     {
-        var candidates = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        void Add(string path)
+        var results = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        var visitedDirectories = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var recompLibraries = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        int scannedDirectoryCount = 0;
+        const int globalDirectoryLimit = 18000;
+
+        void AddExe(string? exePath, int sourceScore = 0)
         {
-            string exe = Path.Combine(path, "savagewind.exe");
-            if (Validate(exe, out _)) candidates.Add(Path.GetFullPath(exe));
+            if (string.IsNullOrWhiteSpace(exePath)) return;
+            try
+            {
+                exePath = Environment.ExpandEnvironmentVariables(exePath.Trim().Trim('"'));
+                if (!Path.IsPathRooted(exePath) || !Validate(exePath, out _)) return;
+                string full = Path.GetFullPath(exePath);
+                int score = sourceScore + ScorePath(full);
+                if (!results.TryGetValue(full, out int old) || score > old) results[full] = score;
+            }
+            catch { }
         }
+
+        void AddFolder(string? folder, int score = 0)
+        {
+            if (string.IsNullOrWhiteSpace(folder)) return;
+            try
+            {
+                string full = Environment.ExpandEnvironmentVariables(folder.Trim().Trim('"'));
+                if (!Path.IsPathRooted(full)) return;
+                recompLibraries.Add(full);
+                AddExe(Path.Combine(full, "savagewind.exe"), score);
+            }
+            catch { }
+        }
+
+        bool ShouldSkip(string name)
+        {
+            string n = name.Trim().ToLowerInvariant();
+            return n is "$recycle.bin" or "system volume information" or "windows" or "winsxs" or "windowsapps"
+                or "programdata" or "node_modules" or ".git" or ".svn" or "packages" or "cache" or "caches"
+                or "temp" or "tmp" or "installer" or "recycle.bin" or "appdata";
+        }
+
+        void SearchTree(string? root, int maxDepth, int maxDirectories, int score)
+        {
+            if (string.IsNullOrWhiteSpace(root) || !Directory.Exists(root) || scannedDirectoryCount >= globalDirectoryLimit) return;
+            var queue = new Queue<(string Path, int Depth)>();
+            queue.Enqueue((root, 0));
+            int localCount = 0;
+            while (queue.Count > 0 && localCount < maxDirectories && scannedDirectoryCount < globalDirectoryLimit)
+            {
+                var item = queue.Dequeue();
+                string path;
+                try { path = Path.GetFullPath(item.Path); } catch { continue; }
+                if (!visitedDirectories.Add(path)) continue;
+                try { if ((File.GetAttributes(path) & FileAttributes.ReparsePoint) != 0) continue; } catch { continue; }
+                localCount++;
+                scannedDirectoryCount++;
+                AddExe(Path.Combine(path, "savagewind.exe"), score - item.Depth * 2);
+                if (item.Depth >= maxDepth) continue;
+                try
+                {
+                    foreach (string child in Directory.EnumerateDirectories(path, "*", SearchOption.TopDirectoryOnly))
+                    {
+                        string name = Path.GetFileName(child);
+                        if (ShouldSkip(name)) continue;
+                        try { if ((File.GetAttributes(child) & FileAttributes.ReparsePoint) != 0) continue; } catch { continue; }
+                        queue.Enqueue((child, item.Depth + 1));
+                    }
+                }
+                catch (UnauthorizedAccessException) { }
+                catch (IOException) { }
+                catch (System.Security.SecurityException) { }
+            }
+        }
+
+        // 1. Windows App Paths registration, if the portable build has been registered.
+        foreach (RegistryHive hive in new[] { RegistryHive.CurrentUser, RegistryHive.LocalMachine })
+        foreach (RegistryView view in new[] { RegistryView.Registry64, RegistryView.Registry32 })
+        {
+            try
+            {
+                using var baseKey = RegistryKey.OpenBaseKey(hive, view);
+                using var appKey = baseKey.OpenSubKey(@"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\savagewind.exe");
+                AddExe(appKey?.GetValue(null)?.ToString(), 240);
+            }
+            catch { }
+        }
+
+        // 2. The user's RecompLauncher library.json is the authoritative location list.
+        // RecompLauncher stores library_dir, library_dirs and installed-game paths here.
+        string recompData = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "com.recomplauncher.app");
+        string libraryJson = Path.Combine(recompData, "library.json");
+        if (File.Exists(libraryJson))
+        {
+            try
+            {
+                var info = new FileInfo(libraryJson);
+                if (info.Length <= 8 * 1024 * 1024)
+                {
+                    using JsonDocument doc = JsonDocument.Parse(File.ReadAllText(libraryJson, Encoding.UTF8));
+                    JsonElement root = doc.RootElement;
+                    if (root.TryGetProperty("settings", out JsonElement settings) && settings.ValueKind == JsonValueKind.Object)
+                    {
+                        if (settings.TryGetProperty("library_dir", out JsonElement defaultLibrary) && defaultLibrary.ValueKind == JsonValueKind.String)
+                            AddFolder(defaultLibrary.GetString(), 230);
+                        if (settings.TryGetProperty("library_dirs", out JsonElement extraLibraries) && extraLibraries.ValueKind == JsonValueKind.Array)
+                            foreach (JsonElement folder in extraLibraries)
+                                if (folder.ValueKind == JsonValueKind.String) AddFolder(folder.GetString(), 220);
+                    }
+                    if (root.TryGetProperty("installed", out JsonElement installed) && installed.ValueKind == JsonValueKind.Object)
+                    {
+                        foreach (JsonProperty entry in installed.EnumerateObject())
+                        {
+                            JsonElement game = entry.Value;
+                            string name = JsonString(game, "name");
+                            string gameName = JsonString(game, "game");
+                            string repo = JsonString(game, "repo");
+                            string gameId = entry.Name;
+                            string marker = (name + " " + gameName + " " + repo + " " + gameId).ToLowerInvariant();
+                            if (!marker.Contains("savagewind") && !marker.Contains("savage wind")) continue;
+                            string installPath = JsonString(game, "path");
+                            string executable = JsonString(game, "exe");
+                            if (!string.IsNullOrWhiteSpace(installPath))
+                            {
+                                AddFolder(installPath, 300);
+                                if (!string.IsNullOrWhiteSpace(executable))
+                                {
+                                    string target = Path.IsPathRooted(executable) ? executable : Path.Combine(installPath, executable);
+                                    AddExe(target, 320);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or System.Security.SecurityException) { }
+        }
+
+        // 3. Windows shortcuts made by Savage Wind or RecompLauncher.
+        foreach (string shortcutRoot in new[]
+        {
+            Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory),
+            Environment.GetFolderPath(Environment.SpecialFolder.CommonDesktopDirectory),
+            Environment.GetFolderPath(Environment.SpecialFolder.StartMenu),
+            Environment.GetFolderPath(Environment.SpecialFolder.CommonStartMenu)
+        }.Where(x => !string.IsNullOrWhiteSpace(x)).Distinct(StringComparer.OrdinalIgnoreCase))
+            ScanShortcuts(shortcutRoot, AddExe);
+
+        // 4. Default RecompLauncher library and common portable extraction folders.
+        string profile = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
         string local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
         string roaming = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
-        string pf = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
-        string pf86 = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
-        var likely = new[]
+        string desktop = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory);
+        string downloads = Path.Combine(profile, "Downloads");
+        string documents = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+        string oneDrive = Environment.GetEnvironmentVariable("OneDrive") ?? string.Empty;
+        string[] searchRoots =
         {
-            Path.Combine(local, "Programs", "Savage Wind Recomp"), Path.Combine(local, "SavageWind"),
-            Path.Combine(roaming, "SavageWind"), Path.Combine(pf, "Savage Wind Recomp"),
-            Path.Combine(pf86, "Savage Wind Recomp"), Path.Combine(pf86, "Steam", "steamapps", "common", "Savage Wind Recomp"),
-            Path.Combine(pf, "Steam", "steamapps", "common", "Savage Wind Recomp")
+            @"C:\Recomp Library", @"D:\Recomp Library", @"E:\Recomp Library",
+            Path.Combine(profile, "Recomp Library"), Path.Combine(profile, "RecompLibrary"),
+            Path.Combine(profile, "Games", "Recomp Library"), Path.Combine(profile, "Games"), Path.Combine(profile, "Game"),
+            Path.Combine(profile, "Emulation"), Path.Combine(profile, "Emulators"),
+            Path.Combine(profile, "Portable"), Path.Combine(profile, "Tools"), Path.Combine(profile, "Game Installs"),
+            Path.Combine(profile, "Downloads"), Path.Combine(profile, "Documents"), Path.Combine(profile, "Desktop"),
+            Path.Combine(local, "Programs"), Path.Combine(roaming, "Programs"),
+            Path.Combine(documents, "My Games"), Path.Combine(documents, "Games"), desktop, downloads,
+            string.IsNullOrWhiteSpace(oneDrive) ? string.Empty : Path.Combine(oneDrive, "Games"),
+            string.IsNullOrWhiteSpace(oneDrive) ? string.Empty : Path.Combine(oneDrive, "Recomp Library"),
+            string.IsNullOrWhiteSpace(oneDrive) ? string.Empty : Path.Combine(oneDrive, "Downloads"),
+            @"C:\Games", @"C:\Game", @"C:\Emulation", @"C:\Emulators", @"C:\Portable", @"C:\Tools", @"C:\XboxGames", @"C:\SavageWind", @"C:\SavageWindRecomp",
+            @"D:\Games", @"D:\Game", @"D:\Emulation", @"D:\Emulators", @"D:\Portable", @"D:\Tools", @"D:\SavageWind", @"D:\SavageWindRecomp",
+            @"E:\Games", @"E:\Game", @"E:\Emulation", @"E:\Emulators", @"E:\Portable", @"E:\Tools", @"E:\SavageWind", @"E:\SavageWindRecomp"
         };
-        foreach (string p in likely) if (Directory.Exists(p)) Add(p);
-        foreach (string drive in Environment.GetLogicalDrives())
+        foreach (string library in recompLibraries.ToArray())
+            SearchTree(library, 7, 3200, 190);
+        foreach (string searchRoot in searchRoots.Distinct(StringComparer.OrdinalIgnoreCase))
         {
-            foreach (string library in new[] { Path.Combine(drive, "SteamLibrary", "steamapps", "common", "Savage Wind Recomp"), Path.Combine(drive, "Games", "Savage Wind Recomp"), Path.Combine(drive, "Savage Wind Recomp") })
-                if (Directory.Exists(library)) Add(library);
+            int depth = searchRoot.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 6 : 4;
+            SearchTree(searchRoot, depth, 1500, 100);
         }
-        return candidates.OrderBy(x => x, StringComparer.OrdinalIgnoreCase).ToList();
+
+        // 5. Other fixed disks: scan only named game/library folders, never an entire drive.
+        foreach (DriveInfo drive in DriveInfo.GetDrives())
+        {
+            try
+            {
+                if (!drive.IsReady || (drive.DriveType != DriveType.Fixed && drive.DriveType != DriveType.Removable)) continue;
+                string root = drive.RootDirectory.FullName;
+                foreach (string folderName in new[] { "Recomp Library", "RecompLibrary", "Recomp", "Games", "Game", "Emulation", "Emulators", "Portable", "Game Installs", "Downloads", "Tools", "XboxGames", "SavageWind", "SavageWindRecomp", "Savage Wind" })
+                {
+                    string searchRoot = Path.Combine(root, folderName);
+                    if (!Directory.Exists(searchRoot)) continue;
+                    SearchTree(searchRoot, folderName.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 7 : 4, 2600, 85);
+                }
+            }
+            catch { }
+        }
+
+        // 6. Steam libraries listed in libraryfolders.vdf.
+        var steamRoots = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        string pf86 = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
+        string pf = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
+        foreach (string steam in new[] { Path.Combine(pf86, "Steam"), Path.Combine(pf, "Steam"), Path.Combine(profile, ".steam", "steam") })
+            if (Directory.Exists(steam)) steamRoots.Add(steam);
+        try
+        {
+            using var steamKey = Registry.CurrentUser.OpenSubKey(@"Software\Valve\Steam");
+            foreach (string valueName in new[] { "SteamPath", "InstallPath" })
+            {
+                string? configured = steamKey?.GetValue(valueName)?.ToString();
+                if (!string.IsNullOrWhiteSpace(configured))
+                {
+                    configured = configured.Replace('/', Path.DirectorySeparatorChar);
+                    if (Directory.Exists(configured)) steamRoots.Add(configured);
+                }
+            }
+        }
+        catch { }
+        foreach (DriveInfo drive in DriveInfo.GetDrives())
+        {
+            try
+            {
+                if (drive.IsReady && (drive.DriveType == DriveType.Fixed || drive.DriveType == DriveType.Removable))
+                {
+                    string steam = Path.Combine(drive.RootDirectory.FullName, "SteamLibrary");
+                    if (Directory.Exists(steam)) steamRoots.Add(steam);
+                }
+            }
+            catch { }
+        }
+        foreach (string steamRoot in steamRoots.ToArray())
+        {
+            SearchTree(Path.Combine(steamRoot, "steamapps", "common"), 4, 2200, 70);
+            string vdf = Path.Combine(steamRoot, "steamapps", "libraryfolders.vdf");
+            try
+            {
+                if (!File.Exists(vdf) || new FileInfo(vdf).Length > 2 * 1024 * 1024) continue;
+                string text = File.ReadAllText(vdf);
+                foreach (Match match in Regex.Matches(text, "\\\"path\\\"\\s*\\\"(?<path>(?:\\\\\\\\.|[^\\\"])*?)\\\"", RegexOptions.IgnoreCase))
+                {
+                    string library = match.Groups["path"].Value.Replace("\\\\", "\\");
+                    SearchTree(Path.Combine(library, "steamapps", "common"), 4, 2200, 70);
+                }
+            }
+            catch { }
+        }
+
+        return results.OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.OrdinalIgnoreCase).Select(x => x.Key).ToList();
+    }
+
+    private static string JsonString(JsonElement element, string property)
+    {
+        return element.ValueKind == JsonValueKind.Object && element.TryGetProperty(property, out JsonElement value) && value.ValueKind == JsonValueKind.String
+            ? value.GetString() ?? string.Empty : string.Empty;
+    }
+
+    private static int ScorePath(string path)
+    {
+        string p = path.ToLowerInvariant();
+        int score = 0;
+        if (p.Contains("recomp library")) score += 100;
+        if (p.Contains("recomplauncher")) score += 35;
+        if (p.Contains("savagewindrecomp") || p.Contains("savage wind recomp")) score += 100;
+        if (p.Contains("savagewind") || p.Contains("savage wind")) score += 65;
+        if (p.Contains("\\games\\") || p.Contains("\\game\\")) score += 25;
+        if (p.Contains("\\steamapps\\common\\")) score += 15;
+        return score;
+    }
+
+    private static void ScanShortcuts(string root, Action<string?, int> addExe)
+    {
+        if (!Directory.Exists(root)) return;
+        Type? shellType = Type.GetTypeFromProgID("WScript.Shell");
+        if (shellType is null) return;
+        object? shell = null;
+        try
+        {
+            shell = Activator.CreateInstance(shellType);
+            if (shell is null) return;
+            dynamic dispatch = shell;
+            var queue = new Queue<(string Path, int Depth)>();
+            queue.Enqueue((root, 0));
+            int count = 0;
+            while (queue.Count > 0 && count < 600)
+            {
+                var item = queue.Dequeue();
+                count++;
+                try
+                {
+                    foreach (string shortcutPath in Directory.EnumerateFiles(item.Path, "*.lnk", SearchOption.TopDirectoryOnly))
+                    {
+                        object? shortcut = null;
+                        try
+                        {
+                            shortcut = dispatch.CreateShortcut(shortcutPath);
+                            dynamic link = shortcut!;
+                            string target = Convert.ToString(link.TargetPath) ?? string.Empty;
+                            if (string.Equals(Path.GetFileName(target), "savagewind.exe", StringComparison.OrdinalIgnoreCase)) addExe(target, 260);
+                        }
+                        catch { }
+                        finally { if (shortcut is not null && Marshal.IsComObject(shortcut)) Marshal.FinalReleaseComObject(shortcut); }
+                    }
+                    if (item.Depth >= 3) continue;
+                    foreach (string child in Directory.EnumerateDirectories(item.Path, "*", SearchOption.TopDirectoryOnly))
+                    {
+                        string name = Path.GetFileName(child);
+                        if (ShouldSkipShortcutFolder(name)) continue;
+                        try { if ((File.GetAttributes(child) & FileAttributes.ReparsePoint) != 0) continue; } catch { continue; }
+                        queue.Enqueue((child, item.Depth + 1));
+                    }
+                }
+                catch { }
+            }
+        }
+        catch { }
+        finally { if (shell is not null && Marshal.IsComObject(shell)) Marshal.FinalReleaseComObject(shell); }
+    }
+
+    private static bool ShouldSkipShortcutFolder(string name)
+    {
+        string n = name.ToLowerInvariant();
+        return n is "windows" or "system volume information" or "$recycle.bin" or "node_modules";
     }
 }
 
@@ -1001,17 +1332,7 @@ internal static class InstallerEngine
         catch { return false; }
     }
 
-    public static bool HasExistingSwmmExport(string exportPath)
-    {
-        try
-        {
-            if (string.IsNullOrWhiteSpace(exportPath)) return false;
-            return File.Exists(Path.Combine(Path.GetFullPath(exportPath), Product, "EXPORT-INFO.json"));
-        }
-        catch { return false; }
-    }
-
-    public static OperationResult Install(string target, InstallMode mode, bool launcherTurkish, string exportPath, Action<int> progress, Action<string> log)
+    public static OperationResult Install(string target, bool launcherTurkish, Action<int> progress, Action<string> log)
     {
         string? work = null;
         string? sameVolumeStage = null;
@@ -1088,19 +1409,7 @@ internal static class InstallerEngine
             progress(70);
 
             progress(82);
-            string deployRoot;
-            if (mode == InstallMode.Standalone)
-            {
-                deployRoot = targetRoot;
-            }
-            else
-            {
-                string exportRoot = Path.GetFullPath(exportPath);
-                if (exportRoot.StartsWith(targetRoot + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase) || string.Equals(exportRoot, targetRoot, StringComparison.OrdinalIgnoreCase))
-                    throw new InvalidDataException("SWMM+ dışa aktarım klasörü oyun klasörünün dışında olmalı.");
-                Directory.CreateDirectory(exportRoot);
-                deployRoot = exportRoot;
-            }
+            string deployRoot = targetRoot;
             sameVolumeStage = Path.Combine(deployRoot, "." + Product + "-stage-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(sameVolumeStage);
             string deployOriginal = Path.Combine(sameVolumeStage, OriginalMod);
@@ -1108,7 +1417,6 @@ internal static class InstallerEngine
             CopyDirectory(stageOriginal, deployOriginal);
             CopyDirectory(stageHybrid, deployHybrid);
 
-            if (mode == InstallMode.Standalone)
             {
                 string modsDir = Path.Combine(targetRoot, "mods");
                 AssertNoReparse(modsDir, targetRoot);
@@ -1139,13 +1447,6 @@ internal static class InstallerEngine
                 }
                 progress(100);
                 return new OperationResult(true, "İki Türkçe mod kuruldu. Hibrit mod öncelikli, orijinal Türkçe mod yedek katman olarak hazır.\n\nYedek: " + backupRoot);
-            }
-            else
-            {
-                string exportRoot = Path.GetFullPath(exportPath);
-                ExportSwmmMods(exportRoot, deployOriginal, deployHybrid, log);
-                progress(100);
-                return new OperationResult(true, "İki bağımsız mod SWMM+ / UKMM için dışa aktarıldı. İki mod klasörünü mod yöneticisine ayrı ayrı içe aktarın; Hybrid modun Bootup dosyalarında daha yüksek öncelikte olduğundan emin olun.\n\nDışa aktarım: " + exportRoot);
             }
         }
         catch (Exception ex)
@@ -1543,13 +1844,6 @@ internal static class InstallerEngine
             throw new InvalidDataException("SavageWind mod önceliği doğrulanamadı.");
     }
 
-    private static void ValidateExportedMods(string exportRoot)
-    {
-        string mods = Path.Combine(exportRoot, Product, "Mods");
-        ValidateModFolder(Path.Combine(mods, OriginalMod), false);
-        ValidateModFolder(Path.Combine(mods, HybridMod), true);
-    }
-
     private static string CreateBackup(string gameRoot, string modsTxt, bool launcherTurkish, Action<string> log)
     {
         string baseRoot = Path.Combine(gameRoot, "backups", Product);
@@ -1650,53 +1944,6 @@ internal static class InstallerEngine
             if (manifest.ModsTxtExisted && File.Exists(backupModsTxt)) File.Copy(backupModsTxt, modsTxt, true);
             else if (!manifest.ModsTxtExisted && File.Exists(modsTxt)) File.Delete(modsTxt);
             RestoreLauncherLanguage(manifest);
-            throw;
-        }
-    }
-
-    private static void ExportSwmmMods(string exportRoot, string stageOriginal, string stageHybrid, Action<string> log)
-    {
-        Directory.CreateDirectory(exportRoot);
-        AssertNoReparse(exportRoot, Path.GetPathRoot(exportRoot)!);
-        string bundleRoot = Path.Combine(exportRoot, Product);
-        string mods = Path.Combine(bundleRoot, "Mods");
-        string backupRoot = Path.Combine(bundleRoot, "backups", DateTime.UtcNow.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N"));
-        AssertNoReparse(bundleRoot, exportRoot);
-        Directory.CreateDirectory(mods);
-        AssertNoReparse(mods, bundleRoot);
-        var hadOriginal = Directory.Exists(Path.Combine(mods, OriginalMod));
-        var hadHybrid = Directory.Exists(Path.Combine(mods, HybridMod));
-        string readmePath = Path.Combine(bundleRoot, "README_SWMMPLUS.md");
-        string exportInfoPath = Path.Combine(bundleRoot, "EXPORT-INFO.json");
-        bool hadReadme = File.Exists(readmePath), hadExportInfo = File.Exists(exportInfoPath);
-        if (hadOriginal && (File.GetAttributes(Path.Combine(mods, OriginalMod)) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("SWMM+ önceki orijinal mod klasörü bağlantı noktası.");
-        if (hadHybrid && (File.GetAttributes(Path.Combine(mods, HybridMod)) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("SWMM+ önceki hibrit mod klasörü bağlantı noktası.");
-        try
-        {
-            if (hadOriginal || hadHybrid || hadReadme || hadExportInfo) Directory.CreateDirectory(backupRoot);
-            if (hadOriginal) Directory.Move(Path.Combine(mods, OriginalMod), Path.Combine(backupRoot, OriginalMod));
-            if (hadHybrid) Directory.Move(Path.Combine(mods, HybridMod), Path.Combine(backupRoot, HybridMod));
-            if (hadReadme) File.Move(readmePath, Path.Combine(backupRoot, "README_SWMMPLUS.md"));
-            if (hadExportInfo) File.Move(exportInfoPath, Path.Combine(backupRoot, "EXPORT-INFO.json"));
-            CopyDirectory(stageOriginal, Path.Combine(mods, OriginalMod));
-            CopyDirectory(stageHybrid, Path.Combine(mods, HybridMod));
-            string readme = "# SWMM+ / UKMM içe aktarma\n\nBu pakette iki ayrı mod klasörü bulunur: `BotW-Turkce-Yama` ve `BotW-Hybrid-Localization`. İkisini de mod yöneticisine ayrı ayrı içe aktarın.\n\nHer iki mod Türkçe fontları kendi içinde taşır. Hibrit modun `romfs/Pack/Bootup_*` dosyaları çakışma durumunda orijinal Türkçe modun üzerinde önceliğe sahip olmalıdır. Diğer modlarınızın sırasını değiştirmeyin. Değişikliklerden sonra mod yöneticisinden Deploy uygulayın.\n";
-            File.WriteAllText(Path.Combine(bundleRoot, "README_SWMMPLUS.md"), readme, new UTF8Encoding(false));
-            File.WriteAllText(Path.Combine(bundleRoot, "EXPORT-INFO.json"), JsonSerializer.Serialize(new { product = Product, version = AppBuildInfo.CurrentVersion, exportedUtc = DateTime.UtcNow, mods = new[] { OriginalMod, HybridMod }, fontIndependent = true }, JsonOptions), new UTF8Encoding(false));
-            ValidateExportedMods(exportRoot);
-            log("SWMM+ / UKMM paketi üretildi ve mod dosyaları doğrulandı; oyun klasörüne dokunulmadı.");
-        }
-        catch
-        {
-            foreach (string name in new[] { OriginalMod, HybridMod })
-            {
-                string live = Path.Combine(mods, name); if (Directory.Exists(live)) Directory.Delete(live, true);
-                string previous = Path.Combine(backupRoot, name); if (Directory.Exists(previous)) Directory.Move(previous, live);
-            }
-            if (hadReadme && File.Exists(Path.Combine(backupRoot, "README_SWMMPLUS.md"))) File.Move(Path.Combine(backupRoot, "README_SWMMPLUS.md"), readmePath);
-            else if (!hadReadme && File.Exists(readmePath)) File.Delete(readmePath);
-            if (hadExportInfo && File.Exists(Path.Combine(backupRoot, "EXPORT-INFO.json"))) File.Move(Path.Combine(backupRoot, "EXPORT-INFO.json"), exportInfoPath);
-            else if (!hadExportInfo && File.Exists(exportInfoPath)) File.Delete(exportInfoPath);
             throw;
         }
     }

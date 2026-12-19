@@ -1,4 +1,4 @@
-# 02. Adım — Windows Kurulum Uygulaması
+﻿# 02. Adım — Windows Kurulum Uygulaması
 
 ## Hazırlananlar
 
@@ -40,3 +40,8 @@ Bu çalışma ortamında Windows, PowerShell ve .NET 10 SDK bulunmadığı için
 - Hibrit Bootup paketleri, önce orijinal Türkçe çeviri uygulanmış yerel oyun paketleri üzerinden üretilir. Hibrit profilde İngilizce kalması gereken satırlar bu tabana İngilizce kaynak metni açıkça yazar.
 - Orijinal ve hibrit modların ResourceSizeTable dosyaları ayrı ayrı korunur; EU/US derlemelerinde boyut güncellemeleri kümülatif uygulanır.
 - Önceki kurulum kaydı yedeklenir ve geri alma zincirinde korunur.
+
+
+## Beta 4 kapsam notu
+
+Bu rapor önceki proje aşamasının tarihsel kaydıdır. Güncel Beta 4 Windows uygulamasında SWMM+ / UKMM dışa aktarım arayüzü ve uygulama kodu kaldırılmıştır; yalnızca Savage Wind standalone kurulumu desteklenir.

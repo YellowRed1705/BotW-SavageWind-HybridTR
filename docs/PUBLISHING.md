@@ -8,3 +8,8 @@ Araç mevcut ve farklı bir depoyu değiştirmez. Yayımlanmış Release tag ve 
 
 
 Release kontrolü, mevcut olmayan Release durumunu hata saymayan GitHub CLI API listelemesiyle yapılır. Yayın sonrası tag, prerelease durumu ve EXE/SHA256 dosyaları tekrar doğrulanır.
+
+
+
+
+Beta 4 targets Savage Wind standalone installations only. SWMM+ / UKMM export has been removed from the Windows application.

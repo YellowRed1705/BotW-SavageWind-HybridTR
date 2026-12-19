@@ -1,14 +1,13 @@
-## Beta v0.1.0-beta.3
+﻿# Beta release notes
 
-Beta 2'de de görülen arayüz taşması ve metin kesilmesi için ana pencere yerleşimi yeniden düzenlendi.
+## v0.1.0-beta.4
 
-- Sabit yükseklikli sayfa satırları kaldırıldı; bölümler içeriklerinin tercih edilen yüksekliğine göre büyür.
-- Pencere daraldığında düğmeler satır kaydırır; sayfa dikey kaydırma kullanır ve yatay kaydırma üretmez.
-- Kart başlıkları ayrı bir tablo satırında, içerikler ayrı gövdede tutulur.
-- Oyun yolu, kurulum türü, tercihler ve işlem günlüğü yeniden hizalandı.
-- .NET 10 WinForms DPI ayarı tek noktadan `ApplicationHighDpiMode=PerMonitorV2` ile yönetilir; manifest/API çakışması kaldırıldı.
-- Kurulum, geri alma, oyun başlatma, mod dışa aktarma ve güncelleme iş mantığı değiştirilmedi.
+- Simplified and enlarged the Savage Wind-only installer interface.
+- Removed SWMM+ / UKMM export controls, preferences, and export implementation from the Windows installer.
+- Applied a consistent dark palette to buttons, text fields, language selectors and progress display; the activity log expands into unused screen space.
+- Added a custom Breath of the Wild-inspired gold “B” application icon to the EXE and Start Menu shortcut.
+- Improved Savage Wind discovery using RecompLauncher’s `library.json` (default and additional libraries, plus the installed Savage Wind path), Windows App Paths, shortcuts, standard user folders, fixed and removable-drive Recomp Library / Games / Emulation / portable roots, and Steam libraries.
+- Every candidate is validated against `savagewind.exe`, `extracted/exefs/main`, `extracted/romfs/Pack/Bootup_EUen.pack`, and the matching ResourceSizeTable file before it is offered.
+- Existing install, backup, restore, language and updater behavior is retained.
 
-Orijinal Türkçe çeviri için Yusuf Talha Alişan'a emeği için teşekkür ederiz. Bazı oyun terimleri ve özel isimler yapay zekâ desteğiyle İngilizce asıllarına döndürülmüştür.
-
-**Test notu:** Bu sürüm kaynak düzeyinde düzenlendi; Windows üzerinde gerçek EXE derlemesi ve 100% / 125% / 150% / 200% ölçek testleri gereklidir.
+**Validation note:** The code and package are statically reviewed here. The Publisher run on Windows performs the actual EXE build; real-machine finder and DPI testing must then be confirmed on the user's computer.

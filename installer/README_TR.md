@@ -1,59 +1,39 @@
-# BotW-SavageWind-HybridTR
+﻿# BotW-SavageWind-HybridTR
 
 **The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama**
 
-Bu klasör, tek dosyalık Windows kurulum uygulamasının kaynak projesidir.
+Bu beta yalnızca **Windows Savage Wind standalone** kurulumunu destekler. SWMM+ / UKMM dışa aktarım arayüzü ve kodu kaldırılmıştır.
 
-## Derleme
+## Akıllı Savage Wind bulucu
 
-Windows üzerinde .NET 10 SDK ve internet bağlantısı gerekir. `Build\Build.bat` çalıştırıldığında:
+Bulucu adayları şu kaynaklardan toplar:
 
-1. Onaylı orijinal v1.3.0 Türkçe metin kaynakları sabit GitHub etiketinden alınır.
-2. Orijinal ve hibrit Türkçe kaynakları, iki modun fontları, lisans/atıf dosyaları ve doğrulama manifestleri tek payload içinde hazırlanır.
-3. Resmî `BotwTr` derleyicisi Git blob SHA-1 ile doğrulanır.
-4. Uygulama self-contained, tek Windows EXE olarak `dist` klasörüne yayımlanır.
+1. RecompLauncher `%APPDATA%\com.recomplauncher.app\library.json`: varsayılan `library_dir`, ek `library_dirs` ve kayıtlı oyunların `path` / `exe` bilgileri.
+2. Windows kayıt defterindeki `App Paths\savagewind.exe` kayıtları.
+3. Kullanıcının ve ortak Masaüstü / Başlat Menüsü kısayolları.
+4. `C:\Recomp Library`, diğer Recomp Library yolları, kullanıcı klasörleri ve yaygın `Games`, `Game`, `Emulation`, `Portable`, `Downloads`, `Tools`, `XboxGames` dizinleri.
+5. Varsayılan Steam kurulumları, kayıt defterinde belirtilen Steam konumları ve `libraryfolders.vdf` içindeki ek Steam kitaplıkları.
 
-**Son kullanıcı EXE'si çevrimdışı kurulum için hazırlanır.** Son kullanıcıdan ayrı bir font, arşiv, script veya .NET Runtime indirmesi istenmez.
+Tüm diskleri baştan sona taramaz. Arama derinlik ve klasör sayısıyla sınırlandırılır; Windows sistem klasörleri ve bağlantı noktaları atlanır. Her aday `savagewind.exe`, `extracted\exefs\main`, `extracted\romfs\Pack\Bootup_EUen.pack` ve `ResourceSizeTable.product.srsizetable` ile doğrulanır. Birden fazla geçerli kurulum bulunursa puanlanmış adaylar kullanıcıya sunulur.
 
-## Oyun dosyaları
+## Arayüz
 
-EXE içine oyun paketleri eklenmez. Orijinal Türkçe ve hibrit Bootup dosyaları, kurulum sırasında kullanıcının kendi SavageWind kurulumundaki `extracted\romfs\Pack\Bootup_EUen.pack` ve varsa `Bootup_USen.pack` dosyalarından üretilir. Böylece dağıtım paketi oyun dosyası içermez.
+- Daha büyük yazılar, alanlar ve düğmeler; sade kart yerleşimi.
+- Büyük ekranlarda işlem günlüğü kalan dikey alanı kullanır; küçük pencerelerde sayfa dikey kaydırılır.
+- Düğmeler, metin kutuları, açılır listeler ve ilerleme göstergesi koyu temaya göre özel renklendirilir; sistemin beyaz kontrol yüzeylerine beyaz metin basılmaz.
+- Özgün, altın “B” BOTW temalı simge EXE'ye ve Başlat Menüsü kısayoluna gömülür.
+- SavageWind arayüz dili ile kurulum aracı dili ayrı ayarlanır.
 
-## Kurulum uygulaması
+## Kurulum işlevleri
 
-- Standalone SavageWind klasörünü bulur veya kullanıcıdan `savagewind.exe` seçmesini ister.
-- Orijinal Türkçe ve Hibrit Türkçe modlarını ayrı ayrı hazırlar; ikisi de kendi Türkçe fontlarını taşır.
-- Önceden bulunan iki mod klasörünü, `mods.txt` dosyasını ve SavageWind arayüz dilini yedekler.
+- Orijinal Türkçe ve Hibrit Türkçe modlarını Savage Wind klasörüne kurar; iki mod da kendi Türkçe fontlarını taşır.
+- Önceki mod klasörlerini, `mods.txt` dosyasını ve SavageWind arayüz dilini yedekler.
 - Hibrit modu `mods.txt` içinde en yüksek önceliğe alır; diğer mod kayıtlarını korur.
 - Son kurulumu geri alma / önceki modları geri yükleme seçeneği sunar.
 - Kurulumdan sonra Başlat Menüsü kısayolu oluşturur ve Oyunu Başlat düğmesi sunar.
-- SWMM+ / UKMM için iki mod klasörünü ayrı ayrı dışa aktarır. İçe aktarma ve Deploy işlemi mod yöneticisinde yapılır.
-- Oyun klasörü, mod listesi, uygulama dili, dışa aktarım klasörü ve SavageWind arayüz dili tercihlerini hatırlar.
 
-## Derleme sınırı
+## Derleme ve güncelleme
 
-Bu kaynak projesi Windows üzerinde .NET 10 SDK ile derlenmelidir. Mevcut çalışma ortamında Windows ve .NET SDK bulunmadığı için bu teslimatta gerçek EXE derlemesi veya Windows oyun kurulumu testi yapılmadı. Bu nedenle kaynak uygulama hazırdır; final EXE henüz doğrulanmış bir çıktı olarak sunulmuyor.
-## Güncelleme
+Windows üzerinde .NET 10 SDK gerekir. Publisher bu SDK'yı WinGet ile kurabilir. Son kullanıcı EXE'si self-contained, tek dosya ve çevrimdışı kurulum içindir. Uygulama açılışta beta güncellemesini kontrol eder; yeni EXE ve SHA-256 doğrulanır.
 
-- Uygulama açıldığında Beta sürümünü kontrol eder; internet yoksa kurulum ve mevcut modlar etkilenmez.
-- **Güncellemeleri kontrol et** düğmesiyle manuel kontrol yapılabilir.
-- Yeni sürümün tam EXE paketi indirilir; GitHub Release SHA-256 bilgisi ve `SHA256.txt` karşılaştırılır.
-- Mevcut uygulama dosyası ve daha önce kurulmuş Türkçe modlar, güncelleme öncesinde yedeklenir.
-- Güncelleme onayı verilmeden veya indirme doğrulanmadan hiçbir dosya değiştirilmez.
-- EXE'nin bulunduğu klasöre yazma izni yoksa yönetici izni otomatik istenmez; işlem durdurulur ve neden açıklanır.
-- Güncelleme başarısız olursa eski uygulama geri yüklenir.
-
-Güncelleme kanalı: **Beta** (`vX.Y.Z-beta.N`).
-
-
-### Giris ve fork remote duzeltmesi
-
-Publisher kayitli GitHub CLI oturumunu kullanir; her calistirmada zorunlu giris acmaz. Hedef fork dogrudan klonlanir ve `origin` hedef fork, `upstream` kaynak depo olacak sekilde dogrulanir. Onceki calistirmadan kalan bilinen yanlis remote adresleri guvenli sekilde duzeltilir.
-
-## Arayüz ve ekran ölçeği
-
-Uygulama Windows Per-Monitor V2 DPI farkındalığıyla açılır. Kart başlıkları için ayrı alan kullanılır; dar pencerelerde düğme ve tercih satırları kayar. Arayüzü yeniden boyutlandırırken içeriklerin kesilmemesi hedeflenir.
-
-## Beta 3 arayüz notu
-
-Ana pencere içerik tabanlı otomatik yükseklik kullanır. Ekran alanı daraldığında sayfa dikey kaydırılır; metin ve düğmeler kesilmemelidir. .NET 10 yüksek DPI desteği proje özelliğinden PerMonitorV2 olarak etkinleştirilir.
+**Hedef sürüm:** `v0.1.0-beta.4`

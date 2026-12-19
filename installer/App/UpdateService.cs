@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.Net;
 using System.Net.Http.Headers;
 using System.Reflection;
@@ -13,7 +13,7 @@ internal static class AppBuildInfo
 {
     // Read the version from the build metadata so future releases need no second hard-coded version edit.
     public static string CurrentVersion => Assembly.GetExecutingAssembly()
-        .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion ?? "0.1.0-beta.3";
+        .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion ?? "0.1.0-beta.4";
 }
 
 internal sealed record UpdateRelease(string Tag, string Version, string Body, string HtmlUrl, string ExeUrl, string ChecksumUrl, string Sha256);
