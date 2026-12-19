@@ -1,0 +1,190 @@
+{
+  "file": "EventFlowMsg/Npc_Goron012.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "We're gonna dig 'em dry!",
+      "tr": "Köküne kadar kazacağız!"
+    },
+    {
+      "label": "near01",
+      "en": "Get serious!",
+      "tr": "Ciddileşin!"
+    },
+    {
+      "label": "near02",
+      "en": "Put your backs into it!",
+      "tr": "Asılın kazmalara!"
+    },
+    {
+      "label": "near03",
+      "en": "Dig!",
+      "tr": "Kazın!"
+    },
+    {
+      "label": "near04",
+      "en": "Let's go!",
+      "tr": "Haydi bakalım!"
+    },
+    {
+      "label": "near05",
+      "en": "Clear out!",
+      "tr": "Boşaltın burayı!"
+    },
+    {
+      "label": "near06",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "What's Goron City?",
+      "tr": "Goron Şehri nedir?"
+    },
+    {
+      "label": "0001",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Looks tough.",
+      "tr": "Zor görünüyor."
+    },
+    {
+      "label": "0003",
+      "en": "Take care.",
+      "tr": "Kolay gelsin."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:070A}}{{0:2:7D00}}Gahahaha!{{0:2:6400}}",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}Gahahaha!{{0:2:6400}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0101}}We're gonna rip the {{0:3:0200}}ore{{0:3:FFFF}}\nright outta this place!",
+      "tr": "{{3:1:0101}}Buradaki tüm {{0:3:0200}}cevherleri{{0:3:FFFF}}\nsöküp çıkaracağız!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0101}}The more ya dig, the more ya earn!{{5:2}}\nKeep on diggin'! DIG! DIG! DIG!",
+      "tr": "{{3:1:0101}}Ne kadar kazarsan o kadar kazanırsın!{{5:2}}\nKazmaya devam! KAZ! KAZ! KAZ!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0101}}Everything we do is for the {{0:3:0200}}Boss{{0:3:FFFF}}...\nand for Goron City too!{{5:0}}\nI want all that {{0:3:0200}}ore{{0:3:FFFF}}! All of it!",
+      "tr": "{{3:1:0101}}Yaptığımız her şey {{0:3:0200}}Patron{{0:3:FFFF}} için...\nve tabii Goron Şehri için!{{5:0}}\nO {{0:3:0200}}cevherlerin{{0:3:FFFF}} hepsini istiyorum! Hepsini!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0101}}My happiness is the {{0:3:0200}}Boss{{0:3:FFFF}}'s happiness!{{5:2}}\nAnd that means it's Goron City's\nhappiness too!\nDig, dig, and then dig some more!\nThen sell all that sweet, sweet {{0:3:0200}}ore{{0:3:FFFF}}!",
+      "tr": "{{3:1:0101}}Benim mutluluğum {{0:3:0200}}Patron'un{{0:3:FFFF}} mutluluğudur!{{5:2}}\nBu da Goron Şehri'nin mutluluğu\ndemektir!\nKazın, kazın, daha çok kazın!\nSonra da o güzelim {{0:3:0200}}cevherleri{{0:3:FFFF}} satın!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0106}}You need somethin' else?!{{1:8:000022004E00500043005F0047006F0072006F006E003000310032005F0043006900740079000100000002000000030000000003}}",
+      "tr": "{{3:1:0106}}Başka bir şey mi lazımdı?!{{1:8:000022004E00500043005F0047006F0072006F006E003000310032005F0043006900740079000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0013}}...Hmph!{{5:2}} That has nothin' to do with you!{{1:8:000022004E00500043005F0047006F0072006F006E003000310032005F0043006900740079000100000002000000030000000003}}",
+      "tr": "{{3:1:0013}}...Hıh!{{5:2}} Bu seni hiç ilgilendirmez!{{1:8:000022004E00500043005F0047006F0072006F006E003000310032005F0043006900740079000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Goron City is where us Gorons live. ",
+      "tr": "{{3:1:0001}}Goron Şehri biz Goronların yaşadığı yerdir."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0104}}The reason Goron City is so prosperous\nis because of the work we do here.\n\n{{3:1:0610}}I actually wanna dig closer to the\n{{0:3:0200}}summit{{0:3:FFFF}}, but that {{0:3:0200}}lizard monster{{0:3:FFFF}}\nis in the way...",
+      "tr": "{{3:1:0104}}Goron Şehri'nin bu kadar refah içinde\nolması burada yaptığımız iş sayesindedir.\n\n{{3:1:0610}}Aslında {{0:3:0200}}zirveye{{0:3:FFFF}} daha yakın yerleri kazmak\nistiyorum ama o {{0:3:0200}}kertenkele canavar{{0:3:FFFF}}\nyolumuzu kesiyor..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0101}}That's right!",
+      "tr": "{{3:1:0101}}Aynen öyle!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0101}}I'm gonna get a piece of {{0:3:0200}}ore {{0:3:FFFF}}so bright,\nit'll keep me awake for days!",
+      "tr": "{{3:1:0101}}Öyle parlak bir {{0:3:0200}}cevher{{0:3:FFFF}} bulacağım ki\ngünlerce gözüme uyku girmeyecek!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0101}}The target for today is 1,000 pieces\nof {{0:3:0200}}ore{{0:3:FFFF}}! Don't settle for less!",
+      "tr": "{{3:1:0101}}Bugünkü hedefimiz 1.000 parça\n{{0:3:0200}}cevher{{0:3:FFFF}}! Daha azıyla yetinmek yok!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0101}}We've gotta make that number!",
+      "tr": "{{3:1:0101}}O sayıya ulaşmamız şart!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0101}}My salary's increased because I found\nsome good {{0:3:0200}}ore{{0:3:FFFF}}!",
+      "tr": "{{3:1:0101}}İyi {{0:3:0200}}cevher{{0:3:FFFF}} bulduğum için maaşıma\nzam geldi!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0709}}I'm gonna try to find some good {{0:3:0200}}ore{{0:3:FFFF}}\ntoday too!",
+      "tr": "{{3:1:0709}}Bugün de kaliteli {{0:3:0200}}cevher{{0:3:FFFF}} bulmaya\nçalışacağım!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0709}}I'm headin' to work!",
+      "tr": "{{3:1:0709}}İşe gidiyorum!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0021}}Mmph... {{5:0}}Dig... Dig...",
+      "tr": "{{3:1:0021}}Mmh... {{5:0}}Kaz... Kaz..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0021}}Dig faster... {{5:0}}Diiig...",
+      "tr": "{{3:1:0021}}Daha hızlı kaz... {{5:0}}Kaaaz..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0109}}Clear the site!{{5:2}} If ya need me for\nanything, come back tomorrow!",
+      "tr": "{{3:1:0109}}Sahayı boşaltın!{{5:2}} Benden bir isteğin\nvarsa yarın gel!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0004}}Just go straight down this road to get\nthere. But as a {{0:3:0200}}Hylian{{0:3:FFFF}}, ya better be\ncareful not to get burned!",
+      "tr": "{{3:1:0004}}Oraya varmak için bu yoldan dümdüz git.\nAma bir {{0:3:0200}}Hylialı{{0:3:FFFF}} olarak yanmamaya\ndikkat etsen iyi olur!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}This has nothin' to do with tourists!{{1:4:010003000001}}",
+      "tr": "{{3:1:0000}}Buranın turistlerle bir alakası yok!{{1:4:010003000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0004}}...Hey! {{5:0}}You again?!{{1:8:000022004E00500043005F0047006F0072006F006E003000310032005F0043006900740079000100000002000000030000000003}}",
+      "tr": "{{3:1:0004}}...Hey! {{5:0}}Yine mi sen?!{{1:8:000022004E00500043005F0047006F0072006F006E003000310032005F0043006900740079000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:070B}}I'm Dorill, head of the Goron Group\nMining Company!",
+      "tr": "{{3:1:070B}}Ben Dorill, Goron Grubu Madencilik\nŞirketi'nin başıyım!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0101}}We're diggin' this site out under direct\norders from the Boss of Goron City. \n\n{{3:1:0701}}No time to chat! Gotta dig!",
+      "tr": "{{3:1:0101}}Goron Şehri'nin Patron'unun doğrudan\nemriyle bu sahayı kazıyoruz.\n\n{{3:1:0701}}Çene çalmaya vakit yok! Kazmak lazım!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0104}}It is! {{5:0}}See, normally you can find better\n{{0:3:0200}}ore {{0:3:FFFF}}as you get closer to the summit.\n\n{{3:1:0601}}...But lately we can't get close enough,{{5:0}}\nso we started diggin' here instead.",
+      "tr": "{{3:1:0104}}Öyledir! {{5:0}}Normalde zirveye yaklaştıkça\ndaha kaliteli {{0:3:0200}}cevher{{0:3:FFFF}} bulursun.\n\n{{3:1:0601}}...Ama son zamanlarda oraya pek\nyaklaşamadığımız için{{5:0}} burayı kazmaya\nbaşladık."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0700}}Oh, it's you!{{1:4:010003000001}}",
+      "tr": "{{3:1:0700}}Ooo, senmişsin!{{1:4:010003000001}}"
+    }
+  ]
+}

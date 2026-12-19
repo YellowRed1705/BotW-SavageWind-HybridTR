@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_NorthHateru005.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0001",
+      "en": "You seem grumpy.",
+      "tr": "Huysuz görünüyorsun."
+    },
+    {
+      "label": "0002",
+      "en": "I'm sorry.",
+      "tr": "Kusura bakma."
+    },
+    {
+      "label": "0003",
+      "en": "The Zora?",
+      "tr": "Zoralar mı?"
+    },
+    {
+      "label": "0004",
+      "en": "See ya.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0005",
+      "en": "Satty?",
+      "tr": "Satty mi?"
+    },
+    {
+      "label": "0006",
+      "en": "I want to hear it.",
+      "tr": "Dinlemek istiyorum."
+    },
+    {
+      "label": "0007",
+      "en": "Not really.",
+      "tr": "Pek sayılmaz."
+    },
+    {
+      "label": "0008",
+      "en": "And then?",
+      "tr": "Peki sonra?"
+    },
+    {
+      "label": "0009",
+      "en": "That's enough.",
+      "tr": "Bu kadarı yeter."
+    },
+    {
+      "label": "0010",
+      "en": "And then? And then?",
+      "tr": "Sonra? Sonra ne oldu?"
+    },
+    {
+      "label": "talk000",
+      "en": "{{3:1:0000}}Yo...",
+      "tr": "{{3:1:0000}}Selam..."
+    },
+    {
+      "label": "talk001",
+      "en": "{{3:1:0000}}Really?! {{5:0}}Another guy?!\n\n\nThe only people I can meet here at this\nstable are men...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Cidden mi?! {{5:0}}Bir erkek daha mı?!\n\n\nBu ahırda tanışabildiğim tek insanlar\nerkekler...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk002",
+      "en": "{{3:1:0A00}}Oh!{{5:2}} Hey, girl...\nIt's been a while since I've seen a\nvision as fine as you around he—{{5:0}}\n{{3:1:0300}}Wait a sec...{{5:0}}\nYou're a guy, aren't you?\n\n{{3:1:0000}}Look, pal. Those clothes might fool\nsomeone from Gerudo,{{5:0}} but they're not\nfooling this {{0:3:0200}}Hylian{{0:3:FFFF}}.\n*sigh*{{5:0}}\nI should have known I wouldn't meet any\nwomen at this crummy stable.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0A00}}Vay!{{5:2}} Selam, güzellik...\nBuralarda senin kadar hoş birini\ngörmeyeli epey olmu—{{5:0}}\n{{3:1:0300}}Bir saniye...{{5:0}}\nSen erkeksin, değil mi?\n\n{{3:1:0000}}Bak dostum. O kıyafetler Gerudo'dan\nbirini kandırabilir{{5:0}} ama bu {{0:3:0200}}Hylian'ı{{0:3:FFFF}}\nkandıramaz.\n*iç çeker*{{5:0}}\nBu berbat ahırda hiç kadınla\ntanışamayacağımı bilmeliydim.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk005",
+      "en": "{{3:1:0000}}Hm?!{{5:0}} Oh, it's just you...{{5:2}} You want\nsomething? Or are you just here to\ndisappoint me again?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Hım?!{{5:0}} Ha, yine sensin...{{5:2}} Bir şey mi\nistiyorsun? Yoksa beni yine hayal\nkırıklığına uğratmaya mı geldin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk010",
+      "en": "{{3:1:030C}}It's a filthy stable filled with nothing but\nunwashed men...\n\nAnd even when we were finally visited by\na Zora...{{5:0}}turns out he was some\nmanly {{0:3:0000}}prince {{0:3:FFFF}}guy who's a dude.\n{{3:1:0009}}Satty's the only reason I'm sticking\naround this dump.{{1:5:0300050004000002}}",
+      "tr": "{{3:1:030C}}Yıkanmamış erkeklerden başka kimsenin\nolmadığı pis bir ahır...\n\nSonunda bir Zora geldiğinde bile...{{5:0}}\no da bayağı erkek bir {{0:3:0000}}prens{{0:3:FFFF}} çıktı.\n\n{{3:1:0009}}Bu çöplükte kalmamın tek sebebi\nSatty.{{1:5:0300050004000002}}"
+    },
+    {
+      "label": "talk020",
+      "en": "{{3:1:0006}}Take a look to the east.{{5:2}}\nIt's always covered in clouds, right?\n\nRain and stuff really sours my mood.{{5:2}}\nGood thing Satty's here to cheer me up.{{1:4:050004000001}}",
+      "tr": "{{3:1:0006}}Doğuya bir bak.{{5:2}}\nHer zaman bulutlarla kaplı, değil mi?\n\nYağmur falan keyfimi fena kaçırıyor.{{5:2}}\nİyi ki beni neşelendiren Satty var.{{1:4:050004000001}}"
+    },
+    {
+      "label": "talk030",
+      "en": "{{3:1:0004}}I don't want to hear it.\n\n\nThe only visitors we get at this stable\nthese days are guys like you and the\n{{0:3:0000}}Zora prince{{0:3:FFFF}}.\nMen. Men everywhere...{{1:4:030004000001}}",
+      "tr": "{{3:1:0004}}Dinlemek istemiyorum.\n\n\nBu aralar ahıra gelen tek ziyaretçiler\nsenin gibi adamlar ve şu {{0:3:0000}}Zora prensi{{0:3:FFFF}}.\n\nErkekler. Her yer erkek...{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk040",
+      "en": "{{3:1:0006}}You don't know who the Zora are?{{5:2}}\nThey're, like, slippery fish people.\n\nThey live east of here...{{5:0}}up {{0:3:0200}}Zora River {{0:3:FFFF}}in\na place called Zora's Domain.\n\nThey wanted me to stop by their domain\nbecause they need a {{0:3:0200}}Hylian {{0:3:FFFF}}for\nsomething...\n{{3:1:050C}}But I don't want to abandon Satty or put\nhim in danger, so I'm in a bit of a tight\nspot...{{1:4:050004000001}}",
+      "tr": "{{3:1:0006}}Zoraların kim olduğunu bilmiyor musun?{{5:2}}\nŞey işte, kaygan balık insanlar.\n\nBuranın doğusunda...{{5:0}} {{0:3:0200}}Zora Nehri{{0:3:FFFF}}\nboyunca yukarıda, Zora Diyarı denen\nyerde yaşarlar.\nBir iş için {{0:3:0200}}Hylian{{0:3:FFFF}} gerekiyormuş,\ndiyarlarına uğramamı istediler...\n\n{{3:1:050C}}Ama Satty'yi bırakmak ya da tehlikeye\natmak istemiyorum, o yüzden biraz\nsıkıştım...{{1:4:050004000001}}"
+    },
+    {
+      "label": "talk050",
+      "en": "{{3:1:0000}}Yeah... {{5:0}}See ya.",
+      "tr": "{{3:1:0000}}He... {{5:0}}Görüşürüz."
+    },
+    {
+      "label": "talk060",
+      "en": "{{3:1:0001}}{{0:3:0200}}Satty{{0:3:FFFF}}? Well...{{5:0}}I owe him my life.\nIt's a pretty long story—are you sure you\nwant to hear it?{{1:4:060007000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Satty{{0:3:FFFF}} mi? Şey...{{5:0}} Ona hayatımı\nborçluyum. Epey uzun bir hikaye,\ndinlemek istediğine emin misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk061",
+      "en": "{{3:1:0004}}All right. Here goes...\n\n\nHave you heard that rumor about the\n{{0:3:0000}}strange mountain{{0:3:FFFF}}{{5:0}} on which a bunch of\nanimals appear at a certain time?\nWell, when I heard that, {{5:0}}I went there\nto do some hunting.\n\nI thought it sounded like a good\nopportunity to turn a profit, selling\nthe meat and whatnot...{{1:4:080009000001}}",
+      "tr": "{{3:1:0004}}Pekala. Başlıyorum...\n\n\nBelli bir saatte bir sürü hayvanın\nortaya çıktığı o {{0:3:0000}}tuhaf dağ{{0:3:FFFF}}{{5:0}} hakkındaki\nsöylentiyi duydun mu?\nBen bunu duyunca{{5:0}} biraz avlanmak için\noraya gittim.\n\nEtini falan satıp iyi para kazanırım\ndiye düşünmüştüm...{{1:4:080009000001}}"
+    },
+    {
+      "label": "talk062",
+      "en": "{{3:1:000C}}So I go to the mountain{{5:0}} and wait\nfor the animals to show up.\n\nWhen suddenly this dirty little pup\nappears out of nowhere!\n\nI figure he's been separated from his\nparents or abandoned by his last owner.\n\nHe starts begging for food, so I give him\nsome jerky, and he runs off over a hill...{{1:4:080009000001}}",
+      "tr": "{{3:1:000C}}Dağa çıktım{{5:0}} ve hayvanların gelmesini\nbeklemeye başladım.\n\nDerken birden nereden çıktığı belirsiz,\nkirli bir köpek yavrusu belirdi!\n\nAnne babasından ayrılmış ya da eski\nsahibi terk etmiş diye düşündüm.\n\nYemek dilenmeye başladı, ben de ona\nbiraz kurutulmuş et verdim, o da bir\ntepenin ardına koşup gitti...{{1:4:080009000001}}"
+    },
+    {
+      "label": "talk063",
+      "en": "{{3:1:0510}}Later on, I doze off for a little while, and\nwhen I come to, there's a big {{0:3:0200}}glowing\nbeast {{0:3:FFFF}}standing right in front of me!\nIt caught me completely off guard.{{5:0}}\nI couldn't even draw my bow!\nI just stared at it.\nAnd then the {{0:3:0200}}beast {{0:3:FFFF}}runs at me like it\nwants to trample me!\n\n{{3:1:0001}}Suddenly the pup I gave food to jumps\nin between us!{{5:2}} He starts barking at the\n{{0:3:0200}}beast{{0:3:FFFF}}, who was ten times his size!\nAll to...{{5:0}}protect me...{{5:2}}\nEven though he was trembling with fear...{{1:4:0A0009000001}}",
+      "tr": "{{3:1:0510}}Sonra biraz kestirmişim, uyandığımda\ntam karşımda kocaman, {{0:3:0200}}parlayan bir\nyaratık{{0:3:FFFF}} duruyordu!\nBeni tamamen hazırlıksız yakaladı.{{5:0}}\nYayımı bile çekemedim! Öylece\nbakakaldım.\nSonra o {{0:3:0200}}yaratık{{0:3:FFFF}} beni ezecekmiş gibi\nüstüme koşmaya başladı!\n\n{{3:1:0001}}Birden yemek verdiğim o yavru aramıza\natladı!{{5:2}} Kendisinin on katı büyüklükteki\n{{0:3:0200}}yaratığa{{0:3:FFFF}} havlamaya başladı!\nSırf...{{5:0}} beni korumak için...{{5:2}}\nKorkudan tir tir titrediği halde...{{1:4:0A0009000001}}"
+    },
+    {
+      "label": "talk064",
+      "en": "{{3:1:000C}}Then the {{0:3:0200}}beast{{0:3:FFFF}} recoiled a bit...\n\n\nSo I took that chance to snatch up the\npup{{5:0}} and flee down the mountain,\ntripping and falling all the way...\n...\n\n\nAnd that's my story.\n\n\nThe {{0:3:0000}}strange mountain{{0:3:FFFF}}{{5:0}} is called\n{{0:3:0200}}Satori Mountain{{0:3:FFFF}}. It's west of\n{{0:3:0200}}Central Hyrule{{0:3:FFFF}}.\n{{3:1:0109}}I brought {{0:3:0200}}Satty{{0:3:FFFF}} back here, and we've\nbeen best buds ever since.\n\nIf you're feeling brave, you should go\nfind that {{0:3:0200}}glowing beast {{0:3:FFFF}}on the mountain\nand give it a stern talking to.",
+      "tr": "{{3:1:000C}}Derken {{0:3:0200}}yaratık{{0:3:FFFF}} biraz geri çekildi...\n\n\nBen de fırsattan yararlanıp yavruyu\nkaptım{{5:0}} ve düşe kalka dağdan aşağı\nkaçtım...\n...\n\n\nİşte hikayem bu.\n\n\nO {{0:3:0000}}tuhaf dağın{{0:3:FFFF}}{{5:0}} adı {{0:3:0200}}Satori Dağı{{0:3:FFFF}}.\n{{0:3:0200}}Merkez Hyrule'un{{0:3:FFFF}} batısında.\n\n{{3:1:0109}}{{0:3:0200}}Satty'yi{{0:3:FFFF}} buraya getirdim, o gün\nbugündür en iyi dostuz.\n\nCesaretin varsa o dağdaki {{0:3:0200}}parlayan\nyaratığı{{0:3:FFFF}} bulup ağzının payını ver."
+    },
+    {
+      "label": "talk065",
+      "en": "{{3:1:0000}}You wanna hear the touching story about\nhow Satty and I became best friends\nagain?{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Satty ile nasıl en iyi dost olduğumuzun\ndokunaklı hikayesini tekrar dinlemek\nister misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk070",
+      "en": "{{3:1:0000}}Oh...{{5:0}} Bye.",
+      "tr": "{{3:1:0000}}Ha...{{5:0}} Hoşça kal."
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0000}}I wonder what'll happen today...",
+      "tr": "{{3:1:0000}}Bugün neler olacak acaba..."
+    },
+    {
+      "label": "talk101",
+      "en": "{{3:1:0000}}Ugh... Where's the sun?\nAnd the girls?",
+      "tr": "{{3:1:0000}}Of... Güneş nerede?\nYa kızlar?"
+    },
+    {
+      "label": "talk110",
+      "en": "{{3:1:0000}}I'm so hungry right now...",
+      "tr": "{{3:1:0000}}Şu an kurt gibi açım..."
+    },
+    {
+      "label": "talk120",
+      "en": "{{0:2:5000}}{{4:1:0FCD}}The beast... It's...back...\nRun, Satty. Save yourself...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:0FCD}}Yaratık... geri... döndü...\nKaç Satty. Kendini kurtar...{{0:2:6400}}"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_UotoriMini_RecoverBay.msbt",
+  "entries": [
+    {
+      "label": "QL_UotoriMini_RecoverBay_Name",
+      "en": "Take Back the Sea",
+      "tr": "Denizi Geri Al"
+    },
+    {
+      "label": "QL_UotoriMini_RecoverBay_Desc",
+      "en": "Lurelin Village is a fishing village, but the\nresidents have been distressed lately. The\nfisherman Sebasto in particular is in a bind\nbecause a group of {{0:3:0000}}monsters {{0:3:FFFF}}have built an\nencampment right on Aris Beach—the best\nfishing spot for miles around.\n\nDefeat the monsters on the beach so the village\ncan resume its regular fishing.",
+      "tr": "Lurelin Köyü bir balıkçı köyü ama sakinleri\nson günlerde pek dertli. Özellikle balıkçı\nSebasto zor durumda; çünkü bir grup {{0:3:0000}}canavar{{0:3:FFFF}},\nkilometrelerce çevredeki en iyi balık avı noktası\nolan Aris Kumsalı'na kamp kurmuş.\n\nKöyün yeniden normal balıkçılığına dönebilmesi\niçin kumsaldaki canavarları alt et."
+    },
+    {
+      "label": "QL_UotoriMini_RecoverBay_Exterminate",
+      "en": "You defeated all the monsters occupying the\nencampment on Aris Beach!\n\nGo tell Sebasto the good news.",
+      "tr": "Aris Kumsalı'ndaki kampı işgal eden tüm\ncanavarları alt ettin!\n\nGit ve Sebasto'ya bu iyi haberi ver."
+    },
+    {
+      "label": "QL_UotoriMini_RecoverBay_Finish",
+      "en": "The monsters that once occupied the\nencampment on Aris Beach have been\ndispatched, and the village's regular\nfishing operations have resumed.",
+      "tr": "Aris Kumsalı'ndaki kampı işgal eden canavarlar\ntemizlendi ve köyün olağan balıkçılık faaliyetleri\nyeniden başladı."
+    }
+  ]
+}

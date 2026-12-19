@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/Obj_DiaryTamul_A_03.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Sheikah Sensor.",
+      "tr": "Sheikah Sensörü."
+    },
+    {
+      "label": "0001",
+      "en": "Sheikah Sensor +.",
+      "tr": "Sheikah Sensörü +."
+    },
+    {
+      "label": "0002",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "0003",
+      "en": "Stop reading.",
+      "tr": "Okumayı bırak."
+    },
+    {
+      "label": "talk00",
+      "en": "Sheikah Sensor Notes\nAuthor: Symin{{1:8:FFFF00000100000000000000030000000003}}",
+      "tr": "Sheikah Sensörü Notları\nYazar: Symin{{1:8:FFFF00000100000000000000030000000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "About the Sheikah Sensor +.",
+      "tr": "Sheikah Sensörü + Hakkında."
+    },
+    {
+      "label": "talk02",
+      "en": "About the Sheikah Sensor.",
+      "tr": "Sheikah Sensörü Hakkında."
+    },
+    {
+      "label": "talk03",
+      "en": "The Sheikah Sensor is one of the basic\nrunes found on the Sheikah Slate.\n\nIf it senses an ancient shrine containing\na hero trial nearby, it will lead you there\nby emitting a series of sounds.\nThe interval between sounds shortens\nthe closer you get to a shrine.",
+      "tr": "Sheikah Sensörü, Sheikah Tableti'nde\nbulunan temel rünlerden biridir.\n\nYakınlarda kahraman sınavı barındıran bir\nkadim tapınak sezerse düzenli sesler\nçıkararak seni oraya yönlendirir.\nTapınağa yaklaştıkça sesler arasındaki\nsüre kısalır."
+    },
+    {
+      "label": "talk04",
+      "en": "The Sheikah Sensor + is a rune that\nexpands the features of the normal\nSheikah Sensor.\nIt is able to detect any object that\nis listed in the Hyrule Compendium.\nHere's how it works...\n1. Open the Hyrule Compendium by\nselecting Map→Sheikah Sensor→\nHyrule Compendium.\n2. Select a picture from the\nHyrule Compendium.\n\n3. Select \"Target with sensor.\"\n\n\n4. Select \"Target This.\"\n\n\nDo this and the Sheikah Sensor + will\nuse a series of sounds to lead you to\nthe object you want to detect.\nTo detect shrines again, select Map→\nSheikah Sensor→Shrine.\n\nTo stop detecting altogether, just select\nMap→Sheikah Sensor→OFF.{{1:10:020001CD}}",
+      "tr": "Sheikah Sensörü +, normal Sheikah\nSensörü'nün özelliklerini genişleten bir\nründür.\nHyrule Ansiklopedisi'nde kayıtlı herhangi\nbir nesneyi tespit edebilir.\nKullanımı şöyledir...\n1. Harita→Sheikah Sensörü→Hyrule\nAnsiklopedisi yolunu izleyerek Hyrule\nAnsiklopedisi'ni aç.\n2. Hyrule Ansiklopedisi'nden bir fotoğraf\nseç.\n\n3. \"Sensörle hedefle\" seçeneğini seç.\n\n\n4. \"Bunu Hedefle\" seçeneğini seç.\n\n\nBunu yaptığında Sheikah Sensörü +,\nbulmak istediğin nesneye seni yönlendirmek\niçin düzenli sesler çıkaracaktır.\nYeniden tapınakları aramak için Harita→\nSheikah Sensörü→Tapınak yolunu izle.\n\nAramayı tamamen durdurmak içinse\nHarita→Sheikah Sensörü→KAPALI seç.{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk07",
+      "en": "About the Sheikah Sensor\nAuthor: Symin",
+      "tr": "Sheikah Sensörü Hakkında\nYazar: Symin"
+    },
+    {
+      "label": "talk08",
+      "en": "To stop searching for your object of\nchoice, set the Sheikah Sensor on\nyour map to OFF.",
+      "tr": "Seçtiğin nesneyi aramayı durdurmak için\nharitadaki Sheikah Sensörü ayarını\nKAPALI konuma getir."
+    },
+    {
+      "label": "talk09",
+      "en": "To stop searching for your object of\nchoice, set the Sheikah Sensor on\nyour map to OFF.{{1:10:020001CD}}",
+      "tr": "Seçtiğin nesneyi aramayı durdurmak için\nharitadaki Sheikah Sensörü ayarını\nKAPALI konuma getir.{{1:10:020001CD}}"
+    }
+  ]
+}

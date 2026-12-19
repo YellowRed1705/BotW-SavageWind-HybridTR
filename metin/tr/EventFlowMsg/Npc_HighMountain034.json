@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain034.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0925}}*sob* {{5:1}}*sniff*{{1:4:000001000001}}",
+      "tr": "{{3:1:0925}}*hıçkırır*{{5:1}} *burnunu çeker*{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What's wrong?",
+      "tr": "Ne oldu?"
+    },
+    {
+      "label": "0001",
+      "en": "I'll leave you alone.",
+      "tr": "Seni yalnız bırakayım."
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0910}}That {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}in the sky\nis the worst.\n\nMolli's dad{{5:0}} got hurt...{{5:0}}and Tulin's dad\ndisappeared.\n\n{{3:1:0B01}}Mom and Big Sis and my little sis are all\nsad.\n\n{{3:1:0900}}And I...{{5:1}}can't do anything to help.",
+      "tr": "{{3:1:0910}}Gökteki o {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}\nberbat bir şey.\n\nMolli'nin babası{{5:0}} yaralandı...{{5:0}} Tulin'in babası\nda kayboldu.\n\n{{3:1:0B01}}Annem, ablam ve küçük kardeşim hep üzgün.\n\n\n{{3:1:0900}}Benimse...{{5:1}} elimden hiçbir şey gelmiyor."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0901}}OK... {{5:0}}Bye.",
+      "tr": "{{3:1:0901}}Peki...{{5:0}} Görüşürüz."
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0910}}If only Dad were here...\n*sob*",
+      "tr": "{{3:1:0910}}Keşke babam burada olsaydı...\n*hıçkırır*"
+    },
+    {
+      "label": "Talk_030",
+      "en": "{{4:1:1FCD}}*sniff*",
+      "tr": "{{4:1:1FCD}}*burnunu çeker*"
+    },
+    {
+      "label": "Talk_100",
+      "en": "{{3:1:0700}}Because of what you did, everyone's\nhappy and singing again!\n\n{{3:1:0000}}Thank you so much!",
+      "tr": "{{3:1:0700}}Senin yaptıkların sayesinde herkes yeniden\nmutlu ve şarkı söylüyor!\n\n{{3:1:0000}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "Talk_101",
+      "en": "{{3:1:0600}}So only you can go into those shrines?\n\n\nI tried sneaking into the one nearby the\nother day, but I couldn't get in.",
+      "tr": "{{3:1:0600}}Yani o tapınaklara sadece sen mi girebiliyorsun?\n\n\nGeçen gün yakındakine gizlice girmeyi\ndenedim ama giremedim."
+    },
+    {
+      "label": "Talk_110",
+      "en": "{{3:1:010A}}Gotta go practice at the shrine!",
+      "tr": "{{3:1:010A}}Tapınakta prova yapmaya gitmem gerek!"
+    },
+    {
+      "label": "Talk_120",
+      "en": "{{3:1:010A}}I'm tired. *yawn*",
+      "tr": "{{3:1:010A}}Yoruldum. *esner*"
+    },
+    {
+      "label": "Talk_200",
+      "en": "{{3:1:0704}}♪Loo la loo!{{5:0}} La la lee!♪\nThis is Dad's music!\nWe're all singing along!\n{{3:1:0B01}}Huh? {{5:0}}What was that sound just now?{{5:2}}\nHmm...",
+      "tr": "{{3:1:0704}}♪Lu la lu!{{5:0}} La la li!♪\nBu babamın müziği!\nHepimiz eşlik ediyoruz!\n{{3:1:0B01}}Ha?{{5:0}} Az önceki ses neydi öyle?{{5:2}}\nHımm..."
+    },
+    {
+      "label": "Talk_201",
+      "en": "{{3:1:0709}}As long as everyone has fun together,\nI don't care what we sing!",
+      "tr": "{{3:1:0709}}Herkes birlikte eğlendiği sürece ne şarkı\nsöylediğimiz umurumda değil!"
+    },
+    {
+      "label": "Talk_210",
+      "en": "{{3:1:010A}}On my way to practice at the shrine!",
+      "tr": "{{3:1:010A}}Tapınakta prova yapmaya gidiyorum!"
+    },
+    {
+      "label": "Talk_220",
+      "en": "{{3:1:010A}}I'm going to go hit the feathers. *yawn*",
+      "tr": "{{3:1:010A}}Gidip tüylerime gömülüp uyuyayım. *esner*"
+    }
+  ]
+}

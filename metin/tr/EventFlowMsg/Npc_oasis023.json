@@ -1,0 +1,105 @@
+{
+  "file": "EventFlowMsg/Npc_oasis023.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis023_013",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Npc_oasis023_014",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Npc_oasis023_015",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "Npc_oasis023_001",
+      "en": "{{3:1:020E}}Stop right there!{{5:1}} {{0:3:0000}}Voe are forbidden{{0:3:FFFF}} from\nentering this town.{{5:0}} Turn back the way\nyou came!",
+      "tr": "{{3:1:020E}}Olduğun yerde dur!{{5:1}} {{0:3:0000}}Voe'ların bu\nkasabaya girmesi yasaktır{{0:3:FFFF}}.{{5:0}} Geldiğin\nyoldan geri dön!"
+    },
+    {
+      "label": "Npc_oasis023_003",
+      "en": "{{3:1:0800}}Hear this:{{5:0}} {{0:3:0000}}men are not allowed {{0:3:FFFF}}in Gerudo\nTown.{{5:1}} So quit loitering, and get out of\nhere!",
+      "tr": "{{3:1:0800}}İyi dinle:{{5:0}} Gerudo Kasabası'na {{0:3:0000}}erkekler\ngiremez{{0:3:FFFF}}.{{5:1}} Oyalanmayı bırak da buradan\ngit!"
+    },
+    {
+      "label": "0000",
+      "en": "Divine Beast?",
+      "tr": "İlahi Canavar?"
+    },
+    {
+      "label": "0001",
+      "en": "OK, fine.",
+      "tr": "Tamam, peki."
+    },
+    {
+      "label": "Npc_oasis023_007",
+      "en": "{{3:1:0004}}That's the {{0:3:0200}}Divine Beast Vah Naboris{{0:3:FFFF}}.\nThey say it used to be a god who\nprotected this area, but...\nIt suddenly appeared a little while ago\nand just started walking around\naimlessly.\nEveryone's afraid that it may wander\ninto town eventually.\n\n{{3:1:0B00}}The {{0:3:0200}}chief{{0:3:FFFF}} is doing what she can about\nit, but...\n\n{{3:1:0000}}I heard a rumor that if you get too close\nto the {{0:3:0200}}Divine Beast{{0:3:FFFF}}, it will shoot you with\nlightning and burn you to a crisp.\nAll we can do is hope that it doesn't\ncome this way...",
+      "tr": "{{3:1:0004}}O, {{0:3:0200}}İlahi Canavar Vah Naboris{{0:3:FFFF}}.\nEskiden buraları koruyan bir tanrı\nolduğu söylenir ama...\nKısa süre önce aniden ortaya çıkıp\namaçsızca dolaşmaya başladı.\n\nHerkes bir gün kasabaya doğru yürümesinden\nkorkuyor.\n\n{{3:1:0B00}}{{0:3:0200}}Şef{{0:3:FFFF}} elinden geleni yapıyor ama...\n\n\n{{3:1:0000}}Duyduğuma göre {{0:3:0200}}İlahi Canavar'a{{0:3:FFFF}} fazla\nyaklaşanları yıldırımla vurup küle\nçeviriyormuş.\nBu tarafa gelmemesi için dua etmekten\nbaşka elimizden bir şey gelmiyor..."
+    },
+    {
+      "label": "Npc_oasis023_008",
+      "en": "{{3:1:0104}}Well, for now it is safe to be in town.\nDespite all I said, don't let the stomping\nworry you too much!\nSav'orq!",
+      "tr": "{{3:1:0104}}Neyse, şimdilik kasaba güvende.\nAnlattıklarıma bakıp ayak seslerinden\nfazla korkma!\nSav'orq!"
+    },
+    {
+      "label": "Npc_oasis023_004",
+      "en": "{{3:1:0004}}It's dangerous to wander around out\nhere. Especially since we're so close to\nthat {{0:3:0200}}Divine Beast{{0:3:FFFF}}.\nWe do have a {{0:3:0000}}lookout post{{0:3:FFFF}}, but that\ndoesn't mean it's perfectly safe around\nhere...{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0004}}Dışarıda dolaşmak tehlikeli. Özellikle\nşu {{0:3:0200}}İlahi Canavar'a{{0:3:FFFF}} bu kadar yakınken.\n\nBir {{0:3:0000}}gözetleme karakolumuz{{0:3:FFFF}} var ama\nburaların tamamen güvenli olduğu\nsöylenemez...{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Lookout post?",
+      "tr": "Gözetleme karakolu?"
+    },
+    {
+      "label": "0003",
+      "en": "I understand.",
+      "tr": "Anladım."
+    },
+    {
+      "label": "Npc_oasis023_005",
+      "en": "{{3:1:0004}}The {{0:3:0000}}lookout post{{0:3:FFFF}} is over there. It's the\nbuilding with the flag flying over it.\n\nThey're monitoring the\n{{0:3:0200}}Divine Beast Vah Naboris{{0:3:FFFF}} every\nmoment of the day from that post.",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Gözetleme karakolu{{0:3:FFFF}} şu tarafta.\nÜstünde bayrak dalgalanan bina.\n\nOradan günün her anı {{0:3:0200}}İlahi Canavar\nVah Naboris'i{{0:3:FFFF}} izliyorlar."
+    },
+    {
+      "label": "Npc_oasis023_009",
+      "en": "{{3:1:0006}}...You don't really intend to go to the\n{{0:3:0000}}lookout post{{0:3:FFFF}}, do you?\n\n{{3:1:0B00}}It may seem close, but it's actually pretty\nfar away... And besides, monsters tend to\nappear at this hour.\n{{3:1:0000}}It's fine if you're set on going there, but\ndon't you think you should at least wait\nuntil morning?",
+      "tr": "{{3:1:0006}}...Gerçekten {{0:3:0000}}gözetleme karakoluna{{0:3:FFFF}}\ngitmeye niyetli değilsin, değil mi?\n\n{{3:1:0B00}}Yakın görünse de aslında epey uzak...\nÜstelik bu saatte canavarlar ortaya\nçıkar.\n{{3:1:0000}}Gitmeye kararlıysan en azından sabahı\nbeklesen daha iyi olmaz mı?"
+    },
+    {
+      "label": "Npc_oasis023_010",
+      "en": "{{3:1:0006}}...You don't really intend to go to the\n{{0:3:0000}}lookout post{{0:3:FFFF}}, do you?\n\nIt may look close, but it's actually pretty\nfar away... At least take a {{0:3:0200}}sand seal{{0:3:FFFF}},{{5:0}} if\nyou're truly set on going there.",
+      "tr": "{{3:1:0006}}...Gerçekten {{0:3:0000}}gözetleme karakoluna{{0:3:FFFF}}\ngitmeye niyetli değilsin, değil mi?\n\nYakın görünse de aslında epey uzak...\nİlla gideceksen en azından bir {{0:3:0200}}Kum\nFoku{{0:3:FFFF}} al.{{5:0}}"
+    },
+    {
+      "label": "Npc_oasis023_012",
+      "en": "{{3:1:0000}}The lightning from the Divine Beast can't\nreach the {{0:3:0000}}lookout post{{0:3:FFFF}}, but there are\nstill plenty of monsters in the area...\nIf I were you, I wouldn't even dream of\ngoing near it.{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0000}}İlahi Canavar'ın yıldırımları {{0:3:0000}}gözetleme\nkarakoluna{{0:3:FFFF}} ulaşmaz ama etrafta hala\nbir sürü canavar var...\nSenin yerinde olsam yaklaşmayı aklımdan\nbile geçirmezdim.{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Npc_oasis023_006",
+      "en": "{{3:1:0510}}I can't believe the Divine Beast is gone...\n\n\n{{3:1:0000}}All it did was cause problems for us, but\nI've been watching it for so long...\n\nNow that it's gone, I actually feel a\nlittle lonely.",
+      "tr": "{{3:1:0510}}İlahi Canavar'ın gittiğine inanamıyorum...\n\n\n{{3:1:0000}}Tek yaptığı bize dert çıkarmaktı ama\nonu o kadar uzun süre izledim ki...\n\nŞimdi gidince kendimi biraz boşlukta\nhissediyorum."
+    },
+    {
+      "label": "Sinjyu_Normal_001",
+      "en": "{{3:1:0012}}I was worried about what might happen\nwhen the chief set out on her own...\nBut she's really capable, isn't she?\nWhich reminds me, apparently a Hylian\nwas fighting alongside the chief.{{5:1}}\nA Hylian vai, no less!\nShe must be pretty strong...\n\n\n{{3:1:0500}}However, I've been here this whole time,\nand I haven't seen a vai like that around.\nI wonder where she went...",
+      "tr": "{{3:1:0012}}Şef tek başına yola çıkınca başına bir\nşey gelir diye endişelenmiştim...\nAma gerçekten çok yetenekli, değil mi?\nAklıma geldi de, şefin yanında bir\nHylian savaşıyormuş.{{5:1}} Hem de bir\nHylian vai!\nEpey güçlü olmalı...\n\n\n{{3:1:0500}}Ama bunca zamandır buradayım, öyle bir\nvai hiç görmedim. Nereye gitti acaba..."
+    },
+    {
+      "label": "Sinjyu_Female_001",
+      "en": "{{3:1:0012}}I was worried about what might happen\nwhen the chief set out on her own...\nBut she's really capable, isn't she?\nWhich reminds me, apparently a Hylian\nvai, just like you, was fighting alongside\nthe chief.{{5:1}}\nShe must be pretty strong...\n\n\n{{3:1:0500}}However, I've been here this whole time,\nand I haven't seen a vai like that around.\nI wonder where she went...",
+      "tr": "{{3:1:0012}}Şef tek başına yola çıkınca başına bir\nşey gelir diye endişelenmiştim...\nAma gerçekten çok yetenekli, değil mi?\nAklıma geldi de, şefin yanında tıpkı\nsenin gibi bir Hylian vai savaşıyormuş.{{5:1}}\nEpey güçlü olmalı...\n\n{{3:1:0500}}Ama bunca zamandır buradayım, öyle bir\nvai hiç görmedim. Nereye gitti acaba..."
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "How divine...",
+      "tr": "Ne ilahi..."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_006.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0700}}That was nice of you. {{5:0}}Here, something\nfor your troubles.",
+      "tr": "{{3:1:0700}}Çok naziksin. {{5:0}}Al, zahmetinin karşılığı\nolsun."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0700}}I appreciate the help back there!",
+      "tr": "{{3:1:0700}}Az önceki yardımın için sağ ol!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0118}}I was cutting it pretty fine there.{{5:0}}\nThanks for the save!",
+      "tr": "{{3:1:0118}}Az daha işim bitiyordu.{{5:0}}\nKurtardığın için sağ ol!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0B0C}}Where would I be now if you hadn't\ncome along? {{5:0}}Nowhere good, that's\nfor sure. {{5:0}}{{3:1:0101}}You should have this.",
+      "tr": "{{3:1:0B0C}}Sen çıkagelmesen şimdi ne halde\nolurdum? {{5:0}}İyi bir halde olmayacağım\nkesin. {{5:0}}{{3:1:0101}}Bunu sen almalısın."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0117}}Those monsters even gave my sister\na run for her money, and she's no\nslouch!{{5:0}} Do you want this in return?",
+      "tr": "{{3:1:0117}}O canavarlar ablamı bile zorladı,\nüstelik o hiç fena değildir!{{5:0}}\nKarşılığında bunu ister misin?"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0A17}}How did you pull that off?! {{5:2}}Actually,\ndon't answer that. {{5:0}}I ought to be\nthanking you, not interrogating you.",
+      "tr": "{{3:1:0A17}}Bunu nasıl başardın?! {{5:2}}Gerçi cevap\nverme. {{5:0}}Seni sorguya çekmek yerine\nteşekkür etmeliyim."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}I was totally useless against them.\nMaybe I should have played dead...",
+      "tr": "{{3:1:0900}}Onlara karşı hiçbir şey yapamadım.\nBelki de ölü taklidi yapsaydım..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Oww... {{5:0}}Going treasure hunting out here\nwas just asking for trouble, wasn't it?",
+      "tr": "{{3:1:0900}}Ah... {{5:0}}Buralarda hazine avına çıkmak\nresmen belayı çağırmak oldu, değil mi?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030D}}Gah! {{5:0}}Why is this happening to me?!",
+      "tr": "{{3:1:030D}}Ah! {{5:0}}Neden bunlar benim başıma\ngeliyor?!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020F}}I'll give them a fight they won't forget!",
+      "tr": "{{3:1:020F}}Onlara unutamayacakları bir ders\nvereceğim!"
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:0415}}Oh, no... Not Mina...",
+      "tr": "{{3:1:0415}}Olamaz... Mina olmaz..."
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:020E}}Mina! They'll pay for this!",
+      "tr": "{{3:1:020E}}Mina! Bunun hesabını ödeyecekler!"
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:030C}}The monsters aren't finished with Mina\nyet! {{5:0}}Help her!",
+      "tr": "{{3:1:030C}}Canavarlar hala Mina'nın peşinde! {{5:0}}\nOna yardım et!"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:030C}}Please, you have to do something\nfor my sister!",
+      "tr": "{{3:1:030C}}Lütfen, ablam için bir şey yapmalısın!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0A16}}Oh, no... A Guardian! {{5:0}}We're all in\ntrouble now!",
+      "tr": "{{3:1:0A16}}Olamaz... Bir Muhafız! {{5:0}}Şimdi hepimiz\nyandık!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:000D}}Thank Hylia that Mina is safe. {{5:0}}I knew it\nwasn't smart to go treasure hunting\nin these parts.",
+      "tr": "{{3:1:000D}}Hylia'ya şükür Mina güvende. {{5:0}}\nBuralarda hazine aramanın akıllıca\nolmadığını biliyordum."
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:030D}}Ugh... {{5:0}}Family...",
+      "tr": "{{3:1:030D}}Of... {{5:0}}Aile işte..."
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0005}}I want to be clear—whatever treasure is\nto be had here belongs to us. {{5:0}}So don't\ngo poking around.\nNot that anyone in their right mind would\nbe poking around here for treasure to\nbegin with.\n{{3:1:0301}}But if my sister says this is where we\nsearch, then this is where we search.{{5:1}}\nEven if I wish we could just go home...",
+      "tr": "{{3:1:0005}}Şunu baştan söyleyeyim, burada ne\nhazine varsa bizimdir. {{5:0}}O yüzden etrafı\nkurcalama.\nGerçi aklı başında kimse buralarda\nhazine aramaya kalkmaz ya.\n\n{{3:1:0301}}Ama ablam burada arayacağız diyorsa\nburada ararız.{{5:1}} Benim tek istediğim\neve dönmek olsa bile..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:030C}}We really need to get to safety.",
+      "tr": "{{3:1:030C}}Bir an önce güvenli bir yere gitmeliyiz."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}I'm saved!",
+      "tr": "{{4:1:10CD}}Kurtuldum!"
+    },
+    {
+      "label": "Near01",
+      "en": "Sorry about that.",
+      "tr": "Kusura bakma."
+    }
+  ]
+}

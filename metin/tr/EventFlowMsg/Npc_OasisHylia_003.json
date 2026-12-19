@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Npc_OasisHylia_003.msbt",
+  "entries": [
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0000}}Oh, are you here because you heard the\nrumors about Romah, too?\n\nI heard that she has a special technique\nthat will make you feel {{0:3:0200}}more relaxed\nthan you have ever felt in your life{{0:3:FFFF}}.\n{{3:1:0805}}But nobody said the wait was going\nto be this long! I feel like I'll never know\nwhat relaxation is ever again!\n{{3:1:0B01}}{{0:2:5000}}Grrrrr, I'm so annoyed...{{0:2:6400}}\n\n\n{{3:1:0000}}Well? Are you just gonna stand there, or\nare you getting in line?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Ah, sen de mi Romah hakkındaki\nsöylentileri duyup geldin?\n\nÖzel bir tekniği varmış; insana\n{{0:3:0200}}hayatında hiç olmadığı kadar rahatlama{{0:3:FFFF}}\nhissi veriyormuş.\n{{3:1:0805}}Ama kimse sıranın bu kadar uzun\nolacağını söylemedi! Sanki bir daha\nasla rahatlama nedir bilemeyeceğim!\n{{3:1:0B01}}{{0:2:5000}}Grrrr, çok sinirliyim...{{0:2:6400}}\n\n\n{{3:1:0000}}Eee? Öylece dikilecek misin, yoksa\nsıraya mı gireceksin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0510}}I'd heard about her special technique...\nOne that makes you feel {{0:3:0200}}more relaxed\nthan you've ever felt in your life{{0:3:FFFF}}!\n{{3:1:0805}}But they didn't mention anything about\nthis wait!!\n\n{{3:1:0B01}}{{0:2:5000}}So...so mad...{{0:2:6400}}\n\n\n{{3:1:0000}}Wait a minute—did you already get to\nexperience the special technique?{{1:4:000001000001}}",
+      "tr": "{{3:1:0510}}Özel tekniğini duymuştum... İnsana\n{{0:3:0200}}hayatında hiç olmadığı kadar rahatlama{{0:3:FFFF}}\nhissi veriyormuş!\n{{3:1:0805}}Ama bu beklemeden hiç bahsetmediler!!\n\n\n{{3:1:0B01}}{{0:2:5000}}Çok... çok kızgınım...{{0:2:6400}}\n\n\n{{3:1:0000}}Bir dakika... Sen o özel tekniği\nçoktan denedin mi yoksa?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0210}}Seriously...how long am I gonna have\nto wait?\n\nI've read this book so many times, I bet I\ncould recite the dialogue from memory\nat this point!\nComing here was going to help me\nreclaim my youth, but I feel like I've lost\neven more of it while waiting...{{1:4:000001000001}}",
+      "tr": "{{3:1:0210}}Cidden... daha ne kadar bekleyeceğim?\n\n\nBu kitabı o kadar çok okudum ki artık\ndiyalogları ezbere söyleyebilirim!\n\nBuraya gençliğimi geri kazanmaya\ngelmiştim ama beklerken daha da\nyaşlandım sanki...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "It was great!",
+      "tr": "Harikaydı!"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0001}}...{{5:0}}You're lying...\n\n{{5:2}}\n{{3:1:0805}}The desert's dry heat and all the sun\nyou've gotten has completely dried out\nyour skin!\nRumors say that part of Romah's special\nskills will leave people feeling\nmoisturized to perfection!\nI can't stand when people lie! Grrr...{{5:2}}\n\n\n{{3:1:000D}}...{{5:1}}Hrmph. {{5:0}}OK,{{5:0}} I'm fine now.\n\n\nIf I get angry, I'll create wrinkles between\nmy eyebrows.\n\n{{0:2:7D00}}{{3:1:0800}}Don't make me angry!{{0:2:6400}}",
+      "tr": "{{3:1:0001}}...{{5:0}}Yalan söylüyorsun...\n\n{{5:2}}\n{{3:1:0805}}Çölün kuru sıcağı ve güneşten cildin\nkupkuru olmuş!\n\nSöylentilere göre Romah'nın özel\nhünerleri cildi kusursuzca nemlendirirmiş!\n\nYalan söyleyenlere dayanamam! Grrr...{{5:2}}\n\n\n{{3:1:000D}}...{{5:1}}Hımph. {{5:0}}Tamam,{{5:0}} iyiyim şimdi.\n\n\nSinirlenirsem kaşlarımın arası kırışır.\n\n\n{{0:2:7D00}}{{3:1:0800}}Beni sinirlendirme!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0A08}}Huh? Wait, did you already...\nBut why? How?!{{5:2}}\n\n{{3:1:0807}}I've been here forever—she's not taking\npeople in the order that they arrived!{{5:2}}\n\n{{3:1:0012}}Wait! I can't get angry... I won't\nget angry...{{5:2}}\n\n...{{5:1}}\nOK,{{5:0}} I'm fine now.\n\nYou know, your skin looks super shiny,\nand you look like you haven't got a\nworry in the world...\n{{3:1:0B00}}Yeah, yeah. I should just patiently wait\nmy turn. {{5:1}}It'll be worth it.",
+      "tr": "{{3:1:0A08}}Ha? Dur, sen çoktan... Ama neden?\nNasıl?!{{5:2}}\n\n{{3:1:0807}}Saatlerdir buradayım, insanları geliş\nsırasına göre almıyor mu?!{{5:2}}\n\n{{3:1:0012}}Dur! Sinirlenemem... Sinirlenmeyeceğim...{{5:2}}\n\n\n...{{5:1}}\nTamam,{{5:0}} iyiyim şimdi.\n\nGerçekten de cildin ışıl ışıl parlıyor,\nüzerinde hiç dert tasa kalmamış gibi...\n\n{{3:1:0B00}}Evet, evet. Sabırla sıramı beklemeliyim.\n{{5:1}}Buna değecek."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0900}}Argh... I let myself get annoyed again...\nI'm gonna get even more wrinkles...",
+      "tr": "{{3:1:0900}}Of... Yine sinirlenmeye kaptırdım\nkendimi... Daha çok kırışacağım..."
+    },
+    {
+      "label": "Near_00",
+      "en": "Is it my turn yet?",
+      "tr": "Sıram gelmedi mi hala?"
+    }
+  ]
+}

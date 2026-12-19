@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/KorokMini_UMAShiren.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri007_R_Talk000",
+      "en": "{{3:1:0700}}Peeks thought of a trial that will \nmake Mr. Hero stronger! You won't have\nto fight,{{5:0}} and it's not scary!\nBUT you'll need to be extra careful!\n{{3:1:0001}}So...{{5:0}}\nI wanna see a {{0:3:0000}}Blupee{{0:3:FFFF}}!\n{{3:1:0901}}It's a blue, glowy, hoppy thing that\nglows in the dark! Just about Peeks's\nsize!\n{{3:1:0B01}}I just really want to see a {{0:3:0000}}Blupee{{0:3:FFFF}}!\nEven if it's just a picture of one.{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Peeks, Bay Kahraman'ı güçlendirecek bir\nsınav düşündü! Dövüşmen gerekmeyecek,{{5:0}}\nkorkunç da değil!\nAMA çok dikkatli olman gerekecek!\n{{3:1:0001}}Yani...{{5:0}}\nBir {{0:3:0000}}Blupee{{0:3:FFFF}} görmek istiyorum!\n{{3:1:0901}}Karanlıkta parlayan, mavi, ışıl ışıl,\nzıpzıp bir şey! Tam Peeks'in boyunda!\n\n{{3:1:0B01}}Gerçekten bir {{0:3:0000}}Blupee{{0:3:FFFF}} görmek istiyorum!\nSadece resmi olsa bile olur.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Kokiri007_R_Talk010",
+      "en": "{{3:1:0700}}Hey, Mr. Hero!{{5:1}}\nI wanna see a {{0:3:0000}}Blupee{{0:3:FFFF}}!\n\n{{3:1:0901}}It's that blue hoppy thing that glows\nin the dark! Just about Peeks's size!\n\n{{3:1:0B01}}I just really want to see a {{0:3:0000}}Blupee{{0:3:FFFF}}!\nEven if it's just a picture or whatever.{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Hey, Bay Kahraman!{{5:1}}\nBir {{0:3:0000}}Blupee{{0:3:FFFF}} görmek istiyorum!\n\n{{3:1:0901}}Karanlıkta parlayan o mavi, zıpzıp şey!\nTam Peeks'in boyunda!\n\n{{3:1:0B01}}Gerçekten bir {{0:3:0000}}Blupee{{0:3:FFFF}} görmek istiyorum!\nSadece resmi ya da başka bir şeyi bile olur.{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll help you out.",
+      "tr": "Sana yardım ederim."
+    },
+    {
+      "label": "0001",
+      "en": "I can't right now...",
+      "tr": "Şimdi yapamam..."
+    },
+    {
+      "label": "Npc_Kokiri007_R_Talk020",
+      "en": "{{3:1:0609}}I knew you were a nice guy, Mr. Hero!{{5:1}}\nThanks for listening to Peeks's request!\n\n{{3:1:0B01}}So...I don't know where they live, but \nI heard there are little blue glowing\ncritters hopping around Hyrule.\n{{3:1:0700}}Apparently they're called {{0:3:0000}}Blupees{{0:3:FFFF}}!{{5:1}}\nI wonder how glowy they are!{{5:0}}\nAren't you curious?\nIf you show me a {{0:3:0000}}Blupee{{0:3:FFFF}}, I'll be sure to\nthank you with a gift! {{5:0}}Good luck!",
+      "tr": "{{3:1:0609}}İyi biri olduğunu biliyordum, Bay Kahraman!{{5:1}}\nPeeks'in ricasını dinlediğin için sağ ol!\n\n{{3:1:0B01}}Şey... Nerede yaşadıklarını bilmiyorum\nama Hyrule'da zıplayıp duran minik, mavi,\nparlayan yaratıklar varmış.\n{{3:1:0700}}Onlara {{0:3:0000}}Blupee{{0:3:FFFF}} diyorlarmış!{{5:1}}\nAcaba ne kadar parlıyorlardır?{{5:0}}\nSen de merak etmiyor musun?\nBana bir {{0:3:0000}}Blupee{{0:3:FFFF}} gösterirsen sana mutlaka\nbir hediye veririm! {{5:0}}Bol şans!"
+    },
+    {
+      "label": "Npc_Kokiri007_R_Talk030",
+      "en": "{{3:1:0900}}Mr. Hero doesn't care about Peeks?{{5:1}}\nOh... OK.",
+      "tr": "{{3:1:0900}}Bay Kahraman, Peeks'i umursamıyor mu?{{5:1}}\nÖf... Tamam."
+    },
+    {
+      "label": "Npc_Kokiri007_R_Talk040",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}HUH?!{{0:4}}{{0:2:6400}}Wait, wait!{{5:1}}\nYou have it already?!",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}HAA?!{{0:4}}{{0:2:6400}}Dur, dur!{{5:1}}\nŞimdiden getirdin mi?!"
+    },
+    {
+      "label": "Npc_Kokiri007_F_Talk000",
+      "en": "{{3:1:0B00}}I don't know where they live,{{5:1}} but there\nare little blue glowing critters around\nHyrule that are quick and hoppy...\n{{3:1:0701}}Apparently they're called {{0:3:0000}}Blupees{{0:3:FFFF}}!{{5:1}}\nI wonder how glowy they are!{{5:0}}\nAren't you curious?\nI REALLY want to see one.\nEven a picture is enough.\nThank you!",
+      "tr": "{{3:1:0B00}}Nerede yaşadıklarını bilmiyorum ama{{5:1}}\nHyrule'da hızlıca zıplayan minik, mavi,\nparlayan yaratıklar varmış...\n{{3:1:0701}}Onlara {{0:3:0000}}Blupee{{0:3:FFFF}} diyorlarmış!{{5:1}}\nAcaba ne kadar parlıyorlardır?{{5:0}}\nSen de merak etmiyor musun?\nBİR TANE görmek için can atıyorum.\nResmi bile yeter.\nTeşekkürler!"
+    },
+    {
+      "label": "Npc_Kokiri007_F_Talk010",
+      "en": "{{3:1:0A00}}Oh! Mr. Hero! Did you bring it for me?",
+      "tr": "{{3:1:0A00}}Aa! Bay Kahraman! Benim için getirdin mi?"
+    },
+    {
+      "label": "Npc_Kokiri007_F_Talk030",
+      "en": "{{3:1:0700}}Wow! It's even more beautiful than {{0:3:0200}}Peeks{{0:3:FFFF}}\nimagined!\n\n{{3:1:0000}}Thanks so much, Mr. Hero!{{5:1}}\nNow I'm content!\n\n...{{5:1}}Oh! {{5:0}}And here's a little thank-you gift!\nPeeks didn't forget!",
+      "tr": "{{3:1:0700}}Vay canına! {{0:3:0200}}Peeks'in{{0:3:FFFF}} hayal ettiğinden\nbile daha güzelmiş!\n\n{{3:1:0000}}Çok teşekkürler, Bay Kahraman!{{5:1}}\nArtık içim rahat!\n\n...{{5:1}}Aa! {{5:0}}İşte bu da küçük bir teşekkür\nhediyesi! Peeks unutmadı!"
+    },
+    {
+      "label": "Npc_Kokiri007_F_Talk040",
+      "en": "{{3:1:0000}}Oh, yeah! {{5:0}}Mr. Hero needs rupees \nsometimes, right?\n\nIf you desperately need rupees...{{5:1}}you\nshould shoot an arrow at a {{0:3:0200}}blupee{{0:3:FFFF}}!\n\nI hear they drop lots of rupees if you hit\nthem.\n\n{{3:1:0700}}Oh, man! {{5:0}}I'm so glad I got to see\nsomething so cool! Peeks is so happy\nright now!",
+      "tr": "{{3:1:0000}}Ha, doğru ya! {{5:0}}Bay Kahraman'ın bazen\nrupiye ihtiyacı oluyor, değil mi?\n\nEğer çok acil rupi lazımsa...{{5:1}} bir\n{{0:3:0200}}Blupee'ye{{0:3:FFFF}} ok atmalısın!\n\nVurunca bir sürü rupi düşürüyorlarmış.\n\n\n{{3:1:0700}}Of, harika! {{5:0}}Böyle havalı bir şeyi\ngördüğüme çok sevindim! Peeks şu an\nçok mutlu!"
+    },
+    {
+      "label": "Npc_Kokiri007_R_Near000",
+      "en": "Glowy hoppy!",
+      "tr": "Parlak zıpzıp!"
+    }
+  ]
+}

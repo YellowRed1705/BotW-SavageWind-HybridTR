@@ -1,0 +1,180 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko008.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0000}}Let's see here... I gotta sort the\nold man's supper... What should\nwe have today?",
+      "tr": "{{3:1:0000}}Bakalım bakalım... Bizim beyin akşam\nyemeğini hazırlamam lazım... Bugün ne\npişirsem acaba?"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}Mornin'!{{5:1}}",
+      "tr": "{{3:1:0000}}Günaydın!{{5:1}}"
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0000}}Hmm, I suppose I should go see how my\nsweet plum trees are doing...",
+      "tr": "{{3:1:0000}}Hım, gidip canım erik ağaçlarım ne\nhaldeymiş bir bakayım..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}It got dark quick today, didn't it?\nYoung one, you should know the roads\nare dangerous at night. Be careful.",
+      "tr": "{{3:1:0000}}Bugün hava ne çabuk karardı, değil mi?\nEvladım, geceleri yollar tehlikeli olur,\nhaberin olsun. Dikkatli ol."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}Look at you, out in the rain with no\numbrella!{{5:2}} I'd lend you mine, but it's\nactually a special umbrella...\nOnly members of the Sheikah tribe are\npermitted to use it. Sorry... Please mind\nyou don't catch a cold, OK?",
+      "tr": "{{3:1:0000}}Şu haline bak, şemsiyesiz yağmurun\naltında kalmışsın!{{5:2}} Benimkini verirdim ama\naslında bu özel bir şemsiye...\nYalnızca Sheikah kabilesi mensuplarının\nkullanmasına izin var. Kusura bakma...\nAman üşütüp hasta olma, tamam mı?"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0000}}Yeah, yeah. I'm still alive.\nIt's fine—don't worry...{{5:2}}\n\n{{3:1:0413}}Huh?{{5:0}} Oh!{{5:2}} Sorry, I thought you were my\nold Olkin.\n\n{{3:1:0000}}My breath is so shallow when I sleep,\nsometimes my Olkin gets worried and\nwakes me up.\nI don't know what it is about men.\nConstantly worrying...",
+      "tr": "{{3:1:0000}}He ya, he. Hala hayattayım.\nİyiyim ben, merak etme...{{5:2}}\n\n{{3:1:0413}}Hı?{{5:0}} Aa!{{5:2}} Kusura bakma evladım, seni\nbizim ihtiyar Olkin sandım.\n\n{{3:1:0000}}Uyurken nefesim çok hafif çıkar da,\nbazen bizim Olkin telaşlanıp beni\nuyandırır.\nŞu erkekleri hiç anlamıyorum.\nSürekli bir evham, bir telaş..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0000}}Just between you and me, it's not that\nmy old Olkin really hates Steen...\nhe just can't stand carrots!\nI don't get what it is about men.\nSo petty...",
+      "tr": "{{3:1:0000}}Aramızda kalsın, bizim ihtiyar Olkin\naslında Steen'den nefret etmiyor...\nSadece havuca tahammülü yok!\nŞu erkekleri hiç anlamıyorum.\nÖyle inatçılar ki..."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0413}}Young one! You look tired...\nIt's dark anyhow, so why not\nhave a rest?\nThe inn's at the bottom of the hill.\nHopefully they've got a vacancy.",
+      "tr": "{{3:1:0413}}Evladım! Çok yorgun görünüyorsun...\nZaten hava da karardı, biraz dinlensene?\n\nHan tepenin hemen aşağısında.\nUmarım boş yerleri vardır."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0000}}Welp, now I'm completely awake...",
+      "tr": "{{3:1:0000}}Eh, uykum iyice kaçtı artık..."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0807}}HEY!{{5:0}} What are you doing?!",
+      "tr": "{{3:1:0807}}HEY!{{5:0}} Ne yapıyorsun sen?!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0005}}These plum trees... I've been raising\nthem my whole life. They've grown as\nI've grown. They're...a part of me.\nWhen these trees eventually rot and\nfall away...{{5:1}}so will I.\n\n{{3:1:0000}}That's why I've painstakingly raised them\nwith all the love I can muster.\n\n{{3:1:0806}}So as long as I'm around, there's no way\nI'll let you mess with my plum garden!",
+      "tr": "{{3:1:0005}}Bu erik ağaçları... Ömrüm boyunca onlara\ngözüm gibi baktım. Ben büyüdükçe onlar\nda büyüdü. Onlar... canımdan bir parça.\nGün gelip de bu ağaçlar çürüyüp\ndevrildiğinde...{{5:1}} ben de göçüp gideceğim.\n\n{{3:1:0000}}İşte bu yüzden onları yüreğimdeki bütün\nsevgiyle, binbir emekle yetiştirdim.\n\n{{3:1:0806}}Ben hayatta olduğum sürece erik bahçeme\nel sürmene asla izin vermem!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0B05}}Like {{5:0}}I {{5:0}}said...{{5:1}}\n\n\n{{0:2:7D00}}{{3:1:0806}}You are NOT allowed in here!{{0:2:6400}}\n\n\nWhat if something happens to my\nplum trees? What if something\nhappens to ME?!\n{{3:1:0205}}For goodness' sake... Just leave a poor\nold lady alone!",
+      "tr": "{{3:1:0B05}}Sana {{5:0}}daha {{5:0}}önce de söyledim...{{5:1}}\n\n\n{{0:2:7D00}}{{3:1:0806}}Buraya girmek YASAK!{{0:2:6400}}\n\n\nYa erik ağaçlarıma bir şey olursa?\nYa BANA bir şey olursa?!\n\n{{3:1:0205}}Allah aşkına... Zavallı yaşlı bir kadını\nrahat bırak artık!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0807}}{{0:2:7D00}}You rascal!{{0:2:6400}}",
+      "tr": "{{3:1:0807}}{{0:2:7D00}}Seni gidi yaramaz!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0807}}{{0:2:7D00}}Darn whippersnapper!{{0:2:6400}}",
+      "tr": "{{3:1:0807}}{{0:2:7D00}}Seni gidi dünkü çocuk!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0000}}Plums symbolize endurance\nand prosperity.\n\nThe way they persevere through the\nharshness of winter and flower at the\nfirst sign of spring...\nWe Sheikah strive to live in harmony with\nour environment and consider plum\ntrees the silent guardians of our village.\nThese plums here were planted by Impa\non the day I was born. They're special\nto me, so I keep a close watch on them.",
+      "tr": "{{3:1:0000}}Erik ağaçları direnci ve bereketi\nsimgeler.\n\nKışın çetin soğuğuna göğüs gerip baharın\nilk müjdesiyle çiçek açışları...\n\nBiz Sheikah halkı doğayla uyum içinde\nyaşamaya çalışır ve erik ağaçlarını\nköyümüzün sessiz muhafızları sayarız.\nBuradaki erikleri ben doğduğum gün Impa\ndikmiş. Benim için çok özeller, o yüzden\ngözümü üstlerinden ayırmam."
+    },
+    {
+      "label": "Talk13_rain",
+      "en": "{{3:1:0000}}Plums symbolize endurance\nand prosperity.\n\nThe way they persevere through the\nharshness of winter {{5:0}}and flower at the\nfirst sign of spring...\nWe Sheikah strive to live in harmony with\nour environment {{5:0}}and consider plum\ntrees the silent guardians of our village.\nThese plums here were planted by Impa\non the day I was born. {{5:0}}They're special\nto me, so I keep a close watch on them.",
+      "tr": "{{3:1:0000}}Erik ağaçları direnci ve bereketi\nsimgeler.\n\nKışın çetin soğuğuna göğüs gerip {{5:0}}baharın\nilk müjdesiyle çiçek açışları...\n\nBiz Sheikah halkı doğayla uyum içinde\nyaşamaya çalışır {{5:0}}ve erik ağaçlarını\nköyümüzün sessiz muhafızları sayarız.\nBuradaki erikleri ben doğduğum gün Impa\ndikmiş. {{5:0}}Benim için çok özeller, o yüzden\ngözümü üstlerinden ayırmam."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}Plums symbolize endurance\nand prosperity.\n\nThe way they persevere through the\nharshness of winter and flower at the\nfirst sign of spring...\nWe Sheikah strive to live in harmony with\nour environment and consider plum\ntrees the silent guardians of our village.\nThese plums here are special to me.\nThey were planted by Impa on the\nday I was born.\n{{3:1:0B00}}Perhaps it's just my imagination, but...\nit seems like there are fewer of them\nnow than there used to be...",
+      "tr": "{{3:1:0000}}Erik ağaçları direnci ve bereketi\nsimgeler.\n\nKışın çetin soğuğuna göğüs gerip baharın\nilk müjdesiyle çiçek açışları...\n\nBiz Sheikah halkı doğayla uyum içinde\nyaşamaya çalışır ve erik ağaçlarını\nköyümüzün sessiz muhafızları sayarız.\nBuradaki erikler benim için çok özeldir.\nBen doğduğum gün onları Impa dikmiş.\n\n{{3:1:0B00}}Belki bana öyle geliyordur ama...\nsanki sayıları eskisine göre biraz\nazalmış gibi..."
+    },
+    {
+      "label": "Talk14_rain",
+      "en": "{{3:1:0000}}Plums symbolize endurance\nand prosperity.\n\nThe way they persevere through the\nharshness of winter and flower at the\nfirst sign of spring...\nWe Sheikah strive to live in harmony with\nour environment and consider plum\ntrees the silent guardians of our village.\nThese plums here are special to me.\nThey were planted by Impa on the\nday I was born.\n{{3:1:0B00}}Perhaps it's just the veil of rain, but...\nit seems like there are fewer of them\nnow than there used to be...",
+      "tr": "{{3:1:0000}}Erik ağaçları direnci ve bereketi\nsimgeler.\n\nKışın çetin soğuğuna göğüs gerip baharın\nilk müjdesiyle çiçek açışları...\n\nBiz Sheikah halkı doğayla uyum içinde\nyaşamaya çalışır ve erik ağaçlarını\nköyümüzün sessiz muhafızları sayarız.\nBuradaki erikler benim için çok özeldir.\nBen doğduğum gün onları Impa dikmiş.\n\n{{3:1:0B00}}Belki yağmur perdesinden öyle geliyordur\nama... sanki sayıları eskisine göre biraz\nazalmış gibi..."
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0000}}Plums symbolize endurance\nand prosperity.\n\nThe way they persevere through the\nharshness of winter and flower at the\nfirst sign of spring...\nWe Sheikah strive to live in harmony with\nour environment and consider plum\ntrees the silent guardians of our village.\nThese plums here are special to me.\nThey were planted by Impa on the\nday I was born.\n...{{5:2}}\n\n\n{{0:2:7D00}}{{3:1:0814}}WHAT AM I SAYING? THIS IS NO\nTIME FOR A HISTORY LESSON!\n\n{{3:1:0400}}{{0:2:6400}}M-my plum trees...{{5:0}} They're all gone!\n\n\n{{3:1:0900}}Those trees were my life... I suppose\ntoday's the day this old lady's life\nloses its meaning...",
+      "tr": "{{3:1:0000}}Erik ağaçları direnci ve bereketi\nsimgeler.\n\nKışın çetin soğuğuna göğüs gerip baharın\nilk müjdesiyle çiçek açışları...\n\nBiz Sheikah halkı doğayla uyum içinde\nyaşamaya çalışır ve erik ağaçlarını\nköyümüzün sessiz muhafızları sayarız.\nBuradaki erikler benim için çok özeldir.\nBen doğduğum gün onları Impa dikmiş.\n\n...{{5:2}}\n\n\n{{0:2:7D00}}{{3:1:0814}}NE ANLATIYORUM BEN?! ŞİMDİ TARİH\nDERSİ VERMENİN SIRASI MI?!\n\n{{3:1:0400}}{{0:2:6400}}E-erik ağaçlarım...{{5:0}} Hepsi yok olmuş!\n\n\n{{3:1:0900}}O ağaçlar benim canımdı... Demek bu\nyaşlı kadının hayatı bugün anlamını\nyitirecekmiş..."
+    },
+    {
+      "label": "Talk15_rain",
+      "en": "{{3:1:0000}}Plums symbolize endurance\nand prosperity.\n\nThe way they persevere through the\nharshness of winter and flower at the\nfirst sign of spring...\nWe Sheikah strive to live in harmony with\nthe world around us and consider plum\ntrees the silent guardians of our village.\nThese plums here are special to me.\nThey were planted by Impa on the\nday I was born.\n...{{5:2}}\n\n\n{{0:2:7D00}}{{3:1:0814}}WHAT AM I SAYING? {{5:2}}THIS IS NO\nTIME FOR A HISTORY LESSON!{{0:2:6400}}\n\nM-my plum trees...{{5:2}}\n\n\n{{0:2:7D00}}{{3:1:0A01}}My plum trees are all gone!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0900}}Those trees were my life... I suppose\ntoday's the day this old lady's life\nloses its meaning...\nI was told it rained the day I was born.\nFitting...that it would be raining the day\nmy soul died, too...",
+      "tr": "{{3:1:0000}}Erik ağaçları direnci ve bereketi\nsimgeler.\n\nKışın çetin soğuğuna göğüs gerip baharın\nilk müjdesiyle çiçek açışları...\n\nBiz Sheikah halkı etrafımızdaki dünyayla\nuyum içinde yaşamaya çalışır ve erik\nağaçlarını köyümüzün sessiz muhafızları sayarız.\nBuradaki erikler benim için çok özeldir.\nBen doğduğum gün onları Impa dikmiş.\n\n...{{5:2}}\n\n\n{{0:2:7D00}}{{3:1:0814}}NE ANLATIYORUM BEN?! {{5:2}}ŞİMDİ TARİH\nDERSİ VERMENİN SIRASI MI?!{{0:2:6400}}\n\nE-erik ağaçlarım...{{5:2}}\n\n\n{{0:2:7D00}}{{3:1:0A01}}Erik ağaçlarımın hepsi yok olmuş!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0900}}O ağaçlar benim canımdı... Demek bu\nyaşlı kadının hayatı bugün anlamını\nyitirecekmiş...\nBen doğduğum gün yağmur yağdığını\nsöylerlerdi. Ruhumun öldüğü gün de\nyağmur yağması... ne kadar manidar..."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0005}}These plum trees... I've been raising\nthem my whole life. They've grown as\nI've grown. They're...a part of me.\nWhen these trees eventually rot and\nfall away...{{5:1}}so will I.\n\n{{3:1:0000}}That's why I've painstakingly raised them\nwith all the love I can muster...\n\n{{3:1:0806}}So as long as I'm around, there's no way\nI'll let you mess with my plum garden!\n\n{{3:1:0000}}...{{5:2}}",
+      "tr": "{{3:1:0005}}Bu erik ağaçları... Ömrüm boyunca onlara\ngözüm gibi baktım. Ben büyüdükçe onlar\nda büyüdü. Onlar... canımdan bir parça.\nGün gelip de bu ağaçlar çürüyüp\ndevrildiğinde...{{5:1}} ben de göçüp gideceğim.\n\n{{3:1:0000}}İşte bu yüzden onları yüreğimdeki bütün\nsevgiyle, binbir emekle yetiştirdim...\n\n{{3:1:0806}}Ben hayatta olduğum sürece erik bahçeme\nel sürmene asla izin vermem!\n\n{{3:1:0000}}...{{5:2}}"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0A14}}{{0:2:7D00}}MY PLUM TREES!!{{0:2:6400}}",
+      "tr": "{{3:1:0A14}}{{0:2:7D00}}ERİK AĞAÇLARIM!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{0:2:5000}}There isn't a single one left...{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0900}}Those trees were my life... I suppose\ntoday's the day this old lady's life\nloses its meaning...",
+      "tr": "{{0:2:5000}}Tek bir tanesi bile kalmamış...{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0900}}O ağaçlar benim canımdı... Demek bu\nyaşlı kadının hayatı bugün anlamını\nyitirecekmiş..."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0900}}I say that, but...there really aren't any\nplum trees left, are there?\n\n{{3:1:0000}}I watched over them for so long...\nI hardly know what to do with\nmyself now.\n{{3:1:0900}}*sigh* Perhaps this means I have no\nmore purpose here... No meaning...",
+      "tr": "{{3:1:0900}}Öyle diyorum ama... ortada gerçekten\ntek bir erik ağacı bile kalmadı, değil mi?\n\n{{3:1:0000}}Bunca yıl başlarında bekledim...\nŞimdi ne yapacağımı hiç bilmiyorum.\n\n{{3:1:0900}}*iç çeker* Belki de artık burada bir\ngayem kalmadı demektir... Bir anlamım..."
+    },
+    {
+      "label": "SupriseHouse",
+      "en": "{{3:1:0A14}}THIEF!\n\n\n{{3:1:0012}}...Oh, it's only a kid. You nearly gave me\na heart attack.",
+      "tr": "{{3:1:0A14}}HIRSIZ VAR!\n\n\n{{3:1:0012}}...Ha, alt tarafı bir çocukmuş. Az kalsın\nyüreğime indiriyordun."
+    },
+    {
+      "label": "Near01",
+      "en": "My precious plum trees...",
+      "tr": "Kıymetli erik ağaçlarım..."
+    },
+    {
+      "label": "Near02",
+      "en": "Are a few missing?",
+      "tr": "Birkaçı eksilmiş mi ne?"
+    },
+    {
+      "label": "Near03",
+      "en": "They're getting big...",
+      "tr": "İyice büyüdüler..."
+    },
+    {
+      "label": "Near04",
+      "en": "Phew...",
+      "tr": "Oh..."
+    },
+    {
+      "label": "Near04_rain",
+      "en": "Looks like rain today...",
+      "tr": "Bugün yağmur var gibi..."
+    },
+    {
+      "label": "Near05",
+      "en": "Let's see...",
+      "tr": "Bakalım..."
+    },
+    {
+      "label": "Near05_rain",
+      "en": "It's really coming down...",
+      "tr": "Amma şiddetli yağıyor..."
+    },
+    {
+      "label": "Near07",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Near08_rain",
+      "en": "It's really coming down...",
+      "tr": "Amma şiddetli yağıyor..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Cut that out!",
+      "tr": "Kes şunu!"
+    }
+  ]
+}

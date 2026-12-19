@@ -1,0 +1,490 @@
+{
+  "file": "EventFlowMsg/Npc_Road_024.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0001}}Say...{{5:0}} I see you eyeballing the packs on\nmy donkey.{{5:0}} Wanna see my goods?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Bak sen...{{5:0}} Eşeğimin sırtındaki yükleri\ngözüne kestirmişsin.{{5:0}} Mallarıma bakmak\nister misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0101}}Whoa there, donkey! {{5:1}}We've got a guest.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}Dur bakalım eşeğim!{{5:1}} Misafirimiz var.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'm buying.",
+      "tr": "Alacağım."
+    },
+    {
+      "label": "0001",
+      "en": "I'm selling.",
+      "tr": "Satacağım."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}Sure, sure. {{5:0}}Maybe later, then.",
+      "tr": "{{3:1:0004}}Tabii, tabii.{{5:0}} Belki daha sonra o zaman."
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}Phew, I'm saved!{{5:0}} My donkey is, too!",
+      "tr": "{{3:1:0112}}Oh, kurtuldum!{{5:0}} Eşeğim de kurtuldu!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:040B}}My dear and most valuable customer!{{5:0}}\nAre you all right?",
+      "tr": "{{3:1:040B}}Sevgili ve en kıymetli müşterim!{{5:0}}\nİyi misin?"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:090C}}Oh, donkey! {{5:1}}I can't believe I abandoned\nyou...{{5:1}} I was in such a state!",
+      "tr": "{{3:1:090C}}Ah eşeğim!{{5:1}} Seni yüzüstü bıraktığıma\ninanamıyorum...{{5:1}} Aklım başımdan gitmişti!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:080E}}Take that, you moronic monstrosities!",
+      "tr": "{{3:1:080E}}Alın bakalım, sizi ahmak ucubeler!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:090C}}I'm not much use in a crisis,\nas it turns out...",
+      "tr": "{{3:1:090C}}Kriz anında pek işe yaramıyormuşum\nmeğer..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:070B}}My donkey may not seem as swift as\nany horse, but you should see him when\nhe's running for his life!",
+      "tr": "{{3:1:070B}}Eşeğim bir at kadar hızlı görünmeyebilir\nama canını kurtarmak için koşarken bir\ngörmelisin!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:090C}}Monsters truly are, well, monstrous,\naren't they...",
+      "tr": "{{3:1:090C}}Canavarlar gerçekten de, şey,\ncanavarca, değil mi..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:090C}}Oh, I really am not altogether too\nfond of monsters...",
+      "tr": "{{3:1:090C}}Ah, canavarlardan hiç mi hiç\nhoşlanmıyorum..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Are those terrible monsters gone?{{5:0}}\nAre they?{{5:1}} Really? Truly?",
+      "tr": "{{3:1:032A}}O korkunç canavarlar gitti mi?{{5:0}}\nGittiler mi?{{5:1}} Gerçekten mi? Hakikaten?"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}What you don't know about me is...{{5:0}}\nI'm a pacifist...",
+      "tr": "{{3:1:032A}}Benim hakkımda bilmediğin bir şey\nvar...{{5:0}} Ben barışçıl bir insanım..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}Whoa! {{5:0}}A {{0:3:0200}}Guardian{{0:3:FFFF}}!{{5:2}}\n{{0:2:5000}}Oh, no! Why did I yell...{{0:2:6400}}",
+      "tr": "{{3:1:0416}}Eyvah!{{5:0}} Bir {{0:3:0200}}Muhafız{{0:3:FFFF}}!{{5:2}}\n{{0:2:5000}}Eyvah, niye bağırdım ki...{{0:2:6400}}"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}This is for you.{{5:0}} Take it, with my\ngratitude.",
+      "tr": "{{3:1:0101}}Bu senin için.{{5:0}} Minnettarlığımla\nkabul et."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:18CD}}Get along, li'l donkey...",
+      "tr": "{{4:1:18CD}}Yürü bakalım canım eşeğim..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:18CD}}Love my donkey.",
+      "tr": "{{4:1:18CD}}Eşeğimi çok seviyorum."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:18CD}}Me an' donkey.",
+      "tr": "{{4:1:18CD}}Eşeğim ve ben."
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:18CD}}Travelin' with my donkey.",
+      "tr": "{{4:1:18CD}}Eşeğimle yollardayım."
+    },
+    {
+      "label": "Near04",
+      "en": "My donkey's getting wet...",
+      "tr": "Eşeğim ıslanıyor..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:04CD}}What would you like to sell me?",
+      "tr": "{{4:1:04CD}}Bana ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "Well, I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nHow does that suit you?{{1:4:7C157D150001}}",
+      "tr": "Pekala, {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.\nSence nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}A pleasure doing business with you!{{5:0}}\nAnything else?",
+      "tr": "{{4:1:09CD}}Seninle iş yapmak büyük zevkti!{{5:0}}\nBaşka bir şey?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:02CD}}Wonderful, wonderful!",
+      "tr": "{{4:1:02CD}}Harika, harika!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Thank you so much!",
+      "tr": "{{4:1:09CD}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}Thank you, my valued customer!",
+      "tr": "{{4:1:02CD}}Teşekkürler, kıymetli müşterim!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ACD}}Very well.",
+      "tr": "{{4:1:0ACD}}Pekala."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll gladly buy whatever you have to sell.",
+      "tr": "Satacak neyin varsa memnuniyetle alırım."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "I'm none too picky about what I'll buy.",
+      "tr": "Alacağım şeylerde hiç seçici değilimdir."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Whatever you sell me, I'll simply pack\nonto my dear donkey here and sell\nsomewhere else!",
+      "tr": "Bana ne satarsan şu canım eşeğime\nyükleyip başka yerde satarım!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'd be ever so grateful if you'd sell me\nsomething, my friend. I'm sure I'll find\na willing buyer somewhere.",
+      "tr": "Bana bir şey satarsan çok sevinirim\ndostum. Elbet bir yerde alıcı bulurum."
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "And what would you like to buy?",
+      "tr": "Peki ne almak istersin?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ACD}}Oh, sorry!{{5:0}} I could have sworn I had\nmore, but I seem to be sold out of that.",
+      "tr": "{{4:1:0ACD}}Ah, üzgünüm!{{5:0}} Daha var sanıyordum\nama ondan hiç kalmamış."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:07CD}}Oh, dear. What a pity...{{5:0}} You don't seem\nto have enough money.{{5:0}} Why don't you\nrun along and earn a little more?",
+      "tr": "{{4:1:07CD}}Eyvah, ne yazık...{{5:0}} Yeterli paran yok\ngibi.{{5:0}} Biraz daha kazanıp gelsene?"
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:07CD}}Oh, dear. What a pity...{{5:0}} Your inventory is\nfull!{{5:0}} You'll just have to sell me\nsomething. Or perhaps throw it away?",
+      "tr": "{{4:1:07CD}}Eyvah, ne yazık...{{5:0}} Çantan dolu!{{5:0}}\nBana bir şeyler satman gerekecek.\nYa da belki atarsın?"
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You want that? You know I don't do\nrefunds, right?{{1:4:7E157F150001}}",
+      "tr": "Onu mu istiyorsun? İade almadığımı\nbiliyorsun, değil mi?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Thank you!",
+      "tr": "{{4:1:02CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}I am MOST appreciative.",
+      "tr": "{{4:1:09CD}}ÇOK minnettarım."
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:02CD}}Thank you for your business.",
+      "tr": "{{4:1:02CD}}Alışverişin için teşekkürler."
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Thank you, dear patron!",
+      "tr": "{{4:1:09CD}}Teşekkürler, sevgili müşterim!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}Fresh meat and vegetables!{{5:0}} Straight from\nKakariko Village! Only the best for you!{{5:1}}\nTake your time, and have a good look.",
+      "tr": "{{4:1:02CD}}Taze et ve sebzeler!{{5:0}} Doğrudan Kakariko\nKöyü'nden! Sana sadece en iyisi!{{5:1}}\nAcele etme, iyice bir bak."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "Ah, very well.{{5:1}} And how many did you\nwant to sell me?{{1:5:7C1584157F150002}}",
+      "tr": "Ah, pekala.{{5:1}} Peki bana kaç tane\nsatmak istersin?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "Let me see, let me see...{{0:2:5000}}{{5:1}}\nOh, math is such a bother.{{0:2:6400}}\nI'll give you a total of {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{5:0}} OK?{{1:4:7C157D150001}}",
+      "tr": "Bakalım, bakalım...{{0:2:5000}}{{5:1}}\nAh, hesap yapmak ne zahmetli.{{0:2:6400}}\nToplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.{{5:0}} Tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ACD}}I'm afraid you've caught me in a lie.{{5:0}}\nThat, my entrepreneurial friend, is\nsomething I simply cannot buy from you.",
+      "tr": "{{4:1:0ACD}}Korkarım yalanımı yakaladın.{{5:0}}\nGirişimci dostum, bunu senden\nalmam mümkün değil."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:07CD}}Oh, my...{{5:0}} Well, I do appreciate a good\njoke,{{5:1}} but I can't exactly buy the clothes\nright off your back.",
+      "tr": "{{4:1:07CD}}Aman aman...{{5:0}} Güzel şakadan anlarım{{5:1}}\nama üstündeki kıyafetleri satın alamam."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:0ECD}}Weather like this is bad for business.{{5:1}}\nOnly one thing for it.{{5:0}} I must break out\nmy top-quality meats and mushrooms!",
+      "tr": "{{4:1:0ECD}}Böyle hava ticarete yaramıyor.{{5:1}}\nTek çare var.{{5:0}} En kaliteli etlerimi ve\nmantarlarımı tezgaha çıkarmalıyım!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "That comes to a total of {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{5:0}}\nThat's quite reasonable, yes?{{1:4:7E157F150001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{5:0}}\nGayet makul, değil mi?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Ah, a stupendous choice, my friend.\nYou have a good eye for quality.{{5:0}} And\nhow many?{{1:5:7E1583157F150002}}",
+      "tr": "Ah, fevkalade bir seçim dostum.\nKaliteden anlıyorsun.{{5:0}} Peki kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one? Well, that does make the math\neasier.{{5:0}} That comes to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nDo we have a deal?{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi? Hesabı kolaylaştırdı\ndoğrusu.{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} ediyor.\nAnlaştık mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "You want all of them? Why, I might close\nup shop early today!{{5:2}} That's {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} \nrupees{{0:3:FFFF}}. Will that be all right?{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi istiyorsun? Bugün dükkanı\nerken kapatabilirim!{{5:2}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupi{{0:3:FFFF}}. Uygun mudur?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "All of them? Do you know something I\ndon't know?{{5:2}} That'll come to a total of\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Do we have a deal?{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi? Benim bilmediğim bir şey mi\nbiliyorsun?{{5:2}} Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nediyor. Anlaştık mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}Well, that's everything.{{5:2}} Thank you for\nbeing such an...enthusiastic customer!",
+      "tr": "{{4:1:09CD}}Eh, hepsi bu kadar.{{5:2}} Bu kadar...\nhevesli bir müşteri olduğun için sağ ol!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:0ECD}}I'm afraid I don't have anything left to\nsell!{{5:2}} I'll be happy to show you what I've\ngot on order, if you like.{{1:4:7C157D150001}}",
+      "tr": "{{4:1:0ECD}}Korkarım satacak hiçbir şeyim kalmadı!{{5:2}}\nİstersen sipariş listemdekileri\ngösterebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "That will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{5:0}} Sound good?{{1:4:7E157F150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{5:0}} Uygun mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "Yeah.",
+      "tr": "Olur."
+    },
+    {
+      "label": "5503",
+      "en": "On second thought...",
+      "tr": "Vazgeçtim..."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Rane_00",
+      "en": "{{3:1:0113}}...There, there, my devoted donkey.{{5:0}}\nLooks like I have company, so why don't\nyou sit there and be patient a moment.\nLater on, we can go to Kakariko Village{{5:0}}\nand find you some yummy carrots to eat,\nso don't you worry.",
+      "tr": "{{3:1:0113}}...Sakin ol, sadık eşeğim.{{5:0}}\nMisafirimiz var, o yüzden bir dakika\nsabırla bekle.\nSonra Kakariko Köyü'ne gideriz{{5:0}} ve\nsana nefis havuçlar buluruz, merak etme."
+    },
+    {
+      "label": "MSG_Rane_00_1",
+      "en": "{{3:1:0109}}Darling donkey,{{5:0}} later on, we can go to \nKakariko Village{{5:0}} and find you some\nyummy carrots to eat.",
+      "tr": "{{3:1:0109}}Canım eşeğim,{{5:0}} sonra Kakariko Köyü'ne\ngideriz{{5:0}} ve sana nefis havuçlar buluruz."
+    },
+    {
+      "label": "MSG_Rane_00_2",
+      "en": "{{3:1:0B06}}...Now what have we here?{{5:0}} Could you\nbe that most delightful of sights...a\ncustomer?",
+      "tr": "{{3:1:0B06}}...Bakalım burada kim varmış?{{5:0}} Yoksa\nen güzel manzara olan... bir müşteri mi?"
+    },
+    {
+      "label": "MSG_Rane_01",
+      "en": "{{3:1:0109}}My delightful donkey,{{5:0}} you've done such\ngood work! You get a yummy reward, in\nthe form of a vegetal treat!",
+      "tr": "{{3:1:0109}}Harika eşeğim,{{5:0}} çok iyi çalıştın!\nSebzeli bir ödülü hak ettin!"
+    },
+    {
+      "label": "MSG_Rane_01_1",
+      "en": "{{3:1:000C}}Very well, my darling donkey. I shall\ngive you a vegetal delight.",
+      "tr": "{{3:1:000C}}Pekala, canım eşeğim. Sana nefis bir\nsebze ikram edeceğim."
+    },
+    {
+      "label": "MSG_Rane_01_2",
+      "en": "{{3:1:0401}}Oh!{{5:0}} But perhaps it would be better\nto sell them{{5:0}} to a paying customer,\nof course...",
+      "tr": "{{3:1:0401}}Ah!{{5:0}} Ama belki de bunları{{5:0}} para\nödeyen bir müşteriye satmak daha iyi\nolur tabii..."
+    },
+    {
+      "label": "MSG_Rane_02",
+      "en": "{{3:1:0004}}Indubitably.{{5:0}} You would want to head east\nfrom here for Kakariko Village{{5:0}} and west\nfor the Riverside Stable.{{5:0}}",
+      "tr": "{{3:1:0004}}Şüphesiz.{{5:0}} Kakariko Köyü için buradan\ndoğuya,{{5:0}} Nehir Kenarı Ahırı için batıya\ngitmelisin.{{5:0}}"
+    },
+    {
+      "label": "MSG_Rane_02_1",
+      "en": "{{3:1:0006}}Head east for Kakariko Village{{5:0}} and west\nfor the Riverside Stable. Isn't that right,\nmy esteemed equine?",
+      "tr": "{{3:1:0006}}Kakariko Köyü için doğuya,{{5:0}} Nehir Kenarı\nAhırı için batıya git. Öyle değil mi,\nkıymetli eşeğim?"
+    },
+    {
+      "label": "MSG_Rane_02_2",
+      "en": "{{3:1:0109}}Isn't that right,{{5:0}} O donkey, my donkey!",
+      "tr": "{{3:1:0109}}Öyle değil mi,{{5:0}} ey eşeğim, canım eşeğim!"
+    },
+    {
+      "label": "MSG_Rane_02_3",
+      "en": "{{3:1:0401}}Oh, dear.{{5:0}} You weren't asking for \ndirections?",
+      "tr": "{{3:1:0401}}Eyvah.{{5:0}} Yol tarifi sormuyor muydun?"
+    },
+    {
+      "label": "MSG_Rane_03",
+      "en": "{{3:1:0004}}You must understand, {{5:0}}there are two key\ncomponents to cooking:{{5:1}} heating the food\nevenly and...not putting any bugs in it.",
+      "tr": "{{3:1:0004}}Anlamalısın ki{{5:0}} yemek pişirmenin iki\ntemel kuralı vardır:{{5:1}} yemeği eşit ısıda\npişirmek ve... içine böcek koymamak."
+    },
+    {
+      "label": "MSG_Rane_03_1",
+      "en": "{{3:1:0006}}The trick to proper cooking is even heat{{5:0}}\nand no bugs. Isn't that right, my finicky\nfriend?",
+      "tr": "{{3:1:0006}}İyi yemek pişirmenin sırrı eşit ısı{{5:0}} ve\nböceksiz olmasıdır. Öyle değil mi,\ntitiz dostum?"
+    },
+    {
+      "label": "MSG_Rane_03_2",
+      "en": "{{3:1:0109}}You understand, don't you, donkey?{{5:0}}\nOf course you do. You understand me.",
+      "tr": "{{3:1:0109}}Anlıyorsun, değil mi eşeğim?{{5:0}}\nElbette anlıyorsun. Beni anlıyorsun."
+    },
+    {
+      "label": "MSG_Rane_03_3",
+      "en": "{{3:1:0401}}Oh, dear.{{5:0}} You...weren't asking for\ncooking tips?",
+      "tr": "{{3:1:0401}}Eyvah.{{5:0}} Yemek tüyosu sormuyor muydun?"
+    },
+    {
+      "label": "MSG_Rane_04",
+      "en": "{{3:1:0010}}Well, my dedicated donkey, it looks like\nwe've finally reached Kakariko Village.{{5:1}}\nI'm anxious to open shop, but first...\nA little dinner for my darling donkey.{{5:0}}\nSome veggies, rock salt, and milk make\nfor a delightful veggie cream soup.",
+      "tr": "{{3:1:0010}}Eh, sadık eşeğim, sonunda Kakariko\nKöyü'ne vardık.{{5:1}} Tezgahı açmak için\nsabırsızlanıyorum ama önce...\nCanım eşeğime akşam yemeği.{{5:0}}\nBiraz sebze, kaya tuzu ve sütle nefis\nbir kremalı sebze çorbası olur."
+    },
+    {
+      "label": "MSG_Rane_04_1",
+      "en": "{{3:1:0010}}Now that we've reached Kakariko Village,\nI'll use some rock salt and milk to make\nsome veggie cream soup for my donkey.",
+      "tr": "{{3:1:0010}}Kakariko Köyü'ne vardığımıza göre,\neşeğime kaya tuzu ve sütle kremalı\nsebze çorbası yapayım."
+    },
+    {
+      "label": "RetMSG_Rane_00",
+      "en": "{{3:1:0004}}This? Oh, this is the Wetland Donkey\nHotel.{{5:1}} No, that's not quite right.{{5:0}} It's...the\nWetland Stable. That's right.\nStables make for a pleasant place to do\nsome cooking{{5:0}} or brew up an elixir.\nMy donkey does enjoy my culinary crafts.",
+      "tr": "{{3:1:0004}}Burası mı? Ah, burası Sulak Alan Eşek\nOteli.{{5:1}} Hayır, tam öyle değil.{{5:0}} Sulak\nAlan Ahırı. Doğru ya.\nAhırlar yemek pişirmek{{5:0}} ya da iksir\nyapmak için harika yerlerdir.\nEşeğim yemeklerime bayılır."
+    },
+    {
+      "label": "RetMSG_Rane_00_1",
+      "en": "{{3:1:0010}}Oh, look at the time. Perhaps I'd better\nstop at the Wetland Stables{{5:0}} and prepare\ndinner—and an elixir or two.",
+      "tr": "{{3:1:0010}}Ah, saate bak. Sulak Alan Ahırı'nda\ndurup{{5:0}} akşam yemeği ve bir iki iksir\nhazırlasam iyi olacak."
+    },
+    {
+      "label": "RetMSG_Rane_01",
+      "en": "{{3:1:0004}}Oh, dear.{{5:0}} You're asking why you should\ncook food?{{5:1}} Don't you realize that eating\nraw foods can lead to food poisoning?",
+      "tr": "{{3:1:0004}}Eyvah.{{5:0}} Yemekleri neden pişirmen\ngerektiğini mi soruyorsun?{{5:1}} Çiğ yiyecek\nyemenin zehirleyeceğini bilmiyor musun?"
+    },
+    {
+      "label": "RetMSG_Rane_01_1",
+      "en": "{{3:1:0109}}Cook your food properly,{{5:0}} or you'll find\nyourself with a vicious case of food\npoisoning.{{5:2}} Don't you agree, donkey?",
+      "tr": "{{3:1:0109}}Yemeğini düzgün pişir,{{5:0}} yoksa fena\nzehirlenirsin.{{5:2}} Katılmıyor musun eşeğim?"
+    },
+    {
+      "label": "RetMSG_Rane_01_2",
+      "en": "{{3:1:0109}}You're ever so clever, my little donkey.{{5:0}}\nYou know all about that!",
+      "tr": "{{3:1:0109}}Ne kadar da akıllısın canım eşeğim.{{5:0}}\nBunların hepsini biliyorsun!"
+    },
+    {
+      "label": "RetMSG_Rane_01_3",
+      "en": "{{3:1:0401}}Oh, dear.{{5:0}} You mean to tell me that you\nweren't asking what the point of cooking\nyour food is? Perhaps I misheard...",
+      "tr": "{{3:1:0401}}Eyvah.{{5:0}} Yemeği pişirmenin amacını\nsormuyor muydun? Yanlış duydum galiba..."
+    },
+    {
+      "label": "RetMSG_Rane_02",
+      "en": "{{3:1:0004}}I don't pay any mind to the horses that\npass me by.{{5:0}} Horses think they're so\nelegant, but give me a donkey any day.\nSlow of foot, to be sure, but strong of\nback and stubborn as a...well, you know.{{5:0}}\nThat's what's great about donkeys!\n{{3:1:0413}}Oh, dear.{{5:0}} You mean you weren't asking\nme to pontificate upon the charms of\nthe equus donkus, as they are known?",
+      "tr": "{{3:1:0004}}Yanımdan geçen atlara hiç aldırmam.{{5:0}}\nAtlar kendilerini çok zarif sanır ama\nbana her zaman eşek ver.\nAyağı yavaştır ama sırtı sağlamdır,\nbir de inatçıdır ki... neyse anladın.{{5:0}}\nEşeklerin harika yanı da bu!\n{{3:1:0413}}Eyvah.{{5:0}} Eşeklerin cazibesi üzerine\nnutuk çekmemi istemiyor muydun?"
+    },
+    {
+      "label": "RetMSG_Rane_02_1",
+      "en": "{{3:1:0109}}Slow of foot and strong of back.{{5:0}} That's\nyou, isn't it, my dutiful donkey?",
+      "tr": "{{3:1:0109}}Ayağı yavaş, sırtı sağlam.{{5:0}}\nBu sensin, değil mi sadık eşeğim?"
+    },
+    {
+      "label": "RetMSG_Rane_03",
+      "en": "{{3:1:0004}}Of course,{{5:0}} if you want to make your own\nelixirs,{{5:1}} you'll need to use bugs, not\nto mention some monster parts.",
+      "tr": "{{3:1:0004}}Elbette,{{5:0}} kendi iksirini yapmak\nistiyorsan{{5:1}} böcek ve canavar parçaları\nkullanman gerekir."
+    },
+    {
+      "label": "RetMSG_Rane_03_1",
+      "en": "{{3:1:0006}}If you are making elixirs, you need bugs\nand monster parts as ingredients.",
+      "tr": "{{3:1:0006}}İksir yapıyorsan malzeme olarak böcek\nve canavar parçaları gerekir."
+    },
+    {
+      "label": "RetMSG_Rane_03_2",
+      "en": "{{3:1:0109}}Who is just the cleverest donkey in all\nof donkeydom?{{5:0}} That's right! You!",
+      "tr": "{{3:1:0109}}Tüm eşekler aleminin en akıllı eşeği\nkimmiş?{{5:0}} Doğru bildin! Sen!"
+    },
+    {
+      "label": "RetMSG_Rane_03_3",
+      "en": "{{3:1:0401}}Oh, dear.{{5:0}} Do you mean to tell me that\nyou had not asked me how to make\nelixirs?",
+      "tr": "{{3:1:0401}}Eyvah.{{5:0}} Bana iksir nasıl yapılır diye\nsormamış mıydın?"
+    },
+    {
+      "label": "RetMSG_Rane_04",
+      "en": "{{3:1:0113}}There, there, my sweet donkey.{{5:0}} Looks\nlike someone wants to talk to me, so you\njust sit tight for a second.\nYou've done such a good job,{{5:0}} carrying\nthose vegetables all the way from\nKakariko Village!",
+      "tr": "{{3:1:0113}}Sakin ol, tatlı eşeğim.{{5:0}} Biri benimle\nkonuşmak istiyor, bir saniye uslu dur.\n\nTa Kakariko Köyü'nden bunca sebzeyi\ntaşıyarak{{5:0}} harika iş çıkardın!"
+    },
+    {
+      "label": "RetMSG_Rane_04_1",
+      "en": "{{3:1:0109}}My darling donkey, you've done such a\ngood job{{5:0}} carrying those vegetables all\nthe way from Kakariko Village!",
+      "tr": "{{3:1:0109}}Canım eşeğim, ta Kakariko Köyü'nden\nbunca sebzeyi taşıyarak{{5:0}} harika iş\nçıkardın!"
+    },
+    {
+      "label": "RetMSG_Rane_04_2",
+      "en": "{{3:1:0006}}Now, what do we have here...{{5:0}} Could you\nbe a customer?",
+      "tr": "{{3:1:0006}}Bakalım burada kim varmış...{{5:0}}\nBir müşteri mi?"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0B10}}Now, it's a long story, but{{5:0}} the way my\ndonkey and I met...{{5:1}} Well...\n\n{{3:1:0109}}I couldn't possibly do justice to it, so\nnever you mind.",
+      "tr": "{{3:1:0B10}}Uzun hikaye ama{{5:0}} eşeğimle tanışma\nşeklimiz...{{5:1}} Neyse...\n\n{{3:1:0109}}Hakkını vererek anlatamam, o yüzden\nboş ver."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0B10}}It brings a tear to my eye, just thinking\nabout the circumstances{{5:0}} that brought me\nand my devoted donkey together.{{5:1}}\n{{3:1:0001}}Oh, don't you mind my woolgathering.{{5:0}}\nI had no intention of boring you with\nmy tale.",
+      "tr": "{{3:1:0B10}}Sadık eşeğimle yollarımızın kesiştiği\no anı{{5:0}} düşündükçe gözlerim dolar.{{5:1}}\n\n{{3:1:0001}}Ah, dalgınlığıma bakma.{{5:0}}\nHikayemle seni sıkmak istemem."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0B10}}Rain is just the clouds' way of telling\nyou, hey, friend, it's time to take a break.{{5:0}}\nThat's what my donkey and I think.",
+      "tr": "{{3:1:0B10}}Yağmur, bulutların sana \"hey dostum,\nmola vakti\" deme şeklidir.{{5:0}}\nEşeğimle ben böyle düşünüyoruz."
+    }
+  ]
+}

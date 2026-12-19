@@ -1,0 +1,60 @@
+{
+  "file": "EventFlowMsg/Obj_DiaryGerudo_A_01.msbt",
+  "entries": [
+    {
+      "label": "DiaryFirst",
+      "en": "Read the Mountain Peak Log?{{1:5:0000010002000002}}",
+      "tr": "Dağ Zirvesi Günlüğü'nü oku?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk00",
+      "en": "This is a log of my findings concerning\nthe {{0:3:0000}}shrine {{0:3:FFFF}}that sleeps on a snowy\nGerudo peak.{{1:4:030005000001}}",
+      "tr": "Bu, karlı bir Gerudo zirvesinde uyuyan\n{{0:3:0000}}tapınağa{{0:3:FFFF}} dair bulgularımın günlüğüdür.{{1:4:030005000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "Discovery Log: Day One\n\n\nI come to this snowy mountain intending\nto find the {{0:3:0000}}ancient shrine {{0:3:FFFF}}that was\nwritten about in an old text.\n\"The {{0:3:0000}}shrine {{0:3:FFFF}}slumbers near the pedestal\non a snowy Gerudo peak.\"\n\nI believe I've arrived at the {{0:3:0000}}pedestal{{0:3:FFFF}}\nmentioned in the passage.{{5:0}}{{1:5:0300040005000002}}",
+      "tr": "Keşif Günlüğü: Birinci Gün\n\n\nEski bir metinde bahsedilen {{0:3:0000}}kadim\ntapınağı{{0:3:FFFF}} bulmak için bu karlı dağa\ngeldim.\n\"{{0:3:0000}}Tapınak{{0:3:FFFF}}, karlı Gerudo zirvesindeki\nkaidenin yakınında uyur.\"\n\nMetinde sözü geçen {{0:3:0000}}kaideye{{0:3:FFFF}} ulaştığıma\ninanıyorum.{{5:0}}{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "Discovery Log: Day Seven\n\n\nIt's been seven days since I arrived at\nthe pedestal mentioned in the ancient\ntexts.\nUnfortunately, I'm eating through my\nfood provisions more quickly than I\nanticipated.\nOn a brighter note, I've found an\nexplanation in the source text that may\nbe the key to this riddle.\n\"When the snowy mountain {{0:3:0000}}pedestal{{0:3:FFFF}}\nglows, cast a cold shadow onto its core.\"\n\nI noticed a faint glow to the {{0:3:0000}}pedestal {{0:3:FFFF}}for\na short while each day. But how to\n\"cast a cold shadow onto its core\"...?\nIt seems that this calls for further\nresearch here.{{5:0}}{{1:5:0300040005000002}}\n",
+      "tr": "Keşif Günlüğü: Yedinci Gün\n\n\nKadim metinlerde bahsedilen kaideye\nvaralı yedi gün oldu.\n\nNe yazık ki erzağımı tahmin ettiğimden\ndaha hızlı tüketiyorum.\n\nNeyse ki kaynak metinde bu bilmecenin\nanahtarı olabilecek bir açıklama buldum.\n\n\"Karlı dağın {{0:3:0000}}kaidesi{{0:3:FFFF}} parladığında,\nözüne soğuk bir gölge düşür.\"\n\n{{0:3:0000}}Kaidenin{{0:3:FFFF}} her gün kısa bir süre hafifçe\nparladığını fark ettim. Peki ama \"özüne\nsoğuk bir gölge düşürmek\" ne demek...?\nGörünüşe göre burada daha fazla\naraştırma yapmam gerekecek.{{5:0}}{{1:5:0300040005000002}}\n"
+    },
+    {
+      "label": "talk03",
+      "en": "Discovery Log: Day... I've lost count.\n\n\nI can feel that I'm a hair's breadth away\nfrom unlocking the secrets hidden within\nthe {{0:3:0000}}pedestal{{0:3:FFFF}}.\nI'm certain that \"{{0:3:0000}}casting{{0:3:FFFF}}\" and \"{{0:3:0000}}cold{{0:3:FFFF}}\"\nrefer to using a specific type of {{0:3:0000}}shadow{{0:3:FFFF}}.\n\nBut I've run out of food entirely, and I\ndoubt now that I ever had the tools to\ndo the job...whatever they might be.{{1:4:040005000101}}",
+      "tr": "Keşif Günlüğü: Gün... Sayıyı şaşırdım.\n\n\n{{0:3:0000}}Kaidede{{0:3:FFFF}} gizli sırları çözmeye kıl payı\nkaldığını hissediyorum.\n\n\"{{0:3:0000}}Düşürmek{{0:3:FFFF}}\" ve \"{{0:3:0000}}soğuk{{0:3:FFFF}}\" sözlerinin\nbelirli bir {{0:3:0000}}gölge{{0:3:FFFF}} türüne işaret\nettiğinden eminim.\nAma yiyeceğim tamamen tükendi; zaten bu\niş için gereken aletlere hiç sahip\nolmadığımdan da şüpheliyim... her neyseler.{{1:4:040005000101}}"
+    },
+    {
+      "label": "0000",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "0001",
+      "en": "Last page.",
+      "tr": "Son sayfa."
+    },
+    {
+      "label": "0002",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    },
+    {
+      "label": "0003",
+      "en": "Next page.",
+      "tr": "Sonraki sayfa."
+    },
+    {
+      "label": "0004",
+      "en": "Previous page.",
+      "tr": "Önceki sayfa."
+    },
+    {
+      "label": "0005",
+      "en": "Done.",
+      "tr": "Bitti."
+    }
+  ]
+}

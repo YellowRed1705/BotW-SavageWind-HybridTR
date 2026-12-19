@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_Zora015.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Now then...",
+      "tr": "Pekala şimdi..."
+    },
+    {
+      "label": "near01",
+      "en": "What's next...",
+      "tr": "Sırada ne var..."
+    },
+    {
+      "label": "near02",
+      "en": "The damage is minimal...",
+      "tr": "Hasar çok az..."
+    },
+    {
+      "label": "0000",
+      "en": "What's this statue?",
+      "tr": "Bu heykel ne?"
+    },
+    {
+      "label": "0001",
+      "en": "See ya.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0002",
+      "en": "That's right.",
+      "tr": "Doğru."
+    },
+    {
+      "label": "0003",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0004",
+      "en": "Yes, I'm curious.",
+      "tr": "Evet, merak ettim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}Are you...{{5:0}}a Hylian?{{1:4:020003000002}}",
+      "tr": "{{3:1:0006}}Sen...{{5:0}} bir Hylian mısın?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0004}}Ah! Then allow me to illuminate you...{{5:0}}\non the fearsome beast called {{0:3:0000}}Lynel{{0:3:FFFF}}.\n\nIt would be nice if seeing it discouraged\nreckless young Zora from venturing near.{{5:0}}\nBut I suppose that's wishful thinking...",
+      "tr": "{{3:1:0004}}Ah! Öyleyse seni {{0:3:0000}}Lynel{{0:3:FFFF}} denen o korkunç\ncanavar hakkında{{5:0}} aydınlatmama izin ver.\n\nKeşke onu görmek pervasız genç Zoraları\nyakınına gitmekten vazgeçirse.{{5:0}}\nGerçi bu biraz boş bir umut sanırım..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:000B}}Link!{{5:1}} I hear you appeased {{0:3:0200}}Ruta{{0:3:FFFF}}?\n\n\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}} is saved!{{5:1}} Now Lady Mipha\ncan rest in peace.",
+      "tr": "{{3:1:000B}}Link!{{5:1}} Duyduğuma göre {{0:3:0200}}Ruta'yı{{0:3:FFFF}}\nyatıştırmışsın?\n\n{{0:3:0200}}Zora Diyarı{{0:3:FFFF}} kurtuldu!{{5:1}} Artık Leydi Mipha\nhuzur içinde uyuyabilir."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}All of us, as well as Lady Mipha...",
+      "tr": "{{3:1:0001}}Leydi Mipha da dahil hepimiz..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0009}}We're all so grateful to you, Link.",
+      "tr": "{{3:1:0009}}Hepimiz sana çok minnettarız Link."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0006}}Are you the {{0:3:0200}}Hylian{{0:3:FFFF}}{{5:0}} that {{0:3:0000}}Prince Sidon{{0:3:FFFF}}\nbrought here?{{1:4:020003000002}}",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Prens Sidon'un{{0:3:FFFF}} buraya getirdiği\n{{0:3:0200}}Hylian{{0:3:FFFF}}{{5:0}} sen misin?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0602}}Good morning...",
+      "tr": "{{3:1:0602}}Günaydın..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}Link! The rain has stopped...\n\n\n{{3:1:0010}}Does this mean...{{5:0}}that {{0:3:0200}}Ruta{{0:3:FFFF}} has stopped\nas well?",
+      "tr": "{{3:1:0001}}Link! Yağmur dindi...\n\n\n{{3:1:0010}}Yoksa bu...{{5:0}} {{0:3:0200}}Ruta'nın{{0:3:FFFF}} da durduğu\nanlamına mı geliyor?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0602}}Hello...",
+      "tr": "{{3:1:0602}}Merhaba..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0602}}Good evening...",
+      "tr": "{{3:1:0602}}İyi akşamlar..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0602}}Yes?",
+      "tr": "{{3:1:0602}}Evet?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0010}}An obvious lie...",
+      "tr": "{{3:1:0010}}Apaçık bir yalan..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Oh, where are my manners? {{5:2}}I am Laflat.{{5:2}}\nI am the chief secretary for the\nroyal family.\n...",
+      "tr": "{{3:1:0004}}Ah, kabalığımı bağışla! {{5:2}}Ben Laflat.{{5:2}}\nKraliyet ailesinin başkatibiyim.\n\n..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B06}}Are you curious about this statue of\nLady Mipha?{{1:4:040001000001}}",
+      "tr": "{{3:1:0B06}}Leydi Mipha'nın bu heykelini mi merak\netmiştin?{{1:4:040001000001}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0012}}Well then...",
+      "tr": "{{3:1:0012}}Pekala öyleyse..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0006}}Is something amiss?{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Bir terslik mi var?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0004}}If you do not mind...{{5:0}}please allow me\nto explain.\n\nThis is a statue of the former\nZora Champion. {{5:0}}Her name was\nLady Mipha.\n{{3:1:000B}}She was as kind as she was beautiful...\n\n\nThey say her ability to heal wounded\nsoldiers was beyond compare.",
+      "tr": "{{3:1:0004}}Sakıncası yoksa...{{5:0}} açıklamama izin ver\nlütfen.\n\nBu, önceki Zora Şampiyonunun heykelidir. {{5:0}}\nAdı Leydi Mipha idi.\n\n{{3:1:000B}}Güzel olduğu kadar merhametliydi de...\n\n\nYaralı askerleri iyileştirme yeteneğinin\neşi benzeri olmadığı söylenir."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0010}}Those soldiers she healed...{{5:0}}they are old\nand decrepit now. But they remember.\n\nFor this reason, the elders of the domain\nall love Lady Mipha dearly.\n\nIf you would like to know more, I suggest\nyou try talking to one of them.",
+      "tr": "{{3:1:0010}}İyileştirdiği o askerler...{{5:0}} şimdi yaşlanıp\nelden ayaktan düştüler. Ama unutmadılar.\n\nBu yüzdendir ki diyarın yaşlıları\nLeydi Mipha'yı canlarından çok sever.\n\nDaha fazlasını öğrenmek istersen\nonlardan biriyle konuşmanı öneririm."
+    },
+    {
+      "label": "LookPicture",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}WAAAH?!{{0:2:6400}}\n\n\n{{3:1:0010}}*ahem* {{5:1}}My apologies... {{5:1}}That sound was\nnot very dignified, was it?\n\nP-pardon me... {{5:0}}I'm all better now.{{5:2}}\nThat {{0:3:0000}}Lynel{{0:3:FFFF}}... {{5:0}}How terrifying!\n\n{{3:1:0004}}One look at this, and I doubt anyone\nwould get any reckless ideas about\nvisiting {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}VAAAH?!{{0:2:6400}}\n\n\n{{3:1:0010}}*öhöm* {{5:1}}Çok özür dilerim... {{5:1}}Az önceki ses\nhiç de ağırbaşlı değildi, değil mi?\n\nB-bağışla beni... {{5:0}}Şimdi toparlandım.{{5:2}}\nŞu {{0:3:0000}}Lynel{{0:3:FFFF}}... {{5:0}}Ne kadar da dehşet verici!\n\n{{3:1:0004}}Buna bir kez bakan kimsenin {{0:3:0200}}Ploymus\nDağı'na{{0:3:FFFF}} gitmek gibi pervasızca bir\nfikre kapılacağını sanmam!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B10}}Sorry...{{5:0}} I'm in the middle of thinking\nabout something.\n\n{{0:2:5000}}It's on {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}...{{5:0}} *mumble mumble*{{0:2:6400}}",
+      "tr": "{{3:1:0B10}}Kusura bakma...{{5:0}} Şu an bir konu üzerinde\ndüşünüyorum.\n\n{{0:2:5000}}{{0:3:0200}}Ploymus Dağı'nda{{0:3:FFFF}}...{{5:0}} *mırıldanır*{{0:2:6400}}"
+    }
+  ]
+}

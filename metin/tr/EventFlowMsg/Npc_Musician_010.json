@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_010.msbt",
+  "entries": [
+    {
+      "label": "Talk08",
+      "en": "{{3:1:070B}}Ah, we meet yet again!{{5:0}}\nHow are you holding up?\n\n{{3:1:0B01}}In case you were wondering about the\nsong I perform at the stables,{{5:0}} there are\nmany theories about its origin.{{5:1}}\n{{3:1:0000}}But according to my teacher, it was a\nsong performed by the ancient hero\nto call to his horse companion.\n{{3:1:0109}}If you ever feel like hearing it, feel free\nto drop by.{{5:0}}\n\nAnyway, time to get back to it...{{5:1}}",
+      "tr": "{{3:1:070B}}Ah, bir kez daha karşılaştık!{{5:0}}\nNasıl gidiyor?\n\n{{3:1:0B01}}Ahırlarda çaldığım şarkıyı merak\nediyorsan{{5:0}} kökeni hakkında pek çok\nsöylenti var.{{5:1}}\n{{3:1:0000}}Ama ustamın dediğine göre bu, kadim\nkahramanın yoldaşı olan atını çağırmak\niçin çaldığı şarkıymış.\n{{3:1:0109}}Canın dinlemek isterse ne zaman\nolursa uğra.{{5:0}}\n\nNeyse, işimin başına döneyim...{{5:1}}"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    }
+  ]
+}

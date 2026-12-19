@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Gerudo_Ch_Helmet.msbt",
+  "entries": [
+    {
+      "label": "QL_Gerudo_Ch_Helmet_Name",
+      "en": "The Thunder Helm",
+      "tr": "Yıldırım Miğferi"
+    },
+    {
+      "label": "QL_Gerudo_Ch_Helmet_Desc",
+      "en": "The Thunder Helm has been passed down as\na prized treasure of the Gerudo since Urbosa's\ntime. It doesn't seem like they'll just give it to\nyou, but if you're able to {{0:3:0000}}solve all {{0:3:FFFF}}the town's\nproblems, they'll at least lend it to you.",
+      "tr": "Yıldırım Miğferi, Urbosa'nın zamanından beri\nGerudoların el üstünde tutulan bir hazinesi\nolarak kuşaktan kuşağa aktarılmış. Onu sana\nöylece verecek gibi değiller; ama kasabanın\n{{0:3:0000}}tüm sorunlarını çözebilirsen{{0:3:FFFF}} en azından\nödünç verecekler."
+    },
+    {
+      "label": "QL_Gerudo_Ch_Helmet_Finish",
+      "en": "You solved the problems of everyone in town!\n\nRiju gave you the Gerudo's symbol of\nfriendship, and you got the Thunder Helm!",
+      "tr": "Kasabadaki herkesin sorununu çözdün!\n\nRiju sana Gerudoların dostluk nişanesini verdi\nve Yıldırım Miğferi'ni aldın!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Kakariko_Ch_Cooking4.msbt",
+  "entries": [
+    {
+      "label": "QL_Kakariko_Ch_Cooking4_Name",
+      "en": "Koko's Specialty",
+      "tr": "Koko'nun Özel Tarifi"
+    },
+    {
+      "label": "QL_Kakariko_Ch_Cooking4_Desc",
+      "en": "Koko is trying to replicate the recipe for\nher mother's beloved honeyed apples,\nbut she's missing the essential\n{{0:3:0000}}courser bee honey{{0:3:FFFF}}. The {{0:3:0000}}courser bees{{0:3:FFFF}}\nare found in dangerous territory outside\nof the village, beyond her reach...",
+      "tr": "Koko, annesinin çok sevdiği ballı elma tarifini\nyeniden yapmaya çalışıyor ama en önemli\nmalzeme olan {{0:3:0000}}yaban arısı balı{{0:3:FFFF}} eksik.\n{{0:3:0000}}Yaban arıları{{0:3:FFFF}} köy dışındaki tehlikeli\nbölgelerde bulunduğu için onlara ulaşamıyor..."
+    },
+    {
+      "label": "QL_Kakariko_Ch_Cooking4_Finish",
+      "en": "When you handed over the courser bee honey,\nthe missing ingredient Koko needed for her\nmother's special dessert, she prepared the dish.\nA single taste brought back a flood of memories\nfor her, as tears of joy streamed down her face.\n\n　　\t{{0:3:0000}}/////Koko's Recipe Corner/////{{0:3:FFFF}}\n1 serving of Mother's honeyed apples:\n\nDip an apple in courser bee honey. Heat until\nready to be sliced and serve warm.",
+      "tr": "Koko'ya annesinin özel tatlısı için eksik olan\nyaban arısı balını verdiğinde hemen tatlıyı\nhazırladı. Tek bir lokma bile ona anılarını\ngeri getirdi ve yüzünden sevinç gözyaşları\nsüzüldü.\n\n {{0:3:0000}}/////Koko'nun Tarif Köşesi/////{{0:3:FFFF}}\n1 porsiyon Anne Usulü ballı elma:\n\nBir elmayı yaban arısı balına batır. Dilimlemeye\nhazır olana dek ısıt ve sıcak servis et."
+    }
+  ]
+}

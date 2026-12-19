@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_Goron011.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "♪",
+      "tr": "♪"
+    },
+    {
+      "label": "0000",
+      "en": "I'm a traveler.",
+      "tr": "Gezginim."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0003",
+      "en": "Where am I?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0004",
+      "en": "Where do you live?",
+      "tr": "Nerede yaşıyorsun?"
+    },
+    {
+      "label": "0005",
+      "en": "Something wrong?",
+      "tr": "Bir sorun mu var?"
+    },
+    {
+      "label": "0006",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}What's with you?{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Derdin ne senin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:000C}}Hmmm...",
+      "tr": "{{3:1:000C}}Hmmm..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}...{{5:0}}What?!\n\n\nYou're the one who approached ME!\nWhy would you just walk up and\nsay good-bye?!\n{{3:1:0000}}Heh. I like your style!{{5:2}} In fact,\nI'm gonna do you a favor and\naccept you as my student.",
+      "tr": "{{3:1:0700}}...{{5:0}}Ne?!\n\n\nYanıma gelen SENSİN!\nNeden durup dururken yanıma gelip\nhoşça kal diyorsun ki?!\n{{3:1:0000}}Heh. Tarzın hoşuma gitti!{{5:2}} Hatta sana\nbir iyilik yapıp seni öğrencim olarak\nkabul edeceğim."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}It's settled. I'm the professor, got it?{{5:0}}\nAnd I expect my students...{{5:0}}to lemme\nknow if they have any questions.{{1:8:020020004E00500043005F0047006F0072006F006E003000310031005F0059006F007500030022004E00500043005F0047006F0072006F006E003000310031005F004800650061007200040022004E00500043005F0047006F0072006F006E003000310031005F0048006F006D006500010000000003}}",
+      "tr": "{{3:1:0000}}Karar verildi. Profesör benim, anladın mı?{{5:0}}\nVe öğrencilerimden beklediğim...{{5:0}} bir soruları\nvarsa bana söylemeleridir.{{1:8:020020004E00500043005F0047006F0072006F006E003000310031005F0059006F007500030022004E00500043005F0047006F0072006F006E003000310031005F004800650061007200040022004E00500043005F0047006F0072006F006E003000310031005F0048006F006D006500010000000003}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}{{0:3:0200}}Slergo{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Slergo{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}Goron City.",
+      "tr": "{{3:1:0004}}Goron Şehri."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}{{0:3:0200}}The smithy{{0:3:FFFF}}'s place.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Demirci{{0:3:FFFF}}nin yeri."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0600}}Good mornin'...{{5:2}} I'm still sleepy,\nbut I always have time to answer\na student's questions.",
+      "tr": "{{3:1:0600}}Günaydın...{{5:2}} Hala uykuluyum ama\nbir öğrencinin sorularını yanıtlamaya\nher zaman vaktim vardır."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0600}}It's still hot today... Woof.{{5:2}}\nNow, listen closely, my student.",
+      "tr": "{{3:1:0600}}Bugün de hava çok sıcak... Of.{{5:2}}\nŞimdi dikkatle dinle öğrencim."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0022}}I'm pretty sleepy, but I'm always game to\nanswer a student's questions.",
+      "tr": "{{3:1:0022}}Epey uykum var ama bir öğrencinin\nsorularını yanıtlamaya her zaman varım."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Did ya wanna ask me somethin'?{{1:5:0500060001000002}}",
+      "tr": "{{3:1:0000}}Bana bir şey mi soracaktın?{{1:5:0500060001000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0600}}Hmm...",
+      "tr": "{{3:1:0600}}Hmm..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:030C}}I'm on my way home...",
+      "tr": "{{3:1:030C}}Eve gidiyorum..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}Hmph... {{5:1}}Hmph...",
+      "tr": "{{3:1:0001}}Hıh... {{5:1}}Hıh..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0010}}You again?{{5:2}} What's your problem?{{1:4:000001000001}}",
+      "tr": "{{3:1:0010}}Yine mi sen?{{5:2}} Derdin ne senin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Anything else?{{1:6:02000300040001000003}}",
+      "tr": "{{3:1:0000}}Başka bir şey var mı?{{1:6:02000300040001000003}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0004}}I'm just...{{5:0}}so happy to have a pupil who's\nso curious! Ask me anything you want,\nwhenever you want!",
+      "tr": "{{3:1:0004}}Böyle meraklı bir öğrencim olduğu için...{{5:0}}\no kadar mutluyum ki! İstediğin zaman,\nistediğin her şeyi sorabilirsin!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0004}}My pupil...{{5:2}} Your professor will provide\nany answers you seek.{{1:8:020020004E00500043005F0047006F0072006F006E003000310031005F0059006F007500030022004E00500043005F0047006F0072006F006E003000310031005F004800650061007200040022004E00500043005F0047006F0072006F006E003000310031005F0048006F006D006500010000000003}}",
+      "tr": "{{3:1:0004}}Öğrencim...{{5:2}} Profesörün aradığın\ntüm cevapları sana verecek.{{1:8:020020004E00500043005F0047006F0072006F006E003000310031005F0059006F007500030022004E00500043005F0047006F0072006F006E003000310031005F004800650061007200040022004E00500043005F0047006F0072006F006E003000310031005F0048006F006D006500010000000003}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{0:2:5000}}{{3:1:0001}}*smack...smack...*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0001}}*şapır... şupur...*{{0:2:6400}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0800}}I'm...answering my student's questions!",
+      "tr": "{{3:1:0800}}Ben... öğrencimin sorularını yanıtlıyorum!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0004}}I don't have any troubles.",
+      "tr": "{{3:1:0004}}Benim hiçbir derdim yok."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B01}}If you're lookin' for someone with issues,{{5:0}}\nBoss Bludo is in a fix because of his\nback pain...",
+      "tr": "{{3:1:0B01}}Derdi olan birini arıyorsan,{{5:0}}\nPatron Bludo bel ağrısı yüzünden\nzor durumda..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}It seems {{0:3:0200}}Boss{{0:3:FFFF}} Bludo's back pain got\nbetter all of a sudden... {{5:0}}It's a miracle!\nFinally, peace has returned to the land.",
+      "tr": "{{3:1:0000}}Görünüşe göre {{0:3:0200}}Patron{{0:3:FFFF}} Bludo'nun bel ağrısı\ndurup dururken geçmiş... {{5:0}}Tam bir mucize!\nSonunda bu diyara huzur geri döndü."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0322}}I was just about to go to bed...",
+      "tr": "{{3:1:0322}}Tam yatmaya gidiyordum..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}Need somethin' else?{{1:5:0500060001000002}}",
+      "tr": "{{3:1:0000}}Başka bir isteğin var mı?{{1:5:0500060001000002}}"
+    }
+  ]
+}

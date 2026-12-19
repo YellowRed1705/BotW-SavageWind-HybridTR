@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/Npc_TamourPlainHatago_003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "near01",
+      "en": "♪La laaa! La la laaaa!♪",
+      "tr": "♪La laaa! La la laaaa!♪"
+    },
+    {
+      "label": "near02",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0000",
+      "en": "What's up?",
+      "tr": "Ne var?"
+    },
+    {
+      "label": "0001",
+      "en": "Bye!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "label": "0002",
+      "en": "Tell me!",
+      "tr": "Söyle bakalım!"
+    },
+    {
+      "label": "0003",
+      "en": "Not really...",
+      "tr": "Pek sayılmaz..."
+    },
+    {
+      "label": "0004",
+      "en": "Dragonflies?",
+      "tr": "Yusufçuk mu?"
+    },
+    {
+      "label": "0005",
+      "en": "Wow...",
+      "tr": "Vay be..."
+    },
+    {
+      "label": "0006",
+      "en": "These are for you.",
+      "tr": "Bunlar senin için."
+    },
+    {
+      "label": "0007",
+      "en": "I like them.",
+      "tr": "Severim."
+    },
+    {
+      "label": "0008",
+      "en": "Huh?",
+      "tr": "Ha?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0600}}♪Heeeeey, mister!♪{{1:4:000001000001}}",
+      "tr": "{{3:1:0600}}♪Heeeeey, abi!♪{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}Pfffffbbbbbttt!{{5:0}}",
+      "tr": "{{3:1:0001}}Pfffffbbbbbttt!{{5:0}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0021}}So sleepy...",
+      "tr": "{{3:1:0021}}Çok uykum var..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}Hey, guess what! I have?{{5:0}} A SECRET!\n\n\nWanna know what it is?!{{1:4:020003000001}}",
+      "tr": "{{3:1:0001}}Hey, bil bakalım bende ne var?{{5:0}}\nBİR SIR!\n\nNe olduğunu bilmek ister misin?!{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0925}}Whaaaaaaat?!",
+      "tr": "{{3:1:0925}}Neeeeeee?!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0009}}♪Tee heeeee!♪{{5:0}}\nOK, I'm gonna tell you!\n\nReady? Here it cooooomes!",
+      "tr": "{{3:1:0009}}♪Hihiiii!♪{{5:0}}\nTamam, söyleyeceğim!\n\nHazır mısın? Geliyoooor!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0B22}}I'm too sleepy... {{5:0}}Let's talk when I'm\nall woken up.",
+      "tr": "{{3:1:0B22}}Çok uykum var...{{5:0}} İyice uyanınca\nkonuşalım."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0B22}}Too sleepy to talk... {{5:0}}Sorry.",
+      "tr": "{{3:1:0B22}}Konuşamayacak kadar uykuluyum...{{5:0}}\nÖzür dilerim."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0901}}I wasn't supposed to tell anyone that my\nbig sister, Jana,{{5:0}} loves {{0:3:0200}}armoranth{{0:3:FFFF}}.",
+      "tr": "{{3:1:0901}}Ablam Jana'nın{{5:0}} {{0:3:0200}}zırh otuna{{0:3:FFFF}} bayıldığını\nkimseye söylememem gerekiyordu."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0901}}Jana is gonna be mad at me again!",
+      "tr": "{{3:1:0901}}Jana bana yine kızacak!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0900}}Awww...",
+      "tr": "{{3:1:0900}}Aaah..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0701}}My big sister, Jana,{{5:0}} loves {{0:3:0200}}armoranth{{0:3:FFFF}}!",
+      "tr": "{{3:1:0701}}Ablam Jana{{5:0}} {{0:3:0200}}zırh otuna{{0:3:FFFF}} bayılır!"
+    },
+    {
+      "label": "talk12",
+      "en": "♪{{3:1:0000}}Oh! Hi, mister!♪",
+      "tr": "♪{{3:1:0000}}Aa! Merhaba abi!♪"
+    },
+    {
+      "label": "talk13",
+      "en": "...\n\n\n{{3:1:0A13}}Oh...{{5:0}} That was a secret, wasn't it?!",
+      "tr": "...\n\n\n{{3:1:0A13}}Ah...{{5:0}} O bir sırdı, değil mi?!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0700}}My big sister, Jana,{{5:0}} hates {{0:3:0200}}dragonflies{{0:3:FFFF}}!{{1:4:040005000002}}",
+      "tr": "{{3:1:0700}}Ablam Jana{{5:0}} {{0:3:0200}}yusufçuklardan{{0:3:FFFF}} nefret\neder!{{1:4:040005000002}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0101}}Yeah!\n\n\n{{3:1:0000}}I once saw pictures of a {{0:3:0200}}warm darner{{0:3:FFFF}},\na {{0:3:0200}}cold darner{{0:3:FFFF}}, and an {{0:3:0200}}electric darner{{0:3:FFFF}}\nin a book...\nBut when I showed them to Jana,{{5:0}}\nshe said their eyes were creepy\nand got mad.",
+      "tr": "{{3:1:0101}}Evet!\n\n\n{{3:1:0000}}Bir keresinde bir kitapta {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}},\n{{0:3:0200}}soğuk yusufçuk{{0:3:FFFF}} ve {{0:3:0200}}elektrikli yusufçuk{{0:3:FFFF}}\nresimleri görmüştüm...\nAma Jana'ya gösterince{{5:0}} gözlerinin\nürkütücü olduğunu söyleyip kızdı."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}But I think that's because the pictures\nwere all up close and stuff!{{5:2}} I bet real\nones are super cute!\n{{3:1:0701}}When I grow up,{{5:0}} I wanna travel the world{{5:0}}\nand meet some real {{0:3:0200}}dragonflies{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Ama bence resimler çok yakından çekildiği\niçin öyle!{{5:2}} Eminim gerçekleri süper\ntatlıdır!\n{{3:1:0701}}Büyüyünce{{5:0}} dünyayı gezip{{5:0}} gerçek\n{{0:3:0200}}yusufçuklarla{{0:3:FFFF}} tanışmak istiyorum!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0006}}Whaa{{5:0}}aaa{{5:0}}aat?!{{1:10:060001CD}}",
+      "tr": "{{3:1:0006}}Nee{{5:0}}eee{{5:0}}ee?!{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}Really? What is it? What is it?!\n\n\n...\n\n\n{{3:1:0A00}}{{0:2:7D00}}WOW! Real-life {{0:3:0200}}dragonflies{{0:3:FFFF}}!!\n\n\n{{3:1:0000}}{{0:2:6400}}Are these really for me?!",
+      "tr": "{{3:1:0001}}Cidden mi? Nedir? Nedir?!\n\n\n...\n\n\n{{3:1:0A00}}{{0:2:7D00}}VAY! Gerçek {{0:3:0200}}yusufçuklar{{0:3:FFFF}}!!\n\n\n{{3:1:0000}}{{0:2:6400}}Bunlar gerçekten benim için mi?!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0700}}Hey, Big Sis! Lookee, lookee!{{5:2}}\nIt's a real life {{0:3:0200}}warm darner{{0:3:FFFF}}!\n\nAnd a {{0:3:0200}}cold darner{{0:3:FFFF}} and an\n{{0:3:0200}}electric darner{{0:3:FFFF}} too!!\n\nI'll bring 'em over so you can see!",
+      "tr": "{{3:1:0700}}Hey, Abla! Bak, bak!{{5:2}}\nGerçek bir {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}}!\n\nBir {{0:3:0200}}soğuk yusufçuk{{0:3:FFFF}} ve bir de\n{{0:3:0200}}elektrikli yusufçuk{{0:3:FFFF}} var!!\n\nSen de gör diye yanına getiriyorum!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:000A}}♪Thanks so much for the {{0:3:0200}}dragonflies{{0:3:FFFF}}!♪",
+      "tr": "{{3:1:000A}}♪{{0:3:0200}}Yusufçuklar{{0:3:FFFF}} için çok teşekkürler!♪"
+    },
+    {
+      "label": "talk21",
+      "en": "{{0:2:7D00}}{{3:1:0A14}}HEY!{{5:0}} Cut it out!!{{0:2:6400}}{{1:3:5A000000}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A14}}HEY!{{5:0}} Kes şunu!!{{0:2:6400}}{{1:3:5A000000}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0606}}Do you like {{0:3:0200}}dragonflies{{0:3:FFFF}} too, mister?{{1:4:070003000001}}",
+      "tr": "{{3:1:0606}}Abi, sen de {{0:3:0200}}yusufçukları{{0:3:FFFF}} sever misin?{{1:4:070003000001}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:061A}}♪Awwwwwww!♪{{5:2}}\nTheir little eyes are SO cute!{{5:0}}\nAren't they?!\n{{3:1:0301}}But {{0:3:0200}}dragonflies{{0:3:FFFF}} live so far away from\nhere,{{5:0}} so I've never met one before.\n\n{{3:1:0101}}That's why I want{{5:0}} to travel the world\nwhen I grow up!{{5:0}} So I can meet lots\nand lots of {{0:3:0200}}dragonflies{{0:3:FFFF}}!",
+      "tr": "{{3:1:061A}}♪Ayyyyyy!♪{{5:2}}\nKüçücük gözleri ÇOK tatlı!{{5:0}}\nDeğil mi?!\n{{3:1:0301}}Ama {{0:3:0200}}yusufçuklar{{0:3:FFFF}} buradan çok uzakta\nyaşıyor,{{5:0}} o yüzden hiç tanışmadım.\n\n{{3:1:0101}}O yüzden büyüyünce{{5:0}} dünyayı gezmek\nistiyorum!{{5:0}} Bir sürü {{0:3:0200}}yusufçukla{{0:3:FFFF}}\ntanışabilmek için!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0600}}♪Yay! {{5:0}}It's the {{0:3:0200}}dragonfly{{0:3:FFFF}} guy!♪",
+      "tr": "{{3:1:0600}}♪Yaşasın!{{5:0}} {{0:3:0200}}Yusufçukçu{{0:3:FFFF}} abi gelmiş!♪"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0609}}Well, what about Jana?{{1:4:080003000002}}",
+      "tr": "{{3:1:0609}}Peki ya Jana?{{1:4:080003000002}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:071A}}♪Liar, liar! {{5:0}}Pants on FIRE!♪",
+      "tr": "{{3:1:071A}}♪Yalancı, yalancı!{{5:0}} Sana kimse inanmaz!♪"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0601}}Well, you did give her some\n{{0:3:0200}}armoranth{{0:3:FFFF}}, after all.\n\n♪That's so nice of you!♪{{5:2}}\nNow if only someone would give\nme some {{0:3:0200}}dragonflies{{0:3:FFFF}}!",
+      "tr": "{{3:1:0601}}Sonuçta ona biraz {{0:3:0200}}zırh otu{{0:3:FFFF}} verdin.\n\n\n♪Ne kadar düşüncelisin!♪{{5:2}}\nKeşke bana da birileri {{0:3:0200}}yusufçuk{{0:3:FFFF}}\nverse!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0901}}I wasn't supposed to tell anyone that my\nbig sister, Jana, {{5:0}}hates {{0:3:0200}}dragonflies{{0:3:FFFF}}...",
+      "tr": "{{3:1:0901}}Ablam Jana'nın{{5:0}} {{0:3:0200}}yusufçuklardan{{0:3:FFFF}} nefret\nettiğini kimseye söylememem gerekiyordu..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{0:2:7D00}}{{3:1:0A1F}}EEEEEEEK!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A1F}}İİİİİİK!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}♪My big sisters and the sheep{{5:0}} are all\ndoing just great!♪",
+      "tr": "{{3:1:0001}}♪Ablalarım da koyunlar da{{5:0}} harika\ndurumdalar!♪"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0109}}What an adorable horse!{{5:2}} Go talk to my\ndad if you want to register it.",
+      "tr": "{{3:1:0109}}Ne tatlı bir at!{{5:2}} Kayıt ettirmek\nistiyorsan babamla konuş."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0109}}What an adorable horse!{{5:2}} Go talk to my\ndad if you want to register it.",
+      "tr": "{{3:1:0109}}Ne tatlı bir at!{{5:2}} Kayıt ettirmek\nistiyorsan babamla konuş."
+    }
+  ]
+}

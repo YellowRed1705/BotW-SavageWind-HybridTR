@@ -1,0 +1,285 @@
+{
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "entries": [
+    {
+      "label": "Talk_44",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Champion's arms{{0:3:FFFF}} are treasures of\nthe Gerudo, much like the Thunder Helm.\n\nYou are perhaps the only Hylian ever\nto wield them.\n\nIf anything happens to them, you must\nlet me know immediately.{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şampiyonun silahları{{0:3:FFFF}}, tıpkı Yıldırım\nMiğferi gibi Gerudoların hazinesidir.\n\nOnları kuşanan ilk ve tek Hylian\nsensin belki de.\n\nBaşlarına bir şey gelirse bana derhal\nhaber vermelisin.{{1:4:060007000001}}"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}A lot happened, but... We are truly\nindebted to you.\n\nThe {{0:3:0200}}Champion's arms{{0:3:FFFF}} are treasures of\nthe Gerudo, much like the Thunder Helm.\n\nIf anything happens to them, you must\nlet me know immediately.{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Çok şey yaşandı ama... Sana gerçekten\nborçluyuz.\n\n{{0:3:0200}}Şampiyonun silahları{{0:3:FFFF}}, tıpkı Yıldırım\nMiğferi gibi Gerudoların hazinesidir.\n\nBaşlarına bir şey gelirse bana derhal\nhaber vermelisin.{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "About that...",
+      "tr": "O konuda..."
+    },
+    {
+      "label": "0007",
+      "en": "I'll be back!",
+      "tr": "Yine gelirim!"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0709}}What? Are you getting cold feet after\ndiscovering how precious these items\nare?\n{{3:1:0000}}You can relax. Though they may be\nprecious, it is within my power to remake\nthem, if needed.\n{{3:1:0B01}}I must have a {{0:3:0200}}diamond {{0:3:FFFF}}in order to make\none, however. Only one {{0:3:0200}}diamond{{0:3:FFFF}}, but\nthey are the highest quality of gems...\n{{3:1:0000}}They're just as precious as the\n{{0:3:0200}}Daybreaker{{0:3:FFFF}} or the {{0:3:0200}}Scimitar of the Seven{{0:3:FFFF}}!\nIt's best if you just try not to break them.",
+      "tr": "{{3:1:0709}}Ne? Bu eşyaların ne kadar değerli\nolduğunu öğrenince gözün mü korktu?\n\n{{3:1:0000}}Rahat ol. Değerli olsalar da gerekirse\nonları yeniden dövmek elimden gelir.\n\n{{3:1:0B01}}Ancak birini yapmak için bir {{0:3:0200}}elmas{{0:3:FFFF}}\ngerekir. Sadece bir {{0:3:0200}}elmas{{0:3:FFFF}} ama onlar\nen kıymetli mücevherlerdir...\n{{3:1:0000}}Tıpkı {{0:3:0200}}Şafak Söken{{0:3:FFFF}} ya da {{0:3:0200}}Yedilerin Palası{{0:3:FFFF}}\nkadar değerlidirler!\nEn iyisi onları kırmamaya çalış."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0000}}Don't bother with excuses—I can see it\nin your face. You've lost the\n{{0:3:0200}}Scimitar of the Seven{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Bahane uydurmaya kalkma, yüzünden\nokunuyor. {{0:3:0200}}Yedilerin Palası'nı{{0:3:FFFF}}\nkaybetmişsin."
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:0B01}}I can't believe you'd lose such a\nprecious item. Entrusted to you by\nthe {{0:3:0200}}chief{{0:3:FFFF}}, no less!\n{{3:1:0800}}I shouldn't be surprised.",
+      "tr": "{{3:1:0B01}}Böylesine değerli bir emaneti nasıl\nkaybedersin! Üstelik {{0:3:0200}}şef{{0:3:FFFF}} emanet\netmişti!\n{{3:1:0800}}Gerçi şaşırmamalıyım."
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0000}}...I suppose nothing is accomplished by\ndiscussing it further. {{5:1}}So what do you\nwant to do?\nTo make a {{0:3:0000}}Scimitar of the Seven{{0:3:FFFF}}, I'll\nneed {{0:3:0200}}one diamond{{0:3:FFFF}}, {{0:3:0200}}five flint{{0:3:FFFF}}, and a\n{{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}.{{1:4:080009000001}}",
+      "tr": "{{3:1:0000}}...Daha fazla konuşmanın bir faydası\nyok. {{5:1}}Ne yapmak istiyorsun?\n\nYeni bir {{0:3:0000}}Yedilerin Palası{{0:3:FFFF}} için {{0:3:0200}}bir elmas{{0:3:FFFF}},\n{{0:3:0200}}beş çakmaktaşı{{0:3:FFFF}} ve bir {{0:3:0200}}Gerudo Palası{{0:3:FFFF}}\ngerekir.{{1:4:080009000001}}"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0000}}Don't bother with excuses—I can see it\nin your eyes. You've lost the {{0:3:0200}}Daybreaker{{0:3:FFFF}}.\nThat's what's going on, right?",
+      "tr": "{{3:1:0000}}Bahane uydurma, gözlerinden belli.\n{{0:3:0200}}Şafak Söken'i{{0:3:FFFF}} kaybetmişsin.\nÖyle değil mi?"
+    },
+    {
+      "label": "Talk_26",
+      "en": "{{3:1:0000}}...I suppose nothing is accomplished by\ndiscussing it further. {{5:1}}So what do you\nwant to do?\nTo make another {{0:3:0000}}Daybreaker{{0:3:FFFF}}, I'll need\n{{0:3:0200}}one diamond{{0:3:FFFF}}, {{0:3:0200}}five flint{{0:3:FFFF}}, and\na {{0:3:0200}}Gerudo shield{{0:3:FFFF}}.{{1:4:080009000001}}",
+      "tr": "{{3:1:0000}}...Daha fazla konuşmanın bir faydası\nyok. {{5:1}}Ne yapmak istiyorsun?\n\nYeni bir {{0:3:0000}}Şafak Söken{{0:3:FFFF}} için {{0:3:0200}}bir elmas{{0:3:FFFF}},\n{{0:3:0200}}beş çakmaktaşı{{0:3:FFFF}} ve bir {{0:3:0200}}Gerudo Kalkanı{{0:3:FFFF}}\ngerekir.{{1:4:080009000001}}"
+    },
+    {
+      "label": "Talk_45",
+      "en": "{{3:1:0207}}You've lost the {{0:3:0000}}Daybreaker{{0:3:FFFF}}?{{5:2}}\nIs that what you're trying to say?{{5:2}}\n\n{{3:1:0800}}Ha! Did you think you could deceive\nme so easily?!{{5:2}}\n\nTake your falsehoods and go! Return to\nme if it really has been lost.",
+      "tr": "{{3:1:0207}}{{0:3:0000}}Şafak Söken'i{{0:3:FFFF}} mi kaybettin?{{5:2}}\nBunu mu söylemeye çalışıyorsun?{{5:2}}\n\n{{3:1:0800}}Ha! Beni bu kadar kolay kandırabileceğini\nmi sandın?!{{5:2}}\n\nYalanlarını al ve git! Gerçekten\nkaybolursa o zaman gel."
+    },
+    {
+      "label": "Talk_46",
+      "en": "{{3:1:0207}}You've lost the {{0:3:0000}}Scimitar of the Seven{{0:3:FFFF}}?{{5:2}}\nIs that what you're trying to say?{{5:2}}\n\n{{3:1:0800}}Ha! Did you think you could deceive\nme so easily?!{{5:2}}\n\nTake your falsehoods and go! Return to\nme if it really has been lost.",
+      "tr": "{{3:1:0207}}{{0:3:0000}}Yedilerin Palası'nı{{0:3:FFFF}} mı kaybettin?{{5:2}}\nBunu mu söylemeye çalışıyorsun?{{5:2}}\n\n{{3:1:0800}}Ha! Beni bu kadar kolay kandırabileceğini\nmi sandın?!{{5:2}}\n\nYalanlarını al ve git! Gerçekten\nkaybolursa o zaman gel."
+    },
+    {
+      "label": "Talk_47",
+      "en": "{{3:1:0207}}You've lost the {{0:3:0200}}Champion's arms{{0:3:FFFF}}?{{5:2}}\nIs that what you're trying to say?{{5:2}}\n\n{{3:1:0800}}Ha! Did you think you could deceive\nme so easily?!{{5:2}}\n\nTake your falsehoods and go! Return to\nme if it really has been lost.",
+      "tr": "{{3:1:0207}}{{0:3:0200}}Şampiyonun silahlarını{{0:3:FFFF}} mı kaybettin?{{5:2}}\nBunu mu söylemeye çalışıyorsun?{{5:2}}\n\n{{3:1:0800}}Ha! Beni bu kadar kolay kandırabileceğini\nmi sandın?!{{5:2}}\n\nYalanlarını al ve git! Gerçekten\nkaybolurlarsa o zaman gel."
+    },
+    {
+      "label": "Talk_49",
+      "en": "{{3:1:0207}}You've lost the {{0:3:0200}}Champion's arms{{0:3:FFFF}}?{{5:2}}\nIs that what you're trying to say?{{5:2}}\n\n{{3:1:0800}}Ha! Did you think you could deceive\nme so easily?!{{5:2}}\n\nThe {{0:3:0000}}Scimitar of the Seven{{0:3:FFFF}} has in fact\nnot been lost!\n\n{{3:1:0000}}Although... It does appear that you've\nlost the {{0:3:0000}}Daybreaker{{0:3:FFFF}}...",
+      "tr": "{{3:1:0207}}{{0:3:0200}}Şampiyonun silahlarını{{0:3:FFFF}} mı kaybettin?{{5:2}}\nBunu mu söylemeye çalışıyorsun?{{5:2}}\n\n{{3:1:0800}}Ha! Beni bu kadar kolay kandırabileceğini\nmi sandın?!{{5:2}}\n\n{{0:3:0000}}Yedilerin Palası{{0:3:FFFF}} aslında hiç\nkaybolmamış!\n\n{{3:1:0000}}Gerçi... {{0:3:0000}}Şafak Söken'i{{0:3:FFFF}} gerçekten\nkaybetmişsin gibi görünüyor..."
+    },
+    {
+      "label": "Talk_50",
+      "en": "{{3:1:0207}}You've lost the {{0:3:0200}}Champion's arms{{0:3:FFFF}}?{{5:2}}\nIs that what you're trying to say?{{5:2}}\n\n{{3:1:0800}}Ha! Did you think you could deceive\nme so easily?!{{5:2}}\n\nThe {{0:3:0000}}Daybreaker{{0:3:FFFF}} has in fact not been lost!\n\n\n{{3:1:0000}}Although... It does appear that you've\nlost the {{0:3:0000}}Scimitar of the Seven{{0:3:FFFF}}...",
+      "tr": "{{3:1:0207}}{{0:3:0200}}Şampiyonun silahlarını{{0:3:FFFF}} mı kaybettin?{{5:2}}\nBunu mu söylemeye çalışıyorsun?{{5:2}}\n\n{{3:1:0800}}Ha! Beni bu kadar kolay kandırabileceğini\nmi sandın?!{{5:2}}\n\n{{0:3:0000}}Şafak Söken{{0:3:FFFF}} aslında hiç kaybolmamış!\n\n\n{{3:1:0000}}Gerçi... {{0:3:0000}}Yedilerin Palası'nı{{0:3:FFFF}} gerçekten\nkaybetmişsin gibi görünüyor..."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0206}}Wh-what? Did you say...{{5:2}}\nYou've lost not only the {{0:3:0200}}Daybreaker{{0:3:FFFF}} but\nthe {{0:3:0200}}Scimitar of the Seven{{0:3:FFFF}} as well?",
+      "tr": "{{3:1:0206}}N-ne? Yoksa...{{5:2}}\nSadece {{0:3:0200}}Şafak Söken'i{{0:3:FFFF}} değil,\n{{0:3:0200}}Yedilerin Palası'nı{{0:3:FFFF}} da mı kaybettin?"
+    },
+    {
+      "label": "Talk_28",
+      "en": "{{3:1:0B12}}...I suppose nothing is accomplished by\ndiscussing it further.{{5:1}} I'm sure they\nprotected their master.\n{{3:1:0000}}Well, do you want me to make new ones\nfor you?{{1:6:02000300040005000303}}",
+      "tr": "{{3:1:0B12}}...Daha fazla konuşmanın bir faydası\nyok.{{5:1}} Eminim sahiplerini korurken\nkırılmışlardır.\n{{3:1:0000}}Ee, yenilerini yapmamı ister misin?{{1:6:02000300040005000303}}"
+    },
+    {
+      "label": "0008",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0009",
+      "en": "Maybe later.",
+      "tr": "Belki sonra."
+    },
+    {
+      "label": "0000",
+      "en": "Yes, please!",
+      "tr": "Evet, lütfen!"
+    },
+    {
+      "label": "0001",
+      "en": "No, thank you.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0002",
+      "en": "A Scimitar of the Seven.",
+      "tr": "Yedilerin Palası."
+    },
+    {
+      "label": "0003",
+      "en": "A Daybreaker.",
+      "tr": "Şafak Söken."
+    },
+    {
+      "label": "0004",
+      "en": "Make both!",
+      "tr": "İkisini de yap!"
+    },
+    {
+      "label": "0005",
+      "en": "Actually, never mind.",
+      "tr": "Aslında boş ver."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0000}}I am always here, protecting the {{0:3:0200}}chief{{0:3:FFFF}}.{{5:2}}\nCome see me anytime you have a\nquestion about the weapons.",
+      "tr": "{{3:1:0000}}Ben her zaman buradayım, {{0:3:0200}}şefi{{0:3:FFFF}} koruyorum.{{5:2}}\nSilahlarla ilgili bir sorun olursa\nistediğin zaman gel."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}Well? Show me the {{0:3:0200}}diamonds{{0:3:FFFF}}!{{5:2}}\n\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without enough of\nthe proper materials.",
+      "tr": "{{3:1:0000}}Ee? {{0:3:0200}}Elmasları{{0:3:FFFF}} göster bakalım!{{5:2}}\n\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_29",
+      "en": "{{3:1:0000}}Well? Where's the {{0:3:0200}}flint{{0:3:FFFF}}?{{5:2}}\n\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Ee? {{0:3:0200}}Çakmaktaşları{{0:3:FFFF}} nerede?{{5:2}}\n\n\n{{3:1:0B00}}Gerekli malzemeler olmadan sadece\nistemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_30",
+      "en": "{{3:1:0000}}Well? Where's the {{0:3:0200}}Gerudo shield{{0:3:FFFF}}?{{5:2}}\n\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Ee? {{0:3:0200}}Gerudo Kalkanı{{0:3:FFFF}} nerede?{{5:2}}\n\n\n{{3:1:0B00}}Gerekli malzemeler olmadan sadece\nistemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_31",
+      "en": "{{3:1:0000}}Well? Where's the {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}?{{5:2}}\n\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Ee? {{0:3:0200}}Gerudo Palası{{0:3:FFFF}} nerede?{{5:2}}\n\n\n{{3:1:0B00}}Gerekli malzemeler olmadan sadece\nistemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_32",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}diamonds{{0:3:FFFF}}\nor enough {{0:3:0200}}flint{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will\nallow me to craft something without\nenough of the proper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}elmasın{{0:3:FFFF}} veya {{0:3:0200}}çakmaktaşın{{0:3:FFFF}}\nyok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_33",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}diamonds{{0:3:FFFF}} or a\n{{0:3:0200}}Gerudo shield{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without enough of\nthe proper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}elmasın{{0:3:FFFF}} veya bir {{0:3:0200}}Gerudo\nKalkanı'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_34",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}diamonds{{0:3:FFFF}}\nor a {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without enough\nof the proper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}elmasın{{0:3:FFFF}} veya bir {{0:3:0200}}Gerudo\nPalası'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_35",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}flint{{0:3:FFFF}} or a\n{{0:3:0200}}Gerudo shield{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}çakmaktaşın{{0:3:FFFF}} veya bir {{0:3:0200}}Gerudo\nKalkanı'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_36",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}flint{{0:3:FFFF}} or a\n{{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}çakmaktaşın{{0:3:FFFF}} veya bir {{0:3:0200}}Gerudo\nPalası'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_38",
+      "en": "{{3:1:0000}}You don't have a {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}} or a\n{{0:3:0200}}Gerudo shield{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Ne bir {{0:3:0200}}Gerudo Palası'n{{0:3:FFFF}} var ne de\nbir {{0:3:0200}}Gerudo Kalkanı'n{{0:3:FFFF}}.\n\n{{3:1:0B00}}Gerekli malzemeler olmadan sadece\nistemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_42",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}flint{{0:3:FFFF}}, a\n{{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}, or a {{0:3:0200}}Gerudo shield{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}çakmaktaşın{{0:3:FFFF}}, {{0:3:0200}}Gerudo Palası'n{{0:3:FFFF}}\nveya {{0:3:0200}}Gerudo Kalkanı'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler olmadan sadece\nistemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_39",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}diamonds{{0:3:FFFF}},\nenough {{0:3:0200}}flint{{0:3:FFFF}}, or a {{0:3:0200}}Gerudo shield{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without enough\nof the proper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}elmasın{{0:3:FFFF}}, {{0:3:0200}}çakmaktaşın{{0:3:FFFF}} veya\n{{0:3:0200}}Gerudo Kalkanı'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_40",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}diamonds{{0:3:FFFF}},\nenough {{0:3:0200}}flint{{0:3:FFFF}}, or a {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without enough\nof the proper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}elmasın{{0:3:FFFF}}, {{0:3:0200}}çakmaktaşın{{0:3:FFFF}} veya\n{{0:3:0200}}Gerudo Palası'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_41",
+      "en": "{{3:1:0000}}You don't have enough {{0:3:0200}}diamonds{{0:3:FFFF}},\na {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}, or a {{0:3:0200}}Gerudo shield{{0:3:FFFF}}.\n\n{{3:1:0B00}}No amount of wishful thinking will allow\nme to craft something without enough\nof the proper materials.",
+      "tr": "{{3:1:0000}}Yeterince {{0:3:0200}}elmasın{{0:3:FFFF}}, {{0:3:0200}}Gerudo Palası'n{{0:3:FFFF}}\nveya {{0:3:0200}}Gerudo Kalkanı'n{{0:3:FFFF}} yok.\n\n{{3:1:0B00}}Gerekli malzemeler yeterince olmadan\nsadece istemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_37",
+      "en": "{{3:1:0510}}You don't have enough of any of the\nmaterials I need...\n\n{{3:1:0000}}No amount of wishful thinking will allow\nme to craft something without the\nproper materials.",
+      "tr": "{{3:1:0510}}İhtiyacım olan malzemelerin hiçbirinden\nyeterince yok...\n\n{{3:1:0000}}Gerekli malzemeler olmadan sadece\nistemekle hiçbir şey dövemem."
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0000}}The {{0:3:0000}}Scimitar of the Seven{{0:3:FFFF}}, huh?\nTo make it, I'll need {{0:3:0200}}one{{0:3:FFFF}} {{0:3:0200}}diamond{{0:3:FFFF}}, {{0:3:0200}}five{{0:3:FFFF}}\npieces of {{0:3:0200}}flint{{0:3:FFFF}}, and a {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}.{{1:4:000001000101}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Yedilerin Palası{{0:3:FFFF}}, öyle mi?\nYapmak için {{0:3:0200}}bir{{0:3:FFFF}} {{0:3:0200}}elmas{{0:3:FFFF}}, {{0:3:0200}}beş{{0:3:FFFF}} parça\n{{0:3:0200}}çakmaktaşı{{0:3:FFFF}} ve bir {{0:3:0200}}Gerudo Palası{{0:3:FFFF}} gerekir.{{1:4:000001000101}}"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0000}}The {{0:3:0000}}Daybreaker{{0:3:FFFF}}, huh? To make it, I'll\nneed {{0:3:0200}}one{{0:3:FFFF}} {{0:3:0200}}diamond{{0:3:FFFF}}, {{0:3:0200}}five{{0:3:FFFF}} pieces of {{0:3:0200}}flint{{0:3:FFFF}},\nand a {{0:3:0200}}Gerudo shield{{0:3:FFFF}}.{{1:4:000001000101}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Şafak Söken{{0:3:FFFF}}, öyle mi? Yapmak için\n{{0:3:0200}}bir{{0:3:FFFF}} {{0:3:0200}}elmas{{0:3:FFFF}}, {{0:3:0200}}beş{{0:3:FFFF}} parça {{0:3:0200}}çakmaktaşı{{0:3:FFFF}}\nve bir {{0:3:0200}}Gerudo Kalkanı{{0:3:FFFF}} gerekir.{{1:4:000001000101}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0000}}In that case, I'll need {{0:3:0200}}two diamonds{{0:3:FFFF}}, {{0:3:0200}}ten{{0:3:FFFF}}\npieces of {{0:3:0200}}flint{{0:3:FFFF}}, a {{0:3:0200}}Gerudo scimitar{{0:3:FFFF}}, and a\n{{0:3:0200}}Gerudo shield{{0:3:FFFF}}.{{1:4:000005000101}}",
+      "tr": "{{3:1:0000}}O halde {{0:3:0200}}iki elmas{{0:3:FFFF}}, {{0:3:0200}}on{{0:3:FFFF}} parça\n{{0:3:0200}}çakmaktaşı{{0:3:FFFF}}, bir {{0:3:0200}}Gerudo Palası{{0:3:FFFF}} ve bir\n{{0:3:0200}}Gerudo Kalkanı{{0:3:FFFF}} gerekir.{{1:4:000005000101}}"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0000}}OK, I'll take those materials now. Wait\nhere for a little bit.",
+      "tr": "{{3:1:0000}}Pekala, malzemeleri alıyorum.\nBurada biraz bekle."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0000}}Thanks for waiting.{{5:2}}\nThis is your new {{0:3:0200}}Scimitar of the Seven{{0:3:FFFF}}.\nTake care of it.",
+      "tr": "{{3:1:0000}}Beklediğin için sağ ol.{{5:2}}\nİşte yeni {{0:3:0200}}Yedilerin Palası{{0:3:FFFF}}.\nOna iyi bak."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0000}}Thanks for waiting.{{5:2}}\nThis is your new {{0:3:0200}}Daybreaker{{0:3:FFFF}}.\nTake care of it.",
+      "tr": "{{3:1:0000}}Beklediğin için sağ ol.{{5:2}}\nİşte yeni {{0:3:0200}}Şafak Söken{{0:3:FFFF}}.\nOna iyi bak."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0000}}Thanks for waiting.{{5:2}}\nHere are your new {{0:3:0200}}Scimitar of the Seven{{0:3:FFFF}}\nand {{0:3:0200}}Daybreaker{{0:3:FFFF}}. Take care of them.",
+      "tr": "{{3:1:0000}}Beklediğin için sağ ol.{{5:2}}\nİşte yeni {{0:3:0200}}Yedilerin Palası{{0:3:FFFF}} ve\n{{0:3:0200}}Şafak Söken{{0:3:FFFF}}. Onlara iyi bak."
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:000B}}You did amazing work!\nI believe I speak for everyone when I\nsay thank you!{{5:2}}\nNow, go ahead and take what awaits you\nin those treasure chests there.\n\nMove quickly. We are indebted to you,\nbut that doesn't mean you can make the\nchief wait forever.",
+      "tr": "{{3:1:000B}}Olağanüstü iş çıkardın!\nHerkes adına teşekkür ediyorum!{{5:2}}\n\nŞimdi git ve şuradaki hazine sandıklarında\nseni bekleyenleri al.\n\nÇabuk ol. Sana borçlu olsak da şefi\nsonsuza dek bekletemezsin."
+    },
+    {
+      "label": "Talk_43",
+      "en": "{{3:1:0000}}If you ever find yourself in trouble, you\nare always welcome to come here.\nEveryone in this town is your ally now.\nHowever, you still mustn't let anyone\ndiscover that you are actually a voe.",
+      "tr": "{{3:1:0000}}Ne zaman dara düşsen buraya her zaman\ngelebilirsin. Bu kasabadaki herkes\nartık senin müttefikindir.\nYine de voe olduğunu kimsenin\nöğrenmemesine dikkat etmelisin."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Put away your weapon!",
+      "tr": "Silahını indir!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Rude!",
+      "tr": "Terbiyesiz!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Think you can take me?",
+      "tr": "Beni alt edebileceğini mi sandın?"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "A surprise attack?!",
+      "tr": "Baskın mı?!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Put the fire out!",
+      "tr": "Ateşi söndür!"
+    },
+    {
+      "label": "Raimei_CK_001",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}Thunder Helm{{0:3:FFFF}} is a treasure of the\nGerudo that even I have never laid\nhands on... \n{{3:1:0000}}If I'm being honest, I do feel a twinge of\nenvy toward you...\n\nBut you've not only restored happiness\nto our people...you've brought that\nsame happiness to the chief, as well.\nThis was a task beyond my abilities...{{5:1}}\nIt only makes sense that the chief would\nentrust you with such a treasured item.\n{{3:1:0800}}Having said that, should anything happen\nto that helm, I will never forgive you!{{5:1}}\nBear that in mind!",
+      "tr": "{{3:1:0B00}}O {{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}}, benim bile elimi\nsürmediğim bir Gerudo hazinesidir...\n\n{{3:1:0000}}Dürüst olmak gerekirse seni biraz\nkıskanmıyor değilim...\n\nAma sadece halkımıza değil, şefimize de\nmutluluğu geri getirdin.\n\nBu benim gücümü aşan bir görevdi...{{5:1}}\nŞefin böylesi bir hazineyi sana emanet\netmesi gayet doğal.\n{{3:1:0800}}Yine de o miğfere bir şey olursa seni\nasla affetmem!{{5:1}} Bunu aklından çıkarma!"
+    }
+  ]
+}

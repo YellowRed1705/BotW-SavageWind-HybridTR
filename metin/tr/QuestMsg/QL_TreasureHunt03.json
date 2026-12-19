@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt03.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt03_Name",
+      "en": "EX Ancient Horse Rumors",
+      "tr": "EX Kadim At Söylentileri"
+    },
+    {
+      "label": "QL_TreasureHunt03_Desc",
+      "en": "Rumor has it there's a bridle that enhances a\nhorse's skill and a saddle that can summon\nyour horse right to you. Does this supposed\nancient horse gear really exist?\n\nApparently {{0:3:0000}}Highland Stable{{0:3:FFFF}} has a copy of\nSuper Rumor Mill EX, which details some\nrumors about this rare horse gear.",
+      "tr": "Söylentilere göre atın becerisini artıran bir\ndizgin ile atını anında yanına çağırabilen bir\neyer varmış. Sözü edilen bu kadim at ekipmanı\ngerçekten var mı?\n\nGörünüşe göre {{0:3:0000}}Yayla Ahırı'nda{{0:3:FFFF}}, bu nadir at\nekipmanıyla ilgili söylentileri anlatan Süper\nSöylenti Dergisi EX'in bir kopyası var."
+    },
+    {
+      "label": "QL_TreasureHunt03_Step01",
+      "en": "You read Super Rumor Mill EX: Volume 3!\nAccording to this special issue, there's a bridle\nthat enhances your horse's skill and a saddle\nthat summons your horse to your side.\nOne is supposedly {{0:3:0000}}under a cherry blossom tree\nat a mountain where creatures gather{{0:3:FFFF}}, and the\nother is {{0:3:0000}}at a spring where a horse spirit resides{{0:3:FFFF}}.\n\nIf you believe the rumors, try to find\nthe hidden treasure!\nTreasure chests remaining: {{0:3:0000}}{{2:2:360054007200650061007300750072006500480075006E007400300033005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}",
+      "tr": "Süper Söylenti Dergisi EX: 3. Sayı'yı okudun!\nBu özel sayıya göre, atının becerisini artıran\nbir dizgin ile atını yanına çağıran bir eyer\nvarmış. Biri güya {{0:3:0000}}canlıların toplandığı bir\ndağdaki kiraz çiçeği ağacının altında{{0:3:FFFF}}, diğeri\nise {{0:3:0000}}bir at ruhunun yaşadığı pınardaymış{{0:3:FFFF}}.\n\nSöylentilere inanıyorsan gizli hazineyi bulmaya\nçalış!\nKalan hazine sandığı: {{0:3:0000}}{{2:2:360054007200650061007300750072006500480075006E007400300033005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_TreasureHunt03_Finish",
+      "en": "You found the {{0:3:0000}}ancient horse gear{{0:3:FFFF}} at\nSatori Mountain and Malanya Spring!\n\nEquip your horse with the Ancient Bridle for a\nlonger-lasting gallop. Equip the Ancient Saddle\nand your horse will come running whenever\nyou call, no matter how far you are.\nBelieving those rumors really paid off!",
+      "tr": "Satori Dağı'nda ve Malanya Pınarı'nda {{0:3:0000}}kadim\nat ekipmanını{{0:3:FFFF}} buldun!\n\nAtına Kadim Dizgin'i takarsan daha uzun süre\ndörtnala koşabilir. Kadim Eyer'i takarsan da\nne kadar uzakta olursan ol, çağırdığında atın\nkoşarak yanına gelir.\nBu söylentilere inanmak gerçekten işe yaradı!"
+    }
+  ]
+}

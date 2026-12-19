@@ -1,0 +1,155 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain001.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Morning!",
+      "tr": "Günaydın!"
+    },
+    {
+      "label": "0001",
+      "en": "G'day!",
+      "tr": "İyi günler!"
+    },
+    {
+      "label": "0002",
+      "en": "Evening!",
+      "tr": "İyi akşamlar!"
+    },
+    {
+      "label": "0003",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0005",
+      "en": "Cool!",
+      "tr": "Harika!"
+    },
+    {
+      "label": "0006",
+      "en": "Whoa.",
+      "tr": "Vay canına."
+    },
+    {
+      "label": "0007",
+      "en": "Flight Range?",
+      "tr": "Uçuş Alanı mı?"
+    },
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0702}}Morning!{{1:5:0000020003000002}}",
+      "tr": "{{3:1:0702}}Günaydın!{{1:5:0000020003000002}}"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0702}}Good day!{{1:5:0100020003000002}}",
+      "tr": "{{3:1:0702}}İyi günler!{{1:5:0100020003000002}}"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0702}}Evening!{{1:5:0200000003000002}}",
+      "tr": "{{3:1:0702}}İyi akşamlar!{{1:5:0200000003000002}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:000A}}Good response!\n\n\n\"Great kids are great greeters.\"\nThat's what my {{0:3:0200}}dad{{0:3:FFFF}} always says!",
+      "tr": "{{3:1:000A}}Aferin!\n\n\n\"Harika çocuklar harika selam verir.\"\n{{0:3:0200}}Babam{{0:3:FFFF}} hep böyle der!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0414}}What? {{5:0}}That's a weird way to greet\nsomeone!",
+      "tr": "{{3:1:0414}}Ne?{{5:0}} Bu ne biçim selamlaşma öyle!"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0002}}Yo! {{5:0}}It's you!",
+      "tr": "{{3:1:0002}}Hey!{{5:0}} Sensin!"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0002}}Yo! {{5:0}}It's the weird-greeting guy!",
+      "tr": "{{3:1:0002}}Hey!{{5:0}} Tuhaf selam veren abi!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0700}}It's really fun!",
+      "tr": "{{3:1:0700}}Gerçekten çok eğlenceli!"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0001}}Oh, listen to this! {{5:0}}{{0:3:0200}}Dad{{0:3:FFFF}} promised he'd\nplay with me later!{{1:4:050006000002}}",
+      "tr": "{{3:1:0001}}Bak ne diyeceğim!{{5:0}} {{0:3:0200}}Babam{{0:3:FFFF}} sonra\nbenimle oynayacağına söz verdi!{{1:4:050006000002}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0021}}Zzz...{{5:1}} {{0:3:0200}}Dad{{0:3:FFFF}}?",
+      "tr": "{{3:1:0021}}Zzz...{{5:1}} {{0:3:0200}}Baba{{0:3:FFFF}}?"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0922}}*yawn*{{5:2}}\nNight night...",
+      "tr": "{{3:1:0922}}*esner*{{5:2}}\nİyi geceler..."
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0101}}Totally! {{5:0}}Spread your wings at the\n{{0:3:0200}}Flight Range{{0:3:FFFF}}{{5:1}} and it's like...FWOOSH! {{5:1}}\nYou go flying way high!{{1:4:070006000001}}",
+      "tr": "{{3:1:0101}}Hem de nasıl!{{5:0}} {{0:3:0200}}Uçuş Alanı'nda{{0:3:FFFF}} kanatlarını\nbir açıyorsun,{{5:1}} sonra... VUUUŞ!{{5:1}}\nGöklere fırlıyorsun!{{1:4:070006000001}}"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0A00}}Whoa! Where are your clothes?! {{5:2}}\nMOM!",
+      "tr": "{{3:1:0A00}}Vay! Kıyafetlerin nerede senin?!{{5:2}}\nANNEEE!"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0000}}That place over there with the flag is the\n{{0:3:0200}}Flight Range{{0:3:FFFF}}!\n\n{{3:1:0109}}I hope {{0:3:0200}}Dad{{0:3:FFFF}} comes back soon!{{5:0}}\nI want to go play there!",
+      "tr": "{{3:1:0000}}Şu bayraklı yer {{0:3:0200}}Uçuş Alanı{{0:3:FFFF}}!\n\n{{3:1:0109}}Umarım {{0:3:0200}}babam{{0:3:FFFF}} çabuk döner!{{5:0}}\nOrada oyun oynamak istiyorum!"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0000}}But he says he's gotten a lot better, so\nhe'll be able to take me flying again\nsoon!",
+      "tr": "{{3:1:0000}}Ama çok daha iyi olduğunu söyledi, yakında\nbeni yine uçmaya götürebilecekmiş!"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0000}}It sounds like {{0:3:0200}}Dad{{0:3:FFFF}}'s feeling a lot better!\n\n\nHe says he'll be able to take me to the\n{{0:3:0200}}Flight Range{{0:3:FFFF}} soon!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Babam{{0:3:FFFF}} çok daha iyi hissediyormuş!\n\n\nYakında beni {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürebilecekmiş!"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0001}}{{0:3:0200}}Dad {{0:3:FFFF}}promised he'd play with me at the\n{{0:3:0200}}Flight Range {{0:3:FFFF}}when he gets back!{{1:4:070006000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Babam{{0:3:FFFF}} dönünce benimle {{0:3:0200}}Uçuş Alanı'nda{{0:3:FFFF}}\noynayacağına söz verdi!{{1:4:070006000001}}"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0101}}{{0:3:0200}}Dad {{0:3:FFFF}}finally came back from work!\n\n\n{{3:1:0301}}But it sounds like he got hurt...",
+      "tr": "{{3:1:0101}}{{0:3:0200}}Babam{{0:3:FFFF}} sonunda işten döndü!\n\n\n{{3:1:0301}}Ama galiba yaralanmış..."
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:011A}}♪Soon soon!♪ \n♪Soon soon!♪{{5:2}}\n♪{{0:3:0200}}Dad{{0:3:FFFF}}'s coming back sooooooooooon!♪",
+      "tr": "{{3:1:011A}}♪Yakında, yakında!♪\n♪Yakında, yakında!♪{{5:2}}\n♪{{0:3:0200}}Babam{{0:3:FFFF}} dönüyor yakındaaaa!♪"
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:011A}}♪La lala{{5:0}} hmm {{5:0}}hmmmmmm...♪",
+      "tr": "{{3:1:011A}}♪La lala{{5:0}} hım{{5:0}} hımmmm...♪"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0101}}Come back later and play with me!",
+      "tr": "{{3:1:0101}}Sonra yine gel de oynayalım!"
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:0700}}Really, Dad?!{{5:1}} YAAAAAAAAAY!",
+      "tr": "{{3:1:0700}}Gerçekten mi baba?!{{5:1}} YAŞASIIIIN!"
+    },
+    {
+      "label": "Talk_24",
+      "en": "{{3:1:0700}}Hey, guy!{{5:0}}\nCome play with us at the {{0:3:0200}}Flight Range {{0:3:FFFF}}\nsometime!",
+      "tr": "{{3:1:0700}}Hey, abi!{{5:0}}\nBir ara {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} gel de\nbizimle oyna!"
+    }
+  ]
+}

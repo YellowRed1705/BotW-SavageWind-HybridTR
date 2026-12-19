@@ -1,0 +1,175 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage021.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "HYAH!",
+      "tr": "HİYAA!"
+    },
+    {
+      "label": "near01",
+      "en": "Ah!",
+      "tr": "Ah!"
+    },
+    {
+      "label": "near02",
+      "en": "Hrm...",
+      "tr": "Hım..."
+    },
+    {
+      "label": "near03",
+      "en": "Retreat!",
+      "tr": "Geri çekilin!"
+    },
+    {
+      "label": "near04",
+      "en": "Grrr...",
+      "tr": "Grrr..."
+    },
+    {
+      "label": "0000",
+      "en": "Urk!",
+      "tr": "Hık!"
+    },
+    {
+      "label": "0001",
+      "en": "Bye.",
+      "tr": "Güle güle."
+    },
+    {
+      "label": "0002",
+      "en": "What?",
+      "tr": "Ne var?"
+    },
+    {
+      "label": "0003",
+      "en": "Sorry! Sorry!",
+      "tr": "Pardon! Pardon!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0709}}I'm talking about a part-time job,\ndon'tcha get it?\n\n{{3:1:0000}}My pop told me{{5:0}} that the {{0:3:0200}}director{{0:3:FFFF}} puts\npeople to work carrying the {{0:3:0200}}blue flame{{0:3:FFFF}}!",
+      "tr": "{{3:1:0709}}Yarı zamanlı işten bahsediyorum, çakmadın\nmı hala?\n\n{{3:1:0000}}Babam söyledi,{{5:0}} {{0:3:0200}}müdür{{0:3:FFFF}} insanları {{0:3:0200}}Mavi Alev{{0:3:FFFF}}\ntaşıma işinde çalıştırıyormuş!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0604}}If you're holding that now, that means...{{1:4:000001000001}}",
+      "tr": "{{3:1:0604}}Şu an onu elinde tuttuğuna göre bu demek\noluyor ki...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0109}}You're doing a part-time job or\nsomething?\n\n{{3:1:0000}}My pop told me{{5:0}} Granny Purah puts\npeople to work carrying the {{0:3:0200}}blue flame{{0:3:FFFF}}!",
+      "tr": "{{3:1:0109}}Yarı zamanlı bir işte falan mı çalışıyorsun?\n\n\n{{3:1:0000}}Babam söyledi,{{5:0}} Purah Nine insanları\n{{0:3:0200}}Mavi Alev{{0:3:FFFF}} taşıma işinde çalıştırıyormuş!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0109}}Hey... {{5:0}}How much do you have on you? {{5:2}}\nI wanna work for you!",
+      "tr": "{{3:1:0109}}Hey... {{5:0}}Üstünde ne kadar para var? {{5:2}}\nSenin yanında çalışmak istiyorum!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:070B}}I wanna work! I wanna work! {{5:0}}\nHow about I work for you?",
+      "tr": "{{3:1:070B}}Çalışmak istiyorum! Çalışmak istiyorum! {{5:0}}\nSenin yanında çalışsam nasıl olur?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0109}}Don't try to pull a fast one on me! \nYou have a part-time job, right?",
+      "tr": "{{3:1:0109}}Beni kandırmaya çalışma! Yarı zamanlı\niş buldun kendine, değil mi?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0003}}Hey, Azu! How are things over there?!",
+      "tr": "{{3:1:0003}}Hey, Azu! O tarafta durumlar nasıl?!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:2:5000}}{{3:1:0900}}No luck! {{5:2}}Nothing's coming up over here!{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0900}}Tık yok! {{5:2}}Burada hiçbir şey görünmüyor!{{0:2:6400}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0003}}Azu!! {{5:0}}Wanna go see if it's true about the\n{{0:3:0000}}little girl{{0:3:FFFF}}?!",
+      "tr": "{{3:1:0003}}Azu!! {{5:0}}Gidip şu {{0:3:0000}}küçük kız{{0:3:FFFF}} meselesi doğru\nmu diye bakalım mı?!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{0:2:5000}}{{3:1:0003}}{{0:2:6400}}Hmm... {{5:0}}My ma says I shouldn't get too\nclose{{5:0}} to the research lab...",
+      "tr": "{{0:2:5000}}{{3:1:0003}}{{0:2:6400}}Hım... {{5:0}}Annem araştırma laboratuvarına\nfazla yaklaşmamamı{{5:0}} tembihledi..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0800}}Whatcha want?{{5:0}} Stay outta my way!",
+      "tr": "{{3:1:0800}}Ne istiyorsun?{{5:0}} Çekil yolumdan!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0800}}What?! {{5:0}}Don't follow me!",
+      "tr": "{{3:1:0800}}Ne var?! {{5:0}}Takip etme beni!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Got more clues today, but they're secret!{{5:1}}\nAnd now it's bedtime! I'm going to sleep!",
+      "tr": "{{3:1:0000}}Bugün yeni ipuçları topladım ama hepsi sır!{{5:1}}\nŞimdi uyku vakti! Yatmaya gidiyorum!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0800}}Tomorrow it's back to the expedition!",
+      "tr": "{{3:1:0800}}Yarın keşif seferine kaldığımız yerden devam!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0021}}Graaah...",
+      "tr": "{{3:1:0021}}Hırrraağ..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0021}}Snnnrrmm... {{5:0}}Zzz... {{5:1}}Nnggg... {{5:1}}\nA {{0:3:0000}}girl from the Sheikah tribe{{0:3:FFFF}}... {{5:0}}Zzz...",
+      "tr": "{{3:1:0021}}Hoooorrmm... {{5:0}}Zzz... {{5:1}}Nnggg... {{5:1}}\n{{0:3:0000}}Sheikah kabilesinden bir kız{{0:3:FFFF}}... {{5:0}}Zzz..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0B00}}A {{0:3:0000}}girl from the Sheikah tribe{{0:3:FFFF}}... {{5:0}}\nIs there really one there?",
+      "tr": "{{3:1:0B00}}{{0:3:0000}}Sheikah kabilesinden bir kız{{0:3:FFFF}}... {{5:0}}\nOrada gerçekten öyle biri var mı?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0B00}}A {{0:3:0000}}girl from the Sheikah tribe{{0:3:FFFF}}... {{5:0}}\nI don't see any around here...",
+      "tr": "{{3:1:0B00}}{{0:3:0000}}Sheikah kabilesinden bir kız{{0:3:FFFF}}... {{5:0}}\nBuralarda hiç kimseyi göremiyorum..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{0:2:7D00}}{{3:1:0800}}Hey!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}Hey!{{0:2:6400}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{0:2:7D00}}{{3:1:0800}}You!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}Sen!{{0:2:6400}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0800}}I can't see if you're standing there! {{5:2}}\nMove!{{1:8:FFFF0000FFFF000002000000030000000003}}",
+      "tr": "{{3:1:0800}}Orada dikilirsen göremem ki! {{5:2}}\nÇekil!{{1:8:FFFF0000FFFF000002000000030000000003}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0800}}I can't see! {{5:2}}Move!{{1:8:FFFF0000FFFF000002000000030000000003}}",
+      "tr": "{{3:1:0800}}Göremiyorum! {{5:2}}Çekil!{{1:8:FFFF0000FFFF000002000000030000000003}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0801}}Hmph!",
+      "tr": "{{3:1:0801}}Hıh!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0609}}The {{0:3:0000}}girl from the Sheikah tribe{{0:3:FFFF}}!\n\n\n{{0:2:5000}}Um, I mean...{{0:2:6400}}\n\n\n{{3:1:0800}}If I told you, I wouldn't be much of a spy,\nwould I?{{5:2}} Don't make me tell you!",
+      "tr": "{{3:1:0609}}{{0:3:0000}}Sheikah kabilesinden gelen kız{{0:3:FFFF}}!\n\n\n{{0:2:5000}}Şey, yani...{{0:2:6400}}\n\n\n{{3:1:0800}}Sana söylersem ne biçim casus olurum,\ndeğil mi?{{5:2}} Ağzımdan laf almaya çalışma!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{0:2:5000}}{{3:1:0900}}No luck over here!{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0900}}Burada da tık yok!{{0:2:6400}}"
+    }
+  ]
+}

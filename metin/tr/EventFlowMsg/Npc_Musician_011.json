@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_011.msbt",
+  "entries": [
+    {
+      "label": "Talk08",
+      "en": "{{3:1:070B}}We meet again!{{5:0}} Small kingdom!\n\n\n{{3:1:0B01}}Did you see the {{0:3:0000}}shrine {{0:3:FFFF}}near this\nstable? I know quite a bit about the\n{{0:3:0000}}shrines{{0:3:FFFF}}.\n{{3:1:0004}}You see, my teacher was the court poet\nfor the Hyrulean royal family and also\na member of the {{0:3:0200}}Sheikah tribe{{0:3:FFFF}}.\nHe was well versed in ancient\ncivilizations and surveyed ruins in the\ncompany of the princess, it seems.\n{{3:1:0709}}Those memories seemed to bring him\na great deal of joy when he would speak\nof them.\n{{3:1:0001}}Anyway,{{5:0}} I should return to my craft.",
+      "tr": "{{3:1:070B}}Yine karşılaştık!{{5:0}} Krallık ne kadar\nda küçük!\n\n{{3:1:0B01}}Bu ahırın yakınındaki {{0:3:0000}}tapınağı{{0:3:FFFF}}\ngördün mü? {{0:3:0000}}Tapınaklar{{0:3:FFFF}} hakkında epey\nşey bilirim.\n{{3:1:0004}}Ustam hem Hyrule kraliyet ailesinin\nsaray şairi hem de {{0:3:0200}}Sheikah kabilesinin{{0:3:FFFF}}\nbir üyesiydi.\nKadim uygarlıklar konusunda çok\nbilgiliydi; prensesle birlikte harabeleri\nincelediği olurmuş.\n{{3:1:0709}}O anılardan söz ederken yüzüne hep\nbüyük bir sevinç yayılırdı.\n\n{{3:1:0001}}Neyse,{{5:0}} sanatıma dönmeliyim."
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    }
+  ]
+}

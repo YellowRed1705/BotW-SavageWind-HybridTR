@@ -1,0 +1,350 @@
+{
+  "file": "EventFlowMsg/Npc_Goron018.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Holy hotness...",
+      "tr": "Bu ne sıcak böyle..."
+    },
+    {
+      "label": "near01",
+      "en": "Phew...",
+      "tr": "Üf..."
+    },
+    {
+      "label": "near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "That's not what I—",
+      "tr": "Öyle demek isteme-"
+    },
+    {
+      "label": "0001",
+      "en": "Bye.",
+      "tr": "Güle güle."
+    },
+    {
+      "label": "0002",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0003",
+      "en": "I'll sell!",
+      "tr": "Satarım!"
+    },
+    {
+      "label": "0004",
+      "en": "No, thanks.",
+      "tr": "Yok, kalsın."
+    },
+    {
+      "label": "0005",
+      "en": "Aren't you hot?",
+      "tr": "Sıcaklamıyor musun?"
+    },
+    {
+      "label": "0006",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0007",
+      "en": "Fireproof elixir?",
+      "tr": "Yanmaz İksir mi?"
+    },
+    {
+      "label": "0009",
+      "en": "No, thanks.",
+      "tr": "Yok, kalsın."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0A16}}Sa'oten!{{5:2}} Hmm... This is the first time\nI've been hit on by someone in an\noutfit like that.{{1:4:000001000001}}",
+      "tr": "{{3:1:0A16}}Sa'oten!{{5:2}} Hmm... Böyle bir kıyafet giyen\nbirinin bana kur yaptığına ilk kez\nşahit oluyorum.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0912}}It's about time for my break...",
+      "tr": "{{3:1:0912}}Mola vaktim geldi sayılır..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}Huh...{{5:0}} Are you a Hylian vai?",
+      "tr": "{{3:1:0600}}Ha...{{5:0}} Sen Hylialı bir vai misin?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0912}}It's too hot...",
+      "tr": "{{3:1:0912}}Aşırı sıcak..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0600}}Ah, a {{0:3:0200}}Hylian {{0:3:FFFF}}vai...",
+      "tr": "{{3:1:0600}}Ah, {{0:3:0200}}Hylialı{{0:3:FFFF}} bir vai..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:061B}}Sav'otta. {{5:2}}A bit early to flirt, isn't it?{{1:4:000001000001}}",
+      "tr": "{{3:1:061B}}Sav'otta. {{5:2}}Flört etmek için biraz erken\ndeğil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:061C}}Sav'aaq.{{5:0}} Flirting in the middle of\nthe day, are we? {{5:2}}Bold.{{1:4:000001000001}}",
+      "tr": "{{3:1:061C}}Sav'aaq.{{5:0}} Güpegündüz flört ediyoruz\ndemek ha? {{5:2}}Cesurca.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:061D}}Sav'saaba... {{5:2}}Look at you, talking up a\nwoman in the middle of the night...{{1:4:000001000001}}",
+      "tr": "{{3:1:061D}}Sav'saaba... {{5:2}}Şuna da bak, gecenin bir\nyarısı bir kadına laf atıyorsun...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}See you later. Sav'orq.",
+      "tr": "{{3:1:0001}}Sonra görüşürüz. Sav'orq."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}Oh. {{5:0}}That's too bad.{{1:4:020001000001}}",
+      "tr": "{{3:1:0001}}Ya. {{5:0}}Ne yazık.{{1:4:020001000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}I'm Ramella. {{5:1}}As you can see, I'm from the\nGerudo region.\n\nI came for the {{0:3:0200}}jewels {{0:3:FFFF}}that are to be found\nin Goron City.",
+      "tr": "{{3:1:0001}}Ben Ramella. {{5:1}}Gördüğün gibi Gerudo\nbölgesindenim.\n\nGoron Şehri'nde bulunan {{0:3:0200}}mücevherler{{0:3:FFFF}}\niçin buraya geldim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}By the way, do you happen to have\n{{0:3:0000}}10 diamonds{{0:3:FFFF}}?\n\nYou'll get 5,000 rupees if you sell them\nat a store...{{5:0}}or you can trade them to me\nfor {{0:3:0000}}5,500 rupees{{0:3:FFFF}}.{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Bu arada, sende tesadüfen\n{{0:3:0000}}10 elmas{{0:3:FFFF}} var mı?\n\nDükkanda satarsan 5.000 rupi alırsın...{{5:0}}\nya da bana {{0:3:0000}}5.500 rupiye{{0:3:FFFF}}\nsatabilirsin.{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}By the way, do you have {{0:3:0000}}10 rubies{{0:3:FFFF}}?\n\n\nYou'll get 2,100 rupees if you sell them\nat a store...{{5:0}}or you can trade them to me\nfor {{0:3:0000}}2,300 rupees{{0:3:FFFF}}.{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Bu arada, sende {{0:3:0000}}10 yakut{{0:3:FFFF}} var mı?\n\n\nDükkanda satarsan 2.100 rupi alırsın...{{5:0}}\nya da bana {{0:3:0000}}2.300 rupiye{{0:3:FFFF}}\nsatabilirsin.{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}By the way, do you have {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}sapphires{{0:3:FFFF}}?\n\n\nYou'll get 2,600 rupees if you sell them\nat a store...{{5:0}}or you can trade them to me\nfor {{0:3:0000}}2,900 rupees{{0:3:FFFF}}.{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Bu arada, sende {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}safir{{0:3:FFFF}} var mı?\n\n\nDükkanda satarsan 2.600 rupi alırsın...{{5:0}}\nya da bana {{0:3:0000}}2.900 rupiye{{0:3:FFFF}}\nsatabilirsin.{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}By the way, do you have {{0:3:0000}}10 topazes{{0:3:FFFF}}?\n\n\nYou'll get 1,800 rupees for them at\na store...{{5:0}}or you can sell them to me\nfor {{0:3:0000}}2,000 rupees{{0:3:FFFF}}.{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Bu arada, sende {{0:3:0000}}10 topaz{{0:3:FFFF}} var mı?\n\n\nDükkanda satarsan 1.800 rupi alırsın...{{5:0}}\nya da bana {{0:3:0000}}2.000 rupiye{{0:3:FFFF}}\nsatabilirsin.{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:061B}}Sav'otta. {{5:0}}It's hot for so early in the day.",
+      "tr": "{{3:1:061B}}Sav'otta. {{5:0}}Sabahın bu saati için bile çok sıcak."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:061C}}Sav'aaq. {{5:1}}The daytime sure is\nscorching here.",
+      "tr": "{{3:1:061C}}Sav'aaq. {{5:1}}Buranın gündüzü gerçekten\nkavurucu oluyor."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:061D}}Sav'saaba. {{5:1}}Sure is hot for nighttime.",
+      "tr": "{{3:1:061D}}Sav'saaba. {{5:1}}Gece vakti için bile amma sıcak."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Sav'orq.{{5:0}} See you later.",
+      "tr": "{{3:1:0000}}Sav'orq.{{5:0}} Sonra görüşürüz."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0101}}Sarqso. {{5:0}}It's a huge help.",
+      "tr": "{{3:1:0101}}Sarqso. {{5:0}}Çok büyük iyilik ettin."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0201}}Are you trying to pull a fast one on me?\nYou don't have enough to sell!{{5:0}}\n{{3:1:0001}}Well, I suppose this is good-bye.",
+      "tr": "{{3:1:0201}}Beni kandırmaya mı çalışıyorsun?\nSatacak kadar taş yok elinde!{{5:0}}\n{{3:1:0001}}Neyse, sanırım hoşça kal deme vakti."
+    },
+    {
+      "label": "talk22",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If you still have {{0:3:0000}}10{{0:3:FFFF}} of those {{0:3:0000}}diamonds{{0:3:FFFF}},{{5:1}}\nI'll buy them for {{0:3:0000}}5,500 rupees{{0:3:FFFF}}. Yeah?{{1:4:030004000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Elinde hala {{0:3:0000}}10{{0:3:FFFF}} adet {{0:3:0000}}elmas{{0:3:FFFF}} varsa,{{5:1}}\nonları {{0:3:0000}}5.500 rupiye{{0:3:FFFF}} alırım. Ne dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If you still have {{0:3:0000}}10{{0:3:FFFF}} of those {{0:3:0000}}rubies{{0:3:FFFF}},{{5:1}}{{0:3:0200}}{{0:3:FFFF}}\nI'll buy them for {{0:3:0000}}2,300 rupees{{0:3:FFFF}}. Yeah?{{1:4:030004000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Elinde hala {{0:3:0000}}10{{0:3:FFFF}} adet {{0:3:0000}}yakut{{0:3:FFFF}} varsa,{{5:1}}{{0:3:0200}}{{0:3:FFFF}}\nonları {{0:3:0000}}2.300 rupiye{{0:3:FFFF}} alırım. Ne dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If you still have {{0:3:0000}}10{{0:3:FFFF}} of those {{0:3:0000}}sapphires{{0:3:FFFF}},{{5:1}}\nI'll buy them for {{0:3:0000}}2,900 rupees{{0:3:FFFF}}. Yeah?{{1:4:030004000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Elinde hala {{0:3:0000}}10{{0:3:FFFF}} adet {{0:3:0000}}safir{{0:3:FFFF}} varsa,{{5:1}}\nonları {{0:3:0000}}2.900 rupiye{{0:3:FFFF}} alırım. Ne dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If you still have {{0:3:0000}}10{{0:3:FFFF}} of those {{0:3:0000}}topazes{{0:3:FFFF}},{{5:1}}\nI'll buy them for {{0:3:0000}}2,000 rupees{{0:3:FFFF}}. Yeah?{{1:4:030004000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Elinde hala {{0:3:0000}}10{{0:3:FFFF}} adet {{0:3:0000}}topaz{{0:3:FFFF}} varsa,{{5:1}}\nonları {{0:3:0000}}2.000 rupiye{{0:3:FFFF}} alırım. Ne dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0900}}I really can't believe this heat...",
+      "tr": "{{3:1:0900}}Bu sıcağa gerçekten inanamıyorum..."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0900}}*sigh*{{5:1}} Willpower alone{{5:0}} is not going to\nsave me from this heat...",
+      "tr": "{{3:1:0900}}*iç çeker*{{5:1}} Bu sıcaktan kurtulmaya{{5:0}}\nsadece irade gücü yetmeyecek..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0900}}Phew!{{5:0}} This heat is something else.\nWay more intense than in the\nGerudo{{0:3:0200}} {{0:3:FFFF}}region.",
+      "tr": "{{3:1:0900}}Üf!{{5:0}} Bu sıcak bambaşka bir şey.\nGerudo{{0:3:0200}} {{0:3:FFFF}}bölgesindekinden katbekat\ndaha bunaltıcı."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0900}}Pheeeew... {{5:0}}Trying to gather {{0:3:0200}}jewels{{0:3:FFFF}} in\nthis heat will be my undoing...",
+      "tr": "{{3:1:0900}}Üfff... {{5:0}}Bu sıcakta {{0:3:0200}}mücevher{{0:3:FFFF}} toplamaya\nçalışmak sonum olacak..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0001}}The jewels from Goron City{{5:0}} are for the\nvai in Gerudo Town, I'm afraid.\n\nI don't intend to let a {{0:3:0200}}Hylian {{0:3:FFFF}}have them.{{5:2}}\nMy apologies.",
+      "tr": "{{3:1:0001}}Korkarım Goron Şehri'ndeki mücevherler{{5:0}}\nGerudo Kasabası'ndaki vai'ler içindir.\n\nOnları bir {{0:3:0200}}Hylialıya{{0:3:FFFF}} kaptırmaya niyetim yok.{{5:2}}\nKusura bakma."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0406}}What is it?{{5:0}} Have you never seen\na real Gerudo before?{{1:4:050006000001}}",
+      "tr": "{{3:1:0406}}Ne oldu?{{5:0}} Daha önce hiç gerçek bir\nGerudo görmedin mi?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0601}}Oh...{{5:0}} Well, I slathered {{0:3:0200}}fireproof elixir {{0:3:FFFF}}on\nmy skin, so I'll be fine.",
+      "tr": "{{3:1:0601}}Ha...{{5:0}} Şey, cildime bolca {{0:3:0200}}Yanmaz İksir{{0:3:FFFF}}\nsürdüm, o yüzden bana bir şey olmaz."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0601}}Too hot to speak, are we?{{5:0}} Hmph.\n\n\n{{3:1:0000}}Try applying some {{0:3:0200}}fireproof elixir{{0:3:FFFF}}.\nYou'll feel much better.",
+      "tr": "{{3:1:0601}}Sıcaktan dilin mi tutuldu?{{5:0}} Hıh.\n\n\n{{3:1:0000}}Biraz {{0:3:0200}}Yanmaz İksir{{0:3:FFFF}} sürmeyi dene.\nÇok daha iyi hissedersin."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0101}}The eruptions on {{0:3:0200}}Death Mountain {{0:3:FFFF}}have\nfinally come to a stop.{{5:0}} As a result,\nwe've started restocking {{0:3:0200}}jewels{{0:3:FFFF}}.",
+      "tr": "{{3:1:0101}}{{0:3:0200}}Ölüm Dağı'ndaki{{0:3:FFFF}} patlamalar sonunda\ndurdu.{{5:0}} Böylece yeniden {{0:3:0200}}mücevher{{0:3:FFFF}}\nstoklamaya başladık."
+    },
+    {
+      "label": "talk35",
+      "en": "{{0:2:5000}}{{3:1:0021}}Work... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}İş... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{0:2:5000}}{{3:1:0021}}{{0:3:0200}}Jewels{{0:3:FFFF}}...{{5:0}} Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}{{0:3:0200}}Mücevherler{{0:3:FFFF}}...{{5:0}} Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk37",
+      "en": "{{0:2:5000}}{{3:1:0021}}Need to gather... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Toplamak lazım... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{0:2:5000}}{{3:1:0021}}Got to get a good price... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}İyi fiyat almak lazım... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0000}}Here, take this.",
+      "tr": "{{3:1:0000}}Al bakalım şunu."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0000}}This is business talk, but...{{5:0}}\nI want to procure some {{0:3:0200}}{{0:3:0000}}diamonds{{0:3:0200}} {{0:3:FFFF}}today.\nDo you happen to have {{5:0}}{{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}diamonds{{0:3:FFFF}}?\nIf so, I'll buy them for {{0:3:0000}}5,500 rupees{{0:3:FFFF}}.\nThat's more than the shop will pay!\nYeah?{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Biraz iş konuşacağım ama...{{5:0}}\nBugün biraz {{0:3:0200}}{{0:3:0000}}elmas{{0:3:0200}} {{0:3:FFFF}}tedarik etmek istiyorum.\nSende {{5:0}}{{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}elmas{{0:3:FFFF}} bulunur mu?\nVarsa onları {{0:3:0000}}5.500 rupiye{{0:3:FFFF}} alırım.\nDükkandan alacağından daha fazla!\nNe dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0000}}This is business talk, but...{{5:0}}\nI want to procure some\n{{0:3:0200}}{{0:3:0000}}rubies{{0:3:0200}} {{0:3:FFFF}}today. \n{{3:1:0000}}Do you happen to have {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}rubies{{0:3:FFFF}}?\nIf so, I'll buy them for {{0:3:0000}}2,300 rupees{{0:3:FFFF}}.\n\nThat's more than the shop will pay!\nYeah?{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Biraz iş konuşacağım ama...{{5:0}}\nBugün biraz {{0:3:0200}}{{0:3:0000}}yakut{{0:3:0200}} {{0:3:FFFF}}tedarik etmek\nistiyorum.\n{{3:1:0000}}Sende {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}yakut{{0:3:FFFF}} bulunur mu?\nVarsa onları {{0:3:0000}}2.300 rupiye{{0:3:FFFF}} alırım.\n\nDükkandan alacağından daha fazla!\nNe dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}This is business talk, but...{{5:0}}\nI want to procure some\n{{0:3:0200}}{{0:3:0000}}sapphires{{0:3:0200}} {{0:3:FFFF}}today.\n{{3:1:0000}}Do you happen to have {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}sapphires{{0:3:FFFF}}?\nIf so, I'll buy them for {{0:3:0000}}2,900 rupees{{0:3:FFFF}}.\nYeah?{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Biraz iş konuşacağım ama...{{5:0}}\nBugün biraz {{0:3:0200}}{{0:3:0000}}safir{{0:3:0200}} {{0:3:FFFF}}tedarik etmek\nistiyorum.\n{{3:1:0000}}Sende {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}safir{{0:3:FFFF}} bulunur mu?\nVarsa onları {{0:3:0000}}2.900 rupiye{{0:3:FFFF}} alırım.\nNe dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0000}}This is business talk, but...{{5:0}}\nI want to procure some\n{{0:3:0200}}{{0:3:0000}}topazes{{0:3:0200}} {{0:3:FFFF}}today.\n{{3:1:0000}}Do you happen to have {{5:0}}{{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}topazes{{0:3:FFFF}}?{{5:2}}\nIf so, I'll buy them for {{0:3:0000}}2,000 rupees{{0:3:FFFF}}.\n\nThat's more than the shop will pay!\nYeah?{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Biraz iş konuşacağım ama...{{5:0}}\nBugün biraz {{0:3:0200}}{{0:3:0000}}topaz{{0:3:0200}} {{0:3:FFFF}}tedarik etmek\nistiyorum.\n{{3:1:0000}}Sende {{5:0}}{{0:3:0000}}10{{0:3:FFFF}} {{0:3:0000}}topaz{{0:3:FFFF}} bulunur mu?{{5:2}}\nVarsa onları {{0:3:0000}}2.000 rupiye{{0:3:FFFF}} alırım.\n\nDükkandan alacağından daha fazla!\nNe dersin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0001}}If you want to buy {{0:3:0200}}fireproof elixirs{{0:3:FFFF}},\na little Goron brat is selling them.\nI suggest you buy one and use it.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Yanmaz İksir{{0:3:FFFF}} almak istiyorsan küçük bir\nGoron veledi satıyor.\nBir tane alıp kullanmanı öneririm."
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0001}}There's no rest in the {{0:3:0200}}jewel {{0:3:FFFF}}business,\nso I need to apply this {{0:3:0200}}fireproof elixir{{0:3:FFFF}}\nand work as hard as I can...{{1:4:070001000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Mücevher{{0:3:FFFF}} işinde durup dinlenmek yoktur,\no yüzden bu {{0:3:0200}}Yanmaz İksir'i{{0:3:FFFF}} sürüp var\ngücümle çalışmam gerek...{{1:4:070001000001}}"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0001}}It's a strange concoction that saves you\nfrom the heat for a while.",
+      "tr": "{{3:1:0001}}Seni bir süreliğine sıcaktan koruyan\ntuhaf bir karışımdır."
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0301}}Oh... {{5:0}}That's too bad.",
+      "tr": "{{3:1:0301}}Ya... {{5:0}}Ne yazık."
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0001}}I'd pay anything {{5:0}}to save myself from\nthis wretched heat...",
+      "tr": "{{3:1:0001}}Kendimi bu kahrolası sıcaktan kurtarmak\niçin {{5:0}}her bedeli öderdim..."
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0613}}Oh...{{5:0}} Do you have some {{0:3:0200}}{{0:3:0000}}amber{{0:3:0200}} {{0:3:FFFF}}too?{{5:2}}\nI need a whole lot of it.",
+      "tr": "{{3:1:0613}}Aa...{{5:0}} Sende biraz {{0:3:0200}}{{0:3:0000}}kehribar{{0:3:0200}} {{0:3:FFFF}}da var mı?{{5:2}}\nBana bir sürü lazım."
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0613}}In any case, do you have some {{0:3:0000}}amber{{0:3:FFFF}}?{{5:2}}\nI need lots of it.",
+      "tr": "{{3:1:0613}}Her neyse, elinde biraz {{0:3:0000}}kehribar{{0:3:FFFF}} var mı?{{5:2}}\nBana bol miktarda lazım."
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0109}}Bring me {{0:3:0000}}10 {{0:3:FFFF}}of them, {{5:0}}and I'll buy them\nfor more than a shop would pay!",
+      "tr": "{{3:1:0109}}Bana {{0:3:0000}}10{{0:3:FFFF}} tane getirirsen, {{5:0}}onları bir\ndükkanın vereceğinden daha yüksek\nfiyata alırım!"
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0613}}In any case, do you have {{0:3:0000}}10 pieces of\namber{{0:3:FFFF}}? If so, will you sell them to me?",
+      "tr": "{{3:1:0613}}Her neyse, elinde {{0:3:0000}}10 parça kehribar{{0:3:FFFF}}\nvar mı? Varsa bana satar mısın?"
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0101}}Yes, 10 pieces of amber... {{5:0}}Sell them\nto the shop, and you'll get 300 rupees.{{5:0}}\nOr sell them to me for {{0:3:0000}}500 rupees{{0:3:FFFF}}!{{1:4:030009000001}}",
+      "tr": "{{3:1:0101}}Evet, 10 parça kehribar... {{5:0}}Dükkana\nsatarsan 300 rupi alırsın.{{5:0}}\nYa da bana {{0:3:0000}}500 rupiye{{0:3:FFFF}} sat!{{1:4:030009000001}}"
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0101}}Tell me if you change your mind.",
+      "tr": "{{3:1:0101}}Fikrini değiştirirsen haber ver."
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0701}}Thanks!{{5:0}} Here you go: {{0:3:0000}}500 rupees{{0:3:FFFF}}.",
+      "tr": "{{3:1:0701}}Teşekkürler!{{5:0}} Buyur bakalım: {{0:3:0000}}500 rupi{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0001}}I need to procure other {{0:3:0200}}jewels {{0:3:FFFF}}too,\nso keep bringing me what you find.{{5:0}}\nBring me {{0:3:0000}}10 {{0:3:FFFF}}at a time, got it?\nAs for what kinds of jewels I want\nto buy, well...{{5:0}} That's likely to change\n{{0:3:0000}}every once in a while{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Başka {{0:3:0200}}mücevherler{{0:3:FFFF}} de tedarik etmem\ngerekiyor, o yüzden bulduklarını getirmeye\ndevam et.{{5:0}} Her seferinde {{0:3:0000}}10{{0:3:FFFF}} tane getir, anlaştık mı?\nNe tür mücevherler almak istediğime\ngelince...{{5:0}} Bu {{0:3:0000}}arada bir{{0:3:FFFF}} değişebilir."
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:030C}}These days, those {{0:3:0200}}magma bombs {{0:3:FFFF}}are\ncausing trouble and preventing me from\n{{0:3:0000}}working{{0:3:FFFF}}. I'm not too happy about it.",
+      "tr": "{{3:1:030C}}Bugünlerde şu {{0:3:0200}}magma bombaları{{0:3:FFFF}} başa\nbela oluyor ve {{0:3:0000}}çalışmamı{{0:3:FFFF}} engelliyor.\nBundan hiç memnun değilim."
+    }
+  ]
+}

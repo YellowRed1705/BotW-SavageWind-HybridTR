@@ -1,0 +1,630 @@
+{
+  "file": "EventFlowMsg/GotoZoraVillage.msbt",
+  "entries": [
+    {
+      "label": "Npc_ZoraB001_R_Near",
+      "en": "You there!",
+      "tr": "Hey, oradaki!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_003",
+      "en": "{{3:1:0102}}Aha! {{1:0:14000000}}A Hylian! Yes, I knew it!",
+      "tr": "{{3:1:0102}}Aha! {{1:0:14000000}}Bir Hylian! Evet, biliyordum!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_021",
+      "en": "{{3:1:0001}}Oh, pardon me...",
+      "tr": "{{3:1:0001}}Ah, bağışla beni..."
+    },
+    {
+      "label": "Npc_ZoraB001_R_019",
+      "en": "{{3:1:010A}}{{0:2:7D00}}I am Sidon, the Zora prince!{{0:2:6400}}",
+      "tr": "{{3:1:010A}}{{0:2:7D00}}Ben Zora prensi Sidon!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_R_017",
+      "en": "{{0:2:7D00}}{{3:1:0001}}And what is your name?{{1:0:14000000}}{{0:4}}Go on, please tell me!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0001}}Peki senin adın ne?{{1:0:14000000}}{{0:4}}Haydi, lütfen söyle bana!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_R_011",
+      "en": "{{0:2:7D00}}{{3:1:010B}}Link?{{0:4}}Your name is Link?!{{1:0:16000000}} What a\nfantastic name!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:010B}}Link mi?{{0:4}}Adın Link mi?!{{1:0:16000000}} Ne kadar da\nharika bir isim!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_R_022",
+      "en": "{{3:1:0510}}Hmm, though I cannot shake the feeling\nthat I have heard it somewhere before...",
+      "tr": "{{3:1:0510}}Hmm, gerçi bu ismi daha önce bir yerde\nduyduğum hissini içimden atamıyorum..."
+    },
+    {
+      "label": "Npc_ZoraB001_R_023",
+      "en": "{{3:1:0101}}Well, in any case, it is a strong name!",
+      "tr": "{{3:1:0101}}Neyse, her halükarda güçlü bir isim!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_020",
+      "en": "{{3:1:0001}}To be honest, I've been watching you.{{0:4}}I've seen the way you work.{{1:0:16000000}} I can tell by\nhow you carry yourself that you are no\nordinary person.\n{{3:1:0014}}Link!{{1:0:14000000}} You must be a strong warrior\namong the Hylians, correct?!{{1:4:000001000002}}",
+      "tr": "{{3:1:0001}}Dürüst olmak gerekirse seni izliyordum.{{0:4}}Nasıl dövüştüğünü gördüm.{{1:0:16000000}} Duruşundan\nbile sıradan biri olmadığın hemen\nanlaşılıyor.\n{{3:1:0014}}Link!{{1:0:14000000}} Hylianlar arasında güçlü bir\nsavaşçı olmalısın, değil mi?!{{1:4:000001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Doğru."
+    },
+    {
+      "label": "0001",
+      "en": "Not particularly.",
+      "tr": "Pek sayılmaz."
+    },
+    {
+      "label": "Npc_ZoraB001_R_004",
+      "en": "{{3:1:040B}}{{0:2:7D00}}Aha! {{1:0:0C000000}}Just as I suspected!{{0:2:6400}}{{0:4}}I am a Zora prince, after all.{{1:0:14000000}} I have an\neye for talent that is unparalleled!",
+      "tr": "{{3:1:040B}}{{0:2:7D00}}Aha! {{1:0:0C000000}}Tam tahmin ettiğim gibi!{{0:2:6400}}{{0:4}}Ne de olsa ben bir Zora prensiyim.{{1:0:14000000}} Yetenekli\ninsanları gözünden tanımakta üstüme yoktur!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_005",
+      "en": "{{3:1:0406}}{{0:2:7D00}}No, no, no!{{1:0:0C000000}}\nDo not be so humble!{{0:4}}{{0:2:6400}}I can tell just by looking at you. I am a\nZora prince, after all. {{1:0:14000000}}I have an eye for\ntalent that is unparalleled!",
+      "tr": "{{3:1:0406}}{{0:2:7D00}}Hayır, hayır, hayır!{{1:0:0C000000}}\nBu kadar alçakgönüllü olma!{{0:4}}{{0:2:6400}}Sana bir bakmam bile yetiyor. Ne de olsa\nben bir Zora prensiyim. {{1:0:14000000}}Yetenekli insanları\ngözünden tanımakta üstüme yoktur!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_006",
+      "en": "{{0:2:7D00}}{{3:1:0114}}Yes!{{1:0:16000000}} Exquisite!{{0:4}}{{0:2:6400}}I have been searching for someone like\nyou for a long while.{{1:0:14000000}} A man like you,\nLink, who carries himself with power!\nRight now,{{1:0:0A000000}} Zora's Domain is in grave\ndanger {{1:0:0A000000}}because of the massive rainfall\ncoming from {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}!\nPlease, promise you will help us!{{1:0:14000000}}\nWe need your strength, warrior!{{0:4}}{{3:1:0006}}Won't you please come to \n{{0:3:0200}}Zora's Domain{{0:3:FFFF}} with me?{{1:4:020003000002}}",
+      "tr": "{{0:2:7D00}}{{3:1:0114}}Evet!{{1:0:16000000}} Muazzam!{{0:4}}{{0:2:6400}}Uzun zamandır senin gibi birini arıyordum.{{1:0:14000000}}\nSenin gibi gücünü duruşuyla belli eden\nbir yiğidi, Link!\nŞu anda{{1:0:0A000000}} Zora Diyarı, {{0:3:0200}}İlahi Canavar\nVah Ruta'nın{{0:3:FFFF}} yol açtığı şiddetli yağış\nyüzünden{{1:0:0A000000}} büyük bir tehlike altında!\nLütfen bize yardım edeceğine söz ver!{{1:0:14000000}}\nGücüne ihtiyacımız var savaşçı!{{0:4}}{{3:1:0006}}Lütfen benimle birlikte\n{{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} gelir misin?{{1:4:020003000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Sure thing.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0003",
+      "en": "I'll think on it.",
+      "tr": "Bir düşüneyim."
+    },
+    {
+      "label": "Npc_ZoraB001_R_012",
+      "en": "{{4:2:140043007500730074006F006D0050006F0073006500}}Thank you, Link!{{1:0:14000000}} You are indeed\nthe man I thought you were!\n\nNow {{0:3:0200}}Zora's Domain{{0:3:FFFF}} will be saved for\ncertain!{{1:0:14000000}} No time to waste! Hurry up\nand head over!",
+      "tr": "{{4:2:140043007500730074006F006D0050006F0073006500}}Teşekkür ederim Link!{{1:0:14000000}} Gerçekten de\ntam düşündüğüm gibi bir adamsın!\n\nArtık {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} kesinlikle kurtulacak!{{1:0:14000000}}\nKaybedecek vakit yok! Acele et ve\nyola koyul!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_016",
+      "en": "Because of the rain, {{0:3:0000}}the cliffs are too wet\nto climb{{0:3:FFFF}}. {{1:0:14000000}}To reach the domain, you will\nneed to go straight along this path.",
+      "tr": "Yağmur yüzünden {{0:3:0000}}yamaçlar tırmanmak için\nfazla ıslak{{0:3:FFFF}}. {{1:0:14000000}}Diyara ulaşmak için bu patikayı\ndümdüz takip etmen gerekecek."
+    },
+    {
+      "label": "Npc_ZoraB001_R_013",
+      "en": "As a Hylian, I know you are unable to\nswim up the river.{{1:0:14000000}} As such, the path to\nthe domain may be a bit treacherous.",
+      "tr": "Bir Hylian olarak nehir yukarı yüzemediğini\nbiliyorum.{{1:0:14000000}} Bu yüzden diyara giden yol\nbiraz tehlikeli olabilir."
+    },
+    {
+      "label": "Npc_ZoraB001_R_028",
+      "en": "You likely have a tough fight in store—\n{{5:2}}there are monsters up ahead that attack\nwith electricity.",
+      "tr": "Önünde çetin bir mücadele var -{{5:2}}\nileride elektrikle saldıran canavarlar\ndolaşıyor."
+    },
+    {
+      "label": "Npc_ZoraB001_R_018",
+      "en": "{{0:2:7D00}}{{3:1:010A}}Don't give up! I believe in you!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:010A}}Sakın pes etme! Sana inanıyorum!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_R_024",
+      "en": "{{3:1:0101}}...{{5:2}}\n\n\n{{3:1:010B}}Oh! That's right! I have something that\nI would like to give to you!",
+      "tr": "{{3:1:0101}}...{{5:2}}\n\n\n{{3:1:010B}}Ha! Doğru ya! Sana vermek istediğim\nbir şey var!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_025",
+      "en": "{{3:1:0101}}This is just a small trinket to show that\nI have faith in you.",
+      "tr": "{{3:1:0101}}Bu, sana olan inancımı gösteren küçük\nbir armağan yalnızca."
+    },
+    {
+      "label": "Npc_ZoraB001_R_026",
+      "en": "{{3:1:0119}}It is a drink that will increase your\nresistance to electricity!",
+      "tr": "{{3:1:0119}}Elektriğe karşı direncini artıracak\nbir iksir bu!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_027",
+      "en": "{{3:1:0301}}I am not sure why, but its effects do not\nseem to work for Zora. Perhaps because\nit was made specifically for Hylians.\n{{3:1:010B}}It should work wonders for you, though!",
+      "tr": "{{3:1:0301}}Nedenini bilmiyorum ama etkileri Zoralarda\nişe yaramıyor. Belki de özel olarak\nHylianlar için hazırlandığındandır.\n{{3:1:010B}}Ama sende harikalar yaratacaktır!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_007",
+      "en": "{{3:1:040A}}{{0:2:7D00}}Wow!{{1:0:0A000000}} Really?!{{0:2:6400}}",
+      "tr": "{{3:1:040A}}{{0:2:7D00}}Vay!{{1:0:0A000000}} Gerçekten mi?!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_R_008",
+      "en": "{{3:1:0410}}Think on it?{{0:4}}...{{1:0:1E000000}}\n...{{1:0:1E000000}}{{0:4}}{{3:1:0101}}Was that sufficient time to think? {{1:0:14000000}}Surely.\n{{1:0:0A000000}}So let's get to work!",
+      "tr": "{{3:1:0410}}Düşünecek misin?{{0:4}}...{{1:0:1E000000}}\n...{{1:0:1E000000}}{{0:4}}{{3:1:0101}}Düşünmek için bu kadar süre yetti mi? {{1:0:14000000}}\nElbette yetmiştir.{{1:0:0A000000}} Öyleyse işe koyulalım!"
+    },
+    {
+      "label": "Npc_ZoraB001_R_010",
+      "en": "{{3:1:0001}}I shall go on ahead and make sure there\nis not anything strange going on where\nyou are headed. I'm counting on you!",
+      "tr": "{{3:1:0001}}Ben önden gidip gideceğin yerde tuhaf bir\ndurum olup olmadığını kontrol edeceğim.\nSana güveniyorum!"
+    },
+    {
+      "label": "Npc_ZoraB001_M_001",
+      "en": "{{3:1:0003}}{{0:2:7D00}}HEY! {{1:0:0A000000}}Link!!{{0:2:6400}}",
+      "tr": "{{3:1:0003}}{{0:2:7D00}}HEY! {{1:0:0A000000}}Link!!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_002",
+      "en": "{{3:1:0000}}Sorry for calling out to you from\nthe river!{{0:4}}Since I pressured you into coming, I was\nnot sure you would really come through.\nI am pleased things are going well.\nEver since this strange occurrence,\nthere have been a lot of {{0:3:0200}}monsters{{0:3:FFFF}}\naround here. {{1:0:14000000}}Be careful as you proceed!\n{{0:2:7D00}}And hurry! All of my fellow\nZora are anxiously awaiting\nyour arrival!{{0:2:6400}}{{1:0:14000000}}",
+      "tr": "{{3:1:0000}}Sana nehirden seslendiğim için kusura\nbakma!{{0:4}}Gelmen için seni biraz zorladığımdan,\ngerçekten gelip gelmeyeceğinden emin\ndeğildim. İşlerin yolunda gitmesine sevindim.\nBu tuhaf olay başladığından beri buralarda\npek çok {{0:3:0200}}canavar{{0:3:FFFF}} türedi. {{1:0:14000000}}İlerlerken\ndikkatli ol!\n{{0:2:7D00}}Ve acele et! Tüm Zora kardeşlerim\ndört gözle senin gelişini\nbekliyor!{{0:2:6400}}{{1:0:14000000}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_003",
+      "en": "{{3:1:0003}}HEY! Over here!{{1:0:14000000}}",
+      "tr": "{{3:1:0003}}HEY! Buradayım!{{1:0:14000000}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_004",
+      "en": "Sorry for calling from so far away!{{1:0:14000000}}\nThe domain is still a ways off,\nbut you're making good progress!\nI shall be along soon myself.\nI won't be much longer!\n\nIn the meantime, I'll be cheering you on\nfrom here in the river, so hang in there!\n\n{{0:2:7D00}}You can do it! Stay strong!{{0:2:6400}}",
+      "tr": "Bu kadar uzaktan seslendiğim için kusura\nbakma!{{1:0:14000000}} Diyara hala biraz yol var ama\nçok iyi ilerliyorsun!\nBen de birazdan peşinden geleceğim.\nÇok gecikmem!\n\nO zamana kadar nehirde buradan seni\ndestekleyeceğim, dayan!\n\n{{0:2:7D00}}Başarabilirsin! Güçlü kal!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_005",
+      "en": "{{3:1:0014}}{{0:2:7D00}}Hey!{{0:2:6400}} {{1:0:14000000}}{{0:2:7D00}}Link!!{{0:2:6400}}",
+      "tr": "{{3:1:0014}}{{0:2:7D00}}Hey!{{0:2:6400}} {{1:0:14000000}}{{0:2:7D00}}Link!!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_006",
+      "en": "{{3:1:0000}}You're almost halfway to Zora's Domain!\n\n\nOh, by the way, there are a few spots up\nahead with lots of enemies...{{5:0}}but I'm sure\nyou will be fine!\n{{0:2:7D00}}I believe in you, Link!{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Zora Diyarı yolunu neredeyse yarıladın!\n\n\nHa, bu arada ileride düşman kaynayan\nbirkaç nokta var...{{5:0}} ama senin altından\nkalkacağına eminim!\n{{0:2:7D00}}Sana inanıyorum Link!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_007",
+      "en": "{{3:1:0003}}{{0:2:5000}}Hey! {{1:0:14000000}}Link!!\n\n\nLook below! {{1:0:0A000000}}Down here!{{0:2:6400}}",
+      "tr": "{{3:1:0003}}{{0:2:5000}}Hey! {{1:0:14000000}}Link!!\n\n\nAşağıya bak! {{1:0:0A000000}}Buradayım!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_M_008",
+      "en": "{{3:1:0000}}You are still pretty far off, my friend!{{1:0:14000000}}\nBut I was sure you'd be passing over this\nbridge, so I have been waiting for you.\nYou will be in {{0:3:0200}}Zora's Domain{{0:3:FFFF}} before you\nknow it!{{0:4}}In fact, I'm going to head that way too!{{1:0:14000000}}\nI shall meet you there!",
+      "tr": "{{3:1:0000}}Hala epey uzaktasın dostum!{{1:0:14000000}} Ama bu\nköprüden geçeceğine emin olduğum için\nseni burada bekliyordum.\nGöz açıp kapayıncaya dek {{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}}\nvaracaksın!{{0:4}}Hatta ben de o tarafa yöneliyorum!{{1:0:14000000}}\nOrada görüşürüz!"
+    },
+    {
+      "label": "Npc_ZoraB001_M_009",
+      "en": "Whoa! {{1:0:0A000000}}Link!!{{0:4}}Beware, warrior! {{1:0:14000000}}A monster{{0:3:0200}} {{0:3:FFFF}}approaches\nfrom behind you!",
+      "tr": "Hop! {{1:0:0A000000}}Link!!{{0:4}}Dikkat et savaşçı! {{1:0:14000000}}Arkandan bir canavar{{0:3:0200}} {{0:3:FFFF}}\nyaklaşıyor!"
+    },
+    {
+      "label": "Npc_ZoraB001_F_001",
+      "en": "{{3:1:0114}}{{0:2:7D00}}Whoa!{{0:2:6400}}",
+      "tr": "{{3:1:0114}}{{0:2:7D00}}Vay!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_F_002",
+      "en": "{{0:2:7D00}}{{3:1:010A}}I've been waiting for you, Link!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:010A}}Seni bekliyordum Link!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_F_003",
+      "en": "{{3:1:0101}}Welcome!{{1:0:14000000}} Behold the pride of my people,\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}}! Now I shall introduce you\nto the king.{{1:0:14000000}} Hurry, this way!",
+      "tr": "{{3:1:0101}}Hoş geldin!{{1:0:14000000}} İşte halkımın gururu,\n{{0:3:0200}}Zora Diyarı{{0:3:FFFF}}! Şimdi seni kralımızla\ntanıştıracağım.{{1:0:14000000}} Çabuk, bu taraftan!"
+    },
+    {
+      "label": "Npc_ZoraB001_F_004",
+      "en": "{{3:1:0416}}{{0:2:7D00}}Whoa!{{0:2:6400}}",
+      "tr": "{{3:1:0416}}{{0:2:7D00}}Eyvah!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_ZoraB001_F_005",
+      "en": "I did not expect you to walk so closely\nbehind me! Indeed, you gave me a fright.{{1:0:14000000}}\nHowever...",
+      "tr": "Hemen arkamdan yürümeni hiç\nbeklemiyordum! Doğrusu ödümü kopardın.{{1:0:14000000}}\nAma neyse..."
+    },
+    {
+      "label": "Npc_Zora013_R_Near",
+      "en": "{{3:1:0003}}Hello there!",
+      "tr": "{{3:1:0003}}Merhaba!"
+    },
+    {
+      "label": "0008",
+      "en": "Sure thing.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0009",
+      "en": "I'm in a hurry.",
+      "tr": "Acelem var."
+    },
+    {
+      "label": "Npc_Zora013_R_001",
+      "en": "{{3:1:0004}}I apologize for calling on you\nso suddenly!\n\nI am Ledo, {{5:0}}a proud member of the\ndistinguished Zora.\n\nAs you are a real {{0:3:0200}}Hylian{{0:3:FFFF}}, {{5:0}}I had no choice\nbut to call upon you!\n\n{{3:1:0506}}Will you please spare me a moment\nof your time?{{1:4:080009000002}}",
+      "tr": "{{3:1:0004}}Sana böyle aniden seslendiğim için\nözür dilerim!\n\nBen Ledo, {{5:0}}seçkin Zora halkının gururlu\nbir ferdiyim.\n\nGerçek bir {{0:3:0200}}Hylian{{0:3:FFFF}} olduğun için{{5:0}} sana\nseslenmekten başka çarem yoktu!\n\n{{3:1:0506}}Bana bir dakikanı ayırır mısın lütfen?{{1:4:080009000002}}"
+    },
+    {
+      "label": "Npc_Zora013_R_011",
+      "en": "{{3:1:0004}}Oh! You are a Hylian, are you not?\n\n\nI am Ledo,{{5:0}} a proud member of the\ndistinguished Zora.\n\n{{3:1:0506}}Will you please spare me a moment\nof your time?{{1:4:080009000002}}",
+      "tr": "{{3:1:0004}}Aa! Sen bir Hyliansın, değil mi?\n\n\nBen Ledo,{{5:0}} seçkin Zora halkının gururlu\nbir ferdiyim.\n\n{{3:1:0506}}Bana bir dakikanı ayırır mısın lütfen?{{1:4:080009000002}}"
+    },
+    {
+      "label": "Npc_Zora013_R_008",
+      "en": "{{3:1:070B}}Thank you so very much!",
+      "tr": "{{3:1:070B}}Çok ama çok teşekkür ederim!"
+    },
+    {
+      "label": "Npc_Zora013_R_007",
+      "en": "{{3:1:0413}}Oh, of course you are! I shall get right to\nthe point without delay!",
+      "tr": "{{3:1:0413}}Ah, tahmin etmeliydim! Öyleyse vakit\nkaybetmeden hemen sadede geleyim!"
+    },
+    {
+      "label": "Npc_Zora013_R_002",
+      "en": "{{3:1:0001}}Do you see that tower...{{5:0}}the one atop\nthat mountain yonder?\n\nI need you to go upstream of {{0:3:0200}}Zora River{{0:3:FFFF}},\nwhich runs along the north side of\nthat tower...{{5:0}}to {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Şu kuleyi görüyor musun...{{5:0}} ilerideki dağın\ntepesinde yükselen kuleyi?\n\nO kulenin kuzey yamacından akan\n{{0:3:0200}}Zora Nehri{{0:3:FFFF}} boyunca yukarıya...{{5:0}}\n{{0:3:0200}}Inogo Köprüsü'ne{{0:3:FFFF}} gitmeni rica ediyorum."
+    },
+    {
+      "label": "Npc_Zora013_R_003",
+      "en": "{{3:1:0501}}...\n\n\n{{3:1:0510}}I can see it in your eyes. {{5:0}}You're asking\nyourself, \"Why me?\"\n\nA reasonable question for a stranger\naccosted by a passing Zora in such\na manner.\n{{3:1:070B}}But I must assure you,{{5:0}} this venture will\nbe very profitable for you as well!\n\n{{3:1:0101}}You see, {{0:3:0000}}Prince Sidon {{0:3:FFFF}}of the Zora {{5:0}}is in\ndesperate search of a strong Hylian.\n\n{{3:1:0B01}}And as this is a royal request from the\n{{0:3:0000}}prince {{0:3:FFFF}}himself, {{5:0}}it's safe to assume a\ngenerous reward is in the cards...\n{{3:1:0109}}That is why I am asking you to meet with\n{{0:3:0000}}Prince Sidon {{0:3:FFFF}}at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}, {{5:0}}along the\n{{0:3:0200}}Zora River {{0:3:FFFF}}just upstream of here.",
+      "tr": "{{3:1:0501}}...\n\n\n{{3:1:0510}}Gözlerinden okunuyor. {{5:0}}Kendi kendine,\n\"Neden ben?\" diye soruyorsun.\n\nYoldan geçen bir Zora tarafından böyle\ndurdurulan bir yabancı için gayet haklı\nbir soru.\n{{3:1:070B}}Fakat seni temin ederim ki{{5:0}} bu iş senin\niçin de oldukça kazançlı olacak!\n\n{{3:1:0101}}Anlayacağın, Zora {{0:3:0000}}Prensi Sidon {{0:3:FFFF}}{{5:0}}harıl harıl\ngüçlü bir Hylian arıyor.\n\n{{3:1:0B01}}Üstelik bu bizzat {{0:3:0000}}prensin {{0:3:FFFF}}kraliyet ricası\nolduğundan, {{5:0}}ucunda cömert bir ödül\nolduğunu söylemek yanlış olmaz...\n{{3:1:0109}}İşte bu yüzden senden hemen yukarımızdaki\n{{0:3:0200}}Zora Nehri {{0:3:FFFF}}boyunca ilerleyip, {{5:0}}{{0:3:0200}}Inogo\nKöprüsü'nde{{0:3:FFFF}} {{0:3:0000}}Prens Sidon {{0:3:FFFF}}ile buluşmanı\nistiyorum."
+    },
+    {
+      "label": "Npc_Zora013_R_004",
+      "en": "{{3:1:0104}}Hylian...\n\n\nIf you are up to the challenge and wish\nto meet with {{0:3:0000}}Prince{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}...",
+      "tr": "{{3:1:0104}}Ey Hylian...\n\n\nEğer kendine güveniyor ve {{0:3:0000}}Prens{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}\nile görüşmek istiyorsan..."
+    },
+    {
+      "label": "Npc_Zora013_R_005",
+      "en": "{{3:1:0101}}I suggest you head toward {{0:3:0200}}Inogo Bridge{{0:3:FFFF}},{{5:0}}\nwhich is upstream of {{0:3:0200}}Zora River{{0:3:FFFF}}.\n\n{{3:1:0109}}As this is a request from {{0:3:0000}}Prince Sidon{{0:3:FFFF}}...{{5:0}}\nI am certain something good will come\nof it for you!",
+      "tr": "{{3:1:0101}}{{0:3:0200}}Zora Nehri'nin{{0:3:FFFF}} yukarısındaki {{0:3:0200}}Inogo\nKöprüsü'ne{{0:3:FFFF}}{{5:0}} doğru ilerlemeni öneririm.\n\n{{3:1:0109}}Bu bizzat {{0:3:0000}}Prens Sidon'un{{0:3:FFFF}} ricası olduğu\niçin...{{5:0}} bundan senin de karlı çıkacağına\nhiç şüphem yok!"
+    },
+    {
+      "label": "Npc_Zora013_R_009",
+      "en": "{{3:1:0413}}Oh! You there!",
+      "tr": "{{3:1:0413}}Aa! Hey, oradaki!"
+    },
+    {
+      "label": "Npc_Zora013_R_010",
+      "en": "{{3:1:0103}}Over here! I'm over here!",
+      "tr": "{{3:1:0103}}Buraya! Buradayım!"
+    },
+    {
+      "label": "Npc_Zora025_R_Near",
+      "en": "{{3:1:0103}}Wow!",
+      "tr": "{{3:1:0103}}Vay!"
+    },
+    {
+      "label": "0004",
+      "en": "Yes, I'm a Hylian.",
+      "tr": "Evet, Hylianyım."
+    },
+    {
+      "label": "0005",
+      "en": "No, I'm not.",
+      "tr": "Hayır, değilim."
+    },
+    {
+      "label": "Npc_Zora025_R_001",
+      "en": "{{3:1:070B}}Oh, my! Oh, wow! Oh, whoa!{{5:2}}\nIt's a Hylian! A real Hylian!\n\n{{3:1:0109}}Umm... I mean...{{5:0}}\nYou are a Hylian, right?{{1:4:040005000002}}",
+      "tr": "{{3:1:070B}}Aman Tanrım! Vay canına! İnanılmaz!{{5:2}}\nBir Hylian! Gerçek bir Hylian!\n\n{{3:1:0109}}Şey... Yani...{{5:0}}\nHyliansın, değil mi?{{1:4:040005000002}}"
+    },
+    {
+      "label": "Npc_Zora025_R_002",
+      "en": "{{3:1:0704}}I knew it! I SO knew it!{{5:2}}\nWell, what are you waiting for?!\nGo see {{0:3:0000}}Prince Sidon{{0:3:FFFF}}!",
+      "tr": "{{3:1:0704}}Biliyordum! ADIM GİBİ biliyordum!{{5:2}}\nEe, ne duruyorsun öyleyse?!\nGit {{0:3:0000}}Prens Sidon'u{{0:3:FFFF}} gör!"
+    },
+    {
+      "label": "Npc_Zora025_R_003",
+      "en": "{{3:1:0414}}You're saying...{{5:0}}I'm wrong?!{{5:2}}\nNo, that can't be! I'm pretty darn sure\nyou're a Hylian! A mischievous one!\n{{3:1:0101}}Please, you must promise to meet with\n{{0:3:0000}}Prince Sidon{{0:3:FFFF}} and hear his request!{{5:2}}\nIt's terribly urgent!",
+      "tr": "{{3:1:0414}}Yani...{{5:0}} yanıldığımı mı söylüyorsun?!{{5:2}}\nHayır, olamaz! Hylian olduğundan adım\ngibi eminim! Hem de şakacı bir Hylian!\n{{3:1:0101}}Lütfen {{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile buluşup ricasını\ndinleyeceğine söz ver!{{5:2}}\nDurum son derece acil!"
+    },
+    {
+      "label": "Npc_Zora025_R_007",
+      "en": "{{3:1:0104}}He's waiting at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}, {{5:0}}which is\nupstream of {{0:3:0200}}Zora River{{0:3:FFFF}}.\n\nPlease listen to what dear {{0:3:0000}}Prince{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}\nhas to say!",
+      "tr": "{{3:1:0104}}Kendisi {{0:3:0200}}Zora Nehri'nin{{0:3:FFFF}} yukarısındaki{{5:0}}\n{{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}} bekliyor.\n\nLütfen sevgili {{0:3:0000}}Prens{{0:3:FFFF}} {{0:3:0000}}Sidon'un{{0:3:FFFF}}\nsöyleyeceklerini dinle!"
+    },
+    {
+      "label": "Npc_Zora025_R_008",
+      "en": "{{3:1:0109}}I know it's sudden, {{5:0}}but you'll understand\neverything once you get there. {{5:2}}Trust me!\nYou'll see!",
+      "tr": "{{3:1:0109}}Biliyorum biraz ani oldu {{5:0}}ama oraya\nvardığında her şeyi anlayacaksın. {{5:2}}\nGüven bana! Göreceksin!"
+    },
+    {
+      "label": "Npc_Zora025_R_004",
+      "en": "{{3:1:0109}}Hey, Mr. Hylian!{{5:2}} Please stop dawdling\nand go see {{0:3:0000}}Prince Sidon{{0:3:FFFF}}!",
+      "tr": "{{3:1:0109}}Hey, Bay Hylian!{{5:2}} Lütfen oyalanmayı\nbırak da git {{0:3:0000}}Prens Sidon'u{{0:3:FFFF}} gör!"
+    },
+    {
+      "label": "Npc_Zora025_R_006",
+      "en": "{{3:1:0101}}{{0:3:0000}}Prince Sidon {{0:3:FFFF}}is waiting upstream of\n{{0:3:0200}}Zora River{{0:3:FFFF}}{{5:0}} at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}!\n\n{{3:1:0104}}Now go!{{5:2}} Yes, and listen to what\nhe has to say!",
+      "tr": "{{3:1:0101}}{{0:3:0000}}Prens Sidon{{0:3:FFFF}}, {{0:3:0200}}Zora Nehri'nin{{0:3:FFFF}} yukarısında,{{5:0}}\n{{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}} bekliyor!\n\n{{3:1:0104}}Haydi git şimdi!{{5:2}} Evet, git ve\nsöyleyeceklerini dinle!"
+    },
+    {
+      "label": "Npc_Zora025_R_010",
+      "en": "{{3:1:0413}}Uwaah!{{5:0}} You're a...",
+      "tr": "{{3:1:0413}}Uvaaa!{{5:0}} Sen bir..."
+    },
+    {
+      "label": "Npc_Zora025_R_011",
+      "en": "{{3:1:0103}}Hey! Come here!",
+      "tr": "{{3:1:0103}}Hey! Buraya gel!"
+    },
+    {
+      "label": "Npc_Zora001_R_Near01",
+      "en": "{{3:1:011A}}♪La dee daaa!♪",
+      "tr": "{{3:1:011A}}♪La li laaa!♪"
+    },
+    {
+      "label": "Npc_Zora001_R_007",
+      "en": "{{3:1:0416}}{{0:2:7D00}}Oh! Hey!{{0:4}}{{3:1:0401}}This is the first time I've\nseen one!{{0:2:6400}}",
+      "tr": "{{3:1:0416}}{{0:2:7D00}}Aa! Hey!{{0:4}}{{3:1:0401}}İlk defa bir tanesini\ngörüyorum!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Zora001_R_001",
+      "en": "{{3:1:0404}}I'm Tottika of the Zora!\n\n\n{{3:1:0B01}}Aren't you...a Hylian?\n\n\n{{3:1:0506}}{{0:2:7D00}}You ARE, aren't you?!{{0:4}}{{0:2:6400}}{{3:1:070A}}{{0:2:7D00}}Yes, I can tell! You are most\ncertainly a Hylian!{{0:4}}{{3:1:0401}}{{0:2:6400}}As fate would have it,{{5:0}} our {{0:3:0000}}Prince Sidon{{0:3:FFFF}}\nis looking for a Hylian like you.\n\nThe {{0:3:0000}}prince{{0:3:FFFF}} is at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}} right now.{{5:2}}\nWill you consent to go and see him?\n\n{{3:1:0101}}I mean, you don't have to if you don't\nwant to...\n\n{{3:1:0B10}}{{0:2:5000}}Though...I'd kind of like you to go even if you\ndon't want to...{{0:2:6400}}",
+      "tr": "{{3:1:0404}}Ben Zoralardan Tottika!\n\n\n{{3:1:0B01}}Sen... bir Hylian değil misin?\n\n\n{{3:1:0506}}{{0:2:7D00}}ÖYLESİN, değil mi?!{{0:4}}{{0:2:6400}}{{3:1:070A}}{{0:2:7D00}}Evet, anlayabiliyorum! Kesinlikle\nbir Hyliansın!{{0:4}}{{3:1:0401}}{{0:2:6400}}Kaderin cilvesine bak ki{{5:0}} {{0:3:0000}}Prens Sidon'umuz{{0:3:FFFF}}\ntam da senin gibi bir Hylian arıyor.\n\n{{0:3:0000}}Prens{{0:3:FFFF}} şu anda {{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}}.{{5:2}}\nGidip kendisiyle görüşmeyi kabul eder misin?\n\n{{3:1:0101}}Yani istemiyorsan gitmek zorunda\ndeğilsin tabii...\n\n{{3:1:0B10}}{{0:2:5000}}Gerçi... istemesen bile gitmeni çok\nisterdim doğrusu...{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Zora001_R_008",
+      "en": "{{0:2:7D00}}{{3:1:0704}}Hm, yes! It is decided!\n\n\n{{3:1:010B}}You will indeed go and see\nthe prince, even if you don't\nreally want to!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0704}}Hm, evet! Karar verildi!\n\n\n{{3:1:010B}}Pek istemesen bile gidip\nprensi göreceksin!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Zora001_R_002",
+      "en": "{{0:2:7D00}}{{3:1:0102}}Hey! {{5:2}}Hylian!{{0:2:6400}}\n\n\n{{3:1:0101}}I see that you are a skilled warrior.{{5:0}}\nI would like to request something\nof you.\n{{0:3:0000}}Prince Sidon{{0:3:FFFF}} is waiting at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}.{{5:0}}\nPlease, go and see him!",
+      "tr": "{{0:2:7D00}}{{3:1:0102}}Hey! {{5:2}}Hylian!{{0:2:6400}}\n\n\n{{3:1:0101}}Yetenekli bir savaşçı olduğun belli.{{5:0}}\nSenden bir ricada bulunmak istiyorum.\n\n{{0:3:0000}}Prens Sidon{{0:3:FFFF}} seni {{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}}\nbekliyor.{{5:0}} Lütfen git ve onu gör!"
+    },
+    {
+      "label": "Npc_Zora001_R_003",
+      "en": "{{3:1:0104}}{{0:3:0000}}Prince{{0:3:FFFF}} {{0:3:0000}}Sidon {{0:3:FFFF}}is at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}},\njust over there!\n\nHe is upstream on the {{0:3:0200}}Zora River{{0:3:FFFF}},\nwhich lies to the east of here.\nYou will find him near that tower!",
+      "tr": "{{3:1:0104}}{{0:3:0000}}Prens{{0:3:FFFF}} {{0:3:0000}}Sidon {{0:3:FFFF}}hemen ilerideki\n{{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}}!\n\nBuranın doğusunda uzanan {{0:3:0200}}Zora Nehri'nin{{0:3:FFFF}}\nyukarı kısmında. Şu kulenin yakınlarında\nonu bulabilirsin!"
+    },
+    {
+      "label": "Npc_Zora001_R_004",
+      "en": "Hylian!{{5:2}} I am counting on you!",
+      "tr": "Hylian!{{5:2}} Sana güveniyorum!"
+    },
+    {
+      "label": "Npc_Zora001_R_005",
+      "en": "{{3:1:0413}}Oh! There's one!",
+      "tr": "{{3:1:0413}}Aa! İşte bir tane!"
+    },
+    {
+      "label": "Npc_Zora001_R_006",
+      "en": "{{3:1:0403}}Here! Over here!",
+      "tr": "{{3:1:0403}}Buraya! Buradayım!"
+    },
+    {
+      "label": "Npc_Lanayru003_R_Near",
+      "en": "{{3:1:0003}}Over here!",
+      "tr": "{{3:1:0003}}Buraya gel!"
+    },
+    {
+      "label": "0010",
+      "en": "Indeed.",
+      "tr": "Gerçekten öyle."
+    },
+    {
+      "label": "0011",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0012",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Npc_Lanayru003_R_001",
+      "en": "{{3:1:0004}}Hey. {{5:0}}It's kinda weird to see a Hylian\naround here.{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0004}}Selam. {{5:0}}Buralarda bir Hylian görmek\nbiraz tuhaf doğrusu.{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "Npc_Lanayru003_R_002",
+      "en": "{{3:1:0B10}}The Zora along {{0:3:0200}}Zora River{{0:3:FFFF}} have been\ntelling Hylians to go see {{0:3:0000}}Prince Sidon{{0:3:FFFF}}.\n\nThe prince is waiting over at\n{{0:3:0000}}Inogo Bridge{{0:3:FFFF}}—waiting to greet any\nHylians that show up...",
+      "tr": "{{3:1:0B10}}{{0:3:0200}}Zora Nehri{{0:3:FFFF}} boyunca dizilen Zoralar, gördükleri\nher Hylianya {{0:3:0000}}Prens Sidon'a{{0:3:FFFF}} gitmesini söylüyor.\n\nPrens ilerideki {{0:3:0000}}Inogo Köprüsü'nde{{0:3:FFFF}} bekliyor -\nkarşısına çıkacak herhangi bir Hylianyı\nkarşılamak için..."
+    },
+    {
+      "label": "Npc_Lanayru003_R_003",
+      "en": "{{3:1:0109}}Me, I'm a peddler, {{5:2}}so I'm free to go\nwhere the wind takes me. Or the waves.\nOr whatever. Yeaaah.\n{{3:1:0001}}Oh, let me introduce myself.\n\n\n{{3:1:0104}}I'm Douma. {{5:2}}Nice to meetcha!",
+      "tr": "{{3:1:0109}}Bana gelince, ben seyyar satıcıyım; {{5:2}}rüzgar\nnereye eserse oraya giderim. Ya da dalgalar.\nHer neyse işte. Öyle yaniii.\n{{3:1:0001}}Ha, dur kendimi tanıtayım.\n\n\n{{3:1:0104}}Ben Douma. {{5:2}}Tanıştığımıza memnun oldum!"
+    },
+    {
+      "label": "Npc_Lanayru003_R_004",
+      "en": "{{3:1:030C}}Yeah, I met that so-called {{0:3:0000}}Prince Sidon{{0:3:FFFF}}.{{5:0}}\nThing is...{{5:2}}he ain't no good. First thing\nhe says to me, he says...\n\"I've been watching you!\"{{5:0}} and then he\nsays,{{5:0}} \"What's your name?!\"{{5:0}} Can you\nbelieve that heat? I don't need it!\n{{3:1:0B12}}So I ran away from him and all that noise.\nNow here I am.\n\n{{3:1:0501}}So yeah... {{5:2}}If you want to see a freak\nshow, go visit that {{0:3:0000}}Prince Sidon{{0:3:FFFF}}.\n\n{{3:1:0109}}Though I doubt he'll go for you since\nyou're not a looker like me.",
+      "tr": "{{3:1:030C}}Evet, şu sözde {{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile karşılaştım.{{5:0}}\nMesele şu ki...{{5:2}} o adam hiç tekin değil.\nBana ilk dediği şey ne olsa beğenirsin...\n\"Seni izliyordum!\"{{5:0}} dedi, ardından da{{5:0}}\n\"Adın ne?!\"{{5:0}} diye çıkıştı! Şu baskıya\ninanabiliyor musun? Hiç çekemem valla!\n{{3:1:0B12}}Ben de ondan ve o yaygaradan arkama\nbakmadan kaçtım. İşte buradayım.\n\n{{3:1:0501}}Yani anlayacağın... {{5:2}}ucube gösterisi görmek\nistiyorsan git o {{0:3:0000}}Prens Sidon'u{{0:3:FFFF}} ziyaret et.\n\n{{3:1:0109}}Gerçi benim gibi yakışıklı olmadığın için\nseninle pek ilgileneceğini sanmam."
+    },
+    {
+      "label": "Npc_Lanayru003_R_005",
+      "en": "{{3:1:0506}}In any case, I wanted to ask you\nsomethin'...{{5:0}} You just spoke to that\nZora over there, yeah?{{1:4:0B000C000001}}",
+      "tr": "{{3:1:0506}}Neyse, sana bir şey soracaktım...{{5:0}}\nAz önce şuradaki Zorayla konuştun,\ndeğil mi?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "Npc_Lanayru003_R_006",
+      "en": "{{3:1:0501}}And that Zora...{{5:0}}told you to head toward\nZora's Domain to meet {{0:3:0000}}Prince Sidon{{0:3:FFFF}},{{5:2}}\nthat right?{{1:4:0B000C000001}}",
+      "tr": "{{3:1:0501}}Ve o Zora...{{5:0}} sana {{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile buluşmak\niçin Zora Diyarı'na doğru gitmeni söyledi,{{5:2}}\ndeğil mi?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "Npc_Lanayru003_R_007",
+      "en": "{{3:1:080E}}Hey, don't lie! That's cold!{{5:2}} I could hear\nthat Zora's voice from here, ya know!",
+      "tr": "{{3:1:080E}}Hey, yalan söyleme! Ayıp oluyor ama!{{5:2}}\nO Zoranın sesini buradan duyabiliyordum!"
+    },
+    {
+      "label": "Npc_Lanayru003_R_008",
+      "en": "{{3:1:080E}}Why are you lying about it, fiend?!{{5:2}}\nI heard the whole thing!",
+      "tr": "{{3:1:080E}}Niye yalan söylüyorsun be adam?!{{5:2}}\nHer şeyi duydum diyorum!"
+    },
+    {
+      "label": "Npc_Lanayru003_R_009",
+      "en": "{{3:1:0501}}In any case... {{5:0}}Listen up.",
+      "tr": "{{3:1:0501}}Neyse ne... {{5:0}}Kulaklarını aç da dinle."
+    },
+    {
+      "label": "Npc_Lanayru003_R_010",
+      "en": "{{3:1:0002}}Hey, you...{{5:0}} Are you heading to\nZora's Domain?{{1:4:0B000C000001}}",
+      "tr": "{{3:1:0002}}Hey, sen...{{5:0}} Zora Diyarı'na mı\ngidiyorsun?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "Npc_Lanayru003_R_011",
+      "en": "{{3:1:0001}}Since you've got a sword and stuff,\nyou'll probably be fine.\n\nJust watch out for a creepy guy calling\nhimself a {{0:3:0000}}prince{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Kılıcın falan olduğuna göre muhtemelen\nbaşının çaresine bakarsın.\n\nYalnız kendine {{0:3:0000}}prens{{0:3:FFFF}} diyen tuhaf bir\nherif var, ona dikkat et."
+    },
+    {
+      "label": "Npc_Lanayru003_R_012",
+      "en": "{{3:1:0510}}Yeah, I wouldn't head that way.{{5:0}}\nI just came from there, and I ran into\nthis shady guy calling himself a {{0:3:0000}}prince{{0:3:FFFF}}.\nThis world we live in...",
+      "tr": "{{3:1:0510}}Valla ben olsam o tarafa gitmezdim.{{5:0}}\nAz önce oradan geldim, kendine {{0:3:0000}}prens{{0:3:FFFF}}\ndiyen tekinsiz bir herife çattım.\nNasıl bir dünyada yaşıyoruz be..."
+    },
+    {
+      "label": "Npc_Zora028_R_Near",
+      "en": "{{3:1:011A}}♪Laaaa! La la laaa!♪",
+      "tr": "{{3:1:011A}}♪Laaaa! La la laaa!♪"
+    },
+    {
+      "label": "0016",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0017",
+      "en": "No, I've got it.",
+      "tr": "Hayır, anladım."
+    },
+    {
+      "label": "Npc_Zora028_R_001",
+      "en": "{{3:1:010B}}I knew it! {{5:0}}You are a Hylian, aren't you?!{{5:2}}\nYes, you must be a Hylian!{{5:0}} Otherwise\nyou're one unfortunate-looking Zora!\nWell, your timing couldn't be more\nperfect if you tried!\n\nI was ordered by {{0:3:0000}}Prince Sidon{{0:3:FFFF}}{{5:0}} to find\na Hylian!\n\nI've been searching nonstop! {{5:0}}Yes, quite!\n\n\n{{3:1:0513}}I certainly wasn't just floating around\nand splashing in the water for fun!",
+      "tr": "{{3:1:010B}}Biliyordum! {{5:0}}Sen bir Hyliansın, değil mi?!{{5:2}}\nEvet, kesinlikle Hylian olmalısın!{{5:0}} Yoksa\nçok talihsiz görünüşlü bir Zora olurdun!\nDoğrusu istesen bu kadar kusursuz bir\nzamanda gelemezdin!\n\n{{0:3:0000}}Prens Sidon{{0:3:FFFF}}{{5:0}} bana bir Hylian bulmamı\nemretmişti!\n\nDurmaksızın arıyordum! {{5:0}}Evet, aynen öyle!\n\n\n{{3:1:0513}}Yoksa kesinlikle suda sırtüstü yatıp\neğlencesine su sıçratmıyordum!"
+    },
+    {
+      "label": "Npc_Zora028_R_003",
+      "en": "{{3:1:0104}}{{0:3:0000}}Prince Sidon {{0:3:FFFF}}is a member of the\ndistinguished Zora royal family.\n\nHe's waiting at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}, which is on\nthe other side of that tall tower.\n\nI do hope you'll agree to go there\nand meet with him.",
+      "tr": "{{3:1:0104}}{{0:3:0000}}Prens Sidon{{0:3:FFFF}}, seçkin Zora kraliyet ailesinin\nbir ferdidir.\n\nŞu yüksek kulenin diğer tarafındaki\n{{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}} bekliyor.\n\nUmarım oraya gidip kendisiyle görüşmeyi\nkabul edersin."
+    },
+    {
+      "label": "Npc_Zora028_R_002",
+      "en": "{{0:3:0200}}{{3:1:0102}}{{0:3:FFFF}}Hylian!\n\n\n{{3:1:0101}}Shall I explain {{5:0}}where you can find\n{{0:3:0000}}Prince Sidon {{0:3:FFFF}}again?{{1:4:100011000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0102}}{{0:3:FFFF}}Hylian!\n\n\n{{3:1:0101}}{{0:3:0000}}Prens Sidon'u{{0:3:FFFF}} nerede bulabileceğini{{5:0}}\ntekrar anlatmamı ister misin?{{1:4:100011000001}}"
+    },
+    {
+      "label": "Npc_Zora028_R_004",
+      "en": "{{3:1:0101}}{{0:3:0000}}Prince Sidon {{0:3:FFFF}}is at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}},{{5:0}}\nwhich is on the other side of that\ntall tower over there.",
+      "tr": "{{3:1:0101}}{{0:3:0000}}Prens Sidon{{0:3:FFFF}}, ilerideki yüksek kulenin{{5:0}}\nöbür tarafında kalan {{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}}\nbekliyor."
+    },
+    {
+      "label": "Npc_Zora028_R_005",
+      "en": "{{3:1:0413}}Ah, yes... {{5:0}}You must be taken aback by\nsuch a sudden request.\n\n{{3:1:0501}}My apologies.{{1:0:14000000}} For us Zora, this is our\ntop priority right now.\n\n{{3:1:010B}}So I must beg you to grant my request.{{5:0}}\nOh, and...{{5:0}}if you do meet {{0:3:0000}}Prince Sidon{{0:3:FFFF}}...\n\n{{3:1:0501}}Perhaps don't tell him I was splashing\nabout and playing in the water. Deal?",
+      "tr": "{{3:1:0413}}Ah, evet... {{5:0}}Böyle ani bir rica karşısında\nşaşırmış olmalısın.\n\n{{3:1:0501}}Kusura bakma.{{1:0:14000000}} Biz Zoralar için şu an\nen öncelikli mesele bu.\n\n{{3:1:010B}}O yüzden ricamı kırmaman için yalvarırım.{{5:0}}\nHa, bir de...{{5:0}} {{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile görüşürsen...\n\n{{3:1:0501}}Suda şapır şupur oynadığımı ona\nsöylemesen olmaz mı? Anlaştık mı?"
+    },
+    {
+      "label": "Npc_Zora028_R_009",
+      "en": "{{3:1:010B}}Please...{{5:1}} If you do not mind... Will you go\nand meet with {{0:3:0000}}Prince Sidon{{0:3:FFFF}}?\n\n{{3:1:0501}}Oh! And if you do meet {{0:3:0000}}Prince Sidon{{0:3:FFFF}},{{5:1}}\nplease don't tell him I was splashing\nabout and playing in the water. Deal?",
+      "tr": "{{3:1:010B}}Lütfen...{{5:1}} Sakıncası yoksa... Gidip\n{{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile görüşür müsün?\n\n{{3:1:0501}}Ha! {{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile görüşürsen{{5:1}} lütfen\nsuda şapır şupur oynadığımı ona söyleme.\nAnlaştık mı?"
+    },
+    {
+      "label": "Npc_Zora028_R_006",
+      "en": "{{3:1:0001}}OK then.{{5:0}} Please make your way to\n{{0:3:0000}}Prince Sidon{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Pekala o zaman.{{5:0}} Lütfen {{0:3:0000}}Prens Sidon'un{{0:3:FFFF}}\nyanına doğru yola koyul!"
+    },
+    {
+      "label": "Npc_Zora028_R_007",
+      "en": "{{3:1:0413}}Ah! You there!",
+      "tr": "{{3:1:0413}}Aa! Hey, oradaki!"
+    },
+    {
+      "label": "Npc_Zora028_R_008",
+      "en": "{{3:1:0103}}Over here! Over heeere!!",
+      "tr": "{{3:1:0103}}Buraya! Burayaaa!!"
+    },
+    {
+      "label": "Npc_Zora029_R_Near00",
+      "en": "{{3:1:0415}}So high up...",
+      "tr": "{{3:1:0415}}Çok yüksek..."
+    },
+    {
+      "label": "Npc_Zora029_R_Near01",
+      "en": "{{3:1:0415}}Uuuuhhh...",
+      "tr": "{{3:1:0415}}Uuuuhhh..."
+    },
+    {
+      "label": "0018",
+      "en": "I could ask the same!",
+      "tr": "Asıl ben sormalıyım!"
+    },
+    {
+      "label": "Npc_Zora029_R_001",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}WOW! {{5:0}}I cannot believe it!{{0:4}}{{3:1:0004}}*ahem* Excuse me! {{5:2}}Yes, you!{{0:2:6400}}\nI am {{0:3:0200}}Gruve{{0:3:FFFF}} of the Zora!\n\n{{3:1:0506}}It is apparent that you are a traveler,{{5:0}}\nbut may I ask what brought you here?{{1:10:120001CD}}",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}VAY CANINA! {{5:0}}İnanamıyorum!{{0:4}}{{3:1:0004}}*öhöm* Affedersin! {{5:2}}Evet, sen!{{0:2:6400}}\nBen Zoralardan {{0:3:0200}}Gruve{{0:3:FFFF}}!\n\n{{3:1:0506}}Gezgin olduğun her halinden belli{{5:0}}\nama seni buraya neyin getirdiğini\nsorabilir miyim?{{1:10:120001CD}}"
+    },
+    {
+      "label": "Npc_Zora029_R_003",
+      "en": "{{3:1:0003}}{{0:2:7D00}}{{0:3:0000}}Prince{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}! {{5:2}}I found one!\n\n\nI FOUND A HYLIAN!!{{0:2:6400}}\n\n\n...",
+      "tr": "{{3:1:0003}}{{0:2:7D00}}{{0:3:0000}}Prens{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}! {{5:2}}Bir tane buldum!\n\n\nBİR HYLİALI BULDUM!!{{0:2:6400}}\n\n\n..."
+    },
+    {
+      "label": "Npc_Zora029_R_002",
+      "en": "{{3:1:0A16}}Ha ha! You... Did you just try to\npush me? {{5:0}}No, I assume?{{0:2:7D00}}{{0:2:6400}}\n\n{{3:1:0012}}Well, in any case...",
+      "tr": "{{3:1:0A16}}Ha ha! Sen... Az önce beni itmeye mi\nçalıştın? {{5:0}}Yok canım, yapmazsın değil mi?{{0:2:7D00}}{{0:2:6400}}\n\n{{3:1:0012}}Neyse, her halükarda..."
+    },
+    {
+      "label": "Npc_Zora029_R_004",
+      "en": "{{3:1:0A03}}{{0:2:7D00}}{{0:3:0000}}Prince{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}! {{5:2}}I got a Hylian!\n\n\nAnd I, Gruve, am here as well!\n\n\n{{3:1:0303}}Help me! {{5:0}}PLEASE!!{{0:2:6400}}",
+      "tr": "{{3:1:0A03}}{{0:2:7D00}}{{0:3:0000}}Prens{{0:3:FFFF}} {{0:3:0000}}Sidon{{0:3:FFFF}}! {{5:2}}Bir Hylian yakaladım!\n\n\nVe ben, Gruve da buradayım!\n\n\n{{3:1:0303}}Yardım et bana! {{5:0}}LÜTFEN!!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Zora029_R_005",
+      "en": "{{3:1:0A2C}}Hm... {{5:0}}How very astute of you!{{5:2}}\nAn excellent query indeed!\n\n{{3:1:0001}}I, by order of {{0:3:0000}}Prince Sidon{{0:3:FFFF}}{{0:3:0200}} {{0:3:FFFF}}of Zora's\nDomain, am searching for a Hylian.{{5:0}}\nOr I was...{{5:0}}but then I fell asleep.\nI awoke to a loud noise and awful\nquaking, and now here I am.\n\nI'd like to get down and be on my way,\nbut I'm simply too high up!{{5:0}} I need to\nfigure something out.\n{{0:3:0000}}Prince Sidon {{0:3:FFFF}}is down at the bridge\nbelow,{{5:0}} but for some reason I cannot\nseem to catch his attention!\n{{3:1:0A14}}But you! {{5:2}}You are a Hylian, yes?!\n\n\n{{3:1:070B}}Well then! {{5:0}}My luck is improving!",
+      "tr": "{{3:1:0A2C}}Hm... {{5:0}}Ne kadar da keskin bir gözlem!{{5:2}}\nGerçekten mükemmel bir soru!\n\n{{3:1:0001}}Zora Diyarı'ndan {{0:3:0000}}Prens Sidon'un{{0:3:FFFF}}{{0:3:0200}} {{0:3:FFFF}}emriyle\nbir Hylian arıyorum.{{5:0}} Daha doğrusu\narıyordum...{{5:0}} ama sonra uyuyakalmışım.\nKorkunç bir sarsıntı ve büyük bir\ngürültüyle uyandığımda kendimi burada\nbuldum.\nAşağı inip yoluma devam etmek istiyorum\nama burası aşırı yüksek!{{5:0}} Bir çaresini\nbulmam lazım.\n{{0:3:0000}}Prens Sidon {{0:3:FFFF}}aşağıdaki köprüde{{5:0}} ama\nnedense bir türlü dikkatini çekmeyi\nbaşaramıyorum!\n{{3:1:0A14}}Fakat sen! {{5:2}}Sen bir Hyliansın, değil mi?!\n\n\n{{3:1:070B}}Harika! {{5:0}}Şansım dönmeye başladı!"
+    },
+    {
+      "label": "Npc_Zora029_R_006",
+      "en": "{{3:1:0510}}Hmm... {{5:0}}{{0:3:0000}}Prince Sidon {{0:3:FFFF}}doesn't seem to\nnotice my struggle...\n\n{{3:1:0B01}}Perhaps I should swallow my fear{{5:0}} and\njump to the river below. Then I could\nreturn to him! He must be worried sick.\n...\n\n\n...\n\n\n{{3:1:0A16}}No! Nope! Can't do it! {{5:0}}I'm too high up.\n\n\n{{3:1:080E}}I'll likely meet the gods of the ever after\nbefore I ever see {{0:3:0000}}Prince Sidon{{0:3:FFFF}} again...",
+      "tr": "{{3:1:0510}}Hmm... {{5:0}}Görünüşe göre {{0:3:0000}}Prens Sidon {{0:3:FFFF}}\nçektiğim sıkıntıyı fark etmiyor...\n\n{{3:1:0B01}}Belki de korkumu yutup{{5:0}} aşağıdaki nehre\natlamalıyım. Böylece yanına dönebilirim!\nMeraktan içi içini yiyordur kesin.\n...\n\n\n...\n\n\n{{3:1:0A16}}Hayır! Yok! Yapamam! {{5:0}}Çok yüksekteyim.\n\n\n{{3:1:080E}}Bu gidişle {{0:3:0000}}Prens Sidon'u{{0:3:FFFF}} bir daha\ngöremeden öbür dünyanın tanrılarıyla\ntanışacağım..."
+    },
+    {
+      "label": "Npc_Zora029_R_007",
+      "en": "{{3:1:0510}}Mr. Hylian, I must apologize... \n\n\nIt will be some time before I can get back\nto {{0:3:0000}}Prince Sidon{{0:3:FFFF}}. {{5:0}}Please, you must leave\nme here and go on ahead.",
+      "tr": "{{3:1:0510}}Bay Hylian, özür dilemeliyim...\n\n\n{{0:3:0000}}Prens Sidon'un{{0:3:FFFF}} yanına dönmem biraz\nzaman alacak. {{5:0}}Lütfen beni burada bırak\nve sen önden git."
+    },
+    {
+      "label": "Npc_Zora029_R_008",
+      "en": "{{3:1:0004}}I will find a way to get my message of\ndistress to him...{{5:0}} Or so I hope.",
+      "tr": "{{3:1:0004}}Yardım çağrımı ona ulaştırmanın bir\nyolunu bulacağım...{{5:0}} Yani umarım."
+    },
+    {
+      "label": "Npc_Zora036_R_Near",
+      "en": "{{3:1:0102}}A Hylian!",
+      "tr": "{{3:1:0102}}Bir Hylian!"
+    },
+    {
+      "label": "0006",
+      "en": "Yes, I am.",
+      "tr": "Evet, öyleyim."
+    },
+    {
+      "label": "0007",
+      "en": "No, I'm not.",
+      "tr": "Hayır, değilim."
+    },
+    {
+      "label": "Npc_Zora036_R_001",
+      "en": "{{3:1:0702}}Oh, my, how wonderful!{{5:2}}\nYou are a Hylian, yes?{{1:4:060007000001}}",
+      "tr": "{{3:1:0702}}Aman Tanrım, ne harika!{{5:2}}\nSen bir Hyliansın, değil mi?{{1:4:060007000001}}"
+    },
+    {
+      "label": "Npc_Zora036_R_002",
+      "en": "{{3:1:070B}}Perfect! {{5:0}}It must be my lucky day!",
+      "tr": "{{3:1:070B}}Mükemmel! {{5:0}}Şanslı günümde olmalıyım!"
+    },
+    {
+      "label": "Npc_Zora036_R_003",
+      "en": "{{3:1:0806}}Oh, stop it!{{5:2}} I know a Hylian{{0:3:0200}} {{0:3:FFFF}}when I see\none, and you are about as Hylian{{0:3:0200}} {{0:3:FFFF}}as\nthey come!",
+      "tr": "{{3:1:0806}}Ay, bırak şimdi şakayı!{{5:2}} Bir Hylianyı{{0:3:0200}} {{0:3:FFFF}}\ngördüm mü tanırım; sen de tepeden\ntırnağa Hyliansın{{0:3:0200}} {{0:3:FFFF}}işte!"
+    },
+    {
+      "label": "Npc_Zora036_R_004",
+      "en": "{{3:1:0401}}Oh... {{5:0}}*ahem* {{5:0}}I apologize for calling out\nto you so suddenly.\n\n{{3:1:0001}}I am Torfeau of the Zora.{{5:2}} I have been\nsearching for a {{0:3:0200}}Hylian{{0:3:FFFF}} like you for a\nvery long time!\n{{3:1:0512}}My home, Zora's Domain, {{5:0}}is in terrible\ndanger. {{5:0}}That is why {{0:3:0000}}Prince Sidon {{0:3:FFFF}}sent\nme in search of a strong {{0:3:0200}}Hylian {{0:3:FFFF}}warrior.",
+      "tr": "{{3:1:0401}}Ah... {{5:0}}*öhöm* {{5:0}}Sana böyle aniden\nseslendiğim için özür dilerim.\n\n{{3:1:0001}}Ben Zoralardan Torfeau.{{5:2}} Çok uzun\nzamandır senin gibi bir {{0:3:0200}}Hylian{{0:3:FFFF}}\narıyordum!\n{{3:1:0512}}Yuvam Zora Diyarı {{5:0}}korkunç bir tehlike\naltında. {{5:0}}Bu yüzden {{0:3:0000}}Prens Sidon {{0:3:FFFF}}beni güçlü\nbir {{0:3:0200}}Hylian {{0:3:FFFF}}savaşçı bulmaya gönderdi."
+    },
+    {
+      "label": "Npc_Zora036_R_005",
+      "en": "{{3:1:0004}}{{0:3:0000}}Prince Sidon {{0:3:FFFF}}is waiting at {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}.\n\n\nWould you please talk to the {{0:3:0000}}prince{{0:3:FFFF}}\nand perhaps save us all? {{5:0}}We would\nbe ever so grateful!",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Prens Sidon{{0:3:FFFF}}, {{0:3:0200}}Inogo Köprüsü'nde{{0:3:FFFF}} bekliyor.\n\n\nLütfen {{0:3:0000}}prensle{{0:3:FFFF}} konuşup hepimizi kurtarır\nmısın? {{5:0}}Sana ömür boyu minnettar kalırız!"
+    },
+    {
+      "label": "Npc_Zora036_R_006",
+      "en": "{{3:1:0504}}Please!{{5:2}} Consider how nice it would feel\nto know you saved us all!",
+      "tr": "{{3:1:0504}}Lütfen!{{5:2}} Hepimizi kurtardığını bilmenin\nne kadar güzel hissettireceğini bir düşün!"
+    },
+    {
+      "label": "Npc_Zora036_R_007",
+      "en": "{{3:1:0001}}Go to {{0:3:0200}}Inogo Bridge{{0:3:FFFF}}{{5:0}} and talk to {{0:3:0000}}Prince\nSidon{{0:3:FFFF}} for more information!",
+      "tr": "{{3:1:0001}}Daha fazla bilgi için {{0:3:0200}}Inogo Köprüsü'ne{{0:3:FFFF}} git{{5:0}}\nve {{0:3:0000}}Prens Sidon{{0:3:FFFF}} ile konuş!"
+    }
+  ]
+}

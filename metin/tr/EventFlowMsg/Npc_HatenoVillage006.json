@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage006.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hey, have you heard?",
+      "tr": "Hey, duydun mu?"
+    },
+    {
+      "label": "near01",
+      "en": "Hnng...",
+      "tr": "Hııığ..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0800}}Put that{{0:3:0200}} blue thing{{0:3:FFFF}} away!{{5:1}} \nWhatever it is, it's not a toy!",
+      "tr": "{{3:1:0800}}Çek şu {{0:3:0200}}mavi şeyi{{0:3:FFFF}} ortadan!{{5:1}}\nHer neyse oyuncak değil o!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B06}}...Huh?{{5:0}} Did I hear something?",
+      "tr": "{{3:1:0B06}}...Ha?{{5:0}} Bir ses mi duydum acaba?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0021}}Groooooaar...",
+      "tr": "{{3:1:0021}}Hooooorrr..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0021}}Mmrraggghrr...",
+      "tr": "{{3:1:0021}}Mırrraağğğhrr..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:000C}}Time to get ready for tomorrow...",
+      "tr": "{{3:1:000C}}Yarına hazırlanma vakti..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0012}}You should hurry up and head back, too.",
+      "tr": "{{3:1:0012}}Sen de elini çabuk tutup dönsen iyi edersin."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0800}}Don't follow me! I'm on my way to work!",
+      "tr": "{{3:1:0800}}Peşimden gelme! İşime gücüme gidiyorum!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0800}}Are you...{{5:0}}following me?",
+      "tr": "{{3:1:0800}}Sen...{{5:0}} beni mi takip ediyorsun?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0206}}Um, excuse me?{{5:2}} Are you running around\ntrying to {{0:3:0000}}eavesdrop {{0:3:FFFF}}on everyone's\nconversation?{{5:1}} And so obviously...?\nYou really need to work on your craft.",
+      "tr": "{{3:1:0206}}Şey, bakar mısın?{{5:2}} Ortalıkta dolanıp herkesin\nsohbetine {{0:3:0000}}kulak misafiri{{0:3:FFFF}} olmaya mı\nçalışıyorsun sen?{{5:1}} Hem de bu kadar göstere göstere...?\nBu konuda kendini cidden geliştirmen lazım."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0019}}Oh, and that reminds me, my little one\nwas gabbing about something interesting\nthe other day...\nApparently a{{0:3:0000}} young girl{{0:3:FFFF}} was seen going\nin and out of the {{0:3:0200}}Hateno Ancient\nTech Lab{{0:3:FFFF}}.",
+      "tr": "{{3:1:0019}}Ha, aklıma gelmişken, bizim ufaklık geçen\ngün çok ilginç bir şeyden bahsedip\nduruyordu...\nSöylenenlere göre {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'na{{0:3:FFFF}} girip çıkan {{0:3:0000}}küçük bir kız{{0:3:FFFF}}\ngörülmüş."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0010}}Oh, weird.{{5:0}} Think they adopted or\nsomething?",
+      "tr": "{{3:1:0010}}Aa, çok tuhaf.{{5:0}} Evlatlık falan mı edindiler\nacaba?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B06}}But the {{0:3:0200}}director{{0:3:FFFF}}...{{5:0}}just doesn't seem the\nadopting type, you know?\n\nI just have to wonder if the girl is... {{5:0}}\nac-{{5:0}}tu-{{5:0}}ally... {{5:2}}{{3:1:0612}}No, that can't be.",
+      "tr": "{{3:1:0B06}}Ama {{0:3:0200}}müdür{{0:3:FFFF}}...{{5:0}} hiç de evlat edinecek tipte\nbiri gibi durmuyor, biliyorsun değil mi?\n\nAcaba o kız... {{5:0}}yok-{{5:0}}sa... {{5:0}}aslında... {{5:2}}{{3:1:0612}}Yok canım,\ndaha neler."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0800}}What's your problem?!{{5:2}} How DARE you \ntry to {{0:3:0000}}eavesdrop{{0:3:FFFF}}? Mind your business!",
+      "tr": "{{3:1:0800}}Senin derdin ne?!{{5:2}} Ne cüretle {{0:3:0000}}kulak misafiri{{0:3:FFFF}}\nolmaya kalkarsın? Kendi işine bak!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Honestly, young people these days...{{5:0}}\nWhat kind of scamp just {{0:3:0000}}eavesdrops {{0:3:FFFF}}\nlike it's no big deal? How rude.",
+      "tr": "{{3:1:0000}}Gerçekten, şimdiki gençler de yani...{{5:0}}\nNe tür bir yaramaz hiçbir şey yokmuş gibi\n{{0:3:0000}}gizlice dinler{{0:3:FFFF}} ki? Ne büyük kabalık."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_ZoraB001.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Hmm... {{5:1}}How can we possibly appease\nDivine Beast Vah Ruta...",
+      "tr": "{{3:1:0000}}Hım... {{5:1}}İlahi Canavar Vah Ruta'yı nasıl\ndizginleyebiliriz acaba..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:070A}}Link! I must thank you!\n\n\n{{3:1:0B01}}You somehow overcame the objections\nof the old geezers on our council,\nall to help save our home!\n{{3:1:0B01}}Yes, you are a treasure of a Hylian!\nTaking time out of your journey to come\nto our rain- and monster-ridden home!\n{{3:1:0701}}And here you activated those orbs with\nshock arrows, freed Ruta, and released\nmy sister from her lingering regret.\n{{3:1:0009}}Link...{{1:0:14000000}} I simply can't thank you enough!\n{{3:1:0701}}Especially for following me to the end,\npushy and unreasonable as I am!\n{{3:1:0701}}Zora's Domain would still be in peril if\nnot for you. {{3:1:0704}}You are welcome anytime,\nand we are ever at your service!\n{{3:1:0709}}{{0:2:7D00}}Have I mentioned how incredible\nyou are? And how thankful I am?{{0:4}}{{0:2:6400}}{{3:1:070A}}Because you are! And I am! {{1:0:0A000000}}Yes, you are\nthe greatest of Hylians and my most\ntreasured friend for all time!",
+      "tr": "{{3:1:070A}}Link! Sana ne kadar teşekkür etsem az!\n\n\n{{3:1:0B01}}Sırf yurdumuzu kurtarmaya yardım etmek için\nkonseyimizdeki o yaşlı morukların tüm\nitirazlarını aşmayı başardın!\n{{3:1:0B01}}Evet, sen eşine az rastlanır bir Hyliansın!\nYolculuğuna ara verip yağmurların ve\ncanavarların pençesindeki yuvamıza koştun!\n{{3:1:0701}}Burada Elektrik Oklarıyla o küreleri etkinleştirdin,\nRuta'yı özgür bıraktın ve ablamı içindeki\nbitmek bilmez pişmanlıktan kurtardın.\n{{3:1:0009}}Link...{{1:0:14000000}} Sana minnetimi anlatacak kelime bulamıyorum!\n{{3:1:0701}}Hele ki bunca ısrarcı ve laf anlamaz halime\nrağmen sonuna dek peşimden geldiğin için!\n{{3:1:0701}}Sen olmasaydın Zora Diyarı hala tehlikede\nolacaktı. {{3:1:0704}}Kapımız sana her daim açık,\nher zaman emrindeyiz!\n{{3:1:0709}}{{0:2:7D00}}Ne kadar inanılmaz biri olduğunu ve sana\nne kadar minnettar kaldığımı söylemiş miydim?{{0:4}}{{0:2:6400}}{{3:1:070A}}Çünkü gerçekten öylesin! Ve çok minnettarım! {{1:0:0A000000}}\nEvet, sen Hylianların en yücesi ve ebediyen\nen kıymetli dostumsun!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0704}}If you ever find yourself in this part of\nthe world again, I implore you to come\nvisit us! We are always here for you.\n{{3:1:0701}}{{0:2:7D00}}Oh, and have I mentioned how\nincredible you are? And how\nthankful I am?{{0:4}}{{0:2:6400}}{{3:1:070A}}Because you are! And I am! {{1:0:14000000}}Yes, you are\nthe greatest of {{0:3:0200}}Hylians {{0:3:FFFF}}and my most\ntreasured friend for all time!",
+      "tr": "{{3:1:0704}}Yolun bir gün yeniden dünyanın bu köşesine\ndüşerse ne olur bizi ziyaret et! Her zaman\nyanındayız.\n{{3:1:0701}}{{0:2:7D00}}Ha, ne kadar inanılmaz biri olduğunu ve\nsana ne kadar minnettar kaldığımı\nsöylemiş miydim?{{0:4}}{{0:2:6400}}{{3:1:070A}}Çünkü gerçekten öylesin! Ve çok minnettarım! {{1:0:14000000}}\nEvet, sen {{0:3:0200}}Hylianların {{0:3:FFFF}}en yücesi ve ebediyen\nen kıymetli dostumsun!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B10}}Mipha... Dear sister...{{1:0:14000000}} Are you still\ntrapped inside the Divine Beast?\n\n{{3:1:0B01}}Are you supporting Link in his fight?{{1:0:14000000}} \nIs there really nothing more I can do?\n\n{{3:1:0B01}}I wish you were here to guide me...{{1:0:14000000}}\nI miss you terribly...",
+      "tr": "{{3:1:0B10}}Mipha... Sevgili ablam...{{1:0:14000000}} Hala İlahi Canavar'ın\niçinde hapsolmuş halde misin?\n\n{{3:1:0B01}}Link'e savaşında destek oluyor musun?{{1:0:14000000}} \nYapabileceğim başka hiçbir şey yok mu gerçekten?\n\n{{3:1:0B01}}Keşke bana yol göstermek için yanımda olsaydın...{{1:0:14000000}}\nSeni öyle çok özlüyorum ki..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0A15}}Link!!\n\n\n{{3:1:000B}}You...heard all that, eh? {{1:0:14000000}}I'm afraid you\ncaught me in a moment of vulnerability.",
+      "tr": "{{3:1:0A15}}Link!!\n\n\n{{3:1:000B}}Hepsini... duydun demek, ha? {{1:0:14000000}}Korkarım beni\nen savunmasız anımda yakaladın."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:000B}}Ah, Link... I am sorry you had to see me\nin such a moment of weakness.",
+      "tr": "{{3:1:000B}}Ah, Link... Beni böylesine zayıf bir anımda\ngörmek zorunda kaldığın için üzgünüm."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "{{3:1:0506}}Where are your clothes?",
+      "tr": "{{3:1:0506}}Giysilerin nerede senin?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "{{3:1:0415}}Hey! That's dangerous!",
+      "tr": "{{3:1:0415}}Hey! Bu çok tehlikeli!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "{{3:1:020E}}Don't point that at me!",
+      "tr": "{{3:1:020E}}Şunu bana doğrultma!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "{{3:1:0506}}Whaaa! Is that—?!",
+      "tr": "{{3:1:0506}}Vaaay! O şey yoksa...?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "{{3:1:0415}}AAAAAHHHH!!",
+      "tr": "{{3:1:0415}}AAAAAHHHH!!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "{{3:1:0416}}Shocking!",
+      "tr": "{{3:1:0416}}Çarpıcı!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "{{3:1:0506}}What's going on?",
+      "tr": "{{3:1:0506}}Neler oluyor?"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{3:1:0416}}Danger! Fire!",
+      "tr": "{{3:1:0416}}Dikkat! Ateş!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "{{3:1:0013}}Oh, just some bugs...",
+      "tr": "{{3:1:0013}}Ha, sadece böcekmiş..."
+    }
+  ]
+}

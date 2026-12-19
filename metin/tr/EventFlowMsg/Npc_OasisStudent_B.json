@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_OasisStudent_B.msbt",
+  "entries": [
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0109}}To be perfectly honest, I'm only taking\nMs. Ashai's class as a kind of refresher\ncourse...{{5:1}} But I still have to study.",
+      "tr": "{{3:1:0109}}Açıkçası Bayan Ashai'nin dersini sadece\nbir tekrar kursu gibi alıyorum...{{5:1}}\nYine de çalışmam gerek."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}What? Ms. Ashai's class is over, so\nI was on my way home...\n\nOh,{{5:0}} were you interested in taking Ms.\nAshai's class? I imagine a foreign vai like\nyou could learn something new...{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Ne? Bayan Ashai'nin dersi bitti, eve\ngidiyordum...\n\nAh,{{5:0}} sen de mi Bayan Ashai'nin dersine\nkatılmak istiyorsun? Senin gibi yabancı\nbir vai yeni şeyler öğrenebilir...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Yes, I am.",
+      "tr": "Evet, istiyorum."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Ms. Ashai teaches a class on the ins and\nouts of relationships in the world beyond\nGerudo Town.\nShe teaches a cooking class, too. Also\npretty important for surviving.{{5:1}} But I'm\nexhausted from all the studying...\nI'm heading home to rest.",
+      "tr": "{{3:1:0004}}Bayan Ashai, Gerudo Kasabası dışındaki\ndünyada ilişkilerin inceliklerini anlatan\nbir ders veriyor.\nYemek dersi de veriyor. Hayatta kalmak\niçin o da önemli.{{5:1}} Ama bunca dersten\nbitkin düştüm...\nDinlenmek için eve gidiyorum."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Sav'orq.",
+      "tr": "{{3:1:0000}}Sav'orq."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}What? Ms. Ashai's class on\nrelationships is about to start...\n\nOh, {{5:0}}were you interested in taking Ms.\nAshai's class? I imagine a foreign vai like\nyou could learn something new...{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Ne? Bayan Ashai'nin ilişkiler dersi\nbirazdan başlıyor...\n\nAh, {{5:0}}sen de mi Bayan Ashai'nin dersine\nkatılmak istiyorsun? Senin gibi yabancı\nbir vai yeni şeyler öğrenebilir...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}Ms. Ashai teaches a class on the ins and\nouts of relationships in the world beyond\nGerudo Town.\nShe teaches a cooking class, too. Also\npretty important for surviving. {{5:0}}To be\nhonest, I wasn't going to take them...\nBut my vaba was nagging me.{{5:1}}\nStudying day and night is utterly\nridiculous, if you ask me.",
+      "tr": "{{3:1:0004}}Bayan Ashai, Gerudo Kasabası dışındaki\ndünyada ilişkilerin inceliklerini anlatan\nbir ders veriyor.\nYemek dersi de veriyor. Hayatta kalmak\niçin o da önemli. {{5:0}}Doğrusu katılmayacaktım\nama...\nVaba'm başımın etini yedi.{{5:1}} Gece gündüz\nders çalışmak bana göre tam bir saçmalık."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0019}}Um. Hello. My name is Risa.\n\n\nMy favorite food is the salted rice balls\nmy vaba likes to make. I've gotten very\ngood at making them, too.\nPeople say they're almost as good as\nhers, even...{{5:2}}\n\n{{3:1:0B00}}Wait, I should say \"grandmother,\" not\n\"vaba.\"{{5:1}} And maybe not \"almost as good.\"",
+      "tr": "{{3:1:0019}}Şey. Merhaba. Benim adım Risa.\n\n\nEn sevdiğim yemek vaba'mın yaptığı\ntuzlu pirinç toplarıdır. Ben de onları\nyapmakta çok ustalaştım.\nHatta neredeyse onunki kadar güzel\nolduğunu söylüyorlar...{{5:2}}\n\n{{3:1:0B00}}Dur, \"vaba\" değil \"büyükanne\" demeliyim.{{5:1}}\nHem belki \"neredeyse\" demesem iyi olur."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0019}}Oh, wow, you really are able to hold your\ndrink, aren't you?\n\nI'd always heard Hylians turn pretty\nred when they've been drinking.\n\nGerudo don't, really. But we're red\nalready, so that makes sense.\n\nI wouldn't mind seeing you turn a little\nred, though...\n\n{{3:1:0B00}}Heheh, that sounded silly the moment\nI said it...",
+      "tr": "{{3:1:0019}}Vay canına, içkiye gerçekten çok\ndayanıklısın, değil mi?\n\nHylianların içince kıpkırmızı olduğunu\nduymuştum hep.\n\nGerudolar pek kızarmaz. Gerçi zaten\nkızılız, o yüzden normal.\n\nYine de senin biraz kızardığını görmek\nfena olmazdı...\n\n{{3:1:0B00}}Heheh, ağzımdan çıkar çıkmaz saçma\ngeldi..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0019}}Sarqso for walking me home today.\n\n\nUm... It's so cold at night...\nMaybe you'd...\n\n{{3:1:0013}}Aw.{{5:2}} I forgot.{{5:0}} Voe can't even come in\nhere... Elsewhere, that might have been\na good line...",
+      "tr": "{{3:1:0019}}Bugün bana eve kadar eşlik ettiğin için\nsarqso.\n\nŞey... Gece çok soğuk oluyor...\nBelki içeri...\n\n{{3:1:0013}}Ah.{{5:2}} Unuttum.{{5:0}} Voe'lar buraya giremez\nbile... Başka bir yerde iyi bir laf\nolabilirdi..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0013}}Hm?{{5:2}}\n...{{5:0}}",
+      "tr": "{{3:1:0013}}Hm?{{5:2}}\n...{{5:0}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A00}}Hey!{{5:2}} What are you doing coming in\nhere?!\n\n{{3:1:0815}}It's really rude to just barge in!{{5:2}} What?{{5:0}}\nI'm practicing for getting a job in\na restaurant, obviously!",
+      "tr": "{{3:1:0A00}}Hey!{{5:2}} Burada ne arıyorsun?!\n\n\n{{3:1:0815}}Böyle pat diye içeri dalmak çok kaba!{{5:2}}\nNe?{{5:0}} Lokantada işe girmek için prova\nyapıyorum elbette!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0A00}}Hey!{{5:2}} I already told you not to just come\nbarging in here!\n\nIt's rude to interrupt someone when\nthey're practicing, you know!\n\n{{3:1:0801}}Anyway, I'm going to go to bed.\n{{5:0}}Could you leave? Like, now?",
+      "tr": "{{3:1:0A00}}Hey!{{5:2}} Sana öyle pat diye içeri dalma\ndedim!\n\nBiri prova yaparken bölmek çok ayıp,\nbiliyorsun!\n\n{{3:1:0801}}Neyse, ben yatacağım.\n{{5:0}}Çıkar mısın? Hemen şimdi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0A00}}Seriously? You again?!{{5:1}} How many times\ndo I have to tell you how rude what\nyou're doing is?\nInterrupting my practice... {{5:0}}Geez...\n\n\n{{3:1:0801}}And anyway, I'm about to go to bed, so\ncould you please leave? Now?",
+      "tr": "{{3:1:0A00}}Ciddi misin? Yine mi sen?!{{5:1}} Yaptığının\nne kadar kaba olduğunu kaç kez\nsöyleyeceğim?\nProvamı bölüyorsun... {{5:0}}Of ya...\n\n\n{{3:1:0801}}Hem birazdan yatacağım, çıkabilir misin\nlütfen? Hemen?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0800}}I-I was still half asleep—that's why I\nmessed up! Just forget everything you\nsaw!\nAnyway, I'm g-gonna go to sleep now, so\nget out of here, will you?",
+      "tr": "{{3:1:0800}}H-hala yarı uykuluydum, o yüzden\nşaşırdım! Gördüğün her şeyi unut!\n\nNeyse, b-ben uyuyacağım şimdi,\nçık dışarı artık, olur mu?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0800}}L-{{5:0}}look, I'm going to bed, so could you\nplease leave now?\n\n{{0:2:5000}}{{3:1:0B01}}...A-{{5:0}}and don't utter a word about my practice.{{0:2:6400}}",
+      "tr": "{{3:1:0800}}B-{{5:0}}bak, yatacağım, artık çıkabilir\nmisin lütfen?\n\n{{0:2:5000}}{{3:1:0B01}}...V-{{5:0}}ve provamdan kimseye tek kelime etme.{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0800}}Y-{{5:0}}you... Get out! You're interrupting my\npractice!{{5:2}}{{1:10:020001CD}}",
+      "tr": "{{3:1:0800}}S-{{5:0}}sen... Çık dışarı! Provamı\nbölüyorsun!{{5:2}}{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0800}}WHOA!{{5:2}} Don't go getting violent in\npeople's homes!\n\n{{3:1:0200}}Look...{{5:1}} I'm busy right now.\nCan't you go somewhere else?",
+      "tr": "{{3:1:0800}}HOP!{{5:2}} Başkalarının evinde şiddete\nbaşvurma!\n\n{{3:1:0200}}Bak...{{5:1}} Şu an meşgulüm.\nBaşka bir yere gitsene?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0A00}}...Oops.{{5:2}}",
+      "tr": "{{3:1:0A00}}...Eyvah.{{5:2}}"
+    },
+    {
+      "label": "0002",
+      "en": "Practice?",
+      "tr": "Prova mı?"
+    },
+    {
+      "label": "near00",
+      "en": "Uhh...",
+      "tr": "Şey..."
+    }
+  ]
+}

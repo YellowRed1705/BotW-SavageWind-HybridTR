@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/FironeMini_TerribleThunder.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0900}}Oh dear, oh dear...{{5:0}} {{0:3:0000}}Lightning{{0:3:FFFF}} strikes this\nstable so often, I get nervous whenever\nit rains even a little.\nI just don't understand why it strikes so\noften...{{1:0:0F000000}} {{3:1:0601}}Hey, it's a long shot, but if you\nhave some time, could you find out why?{{1:4:000001000001}}",
+      "tr": "{{3:1:0900}}Aman Allah'ım, aman...{{5:0}} Bu ahıra o kadar\nsık {{0:3:0000}}yıldırım{{0:3:FFFF}} düşüyor ki azıcık yağmur\nçiselese bile ödüm kopuyor.\nNeden bu kadar sık düştüğünü bir türlü\nanlamıyorum...{{1:0:0F000000}} {{3:1:0601}}Hey, düşük bir ihtimal ama\nvaktin varsa nedenini öğrenebilir misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:031F}}Eeeeyah! I've had it...{{5:0}} I can't handle this\nconstant fear.{{1:0:0F000000}}\n\n{{0:3:0000}}Lightning{{0:3:FFFF}} strikes this stable really often, \nso I get scared whenever it starts to\nrain...{{1:0:0F000000}}\nPlease... Could you go try and find out\nwhy this keeps happening?{{1:4:000001000001}}",
+      "tr": "{{3:1:031F}}Ayyyyy! Yeter artık...{{5:0}} Bu sürekli korkuya\ndaha fazla dayanamıyorum.{{1:0:0F000000}}\n\nBu ahıra çok sık {{0:3:0000}}yıldırım{{0:3:FFFF}} düşüyor,\no yüzden yağmur başlar başlamaz korkudan\ntitriyorum...{{1:0:0F000000}}\nLütfen... Gidip bunun neden sürekli\nbaşımıza geldiğini araştırır mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0900}}Have you...{{5:0}}have you decided to\nhelp me? Please figure out why {{0:3:0000}}lightning{{0:3:FFFF}}\nkeeps hitting this stable!{{5:0}} Please!{{1:4:000001000001}}",
+      "tr": "{{3:1:0900}}Bana...{{5:0}} bana yardım etmeye karar\nverdin mi? Lütfen bu ahıra neden sürekli\n{{0:3:0000}}yıldırım{{0:3:FFFF}} düştüğünü bul!{{5:0}} Lütfen!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:092A}}Please... Help!{{5:0}} Stop the{{0:3:0000}} lightning{{0:3:FFFF}}!\nPlease find out why it keeps striking\nthis stable!{{1:4:000001000001}}",
+      "tr": "{{3:1:092A}}Lütfen... Yardım et!{{5:0}} Durdur şu {{0:3:0000}}yıldırımı{{0:3:FFFF}}!\nLütfen neden sürekli bu ahıra düştüğünü\nöğren!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:010B}}You will?! Really? I'm so happy!\nI'm counting on you.",
+      "tr": "{{3:1:010B}}Bakacak mısın?! Gerçekten mi? Çok\nsevindim! Sana güveniyorum."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0900}}I see...{{5:0}} Well, I guess it can't be helped.{{5:0}}\n*sigh*",
+      "tr": "{{3:1:0900}}Anlıyorum...{{5:0}} Elden bir şey gelmez demek.{{5:0}}\n*iç çeker*"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0900}}*sigh*{{5:0}} I get scared in the evening...{{5:0}} \nI wonder why the {{0:3:0000}}lightning {{0:3:FFFF}}seems to\nhave it out for this place.",
+      "tr": "{{3:1:0900}}*iç çeker*{{5:0}} Akşam olunca içimi korku sarıyor...{{5:0}}\nAcaba {{0:3:0000}}yıldırım{{0:3:FFFF}} neden bu ahıra kafayı\ntaktı ki?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:031F}}Aiiiiieeee! I just...can't...{{1:0:0F000000}}\nI'm so scared...{{1:0:0F000000}}\nPlease find out why this is happening!",
+      "tr": "{{3:1:031F}}İmdaaaat! Dayana...mıyorum...{{1:0:0F000000}}\nÇok korkuyorum...{{1:0:0F000000}}\nLütfen bunun neden olduğunu bul!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0700}}What?{{5:1}} You found out what was drawing\nthe {{0:3:0000}}lightning {{0:3:FFFF}}here?{{1:10:020001CD}}",
+      "tr": "{{3:1:0700}}Ne?{{5:1}} Buraya {{0:3:0000}}yıldırımı{{0:3:FFFF}} neyin çektiğini\nbuldun mu?{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0400}}Aha! {{5:0}}Yeah, that's as good as a lightning\nrod, isn't it?\n\nI wonder if someone put it up there on\npurpose. How strange...",
+      "tr": "{{3:1:0400}}Aha! {{5:0}}Evet, paratonerden farksızmış\ndeğil mi?\n\nAcaba biri onu oraya kasten mi koydu?\nNe tuhaf..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0100}}Thanks for looking into it for me!{{5:0}}\nHere's something for your trouble.",
+      "tr": "{{3:1:0100}}Benim için araştırdığın için sağ ol!{{5:0}}\nZahmetinin karşılığı olarak şunu al."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0700}}I can finally relax!",
+      "tr": "{{3:1:0700}}Sonunda rahat bir nefes alabilirim!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0310}}Urrrm...run away...",
+      "tr": "{{3:1:0310}}Mırrr... kaçın..."
+    },
+    {
+      "label": "Near00",
+      "en": "*sigh*",
+      "tr": "*iç çeker*"
+    },
+    {
+      "label": "Near01",
+      "en": "*shudder*",
+      "tr": "*ürperir*"
+    },
+    {
+      "label": "Near02",
+      "en": "Urrrmm...",
+      "tr": "Mırrrr..."
+    },
+    {
+      "label": "Near03",
+      "en": "Zzzz...",
+      "tr": "Zzzz..."
+    },
+    {
+      "label": "Near05",
+      "en": "Looks like rain...",
+      "tr": "Yağmur yağacak gibi..."
+    },
+    {
+      "label": "Near06",
+      "en": "*yaaawn*",
+      "tr": "*esner*"
+    },
+    {
+      "label": "0000",
+      "en": "Leave it to me!",
+      "tr": "Bana bırak!"
+    },
+    {
+      "label": "0001",
+      "en": "I'm a bit busy...",
+      "tr": "Biraz meşgulüm..."
+    },
+    {
+      "label": "0002",
+      "en": "It was a metal axe.",
+      "tr": "Metal bir baltaymış."
+    }
+  ]
+}

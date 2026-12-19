@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/KorokMini_KorokShiren.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri008_R_Talk000",
+      "en": "{{3:1:0700}}Us Koroks all got together and prepared\nsome {{0:3:0000}}trials{{0:3:FFFF}} just for you, Mr. Hero!\n\n{{3:1:0000}}Although you may not need them, since\nyou already pulled the {{0:3:0200}}Master Sword{{0:3:FFFF}} out\nand all...\nBut these {{0:3:0000}}trials{{0:3:FFFF}} will help you grow even\nstronger than you are now!\n\nAmong them is an extra-tough one\ndesigned by me, the elder of\n{{0:3:0200}}Korok Forest{{0:3:FFFF}}.\nSo will you test your mettle in the \n{{0:3:0000}}Korok Trials{{0:3:FFFF}}?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0700}}Biz Koroklar bir araya gelip sırf senin\niçin bazı {{0:3:0000}}sınavlar{{0:3:FFFF}} hazırladık, Bay Kahraman!\n\n{{3:1:0000}}Gerçi {{0:3:0200}}Usta Kılıç'ı{{0:3:FFFF}} çoktan çekip çıkardığın\niçin bunlara ihtiyacın olmayabilir...\n\nAma bu {{0:3:0000}}sınavlar{{0:3:FFFF}} şimdiki halinden bile\ndaha güçlü olmana yardım edecek!\n\nAralarında {{0:3:0200}}Korok Ormanı'nın{{0:3:FFFF}} bilgesi olarak\nbizzat benim tasarladığım çok zor bir\nsınav da var.\nNe dersin, {{0:3:0000}}Korok Sınavları'nda{{0:3:FFFF}} kendini\nsınamak ister misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk010",
+      "en": "{{3:1:0700}}Us Koroks all got together and prepared\nsome {{0:3:0000}}trials{{0:3:FFFF}} just for you, Mr. Hero!\n\nIf you pass the ve{{5:0}}e{{5:0}}e{{5:0}}e{{5:0}}ry tough {{0:3:0000}}trials{{0:3:FFFF}}\nwe've prepared...pulling out the\n{{0:3:0200}}Master Sword {{0:3:FFFF}}will be a piece of cake!{{5:1}}\n...Probably!\n\n\n{{3:1:062D}}Among the {{0:3:0000}}trials{{0:3:FFFF}} is an extra-tough one\ndesigned by me, the elder of\n{{0:3:0200}}Korok Forest{{0:3:FFFF}}.\nSo will you test your mettle in the\n{{0:3:0000}}Korok Trials{{0:3:FFFF}}?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0700}}Biz Koroklar bir araya gelip sırf senin\niçin bazı {{0:3:0000}}sınavlar{{0:3:FFFF}} hazırladık, Bay Kahraman!\n\nHazırladığımız ço{{5:0}}o{{5:0}}o{{5:0}}o{{5:0}}ok zor {{0:3:0000}}sınavları{{0:3:FFFF}}\ngeçersen... {{0:3:0200}}Usta Kılıç'ı{{0:3:FFFF}} çekip çıkarmak\nsenin için çocuk oyuncağı olur!{{5:1}}\n...Herhalde!\n\n\n{{3:1:062D}}Bu {{0:3:0000}}sınavlar{{0:3:FFFF}} arasında {{0:3:0200}}Korok Ormanı'nın{{0:3:FFFF}}\nbilgesi olarak benim tasarladığım aşırı\nzor bir tane de var.\nNe dersin, {{0:3:0000}}Korok Sınavları'nda{{0:3:FFFF}} kendini\nsınamak ister misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll do it!",
+      "tr": "Katılırım!"
+    },
+    {
+      "label": "0001",
+      "en": "Korok Trials?",
+      "tr": "Korok Sınavları mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Maybe later...",
+      "tr": "Belki sonra..."
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk020",
+      "en": "{{3:1:0900}}Ya know, if you keep doing everything\neveryone asks of you without question,\nyou're gonna get conned eventually...\n{{3:1:0000}}Anyway, where was I?{{5:1}}\nOh, yeah! The {{0:3:0000}}Korok Trials{{0:3:FFFF}}!\n\nLong story short—you need to visit all\nthe shrines in the Korok Forest so that\nyou can be considered {{0:3:0000}}a real grown-up{{0:3:FFFF}}!",
+      "tr": "{{3:1:0900}}Bak, herkesin istediği şeyi sorgulamadan\nyaparsan bir gün fena kandırılırsın...\n\n{{3:1:0000}}Neyse, nerede kalmıştım?{{5:1}}\nHa, evet! {{0:3:0000}}Korok Sınavları{{0:3:FFFF}}!\n\nUzun lafın kısası... {{0:3:0000}}gerçek bir yetişkin{{0:3:FFFF}}\nsayılabilmek için Korok Ormanı'ndaki tüm\ntapınakları ziyaret etmelisin!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk030",
+      "en": "{{3:1:0B00}}Ah, you need to think about it first...\nWise boy...\n\n{{3:1:0A01}}The {{0:3:0000}}Korok Trials{{0:3:FFFF}}!{{0:4}}Long story short—you need to visit all\nthe shrines in the Korok Forest so that\nyou can be considered {{0:3:0000}}a real grown-up{{0:3:FFFF}}!\nIt's a ceremony that every Korok must\nundertake, and it's based on the trials of\nthe legendary hero himself!\n{{3:1:0601}}I've done it...and so has Hestu...and him\nover there, and her too, and even the\nGreat Deku Tree himself has done it!\nOK...that last part was a lie.\nHe's pretty rooted.",
+      "tr": "{{3:1:0B00}}Aha, önce biraz düşünmek istiyorsun...\nAkıllı çocuk...\n\n{{3:1:0A01}}{{0:3:0000}}Korok Sınavları{{0:3:FFFF}}!{{0:4}}Uzun lafın kısası... {{0:3:0000}}gerçek bir yetişkin{{0:3:FFFF}}\nsayılabilmek için Korok Ormanı'ndaki tüm\ntapınakları ziyaret etmelisin!\nBu, her Korok'un geçmesi gereken bir\ntörendir ve bizzat efsanevi kahramanın\nsınavlarından esinlenmiştir!\n{{3:1:0601}}Ben yaptım... Hestu da yaptı... Şuradaki\nde, öteki de, hatta Büyük Deku Ağacı'nın\nkendisi bile yaptı!\nTamam... son kısım yalandı.\nKendisi biraz köklüdür de."
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk040",
+      "en": "{{3:1:0A00}}You don't want to do it?! Well, why not?!\nDon't let this opportunity go to waste!\n\nIf you do it, I'll tell you all about the time\nHestu fell flat on his face while dancing!\n{{0:2:5000}}Even though I promised I wouldn't!{{0:2:6400}}\n{{3:1:0900}}You don't seem interested...{{5:1}}\n*sigh* I give up...",
+      "tr": "{{3:1:0A00}}Yapmak istemiyor musun?! Ama neden?!\nBu fırsatı kaçırma!\n\nEğer katılırsan, Hestu'nun dans ederken\nyüzüstü kapaklandığı günü anlatırım!\n{{0:2:5000}}Anlatmayacağıma söz vermiş olsam da!{{0:2:6400}}\n{{3:1:0900}}Hiç ilgini çekmedi gibi...{{5:1}}\n*of* Pes ediyorum..."
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk500",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}Trial one!{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}Birinci sınav!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk510",
+      "en": "{{3:1:0001}}In the southwest forest:\n{{5:0}}{{0:3:0000}}Trial of Second Sight{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Güneybatı ormanında:\n{{5:0}}{{0:3:0000}}İkinci Görüş Sınavı{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk520",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}Trial two!{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}İkinci sınav!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk530",
+      "en": "{{3:1:0001}}In the northwest forest:{{5:0}}\n{{0:3:0000}}The Lost Pilgrimage{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Kuzeybatı ormanında:{{5:0}}\n{{0:3:0000}}Kayıp Hac Yolculuğu{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk540",
+      "en": "{{3:1:0A0A}}{{0:2:7D00}}Trial three!{{0:2:6400}}",
+      "tr": "{{3:1:0A0A}}{{0:2:7D00}}Üçüncü sınav!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk550",
+      "en": "{{3:1:0001}}In the eastern forest:{{5:0}}\n{{0:3:0000}}The Test of Wood{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Doğu ormanında:{{5:0}}\n{{0:3:0000}}Ahşap Sınavı{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk560",
+      "en": "{{3:1:0A01}}If you can overcome the Korok Trials,\nyou can overcome anything!\n\nWe've also prepared some wonderful\nprizes for you!{{0:4}}{{3:1:0619}}Now show us what you're made of!",
+      "tr": "{{3:1:0A01}}Korok Sınavları'nın üstesinden gelirsen\nher şeyin üstesinden gelirsin!\n\nSenin için harika ödüller de hazırladık!{{0:4}}{{3:1:0619}}Haydi, göster bize hünerini!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk580",
+      "en": "{{3:1:0000}}Well? Will you do it?{{1:4:000002000001}}",
+      "tr": "{{3:1:0000}}Ee? Var mısın?{{1:4:000002000001}}"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk590",
+      "en": "{{3:1:0612}}All right!{{5:1}} Do your best!",
+      "tr": "{{3:1:0612}}Harika!{{5:1}} Elinden geleni yap!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Talk570",
+      "en": "{{3:1:0600}}All right, do your be—{{5:1}}st...{{0:4}}{{3:1:0A01}}You've already completed all of the\n{{0:3:0000}}trials{{0:3:FFFF}}?!\n\n{{3:1:071A}}*whistle* {{5:0}}\nThat's amazing! You're so cool!",
+      "tr": "{{3:1:0600}}Harika, elinden geleni...{{5:1}} ha?{{0:4}}{{3:1:0A01}}Bütün {{0:3:0000}}sınavları{{0:3:FFFF}} çoktan tamamladın mı?!\n\n\n{{3:1:071A}}*ıslık* {{5:0}}\nİnanılmaz! Çok havalısın!"
+    },
+    {
+      "label": "Npc_Kokiri008_F_Talk000",
+      "en": "{{3:1:0A00}}What?! {{5:0}}You've finished all of the {{0:3:0000}}trials{{0:3:FFFF}}?\n\n\n{{3:1:071A}}*whistle*{{5:0}}\nThat's amazing! You're so cool!",
+      "tr": "{{3:1:0A00}}Ne?! {{5:0}}Bütün {{0:3:0000}}sınavları{{0:3:FFFF}} bitirdin mi?\n\n\n{{3:1:071A}}*ıslık*{{5:0}}\nİnanılmaz! Çok havalısın!"
+    },
+    {
+      "label": "Npc_Kokiri008_F_Talk010",
+      "en": "{{3:1:0600}}Now it's only a matter of time before\nyou're able to pull out the {{0:3:0200}}Master Sword{{0:3:FFFF}}.\n\nHurry up and show us what you've got!",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Usta Kılıç'ı{{0:3:FFFF}} çekip çıkarman artık\nan meselesi.\n\nÇabuk ol da göster bize gücünü!"
+    },
+    {
+      "label": "Npc_Kokiri008_F_Talk020",
+      "en": "{{3:1:0A00}}Ah!{{5:1}} I know that look.\n\n\nYou want me to give you something since\nyou visited all the places, don't you?",
+      "tr": "{{3:1:0A00}}Aha!{{5:1}} Bu bakışı tanırım.\n\n\nHer yeri gezdiğin için benden bir ödül\nbekliyorsun, değil mi?"
+    },
+    {
+      "label": "Npc_Kokiri008_F_Talk030",
+      "en": "{{3:1:0610}}...I guess I have no choice.{{5:0}}\nI'll give you my treasured item.",
+      "tr": "{{3:1:0610}}...Başka çarem yok anlaşılan.{{5:0}}\nSana en kıymetli eşyamı vereceğim."
+    },
+    {
+      "label": "Npc_Kokiri008_F_Talk040",
+      "en": "{{3:1:0A00}}...Hnngh!\nYou have too many {{0:3:0200}}big hearty truffles{{0:3:FFFF}}!\n\n{{3:1:0901}}I wanted to give you a few\n{{0:3:0200}}big hearty truffles {{0:3:FFFF}}as a reward, but...\n\nIt would be rude to the {{0:3:0200}}big hearty truffle{{0:3:FFFF}}\nto jam it into your pouch so\nunceremoniously...{{0:4}}{{3:1:0001}}Come back and see me when your\n{{0:3:0200}}big hearty truffle{{0:3:FFFF}} supply runs out!",
+      "tr": "{{3:1:0A00}}...Hımm!\nÇantanda çok fazla {{0:3:0200}}büyük doyurucu trüf{{0:3:FFFF}}\nvar!\n{{3:1:0901}}Sana ödül olarak birkaç tane\n{{0:3:0200}}büyük doyurucu trüf{{0:3:FFFF}} verecektim ama...\n\nBir {{0:3:0200}}büyük doyurucu trüfü{{0:3:FFFF}} çantana\nöylesine tıkıştırmak ona saygısızlık\nolur...{{0:4}}{{3:1:0001}}{{0:3:0200}}Büyük doyurucu trüflerin{{0:3:FFFF}} azalınca yine\ngelip beni gör!"
+    },
+    {
+      "label": "Npc_Kokiri008_F_Talk060",
+      "en": "{{3:1:0600}}Try eating a dish cooked with that\n{{0:3:0200}}big hearty truffle{{0:3:FFFF}}...{{5:1}}\n\nIt'll soothe all of your aches and pains\nand then some!\n\n{{3:1:060B}}I'm not pulling your branch here!{{5:0}}\nJust try it for yourself!",
+      "tr": "{{3:1:0600}}O {{0:3:0200}}büyük doyurucu trüf{{0:3:FFFF}} ile güzel bir\nyemek pişirip yemeyi dene...{{5:1}}\n\nTüm ağrılarını sızılarını alır, üstüne\nbir de zindelik verir!\n\n{{3:1:060B}}Şaka yapmıyorum, yaprağım üstüne yemin\nederim!{{5:0}} Dene de kendin gör!"
+    },
+    {
+      "label": "Npc_Kokiri008_R_Near000",
+      "en": "Complete the trials!",
+      "tr": "Sınavları tamamla!"
+    },
+    {
+      "label": "Npc_Kokiri008_F_Near000",
+      "en": "Amazing!",
+      "tr": "İnanılmaz!"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaHatago002.msbt",
+  "entries": [
+    {
+      "label": "talk_0001",
+      "en": "{{3:1:0B00}}Ugh, why do some people equate the\nunnecessary pursuit of power with\nsome childish dream of adventure?\nThat sword may be good for slaying\nmonsters, sure, but it's not like a\nsword alone makes a hero. Ya know?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}Öf, neden bazı insanlar gereksiz güç\npeşinde koşmayı çocukça bir macera\nhayaliyle bir tutar ki?\nO kılıç canavar kesmek için iyidir\nelbet ama tek başına kılıçla kahraman\nolunmaz. Öyle değil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I love adventure...",
+      "tr": "Macerayı severim..."
+    },
+    {
+      "label": "0001",
+      "en": "I guess.",
+      "tr": "Sanırım haklısın."
+    },
+    {
+      "label": "talk_0002",
+      "en": "{{3:1:0B00}}Huh?{{5:0}} Oh, I guess you did venture all the\nway out to a stable in the mountains,\ndidn't you...",
+      "tr": "{{3:1:0B00}}Ha?{{5:0}} Gerçi sen de kalkıp dağların\nbaşındaki bir ahıra kadar gelmişsin,\ndeğil mi..."
+    },
+    {
+      "label": "talk_0003",
+      "en": "{{3:1:0004}}If the {{0:3:0000}}sword that seals the darkness{{0:3:FFFF}}\nor whatever it's called really exists...\n\nI hope a kind swordsman like you will be\nthe one to wield it.",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Karanlığı mühürleyen kılıç{{0:3:FFFF}} mıdır nedir,\neğer gerçekten varsa...\n\nUmarım onu senin gibi iyi yürekli bir\nkılıç ustası taşır."
+    },
+    {
+      "label": "talk_1000",
+      "en": "{{3:1:0000}}I've got to clean while it's still dark...\nMust clean...",
+      "tr": "{{3:1:0000}}Hava hala karanlıkken temizlik\nyapmalıyım... Temizlik şart..."
+    },
+    {
+      "label": "talk_2000",
+      "en": "{{3:1:0000}}Welcome to {{0:3:0200}}Snowfield Stable{{0:3:FFFF}}!{{0:4}}If you're planning to head deeper into\nthe snow, I recommend resting in one\nof our soft beds first.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Kar Ovası Ahırı'na{{0:3:FFFF}} hoş geldin!{{0:4}}Karların derinliklerine gitmeyi\ndüşünüyorsan önce yumuşak yataklarımızdan\nbirinde dinlenmeni öneririm."
+    },
+    {
+      "label": "talk_5000",
+      "en": "{{3:1:0000}}I overheard what you and Danton were\ntalking about.\n\nI can't do much to help, but...I'll keep\nthis stable clean and tidy, so please\ncome rest here when you need to.",
+      "tr": "{{3:1:0000}}Danton'la konuştuklarınıza kulak\nmisafiri oldum.\n\nElimden pek bir şey gelmez ama... bu\nahırı tertemiz ve düzenli tutacağım,\nihtiyacın olduğunda gelip dinlen lütfen."
+    }
+  ]
+}

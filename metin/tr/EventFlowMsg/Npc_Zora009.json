@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_Zora009.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{4:1:01CD}}Welcome!",
+      "tr": "{{4:1:01CD}}Hoş geldin!"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0010",
+      "en": "Marot Mart?",
+      "tr": "Marot Çarşısı mı?"
+    },
+    {
+      "label": "0011",
+      "en": "The general store?",
+      "tr": "Genel dükkan mı?"
+    },
+    {
+      "label": "0012",
+      "en": "The workshop?",
+      "tr": "Atölye mi?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Good morning!",
+      "tr": "{{3:1:0102}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Good day!",
+      "tr": "{{3:1:0102}}İyi günler!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Good evening!",
+      "tr": "{{3:1:0102}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0101}}♪Welcome to Marot Mart!♪",
+      "tr": "{{3:1:0101}}♪Marot Çarşısı'na hoş geldin!♪"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0101}}This is where you'll find our general\nstore, the Coral Reef. {{5:2}}Our workshop,\nthe Hammerhead, is also here.",
+      "tr": "{{3:1:0101}}Genel eşya dükkanımız Mercan Resifi'ni\nburada bulabilirsin. {{5:2}}Atölyemiz Çekiçbaş\nda yine buradadır."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Yes, yes!",
+      "tr": "{{3:1:0000}}Evet, evet!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0701}}Do you need me for something?{{1:8:0A0000000B0000000C000000030000000003}}",
+      "tr": "{{3:1:0701}}Benden bir isteğin mi vardı?{{1:8:0A0000000B0000000C000000030000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:010A}}See ya later!",
+      "tr": "{{3:1:010A}}Sonra görüşürüz!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0709}}♪Yep!♪\n\n\nThe general store and the workshop...\nThey're the best shops EVER!{{5:2}}\nAnd together they're caaaaalled...",
+      "tr": "{{3:1:0709}}♪Evet!♪\n\n\nGenel dükkan ve atölye... Gelmiş geçmiş\nEN İYİ dükkanlardır!{{5:2}} İkisine birden\nverilen isimseeee..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0101}}{{4:2:1400480075006D006D0069006E0067005F0030003000}}♪Marot Mart!♪\n\n\n{{3:1:0101}}{{4:2:1400480075006D006D0069006E0067005F0030003100}}♪Marot Maaaaaart!{{5:1}}\nLa de da de daaa!♪\n\n{{0:2:7D00}}{{3:1:070B}}♪LA DEE DAAAAA!♪{{0:2:6400}}",
+      "tr": "{{3:1:0101}}{{4:2:1400480075006D006D0069006E0067005F0030003000}}♪Marot Çarşısı!♪\n\n\n{{3:1:0101}}{{4:2:1400480075006D006D0069006E0067005F0030003100}}♪Marot Çarşısııııı!{{5:1}}\nLa li la li laaa!♪\n\n{{0:2:7D00}}{{3:1:070B}}♪LA Lİ LAAAAA!♪{{0:2:6400}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0701}}That's my theme song!{{5:0}} Isn't it cute?!",
+      "tr": "{{3:1:0701}}Bu benim kendi şarkım!{{5:0}} Çok tatlı, değil mi?!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0009}}The old man in the workshop, his name\nis Dento...{{5:0}} He's my grandpa!\n\nHe's the one who fixed Mipha's weapon,{{5:0}}\nthe {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}.",
+      "tr": "{{3:1:0009}}Atölyedeki yaşlı amcanın adı Dento...{{5:0}}\nO benim dedem!\n\nMipha'nın silahı olan{{5:0}} {{0:3:0200}}Işık Pullu Üç Dişli\nMızrak'ı{{0:3:FFFF}} onaran kişi odur."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0104}}Our general store has been in business\nfor over 100 years.{{5:0}} It has a long and\nhonorable history.\nThe shopkeep, Cleff, is really serious.{{5:0}}\nBut his younger sister, Tona, is head\nover fins for Prince Sidon! Kee hee!",
+      "tr": "{{3:1:0104}}Genel dükkanımız 100 yılı aşkın süredir\nhizmet veriyor.{{5:0}} Uzun ve köklü bir geçmişe\nsahip.\nDükkan sahibi Cleff çok ciddi biridir.{{5:0}}\nAma kız kardeşi Tona, Prens Sidon'a\nsırılsıklam aşık! Kih kih!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0106}}Is there anything else you'd like to\nask me?{{1:8:0A0000000B0000000C000000030000000003}}",
+      "tr": "{{3:1:0106}}Bana sormak istediğin başka bir şey\nvar mı?{{1:8:0A0000000B0000000C000000030000000003}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0704}}You want me to sing again?! {{5:1}}Kee hee...{{5:0}}\n♪You got it!♪",
+      "tr": "{{3:1:0704}}Tekrar şarkı söylememi mi istiyorsun?! {{5:1}}Kih kih...{{5:0}}\n♪Sen yeter ki iste!♪"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0704}}Or...do you need something else?{{1:8:0A0000000B0000000C000000030000000003}}",
+      "tr": "{{3:1:0704}}Yoksa... başka bir şeye mi ihtiyacın var?{{1:8:0A0000000B0000000C000000030000000003}}"
+    }
+  ]
+}

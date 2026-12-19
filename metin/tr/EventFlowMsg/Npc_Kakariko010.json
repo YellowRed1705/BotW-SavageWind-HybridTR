@@ -1,0 +1,340 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko010.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0102}}I can't remember the last time we had\na customer in here!\n\nYoung folks in this village don't have\nmuch use for a bow...\n\nIt's a thrill to see a young lad like you\ncome into the shop. Well, don't mind me.\nTake your time lookin' around.{{1:4:000002000001}}",
+      "tr": "{{3:1:0102}}İçeri en son ne zaman müşteri girdi\nhatırlamıyorum bile!\n\nBu köyün gençlerinin yayla pek işi\nolmuyor...\n\nSenin gibi genç bir delikanlıyı dükkanda\ngörmek ne güzel! Neyse, bana aldırma.\nRahat rahat etrafa göz at.{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0102}}So are you an archer?\n\n\nYoung folks in this village don't have\nmuch use for a bow...\n\nIt's a thrill to see a young lad like you\ncome into the shop. Well, don't mind me.\nTake your time lookin' around.\nOh, and if you're runnin' low on funds,\nI'm happy to buy something from you.\nGimme a shout if you need anything!",
+      "tr": "{{3:1:0102}}Demek okçusun, öyle mi?\n\n\nBu köyün gençlerinin yayla pek işi\nolmuyor...\n\nSenin gibi genç bir delikanlıyı dükkanda\ngörmek ne güzel! Neyse, bana aldırma.\nRahat rahat etrafa göz at.\nHa, paraya sıkışırsan elindekileri\nsenden memnuniyetle satın alırım.\nBir şeye ihtiyacın olursa seslen yeter!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0100}}Look at you, still raring to go, even at\nthis hour. It's good to be young, eh?{{5:1}}\nSomething urgent, I take it?{{1:4:000002000001}}",
+      "tr": "{{3:1:0100}}Şuna bak, bu saatte bile yerinde\nduramıyorsun. Gençlik ne güzel, değil mi?{{5:1}}\nAcil bir işin mi var yoksa?{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk39",
+      "en": "{{3:1:0000}}It's getting dark...{{1:4:000002000001}}",
+      "tr": "{{3:1:0000}}Hava kararıyor...{{1:4:000002000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I wanna sell.",
+      "tr": "Bir şey satacağım."
+    },
+    {
+      "label": "0002",
+      "en": "Farewell.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0005",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0006",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0102}}If there's something you want, just go\nahead and grab it, yeah? Or did you\nwant to sell something?{{1:4:000002000001}}",
+      "tr": "{{3:1:0102}}Gözüne kestirdiğin bir şey varsa hiç\nçekinme, al gitsin! Yoksa bir şey mi\nsatmak istiyordun?{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk31",
+      "en": "{{3:1:0700}}The way you handle that bow of yours...{{5:2}}\nA thing of beauty, I tell ya.\n\nHeh, sorry. I'm getting carried away.{{5:0}}\nYou lookin' to sell something?{{1:4:000002000001}}",
+      "tr": "{{3:1:0700}}Şu yayı tutuşun var ya...{{5:2}}\nİzlerken insanın içi açılıyor valla.\n\nHeh, kusura bakma, kendimi kaptırdım.{{5:0}}\nBir şey mi satacaktın?{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0102}}Don't go forgetting our promise now.{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0102}}Sakın sözümüzü unutayım deme.{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "Talk38",
+      "en": "{{3:1:0000}}More importantly...\n\n\nYou better not forget the promise\nyou made!{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0000}}Daha da önemlisi...\n\n\nVerdiğin sözü sakın unutayım deme!{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "0001",
+      "en": "Promise?",
+      "tr": "Ne sözü?"
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:020E}}You forgot already?!\n\n\n{{3:1:0000}}You were going to {{0:3:0000}}light{{0:3:FFFF}} the {{0:3:0000}}torches{{0:3:FFFF}}\nby the {{0:3:0000}}Goddess Statue{{0:3:FFFF}}. I'm looking\nforward to it, so don't mess it up!",
+      "tr": "{{3:1:020E}}Şimdiden unuttun mu?!\n\n\n{{3:1:0000}}{{0:3:0000}}Tanrıça Heykeli'nin{{0:3:FFFF}} yanındaki {{0:3:0000}}meşaleleri{{0:3:FFFF}}\n{{0:3:0000}}yakacaktın{{0:3:FFFF}} ya! Dört gözle bekliyorum,\nsakın yüzüne gözüne bulaştırma!"
+    },
+    {
+      "label": "Talk32",
+      "en": "{{3:1:0000}}Well then!{{5:0}} Was that all you wanted?{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0000}}Pekala!{{5:0}} İstediğin her şey bu kadar mıydı?{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{3:1:0109}}Heh, my heart's practically singing...{{5:0}}\nI haven't felt this way in years.",
+      "tr": "{{3:1:0109}}Heh, kalbim resmen kıpır kıpır...{{5:0}}\nYıllardır böyle hissetmemiştim."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:010B}}Thank you.",
+      "tr": "{{3:1:010B}}Teşekkürler."
+    },
+    {
+      "label": "Talk34",
+      "en": "{{3:1:0109}}I like how you shop.",
+      "tr": "{{3:1:0109}}Alışveriş tarzın hoşuma gitti."
+    },
+    {
+      "label": "Talk35",
+      "en": "{{3:1:010B}}Thank you!",
+      "tr": "{{3:1:010B}}Teşekkürler!"
+    },
+    {
+      "label": "Talk36",
+      "en": "{{3:1:010B}}Please come again!",
+      "tr": "{{3:1:010B}}Yine beklerim!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0700}}My, my! Eager, aren't we?\nI'll be sure to make some more for you.",
+      "tr": "{{3:1:0700}}Vay, vay! Pek de hevesliyiz bakıyorum!\nMerak etme, senin için yenilerini yaparım."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0900}}I'm sorry. As you can see,\nwe're completely sold out\nof everything at the moment.\n{{3:1:0000}}However, I can still buy things from you.\nIs there anything you'd like to sell?{{1:4:000002000001}}",
+      "tr": "{{3:1:0900}}Kusura bakma. Gördüğün gibi şu an\nelimizdeki her şey tükendi.\n\n{{3:1:0000}}Yine de senden eşya satın alabilirim.\nSatmak istediğin bir şey var mı?{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0119}}Hmm, at the rate you're going through\narrows, you must be quite the archer!\n\n{{3:1:0900}}Back in the day, my husband was the \nfinest archer in the whole Sheikah tribe...\n\nThese days, all he cares about are his\nsilly {{0:3:0200}}Cuccos{{0:3:FFFF}}. {{5:2}}He's completely lost\nhis nerve. And his mind too.\n{{3:1:0000}}*ahem* Sorry. He and I don't live\ntogether anymore, but the sight of you\nreminds me of him so much...\n{{3:1:0101}}Please, don't mind me.\nI'm just rambling now.",
+      "tr": "{{3:1:0119}}Hmm, okları bu hızla tükettiğine göre\nbayağı usta bir okçu olmalısın!\n\n{{3:1:0900}}Eskiden kocam, tüm Sheikah kabilesinin\nen iyi okçusuydu...\n\nŞimdilerde tek derdi o saçma sapan\n{{0:3:0200}}Cucco'ları{{0:3:FFFF}}. {{5:2}}Cesaretini tamamen yitirdi.\nAklını da tabii.\n{{3:1:0000}}Öhöm. Kusura bakma. Artık ayrı\nyaşıyoruz ama seni böyle görünce\naklıma hep o geliyor...\n{{3:1:0101}}Neyse, bana aldırma lütfen.\nBoş boş çene çalıyorum işte."
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0413}}Are you going out?\n\n\n{{3:1:0000}}It's a lot easier to find materials at night.{{5:0}}\nBut then, there are also more monsters\naround when it's dark. Please be careful!",
+      "tr": "{{3:1:0413}}Dışarı mı çıkıyorsun?\n\n\n{{3:1:0000}}Gece vakti malzeme bulmak çok daha\nkolaydır.{{5:0}} Ama karanlık çökünce etraftaki\ncanavarlar da çoğalır. Dikkatli ol lütfen!"
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0B00}}Kid, you've lifted my spirits so high I can\nbarely contain myself!{{5:1}} I even miss my\nhusband at the moment. Just a tiny bit...",
+      "tr": "{{3:1:0B00}}Evlat, keyfimi öyle yerine getirdin ki\niçim içime sığmıyor!{{5:1}} Şu an kocamı bile\nözledim valla. Azıcık da olsa..."
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0900}}Oh...are you planning to leave already?{{5:2}}\nThat's too bad.\n\n{{3:1:0100}}Well, while you're here, let me give you\na bit of advice.\n\nIf you need money, go ahead and sell\nsome {{0:3:0200}}ore{{0:3:FFFF}}. Any shop you find will buy\nit at a premium price.",
+      "tr": "{{3:1:0900}}Aa... Hemen gidiyor musun?{{5:2}}\nYazık oldu.\n\n{{3:1:0100}}Madem buradasın, gitmeden sana\nküçük bir tavsiye vereyim.\n\nParaya sıkışırsan elindeki {{0:3:0200}}cevherleri{{0:3:FFFF}}\nsatabilirsin. Hangi dükkana gitsen\niyi fiyata alırlar."
+    },
+    {
+      "label": "Talk25",
+      "en": "{{0:2:7D00}}{{3:1:0100}}Hey, kid! {{5:2}}I saw you!\n\n\n{{0:2:6400}}You were amazing!{{5:2}}{{0:2:7D00}}\n\n\n{{3:1:0100}}{{0:2:6400}}Boy, {{5:0}}what a shot in the heart that was!\n\n\n{{0:2:7D00}}{{3:1:0B00}}{{0:2:6400}}My husband's a fine archer himself...{{5:0}}\nbut we're living apart right now.\n\nThis feeling...{{5:2}} It's been so, so long.{{5:2}}{{0:2:7D00}}\n\n\n{{3:1:0700}}I'm so excited right now!{{5:2}}\n\n\n{{3:1:0100}}{{0:2:6400}}That really was something special to see.\nIn fact, here... A token of my thanks.",
+      "tr": "{{0:2:7D00}}{{3:1:0100}}Hey, evlat! {{5:2}}Seni gördüm!\n\n\n{{0:2:6400}}Muhteşemdin!{{5:2}}{{0:2:7D00}}\n\n\n{{3:1:0100}}{{0:2:6400}}Vay be, {{5:0}}tam kalbimden vurdun beni!\n\n\n{{0:2:7D00}}{{3:1:0B00}}{{0:2:6400}}Kocam da çok usta bir okçudur...{{5:0}}\nama şu sıralar ayrı yaşıyoruz.\n\nBu his...{{5:2}} O kadar uzun zaman olmuştu ki.{{5:2}}{{0:2:7D00}}\n\n\n{{3:1:0700}}Şu an heyecandan yerimde duramıyorum!{{5:2}}\n\n\n{{3:1:0100}}{{0:2:6400}}Gerçekten görülmeye değer bir atıştı.\nHatta al bakalım... Teşekkürümün nişanesi."
+    },
+    {
+      "label": "Talk37",
+      "en": "{{0:2:7D00}}{{3:1:0700}}Hey, kid! {{5:2}}I saw you!{{0:2:6400}}\n\n\n{{3:1:0000}}Although... {{5:2}}What I really wanted was for\nyou to light the fire using an arrow...\n\nBut I suppose a man is ultimately\ndoomed to betray a woman's\nexpectations. {{5:2}}Don't you think?\nI haven't seen him in a while...{{5:0}}for various\nreasons...{{5:0}}but you being inconsiderate\nreminds me of my husband.\n*ahem* {{5:0}}Anyway...\n\n\n{{0:2:7D00}}{{3:1:0700}}I'm so excited right now!!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0100}}Thank you for that. Here, take this as a\ntoken of my appreciation.",
+      "tr": "{{0:2:7D00}}{{3:1:0700}}Hey, evlat! {{5:2}}Seni gördüm!{{0:2:6400}}\n\n\n{{3:1:0000}}Gerçi... {{5:2}}Gönlümden geçen, o ateşi\nok atarak yakmandı...\n\nAma ne yaparsın, erkek milleti bir kadının\nbeklentisini boşa çıkarmaya mahkumdur\ngaliba. {{5:2}}Haksız mıyım?\nÇeşitli sebeplerden...{{5:0}} epeydir yüzünü\ngörmedim ama...{{5:0}} bu düşüncesiz halin\nbana tıpkı kocamı hatırlattı.\nÖhöm... {{5:0}}Her neyse...\n\n\n{{0:2:7D00}}{{3:1:0700}}Şu an öyle heyecanlıyım ki!!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0100}}Yine de teşekkür ederim. Al bakalım,\nbu da benden küçük bir teşekkür hediyesi."
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0900}}{{0:2:5000}}If only my husband hadn't become obsessed with\n{{0:3:0000}}Cuccos{{0:3:FFFF}}{{5:0}} and had kept up with his archery skills...{{5:0}}\nIf only...{{0:2:6400}}",
+      "tr": "{{3:1:0900}}{{0:2:5000}}Keşke kocam aklını {{0:3:0000}}Cucco'larla{{0:3:FFFF}} bozacağına{{5:0}}\nokçuluktan hiç kopmasaydı...{{5:0}}\nAh keşke...{{0:2:6400}}"
+    },
+    {
+      "label": "Near00",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "label": "Near01",
+      "en": "I'm always making more!",
+      "tr": "Durmadan yenisini yaparım!"
+    },
+    {
+      "label": "Near02",
+      "en": "Awful weather, isn't it?",
+      "tr": "Amma berbat hava, değil mi?"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0109}}What are you going to sell me?\nI'm excited to find out!",
+      "tr": "{{3:1:0109}}Bana ne satacaksın bakalım?\nMeraktan çatlayacağım!"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Buna {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Thank you.",
+      "tr": "{{4:1:09CD}}Teşekkürler."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:04CD}}Oh, second thoughts?{{5:0}}\nToo bad—I had my eye on that.",
+      "tr": "{{4:1:04CD}}Aa, vaz mı geçtin?{{5:0}}\nTüh, gözüm kalmıştı halbuki."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}Please take your time.",
+      "tr": "{{3:1:0000}}Hiç acele etme, rahatça bak."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{3:1:0B06}}I'd LIKE to give you a discount, but I've\ngot to make a living too, ya know?\nIf you can't afford it, just walk away.",
+      "tr": "{{3:1:0B06}}İndirim yapmayı ÇOK isterdim ama bizim de\nekmek paramız bu, anlarsın ya.\nParan çıkışmıyorsa boş ver gitsin."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{3:1:0B06}}Kid...{{5:0}}that pouch of yours is full\nto bursting. You'll need to sell\nor get rid of something.",
+      "tr": "{{3:1:0B06}}Evlat...{{5:0}} Çantan ağzına kadar dolmuş.\nBir şeyleri satman ya da elden\nçıkarman lazım."
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{3:1:0000}}I have confidence in all of my wares.\nGo on, take a good look around!",
+      "tr": "{{3:1:0000}}Mallarımın hepsine kefilim.\nHaydi, alıcı gözüyle iyice bir bak!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}OK, and how many?{{1:5:7C1584157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Pekala, kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} will net you...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}total.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Demek {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane... Toplamda\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi {{0:3:FFFF}}eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:04CD}}Ah. Sorry, I don't deal in that.",
+      "tr": "{{4:1:04CD}}Ah. Kusura bakma, bunu alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:04CD}}You can't sell me clothes right off your\nback. Take 'em off if you wanna sell.",
+      "tr": "{{4:1:04CD}}Sırtındaki kıyafeti üstündeyken bana\nsatamazsın. Satacaksan önce çıkar."
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "How many?{{1:5:7E1583157F150002}}",
+      "tr": "Kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{3:1:0000}}For one,{{5:0}} that'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}Bir tanesi{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "So...all of them?{{5:0}} That will run you about\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. How's that sound?{{1:4:7C157D150001}}",
+      "tr": "Demek hepsini alacaksın?{{5:0}} Toplam\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar. Nasıl, uyar mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "Oh, all of them?{{5:0}} That should be about\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. How's that sound?{{1:4:7C157D150001}}",
+      "tr": "Aa, hepsini mi satacaksın?{{5:0}} Toplam\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder. Nasıl, uyar mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. That OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Bunun fiyatı {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_51",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}How many were you thinking?{{1:5:7E1583157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Kaç tane düşünüyordun?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_52",
+      "en": "{{3:1:0000}}So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} would come to...\na total of {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}Demek {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane... Toplamda\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{3:1:0018}}Oh, second thoughts?{{5:0}}\nToo bad!",
+      "tr": "{{3:1:0018}}Aa, vaz mı geçtin?{{5:0}}\nYazık oldu!"
+    },
+    {
+      "label": "Com_Talk_54",
+      "en": "{{3:1:0B06}}I'd LIKE to give you a discount, but I've\ngot to make a living too, ya know?\nIf you can't afford it, just walk away.",
+      "tr": "{{3:1:0B06}}İndirim yapmayı ÇOK isterdim ama bizim de\nekmek paramız bu, anlarsın ya.\nParan çıkışmıyorsa boş ver gitsin."
+    },
+    {
+      "label": "Com_Talk_55",
+      "en": "{{4:1:04CD}}Kid...that pouch of yours is full\nto bursting. {{5:0}}You need to make\nsome room.",
+      "tr": "{{4:1:04CD}}Evlat... Çantan ağzına kadar dolmuş.{{5:0}}\nBiraz yer açman lazım."
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "{{3:1:0000}}For one, that'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{3:1:0000}}Bir tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Thank you!",
+      "tr": "{{4:1:09CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:17CD}}What a great item!",
+      "tr": "{{4:1:17CD}}Ne şahane bir parça!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:07CD}}Heh, I was eyeing that.\nThank you!",
+      "tr": "{{4:1:07CD}}Heh, bunda gözüm vardı zaten.\nTeşekkürler!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "I can still buy stuff from you...",
+      "tr": "Senden daha bir sürü şey alabilirim..."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Do you have anything else?\nI love buying things!",
+      "tr": "Başka bir şeyin var mı?\nEşya satın almaya bayılırım!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'm ready when you are!",
+      "tr": "Sen hazırsan ben de hazırım!"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5502",
+      "en": "I wanna buy.",
+      "tr": "Satın alacağım."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

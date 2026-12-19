@@ -1,0 +1,350 @@
+{
+  "file": "EventFlowMsg/MiniGame_HorseRace.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}You a nomad?{{5:0}} S'pose you've already\nseen the horses 'round this prairie, then.{{0:4}}I grew up taming horses 'round these\nparts.{{5:0}} I'm confident there's not a rider in\nHyrule better'n me.\nAnd I got just the way to prove it—a li'l\ngame to test which fella's better in the\nsaddle.{{5:1}} One I almost never lose.\nWhat do you think?{{5:0}} You got the grit to\nstep up and challenge the master?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Göçebe misin?{{5:0}} O halde bu çayırdaki\natları çoktan görmüşsündür.{{0:4}}Ben buralarda at evcilleştirerek\nbüyüdüm.{{5:0}} Hyrule'da benden daha iyi\nbinici olmadığına kalıbımı basarım.\nBunu kanıtlayacak harika bir oyunum\nvar; eyerde kimin daha iyi olduğunu\nölçer.{{5:1}} Neredeyse hiç kaybetmem.\nNe dersin?{{5:0}} Ustaya meydan okuyacak\nyürek var mı sende?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Wanna try to beat my time again?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Rekorumu kırmayı tekrar denemek\nister misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Great! {{5:0}}There's just the little matter of the\nentry fee. That'll be {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Harika!{{5:0}} Yalnız ufak bir katılım\nücreti var. {{0:3:0000}}20 rupi{{0:3:FFFF}} alayım.{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0609}}Good luck!",
+      "tr": "{{3:1:0609}}Bol şans!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0900}}I thought you had harder bark on you\nthan that.{{5:0}} Well, you ever change your\nmind, come back and see me.",
+      "tr": "{{3:1:0900}}Seni daha gözü pek sanmıştım.{{5:0}}\nFikrini değiştirirsen yine uğra."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Ride your horse around this grassy field{{5:0}}\nwhile jumping the obstacles.",
+      "tr": "{{3:1:0000}}Atınla bu çayırlık alanda dolaşıp{{5:0}}\nengellerin üzerinden atlayacaksın."
+    },
+    {
+      "label": "talk48",
+      "en": "There are {{0:3:0000}}10 obstacles{{0:3:FFFF}}, all told. {{5:0}}You\ndon't get to cross the finish line 'til\nyou've jumped them all.",
+      "tr": "Toplamda {{0:3:0000}}10 engel{{0:3:FFFF}} var.{{5:0}} Hepsinden\natlamadan bitiş çizgisini geçemezsin."
+    },
+    {
+      "label": "talk49",
+      "en": "When you clear the last one, ride back\nhere.{{5:0}} Simple, right?",
+      "tr": "Son engeli de aşınca buraya geri\ndön.{{5:0}} Basit, değil mi?"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0000}}It's an obstacle course,{{5:0}} but on\nhorseback!{{0:4}}There are 10 obstacles to navigate.\nBest time wins.{{0:4}}If you're not an ace in the saddle when\nthe game starts,{{5:0}} I guarantee you'll be\none by the time it's through!",
+      "tr": "{{3:1:0000}}Bir engelli parkur,{{5:0}} ama at sırtında!{{0:4}}Aşman gereken 10 engel var.\nEn iyi süreyi yapan kazanır.{{0:4}}Başlarken usta binici olmasan bile{{5:0}}\noyun bittiğinde olacağının garantisini\nveririm!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}Don't dismount your horse, or you're out\nof the running. {{5:0}}Not that you need telling,\nright?",
+      "tr": "{{3:1:0000}}Atından inersen yarıştan elenirsin.{{5:0}}\nBunu söylememe bile gerek yok, değil mi?"
+    },
+    {
+      "label": "talk37",
+      "en": "{{4:1:07CD}}My best time's {{0:3:0000}}1 minute 15 seconds{{0:3:FFFF}}.\nThink you can beat that?",
+      "tr": "{{4:1:07CD}}En iyi sürem {{0:3:0000}}1 dakika 15 saniye{{0:3:FFFF}}.\nBunu geçebileceğini mi sanıyorsun?"
+    },
+    {
+      "label": "talk54",
+      "en": "Why don't you aim for {{0:3:0000}}1 minute\n30 seconds {{0:3:FFFF}}first?",
+      "tr": "Önce {{0:3:0000}}1 dakika 30 saniyeyi{{0:3:FFFF}}\nhedeflemeye ne dersin?"
+    },
+    {
+      "label": "talk34",
+      "en": "If you can beat my personal best time,\nI'll give you some mighty fine {{0:3:0000}}horse gear{{0:3:FFFF}}.",
+      "tr": "Eğer kendi rekorumu kırabilirsen sana\nçok sağlam bir {{0:3:0000}}at koşum takımı{{0:3:FFFF}}\nvereceğim."
+    },
+    {
+      "label": "talk40",
+      "en": "Do well...and there may be a nice prize\nin it for you.",
+      "tr": "İyi bir derece yaparsan... seni güzel\nbir ödül bekliyor olabilir."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0604}}All right, hunker down and listen up.",
+      "tr": "{{3:1:0604}}Pekala, kulaklarını aç da iyi dinle."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0001}}You need a rundown of the rules?{{1:4:080001000002}}",
+      "tr": "{{3:1:0001}}Kuralları özetlememi ister misin?{{1:4:080001000002}}"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}Let's get started! Giddyap!",
+      "tr": "{{3:1:0000}}Başlayalım! Deh!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0007}}Something eating you?{{1:4:050006000001}}",
+      "tr": "{{3:1:0007}}Bir derdin mi var?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0001}}Your time was {{0:3:0000}}{{2:19:3E004D0069006E006900470061006D0065005F0048006F0072007300650052006100630065005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:3E004D0069006E006900470061006D0065005F0048006F0072007300650052006100630065005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:1:2200530063006F007200650053007400720069006E0067004200750066006600650072000000}}{{0:3:FFFF}}, huh...{{5:1}}",
+      "tr": "{{3:1:0001}}Süren {{0:3:0000}}{{2:19:3E004D0069006E006900470061006D0065005F0048006F0072007300650052006100630065005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:3E004D0069006E006900470061006D0065005F0048006F0072007300650052006100630065005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:1:2200530063006F007200650053007400720069006E0067004200750066006600650072000000}}{{0:3:FFFF}}, ha...{{5:1}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:060D}}Keep riding until you've got some hearty\nsaddle sores. Lotta work ahead of you!",
+      "tr": "{{3:1:060D}}Eyerde pişik olana kadar sürmeye\ndevam et. Daha çok fırın ekmek yemen\ngerek!"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0000}}You'll never make it over life's obstacles\nwithout facing them head on. It's the\nsame with this course.{{5:1}} Your poor horse...",
+      "tr": "{{3:1:0000}}Hayattaki engelleri bile karşına\nalmadan aşamazsın. Bu parkur da öyle.{{5:1}}\nZavallı atın..."
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}You can't plow through everything with a\ngallop and some steel nerves. {{5:0}}You've got\nto adjust your speed to the challenge.",
+      "tr": "{{3:1:0000}}Her şeyi dörtnala ve kara düzenle\naşamazsın.{{5:0}} Hızını engele göre\nayarlaman lazım."
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0000}}Your horse may balk when you spur it on\nright in front of an obstacle.{{5:0}} I would too!",
+      "tr": "{{3:1:0000}}Engelin tam dibinde mahmuzlarsan atın\nürküp durabilir.{{5:0}} Ben olsam ben de\ndururum!"
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0004}}The difficult part about this is the fact\nthat you can't just try to recklessly ride\nas fast as you can.\nIn order to clear the obstacles on the\npath, you have to be able to control\nyour horse very well.",
+      "tr": "{{3:1:0004}}Bu işin zor yanı, pervasızca olabildiğince\nhızlı sürememen.\n\nYoldaki engelleri aşabilmek için\natını çok iyi kontrol etmen gerekiyor."
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0006}}Oh! Before you go!{{5:0}} Remember that it's\nnot all about speed. You must control\nyour horse effectively at all times.",
+      "tr": "{{3:1:0006}}Ha, gitmeden önce!{{5:0}} Her şey hız\ndeğildir, unutma. Atını her an iyi\nkontrol etmelisin."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0609}}Nice riding, fella!{{5:1}} You didn't beat my\ntime, but I'm impressed all the same.\nHere, this is for your hardworking friend.",
+      "tr": "{{3:1:0609}}Güzel sürüş, dostum!{{5:1}} Süremi\ngeçemedin ama yine de etkilendim.\nAl, bu da çalışkan dostun için."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0609}}You might not've beaten my time, fella,\nbut that wasn't bad. {{5:1}}Have a consolation\nprize, and try again sometime!",
+      "tr": "{{3:1:0609}}Süremi geçememiş olabilirsin ama fena\ndeğildi.{{5:1}} Al bu teselli ödülünü,\nbaşka zaman tekrar dene!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0415}}Holy smoke, would you look at that?{{5:0}}\nNever thought I'd see the day...{{0:4}}But a man's gotta abide by his word, so\nhere's that {{0:3:0000}}horse gear{{0:3:FFFF}} I promised.",
+      "tr": "{{3:1:0415}}Vay canına, şuna da bak!{{5:0}}\nBu günü göreceğimi hiç sanmazdım...{{0:4}}Ama söz ağızdan bir kere çıkar, işte\nsöz verdiğim {{0:3:0000}}at koşum takımı{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:040D}}You still don't miss a trick, do you?{{5:0}}\nI'll have to get up twice as early to put\none over on you.\nI already gave you the\n{{0:3:0000}}extravagant saddle{{0:3:FFFF}}, but you\ncan have this instead.",
+      "tr": "{{3:1:040D}}Hala gözünden hiçbir şey kaçmıyor,\ndeğil mi?{{5:0}} Seni geçmek için iki kat\nfazla çalışmam gerekecek.\nSana {{0:3:0000}}gösterişli eyeri{{0:3:FFFF}} zaten vermiştim,\nbunun yerine şunu al bakalım."
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:040D}}Quick as lightning...{{5:1}} I know when I'm\nbeaten. I'll give you that {{0:3:0000}}horse gear{{0:3:FFFF}}\nI promised.",
+      "tr": "{{3:1:040D}}Şimşek gibisin...{{5:1}} Yenilgiyi kabul\nediyorum. Söz verdiğim {{0:3:0000}}at koşum\ntakımı{{0:3:FFFF}} senindir."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0617}}Now that's a good run! You get better\nevery time you ride!{{0:4}}Here's that {{0:3:0000}}horse gear{{0:3:FFFF}} I promised you.{{5:0}}\nKeep at it, and maybe someday you'll\nbe on my level!",
+      "tr": "{{3:1:0617}}İşte buna güzel koşu derim! Her\nseferinde daha da iyi sürüyorsun!{{0:4}}İşte söz verdiğim {{0:3:0000}}at koşum takımı{{0:3:FFFF}}.{{5:0}}\nBöyle devam et, belki bir gün benim\nseviyeme ulaşırsın!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0617}}Just who taught you to ride?!{{5:0}}\nYou're a firecracker in the saddle, fella!{{0:4}}You already got that {{0:3:0000}}extravagant bridle{{0:3:FFFF}},\nso here, take this instead.",
+      "tr": "{{3:1:0617}}Sana ata binmeyi kim öğretti böyle?!{{5:0}}\nEyerde fırtına gibisin dostum!{{0:4}}Sende {{0:3:0000}}gösterişli dizgin{{0:3:FFFF}} zaten var,\nonun yerine bunu al bakalım."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0400}}I'll admit—I'm feeling lowdown after\nall that. {{5:1}}But someday I'll be back on\ntop. You'll see!",
+      "tr": "{{3:1:0400}}İtiraf edeyim, bundan sonra biraz\nmoralim bozuldu.{{5:1}} Ama bir gün yine\nzirveye döneceğim. Görürsün!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0609}}Brush up on your skills and take another\nrun at it, all right?",
+      "tr": "{{3:1:0609}}Becerilerini biraz daha bileyleyip\ntekrar dene, tamam mı?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0900}}You don't have the dough to race.{{5:1}}\nCome back when you get{{0:3:0000}} 20 rupees{{0:3:FFFF}}!",
+      "tr": "{{3:1:0900}}Yarışacak paran yok.{{5:1}}\n{{0:3:0000}}20 rupi{{0:3:FFFF}} bulunca tekrar gel!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}Wanna try again?{{1:4:000002000001}}",
+      "tr": "{{3:1:0001}}Tekrar denemek ister misin?{{1:4:000002000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Well shoot, fella. You can't enter a horse\nrace without a horse to ride!{{0:4}}Go mount up and come back to me when\nyou're serious.",
+      "tr": "{{3:1:0000}}Hadi oradan dostum. Atın olmadan at\nyarışına mı gireceksin?!{{0:4}}Git atına bin, ciddi olduğunda tekrar\ngel."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}That horse you're riding isn't properly{{5:0}}\n{{0:3:0000}}registered {{0:3:FFFF}}yet.{{0:4}}Go take care of the paperwork at the\nstable counter before you come to\nchallenge my best time.",
+      "tr": "{{3:1:0000}}Bindiğin at henüz usulünce{{5:0}}\n{{0:3:0000}}kayıt ettirilmemiş{{0:3:FFFF}}.{{0:4}}Rekoruma meydan okumadan önce git,\nahır danışmasında kaydını yaptır."
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0000}}See here, fella. This is a HORSE race.{{5:1}}\nIf you want in, you gotta be on a horse.{{5:0}}\nNot...whatever's happening here.",
+      "tr": "{{3:1:0000}}Bak dostum, bu bir AT yarışı.{{5:1}}\nKatılmak istiyorsan at sırtında\nolmalısın.{{5:0}} Bu... her neyse onunla değil."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B00}}Once you pay the entry fee, you're\nlocked in, so be real sure first.{{1:4:050007000001}}",
+      "tr": "{{3:1:0B00}}Katılım ücretini verdin mi geri\ndönüşü yok, ona göre iyi düşün.{{1:4:050007000001}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Giddyap and go! Time's a-wasting!",
+      "tr": "{{3:1:0000}}Deh de yürü! Vakit akıp gidiyor!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0900}}Well, that's a plumb shame.{{5:0}} Come back\nagain sometime, fella!",
+      "tr": "{{3:1:0900}}Tüh, yazık oldu.{{5:0}} Başka zaman yine\ngel dostum!"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0900}}Well, that's a plumb shame.",
+      "tr": "{{3:1:0900}}Tüh, yazık oldu."
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0000}}Come back again sometime, fella!",
+      "tr": "{{3:1:0000}}Başka zaman yine gel dostum!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}How about it?{{5:0}} You think you got what\nit takes?{{1:4:000002000001}}",
+      "tr": "{{3:1:0000}}Ne dersin?{{5:0}} Gözün kesiyor mu?{{1:4:000002000001}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0600}}Hah, I knew you'd be back.{{5:0}} Come to\nunseat the champion?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0600}}Hah, döneceğini biliyordum.{{5:0}} Şampiyonu\ntahtından indirmeye mi geldin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk22",
+      "en": "You made it!{{5:0}}",
+      "tr": "Başardın!{{5:0}}"
+    },
+    {
+      "label": "talk23",
+      "en": "You can't finish the race on foot,\nyou clodhopper!",
+      "tr": "Yarışı yaya bitiremezsin seni\nacemi!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:030D}}Something eating you? You'll need a full\nattitude adjustment to beat me!",
+      "tr": "{{3:1:030D}}Bir derdin mi var? Beni yenmek için\nbu tavrını tamamen değiştirmen lazım!"
+    },
+    {
+      "label": "talk25",
+      "en": "Time's up already, fella! {{5:0}}Come on back!",
+      "tr": "Süre doldu bile dostum!{{5:0}} Geri dön!"
+    },
+    {
+      "label": "talk50",
+      "en": "You can't just abandon the race!{{5:0}} You\ngotta get back in that saddle!",
+      "tr": "Yarışı öylece bırakamazsın!{{5:0}}\nHemen eyere geri dön!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}I'm in no mood to run the course when\nits raining. If you want to beat my time,\ncome back when the sun's out.",
+      "tr": "{{3:1:0000}}Yağmurda parkura çıkacak havamda\ndeğilim. Rekorumu kırmak istiyorsan\ngüneş açınca gel."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0900}}Nothing's worse than a slippery saddle.{{5:0}}\nSure hope this rain clears up so I can\nget some riding in...",
+      "tr": "{{3:1:0900}}Kaygan eyer kadar beteri yoktur.{{5:0}}\nUmarım şu yağmur diner de biraz\nat sürebilirim..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Sorry, I'm all tuckered out.{{5:0}} 'Sides which,\nit's too dark to see at night. You won't\nbeat anyone's time that way.\nCome back tomorrow, and we'll see if\nyou can unseat the reigning horse\nmaster then!",
+      "tr": "{{3:1:0000}}Kusura bakma, pestilim çıktı.{{5:0}}\nHem gece göz gözü görmüyor. Bu\nkaranlıkta kimsenin rekoru kırılmaz.\nYarın gel de hüküm süren at ustasını\ntahtından indirebilecek misin görelim!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}Sorry, I'm hitting the hay.{{5:0}} Whatever you\nneed, it can wait 'til morning.",
+      "tr": "{{3:1:0000}}Kusura bakma, yatmaya gidiyorum.{{5:0}}\nNe lazımsa sabaha kadar bekleyebilir."
+    },
+    {
+      "label": "talk29",
+      "en": "Faster...",
+      "tr": "Daha hızlı..."
+    },
+    {
+      "label": "Near00",
+      "en": "Faster...",
+      "tr": "Daha hızlı..."
+    },
+    {
+      "label": "Near01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near02",
+      "en": "I need some shut-eye.",
+      "tr": "Biraz kestirmem lazım."
+    },
+    {
+      "label": "Near03",
+      "en": "Why's it always gotta rain?",
+      "tr": "Niye hep yağmur yağar ki?"
+    },
+    {
+      "label": "0000",
+      "en": "Let's do it.",
+      "tr": "Haydi yapalım."
+    },
+    {
+      "label": "0001",
+      "en": "How do we play?",
+      "tr": "Nasıl oynanıyor?"
+    },
+    {
+      "label": "0002",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0003",
+      "en": "Here you go.",
+      "tr": "Buyur."
+    },
+    {
+      "label": "0004",
+      "en": "I'll pass.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0005",
+      "en": "I'm dropping out.",
+      "tr": "Yarıştan çekiliyorum."
+    },
+    {
+      "label": "0006",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0007",
+      "en": "No, I'll keep going.",
+      "tr": "Yok, devam edeceğim."
+    },
+    {
+      "label": "0008",
+      "en": "No need.",
+      "tr": "Gerek yok."
+    }
+  ]
+}

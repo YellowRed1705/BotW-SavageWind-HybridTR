@@ -1,0 +1,300 @@
+{
+  "file": "EventFlowMsg/Npc_King_Vagrant005.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0002}}Hm? What is it?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0002}}Hım? Ne var?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Well, well, well...{{5:1}} So we meet again.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Vay, vay, vay...{{5:1}} Yine karşılaştık.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:000C}}Just a question, not a judgment...{{5:1}}\nbut how long were you planning on\nwalking around like that?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Yargılamak için değil, sadece merak...\n{{5:1}}Daha ne kadar öyle dolaşmayı\ndüşünüyorsun?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:000E}}Out of the way!{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000E}}Yoldan çekil!{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{5:1}} Some days the prey is a bit too\nfast for this old hunter.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!{{5:1}} Bazı günler av bu yaşlı avcı\niçin biraz fazla hızlı kaçıyor.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:000C}}With you causing such a commotion\nin my hunting grounds lately, it's no\nwonder I can hardly catch a thing!{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Son zamanlarda avlanma alanımda bu\nkadar gürültü çıkardığına göre, hiçbir\nşey yakalayamamama şaşmamalı!{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0004}}It's so quiet...{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0004}}Ortalık ne kadar sakin...{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:000C}}Could you not see I was sleeping?!{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Uyuduğumu görmüyor musun?!{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:000F}}Shhh...{{5:1}} Quiet now...{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000F}}Şşşt...{{5:1}} Sessiz ol şimdi...{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:000D}}Far be it from me to interfere with your\nlogging efforts...{{5:1}}but could you do that\nelsewhere? You're scaring off my prey.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000D}}Odunculuğuna karışmak haddime değil\nama...{{5:1}} bunu başka yerde yapsan?\nAvlarımı ürkütüyorsun.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:000C}}As they say, silence is golden.{{5:1}}\nAnd my prey frightens easily...{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Dedikleri gibi, sükut altındır.{{5:1}}\nAvlarım da çabuk ürker...{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0004}}It gets quite dangerous out here at night.\nThe land fills with unspeakable beasts.{{5:1}}\nPerhaps you should wait until morning...{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0004}}Geceleri buralar epey tehlikeli olur.\nOrtalık tarifsiz yaratıklarla dolar.{{5:1}}\nBelki sabahı beklemelisin...{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0006}}How is your shrine treasure hunting\ncoming along?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Tapınak hazinesi avın nasıl gidiyor?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0006}}How is the shrine exploration going?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Tapınak keşfi nasıl gidiyor?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "1002",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "1003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "TalkBokangi00",
+      "en": "{{3:1:000C}}What is it now?!{{5:1}} Can't you see I'm\ntrying to get some sleep?{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:000C}}Yine ne var?!{{5:1}} Biraz uyumaya\nçalıştığımı görmüyor musun?{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "TalkBokangi01",
+      "en": "{{3:1:000D}}I can't tell if you're stubborn, oblivious,\nor just plain rude! I was clearly sleeping!{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:000D}}İnatçı mısın, dalgın mısın yoksa düpedüz\nkaba mısın bilemedim! Uyuyordum!{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "Hadaka00",
+      "en": "{{3:1:0001}}What in the blazes is going on...",
+      "tr": "{{3:1:0001}}Neler oluyor yahu..."
+    },
+    {
+      "label": "Kari00",
+      "en": "{{3:1:0013}}Can you not see that I'm hunting here?\n\n\nYou'll scare off my prey like that. At least\ncrouch down a bit.",
+      "tr": "{{3:1:0013}}Burada avlandığımı görmüyor musun?\n\n\nBöyle yaparsan avımı ürküteceksin.\nHiç olmazsa biraz eğil."
+    },
+    {
+      "label": "Kari02",
+      "en": "Go on! Hurry up and crouch down before\nyou scare off my prey!",
+      "tr": "Hadi! Avımı ürkütmeden çabuk eğil!"
+    },
+    {
+      "label": "Kari03",
+      "en": "{{3:1:000D}}Hunting demands a great deal of focus...{{5:1}}\nIt keeps your mind off how much your\nback hurts from crouching all day.{{1:4:040005000001}}",
+      "tr": "{{3:1:000D}}Avcılık büyük odaklanma ister...{{5:1}}\nBütün gün çömelmekten sırtının ne\nkadar ağrıdığını unutturur.{{1:4:040005000001}}"
+    },
+    {
+      "label": "Kari04",
+      "en": "{{3:1:000C}}Quiet, please.{{5:1}} I'm still hunting.{{1:4:040005000001}}",
+      "tr": "{{3:1:000C}}Sessiz ol lütfen.{{5:1}} Hala avlanıyorum.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Got any tips?",
+      "tr": "İpucun var mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "KariKotsu00",
+      "en": "It is not impossible to hunt with a sword,\nbut wild prey can be quite fast...\n\n{{4:1:02CD}}I would suggest getting your hands on a\nbow and some arrows, so you can take\nshots from afar.\nWe can discuss technique after that.",
+      "tr": "Kılıçla avlanmak imkansız değildir\nama vahşi avlar epey hızlı olur...\n\n{{4:1:02CD}}Uzaktan atış yapabilmek için bir yay\nve birkaç ok edinmeni öneririm.\nTekniği ondan sonra konuşuruz."
+    },
+    {
+      "label": "KariKotsu01",
+      "en": "First, crouch down and approach your\nprey quietly to ensure you will not\nbe noticed.\n{{4:1:12CD}}When you're close enough that detection\nis nearly imminent...draw your bow and\nlet your arrow fly!\nAim thoughtfully, and you should be\nable to take down your prey with a\nsingle arrow.",
+      "tr": "Önce çömel ve fark edilmemek için\navına sessizce yaklaş.\n\n{{4:1:12CD}}Fark edilmene ramak kalacak kadar\nyaklaştığında... yayını ger ve okunu\nsal!\nDikkatli nişan alırsan avını tek\nokta indirebilirsin."
+    },
+    {
+      "label": "KariKotsu02",
+      "en": "{{4:1:11CD}}Courageous one... I see you have taken\npossession of my old bow. Splendid.{{5:1}}\nNow, let's see what you can do with it.",
+      "tr": "{{4:1:11CD}}Cesur genç... Eski yayımı aldığını\ngörüyorum. Harika.{{5:1}} Bakalım onunla\nneler yapabileceksin."
+    },
+    {
+      "label": "KariKotsu03",
+      "en": "{{3:1:0001}}I am rather tired...{{5:1}} Yes, I think I'm going\nto take a small break.",
+      "tr": "{{3:1:0001}}Epey yoruldum...{{5:1}} Evet, küçük bir\nmola versem iyi olacak."
+    },
+    {
+      "label": "KariKotsu04",
+      "en": "{{3:1:000C}}Blast it all! My back is acting up again...{{5:1}}\nI suppose that means this old man has\nhad enough hunting for one day.",
+      "tr": "{{3:1:000C}}Lanet olsun! Sırtım yine tuttu...{{5:1}}\nBu yaşlı adam için bugünlük bu kadar\nav yeter demek ki."
+    },
+    {
+      "label": "Takibi00",
+      "en": "{{3:1:0001}}My back is aching...{{5:1}} I clearly need to\ntake a little break.",
+      "tr": "{{3:1:0001}}Sırtım ağrıyor...{{5:1}} Küçük bir mola\nvermem şart."
+    },
+    {
+      "label": "Takibi01",
+      "en": "{{3:1:0001}}Say, courageous one... Are you hungry?{{5:1}}\nIf so, please feel free to use my cooking\npot to whip up a snack.",
+      "tr": "{{3:1:0001}}Söyle bakalım, cesur genç... Aç mısın?{{5:1}}\nÖyleyse bir şeyler hazırlamak için\ntenceremi kullanmaktan çekinme."
+    },
+    {
+      "label": "Takibi02",
+      "en": "{{3:1:0004}}If you feel like cooking, you are welcome\nto use my cooking pot over there.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:0004}}Yemek pişirmek istersen şuradaki\ntenceremi kullanabilirsin.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "Takibi03",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Use my cooking pot as much as you like.{{5:1}}\nJust remember to be smart about how\nyou combine your ingredients!",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Tenceremi istediğin kadar kullan.{{5:1}}\nSadece malzemeleri akıllıca bir araya\ngetirmeyi unutma!"
+    },
+    {
+      "label": "0001",
+      "en": "I cooked something.",
+      "tr": "Bir şeyler pişirdim."
+    },
+    {
+      "label": "0002",
+      "en": "Got any tips?",
+      "tr": "İpucun var mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Takibi05",
+      "en": "If you need to start a fire, just light your\ntorch on that campfire over there.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "Ateş yakman gerekirse meşaleni\nşuradaki kamp ateşinden tutuştur.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "Sleep00",
+      "en": "{{3:1:0009}}I must rise early tomorrow...{{5:1}} You may\nrest here too, if you wish.",
+      "tr": "{{3:1:0009}}Yarın erken kalkmalıyım...{{5:1}} İstersen\nsen de burada dinlenebilirsin."
+    },
+    {
+      "label": "Sleep01",
+      "en": "Sitting by a warm campfire is the best\nway to pass the time...",
+      "tr": "Sıcak bir kamp ateşinin başında\noturmak vakit geçirmenin en güzel\nyoludur..."
+    },
+    {
+      "label": "Sleep03",
+      "en": "{{3:1:000D}}If I can't hunt, what else is there to do\nbut sleep?",
+      "tr": "{{3:1:000D}}Avlanamıyorsam uyumaktan başka ne\nyapayım?"
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}I look forward to seeing what type of\ntreasure you secure out there.",
+      "tr": "{{3:1:0001}}Orada nasıl bir hazine bulacağını\nmerakla bekliyorum."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ho ho ho!{{5:1}} Hala {{0:3:0200}}planörü{{0:3:FFFF}} istiyorsan\nbiraz çaba göstermelisin. Onu öylece\nveremem, anlarsın ya."
+    },
+    {
+      "label": "GoodBye02",
+      "en": "{{3:1:0005}}Hmph!{{5:1}} Please do not wake me up for\nno reason. I need my rest.",
+      "tr": "{{3:1:0005}}Hıh!{{5:1}} Lütfen beni yok yere uyandırma.\nDinlenmeye ihtiyacım var."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "Near01",
+      "en": "Where did my prey go...",
+      "tr": "Avım nereye gitti..."
+    },
+    {
+      "label": "Near02",
+      "en": "Quietly...",
+      "tr": "Sessizce..."
+    },
+    {
+      "label": "Near03",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near04",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir bu?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcakmış..."
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hmm..."
+    }
+  ]
+}

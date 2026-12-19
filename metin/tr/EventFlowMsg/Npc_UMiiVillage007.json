@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_UMiiVillage007.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Just a traveler...",
+      "tr": "Sadece bir gezgin..."
+    },
+    {
+      "label": "0001",
+      "en": "No one important...",
+      "tr": "Önemsiz biri..."
+    },
+    {
+      "label": "0002",
+      "en": "That's right.",
+      "tr": "Doğru."
+    },
+    {
+      "label": "0003",
+      "en": "Um... No.",
+      "tr": "Şey... Hayır."
+    },
+    {
+      "label": "0004",
+      "en": "Any strange things?",
+      "tr": "Tuhaf bir şeyler var mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0006",
+      "en": "You're a chef?",
+      "tr": "Aşçı mısın?"
+    },
+    {
+      "label": "0007",
+      "en": "\"Also\" what?",
+      "tr": "\"Ayrıca\" ne?"
+    },
+    {
+      "label": "0008",
+      "en": "Monster-cake recipe?",
+      "tr": "Canavar Pastası tarifi?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0001}}Shall we talk about something else?{{1:8:06002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0043006F006F006B0008003A0055004D0069006900560069006C006C006100670065005F004E00500043003000320037005F004D0061006D006F006E006F00430061006B00650004000000050000000003}}",
+      "tr": "{{3:1:0001}}Başka bir şey hakkında konuşalım mı?{{1:8:06002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0043006F006F006B0008003A0055004D0069006900560069006C006C006100670065005F004E00500043003000320037005F004D0061006D006F006E006F00430061006B00650004000000050000000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B00}}And who might you be?{{1:4:000001000002}}",
+      "tr": "{{3:1:0B00}}Acaba sen kim oluyorsun?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Oh, good morning.",
+      "tr": "{{3:1:0000}}Aa, günaydın."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Oh, hello.",
+      "tr": "{{3:1:0000}}Aa, merhaba."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Oh, good evening.",
+      "tr": "{{3:1:0000}}Aa, iyi akşamlar."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Yes, yes.",
+      "tr": "{{3:1:0000}}Evet, evet."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}So...sleepy...",
+      "tr": "{{3:1:0000}}Çok... uykum var..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}I have to get ready for bed.{{5:0}}\nYou should do the same.",
+      "tr": "{{3:1:0000}}Yatmak için hazırlanmam lazım.{{5:0}}\nSen de aynısını yapmalısın."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Now then, I've got to get to bed.{{5:0}}\nIt's rough on my body if I don't get a\ngood night's rest.",
+      "tr": "{{3:1:0000}}Pekala, artık yatağa gitmeliyim.{{5:0}}\nGece uykumu güzelce almazsam vücudum\nçok yorgun düşüyor."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Oh... {{5:0}}Is that so?",
+      "tr": "{{3:1:0000}}Aa... {{5:0}}Öyle mi?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}By the way... I don't suppose you came\nto {{0:3:0200}}Tarrey Town{{0:3:FFFF}} to purchase a\nholiday home, did you?{{1:4:020003000002}}",
+      "tr": "{{3:1:0001}}Bu arada... Yoksa {{0:3:0200}}Tarrey Kasabası'na{{0:3:FFFF}}\nyazlık ev satın almaya mı geldin?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Anyway, please be careful.\n\n\nMy husband is taking great care of this\narea, but there seem to be a lot of\nstrange folks just outside of town.",
+      "tr": "{{3:1:0000}}Her neyse, lütfen dikkatli ol.\n\n\nKocam bu bölgeyle çok iyi ilgileniyor\nama kasabanın hemen dışında bir sürü\ntuhaf tip var gibi görünüyor."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}Do you need me for something?{{1:8:06002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0043006F006F006B0008003A0055004D0069006900560069006C006C006100670065005F004E00500043003000320037005F004D0061006D006F006E006F00430061006B00650004000000050000000003}}",
+      "tr": "{{3:1:0001}}Benden bir isteğin mi var?{{1:8:06002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0043006F006F006B0008003A0055004D0069006900560069006C006C006100670065005F004E00500043003000320037005F004D0061006D006F006E006F00430061006B00650004000000050000000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Strange plants and guys with ugly faces{{5:0}}\nlive just outside the village. There are\na lot of them, right?\nEspecially the {{0:3:0000}}big flower{{0:3:FFFF}} that's to the\n{{0:3:0000}}southeast{{0:3:FFFF}} of {{0:3:0200}}Tarrey Town{{0:3:FFFF}}...{{5:0}}\n\nI was chatting with my husband{{5:0}} about\nhow there's a huge flower out there.",
+      "tr": "{{3:1:0000}}Köyün hemen dışında tuhaf bitkiler ve\nçirkin suratlı yaratıklar{{5:0}} yaşıyor. Hem de\nsürüyle var, değil mi?\nÖzellikle de {{0:3:0200}}Tarrey Kasabası'nın{{0:3:FFFF}}\n{{0:3:0000}}güneydoğu{{0:3:FFFF}}sundaki o {{0:3:0000}}büyük çiçek{{0:3:FFFF}}...{{5:0}}\n\nGeçenlerde kocamla{{5:0}} dışarıda kocaman\nbir çiçek olduğu hakkında konuşuyorduk."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}The {{0:3:0000}}big flower{{0:3:FFFF}} that's to the {{0:3:0000}}southeast{{0:3:FFFF}} of\n{{0:3:0200}}Tarrey Town{{0:3:FFFF}}...{{5:0}}\n\n{{3:1:0010}}We saw it while walking the path here,{{5:0}}\nand it's really quite awful...",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Tarrey Kasabası'nın{{0:3:FFFF}} {{0:3:0000}}güneydoğu{{0:3:FFFF}}sunda duran\no {{0:3:0000}}büyük çiçek{{0:3:FFFF}}...{{5:0}}\n\n{{3:1:0010}}Buraya giden patikada yürürken görmüştük,{{5:0}}\ngerçekten çok korkunç bir şey..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}See you later.",
+      "tr": "{{3:1:0000}}Sonra görüşürüz."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}You really shouldn't mess with things\nyou don't understand...",
+      "tr": "{{3:1:0000}}Anlamadığın şeylere gerçekten bulaşmamalısın..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0006}}Cooking? Oh, my, where did you hear\nabout that?{{5:2}} It was from my husband,\nwasn't it?\n{{3:1:0B01}}That man can be so misleading about\nthings sometimes...",
+      "tr": "{{3:1:0006}}Aşçılık mı? Aman Tanrım, bunu nereden\nduydun?{{5:2}} Kocam söyledi, değil mi?\n\n{{3:1:0B01}}Bu adam bazen insanları o kadar yanlış\nyönlendiriyor ki..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0109}}But...you don't look like someone who\nneeds sweets.\n\n{{3:1:0001}}You should eat a lot of food{{5:0}} and put\nsome meat on your bones first!",
+      "tr": "{{3:1:0109}}Ama... pek de tatlıya ihtiyacı olan birine\nbenzemiyorsun.\n\n{{3:1:0001}}Önce bol bol yemek yiyip{{5:0}} biraz kemiklerin\net tutmalı!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}For example, {{0:3:0200}}carrot cake{{0:3:FFFF}} or\n{{0:3:0200}}pumpkin pie{{0:3:FFFF}}...{{5:0}} Also...{{1:10:070001CD}}",
+      "tr": "{{3:1:0000}}Mesela {{0:3:0200}}havuçlu kek{{0:3:FFFF}} veya\n{{0:3:0200}}balkabağı turtası{{0:3:FFFF}}...{{5:0}} Ayrıca...{{1:10:070001CD}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Well, I was taught how to make\nsomething called a {{0:3:0200}}monster cake{{0:3:FFFF}} too.\n\n{{3:1:0100}}It's easy to make.{{5:2}} You just need\n{{0:3:0200}}Tabantha wheat{{0:3:FFFF}},{{5:0}} {{0:3:0200}}cane sugar{{0:3:FFFF}},{{5:0}} and\n{{0:3:0200}}goat butter{{0:3:FFFF}}...{{5:0}}\n{{3:1:0501}}And you also have to add some\n{{0:3:0000}}monster extract{{0:3:FFFF}}{{5:0}}, but that's been\ntough to come by lately...",
+      "tr": "{{3:1:0001}}Şey, bana {{0:3:0200}}Canavar Pastası{{0:3:FFFF}} denen bir şeyin\nnasıl yapılacağını da öğretmişlerdi.\n\n{{3:1:0100}}Yapımı çok kolaydır.{{5:2}} Sadece {{0:3:0200}}Tabantha buğdayı{{0:3:FFFF}},{{5:0}}\n{{0:3:0200}}kamış şekeri{{0:3:FFFF}}{{5:0}} ve {{0:3:0200}}keçi tereyağı{{0:3:FFFF}} gerekir...{{5:0}}\n\n{{3:1:0501}}Bir de içine biraz {{0:3:0000}}Canavar Özü{{0:3:FFFF}}{{5:0}} katman\nlazım ama son zamanlarda onu bulmak\nepey zorlaştı..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Sure, I can keep from burning water, but\nmy real gift is baking cakes and sweets\nand the like.\n{{3:1:000B}}My grandmother{{5:0}}—wonderful woman—{{5:0}}\nran a sweet shop for the royal family.\nShe taught me everything I know!",
+      "tr": "{{3:1:0001}}Elbette yemek de yapabiliyorum ama asıl\nyeteneğim kek, pasta ve tatlı çeşitleri\npişirmektir.\n{{3:1:000B}}Büyükannem{{5:0}} -harika bir kadındı-{{5:0}}\nkraliyet ailesi için bir tatlı dükkanı işletirdi.\nBildiğim her şeyi bana o öğretti!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0004}}Sure...{{5:0}}sure...{{5:2}}\nI'll teach you as many times as you like.\n\n{{3:1:0001}}You need to add some {{0:3:0000}}monster extract{{0:3:FFFF}}{{5:0}}\nto some {{0:3:0200}}Tabantha wheat{{0:3:FFFF}},{{5:0}} {{0:3:0200}}cane sugar{{0:3:FFFF}},{{5:0}}\nand {{0:3:0200}}goat butter{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Tabii... {{5:0}}tabii...{{5:2}}\nİstediğin kadar tekrar anlatırım.\n\n{{3:1:0001}}Biraz {{0:3:0200}}Tabantha buğdayı{{0:3:FFFF}},{{5:0}} {{0:3:0200}}kamış şekeri{{0:3:FFFF}}{{5:0}}\nve {{0:3:0200}}keçi tereyağı{{0:3:FFFF}}na biraz {{0:3:0000}}Canavar Özü{{0:3:FFFF}}{{5:0}}\neklemen gerekiyor."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}{{0:3:0200}}Monster cake{{0:3:FFFF}} may look a little gross{{5:0}}\nand smell a little nauseating,{{5:0}} but it'll fill\nyou right up!",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Canavar Pastası{{0:3:FFFF}} biraz iğrenç görünebilir{{5:0}}\nve biraz mide bulandırıcı kokabilir,{{5:0}} ama\nkarnını tıka basa doyurur!"
+    }
+  ]
+}

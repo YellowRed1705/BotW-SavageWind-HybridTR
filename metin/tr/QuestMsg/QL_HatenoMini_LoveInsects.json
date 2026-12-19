@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_HatenoMini_LoveInsects.msbt",
+  "entries": [
+    {
+      "label": "QL_HatenoMini_LoveInsects_Name",
+      "en": "A Gift for My Beloved",
+      "tr": "Sevdiğime Bir Armağan"
+    },
+    {
+      "label": "QL_HatenoMini_LoveInsects_Desc",
+      "en": "A friend of Manny's wants more than anything\nto catch the eye of Prima, owner of the\nTon Pu Inn.\n\nAll you have to do is {{0:3:0000}}ask{{0:3:FFFF}} Prima what she\nloves most.",
+      "tr": "Manny'nin bir arkadaşı, Ton Pu Hanı'nın sahibi\nPrima'nın gönlünü kazanmayı her şeyden çok\nistiyor.\n\nTek yapman gereken Prima'ya en çok neyi\nsevdiğini {{0:3:0000}}sormak{{0:3:FFFF}}."
+    },
+    {
+      "label": "QL_HatenoMini_LoveInsects_Answer",
+      "en": "Prima said her dream is to have a collection of\n100 {{0:3:0000}}restless crickets{{0:3:FFFF}}.\n\nYou should break the news to {{0:3:0000}}Manny{{0:3:FFFF}}.",
+      "tr": "Prima, en büyük hayalinin 100 adet {{0:3:0000}}kıpır kıpır\ncırcır böceğinden{{0:3:FFFF}} oluşan bir koleksiyon yapmak\nolduğunu söyledi.\n\nBu haberi {{0:3:0000}}Manny'ye{{0:3:FFFF}} ulaştırmalısın."
+    },
+    {
+      "label": "QL_HatenoMini_LoveInsects_Report",
+      "en": "Upon learning that Prima's dream is to have\na collection of 100 restless crickets,\nManny enlisted your help as a bug catcher.\n\nStart by collecting {{0:3:0000}}10 restless crickets{{0:3:FFFF}} and\nbringing them to Manny.",
+      "tr": "Prima'nın hayalinin 100 kıpır kıpır cırcır\nböceği biriktirmek olduğunu öğrenen Manny,\nböcek yakalamak için senden yardım istedi.\n\nBaşlangıç olarak {{0:3:0000}}10 kıpır kıpır cırcır böceği{{0:3:FFFF}}\ntoplayıp Manny'ye getir."
+    },
+    {
+      "label": "QL_HatenoMini_LoveInsects_Finish",
+      "en": "You delivered the 10 restless crickets to\nManny and received a reward.\n\nHe confessed that he was the one who wanted\nto catch Prima's eye. His plan now is to find the\nother 90 restless crickets on his own and\npresent them to Prima when he asks her out\non a date.\n\nIt seems you're off the hook...",
+      "tr": "10 kıpır kıpır cırcır böceğini Manny'ye teslim\nettin ve ödülünü aldın.\n\nPrima'nın gönlünü kazanmak isteyen kişinin\naslında kendisi olduğunu itiraf etti. Şimdiki\nplanı, kalan 90 kıpır kıpır cırcır böceğini\nkendi başına toplayıp buluşma teklif ederken\nPrima'ya hediye etmekmiş.\n\nGörünüşe göre senin işin burada bitti..."
+    }
+  ]
+}

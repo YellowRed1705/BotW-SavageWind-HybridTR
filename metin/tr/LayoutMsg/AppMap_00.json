@@ -1,0 +1,225 @@
+{
+  "file": "LayoutMsg/AppMap_00.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Travel",
+      "tr": "Işınlan"
+    },
+    {
+      "label": "0001",
+      "en": "Whistle",
+      "tr": "Islık Çal"
+    },
+    {
+      "label": "0002",
+      "en": "Pin",
+      "tr": "İşaretçi"
+    },
+    {
+      "label": "0003",
+      "en": "Stamp",
+      "tr": "Damga"
+    },
+    {
+      "label": "0004",
+      "en": "Select",
+      "tr": "Seç"
+    },
+    {
+      "label": "0005",
+      "en": "Stamp",
+      "tr": "Damga"
+    },
+    {
+      "label": "0009",
+      "en": "Yunobo",
+      "tr": "Yunobo"
+    },
+    {
+      "label": "0010",
+      "en": "Wolf Link",
+      "tr": "Kurt Link"
+    },
+    {
+      "label": "0011",
+      "en": "R.I.P.",
+      "tr": "Ölüm Yeri"
+    },
+    {
+      "label": "0012",
+      "en": "Current Location",
+      "tr": "Mevcut Konum"
+    },
+    {
+      "label": "0013",
+      "en": "Guardian",
+      "tr": "Muhafız"
+    },
+    {
+      "label": "0014",
+      "en": "Inn",
+      "tr": "Han"
+    },
+    {
+      "label": "0015",
+      "en": "Jewelry Shop",
+      "tr": "Kuyumcu"
+    },
+    {
+      "label": "0016",
+      "en": "Armor Shop",
+      "tr": "Zırh Dükkanı"
+    },
+    {
+      "label": "0017",
+      "en": "General Store",
+      "tr": "Genel Dükkan"
+    },
+    {
+      "label": "0018",
+      "en": "Objective",
+      "tr": "Hedef"
+    },
+    {
+      "label": "0021",
+      "en": "Dye Shop",
+      "tr": "Boya Dükkanı"
+    },
+    {
+      "label": "0022",
+      "en": "Stamp",
+      "tr": "Damga"
+    },
+    {
+      "label": "0032",
+      "en": "Korok",
+      "tr": "Korok"
+    },
+    {
+      "label": "0033",
+      "en": "Travel Medallion",
+      "tr": "Yolculuk Madalyonu"
+    },
+    {
+      "label": "0036",
+      "en": "Master Cycle Zero",
+      "tr": "Master Cycle Zero"
+    },
+    {
+      "label": "Pa_Temp_01-T_Error_00",
+      "en": "Error",
+      "tr": "Hata"
+    },
+    {
+      "label": "Pa_SensorIcon_00-T_Off_00",
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    {
+      "label": "Pa_SensorIcon_00-T_SensorOn_00",
+      "en": "Shrine",
+      "tr": "Tapınak"
+    },
+    {
+      "label": "0028",
+      "en": "Shrine",
+      "tr": "Tapınak"
+    },
+    {
+      "label": "0029",
+      "en": "Pick from Compendium",
+      "tr": "Ansiklopediden Seç"
+    },
+    {
+      "label": "0030",
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    {
+      "label": "0031",
+      "en": "Change Target",
+      "tr": "Hedefi Değiştir"
+    },
+    {
+      "label": "Pa_Cursor_00-T_StampPin_00",
+      "en": "Stamp/Map pin",
+      "tr": "Damga/İşaretçi"
+    },
+    {
+      "label": "Pa_SensorIcon_00-T_Ancient_00",
+      "en": "SheikahSensor",
+      "tr": "SheikahSensor"
+    },
+    {
+      "label": "Pa_Time_01-T_Ancient_00",
+      "en": "clock",
+      "tr": "clock"
+    },
+    {
+      "label": "Pa_Temp_01-T_Ancient_00",
+      "en": "thermometer",
+      "tr": "thermometer"
+    },
+    {
+      "label": "0023",
+      "en": "Searching for Shrines",
+      "tr": "Tapınak Arama"
+    },
+    {
+      "label": "0024",
+      "en": "{{0:3:0400}}The sensor reacts when you are close to shrines that you{{0:3:FFFF}}\n{{0:3:0500}}have not yet visited{{0:3:FFFF}}{{0:3:0400}}. If you head in {{0:3:0500}}the direction where the\nreaction is strongest{{0:3:0400}}, you should be able to find the shrine.{{0:3:FFFF}}",
+      "tr": "{{0:3:0400}}Sensör, {{0:3:FFFF}}{{0:3:0500}}henüz ziyaret etmediğin{{0:3:FFFF}}{{0:3:0400}} tapınaklara yaklaştığında tepki verir.\n{{0:3:0500}}Tepkinin en güçlü olduğu yöne{{0:3:0400}} doğru ilerlersen\ntapınağı bulabilirsin.{{0:3:FFFF}}"
+    },
+    {
+      "label": "0025",
+      "en": "SheikahSensor",
+      "tr": "SheikahSensor"
+    },
+    {
+      "label": "0026",
+      "en": "Searching for Compendium Items",
+      "tr": "Ansiklopedi Kayıtlarını Arama"
+    },
+    {
+      "label": "0027",
+      "en": "{{0:3:0400}}If your sensor has been augmented to search for things other than\nshrines, it will react when you are close to the thing you have set\nit to look for. Head in {{0:3:0500}}the direction where the reaction is strongest{{0:3:0400}},\nand you should be able to find the thing you are looking for.{{0:3:FFFF}}",
+      "tr": "{{0:3:0400}}Sensörün tapınaklar dışındaki hedefleri arayacak şekilde geliştirildiyse,\nseçtiğin hedefe yaklaştığında tepki verir. {{0:3:0500}}Tepkinin en güçlü olduğu\nyöne{{0:3:0400}} doğru ilerlersen aradığın şeyi bulabilirsin.{{0:3:FFFF}}"
+    },
+    {
+      "label": "Pa_SensorBox_00-T_SensorTitle_00",
+      "en": "Select search target.",
+      "tr": "Arama hedefini seç."
+    },
+    {
+      "label": "Pa_StampBox_00-T_DecoU_00",
+      "en": "TESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATE",
+      "tr": "TESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATE"
+    },
+    {
+      "label": "Pa_StampBox_00-T_DecoD_00",
+      "en": "SHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESH",
+      "tr": "SHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESH"
+    },
+    {
+      "label": "Pa_StampBox_00-T_StampBoxTitle_00",
+      "en": "Stamp Box",
+      "tr": "Damga Kutusu"
+    },
+    {
+      "label": "Pa_Comp_00-T_Ancient_00",
+      "en": "Achievement",
+      "tr": "Achievement"
+    },
+    {
+      "label": "0034",
+      "en": "Pause",
+      "tr": "Duraklat"
+    },
+    {
+      "label": "0035",
+      "en": "Manual Replay x",
+      "tr": "Elle Oynatma x"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain013.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Warm garb here!",
+      "tr": "Sıcak tutan giysiler burada!"
+    },
+    {
+      "label": "near01",
+      "en": "Break time!",
+      "tr": "Mola vakti!"
+    },
+    {
+      "label": "near02",
+      "en": "Alrighty...",
+      "tr": "Pekala..."
+    },
+    {
+      "label": "near03",
+      "en": "Hey hey!",
+      "tr": "Hey hey!"
+    },
+    {
+      "label": "near04",
+      "en": "...Right?",
+      "tr": "...Değil mi?"
+    },
+    {
+      "label": "near05",
+      "en": "Sheesh.",
+      "tr": "Hayret bir şey."
+    },
+    {
+      "label": "0000",
+      "en": "Someplace cold?",
+      "tr": "Soğuk bir yer mi?"
+    },
+    {
+      "label": "0001",
+      "en": "Where am I?",
+      "tr": "Neredeyim ben?"
+    },
+    {
+      "label": "0002",
+      "en": "I'll do that.",
+      "tr": "Öyle yaparım."
+    },
+    {
+      "label": "0003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0006",
+      "en": "Who's Revali?",
+      "tr": "Revali kim?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0613}}Hey, sport.{{5:0}} On your way to the\nmountains?",
+      "tr": "{{3:1:0613}}Hey, delikanlı.{{5:0}} Dağlara mı çıkıyorsun?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0619}}If you plan to go {{0:3:0200}}someplace cold{{0:3:FFFF}}, you\nshould consider buying some of our\nwarm clothes.{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0619}}{{0:3:0200}}Soğuk bir yere{{0:3:FFFF}} gitmeyi planlıyorsan bizim\nsıcak tutan giysilerimizden almayı\ndüşünmelisin.{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0010}}Go up into the {{0:3:0200}}Hebra Mountains {{0:3:FFFF}}or\nanywhere{{0:3:0200}} higher than here{{0:3:FFFF}}, and even\nexperienced climbers freeze to death!\n{{3:1:0001}}But bundle up with some of our warm\n{{0:3:0200}}clothes{{0:3:FFFF}}, and even an amateur can make\nit to the summit!\nSo come on! Check out our wares!",
+      "tr": "{{3:1:0010}}{{0:3:0200}}Hebra Dağları'na{{0:3:FFFF}} ya da {{0:3:0200}}buradan daha yüksek{{0:3:FFFF}}\nbir yere çıkarsan deneyimli dağcılar bile\ndonarak ölür!\n{{3:1:0001}}Ama bizim sıcak {{0:3:0200}}giysilerimizle{{0:3:FFFF}} sıkıca\ngiyinirsen acemi biri bile zirveye ulaşabilir!\n\nHadi gel, mallarımıza bir göz at!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:060B}}Great!{{5:0}} Come in and shop your little\nheart out!",
+      "tr": "{{3:1:060B}}Harika!{{5:0}} İçeri gel de gönlünce alışveriş yap!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}Don't be a stranger!",
+      "tr": "{{3:1:0001}}Arayı soğutma!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0700}}You're the one who tamed that\n{{0:3:0200}}beast in the sky{{0:3:FFFF}}, right?",
+      "tr": "{{3:1:0700}}{{0:3:0200}}Gökteki o canavarı{{0:3:FFFF}} evcilleştiren sensin,\ndeğil mi?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}Out adventuring, yeah?",
+      "tr": "{{3:1:0001}}Maceraya mı çıktın yine?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Hey, sport! I'm somewhat surprised\nto see you up at this hour.",
+      "tr": "{{3:1:0000}}Hey, delikanlı! Seni bu saatte ayakta\ngörmek şaşırttı beni."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Welcome to {{0:3:0200}}Brazen Beak{{0:3:FFFF}}, \narmor shop extraordinaire.\n\nThere is no need to be shy, sport!{{5:0}}\nWe have incredible gear made from the\nvery pride of the Rito—{{5:2}}our plumage!\n{{3:1:0A00}}But it isn't as if I just tore out some of\nmy feathers and glued them on a shirt.\n\n{{3:1:0001}}No, we weave together only the softest,\nthickest baby feathers that are naturally\nmolted with the changing of the seasons.\nYou will not find {{0:3:0200}}clothes {{0:3:FFFF}}of this quality\nanywhere else! With my clothing, you'll\nstay comfy in the coldest of weather!",
+      "tr": "{{3:1:0004}}Eşsiz zırh dükkanı {{0:3:0200}}Cesur Gaga'ya{{0:3:FFFF}}\nhoş geldin.\n\nÇekinmene gerek yok, delikanlı!{{5:0}}\nRitoların gururu olan şeyden, yani{{5:2}}\ntüylerimizden yapılmış harika teçhizatlarımız var!\n{{3:1:0A00}}Ama kendi tüylerimi yolup gömleğe\nyapıştırdım sanma sakın.\n\n{{3:1:0001}}Hayır, mevsim geçişlerinde doğal olarak\ndökülen en yumuşak, en gür yavru tüylerini\nörerek dokuyoruz.\nBu kalitede {{0:3:0200}}giysileri{{0:3:FFFF}} başka hiçbir yerde\nbulamazsın! Benim giysilerimle en dondurucu\nhavada bile rahat edersin!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Thanks{{0:2:5000}} {{0:2:6400}}for coming in this rain!",
+      "tr": "{{3:1:0000}}Bu yağmurda{{0:2:5000}} {{0:2:6400}}geldiğin için sağ ol!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0A00}}...Oh!{{5:1}} Could you be the one\nwho aided Teba?",
+      "tr": "{{3:1:0A00}}...Aa!{{5:1}} Yoksa Teba'ya yardım eden\nsen misin?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Hey, I just want to say thanks for doing\nthat.\n\n{{3:1:0900}}The nerve of that {{0:3:0200}}beast{{0:3:FFFF}}...{{5:0}}\nIt really ruffles my feathers.\n\n{{3:1:0601}}Anyway, I imagine you will be off on\nanother adventure soon, huh?",
+      "tr": "{{3:1:0001}}Hey, bunu yaptığın için teşekkür etmek\nistedim.\n\n{{3:1:0900}}O {{0:3:0200}}canavarın{{0:3:FFFF}} cüretine bak...{{5:0}}\nTüylerimi diken diken etti.\n\n{{3:1:0601}}Neyse, yakında yeni bir maceraya atılırsın\nsenin gibi biri, değil mi?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0700}}Hey, sport!{{5:0}} So you got the whole set\nat our shop?{{5:2}}\n\n{{3:1:0001}}Thanks for shopping with us. That outfit\nwill serve you well when {{0:3:0200}}climbing snowy\nmountains {{0:3:FFFF}}and {{0:3:0200}}flying way up high{{0:3:FFFF}}!",
+      "tr": "{{3:1:0700}}Hey, delikanlı!{{5:0}} Bizim dükkandan bütün seti\nmi aldın?{{5:2}}\n\n{{3:1:0001}}Bizden alışveriş yaptığın için sağ ol.\nO kıyafet {{0:3:0200}}karlı dağlara tırmanırken{{0:3:FFFF}} ve\n{{0:3:0200}}yükseklerde uçarken{{0:3:FFFF}} çok işine yarayacak!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:030D}}Heya, sport... {{5:0}}You must be miserable\nwearing just that around here.{{5:2}}\nWhy not buy some {{0:3:0200}}armor{{0:3:FFFF}} at my shop?",
+      "tr": "{{3:1:030D}}Hey, delikanlı...{{5:0}} Buralarda sadece onunla\ndolaşmak işkence olsa gerek.{{5:2}}\nDükkanımdan biraz {{0:3:0200}}zırh{{0:3:FFFF}} almaya ne dersin?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0011}}Hmph... {{5:0}}Well if you ask me...\n\n\n{{3:1:0900}}That {{0:3:0200}}beast {{0:3:FFFF}}looming over our village is\ngoing to scare away potential customers.\n\n{{3:1:0000}}I guess that means now is a good time\nto take a break.",
+      "tr": "{{3:1:0011}}Hıh...{{5:0}} Bana sorarsan...\n\n\n{{3:1:0900}}Köyümüzün tepesinde dolanan o {{0:3:0200}}canavar{{0:3:FFFF}}\nbütün olası müşterileri kaçıracak.\n\n{{3:1:0000}}Demek ki mola vermek için iyi bir zaman."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}The world's falling apart, but there's no\nuse in me complaining about it.\n\nI have a job to do.{{5:1}} The {{0:3:0200}}village elder {{0:3:FFFF}}can\nworry about all of the doom-and-gloom\nmumbo jumbo.",
+      "tr": "{{3:1:0000}}Dünya başımıza yıkılıyor ama sızlanmanın\nbana bir faydası yok.\n\nYapacak işim var.{{5:1}} Bütün o kıyamet\nlakırdılarıyla {{0:3:0200}}köy bilgesi{{0:3:FFFF}} ilgilensin."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0602}}Howdy!{{5:2}}\n...I mean, hey. We were just talking about\nthat {{0:3:0200}}beast in the sky{{0:3:FFFF}}.",
+      "tr": "{{3:1:0602}}Selam!{{5:2}}\n...Yani, merhaba. Biz de tam {{0:3:0200}}gökteki o\ncanavardan{{0:3:FFFF}} konuşuyorduk."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0604}}So that {{0:3:0200}}beast {{0:3:FFFF}}was actually something the\nold village Champion, Revali, rode to\nprotect us back in the day.\nIn other words, that {{0:3:0200}}beast in the sky{{0:3:FFFF}}\nused to be an ally of ours. Can you\nbelieve it?",
+      "tr": "{{3:1:0604}}Meğer o {{0:3:0200}}canavar{{0:3:FFFF}}, eskiden köyün Şampiyonu\nRevali'nin bizi korumak için kullandığı bir\nşeymiş.\nYani {{0:3:0200}}gökteki o canavar{{0:3:FFFF}} bir zamanlar\nmüttefikimizmiş. İnanabiliyor musun?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:020E}}Hey! I was just about to tell him that!",
+      "tr": "{{3:1:020E}}Hey! Onu tam ben söyleyecektim!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0800}}Whatever!{{5:2}} You're just copying what\nthe {{0:3:0200}}elder {{0:3:FFFF}}said anyway!",
+      "tr": "{{3:1:0800}}Aman neyse!{{5:2}} Zaten {{0:3:0200}}bilgenin{{0:3:FFFF}} söylediklerini\ntekrarlayıp duruyorsun!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0613}}Hm?{{5:0}} You need something else? {{1:4:060003000001}}",
+      "tr": "{{3:1:0613}}Hım?{{5:0}} Başka bir şeye mi ihtiyacın var? {{1:4:060003000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0009}}I mean...{{5:0}}see you next time!",
+      "tr": "{{3:1:0009}}Yani...{{5:0}} bir dahaki sefere görüşürüz!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0B00}}Not that I was there to see it, but...\n\n\n{{3:1:0001}}Revali was one of the warriors who\ndied in battle 100 years ago during the \n{{0:3:0200}}Great Calamity{{0:3:FFFF}}.\nAll Rito males are urged from birth to\nbecome honorable warriors just like\nRevali.\nNo pressure, right? I mean, he was\nbasically the greatest warrior to ever live.",
+      "tr": "{{3:1:0B00}}Gözümle görmedim ama...\n\n\n{{3:1:0001}}Revali, 100 yıl önce {{0:3:0200}}Büyük Felaket{{0:3:FFFF}}\nsırasında savaşta ölen savaşçılardan biriymiş.\n\nTüm Rito erkekleri doğdukları günden beri\nRevali gibi onurlu birer savaşçı olmaya\nteşvik edilir.\nHiç baskı yok yani, değil mi? Sonuçta\ngelmiş geçmiş en büyük savaşçıydı."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0619}}\"All his arrows found their mark;\nhe flew like the wind itself...\"\nThat is what they say about Revali.\nThough as a Hylian, I'm sure you know\nall about the events of the {{0:3:0200}}Great\nCalamity{{0:3:FFFF}}.",
+      "tr": "{{3:1:0619}}\"Her oku hedefini bulurdu; rüzgarın ta\nkendisi gibi uçardı...\"\nRevali hakkında böyle anlatırlar.\nGerçi bir Hylian olarak {{0:3:0200}}Büyük Felaket{{0:3:FFFF}}\nolaylarını sen zaten biliyorsundur."
+    }
+  ]
+}

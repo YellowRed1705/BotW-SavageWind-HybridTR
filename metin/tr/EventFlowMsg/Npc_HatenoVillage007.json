@@ -1,0 +1,180 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage007.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "What's that?!",
+      "tr": "O ne öyle?!"
+    },
+    {
+      "label": "near01",
+      "en": "*yawn*",
+      "tr": "*esner*"
+    },
+    {
+      "label": "near02",
+      "en": "Hee hee!",
+      "tr": "Hihihi!"
+    },
+    {
+      "label": "near03",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "What is it?",
+      "tr": "Ne oldu?"
+    },
+    {
+      "label": "0001",
+      "en": "Who do you like?",
+      "tr": "Kimi seviyorsun?"
+    },
+    {
+      "label": "0002",
+      "en": "What do you like to do?",
+      "tr": "Ne yapmayı seversin?"
+    },
+    {
+      "label": "0003",
+      "en": "What do you like?",
+      "tr": "Neyi seversin?"
+    },
+    {
+      "label": "0004",
+      "en": "Bye!",
+      "tr": "Bay bay!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0700}}Wow...{{5:0}}blue thing so pretty. {{5:0}}I like!",
+      "tr": "{{3:1:0700}}Vaaay... {{5:0}}mavi şey çok güzelmiş. {{5:0}}Çok sevdim!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0920}}*pant*",
+      "tr": "{{3:1:0920}}*huff*"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:070A}}So pretty! And cool!",
+      "tr": "{{3:1:070A}}Çok güzel! Çok da havalı!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B00}}Where can I get it?",
+      "tr": "{{3:1:0B00}}Nereden bulabilirim ondan?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0922}}Narah needs to go nighty-night.{{5:0}}\nSee ya!",
+      "tr": "{{3:1:0922}}Narah'nın artık uyku vakti geldi.{{5:0}}\nGörüşürüz!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:060C}}Talk later!{{5:0}} Bye-bye!",
+      "tr": "{{3:1:060C}}Sonra konuşuruz!{{5:0}} Bay bay!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{0:2:5000}}{{3:1:0021}}Zzz... Zzz...{{5:2}} Nyum...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Zzz... Zzz...{{5:2}} Ham...{{0:2:6400}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0609}}I like cooking! {{5:0}}Yummy!",
+      "tr": "{{3:1:0609}}Yemek yapmayı seviyorum! {{5:0}}Nefis!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:070A}}Ha ha! Fun to run! {{5:0}}Fun! Fun!",
+      "tr": "{{3:1:070A}}Ha ha! Koşmak çok eğlenceli! {{5:0}}Oley! Oley!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:2:5000}}{{3:1:0021}}Nyum...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Ham...{{0:2:6400}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B00}}Huh? {{5:0}}Mister?{{1:10:000001CD}}",
+      "tr": "{{3:1:0B00}}Ha? {{5:0}}Abi?{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}You have...{{5:0}}{{0:3:0200}}diamond{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Sende... {{5:0}}{{0:3:0200}}elmas{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}You have...{{0:3:0200}}{{5:0}}sapphire{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Sende... {{0:3:0200}}{{5:0}}safir{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}You have...{{0:3:0200}}ruby{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Sende... {{0:3:0200}}yakut{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}You have...{{0:3:0200}}topaz{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Sende... {{0:3:0200}}topaz{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}You have...{{0:3:0200}}opal{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Sende... {{0:3:0200}}opal{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}You have...{{0:3:0200}}amber{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Sende... {{0:3:0200}}kehribar{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0701}}Sell it! Be rich!",
+      "tr": "{{3:1:0701}}Sat onu! Zengin ol!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}I love to run!",
+      "tr": "{{3:1:0001}}Koşmaya bayılırım!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}I love talking! {{5:0}}Ask me a question!{{1:8:010000000200000003000000040000000003}}",
+      "tr": "{{3:1:0001}}Konuşmaya bayılırım! {{5:0}}Bana soru sor!{{1:8:010000000200000003000000040000000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0601}}Bye-bye!",
+      "tr": "{{3:1:0601}}Bay bay!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0704}}I love my mommy!\n\n\n{{3:1:0601}}But my mommy...{{5:0}} She's always talking\nwith her friend.{{5:0}} You're not supposed to\ninterrupt them.{{5:0}}\nThe only way I've been able to talk to her\nwhen she's with her friend is to {{0:3:0000}}sneak up\nfrom behind{{0:3:FFFF}}.",
+      "tr": "{{3:1:0704}}Annemi çok seviyorum!\n\n\n{{3:1:0601}}Ama annem...{{5:0}} Hep arkadaşıyla konuşuyor.{{5:0}}\nSözlerini kesmemek gerekiyormuş.{{5:0}}\n\nArkadaşıyla birlikteyken onunla konuşabilmemin\ntek yolu {{0:3:0000}}arkadan gizlice yaklaşmak{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:070A}}Want shiny jewels! Shiny money! Love!",
+      "tr": "{{3:1:070A}}Parlak taşlar istiyorum! Parlak paralar!\nBayılıyorum!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B00}}No jewels for you...",
+      "tr": "{{3:1:0B00}}Sende hiç değerli taş yokmuş..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0701}}Talk more!{{1:8:010000000200000003000000040000000003}}",
+      "tr": "{{3:1:0701}}Daha çok konuşalım!{{1:8:010000000200000003000000040000000003}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0709}}I like catching bugs!{{5:0}} Shiny bugs!\n\n\n{{3:1:0601}}Crouch down and {{0:3:0000}}quietly{{0:3:FFFF}} approach the\nbug.{{5:0}} If you do that...you'll catch the bug!",
+      "tr": "{{3:1:0709}}Böcek yakalamayı seviyorum!{{5:0}} Parlak böcekleri!\n\n\n{{3:1:0601}}Eğilip böceğe {{0:3:0000}}sessizce{{0:3:FFFF}} yaklaşacaksın.{{5:0}}\nÖyle yaparsan... böceği yakalarsın!"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Shadow_Sign.msbt",
+  "entries": [
+    {
+      "label": "Npc_Musician_003_R_001",
+      "en": "{{1:3:DC000000}}{{1:1:CDCCCC3E}}As light shines from the northwest skies,{{5:2}}\nFrom the tower's shadow an arrow flies.{{5:2}}",
+      "tr": "{{1:3:DC000000}}{{1:1:CDCCCC3E}}Kuzeybatı göğünden ışık vurunca yere,{{5:2}}\nKulenin gölgesinden bir ok sal göklere.{{5:2}}"
+    },
+    {
+      "label": "0000",
+      "en": "Let's hear it.",
+      "tr": "Dinleyelim."
+    },
+    {
+      "label": "0001",
+      "en": "That's all right.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "Npc_Musician_003_R_005",
+      "en": "{{1:3:0E010000}}{{1:1:9A99993E}}Pierce heaven's light to reveal {{0:3:0000}}the prize{{0:3:FFFF}}.",
+      "tr": "{{1:3:0E010000}}{{1:1:9A99993E}}Gök ışığını del ki erişesin {{0:3:0000}}ödüle{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_Musician_003_R_006",
+      "en": "{{3:1:0000}}I still don't quite understand the lyrics, \nbut knowing my teacher, they're the key\nto revealing a secret.\nBest of luck, and may the light illuminate\nyour path.{{5:1}}",
+      "tr": "{{3:1:0000}}Sözleri hala tam olarak çözemedim ama\nustamı tanıyorsam bunlar bir sırrı\naçığa çıkarmanın anahtarıdır.\nBol şans, ışık yolunu aydınlatsın.{{5:1}}"
+    },
+    {
+      "label": "Npc_Musician_003_R_Near",
+      "en": "♪Hmmm hm hmmm...♪",
+      "tr": "♪Hımmm hım hımmm...♪"
+    },
+    {
+      "label": "Npc_Musician_003_R_008",
+      "en": "{{3:1:030D}}Mm? {{5:0}}Ah, forgive me. {{5:0}}I was lost in a song\nwritten by my late teacher.{{0:4}}{{3:1:0001}}He wrote it for the hero who fell to the\nCalamity 100 years ago...{{0:4}}{{3:1:0B10}}So much time has passed, and yet the\nhero has not yet returned. But my\nteacher always kept faith.\n{{3:1:0001}}I hope to play the song for the hero\nsomeday, so I practice it often.",
+      "tr": "{{3:1:030D}}Hım? {{5:0}}Ah, affedersin. {{5:0}}Rahmetli ustamın\nyazdığı bir şarkıya dalıp gitmişim.{{0:4}}{{3:1:0001}}Onu 100 yıl önce Felaket'e yenik düşen\nkahraman için yazmıştı...{{0:4}}{{3:1:0B10}}Aradan bunca zaman geçti, kahraman hala\ndönmedi. Ama ustam inancını hiç\nyitirmedi.\n{{3:1:0001}}Bir gün bu şarkıyı kahramana çalmayı\numuyorum, o yüzden sık sık prova\nyapıyorum."
+    },
+    {
+      "label": "Npc_Musician_003_R_009",
+      "en": "What if...{{5:1}} No, but then...{{5:1}}",
+      "tr": "Ya şöyleyse...{{5:1}} Yok, o zaman da...{{5:1}}"
+    },
+    {
+      "label": "Npc_Musician_003_R_010",
+      "en": "{{3:1:0A13}}Hmm?{{5:1}}",
+      "tr": "{{3:1:0A13}}Hım?{{5:1}}"
+    }
+  ]
+}

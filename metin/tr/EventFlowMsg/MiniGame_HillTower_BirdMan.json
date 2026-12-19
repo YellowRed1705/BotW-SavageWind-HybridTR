@@ -1,0 +1,210 @@
+{
+  "file": "EventFlowMsg/MiniGame_HillTower_BirdMan.msbt",
+  "entries": [
+    {
+      "label": "ChoiceDoNotPay_00",
+      "en": "{{3:1:0004}}I see... {{5:1}}Then let's call it a day.{{5:1}}\nI'm looking forward to next time.",
+      "tr": "{{3:1:0004}}Anlıyorum... {{5:1}}Öyleyse bugünlük paydos\nedelim.{{5:1}} Bir dahaki seferi dört gözle bekliyorum."
+    },
+    {
+      "label": "New_00",
+      "en": "{{3:1:0510}}{{0:2:5000}}Hmm... {{5:1}}It's quite high. If only I was a {{0:3:0000}}bird-man{{0:3:FFFF}}...{{0:2:6400}}{{1:4:080009000002}}",
+      "tr": "{{3:1:0510}}{{0:2:5000}}Hımm... {{5:1}}Epey yüksekmiş. Keşke bir {{0:3:0000}}kuş adam{{0:3:FFFF}} olsaydım...{{0:2:6400}}{{1:4:080009000002}}"
+    },
+    {
+      "label": "0008",
+      "en": "BOO!",
+      "tr": "BÖÖ!"
+    },
+    {
+      "label": "0009",
+      "en": "*ahem...*",
+      "tr": "*öhm...*"
+    },
+    {
+      "label": "New_26",
+      "en": "{{3:1:0A01}}{{4:2:1800530075007200700072006900730065004D005F0030003100}}WAAAH!{{5:1}} Wh-where did you come from?{{5:1}}\nDon't scare me like that!{{5:1}}\nHow... How did you get up here?",
+      "tr": "{{3:1:0A01}}{{4:2:1800530075007200700072006900730065004D005F0030003100}}AAAAH!{{5:1}} N-nereden çıktın sen?!{{5:1}}\nÖdümü patlatma öyle!{{5:1}}\nNasıl... Buraya nasıl çıktın sen?"
+    },
+    {
+      "label": "New_12",
+      "en": "{{3:1:0500}}Though I suppose you could ask me the\nsame question...{{0:2:5000}}{{0:2:6400}}\n\nYou see, I have dedicated my life to\nthe study of {{0:3:0000}}bird-men{{0:3:FFFF}}! Their flight\nmechanics fascinate me!\nGiven their weight, it should be\nphysically impossible for them to fly with\nwings of their size. I just don't get it!\nI was standing on the ground watching\nthe skies, when suddenly this tower\nerupted beneath my feet!\nI've been stuck up here since with no\nway to get down.",
+      "tr": "{{3:1:0500}}Gerçi aynı soruyu sen de bana\nsorabilirsin sanırım...{{0:2:5000}}{{0:2:6400}}\n\nBilirsin, hayatımı {{0:3:0000}}kuş adamları{{0:3:FFFF}}\naraştırmaya adadım! Uçuş mekanikleri\nbeni büyülüyor!\nAğırlıkları düşünüldüğünde bu boyuttaki\nkanatlarla uçmaları fiziksel olarak imkansız\nolmalı. Aklım almıyor bir türlü!\nYerde durmuş gökyüzünü izliyordum ki\nayaklarımın altından ansızın bu kule\nfışkırıverdi!\nO zamandan beri burada mahsur kaldım,\naşağı inmenin hiçbir yolu yok."
+    },
+    {
+      "label": "New_27",
+      "en": "{{3:1:0004}}But my misfortune is a blessing in\ndisguise!\n\nYou see, this tower is the perfect place\nto observe {{0:3:0000}}bird-men{{0:3:FFFF}} in their natural\nhabitat!",
+      "tr": "{{3:1:0004}}Fakat bu talihsizliğim benim için büyük\nbir nimete dönüştü!\n\nBaksana, bu kule {{0:3:0000}}kuş adamları{{0:3:FFFF}} doğal\nyaşam alanlarında gözlemlemek için\nen kusursuz yer!"
+    },
+    {
+      "label": "New_28",
+      "en": "{{3:1:0513}}Huh?{{5:1}} Where did you come from?{{5:1}}\nHow did you get up here?",
+      "tr": "{{3:1:0513}}Ha?{{5:1}} Nereden çıktın sen?{{5:1}}\nBuraya nasıl tırmandın?"
+    },
+    {
+      "label": "New_08",
+      "en": "{{3:1:0500}}Oh, my! Now that you've climbed up\nhere, how will you get down without\nfalling?!{{5:2}} I suppose you're stuck here too.{{1:10:140001CD}}",
+      "tr": "{{3:1:0500}}Eyvahlar olsun! Buraya kadar tırmandın\nama şimdi düşmeden nasıl aşağı\nineceksin?!{{5:2}} Sanırım sen de mahsur kaldın.{{1:10:140001CD}}"
+    },
+    {
+      "label": "New_09",
+      "en": "{{3:1:0414}}WHAT?!{{5:1}} You can fly?!{{5:1}}\nYou can fly like a {{0:3:0000}}bird-man{{0:3:FFFF}}?!",
+      "tr": "{{3:1:0414}}NE?!{{5:1}} Uçabiliyor musun?!{{5:1}}\nBir {{0:3:0000}}kuş adam{{0:3:FFFF}} gibi uçabiliyor musun?!"
+    },
+    {
+      "label": "0020",
+      "en": "I'll just fly down.",
+      "tr": "Uçarak inerim."
+    },
+    {
+      "label": "New_29",
+      "en": "{{3:1:0100}}Is that true?{{5:1}} I thought it impossible for a\n{{0:3:0200}}Hylian {{0:3:FFFF}}to fly like a {{0:3:0000}}bird-man{{0:3:FFFF}}!\n\n{{3:1:0000}}Ah... It's more like gliding then?\nThat's still a step in the right direction!\n\nIf I can analyze your glide distance and\ntrajectory, it may help us understand the\nscience of {{0:3:0000}}bird-man {{0:3:FFFF}}flight. \nThen maybe one day I'll finally realize\nmy dream of becoming a bird!{{5:2}}\n*ahem*",
+      "tr": "{{3:1:0100}}Gerçekten mi?{{5:1}} Bir {{0:3:0200}}Hylian'ın{{0:3:FFFF}} tıpkı bir\n{{0:3:0000}}kuş adam{{0:3:FFFF}} gibi uçmasının imkansız\nolduğunu sanırdım!\n{{3:1:0000}}Ha... Daha ziyade süzülmek gibi mi?\nOlsun, o da doğru yönde atılmış büyük\nbir adımdır!\nSüzülme mesafeni ve rotanı analiz\nedebilirsem, bu bize {{0:3:0000}}kuş adam{{0:3:FFFF}} uçuşunun\nbilimini anlamakta ışık tutabilir.\nBelki o zaman bir gün ben de kuş olma\nhayalimi nihayet gerçekleştiririm!{{5:2}}\n*öhm*"
+    },
+    {
+      "label": "New_03",
+      "en": "{{3:1:0004}}Would you mind participating in a short\nresearch study?{{5:1}} I want to see how far \nyou can glide.\nYou'll be compensated for your time and\ntravel...{{5:1}}depending on how far you fly.{{5:1}}\nSo how about it?{{1:4:0A000E000001}}",
+      "tr": "{{3:1:0004}}Kısa bir araştırma çalışmasına katılmaya\nne dersin?{{5:1}} Ne kadar uzağa süzülebildiğini\ngörmek istiyorum.\nAyırdığın vakit ve yol masrafın...{{5:1}}\nuçtuğun mesafeye göre karşılanacak.{{5:1}}\nEe, ne diyorsun?{{1:4:0A000E000001}}"
+    },
+    {
+      "label": "0010",
+      "en": "I'll glide for you.",
+      "tr": "Senin için süzülürüm."
+    },
+    {
+      "label": "New_04",
+      "en": "{{3:1:010B}}Marvelous!{{5:1}} Our findings today may prove\nto be the cornerstone of {{0:3:0000}}bird-man{{0:3:FFFF}}\nresearch for generations to come!\n{{3:1:0000}}However...{{5:1}}you are merely gliding.\nNot flying.{{5:0}} Making this a rather\ndangerous research project.\nAs such, a liability fee of {{0:3:0000}}20 rupees{{0:3:FFFF}}\nwill be necessary to proceed. You know,\nin case I have to file an...incident report.{{1:4:0D000E000001}}",
+      "tr": "{{3:1:010B}}Harikulade!{{5:1}} Bugünkü bulgularımız gelecek\nnesiller boyu {{0:3:0000}}kuş adam{{0:3:FFFF}} araştırmalarının\ntemel taşı olabilir!\n{{3:1:0000}}Ancak...{{5:1}} yaptığın şey uçmak değil,\nyalnızca süzülmek.{{5:0}} Bu da araştırmayı\nepey tehlikeli bir projeye dönüştürüyor.\nBu sebeple başlamadan önce {{0:3:0000}}20 rupi{{0:3:FFFF}}\nsorumluluk ücreti almam şart. Malum,\nbir... kaza raporu tutmam gerekirse diye.{{1:4:0D000E000001}}"
+    },
+    {
+      "label": "0013",
+      "en": "Fine...",
+      "tr": "Peki..."
+    },
+    {
+      "label": "New_05",
+      "en": "{{3:1:0000}}All right!\n\n\n{{0:3:0000}}Landing elevation{{0:3:FFFF}}!{{5:1}}\n{{0:3:0000}}Wind direction{{0:3:FFFF}}!{{5:1}}\n{{0:3:0000}}Stamina usage{{0:3:FFFF}}!{{5:1}}\nKeep all of these in mind as you consider\nthe {{0:3:0000}}farthest destination {{0:3:FFFF}}you can reach\nby gliding!",
+      "tr": "{{3:1:0000}}Pekala!\n\n\n{{0:3:0000}}İniş yüksekliği{{0:3:FFFF}}!{{5:1}}\n{{0:3:0000}}Rüzgar yönü{{0:3:FFFF}}!{{5:1}}\n{{0:3:0000}}Dayanıklılık kullanımı{{0:3:FFFF}}!{{5:1}}\nSüzülerek ulaşabileceğin {{0:3:0000}}en uzak noktayı{{0:3:FFFF}}\nhesaplarken tüm bunları aklında tut!"
+    },
+    {
+      "label": "New_30",
+      "en": "{{3:1:0004}}If you're ready, let's take to the skies!\n\n\n{{0:3:0000}}Bird-man research study{{0:3:FFFF}}!{{5:0}} GOOOO!",
+      "tr": "{{3:1:0004}}Hazırsan göklere açılalım!\n\n\n{{0:3:0000}}Kuş adam araştırma çalışması{{0:3:FFFF}}!{{5:0}} BAŞLAAAA!"
+    },
+    {
+      "label": "New_07",
+      "en": "{{3:1:0510}}Hrrng!{{5:1}} You don't have {{0:3:0000}}20 rupees{{0:3:FFFF}}?\n\n\nWell, I can't let you participate in the\nstudy without paying the liability fee.\n{{3:1:0000}}PLEASE come back once you have it!",
+      "tr": "{{3:1:0510}}Hırrr!{{5:1}} Yanında {{0:3:0000}}20 rupi{{0:3:FFFF}} yok mu?\n\n\nSorumluluk ücretini ödemeden seni\nçalışmaya dahil edemem maalesef.\n{{3:1:0000}}Parayı bulduğunda LÜTFEN geri gel!"
+    },
+    {
+      "label": "0014",
+      "en": "No...",
+      "tr": "Hayır..."
+    },
+    {
+      "label": "New_06",
+      "en": "{{3:1:0910}}I understand...{{0:2:5000}}{{5:0}} {{0:2:6400}}Even if one's wallet is\nripe, courage doesn't grow on trees.",
+      "tr": "{{3:1:0910}}Anlıyorum...{{0:2:5000}}{{5:0}} {{0:2:6400}}İnsanın kesesi dolu olsa\nbile cesaret ağaçta yetişmiyor tabii."
+    },
+    {
+      "label": "New_11",
+      "en": "{{3:1:090C}}Before I came here, I met a girl who\ndreamed of touching the clouds.\n\nI want to make that dream a reality.{{5:1}}\nCome back when you also want to\nachieve greatness!",
+      "tr": "{{3:1:090C}}Buraya gelmeden önce bulutlara\ndokunmanın hayalini kuran bir kızla\ntanışmıştım.\nBu hayali gerçeğe dönüştürmek istiyorum.{{5:1}}\nSen de büyük işler başarmak istediğinde\nyanıma gel!"
+    },
+    {
+      "label": "New_13",
+      "en": "{{3:1:0B06}}What's wrong?{{5:0}} Why aren't you flying?\n{{3:1:0000}}Please don't tell me you've changed\nyour mind.{{1:4:0F0010000001}}",
+      "tr": "{{3:1:0B06}}Ne oldu?{{5:0}} Neden uçmuyorsun?\n{{3:1:0000}}Lütfen bana fikrini değiştirdiğini\nsöyleme.{{1:4:0F0010000001}}"
+    },
+    {
+      "label": "0015",
+      "en": "I changed my mind.",
+      "tr": "Fikrimi değiştirdim."
+    },
+    {
+      "label": "New_14",
+      "en": "{{3:1:0410}}WHAT?!{{5:0}} But... But our research!\n\n\nSince the project has already begun,\nI can't give you your {{0:3:0000}}20 rupees {{0:3:FFFF}}back.{{0:2:5000}}{{5:1}}{{0:2:6400}}\nAre you sure about this?{{1:4:110012000001}}",
+      "tr": "{{3:1:0410}}NE?!{{5:0}} Ama... Ama araştırmamız!\n\n\nProje çoktan başladığı için verdiğin\n{{0:3:0000}}20 rupiyi{{0:3:FFFF}} iade edemem.{{0:2:5000}}{{5:1}}{{0:2:6400}}\nKararından emin misin?{{1:4:110012000001}}"
+    },
+    {
+      "label": "0017",
+      "en": "I still want to quit.",
+      "tr": "Yine de bırakacağım."
+    },
+    {
+      "label": "New_15",
+      "en": "{{3:1:0910}}*sigh*{{5:1}} OK.{{5:1}} But please come back soon!\n{{3:1:0000}}It's very boring up here.",
+      "tr": "{{3:1:0910}}*iç çeker*{{5:1}} Tamam.{{5:1}} Ama lütfen yakında\nyine gel!\n{{3:1:0000}}Burası çok sıkıcı oluyor."
+    },
+    {
+      "label": "0018",
+      "en": "Actually, I'll do it.",
+      "tr": "Vazgeçtim, yapacağım."
+    },
+    {
+      "label": "New_16",
+      "en": "{{3:1:0004}}Yes, yes! {{5:0}}Understood!{{5:0}} We're ready to\ntake off whenever you're ready.",
+      "tr": "{{3:1:0004}}Evet, evet! {{5:0}}Anlaşıldı!{{5:0}} Sen ne zaman\nhazır olursan kalkışa hazırız."
+    },
+    {
+      "label": "0016",
+      "en": "I'll still do it.",
+      "tr": "Yapacağım tabii."
+    },
+    {
+      "label": "New_17",
+      "en": "{{3:1:010B}}Phew!{{5:1}} I thought you got cold feet.{{5:1}}\nBut even icy toes can fly! Show me what\nyou got, my chilly-footed pal!",
+      "tr": "{{3:1:010B}}Oh be!{{5:1}} Ayakların geri geri gitti sandım.{{5:1}}\nAma buz tutmuş ayaklar bile uçabilir!\nGöster hünerini bakalım ürkek dostum!"
+    },
+    {
+      "label": "New_18",
+      "en": "{{3:1:090C}}What happened?!{{5:1}} You looked so\nconfident, but you only flew\n{{0:3:0000}}{{2:9:54004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F00430075007200720065006E007400440069007300740061006E00630065000000}} m{{0:3:FFFF}}!\nThis does NOTHING for my research!\n\n\nI'm sorry, but I don't give rewards for\npaltry performances.{{5:2}} I give rewards for\npoultry performances!\n{{3:1:0601}}Just...{{5:2}}try to imagine that you're a\n{{0:3:0000}}bird-man {{0:3:FFFF}}freeing yourself from the\nunjust chains of gravity!\nAnd if you run out of energy while\ngliding, {{5:1}}try making some adjustments\nthat will give you more stamina.",
+      "tr": "{{3:1:090C}}Ne oldu öyle?!{{5:1}} Kendinden pek emin\ngörünüyordun ama sadece\n{{0:3:0000}}{{2:9:54004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F00430075007200720065006E007400440069007300740061006E00630065000000}} m{{0:3:FFFF}} uçabildin!\nBunun araştırmama HİÇBİR faydası yok!\n\n\nKusura bakma ama cılız uçuşlara ödül\nvermiyorum.{{5:2}} Bana kanatlılara yakışır\nuçuşlar lazım!\n{{3:1:0601}}Sadece...{{5:2}} yerçekiminin o haksız\nzincirlerinden kurtulan bir {{0:3:0000}}kuş adam{{0:3:FFFF}}\nolduğunu hayal etmeye çalış!\nSüzülürken enerjin tükeniyorsa,{{5:1}} sana\ndaha fazla dayanıklılık sağlayacak bir\nhazırlık yapmayı dene."
+    },
+    {
+      "label": "New_19",
+      "en": "{{3:1:0604}}Let's see here...{{5:1}} You flew {{0:3:0000}}{{2:9:54004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F00430075007200720065006E007400440069007300740061006E00630065000000}} m{{0:3:FFFF}}.\n\n\nSmall steps lead to great strides in the\nlong run.\n\nOh, right! {{5:1}}Your compensation.{{0:2:5000}} {{0:2:6400}}Isn't the\ncollection of priceless research data\ncompensation enough?{{5:2}} No? {{5:1}}Fine.\nWell, a promise is a promise. {{5:0}}Here's\nyour reward:{{5:1}} 21 rupees!\n\n{{5:1}}.{{5:0}}.{{5:0}}.\n\n\nUgh.{{5:0}} Fine.{{5:0}} I'll make it 50 rupees.",
+      "tr": "{{3:1:0604}}Bakalım şuna...{{5:1}} Tam {{0:3:0000}}{{2:9:54004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F00430075007200720065006E007400440069007300740061006E00630065000000}} m{{0:3:FFFF}} uçmuşsun.\n\n\nKüçük adımlar uzun vadede büyük\nsıçramalara dönüşür.\n\nHa, doğru ya! {{5:1}}Ücretin.{{0:2:5000}} {{0:2:6400}}Paha biçilemez\naraştırma verileri toplamak başlı başına\nyeterli bir ödül değil mi?{{5:2}} Değil mi? {{5:1}}Peki.\nEh, söz sözdür. {{5:0}}İşte ödülün:{{5:1}} 21 rupi!\n\n{{5:1}}.{{5:0}}.{{5:0}}.\n\n\nÖf.{{5:0}} Tamam be.{{5:0}} Düz 50 rupi olsun."
+    },
+    {
+      "label": "New_20",
+      "en": "{{3:1:070B}}MARVELOUS! What a breathtaking flight!{{5:1}}\nI never dreamed a Hylian could fly\n{{0:3:0000}}{{2:9:54004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F00430075007200720065006E007400440069007300740061006E00630065000000}} m{{0:3:FFFF}}!{{3:1:0000}}\nYour methods may have been\nunconventional—I didn't see you flap\nyour arms once—but they were effective!{{5:1}}\nThe field of {{0:3:0000}}bird-man {{0:3:FFFF}}research will\nbenefit greatly from this data.\n\n{{3:1:0601}}You deserve heavy compensation for\nyour stellar efforts.{{5:1}} Please, take this!",
+      "tr": "{{3:1:070B}}HARİKULADE! Ne kadar nefes kesici bir\nuçuştu!{{5:1}} Bir Hylian'ın {{0:3:0000}}{{2:9:54004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F00430075007200720065006E007400440069007300740061006E00630065000000}} m{{0:3:FFFF}}\nuçabileceğini hayal bile etmemiştim!{{3:1:0000}}\nYöntemin biraz sıra dışı olsa da -kollarını\nbir kez bile çırptığını görmedim- gayet\netkiliydi!{{5:1}}\n{{0:3:0000}}Kuş adam{{0:3:FFFF}} araştırmaları dünyası bu\nverilerden büyük fayda sağlayacak.\n\n{{3:1:0601}}Bu üstün gayretin için dolgun bir ücreti\nhak ettin.{{5:1}} Lütfen şunu kabul et!"
+    },
+    {
+      "label": "New_21",
+      "en": "{{3:1:010B}}That was the longest flight yet...{{5:1}}\nBut I bet you can set an even better\nrecord next time!",
+      "tr": "{{3:1:010B}}Şimdiye kadarki en uzun uçuşun buydu...{{5:1}}\nAma eminim bir dahaki sefere daha da\niyi bir rekor kırabilirsin!"
+    },
+    {
+      "label": "New_22",
+      "en": "{{3:1:0500}}Let's see how this most recent flight\ncompares to your past flights...\n\n{{0:3:0000}}{{3:1:0000}}{{0:3:FFFF}}Hmm... That time you flew {{0:3:0000}}{{2:9:52004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F005200650063006F0072006400440069007300740061006E00630065000000}} m{{0:3:FFFF}}\nyielded the best research data. That was\nan unforgettable feat!",
+      "tr": "{{3:1:0500}}Bakalım bu son uçuşun önceki uçuşlarınla\nkıyaslandığında nasıl duruyor...\n\n{{0:3:0000}}{{3:1:0000}}{{0:3:FFFF}}Hımm... En verimli araştırma verisini\n{{0:3:0000}}{{2:9:52004D0069006E006900470061006D0065005F0042006900720064004D0061006E005F00480069006C006C0054006F007700650072005F005200650063006F0072006400440069007300740061006E00630065000000}} m{{0:3:FFFF}} uçtuğun sefer elde etmiştik.\nUnutulmaz bir başarıydı doğrusu!"
+    },
+    {
+      "label": "New_23",
+      "en": "{{3:1:0B06}}So?{{5:1}} If you're still up for it...{{5:1}}{{3:1:0000}}why not glide\ndown again?{{5:0}} The world of {{0:3:0000}}bird-man{{0:3:FFFF}}\nresearch waits for no man.{{1:4:0A0013000001}}",
+      "tr": "{{3:1:0B06}}Ee?{{5:1}} Hala hevesin varsa...{{5:1}}{{3:1:0000}} neden bir kez\ndaha süzülmüyorsun?{{5:0}} {{0:3:0000}}Kuş adam{{0:3:FFFF}}\naraştırmaları dünyası beklemeye gelmez.{{1:4:0A0013000001}}"
+    },
+    {
+      "label": "New_24",
+      "en": "{{3:1:010B}}YESSSSS!{{5:1}}\n\n\nSo...{{5:0}}can I get those {{0:3:0000}}20 rupees{{0:3:FFFF}}?\nThat should cover the filing fee in case\nI have to file an incident report.{{1:4:0D000E000001}}",
+      "tr": "{{3:1:010B}}EVEEEET!{{5:1}}\n\n\nŞey...{{5:0}} şu {{0:3:0000}}20 rupiyi{{0:3:FFFF}} alabilir miyim?\nOlur da kaza raporu tutmam gerekirse\ndosya masrafını karşılasın diye.{{1:4:0D000E000001}}"
+    },
+    {
+      "label": "0019",
+      "en": "No, I'm done.",
+      "tr": "Yok, benden bu kadar."
+    },
+    {
+      "label": "New_25",
+      "en": "{{3:1:0102}}It's the legendary {{0:2:5000}}and only{{0:2:6400}} {{0:3:0000}}bird-man\nresearch assistant{{0:3:FFFF}}!\n\n{{3:1:0000}}If you want to fly, you'll need to pay\nthe {{0:3:0000}}20-rupee{{0:3:FFFF}} liability fee, of course.{{1:4:0A000E000001}}",
+      "tr": "{{3:1:0102}}İşte efsanevi {{0:2:5000}}ve biricik{{0:2:6400}} {{0:3:0000}}kuş adam\naraştırma asistanım{{0:3:FFFF}}!\n\n{{3:1:0000}}Uçmak istiyorsan elbette {{0:3:0000}}20 rupilik{{0:3:FFFF}}\nsorumluluk ücretini ödemen gerekecek.{{1:4:0A000E000001}}"
+    },
+    {
+      "label": "New_31",
+      "en": "{{3:1:0510}}Huh?{{5:1}} {{3:1:0000}}I need you to glide as far as you\ncan from the tower!",
+      "tr": "{{3:1:0510}}Ha?{{5:1}} {{3:1:0000}}Kuleden süzülerek gidebildiğin\nkadar uzağa gitmeni istiyorum!"
+    }
+  ]
+}

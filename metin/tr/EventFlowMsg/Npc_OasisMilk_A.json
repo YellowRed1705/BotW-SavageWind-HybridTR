@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/Npc_OasisMilk_A.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0109}}Oh, I was going to tell you... I finally got\nmy hands on the {{0:3:0200}}password{{0:3:FFFF}} for you-\nknow-where.{{5:2}}",
+      "tr": "{{3:1:0109}}Ah, sana söyleyecektim... Sonunda malum\nyerin {{0:3:0200}}parolasını{{0:3:FFFF}} ele geçirdim.{{5:2}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0004}}Seriously? Wow...{{5:0}} That place is a little\ncrazy, isn't it?",
+      "tr": "{{3:1:0004}}Cidden mi? Vay...{{5:0}} Orası biraz çılgın\nbir yer değil mi?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Maybe, but I'm really interested...",
+      "tr": "{{3:1:0004}}Olabilir ama çok merak ediyorum..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0109}}Anyway, the password is...",
+      "tr": "{{3:1:0109}}Neyse, parola şu..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Wait a second!",
+      "tr": "{{3:1:0004}}Bir saniye!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0800}}You!!{{5:1}} Did you really think we wouldn't\nsee you standing there, listening to our\nconversation?!\nSo rude! This is a private conversation!{{5:0}}\nGo away!",
+      "tr": "{{3:1:0800}}Sen!!{{5:1}} Orada dikilip konuşmamızı\ndinlediğini fark etmedik mi sandın?!\n\nNe kabalık! Bu özel bir konuşma!{{5:0}}\nGit buradan!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0800}}You!! Don't just stand there looking\nat us like that!\n\nHow can we have a decent conversation\nwith you standing there, staring?!",
+      "tr": "{{3:1:0800}}Sen!! Öyle dikilip bize bakma!\n\n\nSen orada dik dik bakarken nasıl doğru\ndüzgün sohbet edelim?!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0800}}Is it considered good manners where\nyou're from to just climb all over the\ntable?\nYou're in Gerudo Town now, so could\nyou please respect our tradition of not\nclimbing all over tables?",
+      "tr": "{{3:1:0800}}Senin memleketinde masaların üstüne\nçıkmak görgü kuralı mı sayılıyor?\n\nŞu an Gerudo Kasabası'ndasın, masalara\ntırmanmama geleneğimize saygı gösterir\nmisin lütfen?"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:000B}}What's this? I hope you aren't planning\non staying up on that table...\n\n{{3:1:0800}}You're blocking our view, so hurry up\nand get down from there!",
+      "tr": "{{3:1:000B}}Bu da ne? Umarım o masanın üstünde\nkalmayı planlamıyorsundur...\n\n{{3:1:0800}}Görüşümüzü kapatıyorsun, çabuk in\noradan!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0B00}}I was just thinking... It's been a while\nsince I saw Calyban around...",
+      "tr": "{{3:1:0B00}}Şimdi düşündüm de... Calyban'ı epeydir\ngörmüyorum..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}Now that you mention it, I don't think\nI've seen her in town lately either.",
+      "tr": "{{3:1:0004}}Sen söyleyince fark ettim, ben de son\nzamanlarda kasabada görmedim onu."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0413}}Me neither...",
+      "tr": "{{3:1:0413}}Ben de..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B00}}You don't think she's...",
+      "tr": "{{3:1:0B00}}Yoksa o..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B00}}I wonder what {{0:3:0200}}Perda{{0:3:FFFF}}'s up to...",
+      "tr": "{{3:1:0B00}}Acaba {{0:3:0200}}Perda{{0:3:FFFF}} ne yapıyor..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Didn't she say she was going to look for\n{{0:3:0000}}Lover's Pond{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Aşıklar Göleti'ni{{0:3:FFFF}} aramaya gideceğini\nsöylememiş miydi?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0700}}The place that's supposed to be perfect\nfor meeting your one true love or some\nnonsense?",
+      "tr": "{{3:1:0700}}Gerçek aşkını bulmak için kusursuz yer\nolduğu söylenen o saçmalık mı?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0019}}That's right! I've heard of that place\nbefore. Did you know...",
+      "tr": "{{3:1:0019}}Doğru ya! O yeri daha önce duymuştum.\nBiliyor muydun..."
+    },
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0004}}What was up with that little Hylian vai\nearlier, anyway?",
+      "tr": "{{3:1:0004}}Deminki o küçük Hylian vai'nin derdi\nneydi öyle?"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0004}}Forget her! Just hurry up and tell\nus the password, Yaido!",
+      "tr": "{{3:1:0004}}Boş ver onu! Çabuk bize parolayı\nsöyle, Yaido!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0109}}Oh, that's right, the password!{{5:1}}\nIt's {{0:3:0000}}GSC◆{{0:3:FFFF}}. I overheard Saula talking\nabout it, so I'm sure that's right!",
+      "tr": "{{3:1:0109}}Ah, doğru ya, parola!{{5:1}}\n{{0:3:0000}}GSC♦{{0:3:FFFF}}. Saula'yı konuşurken duydum,\nkesinlikle doğru!"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0019}}{{0:3:0000}}GSC◆{{0:3:FFFF}}? What could that... Oh, I get it.\nGerudo Secret Club—GSC. But what's the\n{{0:3:0000}}◆{{0:3:FFFF}} at the end mean?",
+      "tr": "{{3:1:0019}}{{0:3:0000}}GSC♦{{0:3:FFFF}} mi? Ne olabilir ki... Ah, anladım.\nGerudo Secret Club, yani Gerudo Gizli\nKulübü - baş harfleri GSC! Peki sondaki\n{{0:3:0000}}♦{{0:3:FFFF}} ne anlama geliyor?"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0B00}}Who knows...",
+      "tr": "{{3:1:0B00}}Kim bilir..."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0004}}Hey, have you heard the {{0:3:0000}}rumor about\nFashion Passion{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}Hey, {{0:3:0000}}Moda Tutkusu hakkındaki söylentiyi{{0:3:FFFF}}\nduydun mu?"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0004}}I have!",
+      "tr": "{{3:1:0004}}Duydum!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0004}}I tried asking Saula about it indirectly,\nbut she wouldn't tell me anything.",
+      "tr": "{{3:1:0004}}Saula'ya dolaylı yoldan sormaya çalıştım\nama tek kelime etmedi."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0006}}Doesn't Saula work at Fashion Passion?\nGeez, that's extremely suspicious...",
+      "tr": "{{3:1:0006}}Saula, Moda Tutkusu'nda çalışmıyor mu?\nAmanın, bu aşırı şüpheli..."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0004}}So about Calyban...",
+      "tr": "{{3:1:0004}}Calyban'a gelince..."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0004}}Oh, yeah! I haven't seen her around at\nall lately...",
+      "tr": "{{3:1:0004}}Ah, evet! Son zamanlarda hiç ortalıkta\ngörmedim onu..."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0B00}}I wonder where she's at... She's the\nlaziest person I know, so she couldn't\nhave gone all that far...",
+      "tr": "{{3:1:0B00}}Nerede acaba... Tanıdığım en tembel\ninsan, çok uzağa gitmiş olamaz..."
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0700}}Maybe to the {{0:3:0000}}top of the wall{{0:3:FFFF}} or\nsomething?",
+      "tr": "{{3:1:0700}}Belki {{0:3:0000}}surun tepesine{{0:3:FFFF}} falan çıkmıştır?"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:000A}}What are you talking about? Why would\nshe go up there? Don't be silly.",
+      "tr": "{{3:1:000A}}Ne diyorsun? Oraya neden çıksın ki?\nSaçmalama."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0004}}I wonder how Perda's doing...",
+      "tr": "{{3:1:0004}}Perda nasıl acaba..."
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0004}}She was so enthusiastic about searching\nfor {{0:3:0000}}Lover's Pond{{0:3:FFFF}}...",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Aşıklar Göleti'ni{{0:3:FFFF}} aramak için çok\nhevesliydi..."
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0004}}And she took off so quickly when she\nheard it was somewhere in {{0:3:0000}}Faron{{0:3:FFFF}}...",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Faron'da{{0:3:FFFF}} bir yerlerde olduğunu duyunca\nhemen yola koyuldu..."
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0014}}What? It's definitely in {{0:3:0000}}Faron{{0:3:FFFF}}? I was\npretty sure that was just a rumor...",
+      "tr": "{{3:1:0014}}Ne? Kesin {{0:3:0000}}Faron'da{{0:3:FFFF}} mıymış? Ben sadece\nsöylenti sanıyordum..."
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0019}}Obviously I don't know for sure. But she\nhasn't come back yet, which can only\nmean one thing...",
+      "tr": "{{3:1:0019}}Elbette kesin bilmiyorum. Ama hala geri\ndönmedi, bu da tek bir anlama gelebilir..."
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0006}}That she met her true love?",
+      "tr": "{{3:1:0006}}Gerçek aşkıyla tanıştı mı?"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0009}}Maybe I should go out there, too...",
+      "tr": "{{3:1:0009}}Belki ben de oraya gitmeliyim..."
+    },
+    {
+      "label": "near00",
+      "en": "You heard the rumor?",
+      "tr": "Söylentiyi duydun mu?"
+    },
+    {
+      "label": "near01",
+      "en": "Oh, that reminds me...",
+      "tr": "Ah, aklıma geldi..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Wh-what?!",
+      "tr": "N-ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What's the big idea?!",
+      "tr": "Ne yapmaya çalışıyorsun?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "C-calm down!",
+      "tr": "S-sakin ol!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Eeek!",
+      "tr": "Ayy!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "S-stop that! Please!",
+      "tr": "D-dur! Lütfen!"
+    }
+  ]
+}

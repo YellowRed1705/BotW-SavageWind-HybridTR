@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/ArmorProcessingEventTag.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Sure.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0001",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "0014",
+      "en": "Here you go.",
+      "tr": "Buyur."
+    },
+    {
+      "label": "0005",
+      "en": "I'll keep my rupees.",
+      "tr": "Rupilerim bende kalsın."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{4:1:00CD}}{{0:2:5000}}Boy...{{0:2:6400}}\n\n\nSweet boy...\n\n\nPlease...{{5:2}} Listen to my story...{{1:4:000001000001}}",
+      "tr": "{{4:1:00CD}}{{0:2:5000}}Delikanlı...{{0:2:6400}}\n\n\nTatlı delikanlı...\n\n\nLütfen...{{5:2}} Hikayemi dinle...{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "Now... {{5:0}}You have rupees for me, right?{{5:0}}\nHand them over. Quickly!",
+      "tr": "Eee... {{5:0}}Bana verecek rupilerin var,\ndeğil mi?{{5:0}} Uzat bakalım. Çabuk!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{4:1:0ACD}}That is truly tragic...",
+      "tr": "{{4:1:0ACD}}Bu gerçekten çok acıklı..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{4:1:00CD}}Ah...{{5:0}} You've returned.",
+      "tr": "{{4:1:00CD}}Ah...{{5:0}} Geri döndün demek."
+    },
+    {
+      "label": "Talk03_m",
+      "en": "{{4:1:00CD}}Well...{{5:0}} You're back!{{5:1}}\nI mean... You've come back, have you?",
+      "tr": "{{4:1:00CD}}Bak sen...{{5:0}} Geri dönmüşsün!{{5:1}}\nYani... Geri geldin, öyle mi?"
+    },
+    {
+      "label": "Talk03_01",
+      "en": "Now... {{5:0}}If you have rupees,{{5:0}} hand them\nover to me. Quickly!",
+      "tr": "Hadi... {{5:0}}Rupilerin varsa{{5:0}} bana ver.\nÇabuk ol!"
+    },
+    {
+      "label": "Talk03_01B",
+      "en": "{{4:1:02CD}}In order for me to regain my power,{{5:0}}\nI need {{0:3:0000}}{{2:17:420041006D006F0075006E0074005200750070006500650046006F0072004E006500780074005200650076006900760061006C0046006F0075006E007400610069006E000000}} rupees{{0:3:FFFF}}.{{1:4:0E0005000001}}",
+      "tr": "{{4:1:02CD}}Gücümü geri kazanabilmem için{{5:0}}\n{{0:3:0000}}{{2:17:420041006D006F0075006E0074005200750070006500650046006F0072004E006500780074005200650076006900760061006C0046006F0075006E007400610069006E000000}} rupiye{{0:3:FFFF}} ihtiyacım var.{{1:4:0E0005000001}}"
+    },
+    {
+      "label": "Talk03_05B",
+      "en": "{{4:1:02CD}}In order for me to regain my power,{{5:0}}\nI need {{0:3:0000}}1,000 rupees{{0:3:FFFF}}.{{1:4:0E0005000001}}",
+      "tr": "{{4:1:02CD}}Gücümü geri kazanabilmem için{{5:0}}\n{{0:3:0000}}1.000 rupiye{{0:3:FFFF}} ihtiyacım var.{{1:4:0E0005000001}}"
+    },
+    {
+      "label": "Talk03_01C",
+      "en": "Oh? I feel the power of a new sister...{{5:2}}\nQuickly,{{5:0}} free me as well!",
+      "tr": "Ah? Yeni bir kız kardeşimin gücünü\nhissediyorum...{{5:2}} Çabuk,{{5:0}} beni de kurtar!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{4:1:0ACD}}What's this?{{5:1}} You don't have enough\nrupees?\n\nHow tragic...{{5:1}} How dreadfully tragic.",
+      "tr": "{{4:1:0ACD}}Bu da ne?{{5:1}} Yeterli rupin yok mu?\n\nNe kadar acıklı...{{5:1}} Sahiden çok acıklı."
+    },
+    {
+      "label": "Talk06",
+      "en": "This place was once a beautiful spring...\n\n\nBut as time passed, fewer and fewer\ntravelers arrived to offer me rupees.{{5:0}} As a\nresult, my power has abandoned me.\nI'm nearly powerless now, so I beg your\nhelp. I need rupees to become whole\nagain.",
+      "tr": "Burası bir zamanlar çok güzel bir\npınardı...\n\nAma zaman geçtikçe bana rupi sunmaya\ngelen gezginler giderek azaldı.{{5:0}} Böylece\ngücüm de beni terk etti.\nArtık neredeyse hiç gücüm kalmadı,\nbu yüzden yardımına muhtacım. Eskisi\ngibi olmak için rupiye ihtiyacım var."
+    },
+    {
+      "label": "Talk07",
+      "en": "Hast thou...{{5:0}} I mean...{{5:0}} Have you ever felt\nthe pain of losing a horse companion?\n\nIf my power is returned to me,{{5:0}} I may be\nable to help you out in some way...\n\nSo please... I beg of you...{{5:2}}\nHelp me regain the power I've lost...",
+      "tr": "Sen hiç...{{5:0}} Yani...{{5:0}} Yoldaşın olan bir atı\nkaybetmenin acısını yaşadın mı?\n\nGücüm bana geri dönerse{{5:0}} sana bir\nfaydam dokunabilir...\n\nBu yüzden lütfen... Yalvarıyorum...{{5:2}}\nYitirdiğim gücü geri kazanmama yardım et..."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{4:1:09CD}}Thank you. You are too kind.",
+      "tr": "{{4:1:09CD}}Teşekkür ederim. Çok naziksin."
+    },
+    {
+      "label": "Talk09",
+      "en": "Aah... {{5:0}}The power...",
+      "tr": "Aah... {{5:0}}Bu güç..."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{0:2:7D00}}It's overflowing!!!{{1:3:5A000000}}{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}İçimden taşıyor!!!{{1:3:5A000000}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk09_1",
+      "en": "Nwaaaaaagh... {{5:0}}I...{{5:0}}am...",
+      "tr": "Nvaaaaaagh... {{5:0}}Ben...{{5:0}}yeniden..."
+    },
+    {
+      "label": "Talk10_1",
+      "en": "Revived!!{{0:2:7D00}}{{1:3:5A000000}}{{0:2:6400}}",
+      "tr": "Dirildim!!{{0:2:7D00}}{{1:3:5A000000}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{4:1:02CD}}I am the Great Fairy Cotera...",
+      "tr": "{{4:1:02CD}}Ben Büyük Peri Cotera..."
+    },
+    {
+      "label": "Talk12",
+      "en": "{{4:1:02CD}}I am the Great Fairy Mija...",
+      "tr": "{{4:1:02CD}}Ben Büyük Peri Mija..."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{4:1:02CD}}I am the Great Fairy Kaysa...",
+      "tr": "{{4:1:02CD}}Ben Büyük Peri Kaysa..."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{4:1:02CD}}I am the Great Fairy Tera...",
+      "tr": "{{4:1:02CD}}Ben Büyük Peri Tera..."
+    },
+    {
+      "label": "Talk15",
+      "en": "{{4:1:02CD}}I am Malanya...",
+      "tr": "{{4:1:02CD}}Ben Malanya..."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{0:3:0000}}{{4:1:02CD}}{{0:3:FFFF}}All I need is {{0:3:0000}}{{2:17:420041006D006F0075006E0074005200750070006500650046006F0072004E006500780074005200650076006900760061006C0046006F0075006E007400610069006E000000}} rupees{{0:3:FFFF}}...",
+      "tr": "{{0:3:0000}}{{4:1:02CD}}{{0:3:FFFF}}İhtiyacım olan tek şey {{0:3:0000}}{{2:17:420041006D006F0075006E0074005200750070006500650046006F0072004E006500780074005200650076006900760061006C0046006F0075006E007400610069006E000000}} rupi{{0:3:FFFF}}..."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{4:1:02CD}}All I need is {{0:3:0000}}1,000 rupees{{0:3:FFFF}}...",
+      "tr": "{{4:1:02CD}}İhtiyacım olan tek şey {{0:3:0000}}1.000 rupi{{0:3:FFFF}}..."
+    },
+    {
+      "label": "Talk26",
+      "en": "Once my power has been restored,\nI can help you do great things, boy.",
+      "tr": "Gücüm yerine geldiğinde sana harika\nşeyler yapmanda yardım edebilirim,\ndelikanlı."
+    },
+    {
+      "label": "Talk27",
+      "en": "When my power has been restored,{{5:0}}\nI should be able to be of use to\nyou, who loves horses so.",
+      "tr": "Gücüm yerine geldiğinde{{5:0}} atları bunca\nseven sana elbette faydam dokunur."
+    },
+    {
+      "label": "Talk28",
+      "en": "{{0:2:7D00}}Ah-HAAAAAAAAAAA!!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}Ah-HAAAAAAAAAAA!!!{{0:2:6400}}"
+    }
+  ]
+}

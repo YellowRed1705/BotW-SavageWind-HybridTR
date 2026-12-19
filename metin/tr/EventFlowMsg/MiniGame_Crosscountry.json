@@ -1,0 +1,175 @@
+{
+  "file": "EventFlowMsg/MiniGame_Crosscountry.msbt",
+  "entries": [
+    {
+      "label": "Initial_00",
+      "en": "{{3:1:0102}}{{0:2:7D00}}Hey, friend!{{5:0}} {{0:2:6400}}You look like a tough boy.\nBut how tough are you? Tough enough\nto challenge me to a {{0:3:0000}}race{{0:3:FFFF}}?{{1:4:020004000001}}",
+      "tr": "{{3:1:0102}}{{0:2:7D00}}Hey, dostum!{{5:0}} {{0:2:6400}}Sağlam bir delikanlıya\nbenziyorsun. Ama ne kadar sağlamsın?\nBenimle {{0:3:0000}}yarışmaya{{0:3:FFFF}} varacak kadar mı?{{1:4:020004000001}}"
+    },
+    {
+      "label": "Initial_01",
+      "en": "{{3:1:0002}}{{0:2:7D00}}Hey, friend!{{0:2:6400}}{{5:0}} Sure, horses are\nconvenient and fast, but what about\n{{0:3:0000}}standing on your own two feet{{0:3:FFFF}}?\nDon't you think it's important to exercise\nyour legs too?",
+      "tr": "{{3:1:0002}}{{0:2:7D00}}Hey, dostum!{{0:2:6400}}{{5:0}} Elbette atlar rahat ve\nhızlıdır ama {{0:3:0000}}kendi iki ayağının üstünde\ndurmaya{{0:3:FFFF}} ne demeli?\nBacaklarını da çalıştırmak önemli\ndeğil mi sence?"
+    },
+    {
+      "label": "Initial_02",
+      "en": "{{3:1:0000}}I'm itching to challenge you to\n{{0:3:0000}}a foot race{{0:3:FFFF}}, but you need to get off\nyour high horse first! {{5:0}}Please? {{5:0}}For me?",
+      "tr": "{{3:1:0000}}Seninle {{0:3:0000}}koşu yarışı{{0:3:FFFF}} yapmak için can\natıyorum ama önce şu atından bir in!{{5:0}}\nLütfen? {{5:0}}Hatırım için?"
+    },
+    {
+      "label": "0002",
+      "en": "You're on.",
+      "tr": "Varım."
+    },
+    {
+      "label": "0002_00",
+      "en": "{{3:1:070B}}{{0:2:7D00}}Yahoo!{{5:0}}{{0:2:6400}} Now we're talking! {{5:0}}This is\nfantastic!{{5:0}} But every challenge has to\nhave some stakes.\nI'll bet you {{0:3:0000}}20 rupees{{0:3:FFFF}}{{5:1}} I can beat you in\na {{0:3:0000}}race{{0:3:FFFF}}. You have to pay first, though!{{1:4:050006000001}}",
+      "tr": "{{3:1:070B}}{{0:2:7D00}}Yahuu!{{5:0}}{{0:2:6400}} İşte beklediğim cevap! {{5:0}}Harika\nolacak!{{5:0}} Tabii her iddianın ortaya konan\nbir bedeli olmalı.\nSeni {{0:3:0000}}yarışta{{0:3:FFFF}} yeneceğime {{0:3:0000}}20 rupisine{{0:3:FFFF}}{{5:1}}\nbahse girerim. Önce parayı peşin\nvermen lazım ama!{{1:4:050006000001}}"
+    },
+    {
+      "label": "0002_01",
+      "en": "{{3:1:010B}}{{0:2:7D00}}Yahoo!{{5:0}}{{0:2:6400}} Now we're talking!{{5:0}} This is\nfantastic! {{5:0}}Why don't you put down\nanother {{0:3:0000}}20 rupees{{0:3:FFFF}} and {{0:3:0000}}race{{0:3:FFFF}} me again?{{1:4:050006000001}}",
+      "tr": "{{3:1:010B}}{{0:2:7D00}}Yahuu!{{5:0}}{{0:2:6400}} İşte beklediğim cevap!{{5:0}} Harika\nolacak! {{5:0}}Ortaya bir {{0:3:0000}}20 rupi{{0:3:FFFF}} daha koyup\nbenimle tekrar {{0:3:0000}}yarışmaya{{0:3:FFFF}} ne dersin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "I don't feel like it.",
+      "tr": "Canım istemiyor."
+    },
+    {
+      "label": "0004_00",
+      "en": "{{3:1:090C}}{{0:2:7D00}}Noooo!{{0:2:6400}}{{5:0}} What a letdown...{{5:0}}{{3:1:0000}} I thought I'd\nfinally met a tough boy with some real\npotential. {{5:1}}{{0:2:5000}}Guess I thought wrong.{{0:2:6400}}",
+      "tr": "{{3:1:090C}}{{0:2:7D00}}Hayııır!{{0:2:6400}}{{5:0}} Ne büyük hayal kırıklığı...{{5:0}}{{3:1:0000}}\nSonunda gelecek vadeden sağlam bir\ndelikanlı buldum sanmıştım. {{5:1}}{{0:2:5000}}Yanılmışım demek.{{0:2:6400}}"
+    },
+    {
+      "label": "0005",
+      "en": "Let's get started.",
+      "tr": "Hadi başlayalım."
+    },
+    {
+      "label": "0005_00",
+      "en": "{{3:1:0101}}{{0:2:7D00}}Yesss!{{5:0}}{{0:2:6400}} Now you're getting into the\nspirit of things!{{5:1}} I'll go set things up.\nDon't go anywhere!",
+      "tr": "{{3:1:0101}}{{0:2:7D00}}Eveet!{{5:0}}{{0:2:6400}} Şimdi havaya girdin işte!{{5:1}} Gidip\nhazırlıkları yapayım. Bir yere ayrılma!"
+    },
+    {
+      "label": "0005_01",
+      "en": "{{3:1:0004}}{{0:2:7D00}}OK!{{5:0}}{{0:2:6400}} Thanks for waiting!{{5:1}} I'm so ready\nI could burst, and I bet you are too!\nSo let's begin...{{5:0}}the {{0:3:0000}}race{{0:3:FFFF}}!",
+      "tr": "{{3:1:0004}}{{0:2:7D00}}Tamam!{{5:0}}{{0:2:6400}} Beklediğin için sağ ol!{{5:1}} Heyecandan\nyerimde duramıyorum, eminim sen de\nöylesindir! Öyleyse başlasın...{{5:0}} {{0:3:0000}}yarış{{0:3:FFFF}}!"
+    },
+    {
+      "label": "0005_03",
+      "en": "The goal is the {{0:3:0000}}flags on top of the \nmountain{{0:3:FFFF}}!{{5:1}} There's only two of us, so the\nrace ends once someone reaches them!",
+      "tr": "Hedefimiz {{0:3:0000}}dağın zirvesindeki bayraklar{{0:3:FFFF}}!{{5:1}}\nSadece ikimiz varız, yani birimiz\nbayraklara ulaştığı an yarış biter!"
+    },
+    {
+      "label": "0005_04",
+      "en": "{{0:2:7D00}}One more thing!{{0:2:6400}}{{5:0}} You could probably\nguess this already, but this is a {{0:3:0000}}foot race{{0:3:FFFF}},\nnot a {{0:3:0000}}hoof race{{0:3:FFFF}}.\nIf you ride your horse or run away from\nthe goal instead of toward it, you'll\nbe {{0:3:0000}}disqualified{{0:3:FFFF}}!",
+      "tr": "{{0:2:7D00}}Bir şey daha!{{0:2:6400}}{{5:0}} Tahmin etmişsindir ama\nbu bir {{0:3:0000}}at yarışı{{0:3:FFFF}} değil, {{0:3:0000}}koşu yarışı{{0:3:FFFF}}.\n\nAtına binersen ya da hedefe koşmak\nyerine ters yöne uzaklaşırsan\n{{0:3:0000}}diskalifiye{{0:3:FFFF}} olursun!"
+    },
+    {
+      "label": "0005_07",
+      "en": "{{3:1:0004}}{{0:2:7D00}}And now...{{5:0}}it's time!{{5:1}} Get ready...{{0:2:6400}}",
+      "tr": "{{3:1:0004}}{{0:2:7D00}}Ve şimdi...{{5:0}} vakit geldi!{{5:1}} Hazırlan...{{0:2:6400}}"
+    },
+    {
+      "label": "0005_08",
+      "en": "{{1:2}}{{0:2:7D00}}Go!{{0:2:6400}}{{1:3:1E000000}}",
+      "tr": "{{1:2}}{{0:2:7D00}}Başla!{{0:2:6400}}{{1:3:1E000000}}"
+    },
+    {
+      "label": "0005_NotEnoughMoney",
+      "en": "{{3:1:0B10}}{{0:2:7D00}}Oops!{{0:2:6400}}{{5:0}} I don't race without those {{0:3:0000}}20\nrupees{{0:3:FFFF}} on the line. Why don't you go\nget some so we can finally race?{{5:0}}\nI'll be waiting!",
+      "tr": "{{3:1:0B10}}{{0:2:7D00}}Hop!{{0:2:6400}}{{5:0}} Ortada {{0:3:0000}}20 rupi{{0:3:FFFF}} olmadan yarışmam\nben. Gidip biraz rupi bul da nihayet\nyarışalım, olmaz mı?{{5:0}}\nBekliyorum!"
+    },
+    {
+      "label": "0006",
+      "en": "You lost me.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0006_00",
+      "en": "{{3:1:030C}}{{0:2:7D00}}What?!{{0:2:6400}}{{5:0}} You're giving up before we\neven start?{{5:0}} {{0:2:5000}}Yikes...{{5:1}} {{0:2:6400}}You'll never get\nanywhere in life with that attitude!",
+      "tr": "{{3:1:030C}}{{0:2:7D00}}Ne?!{{0:2:6400}}{{5:0}} Daha başlamadan pes mi\nediyorsun?{{5:0}} {{0:2:5000}}Yuh yani...{{5:1}} {{0:2:6400}}Bu kafayla hayatta\nhiçbir yere varamazsın!"
+    },
+    {
+      "label": "0009_01",
+      "en": "{{3:1:0004}}{{0:2:7D00}}Whew!{{5:0}} {{0:2:6400}}If you ever want to go again,\nI'd jump at the chance!{{5:1}} See you around!",
+      "tr": "{{3:1:0004}}{{0:2:7D00}}Oh be!{{5:0}} {{0:2:6400}}Ne zaman tekrar koşmak\nistersen dünden razıyım!{{5:1}} Görüşürüz!"
+    },
+    {
+      "label": "0010",
+      "en": "Then I'll continue.",
+      "tr": "O zaman devam."
+    },
+    {
+      "label": "Halt_00",
+      "en": "{{3:1:0203}}{{0:2:7D00}}Whoa, whoa, whoa!{{5:0}} {{0:2:6400}}This is a {{0:3:0000}}foot\nrace{{0:3:FFFF}}, not a hoof race!{{5:0}}{{3:1:0000}} {{0:3:0000}}No horses\nallowed{{0:3:FFFF}}! {{5:1}}{{0:2:5000}}Hey... That means I win by default!{{0:2:6400}}",
+      "tr": "{{3:1:0203}}{{0:2:7D00}}Hop, hop, hooop!{{5:0}} {{0:2:6400}}Bu bir {{0:3:0000}}koşu yarışı{{0:3:FFFF}},\nat yarışı değil!{{5:0}}{{3:1:0000}} {{0:3:0000}}Ata binmek yasak{{0:3:FFFF}}!{{5:1}}\n{{0:2:5000}}Hey... Bu durumda hükmen ben kazandım!{{0:2:6400}}"
+    },
+    {
+      "label": "Halt_02",
+      "en": "{{3:1:0203}}{{0:2:7D00}}What the heck?!{{5:0}} {{0:2:6400}}Where do you think \nyou're going?{{5:1}} If you're not racing\ntoward the goal, you're just running!\n{{3:1:0000}}And that doesn't do anyone any good...{{5:1}}\nThe {{0:3:0000}}race is off{{0:3:FFFF}}!{{5:0}} Why don't you come back\nso I can explain the rules again?",
+      "tr": "{{3:1:0203}}{{0:2:7D00}}Ne yapıyorsun yahu?!{{5:0}} {{0:2:6400}}Nereye gittiğini\nsanıyorsun sen?{{5:1}} Hedefe doğru\nyarışmıyorsan boşuna koşuyorsun!\n{{3:1:0000}}Bunun da kimseye faydası yok...{{5:1}}\n{{0:3:0000}}Yarış iptal{{0:3:FFFF}}!{{5:0}} Geri gel de sana kuralları\nbaştan anlatayım!"
+    },
+    {
+      "label": "Halt_01",
+      "en": "{{3:1:0210}}{{0:2:7D00}}One more time!{{0:2:6400}}{{5:0}} Maybe I wasn't clear\nenough before, but a race is all about\n{{0:3:0000}}reaching the goal{{0:3:FFFF}} on {{0:3:0000}}your own two feet{{0:3:FFFF}}!\n{{3:1:0000}}In other words,{{5:0}} running the wrong way\nor getting on your horse means you're\n{{0:3:0000}}disqualified{{0:3:FFFF}}!",
+      "tr": "{{3:1:0210}}{{0:2:7D00}}Tekrar söylüyorum!{{0:2:6400}}{{5:0}} Belki az önce yeterince\naçık anlatamadım ama bu yarışın olayı\n{{0:3:0000}}kendi iki ayağınla{{0:3:FFFF}} {{0:3:0000}}hedefe ulaşmaktır{{0:3:FFFF}}!\n{{3:1:0000}}Yani uzun lafın kısası,{{5:0}} yanlış yöne\nkoşmak ya da ata binmek {{0:3:0000}}diskalifiye{{0:3:FFFF}}\nolmak demektir!"
+    },
+    {
+      "label": "AtGoal_00",
+      "en": "{{3:1:070B}}{{0:2:7D00}}Wheeee!{{5:0}} I did it!{{0:2:6400}}{{5:1}} I won!{{5:2}} You gotta\ngive those flat feet some exercise if you\never wanna beat me, friend!",
+      "tr": "{{3:1:070B}}{{0:2:7D00}}Yihuuu!{{5:0}} Başardım!{{0:2:6400}}{{5:1}} Ben kazandım!{{5:2}} Beni\nyenmek istiyorsan o hantal ayaklarını\nbiraz çalıştırman lazım dostum!"
+    },
+    {
+      "label": "AtGoal_00_00",
+      "en": "{{3:1:080E}}{{0:2:7D00}}Done!{{5:0}} {{0:2:6400}}Wait...{{5:0}} You're done too?\nYou were done...first? {{5:1}}Hrm...{{0:2:5000}}{{5:1}}\nThat means I lose...{{0:2:6400}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}Bitti!{{5:0}} {{0:2:6400}}Dur...{{5:0}} Sen de mi bitirdin?\nHem de... benden önce? {{5:1}}Hım...{{0:2:5000}}{{5:1}}\nDemek oluyor ki kaybettim...{{0:2:6400}}"
+    },
+    {
+      "label": "AtGoal_01_03",
+      "en": "{{3:1:0310}}Your time was {{0:3:0000}}{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006E0075007400650073000000}}.{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F005300650063006F006E00640073000000}}.{{2:19:54004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006C006C0069005300650063006F006E00640073000000}}{{0:3:FFFF}}.{{0:4}}I wasn't REALLY trying my best...{{5:0}}but a \nbet is a bet!{{5:1}} Here's your {{0:3:0000}}reward{{0:3:FFFF}} for a\nrace well run!",
+      "tr": "{{3:1:0310}}Süren {{0:3:0000}}{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006E0075007400650073000000}}.{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F005300650063006F006E00640073000000}}.{{2:19:54004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006C006C0069005300650063006F006E00640073000000}}{{0:3:FFFF}}.{{0:4}}GERÇEK gücümle koşmadım tabii...{{5:0}} ama\niddia iddiadır!{{5:1}} İşte sıkı koşunun karşılığı\nolan {{0:3:0000}}ödülün{{0:3:FFFF}}!"
+    },
+    {
+      "label": "AtGoal_01_04",
+      "en": "{{3:1:010B}}{{0:2:7D00}}Nice!{{0:2:6400}}{{5:0}} My time was {{0:3:0000}}{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006E0075007400650073000000}}.{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F005300650063006F006E00640073000000}}.{{2:19:54004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006C006C0069005300650063006F006E00640073000000}}{{0:3:FFFF}}.{{0:4}}You did OK, but if you're ever gonna beat\nme, you've gotta try harder than that!",
+      "tr": "{{3:1:010B}}{{0:2:7D00}}Güzel!{{0:2:6400}}{{5:0}} Benim sürem {{0:3:0000}}{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006E0075007400650073000000}}.{{2:19:4A004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F005300650063006F006E00640073000000}}.{{2:19:54004D0069006E006900470061006D0065005F00430072006F007300730063006F0075006E007400720079005F00430075007200720065006E0074005F004D0069006C006C0069005300650063006F006E00640073000000}}{{0:3:FFFF}}.{{0:4}}Fena koşmadın ama beni yenmek\nistiyorsan çok daha sıkı asılman gerek!"
+    },
+    {
+      "label": "AtGoal_02",
+      "en": "{{3:1:0004}}{{0:2:7D00}}Whew! {{5:0}}{{0:2:6400}}So...wanna race again? {{1:4:0E000F000001}}",
+      "tr": "{{3:1:0004}}{{0:2:7D00}}Oh be! {{5:0}}{{0:2:6400}}Ee... bir daha yarışalım mı? {{1:4:0E000F000001}}"
+    },
+    {
+      "label": "0014",
+      "en": "One more time!",
+      "tr": "Bir kez daha!"
+    },
+    {
+      "label": "0014_00",
+      "en": "{{3:1:070B}}{{0:2:7D00}}Woooo-hooo!{{5:0}} I love this guy!{{5:0}} \nAll right!{{0:2:6400}}\n\n{{5:1}}Same rules as before. Whoever reaches\nthe goal first wins!",
+      "tr": "{{3:1:070B}}{{0:2:7D00}}Yihuuuu!{{5:0}} Bayıldım bu çocuğa!{{5:0}}\nPekala!{{0:2:6400}}\n\n{{5:1}}Kurallar yine aynı. Hedefe ilk ulaşan\nkazanır!"
+    },
+    {
+      "label": "0014_NotEnoughMoney",
+      "en": "{{3:1:0010}}{{0:2:7D00}}Whoops!{{5:0}} {{0:2:6400}}You need {{0:3:0000}}20 rupees{{0:3:FFFF}} if you\nwanna {{0:3:0000}}race{{0:3:FFFF}}!",
+      "tr": "{{3:1:0010}}{{0:2:7D00}}Hop!{{5:0}} {{0:2:6400}}{{0:3:0000}}Yarışmak{{0:3:FFFF}} istiyorsan {{0:3:0000}}20 rupin{{0:3:FFFF}}\nolmalı!"
+    },
+    {
+      "label": "0015",
+      "en": "I've had enough.",
+      "tr": "Benden bu kadar."
+    },
+    {
+      "label": "0015_00",
+      "en": "{{3:1:0900}}{{0:2:7D00}}Aww.{{5:0}} {{0:2:6400}}That's...{{5:0}}{{0:2:5000}}not the answer I hoped for...{{0:2:6400}}",
+      "tr": "{{3:1:0900}}{{0:2:7D00}}Ah be.{{5:0}} {{0:2:6400}}Pek...{{5:0}}{{0:2:5000}} umduğum cevap bu değildi...{{0:2:6400}}"
+    },
+    {
+      "label": "0015_01",
+      "en": "{{3:1:0000}}Use all that traveling you do as a\nchance to build up your leg muscles!",
+      "tr": "{{3:1:0000}}Yaptığın bunca yolculuğu bacak kaslarını\ngüçlendirmek için fırsata çevir!"
+    }
+  ]
+}

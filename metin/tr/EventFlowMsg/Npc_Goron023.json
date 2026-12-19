@@ -1,0 +1,265 @@
+{
+  "file": "EventFlowMsg/Npc_Goron023.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Well then...",
+      "tr": "Pekala..."
+    },
+    {
+      "label": "near01",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near02",
+      "en": "Phew...",
+      "tr": "Üf..."
+    },
+    {
+      "label": "near03",
+      "en": "Hmph... Hmph...",
+      "tr": "Hıh... Hıh..."
+    },
+    {
+      "label": "0000",
+      "en": "Oh, nothing.",
+      "tr": "Yok bir şey."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "And you are?",
+      "tr": "Ya sen kimsin?"
+    },
+    {
+      "label": "0003",
+      "en": "There is.",
+      "tr": "Var."
+    },
+    {
+      "label": "0004",
+      "en": "Tarrey Town.",
+      "tr": "Tarrey Kasabası."
+    },
+    {
+      "label": "0005",
+      "en": "Not your business.",
+      "tr": "Seni ilgilendirmez."
+    },
+    {
+      "label": "0006",
+      "en": "Name ends in \"son.\"",
+      "tr": "Adın \"son\" ile bitiyor."
+    },
+    {
+      "label": "0007",
+      "en": "What's your name?",
+      "tr": "Adın ne?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Yeah?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Efendim?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}...If you wanna talk, how about givin'\nme a chance to sit down first?",
+      "tr": "{{3:1:0000}}...Konuşmak istiyorsan önce bir\noturmama izin versen nasıl olur?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Come on, I'm on break... {{5:0}}\nWhat is it?{{1:4:020001000001}}",
+      "tr": "{{3:1:0000}}Yapma yahu, moladayım... {{5:0}}\nNe vardı?{{1:4:020001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}I'm Greyson.\n",
+      "tr": "{{3:1:0000}}Ben Greyson.\n"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}You again.",
+      "tr": "{{3:1:0000}}Yine mi sen."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Is there a job out there for me that'd\nlet me use my {{0:3:0000}}strength{{0:3:FFFF}} to make\na difference?{{1:4:030001000001}}",
+      "tr": "{{3:1:0001}}Dışarıda bir yerlerde {{0:3:0000}}gücümü{{0:3:FFFF}} kullanarak\nfark yaratabileceğim bir iş var mıdır\nacaba?{{1:4:030001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0014}}Huh? {{5:2}}There is?\n\n\nWhere? {{5:0}}Please, tell me more!{{1:4:040005000001}}",
+      "tr": "{{3:1:0014}}Ha? {{5:2}}Var mı?\n\n\nNerede? {{5:0}}Lütfen anlat bana!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:3:0200}}{{3:1:0010}}Tarrey Town{{0:3:FFFF}}...{{5:2}} So there is somewhere\nout there that needs me...\n\n{{3:1:0101}}Hmm, {{0:3:0200}}Akkala{{0:3:FFFF}} isn't too far from here.{{5:2}}\nAll right! I'm gonna do it!{{5:0}} I'm gonna\nstrike while the iron is hot!",
+      "tr": "{{0:3:0200}}{{3:1:0010}}Tarrey Kasabası{{0:3:FFFF}}...{{5:2}} Demek bir yerlerde\nbana ihtiyaç duyan birileri var...\n\n{{3:1:0101}}Hmm, {{0:3:0200}}Akkala{{0:3:FFFF}} buraya pek uzak sayılmaz.{{5:2}}\nPekala! Gidiyorum!{{5:0}} Demir tavında\ndövülür!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}If ya know of another job I can do that\nwould make good use of my {{0:3:0000}}strength{{0:3:FFFF}}...{{5:0}}\nlemme know, will ya?",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Gücümü{{0:3:FFFF}} iyi değerlendirebileceğim başka\nbir iş biliyorsan...{{5:0}} bana haber ver,\nolur mu?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0006}}Yeah, so...what do ya want?{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Evet, söyle bakalım... ne istiyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}While I'm at it...",
+      "tr": "{{3:1:0000}}Hazır yeri gelmişken..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{0:2:7D00}}{{3:1:0003}}Pelison!{{5:0}} We're gonna leave!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0003}}Pelison!{{5:0}} Gidiyoruz!{{0:2:6400}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:000E}}Hmph.",
+      "tr": "{{3:1:000E}}Hıh."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0006}}The name's Greyson.{{5:2}}\nWhat's it to you?{{1:10:060001CD}}",
+      "tr": "{{3:1:0006}}Adım Greyson.{{5:2}}\nSana ne bundan?{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0B00}}Tarrey Town? {{5:2}}Never heard of it.\n{{5:0}}What's the deal with that place?",
+      "tr": "{{3:1:0B00}}Tarrey Kasabası mı? {{5:2}}Hiç duymadım.\n{{5:0}}Neyin nesiymiş orası?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Hmm... {{5:0}}Hrmm...{{5:2}}\n{{0:3:0200}}Akkala{{0:3:FFFF}}...",
+      "tr": "{{3:1:0001}}Hmm... {{5:0}}Hımm...{{5:2}}\n{{0:3:0200}}Akkala{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}What?{{1:8:FFFF0000FFFF000007000000010000000003}}",
+      "tr": "{{3:1:0000}}Ne var?{{1:8:FFFF0000FFFF000007000000010000000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}...So what?{{1:8:FFFF0000FFFF000007000000010000000003}}",
+      "tr": "{{3:1:0000}}...Ee, ne olmuş?{{1:8:FFFF0000FFFF000007000000010000000003}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}You need somethin'?{{1:10:070001CD}}",
+      "tr": "{{3:1:0000}}Bir şey mi lazımdı?{{1:10:070001CD}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}What about it?",
+      "tr": "{{3:1:0000}}Ne olmuş adına?"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}It's time to work now.{{5:2}} If ya wanna talk,\ncome back at {{0:3:0000}}night{{0:3:FFFF}} when I'm relaxin'.",
+      "tr": "{{3:1:0000}}Şimdi çalışma vakti.{{5:2}} Konuşmak istiyorsan\ndinlendiğim {{0:3:0000}}gece{{0:3:FFFF}} vaktinde gel."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0300}}Well, thanks for pointin' out the obvious.",
+      "tr": "{{3:1:0300}}Malumu ilam ettiğin için sağ ol yani."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0201}}I told ya, it's Greyson.\nClean your ears out.{{1:10:060001CD}}",
+      "tr": "{{3:1:0201}}Greyson dedim ya sana.\nKulaklarını bir temizlet.{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0300}}I'm a digger here, as you can see.{{5:2}}\nI dig and I dig... Day in and day out...{{5:0}}\nTo be honest, I'm sick of it.\n{{3:1:0000}}I feel like...{{5:0}}maybe I'm not meant to toil\naway in obscurity like this. {{5:0}}*sigh*",
+      "tr": "{{3:1:0300}}Gördüğün gibi burada kazıcıyım.{{5:2}}\nKazıyorum da kazıyorum... Gece gündüz...{{5:0}}\nDoğrusu canıma tak etti.\n{{3:1:0000}}Sanki...{{5:0}} kaderim böyle kuytu köşelerde\nömür çürütmek değilmiş gibi geliyor. {{5:0}}*iç çeker*"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}Greyson.{{5:2}} I don't like repeatin' myself,\nthough. So just remember that, OK?",
+      "tr": "{{3:1:0000}}Greyson.{{5:2}} Aynı şeyi tekrar etmekten\nhoşlanmam ama. Aklında tut, tamam mı?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0006}}Hm?",
+      "tr": "{{3:1:0006}}Hm?"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0700}}Thanks for lettin' me know, brother!{{5:2}}\nPelison and I are gonna head there\nright away!",
+      "tr": "{{3:1:0700}}Haber verdiğin için sağ ol kardeşim!{{5:2}}\nPelison'la hemen yola çıkıyoruz!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}...If ya wanna chat, can you at least wait\nuntil I'm on my break?",
+      "tr": "{{3:1:0000}}...Sohbet etmek istiyorsan bari molaya\nçıkmamı beklesen olmaz mı?"
+    },
+    {
+      "label": "talk120",
+      "en": "{{3:1:0601}}Hey! It's you!{{5:2}} As you can see,\nI'm workin' real hard!\n\n{{3:1:0709}}Hudson praises me a ton for breakin'\nthese rocks. We're findin' some nice\nore too!\nMy little brother, Pelison, even started an\nore shop. Check it out when ya get\na chance!",
+      "tr": "{{3:1:0601}}Hey! Sensin!{{5:2}} Gördüğün gibi var gücümle\nçalışıyorum!\n\n{{3:1:0709}}Hudson bu kayaları kırdığım için beni\növe öve bitiremiyor. Üstelik güzel\ncevherler de buluyoruz!\nKüçük kardeşim Pelison bir cevher\ndükkanı bile açtı. Fırsat bulduğunda\nmutlaka uğra!"
+    },
+    {
+      "label": "talk122",
+      "en": "{{3:1:0703}}Heya!",
+      "tr": "{{3:1:0703}}Selam!"
+    },
+    {
+      "label": "talk123",
+      "en": "{{3:1:0703}}Yo!",
+      "tr": "{{3:1:0703}}Hey!"
+    },
+    {
+      "label": "talk124",
+      "en": "{{3:1:0000}}Hudson's buildin' a village here!",
+      "tr": "{{3:1:0000}}Hudson buraya bir köy kuruyor!"
+    },
+    {
+      "label": "talk125",
+      "en": "{{3:1:010A}}So I gotta break, break, break\nall these rocks!",
+      "tr": "{{3:1:010A}}Benim de bütün bu kayaları kırıp\nparçalamam lazım!"
+    },
+    {
+      "label": "talk126",
+      "en": "{{3:1:0009}}Breakin' up these rocks will make\n{{0:3:0200}}Hudson {{0:3:FFFF}}happy and also score us\nsome ore.\nWhen the village is built, people will flock\nhere! It's one good thing after another!{{5:0}}\nWe'll all be so happy!",
+      "tr": "{{3:1:0009}}Bu kayaları parçalamak hem {{0:3:0200}}Hudson'ı{{0:3:FFFF}}\nmutlu edecek hem de bize cevher\nkazandıracak.\nKöy kurulduğunda insanlar buraya akın\nedecek! Güzel haberler ardı ardına geliyor!{{5:0}}\nHepimiz çok mutlu olacağız!"
+    },
+    {
+      "label": "talk127",
+      "en": "{{3:1:0703}}Huzzah!",
+      "tr": "{{3:1:0703}}Yaşasın!"
+    },
+    {
+      "label": "talk128",
+      "en": "{{3:1:0703}}OH!",
+      "tr": "{{3:1:0703}}OO!"
+    },
+    {
+      "label": "talk129",
+      "en": "{{3:1:0000}}That sure was a nice wedding ceremony.\n\n\nWell then... {{5:0}}There's nothin' left for me to\ndo here, so I'm gonna take it easy!",
+      "tr": "{{3:1:0000}}Gerçekten çok güzel bir düğün töreniydi.\n\n\nEh... {{5:0}}Burada yapacak başka işim\nkalmadığına göre keyfime bakacağım!"
+    },
+    {
+      "label": "talk130",
+      "en": "{{3:1:0400}}I was just standin' around when a\nwedding started outta nowhere\nand took me by surprise!\n{{3:1:0B00}}I've known Hudson for ages, and he\nnever said a word about it. Can you\nbelieve that?!\n{{3:1:0709}}Well, it was a nice wedding ceremony,\nso I guess all's well that ends well!",
+      "tr": "{{3:1:0400}}Öylece dikiliyordum ki bir anda ortalıkta\ndüğün başlayıverdi, şaşırıp kaldım!\n\n{{3:1:0B00}}Hudson'ı yıllardır tanırım, tek kelime\nbile çıtlatmadı. İnanabiliyor musun?!\n\n{{3:1:0709}}Neyse, güzel bir düğün töreni oldu,\nsonu iyi biten her şey iyidir!"
+    },
+    {
+      "label": "talk132",
+      "en": "{{3:1:0000}}I'm all done breakin' the rocks!\n\n\n{{3:1:0B01}}I was told to stand here...{{5:2}} Is somethin'\nsupposed to happen?",
+      "tr": "{{3:1:0000}}Kayaların hepsini kırıp bitirdim!\n\n\n{{3:1:0B01}}Burada durmam söylendi...{{5:2}} Bir şey mi\nolacak acaba?"
+    },
+    {
+      "label": "talk133",
+      "en": "{{3:1:0009}}Anyhow, the view from here is real nice.\n\n\nYou can even see home from here.\nIsn't {{0:3:0200}}Death Mountain{{0:3:FFFF}} somethin' else?\nStill...{{5:0}}I prefer it here in {{0:3:0200}}Tarrey Town{{0:3:FFFF}}!",
+      "tr": "{{3:1:0009}}Her neyse, buranın manzarası pek güzel.\n\n\nBuradan memleket bile görünüyor.\n{{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} bambaşka, değil mi?\nYine de...{{5:0}} ben {{0:3:0200}}Tarrey Kasabası'nı{{0:3:FFFF}} tercih ederim!"
+    }
+  ]
+}

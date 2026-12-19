@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/Npc_Zora006.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0002",
+      "en": "Go on...",
+      "tr": "Devam et..."
+    },
+    {
+      "label": "0003",
+      "en": "What's wrong?",
+      "tr": "Sorun nedir?"
+    },
+    {
+      "label": "0004",
+      "en": "I'll find her!",
+      "tr": "Onu bulacağım!"
+    },
+    {
+      "label": "0005",
+      "en": "I'll leave.",
+      "tr": "Ben gideyim."
+    },
+    {
+      "label": "0006",
+      "en": "Mei?",
+      "tr": "Mei mi?"
+    },
+    {
+      "label": "0007",
+      "en": "Where could she be?",
+      "tr": "Nerede olabilir?"
+    },
+    {
+      "label": "0008",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0510}}If you'll excuse me...{{5:0}}\nI'm going to bed.",
+      "tr": "{{3:1:0510}}İzninle...{{5:0}}\nBen yatmaya gidiyorum."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0510}}Excuse me...",
+      "tr": "{{3:1:0510}}Affedersin..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:050C}}{{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}... This is all that\nmonster's fault!{{5:2}} Or, no... I suppose it is\nmy own fault.",
+      "tr": "{{3:1:050C}}{{0:3:0200}}İlahi Canavar Vah Ruta{{0:3:FFFF}}... Bütün bunlar o\ncanavarın suçu!{{5:2}} Ya da hayır... Sanırım\nbenim kendi suçum."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:050C}}Is it {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}'s fault?\n{{5:0}}Or is it my own fault...",
+      "tr": "{{3:1:050C}}Suç {{0:3:0200}}İlahi Canavar Vah Ruta'da{{0:3:FFFF}} mı?\n{{5:0}}Yoksa bende mi..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0512}}...\n\n\nMy apologies. I was lost in thought...",
+      "tr": "{{3:1:0512}}...\n\n\nÖzür dilerim. Düşüncelere dalmışım..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0512}}Pardon me.{{5:2}} Could you please get out\nof the way?",
+      "tr": "{{3:1:0512}}Affedersin.{{5:2}} Lütfen yoldan çekilir misin?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{0:2:5000}}{{3:1:0510}}They say {{0:3:0200}}Ruta{{0:3:FFFF}} has calmed down,\nand yet...{{0:2:6400}}{{1:10:020001CD}}",
+      "tr": "{{0:2:5000}}{{3:1:0510}}{{0:3:0200}}Ruta'nın{{0:3:FFFF}} sakinleştiğini söylüyorlar,\nama yine de...{{0:2:6400}}{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0901}}Ah! {{5:0}}It is you, Link!{{5:2}} I am sorry... {{5:0}}\nI was talking to myself.{{1:10:030001CD}}",
+      "tr": "{{3:1:0901}}Aa! {{5:0}}Sensin demek, Link!{{5:2}} Kusura bakma... {{5:0}}\nKendi kendime konuşuyordum.{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:030C}}The truth is... {{5:0}}My wife Mei left and hasn't\ncome back yet.\n\nAfter the {{0:3:0200}}Divine Beast Vah Ruta {{0:3:FFFF}}started\nrampaging, {{5:0}}she went out to go fishing\nlike everything was normal.\nAnd now {{0:3:0200}}Ruta{{0:3:FFFF}} has settled down,{{5:0}} but she\nstill hasn't returned...\n\n{{3:1:090C}}I'm afraid the worst has happened...{{5:0}}\nIf only I had stopped her from leaving!{{5:0}}\nOh, what do I do?!{{1:4:040005000001}}",
+      "tr": "{{3:1:030C}}Doğrusu şu ki... {{5:0}}Eşim Mei dışarı çıktı ve\nhenüz geri dönmedi.\n\n{{0:3:0200}}İlahi Canavar Vah Ruta {{0:3:FFFF}}öfkeyle ortalığı\nkasıp kavurmaya başladıktan sonra{{5:0}} hiçbir\nşey yokmuş gibi balık tutmaya gitti.\nŞimdi {{0:3:0200}}Ruta{{0:3:FFFF}} yatıştı{{5:0}} ama o hala dönmedi...\n\n\n{{3:1:090C}}Başına en kötüsünün gelmiş olmasından\nkorkuyorum...{{5:0}} Keşke gitmesine engel\nolsaydım!{{5:0}} Ah, ne yapacağım ben?!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:090C}}Oh, Mei... {{5:2}}What are the children and I\nsupposed to do without you?{{1:4:040005000001}}",
+      "tr": "{{3:1:090C}}Ah, Mei... {{5:2}}Sensiz çocuklarla ben ne\nyaparız?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0304}}Yes...",
+      "tr": "{{3:1:0304}}Evet..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0414}}Link... {{5:0}}You saved Zora's Domain,{{5:0}}\nand now you're going to help me\nfind my Mei, as well?\n{{3:1:010B}}You are a true Champion!{{5:2}} I am sorry to\nput this burden on you, but please...\nPlease bring her home!",
+      "tr": "{{3:1:0414}}Link... {{5:0}}Zora Diyarı'nı kurtardın,{{5:0}}\nşimdi de Mei'mi bulmama mı yardım\nedeceksin?\n{{3:1:010B}}Sen gerçek bir Şampiyonsun!{{5:2}} Sana bu\nyükü yüklediğim için üzgünüm ama lütfen...\nLütfen onu evine geri getir!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:010B}}If you are going to look for Mei,{{5:0}}\nI will help you however I can.\n\n{{3:1:0006}}Please, ask me anything!{{1:8:FFFF00000600000007000000080000000003}}",
+      "tr": "{{3:1:010B}}Mei'yi arayacaksan{{5:0}} elimden geldiğince\nsana yardımcı olurum.\n\n{{3:1:0006}}Lütfen istediğini sor!{{1:8:FFFF00000600000007000000080000000003}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0304}}Link...",
+      "tr": "{{3:1:0304}}Link..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0004}}Mei is my wife.{{5:0}} She is also Tumbo and\nKeye's mother.\n\nShe spends her days catching fish and\nselling them at the general store.\n\n{{3:1:0510}}Unlike me, she is very lively and\ncheerful...{{5:0}} I suppose Tumbo gets\nthat from her.",
+      "tr": "{{3:1:0004}}Mei benim eşim.{{5:0}} Aynı zamanda Tumbo ve\nKeye'nin annesi.\n\nGünlerini balık tutup dükkana satarak\ngeçirir.\n\n{{3:1:0510}}Benim aksime çok hayat dolu ve\nneşelidir...{{5:0}} Sanırım Tumbo bu huyunu\nannesinden almış."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0510}}The day {{0:3:0200}}Ruta{{0:3:FFFF}} started raging,{{5:0}} she said\nshe was going fishing {{5:0}}in {{0:3:0200}}Zora River{{0:3:FFFF}}.\n\n{{0:3:0200}}Ruta{{0:3:FFFF}}'s rage caused the river to swell.{{5:0}}\nShe may have been swept downstream!\n\nHowever, if Ledo's group didn't see\nanything, maybe she passed through\n{{0:3:0200}}Zora River{{0:3:FFFF}} and is beyond there...\n{{3:1:030C}}Worst case scenario...she could have\nbeen carried all the way to {{0:3:0000}}Lake Hylia{{0:3:FFFF}}.",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Ruta'nın{{0:3:FFFF}} öfkelenmeye başladığı gün{{5:0}}\n{{0:3:0200}}Zora Nehri'ne{{0:3:FFFF}}{{5:0}} balık tutmaya gideceğini\nsöylemişti.\n{{0:3:0200}}Ruta'nın{{0:3:FFFF}} gazabı nehrin taşmasına yol açtı.{{5:0}}\nAkıntıya kapılıp sürüklenmiş olabilir!\n\nAncak Ledo'nun grubu bir şey\ngörmediyse, belki de {{0:3:0200}}Zora Nehri'ni{{0:3:FFFF}} aşıp\ndaha da ötelere sürüklenmiştir...\n{{3:1:030C}}En kötü ihtimalle... ta {{0:3:0000}}Hylia Gölü'ne{{0:3:FFFF}} kadar\nsürüklenmiş olabilir."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0006}}Do you have any more questions?{{1:8:FFFF00000600000007000000080000000003}}",
+      "tr": "{{3:1:0006}}Başka sorun var mı?{{1:8:FFFF00000600000007000000080000000003}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:010B}}Link! {{5:0}}LINK!!{{5:2}} My wife, Mei...{{5:0}}\nShe came back to me!\n\nI cannot possibly thank you enough!\n\n\n{{3:1:0109}}But I shall try! Thank you! Thank you!\nTHANK YOU, TRULY!!",
+      "tr": "{{3:1:010B}}Link! {{5:0}}LINK!!{{5:2}} Eşim Mei...{{5:0}}\nBana geri döndü!\n\nSana ne kadar teşekkür etsem az!\n\n\n{{3:1:0109}}Ama yine de deneyeceğim! Teşekkürler!\nTeşekkürler! GERÇEKTEN ÇOK TEŞEKKÜRLER!!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:010B}}Link!{{5:2}} You are a true Champion...\n\n\nNow you have even saved my wife,\nmy children, and myself...{{5:2}}\nThank you, truly.",
+      "tr": "{{3:1:010B}}Link!{{5:2}} Sen gerçek bir Şampiyonsun...\n\n\nŞimdi eşimi, çocuklarımı ve beni bile\nkurtardın...{{5:2}} Gerçekten çok teşekkür ederim."
+    }
+  ]
+}

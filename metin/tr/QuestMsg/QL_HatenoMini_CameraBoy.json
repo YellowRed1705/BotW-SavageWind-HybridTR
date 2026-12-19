@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_HatenoMini_CameraBoy.msbt",
+  "entries": [
+    {
+      "label": "QL_HatenoMini_CameraBoy_Name",
+      "en": "Sunshroom Sensing",
+      "tr": "Güneş Mantarı İzinde"
+    },
+    {
+      "label": "QL_HatenoMini_CameraBoy_Desc",
+      "en": "The Sheikah Sensor + can detect anything\nalready registered in the Hyrule Compendium.\nTo demonstrate the possibilities, Symin gave\nyou some fieldwork.\n\nUse the Camera to register a {{0:3:0000}}sunshroom{{0:3:FFFF}}\nbehind the Hateno Ancient Tech Lab, and then\nreport back to Symin.",
+      "tr": "Sheikah Sensörü +, Hyrule Ansiklopedisi'ne\nkayıtlı her şeyi tespit edebilir. Bunun neler\nsağlayacağını göstermek için Symin sana küçük\nbir saha görevi verdi.\n\nKamerayı kullanarak Hateno Kadim Teknoloji\nLaboratuvarı'nın arkasındaki bir {{0:3:0000}}güneş\nmantarını{{0:3:FFFF}} kaydet, ardından Symin'e dönüp\nhaber ver."
+    },
+    {
+      "label": "QL_HatenoMini_CameraBoy_Shot",
+      "en": "Now that you've registered a sunshroom in the\nHyrule Compendium, the Sheikah Sensor + can\ndetect sunshrooms wherever you are.\n\nGo north of Hateno Village to {{0:3:0000}}Retsam Forest{{0:3:FFFF}},\nand find {{0:3:0000}}three{{0:3:FFFF}} wild {{0:3:0000}}sunshrooms{{0:3:FFFF}} there.\nWhen you have all three, turn them over\nto Symin.",
+      "tr": "Hyrule Ansiklopedisi'ne bir güneş mantarı\nkaydettiğine göre Sheikah Sensörü + artık\nnerede olursan ol güneş mantarlarını tespit\nedebilir.\n\nHateno Köyü'nün kuzeyindeki {{0:3:0000}}Retsam Ormanı'na{{0:3:FFFF}}\ngit ve orada {{0:3:0000}}üç{{0:3:FFFF}} yabani {{0:3:0000}}güneş mantarı{{0:3:FFFF}} bul.\nÜçünü de topladığında Symin'e teslim et."
+    },
+    {
+      "label": "QL_HatenoMini_CameraBoy_Finish",
+      "en": "You gave Symin the three sunshrooms he\nrequested.\n\nSymin helped you see how valuable registering\nthings to your Hyrule Compendium can be.\nIf you have an item registered in your\ncompendium, it's easy to find with the\nSheikah Sensor +.",
+      "tr": "Symin'in istediği üç güneş mantarını teslim\nettin.\n\nSymin, Hyrule Ansiklopedisi'ne kayıt eklemenin\nne kadar işe yaradığını görmeni sağladı.\nAnsiklopedinde kayıtlı bir nesneyi Sheikah\nSensörü + ile bulmak çok kolay."
+    }
+  ]
+}

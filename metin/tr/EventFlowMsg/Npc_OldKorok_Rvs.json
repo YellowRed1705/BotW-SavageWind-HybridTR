@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Npc_OldKorok_Rvs.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Weapon stash.",
+      "tr": "Silah çantası."
+    },
+    {
+      "label": "0001",
+      "en": "Bow stash.",
+      "tr": "Yay çantası."
+    },
+    {
+      "label": "0002",
+      "en": "Shield stash.",
+      "tr": "Kalkan çantası."
+    },
+    {
+      "label": "0003",
+      "en": "Nothing right now.",
+      "tr": "Şimdilik kalsın."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Shalaka!\n\n\n{{3:1:0001}}{{0:2:6400}}So we meet again!\n\n\n{{3:1:0900}}I want to go home to Korok Forest,\nbut I've lost my way...",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}Şalaka!\n\n\n{{3:1:0001}}{{0:2:6400}}Yine karşılaştık!\n\n\n{{3:1:0900}}Korok Ormanı'na dönmek istiyorum ama\nyolumu kaybettim..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B01}}According to the folks at the stable,{{5:0}}\nthis area is {{0:3:0200}}Central Hyrule{{0:3:FFFF}}...\n\n{{3:1:0900}}Shalako... {{5:2}}That means Korok Forest\nis still much farther {{0:3:0000}}north{{0:3:FFFF}}...\n\n{{3:1:0601}}Well, since I'm already here,{{5:0}} I may as\nwell stay awhile and relax.\n\n{{3:1:0613}}Ah, wait a minute...",
+      "tr": "{{3:1:0B01}}Ahırdakilerin dediğine göre{{5:0}}\nburası {{0:3:0200}}Merkez Hyrule'muş{{0:3:FFFF}}...\n\n{{3:1:0900}}Şalako... {{5:2}}Demek ki Korok Ormanı hala\nçok daha {{0:3:0000}}kuzeyde{{0:3:FFFF}}...\n\n{{3:1:0601}}Eh, madem buraya kadar geldim,{{5:0}} biraz\nkalıp dinleneyim bari.\n\n{{3:1:0613}}Aa, bir dakika..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B13}}*sniff sniff*{{5:0}}\nI'd know that smell anywhere... {{5:2}}\nIt's a {{0:3:0200}}Korok seed{{0:3:FFFF}}!\n{{3:1:0700}}You've collected{{5:0}} a {{0:3:0200}}Korok seed{{0:3:FFFF}} from \nthe forest children, haven't you?!\n\nIf you give me {{0:3:0200}}Korok seeds{{0:3:FFFF}},{{5:0}} I'll expand\none of your {{0:3:0200}}stashes{{0:3:FFFF}}! Which one will it\nbe?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B13}}*koklar*{{5:0}}\nBu kokuyu nerede olsa tanırım... {{5:2}}\nBu bir {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}!\n{{3:1:0700}}Orman çocuklarından{{5:0}} {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}\ntoplamışsın, değil mi?!\n\nBana {{0:3:0200}}Korok Tohumu{{0:3:FFFF}} verirsen{{5:0}} {{0:3:0200}}çantalarından{{0:3:FFFF}}\nbirini genişletirim! Hangisi olsun?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}*sniff sniff*{{5:0}}\n\n\n{{3:1:0900}}Aww...{{5:2}} You didn't bring me any\n{{0:3:0200}}Korok seeds{{0:3:FFFF}}{{5:0}}, did you?\n\n{{3:1:0001}}C'mon, boy!{{5:2}} Go find some{{5:0}} {{0:3:0200}}Korok seeds{{0:3:FFFF}}!\nThe forest children are hiding\neverywhere.\n♪Bring me some, and I'll expand your\n{{0:3:0200}}inventory{{0:3:FFFF}}!♪",
+      "tr": "{{3:1:0001}}*koklar*{{5:0}}\n\n\n{{3:1:0900}}Öf...{{5:2}} Bana hiç {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}{{5:0}}\ngetirmedin mi?\n\n{{3:1:0001}}Haydi ama delikanlı!{{5:2}} Git biraz{{5:0}}\n{{0:3:0200}}Korok Tohumu{{0:3:FFFF}} bul! Orman çocukları\nher yerde saklanıyor.\n♪Bana birkaç tane getir, {{0:3:0200}}envanterini{{0:3:FFFF}}\ngenişleteyim!♪"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Ohhh, I think I remember{{5:0}} the way back\nto Korok Forest!\n\n{{3:1:0700}}And it's all thanks to you!{{5:2}} I'll definitely\nmake it home to Korok Forest this time!\n\nI'll see you there. In Korok Forest!",
+      "tr": "{{3:1:0000}}Oooh, sanırım Korok Ormanı'na dönüş\nyolunu{{5:0}} hatırladım!\n\n{{3:1:0700}}Üstelik hepsi senin sayende!{{5:2}} Bu sefer\nkesinlikle Korok Ormanı'na varacağım!\n\nOrada görüşürüz. Korok Ormanı'nda!"
+    }
+  ]
+}

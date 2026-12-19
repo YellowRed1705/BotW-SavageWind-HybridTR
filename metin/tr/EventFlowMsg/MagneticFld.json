@@ -1,0 +1,235 @@
+{
+  "file": "EventFlowMsg/MagneticFld.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0002}}Greetings,{{5:0}} Hylian.{{5:1}} This is the {{0:3:0200}}northwest\ngate{{0:3:FFFF}} of Gerudo Town.{{5:1}} Feel free to admire\nit from the outside.\nBut don't attempt to cross its threshold.{{5:1}}\nTown law states voe like yourself are not\nallowed within these walls.\n{{3:1:0B00}}Though I must admit I'm impressed you\ngot here from the northwest.\n\n{{3:1:0A00}}Did you truly pass through that\n{{0:3:0000}}sandstorm {{0:3:FFFF}}to get here?{{1:4:000001000001}}",
+      "tr": "{{3:1:0002}}Selam,{{5:0}} Hylian.{{5:1}} Burası Gerudo\nKasabası'nın {{0:3:0200}}kuzeybatı kapısı{{0:3:FFFF}}.{{5:1}}\nDışarıdan dilediğin gibi seyredebilirsin.\nAma sakın eşikten içeri adım atmaya\nkalkma.{{5:1}} Kasaba kanunlarına göre senin\ngibi voe'lar bu surlardan giremez.\n{{3:1:0B00}}Yine de kuzeybatıdan buraya kadar\ngelebilmen etkileyici doğrusu.\n\n{{3:1:0A00}}Gerçekten o {{0:3:0000}}kum fırtınasından{{0:3:FFFF}} geçip\nmi geldin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_013",
+      "en": "{{3:1:0000}}Get caught in a Gerudo sandstorm,\nand you'll lose all sense of direction.\n\nThey often take even us Gerudo\nby surprise.\n\n{{3:1:0000}}But the danger of the sandstorms is\nprecisely why ancient peoples hid all\nmanner of treasure in the Gerudo Desert.{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Bir Gerudo kum fırtınasına yakalanırsan\ntüm yön duygunu kaybedersin.\n\nBizi, yani Gerudoları bile çoğu zaman\ngafil avlarlar.\n\n{{3:1:0000}}Ama kadim halkların türlü hazineleri\nGerudo Çölü'ne saklamasının sebebi de\ntam olarak bu kum fırtınalarının\ntehlikesidir.{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk_024",
+      "en": "{{3:1:0000}}Get caught in a Gerudo sandstorm,\nand you'll lose all sense of direction.\n\nThey often take even us Gerudo by\nsurprise.\n\n{{3:1:0000}}But the sandstorms are precisely why\nthieves hide in the desert...and why\nancient treasures remain undiscovered.{{1:5:0600020003000002}}",
+      "tr": "{{3:1:0000}}Bir Gerudo kum fırtınasına yakalanırsan\ntüm yön duygunu kaybedersin.\n\nBizi, yani Gerudoları bile çoğu zaman\ngafil avlarlar.\n\n{{3:1:0000}}Ama hırsızların çölde saklanmasının ve\nkadim hazinelerin hala keşfedilmemiş\nolmasının sebebi de bu kum fırtınalarıdır.{{1:5:0600020003000002}}"
+    },
+    {
+      "label": "Talk_014",
+      "en": "{{3:1:0000}}If you loiter around here, you might get\ncaught in a sandstorm.\n\nIt's safer within the walls of the city.\nGo loiter there.{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Buralarda oyalanırsan kum fırtınasına\nyakalanabilirsin.\n\nŞehir surlarının içi daha güvenli.\nGit orada oyalan.{{1:4:040005000001}}"
+    },
+    {
+      "label": "Talk_015",
+      "en": "{{3:1:0000}}If you loiter here, you might get caught\nin a sandstorm.\n\nIt's safe within the walls of the city,\nbut I can't let a voe like you inside.\n\nIf it's shelter you seek, you'll have to\nhead back to {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}.{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Buralarda oyalanırsan kum fırtınasına\nyakalanabilirsin.\n\nŞehir surlarının içi güvenli ama senin\ngibi bir voe'yu içeri alamam.\n\nSığınacak yer arıyorsan {{0:3:0200}}Kara Kara\nPazarı'na{{0:3:FFFF}} dönmen gerekecek.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Sandstorm?",
+      "tr": "Kum fırtınası mı?"
+    },
+    {
+      "label": "0005",
+      "en": "All right.",
+      "tr": "Pekala."
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0002}}Ah, a Hylian. This is the {{0:3:0200}}northwest gate{{0:3:FFFF}}\nof Gerudo Town. All vai are welcome.\n\nWe caution all travelers to avoid\nsandstorms.\n\nIf you're caught in a sandstorm, you'll\nlose your way. Even us Gerudo have\ntrouble navigating them.\n{{3:1:0000}}...Which is precisely why there are so\nmany stories about ancient cultures\nhiding their treasure in the desert.{{1:4:020003000001}}",
+      "tr": "{{3:1:0002}}Ah, bir Hylian. Burası Gerudo\nKasabası'nın {{0:3:0200}}kuzeybatı kapısı{{0:3:FFFF}}.\nTüm vai'ler hoş gelmiştir.\nHer gezgini kum fırtınalarından uzak\ndurmaları için uyarıyoruz.\n\nKum fırtınasına yakalanırsan yolunu\nkaybedersin. Biz Gerudolar bile\niçlerinde yön bulmakta zorlanırız.\n{{3:1:0000}}...Kadim uygarlıkların hazinelerini\nçöle sakladığına dair bu kadar hikaye\nolmasının sebebi de budur.{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk_028",
+      "en": "{{3:1:0002}}This is the {{0:3:0200}}northwest gate {{0:3:FFFF}}of\nGerudo Town. \n\nWe caution all travelers to avoid the\nsandstorms.\n\nIf you're caught in a sandstorm, you'll\nlose your way. Even us Gerudo have\ntrouble navigating them.\n{{3:1:0000}}The danger of the sandstorms makes\nthe desert the perfect hiding place for\nthieving bandits and priceless treasures.{{1:5:0600020003000002}}",
+      "tr": "{{3:1:0002}}Burası Gerudo Kasabası'nın\n{{0:3:0200}}kuzeybatı kapısı{{0:3:FFFF}}.\n\nHer gezgini kum fırtınalarından uzak\ndurmaları için uyarıyoruz.\n\nKum fırtınasına yakalanırsan yolunu\nkaybedersin. Biz Gerudolar bile\niçlerinde yön bulmakta zorlanırız.\n{{3:1:0000}}Kum fırtınalarının tehlikesi, çölü hem\nhaydutlar hem de paha biçilmez hazineler\niçin kusursuz bir saklanma yeri yapıyor.{{1:5:0600020003000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "That's right...",
+      "tr": "Öyle oldu..."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Talk_005",
+      "en": "{{3:1:0709}}No, that would be impossible...\n\n\n{{3:1:0000}}A Gerudo sandstorm has the\ntemperament of a raging stallion.\n\nWander into one, and you'll lose all\nsense of direction. Even us Gerudo are\nin a bind if one seizes upon us.\nI shudder to think what would happen\nto a Hylian in a sandstorm...\n\n{{3:1:0B00}}It would be utterly impossible for you to\nnavigate one.{{5:2}}\n\n{{3:1:0000}}And that's precisely why ancient cultures\nhid all manner of treasure in the\nGerudo Desert.{{1:4:020003000001}}",
+      "tr": "{{3:1:0709}}Yok canım, bu imkansız...\n\n\n{{3:1:0000}}Gerudo kum fırtınası azgın bir aygırın\nhuyuna benzer.\n\nİçine dalarsan tüm yön duygunu\nkaybedersin. Biz Gerudolar bile\nyakalandık mı zor duruma düşeriz.\nBir Hylian'ın kum fırtınasında ne hale\ndüşeceğini düşünmek bile istemiyorum...\n\n{{3:1:0B00}}İçinden yolunu bulup çıkman tamamen\nimkansız.{{5:2}}\n\n{{3:1:0000}}İşte tam da bu yüzden kadim uygarlıklar\ntürlü hazinelerini Gerudo Çölü'ne\nsaklamışlar.{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk_016",
+      "en": "{{3:1:0709}}No, that would be impossible...\n\n\n{{3:1:0000}}A Gerudo sandstorm has the\ntemperament of a raging stallion.\n\nWander into one, and you'll lose all\nsense of direction. Even us Gerudo are\nin a bind if one seizes upon us.\nI shudder to think what would happen\nto a Hylian in a sandstorm...\n\n{{3:1:0B00}}It would be utterly impossible for you to\nnavigate one.{{5:2}}\n\n{{3:1:0000}}And that's precisely why nefarious\npeople hide in the desert alongside all\nmanner of ancient treasure...{{1:5:0600020003000002}}",
+      "tr": "{{3:1:0709}}Yok canım, bu imkansız...\n\n\n{{3:1:0000}}Gerudo kum fırtınası azgın bir aygırın\nhuyuna benzer.\n\nİçine dalarsan tüm yön duygunu\nkaybedersin. Biz Gerudolar bile\nyakalandık mı zor duruma düşeriz.\nBir Hylian'ın kum fırtınasında ne hale\ndüşeceğini düşünmek bile istemiyorum...\n\n{{3:1:0B00}}İçinden yolunu bulup çıkman tamamen\nimkansız.{{5:2}}\n\n{{3:1:0000}}İşte tam da bu yüzden karanlık tipler,\nkadim hazinelerle birlikte çölde\nsaklanıyorlar...{{1:5:0600020003000002}}"
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0004}}Of course you didn't. A Gerudo\nsandstorm has the temperament of a\nraging stallion.\nIf you wander into one, you'll lose all\nsense of direction. Even us Gerudo are in\na bind if one seizes upon us.\nBut the ancients were able to use the\nstorms to their advantage. It's said they\nhid all manner of treasure here.{{1:4:020003000001}}",
+      "tr": "{{3:1:0004}}Elbette geçmedin. Gerudo kum fırtınası\nazgın bir aygırın huyuna benzer.\n\nİçine dalarsan tüm yön duygunu\nkaybedersin. Biz Gerudolar bile\nyakalandık mı zor duruma düşeriz.\nAma kadimler bu fırtınaları kendi\nlehlerine kullanmış. Burada türlü\nhazineler sakladıkları söylenir.{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk_031",
+      "en": "{{3:1:0004}}Of course you didn't. A Gerudo\nsandstorm has the temperament of a\ncornered wolf.\nIf you wander into one, you'll lose all\nsense of direction. Even us Gerudo are in\na bind if one seizes upon us.\nBut some use the storms to their\nadvantage. It's a perfect hiding place for\nthe unlawful...and for precious treasures.{{1:5:0600020003000002}}",
+      "tr": "{{3:1:0004}}Elbette geçmedin. Gerudo kum fırtınası\nköşeye sıkışmış bir kurdun huyuna benzer.\n\nİçine dalarsan tüm yön duygunu\nkaybedersin. Biz Gerudolar bile\nyakalandık mı zor duruma düşeriz.\nAma bazıları fırtınaları kendi lehine\nkullanıyor. Hem kanunsuzlar hem de\ndeğerli hazineler için kusursuz bir yer.{{1:5:0600020003000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Treasure?",
+      "tr": "Hazine mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0006",
+      "en": "Karusa Valley?",
+      "tr": "Karusa Vadisi mi?"
+    },
+    {
+      "label": "0007",
+      "en": "About that treasure...",
+      "tr": "O hazine hakkında..."
+    },
+    {
+      "label": "0008",
+      "en": "About the thieves...",
+      "tr": "Hırsızlar hakkında..."
+    },
+    {
+      "label": "Talk_017",
+      "en": "{{3:1:0004}}So you're the Hylian that Captain Teake\nwas talking about? The thieves' hideout\nis in {{0:3:0000}}Karusa Valley{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Yüzbaşı Teake'in bahsettiği Hylian sen\nmisin? Hırsızların sığınağı {{0:3:0000}}Karusa\nVadisi'nde{{0:3:FFFF}}."
+    },
+    {
+      "label": "Talk_020",
+      "en": "{{3:1:0006}}So you're the Hylian that Captain Teake\nwas talking about?\n\n{{3:1:0B01}}Interesting...\nI thought you'd be a vai...{{5:2}}\n\n{{3:1:0000}}Well, if you're going to lend a hand, \nit doesn't matter whether you're a vai or\na voe...{{5:2}}\nThe thieves' hideout is in {{0:3:0000}}Karusa Valley{{0:3:FFFF}}.",
+      "tr": "{{3:1:0006}}Yüzbaşı Teake'in bahsettiği Hylian sen\nmisin?\n\n{{3:1:0B01}}İlginç...\nSeni bir vai sanmıştım...{{5:2}}\n\n{{3:1:0000}}Eh, yardım edeceksen vai ya da voe\nolman fark etmez...{{5:2}}\n\nHırsızların sığınağı {{0:3:0000}}Karusa Vadisi'nde{{0:3:FFFF}}."
+    },
+    {
+      "label": "Talk_018",
+      "en": "{{3:1:0000}}You can't see {{0:3:0000}}Karusa Valley{{0:3:FFFF}} from here,\nbut it's in that direction.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Karusa Vadisi{{0:3:FFFF}} buradan görünmüyor ama\no tarafta."
+    },
+    {
+      "label": "Talk_019",
+      "en": "{{3:1:0004}}{{0:3:0000}}Karusa Valley{{0:3:FFFF}} runs deep into the\nhighlands and is longer than you'd\nexpect.\nIf you intend to go, you should take a\n{{0:3:0200}}sand seal{{0:3:FFFF}}.{{1:4:070003000001}}",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Karusa Vadisi{{0:3:FFFF}} yaylaların derinliklerine\nuzanır ve sandığından çok daha uzundur.\n\nGitmeye niyetliysen yanına bir\n{{0:3:0200}}kum foku{{0:3:FFFF}} almalısın.{{1:4:070003000001}}"
+    },
+    {
+      "label": "Talk_022",
+      "en": "{{3:1:0004}}{{0:3:0000}}Karusa Valley{{0:3:FFFF}} runs deep into the\nhighlands and is longer than you'd\nexpect.\nIf you intend to go, you should take a\n{{0:3:0200}}sand seal{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Karusa Vadisi{{0:3:FFFF}} yaylaların derinliklerine\nuzanır ve sandığından çok daha uzundur.\n\nGitmeye niyetliysen yanına bir\n{{0:3:0200}}kum foku{{0:3:FFFF}} almalısın."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0000}}Having said that, I don't really know the\ndetails either.",
+      "tr": "{{3:1:0000}}Bunu dedim ama ben de ayrıntıları pek\nbilmiyorum doğrusu."
+    },
+    {
+      "label": "Talk_008",
+      "en": "{{3:1:0000}}There are {{0:3:0000}}statues of swordswomen{{0:3:FFFF}}\nscattered across Gerudo Desert.{{5:2}}\nThey're remnants of ages long past.",
+      "tr": "{{3:1:0000}}Gerudo Çölü'nün dört bir yanına\ndağılmış {{0:3:0000}}kılıçlı kadın heykelleri{{0:3:FFFF}} vardır.\n{{5:2}}Çok eski çağlardan kalma kalıntılar."
+    },
+    {
+      "label": "Talk_009",
+      "en": "{{3:1:0004}}People talk about the statues pointing to\nthe hiding place of ancient treasure...{{5:2}}\nbut that's just superstition.\nEven if it was true, there are dangerous\nmonsters in the sandstorms.\nI wouldn't risk it.",
+      "tr": "{{3:1:0004}}Heykellerin kadim bir hazinenin\nsaklandığı yeri işaret ettiği söylenir...\n{{5:2}}ama o sadece bir hurafe.\nDoğru olsa bile kum fırtınalarının\niçinde tehlikeli canavarlar var.\nBen riske girmezdim."
+    },
+    {
+      "label": "Talk_021",
+      "en": "{{3:1:0004}}People talk about the statues pointing to\nthe hiding place of ancient treasure...but{{5:2}}\nthat's probably just superstition.\nEven if it were true, the sandstorms are\nfull of dangerous monsters.\nI'd stay far away if I were you.{{1:4:080003000001}}",
+      "tr": "{{3:1:0004}}Heykellerin kadim bir hazinenin\nsaklandığı yeri işaret ettiği söylenir...\nama{{5:2}} muhtemelen sadece bir hurafe.\nDoğru olsa bile kum fırtınaları\ntehlikeli canavarlarla dolu.\nYerinde olsam uzak dururdum.{{1:4:080003000001}}"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0004}}There aren't even many Gerudo who\nwould risk being caught in a sandstorm.\nYou should keep your distance.",
+      "tr": "{{3:1:0004}}Kum fırtınasına yakalanma riskini göze\nalacak Gerudo bile azdır.\nUzak durmalısın."
+    },
+    {
+      "label": "Talk_023",
+      "en": "{{3:1:0002}}If you want to take a {{0:3:0200}}sand seal{{0:3:FFFF}}, you\ncan get one from the {{0:3:0200}}seal rental shop{{0:3:FFFF}}\nout back.\nAsk the shopkeeper for the details.",
+      "tr": "{{3:1:0002}}{{0:3:0200}}Kum foku{{0:3:FFFF}} almak istersen arka taraftaki\n{{0:3:0200}}kum foku kiralama dükkanından{{0:3:FFFF}}\nbulabilirsin.\nAyrıntıları dükkan sahibine sor."
+    },
+    {
+      "label": "Talk_032",
+      "en": "{{3:1:0004}}Oh, sorry. I forgot that you're a voe.\n\n\nIf you want to get to {{0:3:0000}}Karusa Valley{{0:3:FFFF}}\nquickly, you can just catch one of the\n{{0:3:0200}}sand seals {{0:3:FFFF}}around here.",
+      "tr": "{{3:1:0004}}Ah, pardon. Voe olduğunu unutmuşum.\n\n\n{{0:3:0000}}Karusa Vadisi'ne{{0:3:FFFF}} çabuk ulaşmak\nistiyorsan buralardaki {{0:3:0200}}kum foklarından{{0:3:FFFF}}\nbirini yakalayabilirsin."
+    },
+    {
+      "label": "Talk_025",
+      "en": "{{3:1:0406}}I heard that a Hylian recovered the\n{{0:3:0200}}Thunder Helm {{0:3:FFFF}}from the thieves.\nWas that you?",
+      "tr": "{{3:1:0406}}Duyduğuma göre {{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}}\nhırsızlardan bir Hylian geri almış.\nO sen miydin?"
+    },
+    {
+      "label": "Talk_026",
+      "en": "{{3:1:0B00}}I would have joined you in the fight, but\nI couldn't leave my post.\n\n{{3:1:0000}}Still, the treasure of the Gerudo has\nreturned! After my shift, I shall celebrate\nat the canteen.",
+      "tr": "{{3:1:0B00}}Savaşta sana katılmak isterdim ama\ngörev yerimi terk edemedim.\n\n{{3:1:0000}}Yine de Gerudoların hazinesi geri döndü!\nNöbetim bitince bunu kantinde\nkutlayacağım."
+    },
+    {
+      "label": "Talk_010",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk_011",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Talk_012",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "near00",
+      "en": "The storms still rage...",
+      "tr": "Fırtınalar hala dinmedi..."
+    },
+    {
+      "label": "Sinjyu_Normal_001",
+      "en": "{{3:1:0B00}}I couldn't get a good look at the {{0:3:0200}}Divine\nBeast{{0:3:FFFF}} from here anyway, but I'm glad it's\ngone.\n{{3:1:0000}}Now, if we could only do something\nabout the monsters and sandstorms.\n\nWithout those, I'd be able to find all of\nthat treasure hidden out in the desert!\n\n{{3:1:0709}}If the legends are true, that is...{{1:4:020003000001}}",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} buradan zaten pek\ngöremiyordum ama gitmesine sevindim.\n\n{{3:1:0000}}Şimdi bir de canavarlara ve kum\nfırtınalarına bir çare bulabilsek.\n\nOnlar olmasa çölde saklı tüm o\nhazineleri bulabilirdim!\n\n{{3:1:0709}}Tabii efsaneler doğruysa...{{1:4:020003000001}}"
+    },
+    {
+      "label": "Sinjyu_Normal_002",
+      "en": "{{3:1:0104}}Now that the Divine Beast is gone,\nmaybe things will go back to normal\naround here.\nNot that it bothered me much. I couldn't\nreally even see the Divine Beast from my\npost here.\nBut now that the Divine Beast is gone...\n\n\n{{3:1:0700}}The {{0:3:0200}}sand-seal races {{0:3:FFFF}}should start up\nagain!\n\nIt's been too long since I've seen the\nchampion strut her stuff.\n\nMaybe I'll head over there after work...{{1:4:0A0003000001}}",
+      "tr": "{{3:1:0104}}İlahi Canavar gittiğine göre buralarda\nher şey normale döner belki.\n\nGerçi beni pek rahatsız etmiyordu.\nBuradaki görev yerimden İlahi Canavar'ı\ndüzgün göremiyordum bile.\nAma İlahi Canavar gittiğine göre...\n\n\n{{3:1:0700}}{{0:3:0200}}Kum foku yarışları{{0:3:FFFF}} yeniden başlar artık!\n\n\nŞampiyonun hünerlerini sergilemesini\nizlemeyeli çok oldu.\n\nBelki iş çıkışı oraya uğrarım...{{1:4:0A0003000001}}"
+    },
+    {
+      "label": "0010",
+      "en": "Sand-seal races?",
+      "tr": "Kum foku yarışları mı?"
+    },
+    {
+      "label": "Sinjyu_Female_001",
+      "en": "{{3:1:0B00}}I couldn't get a good look at the {{0:3:0200}}Divine\nBeast{{0:3:FFFF}} from here anyway, but I'm glad it's\ngone.\n{{3:1:0000}}Now, if we could only do something\nabout the monsters and sandstorms.\n\nWithout those, I'd be able to find all of\nthat treasure hidden out in the desert!\n\nIf the legends are true, that is...{{1:4:020003000001}}",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} buradan zaten pek\ngöremiyordum ama gitmesine sevindim.\n\n{{3:1:0000}}Şimdi bir de canavarlara ve kum\nfırtınalarına bir çare bulabilsek.\n\nOnlar olmasa çölde saklı tüm o\nhazineleri bulabilirdim!\n\nTabii efsaneler doğruysa...{{1:4:020003000001}}"
+    },
+    {
+      "label": "Sinjyu_Female_002",
+      "en": "{{3:1:0000}}The Divine Beast is gone, so the\n{{0:3:0200}}sand-seal races {{0:3:FFFF}}should be starting\nup again.{{5:2}}\n{{3:1:0000}}It's been too long since I've seen the\nchampion strut her stuff.\n\nMaybe I'll head over there after work...{{1:4:0A0003000001}}",
+      "tr": "{{3:1:0000}}İlahi Canavar gittiğine göre {{0:3:0200}}kum foku\nyarışları{{0:3:FFFF}} yakında yeniden başlar.{{5:2}}\n\n{{3:1:0000}}Şampiyonun hünerlerini sergilemesini\nizlemeyeli çok oldu.\n\nBelki iş çıkışı oraya uğrarım...{{1:4:0A0003000001}}"
+    },
+    {
+      "label": "Talk_006",
+      "en": "{{3:1:0004}}If you go around Gerudo Town along\nthis wall from the back, you'll see a gate\nwith red fabric on it.\nThat's the {{0:3:0200}}sand-seal race {{0:3:FFFF}}course.\nIt's outside the town, so vai and\nvoe can participate.\n{{3:1:0700}}The {{0:3:0200}}sand-seal race {{0:3:FFFF}}is a traditional\nGerudo competition. The champion may\neven be there right now!",
+      "tr": "{{3:1:0004}}Bu sur boyunca Gerudo Kasabası'nın\narkasından dolanırsan üzerinde kırmızı\nkumaş olan bir kapı göreceksin.\nOrası {{0:3:0200}}kum foku yarışı{{0:3:FFFF}} parkuru.\nKasabanın dışında olduğu için hem\nvai'ler hem voe'lar katılabilir.\n{{3:1:0700}}{{0:3:0200}}Kum foku yarışı{{0:3:FFFF}} geleneksel bir Gerudo\nmüsabakasıdır. Şampiyon şu an bile\norada olabilir!"
+    },
+    {
+      "label": "Talk_029",
+      "en": "{{3:1:0004}}I'm glad that the Divine Beast is gone,\nbut we still have monsters and\nsandstorms to deal with.\nMake no mistake—the desert still hides\nperil between every dune. Tread lightly.",
+      "tr": "{{3:1:0004}}İlahi Canavar'ın gitmesine sevindim ama\nhala uğraşmamız gereken canavarlar ve\nkum fırtınaları var.\nYanılma, çöl hala her kumulun ardında\ntehlike saklıyor. Adımlarını dikkatli at."
+    },
+    {
+      "label": "Talk_030",
+      "en": "{{3:1:0004}}Make no mistake—the desert hides peril\nbetween every dune. Tread lightly.",
+      "tr": "{{3:1:0004}}Yanılma, çöl her kumulun ardında\ntehlike saklıyor. Adımlarını dikkatli at."
+    }
+  ]
+}

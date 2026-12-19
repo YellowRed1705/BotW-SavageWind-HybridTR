@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_oasis024.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis024_001",
+      "en": "{{3:1:0000}}Sorry, but in Gerudo Town it is tradition\nthat voe are not permitted entry. We\nhonor that tradition very strictly.\nIf you need to prepare for a journey, you\nshould head to{{0:3:0200}} {{0:3:FFFF}}the oasis near the\ndesert's entrance, {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Kusura bakma ama Gerudo Kasabası'nda\nvoe'ların içeri girmemesi gelenektir.\nBu geleneğe sıkı sıkıya bağlıyız.\nYolculuğa hazırlanman gerekiyorsa{{0:3:0200}} {{0:3:FFFF}}çölün\ngirişindeki vahaya, {{0:3:0200}}Kara Kara Pazarı'na{{0:3:FFFF}}\ngitmelisin.{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sorry, \"boe\"?",
+      "tr": "Pardon, \"boe\" mu?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_oasis024_002",
+      "en": "{{3:1:0510}}Sorry, but {{0:3:0200}}voe{{0:3:FFFF}} are not allowed in town.\nIf you need to make preparations for\nyour journey, you can do so elsewhere.\n{{3:1:0000}}Try {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}, the oasis at the\nentrance of the desert. {{0:3:0200}}Voe{{0:3:FFFF}} are welcome\nthere.{{1:4:000001000001}}",
+      "tr": "{{3:1:0510}}Kusura bakma ama kasabaya {{0:3:0200}}voe{{0:3:FFFF}} giremez.\nYolculuğun için hazırlanman gerekiyorsa\nbunu başka bir yerde yapabilirsin.\n{{3:1:0000}}Çölün girişindeki vaha olan {{0:3:0200}}Kara Kara\nPazarı'na{{0:3:FFFF}} git. {{0:3:0200}}Voe'lar{{0:3:FFFF}} oraya\ngirebilir.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_oasis024_003",
+      "en": "{{3:1:0000}}This is {{0:3:0200}}Gerudo Town{{0:3:FFFF}}, Hyrule's largest\ntrade hub.\n\nOnly {{0:3:0200}}vai{{0:3:FFFF}} are permitted entry within the\nwalls, and we're constantly on alert for\nanyone who looks suspicious.{{1:4:020001000001}}",
+      "tr": "{{3:1:0000}}Burası Hyrule'un en büyük ticaret\nmerkezi {{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}}.\n\nSurlardan içeri sadece {{0:3:0200}}vai'ler{{0:3:FFFF}}\ngirebilir ve şüpheli görünen herkese\nkarşı her an tetikteyiz.{{1:4:020001000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Sorry, \"bai\"?",
+      "tr": "Pardon, \"bai\" mi?"
+    },
+    {
+      "label": "Npc_oasis024_004",
+      "en": "{{3:1:0002}}This place is famous for its bustling\ntrade, but also for our unusual rule\nallowing only {{0:3:0200}}vai{{0:3:FFFF}} into the town.\nWe're constantly on the lookout for\nanyone suspicious, so you can rest\neasy here.{{1:4:020001000001}}",
+      "tr": "{{3:1:0002}}Burası hareketli ticaretiyle olduğu\nkadar sadece {{0:3:0200}}vai'leri{{0:3:FFFF}} içeri alan sıra\ndışı kuralıyla da ünlüdür.\nŞüpheli kişilere karşı her an\ntetikteyiz, burada için rahat olsun.{{1:4:020001000001}}"
+    },
+    {
+      "label": "Npc_oasis024_008",
+      "en": "{{3:1:0800}}Not \"bai\"!{{5:1}} {{0:3:0200}}Vai{{0:3:FFFF}}!\n\n\n{{3:1:0000}}Bite your bottom lip as you say it.\nIt translates to \"woman\" in your\nlanguage.\nSo long as we're on the subject, {{0:3:0200}}voe{{0:3:FFFF}} is\nour word for \"man.\"\n\nIf you plan to stay awhile, you'd do well\nto learn the language.",
+      "tr": "{{3:1:0800}}\"Bai\" değil!{{5:1}} {{0:3:0200}}Vai{{0:3:FFFF}}!\n\n\n{{3:1:0000}}Söylerken alt dudağını hafifçe ısır.\nSizin dilinizde \"kadın\" demektir.\n\nKonusu açılmışken, {{0:3:0200}}voe{{0:3:FFFF}} da bizim\ndilimizde \"erkek\" demektir.\n\nBir süre kalacaksan dilimizi öğrenmen\niyi olur."
+    },
+    {
+      "label": "Npc_oasis024_009",
+      "en": "{{3:1:0800}}Not \"boe\"! {{0:3:0200}}Voe{{0:3:FFFF}}!\n\n\n{{3:1:0000}}Bite your bottom lip as you say it.\nIt translates as \"man\" in your language.\n\nSo long as we're on the subject, {{0:3:0200}}vai{{0:3:FFFF}} is\nour word for \"woman.\" What do you\nthink? Pretty easy to remember?",
+      "tr": "{{3:1:0800}}\"Boe\" değil! {{0:3:0200}}Voe{{0:3:FFFF}}!\n\n\n{{3:1:0000}}Söylerken alt dudağını hafifçe ısır.\nSizin dilinizde \"erkek\" demektir.\n\nKonusu açılmışken, {{0:3:0200}}vai{{0:3:FFFF}} da bizim\ndilimizde \"kadın\" demektir. Ne dersin?\nAkılda tutması kolay değil mi?"
+    },
+    {
+      "label": "Npc_oasis024_010",
+      "en": "{{3:1:0004}}Since you're here, it might be worth it\nto learn some Gerudo words, right?\n\"Good-bye\" is {{0:3:0200}}sav'orq{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Hazır buradasın, birkaç Gerudo kelimesi\nöğrenmeye değer, değil mi? \"Hoşça kal\"\ndemek {{0:3:0200}}sav'orq{{0:3:FFFF}} olur."
+    },
+    {
+      "label": "Npc_oasis024_005",
+      "en": "{{3:1:0000}}{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{3:1:0000}}{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "Npc_oasis024_006",
+      "en": "{{3:1:0000}}{{4:1:19CD}}Sav'otta.",
+      "tr": "{{3:1:0000}}{{4:1:19CD}}Sav'otta."
+    },
+    {
+      "label": "Npc_oasis024_011",
+      "en": "{{3:1:0000}}{{4:1:1BCD}}Sav'saaba.",
+      "tr": "{{3:1:0000}}{{4:1:1BCD}}Sav'saaba."
+    },
+    {
+      "label": "Npc_oasis024_Near001",
+      "en": "{{3:1:0800}}Freeze!{{5:2}} Where do you think you're\ngoing?!{{5:2}}{{4:1:0CCD}} Not into town—that's for sure!\nNo voe allowed. {{5:0}}Off with you!",
+      "tr": "{{3:1:0800}}Dur!{{5:2}} Nereye gittiğini sanıyorsun?!{{5:2}}\n{{4:1:0CCD}}Kasabaya değil, orası kesin!\nVoe giremez. {{5:0}}Hadi yaylan!"
+    },
+    {
+      "label": "Sinjyu_Normal_001",
+      "en": "{{3:1:0000}}The chief has calmed the {{0:3:0200}}Divine Beast{{0:3:FFFF}}.\nThe town can finally rest easy with that\nthreat handled...\nI'm sure we'll see more business traffic\ngoing in and out than we have in a\nwhile, too.\nWhich means I have to be extra diligent\nin keeping voe from slipping into town\nwith the crowds!",
+      "tr": "{{3:1:0000}}Şef {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} sakinleştirdi.\nO tehdit ortadan kalktığına göre kasaba\nsonunda rahat bir nefes alabilir...\nYakında eskisinden çok daha fazla\nticaret trafiği olacaktır.\n\nBu da kalabalığa karışıp sızmaya\nçalışan voe'lara karşı daha da dikkatli\nolmam gerektiği anlamına geliyor!"
+    },
+    {
+      "label": "Sinjyu_Female_001",
+      "en": "{{3:1:0100}}The chief has calmed the {{0:3:0200}}Divine Beast{{0:3:FFFF}}.\nThe town can finally rest easy with that\nthreat handled...\nNow you can truly relax in town.\nFeel free to come inside.",
+      "tr": "{{3:1:0100}}Şef {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} sakinleştirdi.\nO tehdit ortadan kalktığına göre kasaba\nsonunda rahat bir nefes alabilir...\nArtık kasabada gönül rahatlığıyla\ngezebilirsin. Buyur içeri."
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "Ooo, that helm...",
+      "tr": "Ooo, o miğfer..."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "file": "DemoMsg/Demo019_0.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "I'm good to go.",
+      "tr": "Ben hazırım."
+    },
+    {
+      "label": "0001",
+      "en": "I need to prepare.",
+      "tr": "Hazırlanmam gerek."
+    },
+    {
+      "label": "0002",
+      "en": "Back to Flight Range.",
+      "tr": "Uçuş Alanı'na dönelim."
+    },
+    {
+      "label": "0003",
+      "en": "Let's fall back.",
+      "tr": "Geri çekilelim."
+    },
+    {
+      "label": "0004",
+      "en": "Let's keep going.",
+      "tr": "Devam edelim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0020}}Man...{{5:0}} Are you OK to keep going?{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0020}}Of...{{5:0}} Devam edebilecek misin?{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}All right. Take out those {{0:3:0000}}cannons{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Pekala. Şu {{0:3:0000}}topları{{0:3:FFFF}} indir!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}Got that. Watch yourself!",
+      "tr": "{{3:1:0600}}Anlaşıldı. Kendine dikkat et!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Understood.{{5:0}} Let's head back to the\nground for a bit.",
+      "tr": "{{3:1:0000}}Anlaşıldı.{{5:0}} Bir süreliğine yere\ninelim."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Are you OK to keep going?{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0000}}Devam edebilecek misin?{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:000C}}Hey, what's going on?{{5:2}}\nYou really want to go back?{{1:4:030004000102}}",
+      "tr": "{{3:1:000C}}Hey, ne oluyor?{{5:2}}\nGerçekten geri dönmek mi istiyorsun?{{1:4:030004000102}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}So you're OK to keep going?{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0000}}Yani devam edebileceksin, öyle mi?{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0020}}Looks like the weather is not on our side.{{5:2}}\nAre you all set for {{0:3:0200}}cold protection{{0:3:FFFF}}?{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0020}}Görünüşe göre hava bizden yana değil.{{5:2}}\n{{0:3:0200}}Soğuk koruman{{0:3:FFFF}} tam mı?{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0020}}You're all out of {{0:3:0200}}bows{{0:3:FFFF}}?!{{5:1}}\nLet's head back for now.",
+      "tr": "{{3:1:0020}}Hiç {{0:3:0200}}yayın{{0:3:FFFF}} kalmadı mı?!{{5:1}}\nŞimdilik geri dönelim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0020}}You're out of {{0:3:0200}}bomb arrows{{0:3:FFFF}}?!{{5:1}}\nLet's head back for now.",
+      "tr": "{{3:1:0020}}Hiç {{0:3:0200}}bomba okun{{0:3:FFFF}} kalmadı mı?!{{5:1}}\nŞimdilik geri dönelim."
+    }
+  ]
+}

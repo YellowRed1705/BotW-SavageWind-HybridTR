@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_GoronCamp.msbt",
+  "entries": [
+    {
+      "label": "QL_GoronCamp_Name",
+      "en": "The Gut Check Challenge",
+      "tr": "Yürek Sınaması"
+    },
+    {
+      "label": "QL_GoronCamp_Desc",
+      "en": "You signed on for the hard-core training\nregimen of the three Goron Blood Brothers.\n\nThey call it the {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}}!\n\nTalk to Bayge when you're ready.",
+      "tr": "Üç Goron Kan Kardeşinin zorlu eğitim\nprogramına katıldın.\n\nBuna {{0:3:0000}}Yürek Sınaması{{0:3:FFFF}} diyorlar!\n\nHazır olduğunda Bayge ile konuş."
+    },
+    {
+      "label": "QL_GoronCamp_GameReady",
+      "en": "\"Stop checking your adventure log and start\nchecking your gut, brother. Go on! Hurry up\nand climb that cliff!\"\n-Bayge",
+      "tr": "\"Macera günlüğüne bakıp durmayı bırak da\nyüreğini yokla, kardeş. Hadi! Çabuk ol da\nşu yamaca tırman!\"\n-Bayge"
+    },
+    {
+      "label": "QL_GoronCamp_ResetGame",
+      "en": "Wh-what are you lookin' at all these words for,\nbrother?! These words shouldn't even be here!\nYou better report this to a supervisor\nimmediately!!!",
+      "tr": "N-ne diye bütün bu yazılara bakıp duruyorsun,\nkardeş?! Bu yazıların burada olmaması bile\ngerekiyor! Bunu derhal bir yetkiliye bildirsen\niyi edersin!!!"
+    },
+    {
+      "label": "QL_GoronCamp_Finish",
+      "en": "You showed the Goron brothers your grit knows\nno bounds, brother! You even passed the\nGut Check Challenge in one piece.\n\nImpressed with your performance, the Goron\nBlood Brothers let you through to the ancient\nshrine. They also invited you to challenge the\neven gutsier version of the course.",
+      "tr": "Goron kardeşlere azminin sınır tanımadığını\ngösterdin, kardeş! Yürek Sınaması'nı bile tek\nparça halinde geçtin.\n\nGösterdiğin performanstan etkilenen Goron Kan\nKardeşleri kadim tapınağa geçmene izin verdi.\nAyrıca parkurun daha da yürek isteyen sürümünü\ndenemeye seni davet ettiler."
+    }
+  ]
+}

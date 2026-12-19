@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_Hunters_Lost.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0510}}I wonder if {{0:3:0000}}bone horses{{0:3:FFFF}} are a real\nthing...{{5:0}} I'd have to see it to believe it,\nbut I really don't like cold places, so...",
+      "tr": "{{3:1:0510}}{{0:3:0000}}Kemik atlar{{0:3:FFFF}} gerçekten var mı\nacaba...{{5:0}} Görmeden inanmam ama\nsoğuk yerleri de hiç sevmem ki..."
+    },
+    {
+      "label": "Talk_000_slp",
+      "en": "{{3:1:0522}}I'm so tired... I've been thinking about\n{{0:3:0000}}bone horses{{0:3:FFFF}} all day.\n\nI've got the info, but I'm all done for\ntoday, I think...",
+      "tr": "{{3:1:0522}}Çok yorgunum... Bütün gün {{0:3:0000}}kemik\natları{{0:3:FFFF}} düşündüm.\n\nBilgi bende ama bugünlük benden bu\nkadar sanırım..."
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0000}}If you're seeking the best information in\nHyrule, I, {{0:3:0200}}Juannelle{{0:3:FFFF}}, know everything\nthere is to know! You're...Link, right?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Hyrule'daki en iyi bilgileri arıyorsan,\nben {{0:3:0200}}Juannelle{{0:3:FFFF}}, bilinmesi gereken her\nşeyi bilirim! Sen... Link'sin, değil mi?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "That's me!",
+      "tr": "Ta kendisi!"
+    },
+    {
+      "label": "0001",
+      "en": "That's Mr. Link to you.",
+      "tr": "Senin için Bay Link."
+    },
+    {
+      "label": "0002",
+      "en": "Never heard of him.",
+      "tr": "Hiç duymadım."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0700}}I love when I get a straightforward,\nhonest answer!",
+      "tr": "{{3:1:0700}}Açık ve dürüst cevaplara bayılırım!"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0B00}}Cute...",
+      "tr": "{{3:1:0B00}}Ne sevimli..."
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0800}}Don't try to act coy with {{0:3:0200}}Juannelle{{0:3:FFFF}}!",
+      "tr": "{{3:1:0800}}{{0:3:0200}}Juannelle'e{{0:3:FFFF}} karşı naz yapmaya kalkma!"
+    },
+    {
+      "label": "Talk_005",
+      "en": "{{3:1:0B00}}Hmm... Sorry, guess I was mistaken.",
+      "tr": "{{3:1:0B00}}Hım... Kusura bakma, yanılmışım demek."
+    },
+    {
+      "label": "Talk_100",
+      "en": "{{3:1:0006}}Beedle is so very timid...",
+      "tr": "{{3:1:0006}}Beedle ne kadar da ürkek..."
+    },
+    {
+      "label": "Talk_200",
+      "en": "{{3:1:0022}}I'm so sleepy.{{5:0}}\n*yawn*",
+      "tr": "{{3:1:0022}}Uykum geldi.{{5:0}}\n*esner*"
+    },
+    {
+      "label": "Talk_201",
+      "en": "{{3:1:020D}}I hope you realize how rude it is to wake\nme up when I'm trying to sleep...\n\nI'll forgive you, though. You clearly are\ndesperate for the kind of info only\nI can provide!",
+      "tr": "{{3:1:020D}}Uyumaya çalışırken beni uyandırmanın\nne kadar kaba bir davranış olduğunu\nfarkındasındır umarım...\nYine de affediyorum. Sadece benim\nsunabileceğim bilgilere çok ihtiyacın\nolduğu belli!"
+    },
+    {
+      "label": "Talk_300",
+      "en": "{{3:1:0001}}Soooo, what do you wanna know?\n\n\nI have info on the pitch-black ruins\nand on what's at the far edge of the\nHebra Mountains.{{1:5:0A000B000C000002}}",
+      "tr": "{{3:1:0001}}Eee, ne öğrenmek istiyorsun?\n\n\nZifiri karanlık harabeler ve Hebra\nDağları'nın en uzak ucunda ne olduğu\nhakkında bilgim var.{{1:5:0A000B000C000002}}"
+    },
+    {
+      "label": "Talk_301",
+      "en": "{{3:1:0B00}}Light is unable to enter these ruins for\nsome reason. It's said that you can't see\nan inch ahead, even during the day!\nThere must be some mysterious power\nbehind this phenomenon, don't\nyou think?\nI can only wonder at what's hiding within\nthose ruins... {{5:0}}But finding whatever it is\nwould certainly make you famous!\n{{3:1:0604}}Where is it?{{5:2}} It should be past\n{{0:3:0200}}Mount Drena{{0:3:FFFF}} if you're heading toward\nthe {{0:3:0200}}Eldin Mountains{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Nedense bu harabelere ışık girmiyor.\nGündüz vakti bile bir karış önünü\ngöremediğin söyleniyor!\nBu olayın ardında gizemli bir güç\nolmalı, sence de öyle değil mi?\n\nO harabelerde ne saklı merak ediyorum...{{5:0}}\nAma her neyse, onu bulmak seni kesin\nünlü yapar!\n{{3:1:0604}}Nerede mi?{{5:2}} {{0:3:0200}}Eldin Dağları'na{{0:3:FFFF}} doğru\ngiderken {{0:3:0200}}Drena Dağı'nı{{0:3:FFFF}} geçince olmalı."
+    },
+    {
+      "label": "Talk_310",
+      "en": "{{3:1:0004}}There was an adventurer who pledged\nto journey to the northwesternmost\npart of Hyrule...\nTo the very edge of the \nHebra Mountains.\n\nThis adventurer went north of the\nmountain range as far as possible and\nthen west...\nHowever, steep cliffs and {{0:3:0000}}raging winds{{0:3:FFFF}}\nstood in the way. The adventurer was\nforced to turn back.\nUpon returning, I posed a question to\nthe adventurer. I said, \"Why go so\nfar out there?\"\n{{3:1:0417}}\"Because I wanted to know what was\nthere!\" was the adventurer's reply.\n\n{{3:1:0001}}I must admit, I don't think that'd be\nenough for me. I can't believe someone\nwould want to go into the cold unknown.",
+      "tr": "{{3:1:0004}}Hyrule'un en kuzeybatı ucuna gitmeye\nand içmiş bir maceracı vardı...\n\nTa Hebra Dağları'nın en ucuna.\n\n\nBu maceracı sıradağların kuzeyinden\ngidebildiği kadar gidip sonra batıya\ndönmüş...\nAncak sarp kayalıklar ve {{0:3:0000}}azgın rüzgarlar{{0:3:FFFF}}\nyolunu kesmiş. Maceracı geri dönmek\nzorunda kalmış.\nDöndüğünde ona bir soru sordum.\n\"Neden o kadar uzağa gittin?\" dedim.\n\n{{3:1:0417}}\"Çünkü orada ne olduğunu bilmek\nistedim!\" diye cevap verdi.\n\n{{3:1:0001}}İtiraf etmeliyim, bu benim için yeterli\nolmazdı. Birinin o soğuk bilinmezliğe\ngitmek istemesine inanamıyorum."
+    },
+    {
+      "label": "Talk_320",
+      "en": "See ya.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0010",
+      "en": "Tell me about the ruins.",
+      "tr": "Harabeleri anlat."
+    },
+    {
+      "label": "0011",
+      "en": "The far edge, eh?",
+      "tr": "En uzak uç ha?"
+    },
+    {
+      "label": "0012",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "LookPicture",
+      "en": "{{3:1:0A07}}Wha—? {{5:1}}This is the {{0:3:0000}}bony horse{{0:3:FFFF}}?\nThat {{0:3:0200}}Stalhorse{{0:3:FFFF}}... {{5:0}}It's a monster!\n\n{{3:1:0000}}The sight of this is going to haunt my\ndreams for weeks...{{5:1}} But the picture is\nstill amazing!",
+      "tr": "{{3:1:0A07}}Ne?! {{5:1}}{{0:3:0000}}Kemik at{{0:3:FFFF}} bu mu?\nO {{0:3:0200}}İskelet At{{0:3:FFFF}}... {{5:0}}Bu bir canavar!\n\n{{3:1:0000}}Bunun görüntüsü haftalarca rüyalarıma\ngirecek...{{5:1}} Ama fotoğraf yine de harika!"
+    }
+  ]
+}

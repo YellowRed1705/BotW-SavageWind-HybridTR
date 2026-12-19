@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaBridgeHatago002.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:070B}}{{0:2:7D00}}BOOM BOOM!\nBAM BAM!{{0:2:6400}}{{1:4:000001000001}}",
+      "tr": "{{3:1:070B}}{{0:2:7D00}}GÜM GÜM!\nBAM BAM!{{0:2:6400}}{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Uh... What?",
+      "tr": "Şey... Ne?"
+    },
+    {
+      "label": "0001",
+      "en": "BOOM BAM!",
+      "tr": "GÜM BAM!"
+    },
+    {
+      "label": "0002",
+      "en": "I'm sure it does.",
+      "tr": "Eminim öyledir."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A00}}Buddy, you don't know?!{{5:0}}\nThe BOOM-BAM GHOST of\n{{0:3:0200}}Tabantha Great Bridge{{0:3:FFFF}}!\nUnder the bridge, at the bottom of the\nvalley, there's a ghost that makes weird\nnoises like \"BOOM-BAM BOOM-BAM!\"\n{{3:1:0001}}Just listen and you'll hear it.{{5:2}}\n...Huh?{{5:2}} It stopped...\n\n{{3:1:0513}}Maybe the Boom-Bam Ghost is taking\na nap.",
+      "tr": "{{3:1:0A00}}Dostum, bilmiyor musun?!{{5:0}}\n{{0:3:0200}}Büyük Tabantha Köprüsü'nün{{0:3:FFFF}} GÜM-BAM\nHAYALETİ!\nKöprünün altında, vadinin dibinde\n\"GÜM-BAM GÜM-BAM!\" diye tuhaf sesler\nçıkaran bir hayalet var!\n{{3:1:0001}}Dinle bak, duyacaksın.{{5:2}}\n...Ha?{{5:2}} Durdu...\n\n{{3:1:0513}}Belki de Güm-Bam Hayaleti kestiriyordur."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0701}}{{0:2:7D00}}BOOM-BAM! BOOM-BAM!{{0:2:6400}}",
+      "tr": "{{3:1:0701}}{{0:2:7D00}}GÜM-BAM! GÜM-BAM!{{0:2:6400}}"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0010}}I wonder if the Boom-Bam Ghost of\n{{0:3:0200}}Tabantha Great Bridge {{0:3:FFFF}}likes the rain...{{1:4:000002000001}}",
+      "tr": "{{3:1:0010}}Acaba {{0:3:0200}}Büyük Tabantha Köprüsü'nün{{0:3:FFFF}}\nGüm-Bam Hayaleti yağmuru seviyor\nmudur...{{1:4:000002000001}}"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0B12}}You think so? I'm worried about the\nghost because it's not saying\n\"BOOM-BAM! BOOM-BAM!\" anymore...",
+      "tr": "{{3:1:0B12}}Öyle mi dersin? Artık \"GÜM-BAM!\nGÜM-BAM!\" demediği için hayaleti merak\nediyorum..."
+    },
+    {
+      "label": "talk50",
+      "en": "{{0:2:5000}}{{4:1:1FCD}}Boom... Bam...\nZzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:1FCD}}Güm... Bam...\nZzz...{{0:2:6400}}"
+    }
+  ]
+}

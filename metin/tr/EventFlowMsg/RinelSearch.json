@@ -1,0 +1,245 @@
+{
+  "file": "EventFlowMsg/RinelSearch.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "Hmm...",
+      "tr": "Hım..."
+    },
+    {
+      "label": "0000",
+      "en": "Understood!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "label": "0001",
+      "en": "Huh?",
+      "tr": "Efendim?"
+    },
+    {
+      "label": "0002",
+      "en": "I've got it.",
+      "tr": "Anladım."
+    },
+    {
+      "label": "0003",
+      "en": "I still don't get it.",
+      "tr": "Hala anlamadım."
+    },
+    {
+      "label": "0006",
+      "en": "I'll be fine.",
+      "tr": "Başımın çaresine bakarım."
+    },
+    {
+      "label": "0012",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0013",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0014",
+      "en": "Why do you ask?",
+      "tr": "Neden sordun?"
+    },
+    {
+      "label": "0015",
+      "en": "Tell me.",
+      "tr": "Anlat bana."
+    },
+    {
+      "label": "0016",
+      "en": "I have your picture.",
+      "tr": "İstediğin resmi çektim."
+    },
+    {
+      "label": "0017",
+      "en": "I still haven't.",
+      "tr": "Henüz çekmedim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Hello.",
+      "tr": "{{3:1:0002}}Merhaba."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}Good evening.",
+      "tr": "{{3:1:0002}}İyi akşamlar."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0002}}Oh!",
+      "tr": "{{3:1:0002}}Aa!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}You are Link...{{5:0}}right?{{1:4:0E000D000001}}",
+      "tr": "{{3:1:0001}}Sen Link'sin...{{5:0}} değil mi?{{1:4:0E000D000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Prince Sidon ran off through the\neastern gate. {{5:0}}He was shouting\nsomething like...{{0:4}}\"I'm off to stop the Divine Beast!\nLink the Hylian is coming with me!\"\n\n{{3:1:0006}}I assume that means you're going\nup {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}{{5:0}} in search of\n{{0:3:0200}}shock arrows{{0:3:FFFF}}?{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0004}}Prens Sidon doğu kapısından koşarak çıktı.{{5:0}}\nBir yandan da şöyle bağırıyordu...{{0:4}}\"İlahi Canavar'ı durdurmaya gidiyorum!\nHylian Link de benimle geliyor!\"\n\n{{3:1:0006}}Sanırım bu, {{0:3:0200}}Elektrik Oku{{0:3:FFFF}} aramak için{{5:0}}\n{{0:3:0200}}Ploymus Dağı'na{{0:3:FFFF}} çıkacağın anlamına\ngeliyor?{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0010}}Oh.{{5:2}} My mistake.",
+      "tr": "{{3:1:0010}}Aa.{{5:2}} Benim hatam."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}If so, I have a request that is...\nsomewhat related.",
+      "tr": "{{3:1:0004}}Öyleyse bununla... biraz bağlantılı bir\nricam olacak."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0010}}There's a red-maned monster called a\n{{0:3:0000}}Lynel{{5:1}} {{0:3:FFFF}}that lives on {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}.\n\n{{3:1:0001}}I REALLY need a picture of a {{0:3:0000}}Lynel{{0:3:FFFF}}.\nIt can be a picture of any red-maned\n{{0:3:0000}}Lynel{{0:3:FFFF}}. Not just the one on the mountain.\nSo what do you say? Can you get me{{5:0}} \na picture of a {{0:3:0000}}Lynel{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0010}}{{0:3:0200}}Ploymus Dağı'nda{{0:3:FFFF}} yaşayan, kızıl yeleli ve\n{{0:3:0000}}Lynel{{5:1}} {{0:3:FFFF}}adında bir canavar vardır.\n\n{{3:1:0001}}Bir {{0:3:0000}}Lynel{{0:3:FFFF}} resmine ÇOK ihtiyacım var.\nHerhangi bir kızıl yeleli {{0:3:0000}}Lynel{{0:3:FFFF}} resmi olur.\nİlla dağdakinin olması şart değil.\nNe dersin? Bana{{5:0}} bir {{0:3:0000}}Lynel{{0:3:FFFF}} resmi\ngetirebilir misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0006}}Link... {{5:0}}You are on your way to climb\n{{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}, correct?{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0006}}Link... {{5:0}}{{0:3:0200}}Ploymus Dağı'na{{0:3:FFFF}} tırmanmaya\ngidiyorsun, değil mi?{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0000}}Link...{{5:0}} I am sorry to ask this of you\nwhen you are busy dealing with the\nDivine Beast...\n{{3:1:0010}}But I am afraid this is a task that only\nyou can accomplish!",
+      "tr": "{{3:1:0000}}Link...{{5:0}} İlahi Canavar'la uğraşırken senden\nböyle bir şey istediğim için üzgünüm...\n\n{{3:1:0010}}Ama korkarım bu yalnızca senin üstesinden\ngelebileceğin bir görev!"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0010}}Link...{{5:0}} The Divine Beast has been\nappeased, but I fear there is still\nsomething that threatens the domain...",
+      "tr": "{{3:1:0010}}Link...{{5:0}} İlahi Canavar dizginlendi ama\nkorkarım diyarı tehdit eden bir tehlike\ndaha var..."
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:000C}}Hmm...{{5:0}} I suppose it was wrong of me\nto ask this of you.\n\n{{3:1:0001}}My apologies.{{5:0}} Please don't concern\nyourself with my troubles.",
+      "tr": "{{3:1:000C}}Hım...{{5:0}} Sanırım bunu senden istemem\nhata oldu.\n\n{{3:1:0001}}Kusura bakma.{{5:0}} Lütfen benim dertlerimi\nkafana takma."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:000B}}I am glad that was settled so quickly.",
+      "tr": "{{3:1:000B}}Bu kadar çabuk anlaştığımıza sevindim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0604}}You have probably already heard, but up\non {{0:3:0200}}Ploymus Mountain {{0:3:FFFF}}there lives a {{0:3:0000}}Lynel{{0:3:FFFF}}.{{5:0}}\nThis creature is half man, half beast.\nIn the past, a number of Zora from\nthe domain {{5:0}}have fallen prey to this\nred-maned {{0:3:0000}}Lynel{{0:3:FFFF}}...\n{{3:1:0010}}It is not to be underestimated.\nPlease be careful.",
+      "tr": "{{3:1:0604}}Muhtemelen duymuşsundur ama yukarıda,\n{{0:3:0200}}Ploymus Dağı'nda{{0:3:FFFF}} bir {{0:3:0000}}Lynel{{0:3:FFFF}} yaşar.{{5:0}}\nYarı insan, yarı canavar bir yaratıktır.\nGeçmişte diyardan pek çok Zora{{5:0}} bu kızıl\nyeleli {{0:3:0000}}Lynel'ın{{0:3:FFFF}} kurbanı oldu...\n\n{{3:1:0010}}Hafife alınacak bir yaratık değildir.\nLütfen dikkatli ol."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}Sorry, but I'm on my way somewhere...{{5:0}}\nat least I hope I am.",
+      "tr": "{{3:1:0001}}Affedersin ama bir yere yetişmeye çalışıyorum...{{5:0}}\nen azından öyle umuyorum."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}I'm sorry. I know that was a bit sudden.{{5:2}}\nAllow me to elaborate.",
+      "tr": "{{3:1:0001}}Kusura bakma. Biraz ani oldu biliyorum.{{5:2}}\nİzin ver açıklayayım."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0010}}That peak over there is known as\n{{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}.\n\nOn top of {{0:3:0200}}Ploymus Mountain {{0:3:FFFF}}is a brutal,\nred-maned monster {{5:0}}called a {{0:3:0000}}Lynel{{0:3:FFFF}}.\n\nIt's so very important that {{0:3:0000}}I see one{{0:3:FFFF}}.\nAny {{0:3:0000}}Lynel {{0:3:FFFF}}with a red mane will do.\nIt doesn't have to be that specific one.\n{{3:1:0006}}Does that make more sense?{{1:4:020003000001}}",
+      "tr": "{{3:1:0010}}Şu karşıdaki zirve {{0:3:0200}}Ploymus Dağı{{0:3:FFFF}} olarak\nbilinir.\n\n{{0:3:0200}}Ploymus Dağı'nın{{0:3:FFFF}} tepesinde {{0:3:0000}}Lynel{{0:3:FFFF}} adında{{5:0}}\nvahşi, kızıl yeleli bir canavar vardır.\n\n{{0:3:0000}}Bir tanesini görmem{{0:3:FFFF}} hayati önem taşıyor.\nKızıl yeleli herhangi bir {{0:3:0000}}Lynel {{0:3:FFFF}}olur.\nİlla oradakinin olması gerekmez.\n{{3:1:0006}}Şimdi daha anlaşılır oldu mu?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0009}}That's good to hear.{{5:2}} I was a little worried\nabout what to do.",
+      "tr": "{{3:1:0009}}Bunu duyduğuma sevindim.{{5:2}} Ne yapacağım\ndiye biraz endişelenmiştim."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:000C}}Really?{{5:2}} You...{{5:2}}still don't get it?!{{5:2}}\nOK...I will try explaining it like\nI would to a child.",
+      "tr": "{{3:1:000C}}Cidden mi?{{5:2}} Sen...{{5:2}} hala anlamadın mı?!{{5:2}}\nPekala... Küçük bir çocuğa anlatır gibi\nanlatmayı deneyeceğim."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0009}}Does baby see dat really big rock over\ndere?{{5:2}} Dat's called {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}!\nYes it is!\nA big, scawy monster with red hair lives\nthere. It's called a {{0:3:0000}}Lynel{{0:3:FFFF}}, and I really,\nREALLY want to see what one looks like!\n{{3:1:000B}}But they're NOT{{5:0}} VERY{{5:1}} NICE{{5:2}}, so{{0:3:0000}} I don't\nwant you to bring him down here{{0:3:FFFF}}{{5:0}}\nbecause he might be mean to us!\nMaybe you could draw me a pretty\npicture of {{0:3:0000}}what a Lynel looks like{{0:3:FFFF}}\ninstead? Any red-maned {{0:3:0000}}Lynel{{0:3:FFFF}} at all?\n{{3:1:0006}}*ahem* There... Do you understand now?",
+      "tr": "{{3:1:0009}}Ufaklık şuu karşıdaki kocaman kayayı\ngöwüyor mu bakalım?{{5:2}} Onun adı {{0:3:0200}}Ploymus Dağı{{0:3:FFFF}}!\nEvet öyle!\nOrada kızıl saçlı, kocaman, koykunç bir\ncanavar yaşıyor. Adı {{0:3:0000}}Lynel{{0:3:FFFF}}, ben de neye\nbenzediğini ÇOK ama ÇOK görmek istiyorum!\n{{3:1:000B}}Ama onlar HİÇ{{5:0}} USLU{{5:1}} DEĞİL{{5:2}}, o yüzden\nbize kötülük yapmasın diye {{0:3:0000}}onu buraya\ngetirmeni istemiyorum{{0:3:FFFF}}{{5:0}}!\nBelki onun yerine bana {{0:3:0000}}Lynel'ın neye\nbenzediğini gösteren{{0:3:FFFF}} cici bir resim çizersin?\nHerhangi bir kızıl yeleli {{0:3:0000}}Lynel{{0:3:FFFF}} olur?\n{{3:1:0006}}*öhm* İşte böyle... Şimdi anladın mı?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0010}}See, there's this fool in the domain who\ngoads people into jumping off of\n{{0:3:0200}}Shatterback Point {{0:3:FFFF}}on {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}.\nIt's an incredibly dangerous jump, and\nthis guy pressures people into jumping\noff by questioning their courage.\nHe's a real bottom-feeder. If this keeps\nup, someone is surely going to wind up\nhorribly injured!\n{{3:1:0004}}I need a picture of a {{0:3:0000}}Lynel {{0:3:FFFF}}to show\neveryone how scary they are. That way,\nmaybe people will stop going up there.\nDoes that answer your question, Link?",
+      "tr": "{{3:1:0010}}Bak, diyarda insanları {{0:3:0200}}Ploymus Dağı'ndaki{{0:3:FFFF}}\n{{0:3:0200}}Sırtkıran Burnu'ndan{{0:3:FFFF}} atlamaya kışkırtan\nbir ahmak var.\nİnanılmaz tehlikeli bir atlayış ama bu adam\ninsanların cesaretini sorgulayarak atlamaları\niçin onlara baskı yapıyor.\nTam bir baş belası. Böyle devam ederse\nbirileri kesinlikle çok ağır yaralanacak!\n\n{{3:1:0004}}Ne kadar korkunç olduklarını herkese\ngöstermek için bir {{0:3:0000}}Lynel {{0:3:FFFF}}resmine ihtiyacım var.\nBöylece belki insanlar oraya çıkmaktan vazgeçer.\nSoruna yanıt oldu mu Link?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0009}}I'll leave the details to you.{{5:2}} Just bring me\na{{0:3:0000}} picture of a Lynel {{0:3:FFFF}}so I can describe\nthem in terrible detail. {{5:0}}Thank you!",
+      "tr": "{{3:1:0009}}Ayrıntıları sana bırakıyorum.{{5:2}} Onları herkese\ndehşet verici detaylarla anlatabilmem için bana\nbir {{0:3:0000}}Lynel resmi {{0:3:FFFF}}getir yeter. {{5:0}}Teşekkürler!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B13}}I may have failed to mention how to get\nup on {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}...{{1:4:0F0006000001}}",
+      "tr": "{{3:1:0B13}}{{0:3:0200}}Ploymus Dağı'na{{0:3:FFFF}} nasıl çıkılacağından\nbahsetmeyi unutmuş olabilirim...{{1:4:0F0006000001}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}So you'll show me what a {{0:3:0000}}Lynel{{0:3:FFFF}} looks\nlike?{{5:2}} Thank you in advance!",
+      "tr": "{{3:1:0001}}Demek bir {{0:3:0000}}Lynel'ın{{0:3:FFFF}} neye benzediğini bana\ngöstereceksin?{{5:2}} Şimdiden teşekkür ederim!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0004}}The waterfall will come in handy when\ntrying to climb {{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}.\n\nJust put on some {{0:3:0200}}Zora armor{{0:3:FFFF}}. {{5:0}}With that,\neven a Hylian can swim up the waterfall\nlike it's nothing.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Ploymus Dağı'na{{0:3:FFFF}} tırmanmaya çalışırken\nşelale çok işine yarayacaktır.\n\nÜzerine {{0:3:0200}}Zora Zırhı{{0:3:FFFF}} giymen yeterli. {{5:0}}Onunla\nbir Hylian bile şelaleden yukarı çocuk\noyuncağı gibi yüzerek çıkabilir."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}...\n\n\n{{3:1:0013}}Oh, but what am I saying? {{0:3:0200}}Zora armor{{0:3:FFFF}}\nis a sacred gift given by a Zora princess\nto her future husband.\nPretty tough to come across otherwise.",
+      "tr": "{{3:1:0001}}...\n\n\n{{3:1:0013}}Ah, ben ne diyorum ki? {{0:3:0200}}Zora Zırhı{{0:3:FFFF}}, bir\nZora prensesinin gelecekteki eşine verdiği\nkutsal bir armağandır.\nBaşka türlü bir tane bulmak epey zordur."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B0C}}Don't tell me {{5:0}}you just happen to have \naccess to sacred {{0:3:0200}}Zora armor{{0:3:FFFF}}?!\n\nNo...{{5:0}}that would be impossible.\n\n\nToo bad! {{5:0}}If you had that armor, you'd be\nable to swim straight up waterfalls!",
+      "tr": "{{3:1:0B0C}}Sakın bana {{5:0}}kutsal {{0:3:0200}}Zora Zırhı'na{{0:3:FFFF}} erişimin\nolduğunu söyleme?!\n\nYok canım...{{5:0}} bu imkansız.\n\n\nNe yazık! {{5:0}}O zırh sende olsaydı şelalelerden\ndümdüz yukarı yüzebilirdin!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0006}}Link!{{5:2}} How is that {{0:3:0000}}Lynel {{0:3:FFFF}}mission\ncoming along?{{1:4:100011000001}}",
+      "tr": "{{3:1:0006}}Link!{{5:2}} Şu {{0:3:0000}}Lynel {{0:3:FFFF}}görevi nasıl gidiyor?{{1:4:100011000001}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:000B}}Oh, wow! {{5:0}}Please show me!",
+      "tr": "{{3:1:000B}}Vay canına! {{5:0}}Lütfen göster bana!"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0001}}By the way, Link...{{5:2}} How did you get\nyour hands on that {{0:3:0200}}Zora armor{{0:3:FFFF}}?\n\n{{3:1:0014}}I thought Lady Mipha was saving that\nfor the man she... {{5:2}}OH.",
+      "tr": "{{3:1:0001}}Bu arada Link...{{5:2}} Üzerindeki o {{0:3:0200}}Zora Zırhı'nı{{0:3:FFFF}}\nnasıl ele geçirdin?\n\n{{3:1:0014}}Leydi Mipha'nın onu sevdiği adama\nsakladığını sanıyordum... {{5:2}}HA."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0002}}Good morning.",
+      "tr": "{{3:1:0002}}Günaydın."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:000B}}Thank you! I'll tell the children of the\ndomain about this. Maybe that will\nscare them away from the mountain.",
+      "tr": "{{3:1:000B}}Teşekkür ederim! Diyardaki çocuklara bundan\nbahsedeceğim. Belki bu sayede korkup dağdan\nuzak dururlar."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0604}}These {{0:3:0200}}Zora greaves{{0:3:FFFF}} were once made by\nskilled craftsmen by order of an ancient\nZora king. Now they're fairly common.\n{{3:1:0B01}}As you may know, {{0:3:0200}}East Reservoir Lake{{0:3:FFFF}}\nwas created in a collaboration between\nHylians and the Zora.\n{{3:1:0601}}After {{0:3:0200}}East Reservoir Lake{{0:3:FFFF}} was finished,{{5:0}}\nwe made Zora greaves as a token of\nfriendship for Hylians who came to visit.\n{{3:1:000C}}But over time, the number of Hylians\nvisiting the domain dwindled,{{5:0}} and my\nfather had to close his armor shop.\nThese Zora greaves here were the last\npair left in the stock room when he\nclosed up shop.\nWearing these, even a Hylian{{5:0}} can swim\nas well as a Zora.\n\nThat said, these would be wasted on me.{{5:0}}\nThey are only useful for a Hylian like you.\n\n{{3:1:0009}}Please take good care of them!",
+      "tr": "{{3:1:0604}}Bu {{0:3:0200}}Zora Dizliği{{0:3:FFFF}}, vaktiyle kadim bir Zora\nkralının emriyle usta zanaatkarlar tarafından\nyapılmıştı. Günümüzde oldukça yaygındır.\n{{3:1:0B01}}Bildiğin üzere {{0:3:0200}}Doğu Baraj Gölü{{0:3:FFFF}}, Hylianlar ile\nZoraların iş birliğiyle inşa edildi.\n\n{{3:1:0601}}{{0:3:0200}}Doğu Baraj Gölü{{0:3:FFFF}} tamamlandıktan sonra,{{5:0}}\nziyarete gelen Hylianlara dostluk nişanesi\nolarak Zora Dizliği ürettik.\n{{3:1:000C}}Fakat zamanla diyarı ziyaret eden Hylianların\nsayısı azaldı{{5:0}} ve babam zırh dükkanını\nkapatmak zorunda kaldı.\nElimdeki bu Zora Dizliği, dükkanı kapattığında\ndepoda kalan son çiftti.\n\nBunu giyen bir Hylian bile{{5:0}} tıpkı bir Zora\nkadar iyi yüzebilir.\n\nGelgelelim bende durması ziyan olur.{{5:0}}\nYalnızca senin gibi bir Hyliannın işine yarar.\n\n{{3:1:0009}}Lütfen ona iyi bak!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0010}}Well, that's what I was thinking...{{5:0}}\nBut it looks like your pouch is\ntoo full, Link.\nCome back once you free up some space\nin there!",
+      "tr": "{{3:1:0010}}Yani en azından niyetim öyleydi...{{5:0}}\nAma görünüşe göre çantan ağzına kadar\ndolu Link.\nÇantanda biraz yer açtıktan sonra tekrar gel!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:000B}}Link! {{5:0}}Thank you so much for helping me\nout with that {{0:3:0000}}Lynel{{0:3:FFFF}} mission!",
+      "tr": "{{3:1:000B}}Link! {{5:0}}Şu {{0:3:0000}}Lynel{{0:3:FFFF}} görevinde bana yardım ettiğin\niçin çok teşekkür ederim!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0001}}Oh, right! Now for your reward...",
+      "tr": "{{3:1:0001}}Ha, doğru! Sıra geldi ödülüne..."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "file": "EventFlowMsg/Wind_Relic.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*pant...pant*",
+      "tr": "*hoh... hoh...*"
+    },
+    {
+      "label": "near01",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0000",
+      "en": "And that is...",
+      "tr": "O da..."
+    },
+    {
+      "label": "0001",
+      "en": "That's right.",
+      "tr": "Doğru."
+    },
+    {
+      "label": "0002",
+      "en": "I'm ready.",
+      "tr": "Hazırım."
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0004",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0005",
+      "en": "Any pointers?",
+      "tr": "İpucu var mı?"
+    },
+    {
+      "label": "0006",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0007",
+      "en": "Hundreds of them.",
+      "tr": "Yüzlercesi."
+    },
+    {
+      "label": "0010",
+      "en": "What's the plan?",
+      "tr": "Plan nedir?"
+    },
+    {
+      "label": "0012",
+      "en": "I'm Link.",
+      "tr": "Ben Link."
+    },
+    {
+      "label": "0015",
+      "en": "Vah Medoh...",
+      "tr": "Vah Medoh..."
+    },
+    {
+      "label": "0016",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0017",
+      "en": "Actually...",
+      "tr": "Aslında..."
+    },
+    {
+      "label": "0018",
+      "en": "I've seen a few.",
+      "tr": "Birkaç tane gördüm."
+    },
+    {
+      "label": "0019",
+      "en": "I'm ready.",
+      "tr": "Hazırım."
+    },
+    {
+      "label": "0020",
+      "en": "Wait a second.",
+      "tr": "Bir saniye."
+    },
+    {
+      "label": "0022",
+      "en": "Then let's get started.",
+      "tr": "Haydi başlayalım."
+    },
+    {
+      "label": "0024",
+      "en": "I can help you.",
+      "tr": "Sana yardım edebilirim."
+    },
+    {
+      "label": "0025",
+      "en": "To rescue Zelda.",
+      "tr": "Zelda'yı kurtarmak için."
+    },
+    {
+      "label": "0026",
+      "en": "To save Rito Village.",
+      "tr": "Rito Köyü'nü kurtarmak için."
+    },
+    {
+      "label": "0027",
+      "en": "I can't just watch...",
+      "tr": "Öylece izleyemem..."
+    },
+    {
+      "label": "0028",
+      "en": "Just because.",
+      "tr": "Öylesine."
+    },
+    {
+      "label": "0029",
+      "en": "Preparations?",
+      "tr": "Hazırlık mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0413}}Huh...{{5:0}} It's not every day you see topless\nHylians around these parts.\n\nAnyway, I'm busy. Go away.{{1:4:180010000001}}",
+      "tr": "{{3:1:0413}}Hah...{{5:0}} Buralarda üstsüz dolaşan bir\nHylian'a her gün rastlanmıyor.\n\nNeyse, meşgulüm. Çekil yolumdan.{{1:4:180010000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0201}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hmph...",
+      "tr": "{{3:1:0201}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hıh..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Well, {{5:0}}Link.{{5:1}} I'm Teba.{{5:1}}\nBut you already knew that.\n\nI'm guessing the {{0:3:0200}}elder{{0:3:FFFF}} asked you to\ncome here and talk some sense into me.{{5:1}}\nAm I right?{{1:10:010001CD}}\n{{0:2:5000}}{{3:1:000F}}Just like the {{0:3:0200}}elder {{0:3:FFFF}}to trust any fool wandering into\ntown.{{0:2:6400}}\n\nLook{{5:0}}—{{5:1}}you seem like an all-right guy,{{5:0}}\nbut let's make one thing clear:{{5:2}}\nI'm not going anywhere.\nAs a Rito warrior, I can't rest until my\npeople are safe.\n\nThere's only one way I'm going back to\nRito Village.{{1:10:000001CD}}\n\n{{0:2:5000}}{{3:1:0004}}{{0:2:6400}}Once {{0:3:0200}}Divine Beast Vah Medoh{{5:0}}{{0:3:FFFF}} falls from\nthe sky.",
+      "tr": "{{3:1:0000}}Peki, {{5:0}}Link.{{5:1}} Ben Teba.{{5:1}}\nGerçi bunu zaten biliyordun.\n\nTahmin edeyim, {{0:3:0200}}bilge{{0:3:FFFF}} beni ikna edip\nköye döndürmen için seni gönderdi.{{5:1}}\nHaklı mıyım?{{1:10:010001CD}}\n{{0:2:5000}}{{3:1:000F}}Kasabaya uğrayan ilk ahmağa güvenmek tam da\n{{0:3:0200}}bilgelik{{0:3:FFFF}} iş zaten.{{0:2:6400}}\n\nBak{{5:0}}...{{5:1}} Fena birine benzemiyorsun{{5:0}}\nama şunu baştan netleştirelim:{{5:2}}\nHiçbir yere gitmiyorum.\nBir Rito savaşçısı olarak halkım güvende\nolmadan huzur bulamam.\n\nRito Köyü'ne dönmemin tek bir yolu var.{{1:10:000001CD}}\n\n{{0:2:5000}}{{3:1:0004}}{{0:2:6400}}{{0:3:0200}}İlahi Canavar Vah Medoh{{5:0}}{{0:3:FFFF}} göklerden\nindirildiğinde."
+    },
+    {
+      "label": "talk03",
+      "en": "{{0:3:0200}}{{3:1:0801}}{{0:3:FFFF}}If I have to kill {{0:3:0200}}Medoh{{0:3:FFFF}}...{{5:0}}so be it.\n\n\n{{3:1:0000}}Only then will I return to the village.{{1:4:160010000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0801}}{{0:3:FFFF}}{{0:3:0200}}Medoh'yu{{0:3:FFFF}} yok etmem gerekirse...{{5:0}} olsun.\n\n\n{{3:1:0000}}Köye ancak o zaman dönerim.{{1:4:160010000001}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0006}}...Did you need something?\nI'm busy here.{{1:4:180010000001}}",
+      "tr": "{{3:1:0006}}...Bir şey mi lazımdı?\nBurada meşgulüm.{{1:4:180010000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0A06}}Help me?{{5:2}} With what exactly?{{1:10:0F0001CD}}\n\n\n{{0:2:7D00}}{{3:1:0000}}Let me get this straight...{{0:2:6400}}\n\n\nSome random Hylian wants to help me\nbring down Divine Beast Vah Medoh?{{5:2}}\nI'm not buying it.\nWhat's your name, stranger?{{1:10:0C0001CD}}\n\n\n{{3:1:0510}}{{5:0}}Link, huh?",
+      "tr": "{{3:1:0A06}}Bana yardım mı edeceksin?{{5:2}} Neyde tam olarak?{{1:10:0F0001CD}}\n\n\n{{0:2:7D00}}{{3:1:0000}}Doğru mu anladım...{{0:2:6400}}\n\n\nSıradan bir Hylian, İlahi Canavar Vah\nMedoh'yu indirmeme yardım mı edecek?{{5:2}}\nHiç inandırıcı değil.\nAdın ne, yabancı?{{1:10:0C0001CD}}\n\n\n{{3:1:0510}}{{5:0}}Link, ha?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A06}}Are you serious?\n\n\n{{3:1:0709}}HA!{{5:2}} Well, far be it from me to talk you\noff the ledge.\n\n{{3:1:0000}}But it's as the {{0:3:0200}}elder{{0:3:FFFF}} said:{{5:1}} the only way\nto stop {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}{{5:0}} is to\nget {{0:3:0000}}inside {{0:3:FFFF}}it.\n{{3:1:0001}}Fat chance of that happening. There's no\nway we can set foot in {{0:3:0200}}Medoh{{0:3:FFFF}}.{{1:10:110001CD}}",
+      "tr": "{{3:1:0A06}}Ciddi misin?\n\n\n{{3:1:0709}}HA!{{5:2}} Eh, seni bu delilikten vazgeçirmek\nbana düşmez.\n\n{{3:1:0000}}Ama {{0:3:0200}}bilgenin{{0:3:FFFF}} dediği gibi:{{5:1}} {{0:3:0200}}İlahi Canavar\nVah Medoh'yu{{0:3:FFFF}} durdurmanın tek yolu{{5:0}}\n{{0:3:0000}}içine{{0:3:FFFF}} girmektir.\n{{3:1:0001}}Bunun da imkanı yok. {{0:3:0200}}Medoh'ya{{0:3:FFFF}} adım\natmamız mümkün değil.{{1:10:110001CD}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0600}}Then go destroy {{0:3:0000}}five targets{{0:3:FFFF}} with your\narrows.",
+      "tr": "{{3:1:0600}}Öyleyse git ve oklarınla {{0:3:0000}}beş hedefi{{0:3:FFFF}}\nparçala."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hmph...{{5:0}} Cold feet, huh?",
+      "tr": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hıh...{{5:0}} Gözün mü korktu?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}I've got to tell you, Link...{{5:2}}\nWhen you first showed up, I thought\nsomeone was pulling a prank on me.\nBut after seeing you handle that bow,\nI can tell you're the real deal. You must\nhave seen a battle or two.{{1:4:070012000002}}",
+      "tr": "{{3:1:0000}}Sana bir şey söyleyeyim, Link...{{5:2}}\nİlk geldiğinde birileri bana şaka yapıyor\nsanmıştım.\nAma o yayı nasıl kullandığını görünce\ngerçek bir savaşçı olduğunu anladım.\nEpey çarpışma görmüş olmalısın.{{1:4:070012000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:000C}}It's great that you've made your peace,{{5:0}}\nbut you don't have any {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\n\n{{3:1:0601}}To face off against {{0:3:0200}}Medoh{{0:3:FFFF}}, you're going\nto need {{0:3:0000}}at least 10 bomb arrows{{0:3:FFFF}}...\nprobably more.",
+      "tr": "{{3:1:000C}}Kararlı olman güzel{{5:0}} ama hiç {{0:3:0200}}bomba\nokun{{0:3:FFFF}} yok.\n\n{{3:1:0601}}{{0:3:0200}}Medoh'ya{{0:3:FFFF}} karşı koymak için {{0:3:0000}}en az 10\nbomba okuna{{0:3:FFFF}} ihtiyacın olacak... Hatta\ndaha fazlasına."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0900}}Oh, geez. You think you're ready?\nYou don't even have enough arrows!\n\nSimple math says you need at least five\narrows to hit {{0:3:0000}}five targets{{0:3:FFFF}}, right?{{5:2}}\nWe're so doomed.",
+      "tr": "{{3:1:0900}}Aman ne güzel. Hazır olduğunu mu\nsanıyorsun? Yeterli okun bile yok!\n\nBasit hesap: {{0:3:0000}}Beş hedefi{{0:3:FFFF}} vurmak için en az\nbeş ok gerekir, değil mi?{{5:2}}\nİşimiz yaş."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Link,{{5:0}} was it?{{5:2}} Why don't you show me\nwhat you're made of?{{1:5:0200050003000002}}",
+      "tr": "{{3:1:0000}}Link'ti,{{5:0}} değil mi?{{5:2}} Bakalım ne kadar\nmarifetlisin, göster bakalım.{{1:5:0200050003000002}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Out of bounds!{{5:2}} Back to the start!",
+      "tr": "{{3:1:0001}}Sınır dışına çıktın!{{5:2}} Başa dön!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0006}}What?{{5:0}} Quitting already?{{1:5:0400050006000202}}",
+      "tr": "{{3:1:0006}}Ne?{{5:0}} Şimdiden vaz mı geçiyorsun?{{1:5:0400050006000202}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Figures...",
+      "tr": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Belliydi zaten..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}OK! {{5:0}}Come on back!",
+      "tr": "{{3:1:0001}}Tamam! {{5:0}}Geri gel!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Out of arrows?{{5:2}}\nCome on back!",
+      "tr": "{{3:1:0000}}Okun mu bitti?{{5:2}}\nGeri gel!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}You ran out of {{0:3:0200}}BOWS{{0:3:FFFF}}?!{{5:2}}\nPshhh... Come on back.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}YAYIN{{0:3:FFFF}} mı kalmadı?!{{5:2}}\nPeh... Geri gel."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:010A}}So not only are you wingless...you're\nbrainless too.{{5:2}}\n\n{{3:1:0000}}Let me fill you in—the only people able\nto enter the {{0:3:0200}}Divine Beasts {{0:3:FFFF}}are the five\n{{0:3:0200}}Champions {{0:3:FFFF}}of old.\nAnd unfortunately for us and the rest of\nHyrule, they all died a hundred years\nago.\nIf it hadn't been for {{0:3:0000}}Ganon{{0:3:FFFF}}...\n\n\nNever mind.{{5:1}}{{3:1:0600}} Let's focus on bringing\ndown {{0:3:0200}}Medoh{{0:3:FFFF}}...{{5:1}}one step at a time.\n\nIf we approach {{0:3:0200}}Medoh {{0:3:FFFF}}recklessly, its\n{{0:3:0200}}cannons{{0:3:FFFF}} will blast us out of the sky\nbefore we even get close.\n...So I'm going to need to test you\nbefore I take you with me.",
+      "tr": "{{3:1:010A}}Demek sadece kanatsız değil... akılsızsın\nda.{{5:2}}\n\n{{3:1:0000}}Sana anlatayım: {{0:3:0200}}İlahi Canavarlara{{0:3:FFFF}}\ngirebilen tek kişiler, kadim beş\n{{0:3:0200}}Şampiyon'dur{{0:3:FFFF}}.\nNe yazık ki bizim ve tüm Hyrule için,\nhepsi yüz yıl önce can verdi.\n\n{{0:3:0000}}Ganon{{0:3:FFFF}} olmasaydı...\n\n\nNeyse.{{5:1}}{{3:1:0600}} {{0:3:0200}}Medoh'yu{{0:3:FFFF}} indirmeye odaklanalım...{{5:1}}\nadım adım.\n\n{{0:3:0200}}Medoh'ya{{0:3:FFFF}} dikkatsizce yaklaşırsak {{0:3:0200}}topları{{0:3:FFFF}}\nbizi daha yaklaşamadan gökten indirir.\n\n...Bu yüzden seni yanıma almadan önce\nsınamam gerekiyor."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0004}}Bye.",
+      "tr": "{{3:1:0004}}Görüşürüz."
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}Don't forget {{0:3:0000}}bomb arrows{{0:3:FFFF}}. You'll need\nthem to destroy {{0:3:0200}}Medoh{{0:3:FFFF}}'s cannons.\n\nAlso, it's cold up there. {{5:1}}You'll need\n{{0:3:0000}}something to keep warm{{0:3:FFFF}}.\n\nIf you haven't already, think about\nsome warm clothes from Rito Village.\n\nOr cook something to keep yourself warm\nusing that pot over there. Your call.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0000}}Bomba oklarını{{0:3:FFFF}} unutma. {{0:3:0200}}Medoh'nun{{0:3:FFFF}}\ntoplarını yok etmek için onlara ihtiyacın\nolacak.\nAyrıca yukarısı soğuktur. {{5:1}}{{0:3:0000}}Seni sıcak\ntutacak bir şeylere{{0:3:FFFF}} ihtiyacın olacak.\n\nHenüz almadıysan Rito Köyü'nden sıcak\ntutan giysiler almayı düşün.\n\nYa da şuradaki kazanda içini ısıtacak\nbir yemek pişir. Karar senin."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}Are you ready to be tested?{{1:5:0200050003000002}}",
+      "tr": "{{3:1:0000}}Sınanmaya hazır mısın?{{1:5:0200050003000002}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hmph...{{5:0}} Shouldn't have gotten my hopes\nup.{{5:2}} Come back once you're serious about\nbringing down {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hıh...{{5:0}} Boşuna umutlanmışım.{{5:2}}\n{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}} indirme\nkonusunda ciddileşince geri gel."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Time's up. Come on back.",
+      "tr": "{{3:1:0000}}Süre doldu. Geri gel."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:000C}}...I appreciate your enthusiasm, but \nenthusiasm can't shoot arrows.{{5:0}}\nCome back once you find yourself a {{0:3:0200}}bow{{0:3:FFFF}}.",
+      "tr": "{{3:1:000C}}...Hevesini takdir ediyorum ama hevesle\nok atılmaz.{{5:0}} Kendine bir {{0:3:0200}}yay{{0:3:FFFF}} bulunca\ngeri gel."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}If you need {{0:3:0200}}bomb arrows{{0:3:FFFF}}, they sell them\nin Rito Village.{{5:0}} Or if you're on a budget,\nyou could find some lying around.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Bomba okuna{{0:3:FFFF}} ihtiyacın varsa Rito Köyü'nde\nsatıyorlar.{{5:0}} Ya da paran kısıtlıysa\netrafta da bulabilirsin."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}OK, it's time to face\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\n\nNormal arrows won't put a dent in those\n{{0:3:0000}}cannons{{0:3:FFFF}}.{{5:0}} You'll need to hit them with\n{{0:3:0200}}bomb arrows{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Tamam, {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} ile\nyüzleşme vakti.\n\nNormal oklar o {{0:3:0000}}toplara{{0:3:FFFF}} çizik bile atmaz.{{5:0}}\nOnları {{0:3:0200}}bomba oklarıyla{{0:3:FFFF}} vurmalısın."
+    },
+    {
+      "label": "talk33",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}I'll draw {{0:3:0200}}Medoh{{0:3:FFFF}}'s fire.{{5:2}} That'll be your\nchance to destroy its cannons.\n\nThere are {{0:3:0000}}four cannons total{{0:3:FFFF}}.{{5:2}}\nThe main body is protected by a {{0:3:0200}}barrier{{0:3:FFFF}},\nso there's no use attacking it.\nJust focus on taking out {{0:3:0000}}all the cannons{{0:3:FFFF}}.{{5:0}}\nWe'll talk next steps once that's done.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0200}}Medoh'nun{{0:3:FFFF}} ateşini üzerime çekeceğim.{{5:2}}\nToplarını yok etmek için fırsatın bu olacak.\n\nToplam {{0:3:0000}}dört top{{0:3:FFFF}} var.{{5:2}} Ana gövde bir\n{{0:3:0200}}bariyerle{{0:3:FFFF}} korunuyor, ona saldırmanın\nfaydası yok.\nSadece {{0:3:0000}}tüm topları{{0:3:FFFF}} yok etmeye odaklan.{{5:0}}\nSonrasını o iş bitince konuşuruz."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:000C}}Hold it. You don't have a {{0:3:0200}}bow{{0:3:FFFF}}.{{5:2}}\nHurry up and find one.",
+      "tr": "{{3:1:000C}}Dur bir dakika. {{0:3:0200}}Yayın{{0:3:FFFF}} yok.{{5:2}}\nAcele et de bir tane bul."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0004}}OK. It's time to face\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\n\nCan you {{0:3:0000}}handle the cold {{0:3:FFFF}}up there?\nDo you have enough {{0:3:0000}}bomb arrows{{0:3:FFFF}}?{{1:6:13000A001D0014000003}}",
+      "tr": "{{3:1:0004}}Tamam. {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} ile\nyüzleşme vakti.\n\nYukarıdaki {{0:3:0000}}soğuğa dayanabilecek{{0:3:FFFF}} misin?\nYeterli {{0:3:0000}}bomba okun{{0:3:FFFF}} var mı?{{1:6:13000A001D0014000003}}"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0000}}You ran out of {{0:3:0200}}bows{{0:3:FFFF}}?!{{5:1}}\nUrgh... We'll have to retreat for now.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yayın{{0:3:FFFF}} mı kalmadı?!{{5:1}}\nOf... Şimdilik geri çekilmek zorundayız."
+    },
+    {
+      "label": "talk41",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}You're out of {{0:3:0200}}bomb arrows{{0:3:FFFF}}?!{{5:1}}\nRETREAT!",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0200}}Bomba okun{{0:3:FFFF}} mu bitti?!{{5:1}}\nGERİ ÇEKİL!"
+    },
+    {
+      "label": "talk42",
+      "en": "{{0:3:0200}}{{3:1:0010}}{{0:3:FFFF}}We'll have to worry about more than just\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}'s size.\n\nTalk to me again when you're ready.",
+      "tr": "{{0:3:0200}}{{3:1:0010}}{{0:3:FFFF}}Endişelenmemiz gereken tek şey\n{{0:3:0200}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}} cüssesi değil.\n\nHazır olduğunda benimle tekrar konuş."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hmm...{{5:0}} I'm not sure about your fashion\nsense,{{5:0}} but you're certainly a fine archer.",
+      "tr": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hımm...{{5:0}} Giyim zevkinden pek emin\ndeğilim{{5:0}} ama kesinlikle usta bir okçusun."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}Link... I feel I've heard the name\nsomewhere before...\n\nWell, if you really want to help me bring\ndown {{0:3:0200}}Medoh{{0:3:FFFF}}, it's now or never.\n\nI'll get you into position so you can give\nits {{0:3:0000}}cannons {{0:3:FFFF}}all you've got.\n\n{{3:1:0004}}Inside that treasure chest is a {{0:3:0200}}bow {{0:3:FFFF}}I've\nmodified. {{5:2}}Take it, and let me know when\nyou're ready.",
+      "tr": "{{3:1:0000}}Link... Bu adı daha önce bir yerde\nduymuş gibiyim...\n\nNeyse, {{0:3:0200}}Medoh'yu{{0:3:FFFF}} indirmeme gerçekten\nyardım edeceksen şimdi tam zamanı.\n\nSeni uygun konuma getireceğim, sen de\n{{0:3:0000}}toplarına{{0:3:FFFF}} var gücünle saldıracaksın.\n\n{{3:1:0004}}Şu hazine sandığında elden geçirdiğim\nbir {{0:3:0200}}yay{{0:3:FFFF}} var. {{5:2}}Onu al ve hazır olduğunda\nhaber ver."
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}We can go whenever you're ready.{{1:6:13000A001D0014000003}}",
+      "tr": "{{3:1:0000}}Ne zaman hazırsan gidebiliriz.{{1:6:13000A001D0014000003}}"
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0004}}I believe it.",
+      "tr": "{{3:1:0004}}İnanırım."
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0009}}Don't be modest.{{5:2}} I can tell just looking\nat you.",
+      "tr": "{{3:1:0009}}Alçakgönüllülük etme.{{5:2}} Bakışından bile\nanlayabiliyorum."
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0417}}You're...a skilled archer.{{5:2}} It was as if time\nstopped with every arrow you let fly.",
+      "tr": "{{3:1:0417}}Sen... çok yetenekli bir okçusun.{{5:2}}\nSanki her ok fırlattığında zaman durdu."
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:000B}}Hmm...{{5:0}} Not bad at all...{{5:2}}for a {{0:3:0200}}Hylian{{0:3:FFFF}}. ",
+      "tr": "{{3:1:000B}}Hımm...{{5:0}} Hiç fena değil...{{5:2}} bir {{0:3:0200}}Hylian{{0:3:FFFF}}\niçin."
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0004}}A bit iffy at times, but you did well\nenough.",
+      "tr": "{{3:1:0004}}Ara sıra biraz aksadı ama yeterince iyi\niş çıkardın."
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0004}}Hmph...",
+      "tr": "{{3:1:0004}}Hıh..."
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0600}}All right. {{5:2}}But let me ask you something.\n\n\nWhy are you doing this?{{5:0}}\nWhy risk your life to bring down {{0:3:0200}}Medoh{{0:3:FFFF}}?{{1:8:19003000570069006E0064005F00520065006C00690063005F004E0050004300310030005F00480065006C00700059006F0075001A0000001B0000001C0000000003}}",
+      "tr": "{{3:1:0600}}Pekala. {{5:2}}Ama sana bir şey soracağım.\n\n\nBunu neden yapıyorsun?{{5:0}}\n{{0:3:0200}}Medoh'yu{{0:3:FFFF}} indirmek için neden canını\ntehlikeye atıyorsun?{{1:8:19003000570069006E0064005F00520065006C00690063005F004E0050004300310030005F00480065006C00700059006F0075001A0000001B0000001C0000000003}}"
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0000}}That's fair enough...",
+      "tr": "{{3:1:0000}}Kulağa makul geliyor..."
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hmph...{{5:0}} This is a Rito problem.{{5:2}}\nIt's not your concern.",
+      "tr": "{{3:1:0001}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}Hıh...{{5:0}} Bu, Ritoların meselesi.{{5:2}}\nSeni ilgilendirmez."
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:0000}}We Rito warriors use the {{0:3:0000}}updraft {{0:3:FFFF}}in this\nravine{{5:0}} to hone our aerial {{0:3:0000}}archery{{0:3:FFFF}} skills.\n\nThe {{0:3:0000}}updrafts {{0:3:FFFF}}are so strong{{5:0}} here that a\nperson could just open up a cloth over\ntheir head and float up easily.\n{{3:1:0604}}Now let's see what you're capable of.\n\n\nYou'll have to maneuver through the\nair and destroy {{0:3:0000}}five of the targets{{0:3:FFFF}} set up\nin this valley {{0:3:0000}}in three minutes{{0:3:FFFF}}.{{1:5:0200050003000002}}",
+      "tr": "{{3:1:0000}}Biz Rito savaşçıları havada {{0:3:0000}}okçuluk{{0:3:FFFF}}\nbecerilerimizi bilemek için bu vadideki\n{{0:3:0000}}hava akımını{{0:3:FFFF}}{{5:0}} kullanırız.\nBuradaki {{0:3:0000}}hava akımları{{0:3:FFFF}} o kadar güçlüdür\nki{{5:0}} bir bez açsan bile kolayca göğe\nyükselirsin.\n{{3:1:0604}}Şimdi bakalım neler yapabiliyorsun.\n\n\nHavada süzülerek bu vadiye yerleştirilmiş\nhedeflerden {{0:3:0000}}beşini{{0:3:FFFF}} {{0:3:0000}}üç dakika içinde{{0:3:FFFF}}\nvurup parçalamalısın.{{1:5:0200050003000002}}"
+    },
+    {
+      "label": "talk64",
+      "en": "{{3:1:0600}}Using a bow in midair is just like using a\nbow on the ground.\n\nBut you'll probably want a bow suited{{5:0}}\nfor long-range engagement.\n\nUse your arrows to destroy {{0:3:0000}}five targets\nin three minutes{{0:3:FFFF}}. If you can't do that,\nyou don't stand a chance against {{0:3:0200}}Medoh{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Havada yay kullanmak yerde kullanmakla\naynıdır.\n\nAma uzun menzilli atışa uygun{{5:0}} bir yay\nseçsen iyi olur.\n\nOklarınla {{0:3:0000}}üç dakika içinde beş hedefi{{0:3:FFFF}}\nvur. Bunu başaramazsan {{0:3:0200}}Medoh{{0:3:FFFF}} karşısında\nhiç şansın yok."
+    },
+    {
+      "label": "talk65",
+      "en": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}You...{{5:2}}\nI can't believe it got me...",
+      "tr": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Sen...{{5:2}}\nBeni vurduğuna inanamıyorum..."
+    },
+    {
+      "label": "talk66",
+      "en": "{{3:1:0901}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}I can't move my leg.{{5:2}}\nAnd at a time like this...\nSorry.",
+      "tr": "{{3:1:0901}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Bacağımı oynatamıyorum.{{5:2}}\nHem de tam böyle bir anda...\nKusura bakma."
+    },
+    {
+      "label": "talk67",
+      "en": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Can't move my leg, and I'm all out of\n{{0:3:0200}}bomb arrows{{0:3:FFFF}}.{{5:2}} There's nothing more I\ncan do...",
+      "tr": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Bacağımı oynatamıyorum, üstelik {{0:3:0200}}bomba\nokum{{0:3:FFFF}} da kalmadı.{{5:2}} Elimden daha fazlası\ngelmez..."
+    },
+    {
+      "label": "talk68",
+      "en": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Sorry, but I'm going to stay here\nand heal up a bit.\n\nI can't go back to the village like this...",
+      "tr": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Kusura bakma ama burada kalıp biraz\niyileşeceğim.\n\nBu halde köye dönemem..."
+    },
+    {
+      "label": "talk70",
+      "en": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}My leg is in worse shape than I thought.\n\n\n{{3:1:0200}}And I was so close {{5:0}}to stopping\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}...{{5:0}}\nDammit!",
+      "tr": "{{3:1:0301}}{{4:2:180043007500730074006F006D0049006E006A00750072007900}}Bacağım sandığımdan daha kötü durumdaymış.\n\n\n{{3:1:0200}}{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}} durdurmaya\no kadar yaklaşmıştım ki...{{5:0}} {{5:0}}\nLanet olsun!"
+    },
+    {
+      "label": "talk71",
+      "en": "{{3:1:0606}}{{0:3:0200}}Zelda{{0:3:FFFF}}?\n\n\nBut that's the name of the princess \nRevali served 100 years ago at \n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.\nI don't know what she has to do with\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}, but whatever.\n\nAs long as you're helping me bring down\n{{0:3:0200}}Medoh{{0:3:FFFF}}, your motivation is fine by me.",
+      "tr": "{{3:1:0606}}{{0:3:0200}}Zelda{{0:3:FFFF}} mı?\n\n\nAma o, yüz yıl önce Revali'nin {{0:3:0200}}Hyrule\nKalesi'nde{{0:3:FFFF}} hizmet ettiği prensesin adı.\n\nOnun {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} ile ne\nilgisi var bilmiyorum ama neyse.\n\n{{0:3:0200}}Medoh'yu{{0:3:FFFF}} indirmeme yardım ettiğin\nsürece sebebin benim için sorun değil."
+    },
+    {
+      "label": "talk72",
+      "en": "{{3:1:0606}}Rito Village?{{5:2}} It's not like you'll get\nthe keys to the village, you know.\n\n{{3:1:0000}}Well, that's nice...but no changing your\nmind once you get up there and see\n{{0:3:0200}}Medoh {{0:3:FFFF}}up close.",
+      "tr": "{{3:1:0606}}Rito Köyü mü?{{5:2}} Sana köyün anahtarını\nfalan verecek değiller, haberin olsun.\n\n{{3:1:0000}}Eh, güzel düşünce... ama yukarı çıkıp\n{{0:3:0200}}Medoh'yu{{0:3:FFFF}} yakından görünce sakın\ncayma."
+    },
+    {
+      "label": "talk73",
+      "en": "{{3:1:0606}}You can't just sit and watch innocent\npeople be terrorized?\n\n{{3:1:030C}}Then imagine how I feel as a proud\nRito warrior...",
+      "tr": "{{3:1:0606}}Masum insanların korku içinde yaşamasına\nseyirci kalamıyor musun?\n\n{{3:1:030C}}O halde gururlu bir Rito savaşçısı olarak\nbenim neler hissettiğimi bir düşün..."
+    },
+    {
+      "label": "talk74",
+      "en": "{{3:1:0A14}}Just...{{5:0}}because?\n\n\n{{3:1:0000}}Ha!{{5:0}} You must be off your rocker to be\nrisking your life on a whim...but I'm not\ncomplaining.",
+      "tr": "{{3:1:0A14}}Öylesine...{{5:0}} mi?\n\n\n{{3:1:0000}}Ha!{{5:0}} Bir heves uğruna canını tehlikeye\natacak kadar aklını kaçırmış olmalısın...\nama şikayet edecek değilim."
+    },
+    {
+      "label": "talk75",
+      "en": "{{3:1:0000}}These are a precious commodity, so\ndon't expect me to do this again, but...\ntake these {{0:3:0200}}bomb arrows{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Bunlar çok kıymetlidir, bir daha böyle bir\nşey bekleme ama... şu {{0:3:0200}}bomba oklarını{{0:3:FFFF}} al."
+    },
+    {
+      "label": "talk77",
+      "en": "{{3:1:0000}}Don't forget the {{0:3:0200}}bomb arrows{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Bomba oklarını{{0:3:FFFF}} unutma..."
+    },
+    {
+      "label": "talk78",
+      "en": "{{3:1:0000}}Also, it'll be cold up there.\n\n\nYou'll want to prepare a warm meal or\nbring {{0:3:0000}}some warm clothes{{0:3:FFFF}}.{{1:6:13000A001D0014000003}}",
+      "tr": "{{3:1:0000}}Ayrıca yukarısı soğuk olacak.\n\n\nİçini ısıtacak bir yemek hazırla ya da\n{{0:3:0000}}sıcak tutan giysiler{{0:3:FFFF}} getir.{{1:6:13000A001D0014000003}}"
+    },
+    {
+      "label": "talk79",
+      "en": "{{3:1:0900}}Are you serious?{{5:1}} You don't have enough\narrows!\n\nIf you want to break {{0:3:0000}}five targets{{0:3:FFFF}},{{5:0}} you're \ngoing to need at least {{0:3:0000}}five arrows{{0:3:FFFF}}. \nIt's simple math.",
+      "tr": "{{3:1:0900}}Ciddi misin?{{5:1}} Yeterli okun yok!\n\n\n{{0:3:0000}}Beş hedefi{{0:3:FFFF}} vurmak istiyorsan{{5:0}} en az\n{{0:3:0000}}beş okun{{0:3:FFFF}} olması gerekir.\nBasit hesap."
+    },
+    {
+      "label": "talk80",
+      "en": "{{3:1:0900}}Really? {{5:1}}You don't even have enough\n{{0:3:0200}}bomb arrows{{0:3:FFFF}}!\n\nYou'll need at least {{0:3:0000}}10{{0:3:FFFF}} of them to take\non Medoh.",
+      "tr": "{{3:1:0900}}Gerçekten mi? {{5:1}}Yeterli {{0:3:0200}}bomba okun{{0:3:FFFF}}\nbile yok!\n\nMedoh'ya karşı koymak için en az {{0:3:0000}}10{{0:3:FFFF}}\ntane lazım."
+    },
+    {
+      "label": "talk81",
+      "en": "{{3:1:0000}}...Right. {{5:0}}Get on.",
+      "tr": "{{3:1:0000}}...Pekala. {{5:0}}Atla sırtıma."
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "file": "EventFlowMsg/Npc_Road_001.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0010}}Say, {{5:0}}on an entirely different topic...{{5:0}}\nI've recently begun selling adventuring\ngear as I travel.{{5:1}}\nDoing work as a watchman certainly\nfills my soul, but not my pockets...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0010}}Sahi, {{5:0}}bambaşka bir konuya geçeyim...{{5:0}}\nSon zamanlarda yollarda macera teçhizatı\nsatmaya başladım.{{5:1}}\nGözcülük yapmak ruhumu doyuruyor ama\ncebimi pek doldurmuyor...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk01_1",
+      "en": "{{3:1:0001}}You can really never be too prepared.{{5:1}}\nIf you need proper gear for adventuring, \nyou've come to the right fellow!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}İnsan ne kadar hazırlıklı olsa azdır.{{5:1}}\nMacera için sağlam teçhizat arıyorsan\ndoğru adama geldin!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}Need anything else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Başka bir şeye ihtiyacın var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Maybe I'll buy.",
+      "tr": "Bir şeyler alayım."
+    },
+    {
+      "label": "0001",
+      "en": "Maybe I'll sell.",
+      "tr": "Bir şeyler satayım."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}OK! {{5:0}}Farewell!",
+      "tr": "{{3:1:0004}}Tamam! {{5:0}}Yolun açık olsun!"
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0102}}You handle yourself rather well.{{5:1}}\nYou're not quite as adept as a seasoned\nwatchman like me, but really, who is?",
+      "tr": "{{3:1:0102}}Kendini epey iyi savunuyorsun.{{5:1}}\nBenim gibi tecrübeli bir gözcü kadar\nusta değilsin tabii ama kim olabilir ki?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0102}}I was just taking an observer role to see\nhow the situation would play out,{{5:1}} but\nyou seem to have handled it fairly well.",
+      "tr": "{{3:1:0102}}İşin nereye varacağını görmek için şöyle\nbir gözlemci rolüne geçtim,{{5:1}} ama sen\nhakkından geldin sayılır."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0900}}Let's...{{5:0}} Let's just keep this \"rescue\"\nbetween us, shall we? Yes, let's do.\n{{5:1}}I am a watchman, after all...",
+      "tr": "{{3:1:0900}}Bu...{{5:0}} Bu \"kurtarma\" işini aramızda\ntutalım, olur mu? Evet, öyle yapalım.\n{{5:1}}Ne de olsa ben bir gözcüyüm..."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0900}}It's...{{5:0}} It's not as though I've started\nfearing monsters or anything like that.{{5:1}}\nI am a watchman!",
+      "tr": "{{3:1:0900}}Yok...{{5:0}} Canavarlardan korkmaya başladığım\nfalan yok yani.{{5:1}}\nBen bir gözcüyüm!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0415}}In{{5:0}}explicable...{{5:0}} Though I nearly fell, I am\na watchman!{{5:0}} And though you saved me\ntoday, I shall save you tomorrow! Maybe.",
+      "tr": "{{3:1:0415}}Akıl{{5:0}} almaz...{{5:0}} Az kalsın düşüyordum ama\nben bir gözcüyüm!{{5:0}} Bugün sen beni\nkurtardın, yarın da ben seni! Belki."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0900}}I...{{5:0}} I am a watchman! But...{{5:0}}perhaps even\nwatchmen need watchers to watch over\nthem now and then...",
+      "tr": "{{3:1:0900}}Ben...{{5:0}} Ben bir gözcüyüm! Ama...{{5:0}} belki\ngözcülerin de arada bir kendilerini\ngözetleyecek birine ihtiyacı vardır..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}I may be a seasoned watchman, but no\none could have handled that alone!{{5:1}}\nI wish you had arrived sooner...",
+      "tr": "{{3:1:0900}}Tecrübeli bir gözcü olabilirim ama bunun\naltından kimse tek başına kalkamazdı!{{5:1}}\nKeşke biraz daha erken gelseydin..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Owww... {{5:0}}Even I can't handle a monster\nattack of such ferocity by myself!{{5:1}}\nIf only you'd fought beside me...",
+      "tr": "{{3:1:0900}}Aah... {{5:0}}Bu kadar vahşi bir canavar\nsaldırısını ben bile tek başıma tutamam!{{5:1}}\nKeşke yanımda dövüşseydin..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:020E}}So it's to be violence, then. Very well.{{5:1}} \nA watchman of my caliber won't fall to \nthe likes of these louts.",
+      "tr": "{{3:1:020E}}Demek iş kavgaya kaldı. Pekala.{{5:1}}\nBenim çapımda bir gözcü böyle serserilere\npabuç bırakmaz."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}Curse your dark hearts, monsters!{{5:0}} \nYou think me an easy mark?{{5:1}}\nI am a watchman, and I do not flee!",
+      "tr": "{{3:1:020E}}Lanet olası kara kalpli canavarlar!{{5:0}}\nBeni kolay lokma mı sandınız?{{5:1}}\nBen bir gözcüyüm, asla kaçmam!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0816}}Go! Run! {{5:0}}A {{0:3:0200}}Guardian{{0:3:FFFF}} is coming!{{5:1}} \nWe don't stand a chance against the\nlikes of that thing!",
+      "tr": "{{3:1:0816}}Koş! Kaç! {{5:0}}Bir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!{{5:1}}\nÖyle bir şeyin karşısında hiç şansımız\nyok!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0001}}Well...{{5:0}} I guess a token of my gratitude\nwould be appropriate.",
+      "tr": "{{3:1:0001}}Şey...{{5:0}} Minnettarlığımın küçük bir\ngöstergesi olarak bunu almalısın."
+    },
+    {
+      "label": "Near00",
+      "en": "Now, back to my patrol...",
+      "tr": "Haydi, devriyeye devam..."
+    },
+    {
+      "label": "Near01",
+      "en": "A watchman watches...",
+      "tr": "Gözcü dediğin gözler..."
+    },
+    {
+      "label": "Near02",
+      "en": "Sunset pretty soon...",
+      "tr": "Güneş yakında batacak..."
+    },
+    {
+      "label": "Near03",
+      "en": "Ugh, night patrol...",
+      "tr": "Of, gece devriyesi..."
+    },
+    {
+      "label": "Near04",
+      "en": "RAIN!",
+      "tr": "YAĞMUR!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0006}}For starters, why don't you show me\nwhat you have?",
+      "tr": "{{3:1:0006}}Başlangıç olarak elinde neler var,\ngöster bakalım."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "You want to sell that?{{5:1}}\nHow does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}for it sound?{{1:4:7C157D150001}}",
+      "tr": "Bunu mu satmak istiyorsun?{{5:1}}\nKarşılığında {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} ne dersin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:02CD}}My thanks!{{5:1}} Is there anything else you\nwant to sell?",
+      "tr": "{{4:1:02CD}}Teşekkürler!{{5:1}} Satmak istediğin başka\nbir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:02CD}}Very well, thanks!",
+      "tr": "{{4:1:02CD}}Pekala, teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:07CD}}My thanks!",
+      "tr": "{{4:1:07CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:07CD}}Thanks!",
+      "tr": "{{4:1:07CD}}Sağ olasın!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:04CD}}Oh...{{5:1}} Very well.",
+      "tr": "{{4:1:04CD}}Ah...{{5:1}} Pekala."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Her şeyi alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "There's nothing I won't buy!",
+      "tr": "Almayacağım şey yoktur!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Care to sell something?",
+      "tr": "Satacak bir şeyin var mı?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "Anything you wish to sell?",
+      "tr": "Satmak istediğin bir şey?"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "Anything catch your eye?",
+      "tr": "Gözüne kestirdiğin bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ECD}}Sorry, I'm out of that right now.",
+      "tr": "{{4:1:0ECD}}Kusura bakma, ondan şu an kalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0ECD}}You don't have enough rupees.{{5:0}} \nSo I'd advise stopping shopping.",
+      "tr": "{{4:1:0ECD}}Yeterli rupin yok.{{5:0}}\nAlışverişi burada kesmeni öneririm."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ECD}}You don't have enough room, I'm afraid.{{5:0}}\nYou should sell or toss some stuff.",
+      "tr": "{{4:1:0ECD}}Korkarım çantanda yer kalmamış.{{5:0}}\nBirkaç şeyi satmalı ya da atmalısın."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You want to buy that?{{1:4:7E157F150001}}",
+      "tr": "Bunu mu almak istiyorsun?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:09CD}}Naught to fear if you have the right gear!\n{{5:1}}That's an excellent purchase.",
+      "tr": "{{4:1:09CD}}Doğru teçhizatın varsa korkacak bir şey\nyok!{{5:1}} Harika bir alışveriş."
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:02CD}}Use it well!",
+      "tr": "{{4:1:02CD}}Güle güle kullan!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:02CD}}I know you'll make good use of it!",
+      "tr": "{{4:1:02CD}}Çok işine yarayacağından eminim!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}You're an exceptional shopper.{{5:1}}\nOr maybe I'm an exceptional seller?",
+      "tr": "{{4:1:09CD}}Harika bir müşterisin.{{5:1}}\nYoksa ben mi harika bir satıcıyım?"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{3:1:0004}}I apologize for only having arrows.{{5:0}}\nBut arrows are something that you can\nnever have too many of, am I right?",
+      "tr": "{{3:1:0004}}Sadece ok sattığım için kusura bakma.{{5:0}}\nAma ok dediğin ne kadar olsa azdır,\nhaksız mıyım?"
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{3:1:000B}}I'm amazed you're out adventuring in\nthis weather.{{5:0}} To reward your fortitude,\nI'll throw in extra arrows today!",
+      "tr": "{{3:1:000B}}Bu havada hala macera peşinde olmana\nhayran kaldım.{{5:0}} Azmini ödüllendirmek\niçin bugün fazladan ok çıkarıyorum!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "Willing to part with it, huh?\nHow many are you selling? {{1:5:7C1584157F150002}}",
+      "tr": "Bundan vazgeçiyorsun demek?\nKaç tane satacaksın? {{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "OK, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them. Got it.\nHow does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound?{{1:4:7C157D150001}}",
+      "tr": "Tamam, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane. Anlaşıldı.\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}I can't buy that from you.{{5:0}} Sorry...",
+      "tr": "{{4:1:0ECD}}Bunu senden alamam.{{5:0}} Kusura bakma..."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ECD}}Now that's just weird. I'm not buying\nyour gear while you're still wearing it.",
+      "tr": "{{4:1:0ECD}}Bu biraz tuhaf oldu. Üzerinde duran\nteçhizatı satın alacak değilim."
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "OK, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them. Got it.\nHow does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound?{{1:4:7E157F150001}}",
+      "tr": "Tamam, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane. Anlaşıldı.\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} uygun mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Got your eye on that, huh?{{5:0}}\nHow many do you need?{{1:5:7E1583157F150002}}",
+      "tr": "Gözüne bunu kestirdin demek?{{5:0}}\nKaç tane lazım?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "Just one?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nThat OK?{{1:4:7E157F150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.\nOlur mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "All my stock?{{5:0}} That's a total of {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}},\nso it'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, OK?{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi alıyorsun?{{5:0}} Toplam {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane,\nyani {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "So, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them?{{5:1}} All right, then.\nI'll buy them for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, OK?{{1:4:7C157D150001}}",
+      "tr": "Demek {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane?{{5:1}} Pekala.\nHepsini {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} karşılığı alırım, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}And that's the last of those.{{5:1}}\nThanks for your largesse!",
+      "tr": "{{4:1:09CD}}İşte sonuncusu da gitti.{{5:1}}\nCömertliğin için sağ olasın!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{3:1:0010}}I'm all out of arrows for today.{{5:1}}\nWant to see the arrows I'm planning to\nrestock later?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0010}}Bugünlük tüm oklarım tükendi.{{5:1}}\nDaha sonra getirmeyi planladığım oklara\ngöz atmak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy, sure.",
+      "tr": "Alayım, olur."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Bado_00",
+      "en": "{{3:1:0006}}...Who, me?{{5:0}} What am I doing, you ask?{{5:0}}\nI'm on patrol, keeping the watch!\nI am a watchman!{{5:0}}\nThis southwest corner of Hyrule Field is\nawash in monsters and suspicious types, {{5:1}}\nso you've got to tread carefully!",
+      "tr": "{{3:1:0006}}...Kim, ben mi?{{5:0}} Ne mi yapıyorum?{{5:0}}\nDevriye geziyor, etrafı kolluyorum!\nBen bir gözcüyüm!{{5:0}}\nHyrule Ovası'nın bu güneybatı köşesi\ncanavar ve şüpheli tiplerle kaynıyor,{{5:1}}\no yüzden gözünü dört açmalısın!"
+    },
+    {
+      "label": "MSG_Bado_00_1",
+      "en": "{{3:1:0004}}I'm on patrol, keeping the watch!{{5:1}}\nMonsters abound, so watch yourself!",
+      "tr": "{{3:1:0004}}Devriye geziyor, etrafı kolluyorum!{{5:1}}\nHer yan canavar dolu, kendine dikkat et!"
+    },
+    {
+      "label": "MSG_Bado_01",
+      "en": "{{3:1:0002}}A long time ago, there used to be an\narena for combat nearby,{{5:0}} but it's fallen\nto ruin and is a home for foul monsters.\nI suppose you could say{{5:0}} it still IS an\narena for combat, but more the life-or-\ndeath-against-monsters variety.",
+      "tr": "{{3:1:0002}}Uzun zaman önce buralarda bir dövüş\narenası varmış,{{5:0}} ama harabeye dönmüş\nve pis canavarlara yuva olmuş.\nHala bir dövüş arenası sayılır gerçi,{{5:0}}\nama canavarlara karşı ölüm kalım\nmücadelesi verilen türden."
+    },
+    {
+      "label": "MSG_Bado_01_1",
+      "en": "{{3:1:0004}}A long time ago, there used to be an\narena for combat nearby,{{5:0}} but it's fallen\nto ruin and is a home for foul monsters.",
+      "tr": "{{3:1:0004}}Uzun zaman önce buralarda bir dövüş\narenası varmış,{{5:0}} ama harabeye dönmüş\nve pis canavarlara yuva olmuş."
+    },
+    {
+      "label": "MSG_Bado_02",
+      "en": "{{3:1:0002}}Say...{{5:1}} Have you heard tell of the\n{{0:3:0000}}Lord of the Mountain{{0:3:FFFF}}?{{5:0}}\n\nThey say he appears on Satori Mountain,\nnorthwest of here...{{5:1}}but what is he?\nThe {{0:3:0000}}Lord of the Mountain{{0:3:FFFF}}...",
+      "tr": "{{3:1:0002}}Sahi...{{5:1}} {{0:3:0000}}Dağın Efendisi'ni{{0:3:FFFF}} hiç\nduydun mu?{{5:0}}\n\nBuradan kuzeybatıdaki Satori Dağı'nda\ngöründüğü söyleniyor...{{5:1}} ama nedir ki o?\n{{0:3:0000}}Dağın Efendisi{{0:3:FFFF}}..."
+    },
+    {
+      "label": "MSG_Bado_02_1",
+      "en": "{{3:1:0006}}Have you heard of the {{0:3:0000}}Lord of the\nMountain{{0:3:FFFF}}?{{5:0}} It's said that he appears on \nSatori Mountain, northwest of here.",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Dağın Efendisi'ni{{0:3:FFFF}} duydun mu?{{5:0}}\nBuradan kuzeybatıdaki Satori Dağı'nda\ngöründüğü söyleniyor."
+    },
+    {
+      "label": "MSG_Bado_03",
+      "en": "{{3:1:0002}}They say the north side of the stable is\nrelatively safe,{{5:0}} but even so, I won't shirk\nmy patrol duties! I am a watchman!",
+      "tr": "{{3:1:0002}}Ahırın kuzey tarafı nispeten güvenli\ndiyorlar,{{5:0}} ama yine de devriye görevimi\naksatmam! Ben bir gözcüyüm!"
+    },
+    {
+      "label": "MSG_Bado_03_1",
+      "en": "{{3:1:0004}}They say it's relatively safe, but I won't\nshirk my patrol duties!{{5:1}} I always watch!\nThat's what it means to be a watchman!",
+      "tr": "{{3:1:0004}}Nispeten güvenli diyorlar ama devriye\ngörevimi aksatmam!{{5:1}} Hep tetikteyim!\nGözcü olmak bunu gerektirir!"
+    },
+    {
+      "label": "MSG_Bado_04",
+      "en": "{{3:1:0B10}}The {{0:3:0000}}Lord of the Mountain{{0:3:FFFF}} is said to\nmake Satori Mountain its home... \nThat's just ahead, before Hyrule Ridge.\nAnimals rarely appear there, but...{{5:1}}they\nsay if this {{0:3:0000}}lord{{0:3:FFFF}} appears, the animals will\nheed its call and gather.\n{{3:1:0006}}But just what in the world could it be?{{5:0}}\nWhat is this {{0:3:0000}}lord{{0:3:FFFF}} creature?!",
+      "tr": "{{3:1:0B10}}{{0:3:0000}}Dağın Efendisi'nin{{0:3:FFFF}} Satori Dağı'nı yuva\nedindiği söylenir... Hemen ileride,\nHyrule Sırtı'ndan önce.\nOralarda hayvan pek görülmez ama...{{5:1}}\nbu {{0:3:0000}}efendi{{0:3:FFFF}} ortaya çıkınca hayvanların\nçağrısına uyup toplandığı söylenir.\n{{3:1:0006}}Peki neyin nesi olabilir ki bu?{{5:0}}\nNasıl bir yaratıktır bu {{0:3:0000}}efendi{{0:3:FFFF}}?!"
+    },
+    {
+      "label": "MSG_Bado_04_1",
+      "en": "{{3:1:0510}}Normally, few animals make their home\naround Satori Mountain, just ahead...\n\n{{3:1:0001}}But they say an appearance by the\n{{0:3:0000}}Lord of the Mountain{{0:3:FFFF}} calls to the souls\nof the animals and makes them gather.",
+      "tr": "{{3:1:0510}}Normalde hemen ilerideki Satori Dağı\ncivarında pek hayvan yaşamaz...\n\n{{3:1:0001}}Ama {{0:3:0000}}Dağın Efendisi{{0:3:FFFF}} ortaya çıktığında\nhayvanların ruhlarına seslenip onları\nbir araya toplarmış."
+    },
+    {
+      "label": "RetMSG_Bado_00",
+      "en": "{{3:1:0002}}Hey, {{5:0}}it's dangerous to travel alone!{{5:1}}\nMonsters of great strength haunt the\nway to the desert.\nIf you insist on going, make sure you\nhave proper weapons equipped{{5:0}} so you\ncan protect yourself.",
+      "tr": "{{3:1:0002}}Hey, {{5:0}}tek başına yolculuk tehlikelidir!{{5:1}}\nÇöle giden yolda çok güçlü canavarlar\nkol geziyor.\nİlla gideceksen kendini koruyacak\nsağlam silahlar kuşanmadan{{5:0}} yola\nçıkma."
+    },
+    {
+      "label": "RetMSG_Bado_00_1",
+      "en": "{{3:1:0004}}Monsters of great strength lie in wait on\nthe road to the desert.{{5:1}} If you insist on\ngoing, you'll have to protect yourself.",
+      "tr": "{{3:1:0004}}Çöle giden yolda çok güçlü canavarlar\npusu kurmuş bekliyor.{{5:1}} İlla gideceksen\nkendini koruman gerekecek."
+    },
+    {
+      "label": "RetMSG_Bado_01",
+      "en": "{{3:1:0510}}On the other side of those rocky\nmountains to the east{{5:0}} are the ancient\n{{0:3:0200}}Coliseum Ruins{{0:3:FFFF}}...\n{{3:1:0001}}It's a fell place, teeming with monsters.{{5:1}}\nOnly scavengers hunting for weapons\ndare to go near the ruins.",
+      "tr": "{{3:1:0510}}Doğudaki o kayalık dağların ardında{{5:0}}\nkadim {{0:3:0200}}Kolezyum Harabeleri{{0:3:FFFF}} var...\n\n{{3:1:0001}}Canavarlarla kaynayan uğursuz bir yer.{{5:1}}\nHarabelere sadece silah avına çıkan\nyağmacılar yaklaşmaya cüret eder."
+    },
+    {
+      "label": "RetMSG_Bado_01_1",
+      "en": "{{3:1:0004}}The ancient {{0:3:0200}}Coliseum Ruins{{0:3:FFFF}} on the\nother side of those rocky mountains to\nthe east are alive with fell monsters.",
+      "tr": "{{3:1:0004}}Doğudaki kayalık dağların ardındaki\nkadim {{0:3:0200}}Kolezyum Harabeleri{{0:3:FFFF}} azılı\ncanavarlarla kaynıyor."
+    },
+    {
+      "label": "RetMSG_Bado_02",
+      "en": "{{3:1:0004}}You can see the {{0:3:0200}}remains of Hyrule Castle{{0:3:FFFF}}\nfrom the cliff in front of the stable, right?{{5:1}}\nThey say legendary weapons sleep there.\nAnd not just one or two, either...{{5:1}}\nBut do not be tempted!{{5:1}} It's far too\ndangerous to approach, so stay away!",
+      "tr": "{{3:1:0004}}Ahırın önündeki uçurumdan {{0:3:0200}}Hyrule Kalesi\nkalıntıları{{0:3:FFFF}} görünüyor, değil mi?{{5:1}}\nOrada efsanevi silahlar uyuyormuş.\nHem de bir iki tane değil...{{5:1}}\nAma sakın heveslenme!{{5:1}} Yaklaşmak bile\nçok tehlikeli, uzak dur!"
+    },
+    {
+      "label": "RetMSG_Bado_02_1",
+      "en": "{{3:1:0004}}They say legendary weapons sleep in the\n{{0:3:0200}}remains of Hyrule Castle{{0:3:FFFF}},{{5:0}} but it's far too\ndangerous, so don't be tempted!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Hyrule Kalesi kalıntılarında{{0:3:FFFF}} efsanevi\nsilahlar uyuyormuş,{{5:0}} ama orası çok\ntehlikeli, sakın heveslenme!"
+    },
+    {
+      "label": "RetMSG_Bado_03",
+      "en": "{{3:1:0006}}Ever since that earthquake when the\ntowers appeared,{{5:0}} doesn't it seem like\nmonsters roam in greater numbers?\nIf you want to keep traveling, you'd do\nwell to load up on weapons and gear{{5:0}} so\nyou can defend yourself!",
+      "tr": "{{3:1:0006}}Kulelerin ortaya çıktığı o depremden\nberi{{5:0}} etrafta daha çok canavar dolaşıyor\ngibi gelmiyor mu?\nYolculuğa devam edeceksen kendini\nsavunmak için{{5:0}} silah ve teçhizat\ndepolasan iyi edersin!"
+    },
+    {
+      "label": "RetMSG_Bado_03_1",
+      "en": "{{3:1:0004}}If you want to keep traveling, you'd best\nprepare weapons and equipment{{5:0}} so\nyou can defend yourself!",
+      "tr": "{{3:1:0004}}Yolculuğa devam edeceksen kendini\nsavunmak için{{5:0}} silah ve teçhizat\nhazırlasan iyi olur!"
+    },
+    {
+      "label": "RetMSG_Bado_04",
+      "en": "{{3:1:0002}}You want to go to {{0:3:0200}}Rito Village{{0:3:FFFF}}, right?{{5:1}}\nThen just follow the road north.{{5:0}}\nHead for the {{0:3:0200}}Tabantha Frontier{{0:3:FFFF}}!\nBut...if you don't want to run into any\nGuardians,{{5:0}} it may be wiser to take a\ndetour to the east!",
+      "tr": "{{3:1:0002}}{{0:3:0200}}Rito Köyü'ne{{0:3:FFFF}} gitmek istiyorsun, değil mi?{{5:1}}\nÖyleyse yolu kuzeye doğru takip et.{{5:0}}\n{{0:3:0200}}Tabantha Sınırı'na{{0:3:FFFF}} doğru ilerle!\nAma... Muhafızlarla karşılaşmak\nistemiyorsan{{5:0}} doğudan dolanmak daha\nakıllıca olur!"
+    },
+    {
+      "label": "RetMSG_Bado_04_1",
+      "en": "{{3:1:0004}}If you want to go to {{0:3:0200}}Rito Village{{0:3:FFFF}}, follow\nthe road north.{{5:1}} Cutting through the\n{{0:3:0200}}Tabantha Frontier{{0:3:FFFF}} is the fastest route.\nBut there are a bunch of Guardians in\nthat area,{{5:0}} so it may be wiser to take a\ndetour to the east!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Rito Köyü'ne{{0:3:FFFF}} gideceksen yolu kuzeye\ndoğru takip et.{{5:1}} {{0:3:0200}}Tabantha Sınırı'ndan{{0:3:FFFF}}\ngeçmek en hızlı rota.\nAma o bölgede bir sürü Muhafız var,{{5:0}}\no yüzden doğudan dolanmak daha\nakıllıca olur!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0006}}You're not a watchman like me, are you?{{5:2}}\nYet I fear we both have the stink of long\ntravel upon us. We are fragrant.",
+      "tr": "{{3:1:0006}}Benim gibi gözcü değilsin, değil mi?{{5:2}}\nYine de ikimizin de üstüne uzun yolun\ntozu toprağı sinmiş. Mis gibi kokuyoruz."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}Rain obstructs one's view and steals\none's concentration.{{5:1}} If you aren't familiar\nwith the area, it's dangerous to wander!",
+      "tr": "{{3:1:0000}}Yağmur görüşü kapatır, dikkati dağıtır.{{5:1}}\nBölgeyi tanımıyorsan böyle havada\ndolaşmak tehlikelidir!"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0000}}Rain obstructs one's view and steals\none's concentration.{{5:1}} Why don't you take\nshelter from the rain here, too?",
+      "tr": "{{3:1:0000}}Yağmur görüşü kapatır, dikkati dağıtır.{{5:1}}\nSen de burada yağmurdan korunmaya\nne dersin?"
+    }
+  ]
+}

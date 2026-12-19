@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku07.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku07_Name",
+      "en": "EX Treasure: Usurper King",
+      "tr": "EX Hazine: Gaspçı Kral"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku07_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. One of the items stolen\nwas the helmet of the Usurper King.\n\nSomewhere in the {{0:3:0000}}Deya Village Ruins{{0:3:FFFF}}\nis a journal that places the location\nof this treasure...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında Gaspçı Kral'ın miğferi de vardı.\n\n{{0:3:0000}}Deya Köyü Harabeleri'nde{{0:3:FFFF}} bir yerlerde\nbu hazinenin yerini gösteren bir günlük\nvar..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku07_Step01",
+      "en": "\"The helm of the self-proclaimed King of\nShadows is {{0:3:0000}}in the swamp of the valley\nof dead trees, south of Dueling Peaks{{0:3:FFFF}}.\"\n\nMisko's EX Journal 2 notes where the Usurper\nKing's Helmet is hidden...but where could it\nbe talking about?",
+      "tr": "\"Kendini Gölgeler Kralı ilan edenin miğferi,\n{{0:3:0000}}Düello Zirveleri'nin güneyindeki ölü ağaçlar\nvadisinin bataklığında{{0:3:FFFF}}.\"\n\nMisko'nun EX Günlüğü 2, Gaspçı Kral'ın\nMiğferi'nin nerede saklı olduğunu yazıyor...\nama neresinden söz ediyor olabilir?"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku07_Finish",
+      "en": "\"The helm of the self-proclaimed King of\nShadows is in the swamp of the valley\nof dead trees, south of Dueling Peaks.\"\n\nYou found the treasure that was hidden at\nTobio's Hollow and obtained {{0:3:0000}}Zant's Helmet{{0:3:FFFF}}!",
+      "tr": "\"Kendini Gölgeler Kralı ilan edenin miğferi,\nDüello Zirveleri'nin güneyindeki ölü ağaçlar\nvadisinin bataklığında.\"\n\nTobio Çukuru'nda saklı hazineyi buldun ve\n{{0:3:0000}}Zant'ın Miğferi'ni{{0:3:FFFF}} elde ettin!"
+    }
+  ]
+}

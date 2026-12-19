@@ -1,0 +1,200 @@
+{
+  "file": "EventFlowMsg/MiniGame_TimeLimitHunting.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Here we go...",
+      "tr": "İşte başlıyoruz..."
+    },
+    {
+      "label": "0000",
+      "en": "What do you need?",
+      "tr": "Neye ihtiyacın var?"
+    },
+    {
+      "label": "0001",
+      "en": "Not today.",
+      "tr": "Bugün olmaz."
+    },
+    {
+      "label": "0002",
+      "en": "OK!",
+      "tr": "Tamam!"
+    },
+    {
+      "label": "0003",
+      "en": "I should be going.",
+      "tr": "Ben artık gideyim."
+    },
+    {
+      "label": "0004",
+      "en": "No way.",
+      "tr": "Olmaz."
+    },
+    {
+      "label": "0007",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0008",
+      "en": "Is there a trick to this?",
+      "tr": "Bir püf noktası var mı?"
+    },
+    {
+      "label": "0009",
+      "en": "I'm out.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0010",
+      "en": "Actually, no.",
+      "tr": "Aslında hayır."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B06}}Old lady Purah used to carry a {{0:3:0200}}flame{{0:3:FFFF}}\nof that color...{{5:1}} You think? Nah...",
+      "tr": "{{3:1:0B06}}Yaşlı Purah Teyze de eskiden bu renkte\nbir {{0:3:0200}}alev{{0:3:FFFF}} taşırdı...{{5:1}} Yoksa o mu? Yok canım..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}Shouldn't you deliver that {{0:3:0200}}flame {{0:3:FFFF}}to old\nlady Purah up in her lab?",
+      "tr": "{{3:1:0001}}O {{0:3:0200}}alevi{{0:3:FFFF}} yukarıdaki laboratuvarında\nbekleyen Purah Teyze'ye götürmen\ngerekmiyor mu?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B06}}The director used to carry a {{0:3:0200}}flame{{0:3:FFFF}}\nof that color...{{5:1}} You think? Nah...",
+      "tr": "{{3:1:0B06}}Müdür Hanım da eskiden bu renkte bir\n{{0:3:0200}}alev{{0:3:FFFF}} taşırdı...{{5:1}} Yoksa o mu? Yok canım..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}Shouldn't you deliver that {{0:3:0200}}flame {{0:3:FFFF}}to the\ndirector up in the lab?",
+      "tr": "{{3:1:0001}}O {{0:3:0200}}alevi{{0:3:FFFF}} yukarıdaki laboratuvarda duran\nMüdür Hanım'a götürmen gerekmiyor mu?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}I don't know what a stranger like you\nis doing with it, but you'd better hurry\nalong now.",
+      "tr": "{{3:1:0001}}Senin gibi bir yabancının onunla ne işi\nvar bilmiyorum ama elini çabuk tutsan\niyi edersin."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Ho there! {{5:0}}You're up early!",
+      "tr": "{{3:1:0000}}Hey oradaki! {{5:0}}Erkencisin!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Oh! {{5:0}}Good day, stranger!",
+      "tr": "{{3:1:0000}}Aa! {{5:0}}İyi günler yabancı!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}'Lo there! {{5:0}}Nice evening, isn't it?",
+      "tr": "{{3:1:0000}}Selam! {{5:0}}Güzel bir akşam, değil mi?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Hey! Come to visit?",
+      "tr": "{{3:1:0000}}Hey! Ziyarete mi geldin?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0109}}What a trooper! {{5:0}}I'm counting on you!",
+      "tr": "{{3:1:0109}}Helal olsun sana! {{5:0}}Sana güveniyorum!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0606}}Hrm? {{5:0}}Are you some kinda wanderer?{{0:4}}{{3:1:0B01}}{{0:2:5000}}Hrm, interesting...{{5:2}} This could work out...{{0:2:6400}}",
+      "tr": "{{3:1:0606}}Hımm? {{5:0}}Sen gezgin falan mısın?{{0:4}}{{3:1:0B01}}{{0:2:5000}}Hımm, ilginç...{{5:2}} Bundan iyi iş çıkabilir...{{0:2:6400}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}A trick? {{5:0}}Well, I guess it helps to have\na strong bow to take 'em down with\none shot.\nAnd of course, you want to get close\nenough to the deer to line up your shot\nwithout them noticing you.",
+      "tr": "{{3:1:0001}}Püf noktası mı? {{5:0}}Şey, tek atışta\ndevirebilmek için güçlü bir yayının\nolması işine yarar sanırım.\nBir de tabii geyikler seni fark etmeden\nnişan alabilecek kadar yaklaşman\ngerekir."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0700}}Woo-hoo! {{5:0}}I had a lucky feeling you were\nthe answer to my prayers!{{0:4}}{{3:1:0601}}So what I need is for you to hunt some\n{{0:3:0000}}deer{{0:3:FFFF}} out in {{0:3:0200}}Retsam Forest{{0:3:FFFF}}.{{0:4}}They're overpopulated these days, and\nit's destroying the forest.{{0:4}}That's why I was hoping you could hunt\nall the {{0:3:0000}}deer{{0:3:FFFF}} you can...{{5:1}}in {{0:3:0000}}one minute{{0:3:FFFF}}.{{1:4:020003000001}}",
+      "tr": "{{3:1:0700}}Yuuhuu! {{5:0}}İçime doğmuştu zaten dualarımın\nkarşılığı olacağın!{{0:4}}{{3:1:0601}}Senden istediğim şey, {{0:3:0200}}Retsam Ormanı'nda{{0:3:FFFF}}\nbiraz {{0:3:0000}}geyik{{0:3:FFFF}} avlaman.{{0:4}}Bugünlerde sayıları aşırı arttı ve bu\ndurum ormanı mahvediyor.{{0:4}}Bu yüzden {{0:3:0000}}bir dakika{{0:3:FFFF}} içinde...{{5:1}} avlayabildiğin\nkadar {{0:3:0000}}geyik{{0:3:FFFF}} avlamanı umuyordum.{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B01}}Will you {{0:3:0000}}hunt some deer {{0:3:FFFF}}for me?{{1:4:020003000001}}",
+      "tr": "{{3:1:0B01}}Benim için {{0:3:0000}}biraz geyik avlar{{0:3:FFFF}} mısın?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0704}}Thank you!{{5:0}} Can...can you go right away?{{1:5:070008000A000002}}",
+      "tr": "{{3:1:0704}}Teşekkür ederim!{{5:0}} H-hemen şimdi\nbaşlayabilir misin?{{1:5:070008000A000002}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}You look handy with a bow. {{5:0}}Mind helping\na poor farmer out?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Yay kullanmakta maharetli görünüyorsun.\n{{5:0}}Gariban bir çiftçiye el atar mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}Oh. {{5:0}}Well, shucks.{{5:2}} Let me know if you\never change your mind.",
+      "tr": "{{3:1:0001}}Aa. {{5:0}}Eh, sağlık olsun.{{5:2}} Fikrini değiştirirsen\nbana haber ver."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0003}}About that {{0:3:0000}}deer hunting{{0:3:FFFF}}...{{5:0}} No time like\nthe present, right? {{5:1}}Go get started, and\nI'll call you once your {{0:3:0000}}minute {{0:3:FFFF}}is up, OK?",
+      "tr": "{{3:1:0003}}Şu {{0:3:0000}}geyik avı{{0:3:FFFF}} meselesi...{{5:0}} Hayırlı iş\nbekletilmez, değil mi? {{5:1}}Hadi başla, {{0:3:0000}}bir\ndakikan{{0:3:FFFF}} dolduğunda sana seslenirim, tamam mı?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{5:0}}{{3:1:0001}}So? {{5:0}}You think you can do it?{{1:5:0700080009000002}}",
+      "tr": "{{5:0}}{{3:1:0001}}Ee? {{5:0}}Yapabileceğine inanıyor musun?{{1:5:0700080009000002}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0003}}That's time! {{5:0}}Come back, wanderer!",
+      "tr": "{{3:1:0003}}Süre doldu! {{5:0}}Geri dön gezgin!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B13}}Huh?{{5:2}} You didn't even get ONE? {{5:1}}Sorry,\nbut no results, no reward.",
+      "tr": "{{3:1:0B13}}Hı?{{5:2}} BİR TANE bile vuramadın mı? {{5:1}}Kusura\nbakma ama sonuç yoksa ödül de yok."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}The thing with these deer, though...\nWe really have to get their numbers\nunder control.{{0:4}}Hey, wanderer, can I ask you to\ngo again?{{1:4:020004000001}}",
+      "tr": "{{3:1:0001}}Yalnız şu geyik meselesi var ya...\nSayılarını gerçekten kontrol altına\nalmamız şart.{{0:4}}Hey gezgin, senden bir kez daha\ndenemeni isteyebilir miyim?{{1:4:020004000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0009}}You got{{0:3:0000}} {{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}} deer{{0:3:FFFF}}...{{5:2}}\nThanks for doing your part!",
+      "tr": "{{3:1:0009}}Tam{{0:3:0000}} {{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}} geyik{{0:3:FFFF}} avladın...{{5:2}}\nÜzerine düşeni yaptığın için sağ ol!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0104}}You got {{0:3:0000}}{{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}} deer{{0:3:FFFF}}!{{5:0}}\nYou're downright vicious with that bow,\nwanderer!",
+      "tr": "{{3:1:0104}}Tam {{0:3:0000}}{{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}} geyik{{0:3:FFFF}} vurdun!{{5:0}}\nO yayla resmen fırtına gibi esiyorsun\ngezgin!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0A15}}You got {{0:3:0000}}{{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}}{{0:3:FFFF}} {{0:3:0000}}deer{{0:3:FFFF}}?!{{5:1}}\n{{3:1:0101}}I knew you were a go-getter, but this is\nmore than I ever dreamed of!",
+      "tr": "{{3:1:0A15}}Tam {{0:3:0000}}{{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}}{{0:3:FFFF}} {{0:3:0000}}geyik{{0:3:FFFF}} mi?!{{5:1}}\n{{3:1:0101}}Tuttuğunu koparan biri olduğunu\nbiliyordum ama bu hayallerimin bile ötesinde!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0700}}You got{{0:3:0000}} {{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}} deer{{0:3:FFFF}}?!{{5:2}}{{0:4}}{{3:1:0601}}Easy there, wanderer. I didn't think I'd\nbe saying this, but there's such a thing\nas being TOO good a hunter.",
+      "tr": "{{3:1:0700}}Tam{{0:3:0000}} {{2:14:46004D0069006E006900470061006D0065005F00540069006D0065004C0069006D0069007400480075006E00740069006E0067005F00480075006E007400650064004E0075006D000000}} geyik{{0:3:FFFF}} mi?!{{5:2}}{{0:4}}{{3:1:0601}}Yavaş ol gezgin. Bunu söyleyeceğim\nhiç aklıma gelmezdi ama FAZLA iyi avcı\nolmak diye de bir şey varmış."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}Here's a reward for you...",
+      "tr": "{{3:1:0001}}İşte senin için bir ödül..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0101}}I won't skimp on it this time!",
+      "tr": "{{3:1:0101}}Bu sefer elimi hiç korkak alıştırmayacağım!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0003}}You've gone too far!{{5:0}} Come back!",
+      "tr": "{{3:1:0003}}Çok uzaklaştın!{{5:0}} Geri dön!"
+    }
+  ]
+}

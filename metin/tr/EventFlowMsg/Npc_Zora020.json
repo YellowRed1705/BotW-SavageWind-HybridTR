@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_Zora020.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Normal bed.",
+      "tr": "Normal yatak."
+    },
+    {
+      "label": "0001",
+      "en": "Blissful water bed.",
+      "tr": "Huzur dolu su yatağı."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "Until morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0004",
+      "en": "Until noon.",
+      "tr": "Öğlene kadar."
+    },
+    {
+      "label": "0005",
+      "en": "Until night.",
+      "tr": "Geceye kadar."
+    },
+    {
+      "label": "0006",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0009",
+      "en": "Water bed?",
+      "tr": "Su yatağı mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0101}}We're always happy to provide some\nsound sleep to weary travelers.{{5:0}}\nWelcome to the {{0:3:0200}}Seabed Inn{{0:3:FFFF}}!",
+      "tr": "{{3:1:0101}}Yorgun gezginlere her zaman deliksiz bir\nuyku sunmaktan mutluluk duyarız.{{5:0}}\n{{0:3:0200}}Deniz Yatağı Hanı'na{{0:3:FFFF}} hoş geldin!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}Hello!",
+      "tr": "{{3:1:0102}}Merhaba!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0102}}You've been working late.",
+      "tr": "{{3:1:0102}}Geç saatlere kadar çalışmışsın."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0415}}Wait...{{5:0}} It can't be...{{5:2}} Y-you're Master Link!\nFrom 100 years ago!\n\n{{3:1:0001}}*ahem* {{5:0}}Sorry. {{5:0}}Back to work I go.",
+      "tr": "{{3:1:0415}}Dur...{{5:0}} Olamaz...{{5:2}} S-sen Efendi Link'sin!\n100 yıl önceki!\n\n{{3:1:0001}}*öhöm* {{5:0}}Kusura bakma. {{5:0}}İşime döneyim."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0102}}Ah, I can finally see a break in the\nweather.{{5:1}} Now then...",
+      "tr": "{{3:1:0102}}Ah, sonunda havanın açmaya başladığını\ngörebiliyorum.{{5:1}} Öyleyse..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A0B}}I knew it was you...{{5:0}}from 100 years ago...\n{{5:0}}You're Master Link!\n\nNot to be rude by assaulting a customer\nwith questions, but...{{5:0}} Where have you\nbeen all this time?!\n{{3:1:0910}}You should know that in the last\n100 years...{{5:0}}my childhood friend,\nKodah, and I...\n...\n\n\n{{3:1:0101}}*ahem* I am sorry. {{5:0}}I should get back to\nwork now.{{5:2}} I will simply have to speak\nwith Kodah about you later.",
+      "tr": "{{3:1:0A0B}}Sen olduğunu biliyordum...{{5:0}} 100 yıl\nönceki...{{5:0}} Sen Efendi Link'sin!\n\nMüşteriyi soru yağmuruna tutup kabalık\netmek istemem ama...{{5:0}} Bunca zamandır\nnerelerdeydin?!\n{{3:1:0910}}Bilmelisin ki son 100 yılda...{{5:0}} çocukluk\narkadaşım Kodah ile ben...\n\n...\n\n\n{{3:1:0101}}*öhöm* Özür dilerim. {{5:0}}Şimdi işimin başına\ndönmeliyim.{{5:2}} Senin hakkında Kodah ile\ndaha sonra konuşmam gerekecek."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0106}}Our normal bed will cost you {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{5:1}}\nOur blissful water bed is {{0:3:0000}}80 rupees{{0:3:FFFF}}.{{1:6:00000100090002000003}}",
+      "tr": "{{3:1:0106}}Normal yatağımız {{0:3:0000}}20 rupi{{0:3:FFFF}}.{{5:1}}\nHuzur dolu su yatağımız ise {{0:3:0000}}80 rupi{{0:3:FFFF}}.{{1:6:00000100090002000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:010B}}Of course.{{5:0}} Come back again anytime.",
+      "tr": "{{3:1:010B}}Elbette.{{5:0}} İstediğin zaman yine bekleriz."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:030C}}I'm sorry, but you don't seem to have\nenough rupees.{{5:1}} Please leave for now.",
+      "tr": "{{3:1:030C}}Üzgünüm ama yeterli rupin yok gibi\ngörünüyor.{{5:1}} Şimdilik müsaadeni isteyeceğim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0101}}How long would you like to sleep?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0101}}Ne zamana kadar uyumak istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0101}}How long would you like to sleep on the\nblissful water bed?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0101}}Huzur dolu su yatağında ne zamana kadar\nuyumak istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:010B}}OK then. {{5:0}}Please sleep well\nuntil morning...",
+      "tr": "{{3:1:010B}}Pekala o zaman. {{5:0}}Sabaha kadar\ntatlı rüyalar..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:010B}}OK then. {{5:0}}Please sleep well\nuntil noon...",
+      "tr": "{{3:1:010B}}Pekala o zaman. {{5:0}}Öğlene kadar\ntatlı rüyalar..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:010B}}OK then. {{5:0}}Please sleep well\nuntil nightfall...",
+      "tr": "{{3:1:010B}}Pekala o zaman. {{5:0}}Gece çökene kadar\ntatlı rüyalar..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0104}}Good morning.{{5:0}} You look like you\nslept well.",
+      "tr": "{{3:1:0104}}Günaydın.{{5:0}} İyi uyumuş görünüyorsun."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0104}}Good afternoon.{{5:0}} You look like you\nslept well.",
+      "tr": "{{3:1:0104}}Tünaydın.{{5:0}} İyi uyumuş görünüyorsun."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0104}}You seem to have slept well.{{5:0}}\nIt's nighttime now.",
+      "tr": "{{3:1:0104}}İyi uyumuşa benziyorsun.{{5:0}}\nArtık gece oldu."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:010A}}Good morning.{{5:0}} I hope you enjoyed the\nblissful water bed.",
+      "tr": "{{3:1:010A}}Günaydın.{{5:0}} Umarım huzur dolu su\nyatağından memnun kalmışsındır."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:010A}}You appear to have slept well.{{5:0}} I hope you\nenjoyed the blissful water bed.",
+      "tr": "{{3:1:010A}}İyi uyumuş görünüyorsun.{{5:0}} Umarım huzur\ndolu su yatağından memnun kalmışsındır."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:010A}}I see you slept soundly.{{5:0}} I hope you\nenjoyed the blissful water bed.",
+      "tr": "{{3:1:010A}}Mışıl mışıl uyumuşsun.{{5:0}} Umarım huzur\ndolu su yatağından memnun kalmışsındır."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0104}}You wish to know about our water bed?\nWell, as the name implies...{{5:0}}it is a bed\nfilled with water.\nIt conforms to the shape of your body,\nso it's like being wrapped up in a\ncocoon as you sleep. Very calming.\n{{3:1:010A}}Oh, and its incredible cooling effect\npromises a level of sleeping comfort\nyou simply can't find elsewhere.\nPerhaps you would like to try it?{{1:6:00000100090002000003}}",
+      "tr": "{{3:1:0104}}Su yatağımızı mı merak ettin?\nAdından da anlaşılacağı üzere...{{5:0}}\nsuyla doldurulmuş bir yataktır.\nVücudunun şeklini aldığı için uyurken\nsanki bir kozanın içine sarılmışsın gibi\nhissettirir. Çok dinlendiricidir.\n{{3:1:010A}}Ayrıca muazzam serinletici etkisiyle\nbaşka hiçbir yerde bulamayacağın bir\nuyku konforu sunar.\nBelki denemek istersin?{{1:6:00000100090002000003}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0101}}Would you like to rest here?",
+      "tr": "{{3:1:0101}}Burada dinlenmek ister misin?"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0102}}Hello! Welcome to the {{0:3:0200}}Seabed Inn{{0:3:FFFF}}.",
+      "tr": "{{3:1:0102}}Merhaba! {{0:3:0200}}Deniz Yatağı Hanı'na{{0:3:FFFF}} hoş geldin."
+    }
+  ]
+}

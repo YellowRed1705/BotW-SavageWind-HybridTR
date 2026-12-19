@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_ZoraMini_ReliefSearch.msbt",
+  "entries": [
+    {
+      "label": "QL_ZoraMini_ReliefSearch_Name",
+      "en": "Zora Stone Monuments",
+      "tr": "Zora Taş Anıtları"
+    },
+    {
+      "label": "QL_ZoraMini_ReliefSearch_Desc",
+      "en": "After hearing Jiahto's request, you agreed to\nsearch for the {{0:3:0000}}stone monuments{{0:3:FFFF}} in the area\nsurrounding Zora's Domain.\n\nNot counting the monument in Zora's Domain,\nthere are {{0:3:0000}}10 to find{{0:3:FFFF}} in total.",
+      "tr": "Jiahto'nun ricasını dinledikten sonra Zora\nDiyarı'nı çevreleyen bölgedeki {{0:3:0000}}taş anıtları{{0:3:FFFF}}\naramayı kabul ettin.\n\nZora Diyarı'ndaki anıt hariç, bulunması gereken\ntoplam {{0:3:0000}}10 anıt{{0:3:FFFF}} var."
+    },
+    {
+      "label": "QL_ZoraMini_ReliefSearch_SearchRelief",
+      "en": "You searched the area surrounding Zora's\nDomain high and low and found all ten\nstone monuments.\n\nReport your findings to {{0:3:0000}}Jiahto{{0:3:FFFF}}.",
+      "tr": "Zora Diyarı'nın çevresini didik didik aradın ve\non taş anıtın hepsini buldun.\n\nBulgularını {{0:3:0000}}Jiahto'ya{{0:3:FFFF}} bildir."
+    },
+    {
+      "label": "QL_ZoraMini_ReliefSearch_Finish",
+      "en": "You found all ten stone monuments and\nreported back to Jiahto.\n\nJiahto will benefit greatly from this.",
+      "tr": "On taş anıtın hepsini buldun ve Jiahto'ya\nhaber verdin.\n\nBu, Jiahto'nun çok işine yarayacak."
+    }
+  ]
+}

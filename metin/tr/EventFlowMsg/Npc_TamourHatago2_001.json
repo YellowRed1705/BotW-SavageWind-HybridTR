@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_TamourHatago2_001.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "I'm a humble traveler.",
+      "tr": "Sıradan bir gezginim."
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0002",
+      "en": "I'm the best!",
+      "tr": "En iyisiyim!"
+    },
+    {
+      "label": "0003",
+      "en": "No, not at all.",
+      "tr": "Yok, hiç de değil."
+    },
+    {
+      "label": "0004",
+      "en": "Legendary sword?",
+      "tr": "Efsanevi kılıç mı?"
+    },
+    {
+      "label": "0005",
+      "en": "I'm not interested.",
+      "tr": "İlgilenmiyorum."
+    },
+    {
+      "label": "0006",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0007",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0008",
+      "en": "It's legendary.",
+      "tr": "Efsanevi kılıç bu."
+    },
+    {
+      "label": "0009",
+      "en": "It's a fake.",
+      "tr": "Sahte bu."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0602}}Heyo. Who are you?!{{1:4:000001000002}}",
+      "tr": "{{3:1:0602}}Heyo. Sen de kimsin?!{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:020E}}*tsk*{{5:0}} Ignoring me, I see.",
+      "tr": "{{3:1:020E}}*cıks*{{5:0}} Beni görmezden geliyorsun\ndemek."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Hmph. {{5:0}}Show-off.",
+      "tr": "{{3:1:0001}}Hıh.{{5:0}} Hava atıyor bir de."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}Traveling alone to a place like this?{{5:0}}\nYou must be a man who sets his mind\non something and then gets it done!{{1:4:020003000002}}",
+      "tr": "{{3:1:0B00}}Böyle bir yere tek başına mı geldin?{{5:0}}\nKafasına koyduğunu yapan bir adama\nbenziyorsun!{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Your modesty is overwhelming...",
+      "tr": "{{3:1:0001}}Alçakgönüllülüğünden gözlerim yaşardı..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0009}}That's why I thought, if I can get that\n{{0:3:0000}}legendary sword{{0:3:FFFF}},{{5:0}} maybe a new path\nwill open up for me! {{5:2}}Whaddaya think?{{1:4:040005000001}}",
+      "tr": "{{3:1:0009}}İşte o yüzden düşündüm ki, o {{0:3:0000}}efsanevi\nkılıcı{{0:3:FFFF}} bulabilirsem{{5:0}} belki önümde yeni\nbir yol açılır!{{5:2}} Ne dersin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:010B}}That's right!\n\n\nI finally figured out that it's near\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}. However...{{5:2}}it doesn't\nseem to be in this direction.\n{{3:1:0B00}}Maybe it's on the opposite side,\ncloser to the {{0:3:0200}}Woodland Stable{{0:3:FFFF}}...",
+      "tr": "{{3:1:010B}}Aynen öyle!\n\n\nSonunda {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} civarında olduğunu\nçözdüm. Ama...{{5:2}} bu tarafta değilmiş\ngibi görünüyor.\n{{3:1:0B00}}Belki de öbür taraftadır, {{0:3:0200}}Ormanlık\nAhır'a{{0:3:FFFF}} daha yakın bir yerdedir..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}I was really into sword fighting,\nbut I'm in a bit of a rut with it.\n\nDoesn't help that the sword I'm using\nright now is way too blunt.",
+      "tr": "{{3:1:0001}}Kılıç dövüşüne bayağı meraklıydım ama\nson zamanlarda biraz tıkanıp kaldım.\n\nElimdeki kılıcın fazlasıyla kör\nolması da cabası."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B00}}Whoa. {{5:2}}That {{0:3:0000}}sword{{0:3:FFFF}} you have there.\nCould it be...{{1:4:080009000002}}",
+      "tr": "{{3:1:0B00}}Vay.{{5:2}} O elindeki {{0:3:0000}}kılıç{{0:3:FFFF}}.\nYoksa...{{1:4:080009000002}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}Anyway...",
+      "tr": "{{3:1:0001}}Neyse..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0604}}Hmm?",
+      "tr": "{{3:1:0604}}Hmm?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0604}}Oh. {{5:0}}It's you.",
+      "tr": "{{3:1:0604}}Ah.{{5:0}} Sensin."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}I take it you're looking for{{5:0}} the fabled\n{{0:3:0000}}sword of legend{{0:3:FFFF}} too?{{1:4:060007000001}}",
+      "tr": "{{3:1:0001}}Sen de o meşhur{{5:0}} {{0:3:0000}}efsanevi kılıcın{{0:3:FFFF}}\npeşindesin herhalde?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0109}}Well, I'm not lettin' you have it!\n\n\n{{3:1:0001}}In fact, I think I'll just go ahead and\nmosey over to the {{0:3:0200}}Woodland Stable{{0:3:FFFF}}.",
+      "tr": "{{3:1:0109}}Sana kaptıracak değilim!\n\n\n{{3:1:0001}}Hatta hemen yola çıkıp {{0:3:0200}}Ormanlık Ahır'a{{0:3:FFFF}}\ndoğru bir uzanayım ben."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Then get outta my face!",
+      "tr": "{{3:1:0001}}O zaman çekil gözümün önünden!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}Hmm... {{5:0}}Maybe I'll just mosey over to\nthe {{0:3:0200}}Woodland Stable{{0:3:FFFF}}...",
+      "tr": "{{3:1:0001}}Hmm...{{5:0}} Belki de {{0:3:0200}}Ormanlık Ahır'a{{0:3:FFFF}}\ndoğru bir uzansam iyi olur..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:010A}}HA! {{5:2}}You must be joking!",
+      "tr": "{{3:1:010A}}HA!{{5:2}} Şaka yapıyor olmalısın!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}Right?!",
+      "tr": "{{3:1:0001}}Değil mi ya?!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}I hear the {{0:3:0000}}legendary sword{{0:3:FFFF}} is hidden\ndeep in a forest.{{5:2}} But no one has ever\nreturned from that forest...",
+      "tr": "{{3:1:0001}}{{0:3:0000}}Efsanevi kılıcın{{0:3:FFFF}} bir ormanın\nderinliklerinde gizli olduğunu duydum.{{5:2}}\nAma o ormandan kimse geri dönmemiş..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}How could a twig like you find it?!",
+      "tr": "{{3:1:0001}}Senin gibi bir çöp adam onu nasıl\nbulacakmış?!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}I'm gonna go after that {{0:3:0000}}legendary sword{{0:3:FFFF}},{{5:0}}\nso just stay outta my way!",
+      "tr": "{{3:1:0001}}O {{0:3:0000}}efsanevi kılıcın{{0:3:FFFF}} peşine düşeceğim,{{5:0}}\no yüzden ayağımın altında dolaşma!"
+    }
+  ]
+}

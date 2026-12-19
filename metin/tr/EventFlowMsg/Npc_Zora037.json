@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_Zora037.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0005",
+      "en": "King Dorephan?",
+      "tr": "Kral Dorephan mı?"
+    },
+    {
+      "label": "0006",
+      "en": "You're female, right?",
+      "tr": "Kadın mısın?"
+    },
+    {
+      "label": "0007",
+      "en": "How old are you?",
+      "tr": "Kaç yaşındasın?"
+    },
+    {
+      "label": "0009",
+      "en": "Prince Sidon?",
+      "tr": "Prens Sidon mu?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0004}}Ah, a Hylian...",
+      "tr": "{{3:1:0004}}Ah, bir Hylian..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0013}}Well, hello there.",
+      "tr": "{{3:1:0013}}Vay, merhaba."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0010}}It looks like Father was rather excited to\nspeak with you...{{5:0}} Oh, well.",
+      "tr": "{{3:1:0010}}Görünüşe göre babam seninle konuşacağı için\nepey heyecanlıydı...{{5:0}} Neyse."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0013}}I believe this is our first meeting, yes?{{5:2}}\nMy name is Dunma.{{1:10:060001CD}}",
+      "tr": "{{3:1:0013}}Sanırım ilk kez tanışıyoruz, değil mi?{{5:2}}\nAdım Dunma.{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:020E}}...My, how observant you are.\nIs there a problem?{{1:10:070001CD}}",
+      "tr": "{{3:1:020E}}...Vay canına, ne kadar da dikkatlisin.\nBir sorun mu var?{{1:10:070001CD}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0901}}That is NOT an appropriate question to\nask a lady you've just met!\n\n{{3:1:0011}}*sigh* Let's just say I'm less than\n100 years old. Can't you tell?\n\nI'm so much less formal than the elders...\naren't I?",
+      "tr": "{{3:1:0901}}Daha yeni tanıştığın bir hanımefendiye\nsorulacak soru DEĞİL bu!\n\n{{3:1:0011}}*iç çeker* 100 yaşından küçüğüm diyelim.\nAnlaşılmıyor mu?\n\nYaşlılara kıyasla çok daha rahat konuşuyorum...\ndeğil mi?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0010}}At any rate, right now {{0:3:0200}}Zora's Domain{{0:3:FFFF}}{{5:0}}\nis looking for a Hylian warrior.\n\nFor more detailed information, {{5:0}}please go\nspeak with King Dorephan in the back.",
+      "tr": "{{3:1:0010}}Her neyse, şu sıralar {{0:3:0200}}Zora Diyarı{{0:3:FFFF}}{{5:0}}\nHylian bir savaşçı arıyor.\n\nDaha ayrıntılı bilgi için {{5:0}}lütfen arka taraftaki\nKral Dorephan ile görüş."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0506}}What's wrong?{{5:2}} Do you need something?{{1:8:090022004E00700063005F005A006F00720061003000330034005F0053006800690064006F000500000007000000010000000003}}",
+      "tr": "{{3:1:0506}}Sorun ne?{{5:2}} Bir şeye mi ihtiyacın var?{{1:8:090022004E00700063005F005A006F00720061003000330034005F0053006800690064006F000500000007000000010000000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0005}}Hm.",
+      "tr": "{{3:1:0005}}Hım."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}To get to King Dorephan's throne room,\n{{5:0}}go up that big staircase and then up\none more floor.\nTake care to mind your manners!",
+      "tr": "{{3:1:0001}}Kral Dorephan'ın taht odasına gitmek için{{5:0}}\nşu büyük merdivenden çıkıp bir kat daha\nyukarı tırmanmalısın.\nGörgü kurallarına dikkat et!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0017}}Recently the weather {{5:0}}has let up a bit.",
+      "tr": "{{3:1:0017}}Son günlerde hava {{5:0}}biraz olsun yumuşadı."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0017}}It's been a while since we've seen the\nsun here...",
+      "tr": "{{3:1:0017}}Burada güneşi görmeyeli epey zaman olmuştu..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0A17}}So...{{5:0}}you're the one who appeased the\n{{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}!\n\nI heard from my father...{{5:0}}that you're\nactually the same Hylian Champion\nfrom 100 years ago. Or something.\nI should have expected as much from the\nHylian Champion...{{5:2}} I will continue to pray\nfor good fortune in the coming war.",
+      "tr": "{{3:1:0A17}}Demek...{{5:0}} {{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}} dizginleyen\nkişi sendin!\n\nBabamdan duyduğuma göre...{{5:0}} aslında 100 yıl\nönceki o aynı Hylia Şampiyonu'ymuşsun.\nYa da öyle bir şey.\nHylia Şampiyonu'ndan da böylesi beklenirdi...{{5:2}}\nYaklaşan savaşta şansının yaver gitmesi için\ndua etmeye devam edeceğim."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0005}}You are no ordinary man...\n\n\nYou are always welcome here in\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}}!",
+      "tr": "{{3:1:0005}}Sen sıradan biri değilsin...\n\n\n{{0:3:0200}}Zora Diyarı'nda{{0:3:FFFF}} kapımız sana her zaman açık!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0004}}King Dorephan is the regal ruler of\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}}.{{5:0}} He is also the father\nof Prince Sidon and Lady Mipha.",
+      "tr": "{{3:1:0004}}Kral Dorephan, {{0:3:0200}}Zora Diyarı'nın{{0:3:FFFF}} haşmetli\nhükümdarıdır.{{5:0}} Aynı zamanda Prens Sidon\nve Leydi Mipha'nın babasıdır."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:090D}}How many times do I have to tell you?!\nI'm less than 100 years old!\n\nYou can tell, can't you?",
+      "tr": "{{3:1:090D}}Sana daha kaç kere söylemem gerekiyor?!\n100 yaşından küçüğüm!\n\nBelli olmuyor mu yani?"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0004}}Prince Sidon is King Dorephan's son.\n\n\nDespite his position as true successor \nto the throne...he's very sociable.{{5:0}}\nThat makes him popular with the youth.\nHowever, there are those among the\nelders{{5:0}} who do not comprehend why\nhe behaves as he does.",
+      "tr": "{{3:1:0004}}Prens Sidon, Kral Dorephan'ın oğludur.\n\n\nTahtın gerçek varisi konumunda olmasına\nrağmen... son derece cana yakındır.{{5:0}}\nBu da onu gençler arasında çok sevilen biri yapar.\nFakat yaşlılar arasında,{{5:0}} neden böyle\ndavrandığını bir türlü anlayamayanlar var."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0006}}Do you have any more questions?{{1:8:090022004E00700063005F005A006F00720061003000330034005F0053006800690064006F000500000007000000010000000003}}",
+      "tr": "{{3:1:0006}}Başka bir sorun var mı?{{1:8:090022004E00700063005F005A006F00720061003000330034005F0053006800690064006F000500000007000000010000000003}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0006}}By the way, did you need something\nfrom me?{{1:8:090022004E00700063005F005A006F00720061003000330034005F0053006800690064006F000500000007000000010000000003}}",
+      "tr": "{{3:1:0006}}Bu arada, benden bir isteğin mi vardı?{{1:8:090022004E00700063005F005A006F00720061003000330034005F0053006800690064006F000500000007000000010000000003}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0006}}I wonder if {{0:3:0200}}Ruta{{0:3:FFFF}} has stopped spouting\nwater everywhere...",
+      "tr": "{{3:1:0006}}Acaba {{0:3:0200}}Ruta{{0:3:FFFF}} her tarafa su püskürtmeyi\nbıraktı mı..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0011}}A Hylian, eh?",
+      "tr": "{{3:1:0011}}Bir Hylian ha?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0004}}Ah, so you're the Hylian that Prince\nSidon brought...",
+      "tr": "{{3:1:0004}}Ah, demek Prens Sidon'un getirdiği Hylian\nsensin..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0010}}At any rate,{{5:0}} Prince Sidon summoned\nyou here. Did he not? \n\nIf so, you should hurry to the\nthrone room of King Dorephan.{{5:0}}\nDon't you think?",
+      "tr": "{{3:1:0010}}Her neyse,{{5:0}} seni buraya Prens Sidon çağırdı.\nÖyle değil mi?\n\nÖyleyse bir an önce Kral Dorephan'ın taht\nodasına çıkmalısın.{{5:0}} Sence de öyle değil mi?"
+    }
+  ]
+}

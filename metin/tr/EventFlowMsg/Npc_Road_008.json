@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_008.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:070B}}You're pretty handy with the killing!{{5:1}}\nThanks!",
+      "tr": "{{3:1:070B}}Bayağı iyi dövüşüyorsun!{{5:1}}\nTeşekkürler!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:070B}}I wasn't expecting an ambush!{{5:1}}\nThanks for helping me out.",
+      "tr": "{{3:1:070B}}Pusu beklemiyordum!{{5:1}}\nYardım ettiğin için sağ ol."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:070B}}I'm so glad you were here to help...{{5:0}}\nI can't thank you enough.",
+      "tr": "{{3:1:070B}}İyi ki buradaydın...{{5:0}}\nNe kadar teşekkür etsem az."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0512}}If you hadn't come...{{5:2}} I really don't want\nto think what could have happened.",
+      "tr": "{{3:1:0512}}Sen gelmesen...{{5:2}} Ne olacağını düşünmek\nbile istemiyorum."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:070B}}You've saved my life!{{5:1}} I mean it.\nNo exaggeration here.",
+      "tr": "{{3:1:070B}}Hayatımı kurtardın!{{5:1}} Ciddiyim.\nHiç abartmıyorum."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0512}}I dread to think what could have\nhappened...",
+      "tr": "{{3:1:0512}}Başıma neler gelebileceğini düşünmek\nbile ürkütüyor..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0512}}Am... {{5:0}}Am I dead?{{5:1}} This looks different\nthan I'd expected.{{5:0}} Unless I'm still\nalive?",
+      "tr": "{{3:1:0512}}Öl... {{5:0}}Öldüm mü?{{5:1}} Beklediğimden farklı\ngörünüyor.{{5:0}} Yoksa hala hayatta mıyım?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0512}}I hate this...{{5:0}} What did I do\nto deserve this?",
+      "tr": "{{3:1:0512}}Nefret ediyorum bundan...{{5:0}} Bunu hak\nedecek ne yaptım ben?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Oh, no...{{5:0}} I'm scared...",
+      "tr": "{{3:1:032A}}Olamaz...{{5:0}} Korkuyorum..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}I'm... {{5:0}}I'm ready...",
+      "tr": "{{3:1:032A}}Ben... {{5:0}}Hazırım..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}Run away! Get out of here!{{5:0}}\nThere's a Guardian coming!",
+      "tr": "{{3:1:0416}}Kaç! Uzaklaş buradan!{{5:0}}\nBir Muhafız geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Here, this is for rescuing me.",
+      "tr": "{{3:1:010B}}Al, beni kurtardığın için."
+    },
+    {
+      "label": "Near00",
+      "en": "Mornings are the WORST.",
+      "tr": "Sabahlar EN KÖTÜSÜ."
+    },
+    {
+      "label": "Near01",
+      "en": "I want some new clothes...",
+      "tr": "Yeni kıyafetler istiyorum..."
+    },
+    {
+      "label": "Near02",
+      "en": "Hm... What to eat...",
+      "tr": "Hım... Ne yesem..."
+    },
+    {
+      "label": "Near03",
+      "en": "My eyes are so tired...",
+      "tr": "Gözlerim çok yoruldu..."
+    },
+    {
+      "label": "Near04",
+      "en": "Not good...",
+      "tr": "Hiç iyi değil..."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0104}}Dressing for the weather is fine, but be\nsure to express yourself.{{5:0}} Dress how you\nfeel, and let your heart be your stylist!\nWhat's the point in living in such a\nbeautiful world if you don't dress\nbeautifully too?",
+      "tr": "{{3:1:0104}}Havaya göre giyinmek güzel ama kendini\nde ifade etmelisin.{{5:0}} Nasıl hissediyorsan\nöyle giyin, kalbin senin stilistin olsun!\nBu kadar güzel bir dünyada yaşayıp da\ngüzel giyinmemenin ne anlamı var?"
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0004}}When things get bad and the world looks\nbleak, it's important to let your fashion\nshine.{{5:2}} You can't let the sadness win.",
+      "tr": "{{3:1:0004}}İşler kötüye gidip dünya karardığında\ntarzını parlatmak önemlidir.{{5:2}} Hüznün\nkazanmasına izin veremezsin."
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0006}}Quick question for you...{{5:0}} How do you\ndo when the weather gets...extreme?\nYou know, like, too hot or too cold?\nIf you want to stay comfy, the key is \nto change your outfit to match the\ntemperature.\nThat's why you should always pack\na spare change of clothes when\nyou're exploring!",
+      "tr": "{{3:1:0006}}Sana küçük bir soru...{{5:0}} Hava aşırıya\nkaçtığında ne yapıyorsun? Yani çok\nsıcak ya da çok soğuk olduğunda?\nRahat kalmanın sırrı, sıcaklığa uygun\nkıyafet giymektir.\n\nO yüzden keşfe çıkarken yanında hep\nyedek kıyafet bulundurmalısın!"
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0004}}If you find yourself getting uncomfortably\nhot or cold,{{5:2}} it's probably time you\nconsidered a change of clothes.",
+      "tr": "{{3:1:0004}}Bunaltıcı derecede sıcaklamaya ya da\nüşümeye başlarsan{{5:2}} üstünü değiştirme\nvakti gelmiş demektir."
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0006}}Why the long face? {{5:0}}\nI bet I could guess!\n\nYou're in the mood for a new outfit, but\nyou don't know where {{0:3:0200}}Kakariko Village {{0:3:FFFF}}is.\nAm I right?\n{{3:1:0101}}All you need to do is head north! Their\nprices tend to be on the more expensive \nside, but the clothes are top-notch!",
+      "tr": "{{3:1:0006}}Neden yüzün asık? {{5:0}}\nTahmin edeyim!\n\nYeni bir kıyafet almak istiyorsun ama\n{{0:3:0200}}Kakariko Köyü{{0:3:FFFF}} nerede bilmiyorsun.\nHaklı mıyım?\n{{3:1:0101}}Tek yapman gereken kuzeye gitmek!\nFiyatları biraz tuzludur ama kıyafetleri\nbirinci sınıftır!"
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0004}}If you're looking for a new outfit, you\nshould visit {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.{{5:2}} Things can\nrun a bit pricey,{{5:0}} but they're worth it.",
+      "tr": "{{3:1:0004}}Yeni bir kıyafet arıyorsan {{0:3:0200}}Kakariko\nKöyü'ne{{0:3:FFFF}} uğramalısın.{{5:2}} Biraz pahalı\nolabilir{{5:0}} ama her kuruşuna değer."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0104}}That outfit you're wearing...{{5:0}} It looks so\ndashing, so heroic!\n\nOh, my outfit?{{5:2}} It is lovely, isn't it?\nActually, I had this custom made!\n\nThis isn't weird at all to you, is it?{{5:0}} Two\nstrangers on the road, praising one\nanother's impeccable taste?",
+      "tr": "{{3:1:0104}}Üstündeki o kıyafet...{{5:0}} Çok şık, çok\nkahramanca duruyor!\n\nAh, benimki mi?{{5:2}} Çok hoş, değil mi?\nAslında bunu özel diktirdim!\n\nSence de tuhaf değil, değil mi?{{5:0}} Yolda\nkarşılaşan iki yabancı, birbirinin kusursuz\nzevkini övüyor?"
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0004}}I get all my clothes custom made.{{5:2}} Not\nthat anyone ever notices... True fashion\nsense is sometimes too subtle for most.",
+      "tr": "{{3:1:0004}}Bütün kıyafetlerimi özel diktiririm.{{5:2}}\nKimse fark etmiyor gerçi... Gerçek moda\nanlayışı çoğu kişi için fazla incedir."
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:011A}}Today is a good day...{{5:1}}to dye!\n\n\nWait, do you not know about the dye\nshop in {{0:3:0200}}Hateno Village{{0:3:FFFF}}? The shopkeeper\nalways has these awful puns...\nBut if you ever want to change up your\nlook, you should swing by. Hue won't\nregret it! HA!",
+      "tr": "{{3:1:011A}}Bugün boya...{{5:1}} boya güzel bir gün!\n\n\nDur, {{0:3:0200}}Hateno Köyü'ndeki{{0:3:FFFF}} boyacıyı bilmiyor\nmusun? Dükkan sahibi hep böyle berbat\nşakalar yapar...\nAma görünüşünü değiştirmek istersen\nbir uğra. Renklerin büyüsüne kapılırsın!\nHA!"
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:011A}}\"The colors of these fabrics are just\nto dye for!\"\n\nIf you ever talk to the owner of the dye\nshop in {{0:3:0200}}Hateno Village{{0:3:FFFF}}{{5:0}}, you'd better\nhave a high tolerance for lethal puns.",
+      "tr": "{{3:1:011A}}\"Bu kumaşların renkleri insanı boya\nboya mutlu eder!\"\n\n{{0:3:0200}}Hateno Köyü'ndeki{{0:3:FFFF}} boyacının sahibiyle{{5:0}}\nkonuşacaksan, öldürücü şakalara karşı\nsabrın yüksek olmalı."
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0004}}You're not like the others.{{5:0}} You're so\nfit, so stylish.\n\nJust between you and me...{{5:0}}the sorts of\nfolks who visit the Dueling Peaks Stable\naren't exactly the pinnacle of fashion...",
+      "tr": "{{3:1:0004}}Diğerlerine benzemiyorsun.{{5:0}} Çok\nfit, çok tarz sahibi görünüyorsun.\n\nAramızda kalsın...{{5:0}} Düello Zirveleri\nAhırı'na gelen tipler pek modanın\nzirvesi sayılmaz..."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0004}}I don't like to judge people, but...\nOh, who am I kidding? I love judging\npeople!\nTake the folks at Dueling Peaks Stable for\ninstance.{{5:0}} I wish those yokels had at least\na little basic fashion sense.",
+      "tr": "{{3:1:0004}}İnsanları yargılamayı sevmem ama...\nAh, kimi kandırıyorum? İnsanları\nyargılamaya bayılırım!\nMesela Düello Zirveleri Ahırı'ndakiler.{{5:0}}\nKeşke o köylülerde azıcık temel moda\nanlayışı olsaydı."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0004}}You've got a real eye for coordinating\nyour, uh...outfit there.\n\nJust take what I say. I have the keenest\neye for fashion in the land.",
+      "tr": "{{3:1:0004}}Kıyafetini uydurma konusunda gerçekten\niyi bir gözün var.\n\nSözüme güven. Bu diyarda modadan en\niyi anlayan göz bende."
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0004}}You've got a good eye for fashion.{{5:2}}\nDo adventurers just not care about\nthat sort of thing anymore?",
+      "tr": "{{3:1:0004}}Modadan iyi anlıyorsun.{{5:2}} Maceracılar\nartık böyle şeylere hiç önem vermiyor\nmu?"
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0510}}My favorite part about traveling is finding\nnew fashions in the places you visit...{{5:0}}\nI love discovering new looks!\nLike, if you keep taking this path north,\nyou'll wind up in {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.{{5:0}} They\nhave some of my favorite clothes ever.\nI'd be there right now, if I hadn't already\nblown my last few rupees on this\nstunning neckerchief...",
+      "tr": "{{3:1:0510}}Yolculuğun en sevdiğim yanı gittiğim\nyerlerde yeni tarzlar keşfetmek...{{5:0}}\nYeni görünümlere bayılıyorum!\nMesela bu yoldan kuzeye devam edersen\n{{0:3:0200}}Kakariko Köyü'ne{{0:3:FFFF}} varırsın.{{5:0}} En sevdiğim\nkıyafetlerden bazıları orada.\nSon rupilerimi bu göz alıcı fulara\nharcamasaydım şu an oradaydım..."
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0510}}I'm thinking about picking up some new\nclothes in {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.{{5:2}} I just don't\nknow if I can justify the cost...",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Kakariko Köyü'nden{{0:3:FFFF}} yeni kıyafetler\nalmayı düşünüyorum.{{5:2}} Ama masrafını\nkarşılayabilir miyim bilmiyorum..."
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0006}}What is it? Did you want me to\nevaluate your fashion sense?{{5:0}}\n\nNo?{{5:0}} Well, fine.{{5:0}} You probably wouldn't\nhave liked what I had to say anyway.",
+      "tr": "{{3:1:0006}}Ne oldu? Moda anlayışını\ndeğerlendirmemi mi istedin?{{5:0}}\n\nHayır mı?{{5:0}} İyi, sen bilirsin.{{5:0}} Zaten\nsöyleyeceklerim pek hoşuna gitmezdi."
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0006}}You want me to give you a quick fashion\nassessment? Sure thing. Let me just...\n\n...\n\n\nYeah, sorry.{{5:0}} I don't even know where\nto begin...",
+      "tr": "{{3:1:0006}}Hızlı bir moda değerlendirmesi mi\nistiyorsun? Tabii. Bir bakayım...\n\n...\n\n\nEvet, üzgünüm.{{5:0}} Nereden başlayacağımı\nbile bilmiyorum..."
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0510}}I don't know...{{5:0}} I'm just so tired of this\ncolor. Maybe I'll visit the dye shop in\n{{0:3:0200}}Hateno Village {{0:3:FFFF}}to refresh my look.",
+      "tr": "{{3:1:0510}}Bilmiyorum...{{5:0}} Bu renkten çok sıkıldım.\nBelki {{0:3:0200}}Hateno Köyü'ndeki{{0:3:FFFF}} boyacıya uğrayıp\ntarzımı yenilerim."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0510}}I love this top, but I think I'm just getting\nbored of the colors.{{5:0}} Maybe it's time for a\nstop at the dye shop in {{0:3:0200}}Hateno Village{{0:3:FFFF}}.",
+      "tr": "{{3:1:0510}}Bu üstü seviyorum ama renklerinden\nsıkıldım galiba.{{5:0}} Belki {{0:3:0200}}Hateno Köyü'ndeki{{0:3:FFFF}}\nboyacıya uğrama vakti gelmiştir."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0004}}If you're gonna need saddles and bridles\nanyway...{{5:1}}you might as well make them\nas stylish as possible, don't you think? \nIf you decide to take my advice and swap\nyour horse's gear, a stable's the place to\ndo it. Your horse will thank you!",
+      "tr": "{{3:1:0004}}Madem eyer ve dizgin kullanacaksın...{{5:1}}\nbari olabildiğince şık olsunlar, sence de\nöyle değil mi?\nTavsiyemi dinleyip atının donanımını\ndeğiştirmek istersen ahıra uğra. Atın\nsana teşekkür edecektir!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0109}}Here's the secret to keeping dry on a\nrainy day...{{5:1}} And you can't tell ANYONE...{{5:0}}\nSimply don't go outside.",
+      "tr": "{{3:1:0109}}Yağmurlu bir günde kuru kalmanın sırrını\nvereyim...{{5:1}} Ama KİMSEYE söyleme...{{5:0}}\nSadece dışarı çıkma."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0006}}You mean to tell me you LIKE the rain?{{5:1}}\nThat's ridiculous. Your clothes smell\nlike wet dog!",
+      "tr": "{{3:1:0006}}Yani yağmuru SEVDİĞİNİ mi söylüyorsun?{{5:1}}\nSaçmalık. Kıyafetlerin ıslak köpek gibi\nkokuyor!"
+    }
+  ]
+}

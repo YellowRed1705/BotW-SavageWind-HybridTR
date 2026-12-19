@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko015.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:030C}}{{1:1:3333333F}}Traveler!{{5:0}} I'm sorry, but I seem to have\ntwisted my ankle...",
+      "tr": "{{3:1:030C}}{{1:1:3333333F}}Gezgin!{{5:0}} Kusura bakma, sanırım ayak\nbileğimi burktum..."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0000}}{{1:1:3333333F}}{{0:2:5000}}Hmm, let's see here...{{0:2:6400}}{{5:2}}",
+      "tr": "{{3:1:0000}}{{1:1:3333333F}}{{0:2:5000}}Hmm, dur bakalım...{{0:2:6400}}{{5:2}}"
+    },
+    {
+      "label": "Talk19_1",
+      "en": "{{3:1:0104}}{{1:1:3333333F}}I'm sorry you had to see me like that.\n\n\n{{3:1:0B01}}...{{5:2}}",
+      "tr": "{{3:1:0104}}{{1:1:3333333F}}Beni bu halde görmene üzüldüm doğrusu.\n\n\n{{3:1:0B01}}...{{5:2}}"
+    },
+    {
+      "label": "Talk19_2",
+      "en": "{{3:1:0B00}}{{1:1:0000803F}}Say, traveler...{{5:2}}",
+      "tr": "{{3:1:0B00}}{{1:1:0000803F}}Hey, gezgin...{{5:2}}"
+    },
+    {
+      "label": "Talk19_3",
+      "en": "Where did you get that...object hanging\nfrom your waist?{{1:10:050001CD}}",
+      "tr": "Belinde asılı duran o... nesneyi nereden\nbuldun?{{1:10:050001CD}}"
+    },
+    {
+      "label": "0005",
+      "en": "Well, you see...",
+      "tr": "Şey, aslında..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0104}}{{1:1:3333333F}}Yes. I see...\n\n\nThat {{0:3:0200}}Sheikah Slate{{0:3:FFFF}} is a symbol. It means\nyou are the hero of legend.\n\n{{3:1:0500}}Though there are few who know of such\nlegends anymore...\n\n{{3:1:0000}}But we Sheikah have been waiting\nfor you for a very long time.\n\nPlease...before all else, I must insist that\nyou meet with our leader, {{0:3:0000}}Lady Impa{{0:3:FFFF}}.{{1:4:000001000001}}",
+      "tr": "{{3:1:0104}}{{1:1:3333333F}}Evet. Anlıyorum...\n\n\nO {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} bir simgedir. Senin\nefsanevi kahraman olduğunu gösterir.\n\n{{3:1:0500}}Gerçi artık bu efsaneleri bilen pek az\nkişi kaldı...\n\n{{3:1:0000}}Ama biz Sheikah halkı çok uzun zamandır\nsenin yolunu gözlüyorduk.\n\nLütfen... Her şeyden önce liderimiz\n{{0:3:0000}}Leydi Impa{{0:3:FFFF}} ile görüşmeni rica ediyorum.{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Where is she?",
+      "tr": "Kendisi nerede?"
+    },
+    {
+      "label": "0001",
+      "en": "OK, will do.",
+      "tr": "Tamam, giderim."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{0:3:0000}}{{3:1:0001}}Lady Impa{{0:3:FFFF}}'s house is below\n{{0:3:0200}}Lantern Falls{{0:3:FFFF}}—just over there.",
+      "tr": "{{0:3:0000}}{{3:1:0001}}Leydi Impa'nın{{0:3:FFFF}} evi tam şurada,\n{{0:3:0200}}Fener Şelalesi'nin{{0:3:FFFF}} hemen aşağısında."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0104}}In any case... It was a real honor to meet\nyou.{{5:0}} Heh, I suppose you're used to that,\nhaving lived as long as you have.",
+      "tr": "{{3:1:0104}}Her neyse... Seninle tanışmak büyük bir\nonurdu.{{5:0}} Heh, gerçi bu kadar uzun yaşadıktan\nsonra böyle sözlere alışkınsındır."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0104}}Before all else, go to {{0:3:0000}}Lady Impa{{0:3:FFFF}}'s house.",
+      "tr": "{{3:1:0104}}Her şeyden önce {{0:3:0000}}Leydi Impa'nın{{0:3:FFFF}} evine git."
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0001}}Just head toward {{0:3:0200}}Lantern Falls{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Doğruca {{0:3:0200}}Fener Şelalesi'ne{{0:3:FFFF}} doğru ilerle."
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0104}}So...{{5:2}}you are Master Link.\n\n\nHeh. Do not look so surprised.{{5:0}}\nI know just who you are because of\nthat {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}on your waist.\nMy mentor knows much about it.\nAbout you.{{1:4:060007000001}}",
+      "tr": "{{3:1:0104}}Demek...{{5:2}} Efendi Link sensin.\n\n\nHeh. Öyle şaşkın bakma.{{5:0}}\nBelindeki o {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} sayesinde\nkim olduğunu hemen anladım.\nHocam o tablet hakkında çok şey bilir.\nSenin hakkında da.{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Mentor?",
+      "tr": "Hocan mı?"
+    },
+    {
+      "label": "0007",
+      "en": "You don't say...",
+      "tr": "Ya, demek öyle..."
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0104}}Forgive me for getting ahead of myself.\n\n\nMy mentor works at the research center\nto the far east of here, in a place called\nHateno Village.\nMy mentor always told me stories about\ndoing extensive research with Princess\nZelda herself.\nI was also told a great deal about what\nhappened...during the Great Calamity.",
+      "tr": "{{3:1:0104}}Kusura bakma, lafın sonunu baştan söyledim.\n\n\nHocam buranın epey doğusunda, Hateno\nKöyü adındaki bir yerde bulunan araştırma\nmerkezinde çalışıyor.\nBana hep bizzat Prenses Zelda ile yürüttüğü\nkapsamlı araştırmalardan bahsederdi.\n\nAyrıca Büyük Felaket sırasında... neler\nyaşandığını da bana uzun uzun anlatmıştı."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}It seems you haven't yet been able to\nget that {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}fully functioning.\nI'm certain my mentor can help you.\n{{3:1:0B00}}However...\n\n\nUm...\n\n\nJust know that this mentor of mine is...\na bit odd...",
+      "tr": "{{3:1:0000}}Görünüşe göre elindeki {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}}\nhenüz tam anlamıyla çalıştıramamışsın.\nHocamın sana yardım edebileceğine eminim.\n{{3:1:0B00}}Ancak...\n\n\nŞey...\n\n\nŞimdiden bil ki bu benim hocam...\nbirazcık tuhaftır..."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0004}}It seems you haven't yet been able to\nget that {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}fully functioning...\nI'm certain my mentor can help you.{{1:4:030001000001}}",
+      "tr": "{{3:1:0004}}Görünüşe göre elindeki {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}}\nhenüz tam anlamıyla çalıştıramamışsın...\nHocamın sana yardım edebileceğine eminim.{{1:4:030001000001}}"
+    },
+    {
+      "label": "0003",
+      "en": "Your mentor?",
+      "tr": "Hocan kim?"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0004}}My mentor used to work closely with\nPrincess Zelda in her research of\nthat {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.\nGo to the research facility in\nHateno Village, located to the\nfar east of here.\n{{3:1:0B00}}However...\n\n\nUm...\n\n\nJust know that this mentor of mine is...\na bit odd.",
+      "tr": "{{3:1:0004}}Hocam vaktiyle o {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}}\nüzerine yapılan araştırmalarda Prenses\nZelda ile omuz omuza çalışmıştı.\nBuranın epey doğusunda yer alan\nHateno Köyü'ndeki araştırma\nmerkezine git.\n{{3:1:0B00}}Ancak...\n\n\nŞey...\n\n\nŞimdiden bil ki bu benim hocam...\nbirazcık tuhaftır."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0004}}My mentor is in Hateno Village.\nIt's to the far east of here.\nI wish you safe travels.",
+      "tr": "{{3:1:0004}}Hocam Hateno Köyü'nde.\nBuranın epey doğusunda kalır.\nYolun açık olsun."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0004}}Well now, I must thank you for taking\nthe time to come all the way here to\nthis dilapidated place.",
+      "tr": "{{3:1:0004}}Vay efendim, zahmet edip bu köhne\nyere kadar geldiğin için sana teşekkür\netmeliyim."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0004}}I'm so sorry you've traveled this far\njust to see me...{{5:1}}in this state...\n\nIf only I had heeded my mentor's\nwarning...\n\nI may look frightful, but is there\nsomething I can do for you?{{1:4:030004000001}}",
+      "tr": "{{3:1:0004}}Bunca yolu tepip beni...{{5:1}} bu perişan\nhalimle görmene çok üzüldüm...\n\nKeşke hocamın uyarısına kulak\nverseydim...\n\nGörüntüm pek iç açıcı değil ama senin\niçin yapabileceğim bir şey var mı?{{1:4:030004000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Good night.",
+      "tr": "İyi geceler."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0012}}Yes, indeed.{{5:0}} Good night.",
+      "tr": "{{3:1:0012}}Evet, elbette.{{5:0}} İyi geceler."
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0004}}So...{{5:2}}you must be Master Link.\n\n\n{{3:1:0701}}Heh. Do not look so surprised.{{5:0}}\nI know just who you are because of\nthat {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}on your waist.\n{{3:1:0104}}You've met with Purah, haven't you?{{1:4:080009000001}}",
+      "tr": "{{3:1:0004}}Demek...{{5:2}} sen Efendi Link olmalısın.\n\n\n{{3:1:0701}}Heh. Öyle şaşkın bakma.{{5:0}}\nBelindeki o {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} sayesinde\nkim olduğunu hemen anladım.\n{{3:1:0104}}Purah ile görüştün, değil mi?{{1:4:080009000001}}"
+    },
+    {
+      "label": "0008",
+      "en": "How did you know?",
+      "tr": "Nereden bildin?"
+    },
+    {
+      "label": "0009",
+      "en": "Nope.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0104}}Heh...{{5:1}} You see, Purah is my mentor.\n\n\n{{3:1:0000}}Through her, I have heard much\nabout what took place during the\nGreat Calamity.\n{{3:1:0600}}The princess took special care of that\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.{{5:0}} It carries so many of\nher memories within it.\nI am certain she would be happy to know\nit made its way safely to you.",
+      "tr": "{{3:1:0104}}Heh...{{5:1}} Şöyle ki, Purah benim hocamdır.\n\n\n{{3:1:0000}}Büyük Felaket sırasında yaşanan pek çok\nşeyi onun ağzından dinledim.\n\n{{3:1:0600}}Prenses o {{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} gözü gibi\nbakardı.{{5:0}} İçinde onun pek çok hatırasını\nbarındırıyor.\nTabletin sağ salim sana ulaştığını bilse\nçok mutlu olurdu, eminim."
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0104}}Heh. {{5:0}}There's no point trying to deny it.{{5:1}}\nYou see, Purah is my mentor.\n\n{{3:1:0000}}Through her, I have heard much\nabout what took place during the\nGreat Calamity.\n{{3:1:0600}}The princess took special care of that\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.{{5:0}} It carries so many of\nher memories within it.\nI am certain she would be happy to know\nit made its way safely to you.",
+      "tr": "{{3:1:0104}}Heh. {{5:0}}İnkar etmeye çalışmanın alemi yok.{{5:1}}\nPurah benim hocamdır.\n\n{{3:1:0000}}Büyük Felaket sırasında yaşanan pek çok\nşeyi onun ağzından dinledim.\n\n{{3:1:0600}}Prenses o {{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} gözü gibi\nbakardı.{{5:0}} İçinde onun pek çok hatırasını\nbarındırıyor.\nTabletin sağ salim sana ulaştığını bilse\nçok mutlu olurdu, eminim."
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0104}}The princess took special care of that\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.{{5:0}} It carries so many of\nher memories within it.\nI am certain she would be happy to know\nit made its way safely to you.",
+      "tr": "{{3:1:0104}}Prenses o {{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} gözü gibi\nbakardı.{{5:0}} İçinde onun pek çok hatırasını\nbarındırıyor.\nTabletin sağ salim sana ulaştığını bilse\nçok mutlu olurdu, eminim."
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0004}}Hm?\n\n\nWell, well. Look who's here...",
+      "tr": "{{3:1:0004}}Hm?\n\n\nVay, vay. Kimler gelmiş..."
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0000}}I'm sorry to have greeted you this way.\n\n\nMy goodness...{{5:1}} You look exhausted.\n\n\n{{3:1:0000}}There's an inn in this village.{{5:0}}\nPlease get some rest there.",
+      "tr": "{{3:1:0000}}Seni bu şekilde karşıladığım için bağışla.\n\n\nEyvahlar olsun...{{5:1}} Çok bitkin görünüyorsun.\n\n\n{{3:1:0000}}Bu köyde bir han var.{{5:0}}\nLütfen gidip orada biraz dinlen."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0104}}Heh. {{5:0}}Well, I'll be...{{5:2}} That {{0:3:0200}}Champion's tunic{{0:3:FFFF}}\ncertainly suits you.\n\n{{3:1:0600}}Master Link, {{5:1}}I never thought I would\nsee you in that with my own eyes...{{5:2}}\nIt's like a dream come true.",
+      "tr": "{{3:1:0104}}Heh. {{5:0}}İşe bak sen...{{5:2}} O {{0:3:0200}}Şampiyon Tuniği{{0:3:FFFF}}\nüstüne gerçekten çok yakışmış.\n\n{{3:1:0600}}Efendi Link, {{5:1}}seni o giysiyle dünya\ngözüyle göreceğim hiç aklıma gelmezdi...{{5:2}}\nRüya gibi doğrusu."
+    },
+    {
+      "label": "SupriseHouse",
+      "en": "{{3:1:0A00}}Eek!",
+      "tr": "{{3:1:0A00}}Ay!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0ACD}}Ouch...",
+      "tr": "{{4:1:0ACD}}Ah..."
+    },
+    {
+      "label": "Near01",
+      "en": "Hrm...",
+      "tr": "Hrm..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Show some compassion...",
+      "tr": "Biraz merhamet et..."
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Is that—?!",
+      "tr": "Yoksa o...?!"
+    }
+  ]
+}

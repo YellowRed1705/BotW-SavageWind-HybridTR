@@ -1,0 +1,165 @@
+{
+  "file": "DemoMsg/Demo034_0.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Heart Container.",
+      "tr": "Kalp Kabı."
+    },
+    {
+      "label": "0001",
+      "en": "Stamina Vessel.",
+      "tr": "Dayanıklılık Kabı."
+    },
+    {
+      "label": "0002",
+      "en": "Never mind.",
+      "tr": "Vazgeç."
+    },
+    {
+      "label": "0003",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0004",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "talk00",
+      "en": "The Goddess Statue smiles upon you...",
+      "tr": "Tanrıça Heykeli sana gülümsüyor..."
+    },
+    {
+      "label": "talk01",
+      "en": "You who have conquered the shrines and\nclaimed their {{0:3:0200}}Spirit Orbs{{0:3:FFFF}}.",
+      "tr": "Ey tapınakları aşıp {{0:3:0200}}Ruh Kürelerini{{0:3:FFFF}}\nkazanan kişi."
+    },
+    {
+      "label": "talk02",
+      "en": "But you do not yet have {{0:3:0000}}four {{0:3:FFFF}}{{0:3:0200}}Spirit Orbs{{0:3:FFFF}}.\n\n\nSeek out the {{0:3:0000}}shrines{{0:3:FFFF}} scattered across\nHyrule, and face more challenges.\n\nOnce you have claimed {{0:3:0000}}four {{0:3:FFFF}}{{0:3:0200}}Spirit Orbs{{0:3:FFFF}},{{5:0}}\nreturn to me.",
+      "tr": "Ancak henüz {{0:3:0000}}dört {{0:3:FFFF}}{{0:3:0200}}Ruh Küren{{0:3:FFFF}} yok.\n\n\nHyrule'un dört bir yanına dağılmış\n{{0:3:0000}}tapınakları{{0:3:FFFF}} ara ve yeni sınavlarla yüzleş.\n\n{{0:3:0000}}Dört {{0:3:FFFF}}{{0:3:0200}}Ruh Küresi{{0:3:FFFF}} kazandığında,{{5:0}}\nbana geri dön."
+    },
+    {
+      "label": "talk04",
+      "en": "You wish for another {{0:3:0200}}Heart Container{{0:3:FFFF}},\nyes?{{1:5:0300040002000002}}",
+      "tr": "Bir {{0:3:0200}}Kalp Kabı{{0:3:FFFF}} daha arzuluyorsun,\ndeğil mi?{{1:5:0300040002000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "You wish to expand your {{0:3:0200}}Stamina Wheel{{0:3:FFFF}},\nyes?{{1:5:0300040002000002}}",
+      "tr": "{{0:3:0200}}Dayanıklılık Çarkını{{0:3:FFFF}} genişletmek\nistiyorsun, değil mi?{{1:5:0300040002000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "In exchange for {{0:3:0000}}four{{0:3:FFFF}} {{0:3:0200}}Spirit Orbs{{0:3:FFFF}},{{5:0}} I will\namplify your being. So tell me what it\nis that you desire.{{1:5:0000010002000002}}",
+      "tr": "{{0:3:0000}}Dört{{0:3:FFFF}} {{0:3:0200}}Ruh Küresi{{0:3:FFFF}} karşılığında,{{5:0}} varlığına\ngüç katacağım. Söyle bana, arzun nedir?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "I shall grant the power you seek.",
+      "tr": "Aradığın gücü sana bahşedeceğim."
+    },
+    {
+      "label": "talk09",
+      "en": "I can offer you great power.",
+      "tr": "Sana büyük bir güç sunabilirim."
+    },
+    {
+      "label": "talk11",
+      "en": "Go, and bring peace to Hyrule...",
+      "tr": "Git ve Hyrule'a barış getir..."
+    },
+    {
+      "label": "talk12",
+      "en": "It appears you have claimed {{0:3:0000}}four{{0:3:FFFF}}\n{{0:3:0200}}Spirit Orbs{{0:3:FFFF}}.",
+      "tr": "Görünüşe göre {{0:3:0000}}dört{{0:3:FFFF}} {{0:3:0200}}Ruh Küresi{{0:3:FFFF}}\nkazanmışsın."
+    },
+    {
+      "label": "talk13",
+      "en": "It appears you still possess {{0:3:0200}}Spirit Orbs{{0:3:FFFF}}.",
+      "tr": "Görünüşe göre elinde hala {{0:3:0200}}Ruh Küreleri{{0:3:FFFF}}\nbulunuyor."
+    },
+    {
+      "label": "talk14",
+      "en": "Understood. Which power do you seek?{{1:5:0000010002000002}}",
+      "tr": "Anlaşıldı. Hangi gücü arzuluyorsun?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk15",
+      "en": "Your life force already tests the seams of\nyour being.\n\nThere is no need to increase your\n{{0:3:0200}}Heart Containers{{0:3:FFFF}} further.",
+      "tr": "Yaşam gücün şimdiden varlığının\nsınırlarını zorluyor.\n\n{{0:3:0200}}Kalp Kaplarını{{0:3:FFFF}} daha fazla\nartırmana gerek yok."
+    },
+    {
+      "label": "talk16",
+      "en": "Your being overflows with vigor.\n\n\nThere is no need to increase your\n{{0:3:0200}}Stamina Wheel {{0:3:FFFF}}further.",
+      "tr": "Varlığın dinçlikle dolup taşıyor.\n\n\n{{0:3:0200}}Dayanıklılık Çarkını {{0:3:FFFF}}daha fazla\ngenişletmene gerek yok."
+    },
+    {
+      "label": "talk17",
+      "en": "You already overflow with life force and\nstamina. Increasing your power any\nfurther may destroy you.",
+      "tr": "Yaşam gücün ve dayanıklılığın şimdiden\ndolup taşıyor. Gücünü daha fazla artırmak\nseni yok edebilir."
+    },
+    {
+      "label": "talk18",
+      "en": "Increase your {{0:3:0200}}Heart Containers{{0:3:FFFF}}?{{1:5:0300040002000002}}",
+      "tr": "{{0:3:0200}}Kalp Kaplarını{{0:3:FFFF}} artırmak mı istiyorsun?{{1:5:0300040002000002}}"
+    },
+    {
+      "label": "talk19",
+      "en": "Expand your {{0:3:0200}}Stamina Wheel{{0:3:FFFF}}?{{1:5:0300040002000002}}",
+      "tr": "{{0:3:0200}}Dayanıklılık Çarkını{{0:3:FFFF}} genişletmek mi\nistiyorsun?{{1:5:0300040002000002}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{0:2:5000}}...{{0:2:6400}}\n\n\nYou have done well to find this spring.{{5:2}}",
+      "tr": "{{0:2:5000}}...{{0:2:6400}}\n\n\nBu pınarı bulmayı başardın.{{5:2}}"
+    },
+    {
+      "label": "talk22",
+      "en": "You who has claimed the Spirit Orbs.\n\n\nRid the blue spirit {{0:3:0200}}Naydra {{0:3:FFFF}}of Malice.\nShow me the power you hold.",
+      "tr": "Ey Ruh Kürelerini kazanan kişi.\n\n\nMavi ruh {{0:3:0200}}Naydra'yı{{0:3:FFFF}} Kötülükten arındır.\nTaşıdığın gücü bana göster."
+    },
+    {
+      "label": "talk23",
+      "en": "By your power, the blue spirit of\nMount Lanayru, {{0:3:0200}}Naydra{{0:3:FFFF}}, has been freed\nof Malice.",
+      "tr": "Senin gücünle Lanayru Dağı'nın mavi ruhu\n{{0:3:0200}}Naydra{{0:3:FFFF}}, Kötülükten kurtuldu."
+    },
+    {
+      "label": "talk24",
+      "en": "Now, at last, you must pierce the body\nof {{0:3:0200}}Naydra{{0:3:FFFF}}.{{5:2}} This final ritual will release\nthe spirit of this land.",
+      "tr": "Artık, son olarak {{0:3:0200}}Naydra'nın{{0:3:FFFF}} bedenini\ndelmelisin.{{5:2}} Bu son ayin, bu toprakların\nruhunu özgür bırakacak."
+    },
+    {
+      "label": "talk27",
+      "en": "Offer {{0:3:0000}}Dinraal's scale{{0:3:FFFF}}, received from\nthe red spirit, to the {{0:3:0200}}Spring of Power{{0:3:FFFF}}.",
+      "tr": "Kızıl ruhtan aldığın {{0:3:0000}}Dinraal'ın pulunu{{0:3:FFFF}}\n{{0:3:0200}}Güç Pınarı'na{{0:3:FFFF}} sun."
+    },
+    {
+      "label": "talk28",
+      "en": "Offer {{0:3:0000}}Farosh's scale{{0:3:FFFF}}, received from the\ngolden spirit, to the {{0:3:0200}}Spring of Courage{{0:3:FFFF}}.",
+      "tr": "Altın ruhtan aldığın {{0:3:0000}}Farosh'un pulunu{{0:3:FFFF}}\n{{0:3:0200}}Cesaret Pınarı'na{{0:3:FFFF}} sun."
+    },
+    {
+      "label": "talk30",
+      "en": "Your path has shown itself. Now go forth.",
+      "tr": "Yolun artık açıldı. Şimdi ileri atıl."
+    },
+    {
+      "label": "talk31",
+      "en": "I, Goddess Hylia,{{5:0}} will guide you.",
+      "tr": "Ben, Tanrıça Hylia,{{5:0}} sana yol göstereceğim."
+    },
+    {
+      "label": "talk32",
+      "en": "The blue spirit, {{0:3:0200}}Naydra{{0:3:FFFF}}, is released.\n\n\nYou must now offer {{0:3:0200}}Naydra's scale{{0:3:FFFF}} to\nthe spring here.",
+      "tr": "Mavi ruh {{0:3:0200}}Naydra{{0:3:FFFF}} özgürlüğüne kavuştu.\n\n\nŞimdi {{0:3:0200}}Naydra'nın pulunu{{0:3:FFFF}} buradaki pınara\nsunmalısın."
+    },
+    {
+      "label": "talk33",
+      "en": "Link... It appears that you have sufficient\npower. You should not seek to increase\nthis any further.",
+      "tr": "Link... Görünüşe göre yeterli güce\nulaştın. Bunu daha fazla artırmaya\nçalışmamalısın."
+    }
+  ]
+}

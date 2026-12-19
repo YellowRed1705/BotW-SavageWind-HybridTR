@@ -1,0 +1,95 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_012.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0011}}I could have beaten that thing! Really!{{5:0}}\nI must have just been having an off day.{{5:0}}\nWell, this is for going out of your way.",
+      "tr": "{{3:1:0011}}Onu yenebilirdim! Gerçekten!{{5:0}}\nSadece ters günümdeydim.{{5:0}}\nNeyse, zahmetin için al bunu."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:030F}}Aw, I wasn't in any REAL danger. {{5:0}}But I\nguess it was hard to tell from a distance.{{5:0}}\nThanks anyway.",
+      "tr": "{{3:1:030F}}Yok canım, GERÇEK bir tehlikede\ndeğildim. {{5:0}}Ama uzaktan anlamak zordur\ntabii.{{5:0}} Yine de sağ ol."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:030D}}Hmph... We'll never really know if I could\nhave beaten them now. {{5:0}}So technically,\nI suppose you did rescue me.",
+      "tr": "{{3:1:030D}}Hıh... Onları yenip yenemeyeceğimi\nartık hiç bilemeyeceğiz. {{5:0}}Yani teknik\nolarak beni kurtarmış sayılırısın."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0012}}You hel... {{5:1}}You held your own out there!{{5:0}}\nNo, no.{{5:0}} You he...{{5:0}}aded for town, I take it?{{5:2}}\nOK, OK. {{5:0}}You helped me. {{5:0}}There. {{5:0}}I said it.",
+      "tr": "{{3:1:0012}}Bana yar... {{5:1}}Yarın hava güzel olacak!{{5:0}}\nYok, yok.{{5:0}} Kasabaya mı...{{5:0}} gidiyorsun?{{5:2}}\nTamam, tamam. {{5:0}}Bana yardım ettin. {{5:0}}İşte. {{5:0}}Söyledim."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0900}}Th-thanks... {{5:0}}That monster was more than\nI bargained for.{{0:4}}{{3:1:0001}}I'm a dab hand with a blade, but you...{{5:0}}\nWell, my hat is off to you, boy. {{5:1}}Here,\ntake this for your help.",
+      "tr": "{{3:1:0900}}Te-teşekkürler... {{5:0}}O canavar sandığımdan\ndaha çetin çıktı.{{0:4}}{{3:1:0001}}Kılıçta iyiyimdir ama sen...{{5:0}}\nSana şapka çıkarıyorum, delikanlı. {{5:1}}\nAl, yardımın için bu senin olsun."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0408}}It took all I had just to stay alive against\nthat monster, but you beat it like it was\na straw training dummy.\n{{3:1:0001}}Whoever you are, you deserve this more\nthan I do!",
+      "tr": "{{3:1:0408}}O canavarın karşısında sadece hayatta\nkalmak için her şeyimi verdim, sen ise\nsaman kukla gibi devirdin.\n{{3:1:0001}}Kim olursan ol, bunu benden daha çok\nhak ediyorsun!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Well, I hope you enjoyed watching me\nmake a fool of myself. {{5:0}}Glad I could\nprovide some free entertainment.\n{{3:1:0001}}Learn from my example, traveler—always\nbe on your guard on these roads.",
+      "tr": "{{3:1:0900}}Kendimi rezil etmemi izlemekten keyif\naldın umarım. {{5:0}}Bedava eğlence sunduğuma\nsevindim.\n{{3:1:0001}}Benden ders al yolcu, bu yollarda her\nzaman tetikte ol."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Well, that's what I get for being careless.{{0:4}}{{3:1:0001}}I was too distracted by the sight of the\ncitadel to notice that thing getting the\ndrop on me.{{5:1}} Watch yourself, OK?",
+      "tr": "{{3:1:0900}}Dikkatsizliğin bedeli işte.{{0:4}}{{3:1:0001}}Hisarı izlemeye o kadar dalmışım ki\no yaratığın yaklaştığını fark etmedim.{{5:1}}\nSen kendine dikkat et, tamam mı?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:020E}}Monsters have no business being here!",
+      "tr": "{{3:1:020E}}Canavarların burada işi yok!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}Come on and get me! I'll take you on!",
+      "tr": "{{3:1:020E}}Gelin bakalım! Hepinizle başa çıkarım!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:080E}}A Guardian?! Time to bail!",
+      "tr": "{{3:1:080E}}Muhafız mı?! Topuklama vakti!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:000D}}Do you know the story behind that\ncastle there?",
+      "tr": "{{3:1:000D}}Şuradaki kalenin hikayesini biliyor\nmusun?"
+    },
+    {
+      "label": "After02",
+      "en": "{{3:1:0018}}That's the {{0:3:0000}}Akkala Citadel Ruins{{0:3:FFFF}}. Long\nago, at the peak of Hyrule's power, they\nbuilt a fortress to protect Akkala.\nIt was said to be unassailable, {{5:0}}but during\nthe Great Calamity, Hyrule Castle fell...\nThe army had no royalty to lead them.\nWith no other choice, they fell back to\nthis citadel to make their last stand.{{0:4}}{{4:1:0ACD}}Sadly, a concentrated assault from the\nout-of-control Guardians spelled the\nend for this fortress too.\nIn a real sense, the kingdom of Hyrule\nmet its doom here.",
+      "tr": "{{3:1:0018}}Orası {{0:3:0000}}Akkala Kalesi Harabeleri{{0:3:FFFF}}.\nUzun zaman önce, Hyrule en güçlü\nçağındayken Akkala'yı korumak için yapıldı.\nAşılmaz olduğu söylenirdi {{5:0}}ama Büyük\nFelaket sırasında Hyrule Kalesi düştü...\nOrdunun başında kraliyetten kimse kalmadı.\nBaşka çareleri kalmayınca son direniş\niçin bu hisara çekildiler.{{0:4}}{{4:1:0ACD}}Ne yazık ki kontrolden çıkan Muhafızların\nyoğun saldırısı bu hisarın da sonunu\ngetirdi.\nBir bakıma Hyrule Krallığı'nın sonu\nburada geldi."
+    },
+    {
+      "label": "After02_2",
+      "en": "{{3:1:0311}}I found out my own kin died in that\nbattle, so I came to at least pray at the\nspot where they fell.\nBut it turns out that the old Guardians\nare still active, so this is as far as I go.{{0:4}}{{3:1:000C}}I've never heard of anyone else escaping\na Guardian's sights, at least.{{0:4}}You don't look reckless enough to\nchance it, but be on your guard in these\nhills all the same.",
+      "tr": "{{3:1:0311}}Kendi akrabalarımın da o savaşta\nöldüğünü öğrendim, en azından\ndüştükleri yerde dua etmeye geldim.\nAma eski Muhafızlar hala faalmiş,\nbundan öteye gidemem.{{0:4}}{{3:1:000C}}Bir Muhafızın gözünden kaçabilen\nbirini hiç duymadım.{{0:4}}Şansını zorlayacak kadar gözü kara\ngörünmüyorsun ama yine de bu\ntepelerde tetikte ol."
+    },
+    {
+      "label": "After03",
+      "en": "{{3:1:0010}}When you look at these massive\nstructures and ruined cities...you really\nget a sense of what we lost.\n{{3:1:030D}}I wish I could get a closer look, but I\ndon't have a death wish. {{5:1}}If you're\nheaded for the citadel, be very careful.",
+      "tr": "{{3:1:0010}}Bu devasa yapılara ve yıkık şehirlere\nbakınca... neler kaybettiğimizi gerçekten\nanlıyor insan.\n{{3:1:030D}}Daha yakından bakmak isterdim ama\ncanıma susamadım. {{5:1}}Hisara gidiyorsan\nçok dikkatli ol."
+    },
+    {
+      "label": "After01",
+      "en": "{{3:1:030C}}Maybe I'm biting off more than I\ncan chew...",
+      "tr": "{{3:1:030C}}Galiba boyumdan büyük işe kalkıştım..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:030C}}I came out this way to search for this\ncitadel. {{5:0}}Can't believe I made it so close,\nonly to have to turn back now...",
+      "tr": "{{3:1:030C}}Bu hisarı aramak için buralara kadar\ngeldim. {{5:0}}Bu kadar yaklaşıp da geri\ndönmek zorunda kalacağıma inanamıyorum..."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0DCD}}This is the end of the line.",
+      "tr": "{{4:1:0DCD}}Yolun sonu burası."
+    }
+  ]
+}

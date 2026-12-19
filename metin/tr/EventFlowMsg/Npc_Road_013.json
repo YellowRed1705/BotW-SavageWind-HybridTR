@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_Road_013.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:030C}}I get attacked by monsters for some\nreason...",
+      "tr": "{{3:1:030C}}Nedense hep canavarların saldırısına\nuğruyorum..."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0510}}Is there no such thing as a nice, safe \nadventure?",
+      "tr": "{{3:1:0510}}Şöyle güzel, güvenli bir macera yok mu\nya?"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:032A}}That was really scary...{{5:0}}\nI'm glad you were around.",
+      "tr": "{{3:1:032A}}Çok korkunçtu...{{5:0}}\nİyi ki buradaydın."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:032A}}Oh, that was scary...{{5:0}} But everything is\ngonna be all right now, right?",
+      "tr": "{{3:1:032A}}Ah, çok korkunçtu...{{5:0}} Artık her şey\nyolunda, değil mi?"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0112}}I'm alive?! {{5:0}}I'm alive!{{5:0}} And you saved me?\nThank you so much!",
+      "tr": "{{3:1:0112}}Yaşıyor muyum?!{{5:0}} Yaşıyorum!{{5:0}} Beni\nsen mi kurtardın? Çok teşekkürler!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:010B}}The monsters...{{5:0}} Where are the...{{5:2}}\nOh, I'm saved!{{5:0}} Thank you!",
+      "tr": "{{3:1:010B}}Canavarlar...{{5:0}} Neredeler...{{5:2}}\nAh, kurtuldum!{{5:0}} Teşekkürler!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:090C}}Adventure... {{5:0}}I think I might just start\nhating it...",
+      "tr": "{{3:1:090C}}Maceradan...{{5:0}} soğumaya başlıyorum\ngaliba..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:032C}}Ouchy... {{5:1}}Why am I always attacked \nby monsters...",
+      "tr": "{{3:1:032C}}Ah...{{5:1}} Neden hep canavarlar bana\nsaldırıyor..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}What should we do...",
+      "tr": "{{3:1:032A}}Ne yapacağız..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}I wish the monsters would just go away...",
+      "tr": "{{3:1:032A}}Keşke canavarlar çekip gitse..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:032A}}A {{0:3:0200}}Guardian{{0:3:FFFF}}... {{5:2}}I have to get out of here...",
+      "tr": "{{3:1:032A}}Bir {{0:3:0200}}Muhafız{{0:3:FFFF}}...{{5:2}} Buradan kaçmalıyım..."
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0100}}Here, take this in thanks...",
+      "tr": "{{3:1:0100}}Al, teşekkür niyetine..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:0ECD}}According to the map...",
+      "tr": "{{4:1:0ECD}}Haritaya göre..."
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:18CD}}A shooting star at night...",
+      "tr": "{{4:1:18CD}}Gece kayan bir yıldız..."
+    },
+    {
+      "label": "Near04",
+      "en": "{{4:1:0ACD}}My map's gonna get wet!",
+      "tr": "{{4:1:0ACD}}Haritam ıslanacak!"
+    },
+    {
+      "label": "MSG_Firo_00",
+      "en": "{{3:1:0510}}For some reason, I always seem to\nattract monsters...\n\n{{3:1:0000}}And it looks like there are a lot of\nmonsters near the stable too. My only\nhope is to try and dash past them!",
+      "tr": "{{3:1:0510}}Nedense canavarları hep üstüme\nçekiyorum...\n\n{{3:1:0000}}Ahırın yakınında da bir sürü canavar\nvar gibi. Tek çarem yanlarından koşup\ngeçmek!"
+    },
+    {
+      "label": "MSG_Firo_00_1",
+      "en": "{{3:1:0510}}There are lots of monsters near the \nstable. They're really scary, so I'm going\nto try and just dash past them!",
+      "tr": "{{3:1:0510}}Ahırın yakınında bir sürü canavar var.\nÇok korkunçlar, o yüzden yanlarından\nkoşup geçmeye çalışacağım!"
+    },
+    {
+      "label": "MSG_Firo_01",
+      "en": "{{3:1:0000}}Unlike you, I'm a newcomer to\nadventuring! I don't want to push\nmyself too hard.\nSpeaking of adventuring, have you heard\nof the {{0:3:0200}}Spring of Courage{{0:3:FFFF}} in the Faron\nWoods?\nI don't know anything about the area, so\nI don't think I'll go there... Too risky for\na novice like me.",
+      "tr": "{{3:1:0000}}Senin aksine ben maceracılıkta yeniyim!\nKendimi fazla zorlamak istemiyorum.\n\nMaceradan bahsetmişken, Faron\nOrmanı'ndaki {{0:3:0200}}Cesaret Pınarı'nı{{0:3:FFFF}}\nduydun mu?\nO bölge hakkında hiçbir şey bilmiyorum,\no yüzden gitmem herhalde... Benim gibi\nbir acemi için fazla riskli."
+    },
+    {
+      "label": "MSG_Firo_01_1",
+      "en": "{{3:1:0000}}Have you ever heard of the\n{{0:3:0200}}Spring of Courage{{0:3:FFFF}}? It's supposed\nto be in Faron Woods.{{5:0}}\nI have no idea what's in those woods,\nthough, so I'm definitely not going there.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Cesaret Pınarı'nı{{0:3:FFFF}} hiç duydun mu?\nFaron Ormanı'ndaymış.{{5:0}}\n\nAma o ormanda neler var hiç bilmiyorum,\no yüzden kesinlikle gitmeyeceğim."
+    },
+    {
+      "label": "MSG_Firo_02",
+      "en": "{{3:1:0000}}...So Lake Hylia is northwest of here,{{5:0}} and\nthen east of that should be the\nFaron Woods.\nI've never been there... I've only ever\nseen the location on maps.\n\nI suppose you could say I'm more of an\nadventuring fan than an actual\nadventurer...",
+      "tr": "{{3:1:0000}}...Demek Hylia Gölü buranın\nkuzeybatısında,{{5:0}} onun doğusu da\nFaron Ormanı olmalı.\nHiç gitmedim... Sadece haritalarda\ngördüm.\n\nGerçek bir maceracıdan çok macera\nhayranıyım diyebilirsin..."
+    },
+    {
+      "label": "MSG_Firo_02_1",
+      "en": "{{3:1:0000}}...So Lake Hylia is northwest of here,{{5:0}}\nand east of that should be Faron Woods.",
+      "tr": "{{3:1:0000}}...Demek Hylia Gölü buranın\nkuzeybatısında,{{5:0}} doğusu da Faron\nOrmanı olmalı."
+    },
+    {
+      "label": "MSG_Firo_03",
+      "en": "{{3:1:0000}}I'm more of an adventuring fan than an\nactual adventurer...\n\n{{3:1:0100}}You know, there are ancient ruins hidden\naway in Faron Woods. I would never go,\nbut overgrown ruins sound so...romantic!",
+      "tr": "{{3:1:0000}}Gerçek bir maceracıdan çok macera\nhayranıyım...\n\n{{3:1:0100}}Faron Ormanı'nın derinliklerinde kadim\nharabeler varmış. Asla gitmem ama\nyosun tutmuş harabeler çok... romantik!"
+    },
+    {
+      "label": "MSG_Firo_03_1",
+      "en": "{{3:1:010B}}There are ancient ruins hidden away in\nthe Faron Woods. I'd never go there, but\nthey sound...{{5:0}}romantic!",
+      "tr": "{{3:1:010B}}Faron Ormanı'nda gizli kadim harabeler\nvarmış. Oraya asla gitmem ama kulağa...\n{{5:0}}romantik geliyor!"
+    },
+    {
+      "label": "MSG_Firo_04",
+      "en": "{{3:1:0000}}Starting from here at Lakeside Stable, if\nyou go further east, you'll come to a\nfishing village called Lurelin Village.\nOf course, it'd be awful if I left out the\npart about how you'll definitely be\nattacked by monsters along the way.",
+      "tr": "{{3:1:0000}}Buradan, Göl Kenarı Ahırı'ndan doğuya\ndoğru gidersen Lurelin Köyü adında bir\nbalıkçı köyüne varırsın.\nTabii yolda kesin canavar saldırısına\nuğrayacağını söylemesem ayıp olurdu."
+    },
+    {
+      "label": "MSG_Firo_04_1",
+      "en": "{{3:1:0000}}If you go further east from here, you'll\neventually reach a fishing town called\nLurelin Village.",
+      "tr": "{{3:1:0000}}Buradan doğuya doğru devam edersen\nsonunda Lurelin Köyü adında bir balıkçı\nkasabasına varırsın."
+    },
+    {
+      "label": "RetMSG_Firo_00",
+      "en": "{{3:1:030C}}For some reason, I always seem to\nattract monsters...\n\nThe monsters that attacked me near \nthe Highland Stable were so scary, I still\nsee them in my dreams sometimes!",
+      "tr": "{{3:1:030C}}Nedense canavarları hep üstüme\nçekiyorum...\n\nYayla Ahırı yakınında bana saldıran\ncanavarlar o kadar korkunçtu ki hala\nbazen rüyalarıma giriyorlar!"
+    },
+    {
+      "label": "RetMSG_Firo_00_1",
+      "en": "{{3:1:030C}}The monsters that attacked me near \nthe Highland Stable were so scary...{{5:1}}\nI still sometimes see them in my dreams!",
+      "tr": "{{3:1:030C}}Yayla Ahırı yakınında bana saldıran\ncanavarlar o kadar korkunçtu ki...{{5:1}}\nHala bazen rüyalarıma giriyorlar!"
+    },
+    {
+      "label": "RetMSG_Firo_01",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Faron Woods{{0:3:FFFF}} are a little tricky, but\nas long as you keep one eye on your\nmap, you should be OK.\nAs for me, I'll just look at the map and\nstay put. {{5:0}}Can't get much safer than that!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Ormanı{{0:3:FFFF}} biraz karışıktır ama\ngözünü haritadan ayırmazsan sorun\nçıkmaz.\nBana gelince, haritaya bakıp olduğum\nyerde kalacağım.{{5:0}} Bundan güvenlisi yok!"
+    },
+    {
+      "label": "RetMSG_Firo_01_1",
+      "en": "{{3:1:0000}}{{0:3:0200}}Faron Woods {{0:3:FFFF}}is tricky,{{5:0}} but with a\nmap close at hand, you should be fine!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Ormanı{{0:3:FFFF}} karışıktır,{{5:0}} ama haritan\nelinin altındaysa sorun yaşamazsın!"
+    },
+    {
+      "label": "RetMSG_Firo_02",
+      "en": "{{3:1:0104}}{{0:3:0200}}Faron Woods{{0:3:FFFF}} is really, really thick.\nI've also heard of a lake there called...\n\"Mouth of the Dragon\" or something...\nI heard this tidbit from another\nadventurer, and I just couldn't wait to\nshare it!",
+      "tr": "{{3:1:0104}}{{0:3:0200}}Faron Ormanı{{0:3:FFFF}} gerçekten çok sık.\nOrada \"Ejderha Ağzı\" mı ne, öyle bir\ngöl olduğunu da duydum...\nBunu başka bir maceracıdan duydum,\npaylaşmak için sabırsızlanıyordum!"
+    },
+    {
+      "label": "RetMSG_Firo_02_1",
+      "en": "{{3:1:0000}}{{0:3:0200}}Faron Woods {{0:3:FFFF}}is a densely wooded area...{{5:0}}\nThere's a lake there called \"Mouth of the\nDragon,\" or something...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Ormanı{{0:3:FFFF}} çok sık ağaçlık bir yer...{{5:0}}\nOrada \"Ejderha Ağzı\" gibi bir adı olan\ngöl varmış..."
+    },
+    {
+      "label": "RetMSG_Firo_03",
+      "en": "{{3:1:0000}}I'm still a novice when it comes to \nadventuring,{{5:0}} but I do hear lots of stories \nfrom adventurers at the stable.\nLike...{{0:3:0200}}Lake Floria {{0:3:FFFF}}has several waterfalls\nin the area!{{5:1}} You know...I've always liked\nthe idea of going behind a waterfall.",
+      "tr": "{{3:1:0000}}Maceracılıkta hala acemiyim{{5:0}} ama ahırda\nmaceracılardan bir sürü hikaye\ndinliyorum.\nMesela {{0:3:0200}}Floria Gölü'nde{{0:3:FFFF}} bir sürü şelale\nvarmış!{{5:1}} Bilirsin... Şelalenin arkasına\ngeçme fikri hep hoşuma gitmiştir."
+    },
+    {
+      "label": "RetMSG_Firo_03_1",
+      "en": "{{3:1:0000}}{{0:3:0200}}Lake Floria {{0:3:FFFF}}has many waterfalls.{{5:0}}\nI want to go behind one...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Floria Gölü'nde{{0:3:FFFF}} çok şelale var.{{5:0}}\nBirinin arkasına geçmek istiyorum..."
+    },
+    {
+      "label": "RetMSG_Firo_04",
+      "en": "{{3:1:0000}}I plan to go to the {{0:3:0200}}Highland Stable {{0:3:FFFF}}via\nFaron Woods in the west.{{5:0}}\n\n{{3:1:0100}}I'm still a novice adventurer,{{5:0}} so I'm really\nexcited!",
+      "tr": "{{3:1:0000}}Batıdaki Faron Ormanı üzerinden\n{{0:3:0200}}Yayla Ahırı'na{{0:3:FFFF}} gitmeyi planlıyorum.{{5:0}}\n\n{{3:1:0100}}Hala acemi bir maceracıyım,{{5:0}} o yüzden\nçok heyecanlıyım!"
+    },
+    {
+      "label": "RetMSG_Firo_04_1",
+      "en": "{{3:1:0100}}I plan to head for {{0:3:0200}}Highland Stable{{0:3:FFFF}}.{{5:0}} I'm\nstill a novice adventurer,{{5:0}} so I'm really\nexcited!",
+      "tr": "{{3:1:0100}}{{0:3:0200}}Yayla Ahırı'na{{0:3:FFFF}} gitmeyi planlıyorum.{{5:0}}\nHala acemi bir maceracıyım,{{5:0}} o yüzden\nçok heyecanlıyım!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0510}}I would love to see all the ruins along the\nFaron Highroad,{{5:0}} but I seem to attract\nmonsters so easily...",
+      "tr": "{{3:1:0510}}Faron Ana Yolu boyunca uzanan tüm\nharabeleri görmek isterdim{{5:0}} ama\ncanavarları çok kolay üstüme çekiyorum..."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}My approach to adventuring is much\nmore casual than most... {{5:1}}For example,\nI take a break whenever it's raining out.",
+      "tr": "{{3:1:0000}}Benim macera anlayışım çoğu kişiden\ndaha rahattır...{{5:1}} Mesela yağmur yağınca\nmola veririm."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:030C}}You know how some people just seem to\nattract mosquitoes? Well, that's how I am\nwith monsters, it seems...",
+      "tr": "{{3:1:030C}}Bazı insanlar sivrisinekleri üstüne\nçeker ya? Benim de canavarlarla aram\nöyle galiba..."
+    }
+  ]
+}

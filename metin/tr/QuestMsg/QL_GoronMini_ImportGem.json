@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_GoronMini_ImportGem.msbt",
+  "entries": [
+    {
+      "label": "QL_GoronMini_ImportGem_Name",
+      "en": "The Jewel Trade",
+      "tr": "Mücevher Ticareti"
+    },
+    {
+      "label": "QL_GoronMini_ImportGem_Desc",
+      "en": "Ramella, a precious-stone wholesaler, let you\nknow that she'll pay top rupee for gems.\n\nBring Ramella {{0:3:0000}}10 pieces{{0:3:FFFF}} of {{0:3:0000}}amber{{0:3:FFFF}} to establish\na working relationship.",
+      "tr": "Değerli taş toptancısı Ramella, mücevherler\niçin çok iyi rupi ödeyeceğini söyledi.\n\nİş ilişkisi kurmak için Ramella'ya {{0:3:0000}}10 adet{{0:3:FFFF}}\n{{0:3:0000}}kehribar{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "QL_GoronMini_ImportGem_Finish",
+      "en": "True to her word, Ramella paid well for your\n10 amber chunks.\n\nAs any merchant would, Ramella is looking to\nmaintain a steady stock of gems. She'll continue\nto pay well for whatever gems you bring her\nin the future.",
+      "tr": "Sözünün eri olan Ramella, getirdiğin 10 parça\nkehribar için cömert bir ödeme yaptı.\n\nHer tüccar gibi Ramella da düzenli mücevher\ntedarik etmek istiyor. Bundan sonra ona hangi\nmücevherleri getirirsen getir iyi ödeme yapmaya\ndevam edecek."
+    }
+  ]
+}

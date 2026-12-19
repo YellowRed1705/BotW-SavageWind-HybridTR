@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_King_Common.msbt",
+  "entries": [
+    {
+      "label": "Tennokoe01",
+      "en": "{{3:1:0001}}The blessing of the Goddess has made\nyou that much more resilient, I see...",
+      "tr": "{{3:1:0001}}Tanrıça'nın lütfu seni daha da\ndirençli kılmış, görüyorum ki..."
+    },
+    {
+      "label": "Tennokoe02",
+      "en": "{{3:1:0009}}Here I am...{{5:1}}\nGet up here—quickly!",
+      "tr": "{{3:1:0009}}Buradayım...{{5:1}}\nÇabuk buraya çık!"
+    },
+    {
+      "label": "Bokangi10",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{5:2}} It suits you quite well!",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!{{5:2}} Sana pek de yakıştı!"
+    },
+    {
+      "label": "Bokangi11",
+      "en": "{{3:1:0006}}I assume you will want to try it on\nright away, yes?{{5:1}}\n\nI thought you might be eager to see\nhow it looks... It's quite fetching!\n\nWell, I suppose it matters not. It is\nyours now.{{5:1}} Do take care to put it on\nbefore you get too cold, though.",
+      "tr": "{{3:1:0006}}Hemen denemek isteyeceğini\ndüşünmüştüm, değil mi?{{5:1}}\n\nNasıl duracağını görmeye hevesli\nolursun dedim... Pek hoş duruyor!\n\nEh, önemi yok. Artık senin.{{5:1}} Yine de\nfazla üşümeden giymeyi ihmal etme."
+    },
+    {
+      "label": "Bokangi13",
+      "en": "{{3:1:0004}}With that, you will be able to resist the\nbite of colder environments.\n\nAs for me, I know a great {{0:3:0200}}spicy\nmeat and seafood fry {{0:3:FFFF}}recipe, so I can\ndo without that warm doublet.",
+      "tr": "{{3:1:0004}}Onunla soğuk yerlerin ayazına\ndayanabilirsin.\n\nBana gelince, harika bir {{0:3:0200}}baharatlı\net ve deniz ürünü sote{{0:3:FFFF}} tarifi biliyorum,\no yüzden o sıcak yelek olmadan da\nidare ederim."
+    },
+    {
+      "label": "FirstTalk00",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{5:1}} Well met, stranger!\nIt's rather unusual to see another soul\nin these parts.{{1:4:D007D3070001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!{{5:1}} Hoş geldin, yabancı!\nBuralarda başka birine rastlamak pek\nalışıldık değildir.{{1:4:D007D3070001}}"
+    },
+    {
+      "label": "FirstTalk01",
+      "en": "{{3:1:0001}}It is a bit strange to see another soul\nin these parts.{{1:4:D007D3070001}}",
+      "tr": "{{3:1:0001}}Buralarda başka birine rastlamak biraz\ntuhaf doğrusu.{{1:4:D007D3070001}}"
+    },
+    {
+      "label": "2000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "2001",
+      "en": "Where are we?",
+      "tr": "Neredeyiz?"
+    },
+    {
+      "label": "Anataha00",
+      "en": "{{3:1:0006}}Me?{{5:1}} I'll spare you my life story.",
+      "tr": "{{3:1:0006}}Ben mi?{{5:1}} Hayat hikayemle seni\nsıkmayayım."
+    },
+    {
+      "label": "Anataha01",
+      "en": "I'm just an old fool who has lived here,\nalone, for quite some time now.",
+      "tr": "Epey uzun zamandır burada yapayalnız\nyaşayan ihtiyar bir bunak işte."
+    },
+    {
+      "label": "Kokoha00",
+      "en": "{{3:1:0001}}This is the {{0:3:0200}}Great Plateau{{0:3:FFFF}}.{{5:1}} According to\nlegend, this is the birthplace of the\nentire kingdom of Hyrule.",
+      "tr": "{{3:1:0001}}Burası {{0:3:0200}}Büyük Plato{{0:3:FFFF}}.{{5:1}} Efsaneye göre\ntüm Hyrule krallığının doğduğu yerdir."
+    },
+    {
+      "label": "Kokoha01",
+      "en": "{{4:1:02CD}}That temple there...{{5:1}} Long ago,\nit was the site of many sacred\nceremonies.\nEver since the decline of the kingdom\n100 years ago, it has sat abandoned,\nin a state of decay.",
+      "tr": "{{4:1:02CD}}Şu tapınak...{{5:1}} Uzun zaman önce pek\nçok kutsal törene ev sahipliği yapardı.\n\nKrallığın 100 yıl önceki çöküşünden\nberi terk edilmiş halde, çürümeye yüz\ntutmuş."
+    },
+    {
+      "label": "Kokoha02",
+      "en": "{{4:1:0ACD}}Yet another forgotten entity. {{5:1}}A mere\nghost of its former self...",
+      "tr": "{{4:1:0ACD}}Unutulup gitmiş bir varlık daha.{{5:1}}\nEski halinin gölgesi yalnızca..."
+    },
+    {
+      "label": "FirstTalk02",
+      "en": "{{3:1:0001}}What brings a bright-eyed young man\nlike you to a place like this?{{1:4:D107D3070001}}",
+      "tr": "{{3:1:0001}}Senin gibi gözleri parlayan bir genci\nböyle bir yere ne getirdi?{{1:4:D107D3070001}}"
+    },
+    {
+      "label": "FirstTalk03",
+      "en": "{{3:1:0001}}I hope you'll permit me a question...{{5:1}}\nIf I may be so bold...are you not chilly?{{1:4:D107D3070001}}",
+      "tr": "{{3:1:0001}}Bir soru sormama izin verirsin\numarım...{{5:1}} Haddimi aşmazsam... üşümüyor\nmusun?{{1:4:D107D3070001}}"
+    },
+    {
+      "label": "2003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "FirstTalk05",
+      "en": "{{3:1:000C}}Answering a question with a question.\nThat is fair enough.\n\nAs I cannot imagine our meeting to be a\nsimple coincidence...{{5:1}}I shall tell you.",
+      "tr": "{{3:1:000C}}Soruya soruyla karşılık vermek.\nPekala, hakkındır.\n\nKarşılaşmamızın basit bir tesadüf\nolduğuna inanmadığıma göre...{{5:1}} sana\nanlatacağım."
+    },
+    {
+      "label": "FirstGoodBye00",
+      "en": "{{3:1:0004}}Wait.",
+      "tr": "{{3:1:0004}}Dur."
+    },
+    {
+      "label": "FirstGoodBye01",
+      "en": "{{3:1:0001}}Where are you rushing off to now?{{5:1}}\nIs speaking with a strange old man truly\nsuch an awful use of your time?",
+      "tr": "{{3:1:0001}}Nereye böyle aceleyle?{{5:1}}\nTuhaf bir yaşlı adamla konuşmak\ngerçekten o kadar zaman kaybı mı?"
+    },
+    {
+      "label": "FirstGoodBye02",
+      "en": "{{3:1:000E}}Hmph. Well, do as you like, then.",
+      "tr": "{{3:1:000E}}Hıh. Peki, sen bilirsin o halde."
+    },
+    {
+      "label": "TalkHub1_01",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "TalkHub1_02",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}I look forward to seeing what type of\ntreasure you secure out there.",
+      "tr": "{{3:1:0001}}Orada nasıl bir hazine bulacağını\nmerakla bekliyorum."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ho ho ho!{{5:1}} Hala {{0:3:0200}}planörü{{0:3:FFFF}} istiyorsan\nbiraz çaba göstermelisin. Onu öylece\nveremem, anlarsın ya."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir bu?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "A Guardian!",
+      "tr": "Bir Muhafız!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcakmış..."
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hmm..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "That was close...",
+      "tr": "Ucuz atlattık..."
+    }
+  ]
+}

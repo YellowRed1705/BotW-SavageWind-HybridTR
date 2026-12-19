@@ -1,0 +1,100 @@
+{
+  "file": "EventFlowMsg/SetugenUmayadoMini_Umahonephoto.msbt",
+  "entries": [
+    {
+      "label": "NPC_Umahonephoto001_R_Near",
+      "en": "Hmmm...what'll I do...",
+      "tr": "Hmmm... Ne yapsam..."
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_006",
+      "en": "{{3:1:0000}}I've traveled to the east and the west in\nmy great hunt for information, and now\nI find myself here in the freezing north...\nI heard there was a {{0:3:0000}}Stalhorse{{0:3:FFFF}} in this\narea, but I can't take it any longer! It's\ntoo cold to look anymore!{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Bilgi avımda doğuyu batıyı gezdim,\nşimdi de kendimi bu dondurucu kuzeyde\nbuldum...\nBuralarda bir {{0:3:0000}}İskelet At{{0:3:FFFF}} olduğunu\nduydum ama artık dayanamıyorum! Daha\nfazla aramak için hava çok soğuk!{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "A Stalhorse?",
+      "tr": "İskelet At mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Don't give up.",
+      "tr": "Pes etme."
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_007",
+      "en": "{{3:1:0900}}Yeah, thanks. I'll keep at it. I've gotta set\nan example, being the oldest sister\nand all.",
+      "tr": "{{3:1:0900}}Evet, sağ ol. Devam edeceğim. En büyük\nabla olarak örnek olmalıyım sonuçta."
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_008",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Beep-beep!{{0:2:6400}}\n\n\nYou just set off Juannelle's intuition\nsensors! You're interested in the\n{{0:3:0000}}Stalhorse{{0:3:FFFF}} too, huh?\nI just wanted to see this creepy\n{{0:3:0000}}Stalhorse monster{{0:3:FFFF}} once with my\nown eyes!\nIf it really does exist, it'd be such\na big scoop!\n\n{{3:1:030C}}But... {{5:0}}Well, I can handle all kinds of\ndangers and hazards, but this cold...{{5:1}}\nBrrr, I can't stand it!\n{{3:1:0001}}Can you handle this task for me?\nI'll even reward you! All I need is\na picture!{{5:0}} Or some notes!{{1:4:040005000001}}",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}Bip-bip!{{0:2:6400}}\n\n\nJuannelle'in sezgi sensörlerini harekete\ngeçirdin! Sen de {{0:3:0000}}İskelet At{{0:3:FFFF}} ile\nilgileniyorsun demek?\nBu ürkütücü {{0:3:0000}}İskelet At canavarını{{0:3:FFFF}} bir\nkez olsun kendi gözlerimle görmek\nistedim!\nGerçekten varsa ne bomba bir haber\nolur!\n\n{{3:1:030C}}Ama...{{5:0}} Her türlü tehlikeye göğüs\ngerdim ama bu soğuk...{{5:1}} Brrr, hiç\ndayanamıyorum!\n{{3:1:0001}}Bu işi benim yerime halledebilir misin?\nÖdülünü de veririm! Tek ihtiyacım bir\nresim!{{5:0}} Ya da birkaç not!{{1:4:040005000001}}"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_010",
+      "en": "{{3:1:0118}}Good answer!\n\n\n{{3:1:0501}}There's a rumor that it can be\nfound with {{0:3:0200}}Stalkoblins{{0:3:FFFF}} in the\n{{0:3:0200}}North Tabantha Snowfield{{0:3:FFFF}}.\nSome have reported it aaaaall the way on\nthe other side of the snow field to the\neast, right in front of these bizarre {{0:3:0200}}ruins{{0:3:FFFF}}.\n{{3:1:0009}}Good luck! I'm really counting on you!",
+      "tr": "{{3:1:0118}}Güzel cevap!\n\n\n{{3:1:0501}}Söylentiye göre {{0:3:0200}}Kuzey Tabantha Kar\nOvası'nda{{0:3:FFFF}} {{0:3:0200}}Stalkoblinlerle{{0:3:FFFF}} birlikte\ngörülüyormuş.\nBazıları onu kar ovasının taaa öbür\nucunda, doğudaki o tuhaf {{0:3:0200}}harabelerin{{0:3:FFFF}}\nhemen önünde gördüğünü bildirmiş.\n{{3:1:0009}}Bol şans! Sana çok güveniyorum!"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_011",
+      "en": "{{3:1:030D}}Oh, I see...{{5:0}} Well, I suppose I should learn\nto not rely on others and do it myself.\nMy younger sisters would be proud!",
+      "tr": "{{3:1:030D}}Ah, anladım...{{5:0}} Başkalarına bel\nbağlamayı bırakıp kendim yapmalıyım\nsanırım. Kardeşlerim gurur duyar!"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_012",
+      "en": "{{3:1:0100}}Oh?{{5:0}} Did you change your mind and\ndecide to take on my request after all?\nI don't think it'll be too creepy...\n{{3:1:0000}}The {{0:3:0000}}Stalhorse{{0:3:FFFF}}...{{5:1}} I don't care whether it's\na picture or a memo—just show me some\nproof!{{1:4:040005000001}}",
+      "tr": "{{3:1:0100}}Aa?{{5:0}} Fikrini değiştirip ricamı kabul\netmeye mi karar verdin? O kadar da\nürkütücü değildir bence...\n{{3:1:0000}}{{0:3:0000}}İskelet At{{0:3:FFFF}}...{{5:1}} Resim ya da not fark\netmez, bana kanıt göster yeter!{{1:4:040005000001}}"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_001",
+      "en": "{{3:1:0000}}How goes it? {{5:0}}Did you find the {{0:3:0000}}Stalhorse{{0:3:FFFF}}?\n\n\nThe last I'd heard, it supposedly wanders\naround the {{0:3:0200}}North Tabantha Snowfield{{0:3:FFFF}}\nnear the weird {{0:3:0200}}ruins {{0:3:FFFF}}to the east.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Nasıl gidiyor?{{5:0}} {{0:3:0000}}İskelet At'ı{{0:3:FFFF}} buldun mu?\n\n\nEn son duyduğuma göre {{0:3:0200}}Kuzey Tabantha\nKar Ovası'nda{{0:3:FFFF}}, doğudaki tuhaf {{0:3:0200}}harabelerin{{0:3:FFFF}}\nyakınında dolaşıyormuş.{{1:4:000001000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "I can do it.",
+      "tr": "Hallederim."
+    },
+    {
+      "label": "0005",
+      "en": "Creepy horse? Pass.",
+      "tr": "Ürkütücü at mı? Pas."
+    },
+    {
+      "label": "0000",
+      "en": "Found it!",
+      "tr": "Buldum!"
+    },
+    {
+      "label": "0001",
+      "en": "No luck yet.",
+      "tr": "Henüz bulamadım."
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_002",
+      "en": "{{3:1:0000}}Yup, that picture's all I need!",
+      "tr": "{{3:1:0000}}Aynen, bütün ihtiyacım o resim!"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_003",
+      "en": "{{3:1:0004}}Well, don't give up! Keep working on this\nscoop for me!\n\nA {{0:3:0000}}Stalhorse{{0:3:FFFF}} is probably a lot like a\nStalkoblin... I bet it only comes out at\nnight too!",
+      "tr": "{{3:1:0004}}Pes etme! Bu bomba haber için\nçalışmaya devam et!\n\n{{0:3:0000}}İskelet At{{0:3:FFFF}} büyük ihtimalle Stalkoblin\ngibidir... Bahse girerim o da sadece\ngece ortaya çıkıyordur!"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_004",
+      "en": "{{3:1:030D}}What's the deal?{{5:0}} You haven't got a\npicture or anything...{{5:0}} I guess it must be\nreally, really tough to track down...",
+      "tr": "{{3:1:030D}}Ne oldu?{{5:0}} Elinde ne resim var ne\nbaşka bir şey...{{5:0}} İzini sürmek\ngerçekten çok zormuş demek..."
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_005",
+      "en": "{{3:1:0009}}Oh, thank you! This is a great picture!\nIt'll be perfect inspiration for the article\nI'm going to write!\nHere's your reward, just as I promised!",
+      "tr": "{{3:1:0009}}Ah, teşekkürler! Harika bir resim!\nYazacağım makale için mükemmel bir\nilham kaynağı olacak!\nİşte söz verdiğim gibi ödülün!"
+    },
+    {
+      "label": "NPC_Umahonephoto001_R_009",
+      "en": "{{3:1:0000}}I hope we get a chance to work together\nagain in the future!",
+      "tr": "{{3:1:0000}}Umarım ileride tekrar birlikte\nçalışma fırsatımız olur!"
+    }
+  ]
+}

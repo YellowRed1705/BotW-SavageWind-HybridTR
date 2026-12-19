@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_005.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0703}}Step right up—don't be shy! Check out\nmy fine bananas! They're available...\nto buy!\nSo yellow,{{5:0}} they'll make you yell \"oh!\" So\nfresh, you'll think there's a tree around\nthe corner. And the taste—like a dream!\nStay right there and buy a pair!{{1:4:000001000001}}",
+      "tr": "{{3:1:0703}}Yaklaşın, çekinmeyin! Şu enfes muzlara\nbakın! Satılık... hem de tam size göre!\n\nÖyle sarı ki{{5:0}} gözleriniz kamaşacak!\nÖyle taze ki dalından yeni kopmuş\nsanacaksınız. Tadı deseniz, rüya gibi!\nHemen alın, fırsatı kaçırmayın!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll buy!",
+      "tr": "Alıyorum!"
+    },
+    {
+      "label": "0001",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0011}}Pass? Pass?! It would be a mistake to\npass on these amazing, wonderful,\nfantastic bananas!\n{{3:1:0101}}Listen, here's how it works: I sell; you\nbuy! Stop holding up the show, and do\nyour part!{{1:4:000001000001}}",
+      "tr": "{{3:1:0011}}Kalsın mı? Kalsın mı?! Bu muhteşem,\nharika, enfes muzları reddetmek büyük\nhata olur!\n{{3:1:0101}}Bak işler şöyle yürür: Ben satarım, sen\nalırsın! Gösteriyi aksatma da üstüne\ndüşeni yap!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0709}}Well then... I hope you come back later...{{5:1}}\nThat's a lie as slippery as a banana peel.",
+      "tr": "{{3:1:0709}}Eh, o zaman... Umarım sonra yine\ngelirsin...{{5:1}} Muz kabuğu kadar kaygan\nbir yalandı bu."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0807}}...What—do you hate bananas?",
+      "tr": "{{3:1:0807}}...Ne yani, muzdan nefret mi ediyorsun?"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0703}}Come on down, young man! Looking to\nbuy bananas this time? You can!\n\nJust take a look at these fine bananas!\nBuy them up quick before you've\nmissed your chance!{{1:4:000001000001}}",
+      "tr": "{{3:1:0703}}Gel bakalım delikanlı! Bu sefer muz\nalmaya mı niyetlendin? Alabilirsin!\n\nŞu harika muzlara bir bak! Fırsatı\nkaçırmadan kapıver!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}I will take your life!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}Canını alacağım!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}For the bana—I mean, for the\nboss!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}Muzlar... yani, patron aşkına!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:01CD}}Step right up and buy 'em!",
+      "tr": "{{4:1:01CD}}Gel vatandaş, gel! Muzlar burada!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "Sweet, delicious, wonderful bananas!\nStep right up, and buy 'em right up!",
+      "tr": "Tatlı, nefis, harika muzlar!\nYaklaşın da kapın hemen!"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:07CD}}No bananas left, all thanks to you!",
+      "tr": "{{4:1:07CD}}Sayende tek bir muz bile kalmadı!"
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:04CD}}You haven't got enough rupees, friend.\nI'm afraid you can't pay for these\nbananas in installments.",
+      "tr": "{{4:1:04CD}}Yeterli rupin yok, dostum.\nKorkarım bu muzları taksitle veremem."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:04CD}}Well, it looks like your inventory is full.\nNot even room for a banana in there.\nI can tell from here.",
+      "tr": "{{4:1:04CD}}Çantan ağzına kadar dolu görünüyor.\nTek bir muzluk bile yer yok. Buradan\nbile belli oluyor."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "Buy these sweet, sweet bananas!{{1:4:7E157F150001}}",
+      "tr": "Şu tatlı mı tatlı muzlardan al!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:09CD}}Sellin' over here! Sellin' over here!",
+      "tr": "{{4:1:09CD}}Satışlar tıkırında! Satışlar tıkırında!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Thanky-thanky-thank-a you.",
+      "tr": "{{4:1:09CD}}Çok, çok, çooook teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:07CD}}Even the bananas are happy now!",
+      "tr": "{{4:1:07CD}}Muzlar bile mutlu oldu şimdi!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:07CD}}I bet you want more, don't you?",
+      "tr": "{{4:1:07CD}}Daha fazlasını istiyorsun, değil mi?"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:16CD}}These bananas are my pride and joy!",
+      "tr": "{{4:1:16CD}}Bu muzlar benim göz bebeğim!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "If you buy {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, that'll come to a total\nof {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Buy 'em right up!{{1:4:7E157F150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane alırsan toplam\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar. Hemen kap!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Pick as many as you want.{{1:5:7E1583157F150002}}",
+      "tr": "İstediğin kadar seç.{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "All the bananas?! I don't know what to\nsay!{{5:1}} So then...{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} will run you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupees{{0:3:FFFF}}. What a sale!{{1:4:7E157F150001}}",
+      "tr": "Bütün muzlar mı?! Diyecek söz\nbulamıyorum!{{5:1}} O halde {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}. Ne satış ama!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:15CD}}You really are a banana fan, aren't you?",
+      "tr": "{{4:1:15CD}}Gerçek bir muz hayranısın, değil mi?"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:07CD}}Well, well...{{5:1}} Thanks to you, I haven't got\nany more bananas today.\n\nWant to take a look at the banana\ndelivery schedule before you go?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:07CD}}Vay canına...{{5:1}} Sayende bugünlük\nbaşka muzum kalmadı.\n\nGitmeden önce muz teslimat takvimine\nbir göz atmak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "Just one? That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, then.\nBuy 'em right up!{{1:4:7E157F150001}}",
+      "tr": "Sadece bir tane mi? O zaman {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.\nHemen kap!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "5501",
+      "en": "Nah.",
+      "tr": "Yok, sağ ol."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy!",
+      "tr": "Alıyorum!"
+    },
+    {
+      "label": "5503",
+      "en": "Actually, never mind.",
+      "tr": "Aslında vazgeçtim."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    }
+  ]
+}

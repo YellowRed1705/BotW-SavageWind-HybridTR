@@ -1,0 +1,30 @@
+{
+  "file": "EventFlowMsg/Animal_Forest.msbt",
+  "entries": [
+    {
+      "label": "Npc_Musician_014_Near",
+      "en": "Crown of bone...",
+      "tr": "Kemikten taç..."
+    },
+    {
+      "label": "Text004",
+      "en": "{{1:3:F0000000}}{{1:1:CDCCCC3E}}A beast that wears{{5:1}} a crown of bone,\nPrancing through the lush green.{{1:0:1E000000}}\n\n{{1:3:EB000000}}{{1:1:CDCCCC3E}}Mount the beast {{5:1}}upon its throne,\nFor only then the shrine is seen.{{1:0:1E000000}}",
+      "tr": "{{1:3:F0000000}}{{1:1:CDCCCC3E}}Başında taşır{{5:1}} kemikten bir taç,\nYemyeşil ormanda süzülür canavar.{{1:0:1E000000}}\n\n{{1:3:EB000000}}{{1:1:CDCCCC3E}}Sırtına binip de {{5:1}}tahtına ulaş,\nAncak o vakit tapınak parlar.{{1:0:1E000000}}"
+    },
+    {
+      "label": "Text005",
+      "en": "{{3:1:0413}}Oh!{{5:0}} Pardon me!{{5:1}} I didn't think anyone\nwas around...",
+      "tr": "{{3:1:0413}}Ah!{{5:0}} Bağışla beni!{{5:1}} Etrafta kimse\nyok sanıyordum..."
+    },
+    {
+      "label": "Text006",
+      "en": "{{3:1:0501}}I suppose \"the lush green\" could refer\nto this place.{{5:1}} But what sort of beast\nwears a \"crown of bone\"?\n{{3:1:0510}}There's definitely a secret hiding here,{{5:0}}\nbut it's beyond me.\n\n{{3:1:0001}}May the light illuminate your path.",
+      "tr": "{{3:1:0501}}Sanırım \"yemyeşil orman\" sözü\nburayı anlatıyor.{{5:1}} Peki ne tür bir canavar\nbaşında \"kemikten bir taç\" taşır ki?\n{{3:1:0510}}Burada gizli bir sır olduğu kesin,{{5:0}}\nlakin aklım ermiyor.\n\n{{3:1:0001}}Işık yolunu aydınlatsın."
+    },
+    {
+      "label": "Npc_Musician_014_R_008",
+      "en": "{{3:1:0510}}I get it now! The \"crown of bone\" refers\nto antlers! Of course that's a mountain\nbuck!\n{{3:1:0101}}Those majestic creatures ARE a bit like\nthe kings of the forest, aren't they?\n\n{{3:1:0109}}Your exploits here could be their own\nheroic song, you know...\n\n{{3:1:0001}}Take care, and may the light illuminate\nyour path.",
+      "tr": "{{3:1:0510}}Şimdi anladım! \"Kemikten taç\" dediği\nşey boynuzmuş! Elbette bu bir dağ\ngeyiği!\n{{3:1:0101}}O görkemli canlılar gerçekten de\normanın krallarını andırıyor, değil mi?\n\n{{3:1:0109}}Burada başardıkların başlı başına bir\nkahramanlık türküsü olur doğrusu...\n\n{{3:1:0001}}Kendine iyi bak, ışık yolunu\naydınlatsın."
+    }
+  ]
+}

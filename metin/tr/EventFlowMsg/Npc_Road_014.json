@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_014.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}Thanks! {{5:0}}That was really close!",
+      "tr": "{{3:1:0112}}Sağ ol! {{5:0}}Ucuz atlattık!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0112}}I'm all right! {{5:1}}My horse, Spinch, is\nall right too!",
+      "tr": "{{3:1:0112}}Ben iyiyim! {{5:1}}Atım Spinch de iyi!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0112}}I can't thank you enough!",
+      "tr": "{{3:1:0112}}Ne kadar teşekkür etsem az!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:020E}}Damned monsters. Thinking they can just\nattack without a care...",
+      "tr": "{{3:1:020E}}Lanet olası canavarlar. Öyle pervasızca\nsaldırabileceklerini sanıyorlar..."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0520}}Never mind about me—are you OK?",
+      "tr": "{{3:1:0520}}Beni boş ver, sen iyi misin?"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0112}}I thought I was a goner for sure...",
+      "tr": "{{3:1:0112}}Kesin işim bitti sanmıştım..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:050C}}Forget about me... I'm worried about my\nhorse, Spinch...",
+      "tr": "{{3:1:050C}}Beni unut... Atım Spinch için\nendişeleniyorum..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:032C}}Oof...{{5:1}} Hurt my arm a little...",
+      "tr": "{{3:1:032C}}Of...{{5:1}} Kolumu biraz incittim..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0520}}Whoa... Whoa... {{5:1}}Gotta calm my horse\ndown somehow...",
+      "tr": "{{3:1:0520}}Çüş... Çüş... {{5:1}}Atımı sakinleştirmem\nlazım..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:050C}}OK, just stay calm... Find the calm\nplace inside...",
+      "tr": "{{3:1:050C}}Tamam, sakin kal... İçindeki huzuru\nbul..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:052A}}I'm not sticking around! No way!",
+      "tr": "{{3:1:052A}}Burada duracak değilim! Asla!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0000}}Oh!{{5:1}} I should give you something.",
+      "tr": "{{3:1:0000}}Aa!{{5:1}} Sana bir şey vermeliyim."
+    },
+    {
+      "label": "Near00",
+      "en": "My name is Spinch.",
+      "tr": "Benim adım Spinch."
+    },
+    {
+      "label": "Near01",
+      "en": "My horse is Spinch.",
+      "tr": "Atımın adı Spinch."
+    },
+    {
+      "label": "Near02",
+      "en": "We...are the Spinchs!",
+      "tr": "Biz... Spinch'leriz!"
+    },
+    {
+      "label": "Near03",
+      "en": "Hahaha!",
+      "tr": "Hahaha!"
+    },
+    {
+      "label": "Near04",
+      "en": "Ugh... Seriously?",
+      "tr": "Of... Cidden mi?"
+    },
+    {
+      "label": "MSG_Firo_00",
+      "en": "{{3:1:0000}}Yee-haw!{{5:0}} My name is Spinch!{{5:0}} This is my\nhorse, Spinch!{{5:1}} That's right—same name!{{5:0}}\nIs it confusing? I don't care!\nSpinch and I are taking a ride out\nto Lurelin Village!{{5:0}} Hi-hooooo!",
+      "tr": "{{3:1:0000}}Yihaa!{{5:0}} Benim adım Spinch!{{5:0}} Bu da atım\nSpinch!{{5:1}} Evet, aynı isim!{{5:0}}\nKafa karıştırıcı mı? Umurumda değil!\nSpinch ile ben Lurelin Köyü'ne doğru\nyol alıyoruz!{{5:0}} Dehhh!"
+    },
+    {
+      "label": "MSG_Firo_00_1",
+      "en": "{{3:1:0000}}Spinch and I are taking a little gallop{{5:0}} out\nto Lurelin Village!{{5:1}}\nHeigh-hooooo!",
+      "tr": "{{3:1:0000}}Spinch ile ben Lurelin Köyü'ne doğru{{5:0}}\ndörtnala gidiyoruz!{{5:1}}\nDehhh!"
+    },
+    {
+      "label": "MSG_Firo_01",
+      "en": "{{3:1:0000}}Yee-haw! {{5:0}}The name's Spinch!{{5:0}}\nThe horse's name is Spinch!{{5:0}}\nThey call us the Spinches!\nDid you know... {{5:0}}Way out west in the\nTaobab Grasslands, along the Faron\nHighroad, there's tell of a giant horse?",
+      "tr": "{{3:1:0000}}Yihaa! {{5:0}}Adım Spinch!{{5:0}}\nAtın adı da Spinch!{{5:0}}\nBize Spinch'ler derler!\nBiliyor muydun... {{5:0}}Ta batıda, Faron\nAnayolu boyunca Taobab Çayırları'nda\ndev bir at olduğu söyleniyor?"
+    },
+    {
+      "label": "MSG_Firo_01_1",
+      "en": "{{3:1:0000}}I heard that, way out west in the\nTaobab Grasslands, along the Faron\nHighroad, there's a giant horse roaming.",
+      "tr": "{{3:1:0000}}Ta batıda, Faron Anayolu boyunca\nTaobab Çayırları'nda dev bir atın\ndolaştığını duydum."
+    },
+    {
+      "label": "MSG_Firo_02",
+      "en": "{{3:1:0109}}Hahaha! {{5:0}}There, there!{{5:0}} You're pretty well\ninformed for a horse, you know!\n\nSpinch says that if you head south,\nyou'll find a heart-shaped pond.{{5:0}}\nApparently that's where you find love!",
+      "tr": "{{3:1:0109}}Hahaha! {{5:0}}Aferin, aferin!{{5:0}} Bir ata göre\nepey bilgilisin!\n\nSpinch diyor ki güneye gidersen kalp\nşeklinde bir gölet bulacakmışsın.{{5:0}}\nAşkı orada buluyormuşsun!"
+    },
+    {
+      "label": "MSG_Firo_02_1",
+      "en": "{{3:1:0000}}South of here is a heart-shaped pond\nthat is apparently a great place to find\nlove!",
+      "tr": "{{3:1:0000}}Buradan güneyde kalp şeklinde bir gölet\nvarmış, aşkı bulmak için harika bir\nyermiş!"
+    },
+    {
+      "label": "MSG_Firo_03",
+      "en": "{{3:1:010B}}Yee-haw! Let me share a little Spinch\nwisdom with you!\n\nIf you want to take down monsters while\nriding on horseback,{{5:0}} you've got to really\npractice your archery skills!",
+      "tr": "{{3:1:010B}}Yihaa! Sana biraz Spinch bilgeliği\naktarayım!\n\nAt sırtındayken canavarları alt etmek\nistiyorsan{{5:0}} okçuluk becerini iyice\ngeliştirmelisin!"
+    },
+    {
+      "label": "MSG_Firo_03_1",
+      "en": "{{3:1:0000}}If you want to take down monsters while\nriding on horseback,{{5:0}} you've got to really\npractice your archery skills!",
+      "tr": "{{3:1:0000}}At sırtındayken canavarları alt etmek\nistiyorsan{{5:0}} okçuluk becerini iyice\ngeliştirmelisin!"
+    },
+    {
+      "label": "MSG_Firo_04",
+      "en": "{{3:1:0000}}Yee-haw! {{5:0}}Call me Spinch! {{5:0}}\nCall my horse Spinch too!{{5:0}}\n\nAre we a man-horse? A horse-man?\nWhere does one end and the other\nbegin? It's a mystery for the ages!\nWhat isn't a mystery is Lurelin Village's\nreally tasty fish! Kind of makes me and\nSpinch want to settle down here!",
+      "tr": "{{3:1:0000}}Yihaa! {{5:0}}Bana Spinch de! {{5:0}}\nAtıma da Spinch de!{{5:0}}\n\nBiz insan-at mıyız? At-insan mıyız?\nBiri nerede bitiyor, öbürü nerede\nbaşlıyor? Çağların gizemi bu!\nGizem olmayan şeyse Lurelin Köyü'nün\nlezzetli balıkları! Spinch ile buraya\nyerleşesimiz geliyor!"
+    },
+    {
+      "label": "MSG_Firo_04_1",
+      "en": "{{3:1:0000}}Lurelin Village has some of the best,\nmost tasty fish! Kind of makes me and\nSpinch want to settle down here!",
+      "tr": "{{3:1:0000}}Lurelin Köyü'nün balıkları enfes!\nSpinch ile buraya yerleşesimiz geliyor!"
+    },
+    {
+      "label": "RetMSG_Firo_00",
+      "en": "{{3:1:0000}}Yee-haw!{{5:0}} My name is Spinch!{{5:0}} This is my\nhorse, Spinch!{{5:1}} That's right—same name!{{5:0}}\nIs it confusing? I don't care!\nHave you heard the rumors about the \ngiant horse! They say it appears waaay\nout west, in the Taobab Grassland!",
+      "tr": "{{3:1:0000}}Yihaa!{{5:0}} Benim adım Spinch!{{5:0}} Bu da atım\nSpinch!{{5:1}} Evet, aynı isim!{{5:0}}\nKafa karıştırıcı mı? Umurumda değil!\nDev at söylentilerini duydun mu?\nTaaa batıda, Taobab Çayırı'nda\nçıkıyormuş!"
+    },
+    {
+      "label": "RetMSG_Firo_00_1",
+      "en": "{{3:1:0000}}Have you heard the rumors about the \ngiant horse?! They say it appears way\nout west in the Taobab Grassland!",
+      "tr": "{{3:1:0000}}Dev at söylentilerini duydun mu?!\nTa batıda, Taobab Çayırı'nda\nçıkıyormuş!"
+    },
+    {
+      "label": "RetMSG_Firo_01",
+      "en": "{{3:1:010B}}Yee-haw!{{5:0}} Let me teach you something!\n\n\nYou'll have to do a really sweet acrobatic\nmove if you try to mount a horse from\nthe front. So cool!",
+      "tr": "{{3:1:010B}}Yihaa!{{5:0}} Sana bir şey öğreteyim!\n\n\nBir ata önünden binmeye çalışırsan\nçok havalı, akrobatik bir hareket\nyapıyorsun. Çok iyi!"
+    },
+    {
+      "label": "RetMSG_Firo_01_1",
+      "en": "{{3:1:0000}}Have you done the really sweet acrobatic\nmove where you try to mount a horse\nfrom the front? So cool!",
+      "tr": "{{3:1:0000}}Bir ata önünden binmeye çalışırken\nyapılan o havalı akrobatik hareketi\ndenedin mi? Çok iyi!"
+    },
+    {
+      "label": "RetMSG_Firo_02",
+      "en": "{{3:1:0109}}Hahah! {{5:0}}Whoa there!{{5:0}}\nYou're really well-informed for a horse!\n\nHe's saying that deep in the woods of\nFaron, to the west, is a place sometimes\ncalled the Mouth of the Dragon.",
+      "tr": "{{3:1:0109}}Hahah! {{5:0}}Sakin ol!{{5:0}}\nBir ata göre gerçekten çok bilgilisin!\n\nDiyor ki batıda, Faron ormanlarının\nderinliklerinde Ejderha Ağzı denen bir\nyer varmış."
+    },
+    {
+      "label": "RetMSG_Firo_02_1",
+      "en": "{{3:1:0000}}Deep in the woods of Faron, to the west,\nis a place sometimes called the Mouth\nof the Dragon...",
+      "tr": "{{3:1:0000}}Batıda, Faron ormanlarının derinliklerinde\nEjderha Ağzı denen bir yer varmış..."
+    },
+    {
+      "label": "RetMSG_Firo_03",
+      "en": "{{3:1:0103}}Yee-haw! {{5:0}}Let me teach you something!\n\n\nHorses vary in size and strength! Find\none that suits you and make it your own!",
+      "tr": "{{3:1:0103}}Yihaa! {{5:0}}Sana bir şey öğreteyim!\n\n\nAtların boyu da gücü de farklı olur!\nSana uyanı bulup kendine yol arkadaşı\net!"
+    },
+    {
+      "label": "RetMSG_Firo_03_1",
+      "en": "{{3:1:0100}}Horses vary in size and strength! Find\none that suits you and make it your own!",
+      "tr": "{{3:1:0100}}Atların boyu da gücü de farklı olur!\nSana uyanı bulup kendine yol arkadaşı\net!"
+    },
+    {
+      "label": "RetMSG_Firo_04",
+      "en": "{{3:1:0000}}Yahoo! {{5:0}}My name is Spinch! {{5:0}}My horse \nis also Spinch!{{5:0}} Is your name Spinch,\ntoo? That'd be extra crazy...\nHere's a tip. {{5:0}}Pay close attention to how\nmuch stamina your horse has when\nyou're riding it really hard!",
+      "tr": "{{3:1:0000}}Yahu! {{5:0}}Benim adım Spinch! {{5:0}}Atım da\nSpinch!{{5:0}} Senin adın da mı Spinch?\nO kadar da olmaz artık...\nAl sana bir tüyo. {{5:0}}Atını çok hızlı\nsürerken dayanıklılığına çok dikkat et!"
+    },
+    {
+      "label": "RetMSG_Firo_04_1",
+      "en": "{{3:1:0000}}Listen, you gotta pay close attention to\nhow much stamina your horse has when\nyou're riding it really hard!",
+      "tr": "{{3:1:0000}}Bak, atını çok hızlı sürerken\ndayanıklılığına çok dikkat etmelisin!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0510}}Everywhere I go, all I'm hearing about is \nthis giant horse...{{5:0}}\n\n{{3:1:0000}}Everyone's saying if you take the Faron\nHigh Road out west, you'll find a giant\nhorse in the Taobab Grassland.",
+      "tr": "{{3:1:0510}}Nereye gitsem herkes bu dev atı\nkonuşuyor...{{5:0}}\n\n{{3:1:0000}}Herkes Faron Anayolu'ndan batıya\ngidersen Taobab Çayırı'nda dev bir at\nbulacağını söylüyor."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}I'm Spinch! {{5:0}}My horse is also called\nSpinch! {{5:0}}You should totally change\nyour name to Spinch! It'd be great!",
+      "tr": "{{3:1:0000}}Ben Spinch! {{5:0}}Atımın adı da Spinch! {{5:0}}\nSen de adını kesinlikle Spinch yap!\nHarika olur!"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0000}}I'm Spinch! {{5:0}}My horse is also named\nSpinch!{{5:0}} We both hate the rain.",
+      "tr": "{{3:1:0000}}Ben Spinch! {{5:0}}Atımın adı da Spinch!{{5:0}}\nİkimiz de yağmurdan nefret ederiz."
+    }
+  ]
+}

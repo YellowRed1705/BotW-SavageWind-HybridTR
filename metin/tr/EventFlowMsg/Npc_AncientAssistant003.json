@@ -1,0 +1,315 @@
+{
+  "file": "EventFlowMsg/Npc_AncientAssistant003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "♪",
+      "tr": "♪"
+    },
+    {
+      "label": "0000",
+      "en": "Show me the goods.",
+      "tr": "Malları göster."
+    },
+    {
+      "label": "0002",
+      "en": "Something like that.",
+      "tr": "Öyle sayılır."
+    },
+    {
+      "label": "0003",
+      "en": "Not really.",
+      "tr": "Pek sayılmaz."
+    },
+    {
+      "label": "0006",
+      "en": "I'm looking to sell...",
+      "tr": "Bir şeyler satacağım..."
+    },
+    {
+      "label": "0007",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Hey! {{5:0}}Good morning!",
+      "tr": "{{3:1:0000}}Selam! {{5:0}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Hey!",
+      "tr": "{{3:1:0000}}Selam!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Hey! {{5:0}}Good evening!",
+      "tr": "{{3:1:0000}}Selam! {{5:0}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Hey!",
+      "tr": "{{3:1:0000}}Selam!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Do you want to take a look at my\nrare-armor collection? It's incredible!{{1:5:0000060007000002}}",
+      "tr": "{{3:1:0000}}Nadir zırh koleksiyonuma bir göz atmak\nister misin? İnanılmaz parçalar var!{{1:5:0000060007000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0B00}}Huh, what?!{{5:2}}\nOh, nice to meet you!\n\n{{3:1:0000}}I'm Granté,{{5:0}} a dashing, novice researcher\nof ancient civilizations! I've still got a lot\nto learn, though...\nThat's why my father told me to go out\nand see the world!\n\n{{3:1:0B00}}Are you also making your way\nthrough the world?{{1:4:020003000002}}",
+      "tr": "{{3:1:0B00}}Ha, ne?!{{5:2}}\nAa, tanıştığımıza memnun oldum!\n\n{{3:1:0000}}Ben Granté!{{5:0}} Kadim uygarlıklar üzerine\nçalışan çiçeği burnunda, yakışıklı bir\naraştırmacıyım! Gerçi öğreneceğim çok...\nBu yüzden babam çıkıp dünyayı\ngörmemi söyledi!\n\n{{3:1:0B00}}Sen de mi dünyayı dolaşıyorsun\nyoksa?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0700}}Oh! {{5:0}}You too, huh?{{5:1}}\nI'm beside myself with glee!",
+      "tr": "{{3:1:0700}}Aa! {{5:0}}Sen de mi?{{5:1}}\nSevinçten havalara uçacağım!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0900}}Oh! {{5:0}}That's heartbreaking to hear!",
+      "tr": "{{3:1:0900}}Aa! {{5:0}}Bunu duyduğuma çok üzüldüm!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Anyway, you must have come a very long\nway to get here!\n\nHey! How about, as a reward, I let you\nbuy my ultra-rare armor at a decent\nprice? Sound like a good deal?\n{{3:1:0700}}I'm sure you'll find a good use for it on\nyour journey!{{1:5:0000060007000002}}",
+      "tr": "{{3:1:0000}}Neyse, buraya kadar gelmek için çok\nuzun bir yol tepmiş olmalısın!\n\nHey! Ödül olarak çok nadir zırhlarımı\nsana uygun fiyata satmama ne dersin?\nKulağa iyi bir anlaşma gibi geliyor mu?\n{{3:1:0700}}Yolculuğunda işine yarayacağından\nhiç şüphem yok!{{1:5:0000060007000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Something else? Maybe the armor?{{1:5:0000060007000002}}",
+      "tr": "{{3:1:0000}}Başka bir şey? Zırhlara ne dersin?{{1:5:0000060007000002}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}OK! {{5:0}}I only have this right now!",
+      "tr": "{{3:1:0000}}Tamam! {{5:0}}Şu an elimde sadece bunlar var!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}I hope to meet you again!{{5:2}} See ya!",
+      "tr": "{{3:1:0000}}Umarım yine karşılaşırız!{{5:2}} Görüşürüz!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0021}}{{0:2:5000}}*snore...snore* {{5:0}}Mama...{{5:2}}\nThe {{0:3:0200}}Skull Lake{{0:3:FFFF}} is scaaaawy.{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}*horrr... horrr* {{5:0}}Anne...{{5:2}}\n{{0:3:0200}}Kafatası Gölü{{0:3:FFFF}} çooook koykunç.{{0:2:6400}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0021}}Donny{{0:2:5000}}... {{5:0}}That tickles! {{5:2}}Hummm...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}Donny{{0:2:5000}}... {{5:0}}Gıdıklanıyorum! {{5:2}}Hımmm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0021}}{{0:2:5000}}*snore...snore* {{5:0}}Daddy...{{5:2}}\nGive me a break with the {{0:3:0200}}blue flame{{0:3:FFFF}}...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}*horrr... horrr* {{5:0}}Baba...{{5:2}}\nYeter artık şu {{0:3:0200}}mavi alev{{0:3:FFFF}} işi...{{0:2:6400}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0021}}{{0:2:5000}}*snore...snore* Daddy...{{5:2}}\nCan't I light the {{0:3:0200}}blue flame{{0:3:FFFF}} with an {{0:3:0200}}arrow{{0:3:FFFF}}...{{5:2}}\n{{5:0}}Hmmm...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}*horrr... horrr* Baba...{{5:2}}\n{{0:3:0200}}Mavi alevi{{0:3:FFFF}} bir {{0:3:0200}}okla{{0:3:FFFF}} yakamaz mıyım...{{5:2}}\n{{5:0}}Hımmm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Hi! It's great to see you! Except...\n\n\nI'm going off to sleepy land now...{{5:0}}\nUntil next time!",
+      "tr": "{{3:1:0000}}Selam! Seni görmek harika! Ama...\n\n\nŞimdi uyku diyarına yollanıyorum...{{5:0}}\nBir dahaki sefere görüşürüz!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Now I sleep!\nGo and talk to Kapson.{{5:0}}\nHe'll put you up for the night.",
+      "tr": "{{3:1:0000}}Ben artık uyuyorum!\nGit Kapson ile konuş.{{5:0}}\nGece kalacak yer ayarlar sana."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}Also...",
+      "tr": "{{3:1:0000}}Ayrıca..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0009}}I'm looking to get a set of rare armor\nin stock soon!{{5:0}} It's called...umm...\n{{0:3:0000}}climb {{0:3:FFFF}}something or other...",
+      "tr": "{{3:1:0009}}Yakında stoğuma nadir bir zırh seti\nekleyeceğim!{{5:0}} Adı... şeydi...\n{{0:3:0000}}tırmanış{{0:3:FFFF}} falan filan gibi bir şey..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0004}}A complete set of rare gear,{{5:0}} called\n{{0:3:0000}}barbarian{{0:3:FFFF}}...something or other.",
+      "tr": "{{3:1:0004}}Tam takım nadir bir teçhizat seti,{{5:0}} adı\n{{0:3:0000}}barbar{{0:3:FFFF}}... falan filan gibi bir şey."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0009}}I got a complete set of this rare gear.{{5:0}}\nIt's {{0:3:0000}}rubber{{0:3:FFFF}}...{{5:1}}something-something.",
+      "tr": "{{3:1:0009}}Bu nadir teçhizatın tam setini buldum.{{5:0}}\nAdı {{0:3:0000}}kauçuk{{0:3:FFFF}}...{{5:1}} bilmem ne işte."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "OK! {{5:2}}Let me see!",
+      "tr": "Tamam! {{5:2}}Bakalım ne varmış!"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{3:1:0013}}Hrm...how many {{0:3:0000}}rupees{{0:3:FFFF}} can I offer?\nI think...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}}! Deal?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0013}}Hım... Kaç {{0:3:0000}}rupi{{0:3:FFFF}} teklif edebilirim?\nSanırım... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}}! Anlaştık mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Thank you!",
+      "tr": "{{4:1:09CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Yeah!",
+      "tr": "{{4:1:09CD}}İşte bu!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:07CD}}Good!",
+      "tr": "{{4:1:07CD}}Güzel!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:07CD}}Great!",
+      "tr": "{{4:1:07CD}}Harika!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "Understood!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Her şeyi satın alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Please show me!",
+      "tr": "Lütfen göster bakalım!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "How about in your pouch?",
+      "tr": "Çantanda neler var bakalım?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "Don't make a mistake when choosing!",
+      "tr": "Seçerken hata yapma sakın!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "So what'll it be?",
+      "tr": "Ee, hangisi olsun?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ACD}}Sorry... {{5:0}}I'm all sold out of that at the\nmoment...",
+      "tr": "{{4:1:0ACD}}Kusura bakma... {{5:0}}Şu anda elimde ondan\nhiç kalmadı..."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{3:1:0010}}Oh...{{5:0}}\nLooks like you're out of rupees.",
+      "tr": "{{3:1:0010}}Aa...{{5:0}}\nGörünüşe göre rupin yetmiyor."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{3:1:0010}}Hrm. Your inventory is full...{{5:2}}\nMake some room in your inventory, and\nthen come back and see me!",
+      "tr": "{{3:1:0010}}Hım. Envanterin dolu...{{5:2}}\nEnvanterinde biraz yer açıp\nsonra tekrar yanıma uğra!"
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "{{4:1:02CD}}You're interested in that, then?{{1:4:7E157F150001}}",
+      "tr": "{{4:1:02CD}}Demek bununla ilgileniyorsun?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:09CD}}My darling!",
+      "tr": "{{4:1:09CD}}Göz bebeğim!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}I'm sure it will look good on you!",
+      "tr": "{{4:1:09CD}}Sana çok yakışacağından eminim!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}I'll be so happy if you like it!",
+      "tr": "{{4:1:09CD}}Beğenirsen çok mutlu olurum!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Thank you! {{5:0}}You have a discerning eye!",
+      "tr": "{{4:1:09CD}}Teşekkürler! {{5:0}}İyi maldan anlıyorsun!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "Here ya go!",
+      "tr": "İşte bakalım!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{4:1:02CD}}How many will you sell me?{{1:5:7C1584157D150002}}",
+      "tr": "{{4:1:02CD}}Kaç tane satacaksın bana?{{1:5:7C1584157D150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "That's worth a {{0:3:0000}}rupee{{0:3:FFFF}} or two.\nLet's say...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "Bu bir iki {{0:3:0000}}rupi{{0:3:FFFF}} eder.\nMesela... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:000C}}I'm sorry. {{5:0}}I can't buy that from you.",
+      "tr": "{{3:1:000C}}Üzgünüm. {{5:0}}Bunu senden satın alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0014}}Nooo! {{5:2}}Take off the clothing that \nyou are wearing!",
+      "tr": "{{3:1:0014}}Hayııır! {{5:2}}Önce üzerindeki kıyafeti\nçıkarman lazım!"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one, then?{{5:0}} In that case,\nI think {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}is a fair price!{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} Öyleyse bence\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} adil bir fiyat!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "I'll buy all of that for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "Hepsini {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} satın alırım!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{3:1:060A}}Yeah! {{5:2}}All sold out!{{5:2}} I'm always so happy\nwhen I sell everything!",
+      "tr": "{{3:1:060A}}İşte bu! {{5:2}}Hepsi tükendi!{{5:2}} Her şeyi\nsattığımda hep çok mutlu oluyorum!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{3:1:060C}}Sorry... {{5:0}}I've got nothing left to sell today.{{5:2}}\nI can show you what I'll have soon, if\nyou like...{{1:4:000007000001}}",
+      "tr": "{{3:1:060C}}Kusura bakma... {{5:0}}Bugün satacak bir şeyim\nkalmadı.{{5:2}} İstersen yakında gelecekleri\ngösterebilirim...{{1:4:000007000001}}"
+    },
+    {
+      "label": "5500",
+      "en": "I'll sell.",
+      "tr": "Satacağım."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Satın alacağım."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5508",
+      "en": "I'll sell them all.",
+      "tr": "Hepsini satacağım."
+    }
+  ]
+}

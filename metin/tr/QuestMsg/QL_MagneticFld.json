@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_MagneticFld.msbt",
+  "entries": [
+    {
+      "label": "QL_MagneticFld_Name",
+      "en": "The Silent Swordswomen",
+      "tr": "Sessiz Kılıçlı Kadınlar"
+    },
+    {
+      "label": "QL_MagneticFld_Desc",
+      "en": "In the Gerudo Desert Gateway, they say that\nthe {{0:3:0000}}swordswomen statues{{0:3:FFFF}} point the way to\ntreasure. However, getting there means braving\nthe sandstorms...",
+      "tr": "Gerudo Çölü Geçidi'nde {{0:3:0000}}kılıçlı kadın\nheykellerinin{{0:3:FFFF}} hazineye giden yolu gösterdiği\nsöylenir. Ancak oraya ulaşmak için kum\nfırtınalarına göğüs germek gerekiyor..."
+    },
+    {
+      "label": "QL_MagneticFld_Finish",
+      "en": "You followed the guidance of the swordswomen\nstatues to find the treasure amidst the\ndesert sandstorms. The prize turned out to\nbe an ancient shrine! ",
+      "tr": "Çöldeki kum fırtınalarının ortasında kılıçlı\nkadın heykellerinin rehberliğini takip edip\nhazineyi buldun. Ödülün kadim bir tapınak\nçıktı!"
+    }
+  ]
+}

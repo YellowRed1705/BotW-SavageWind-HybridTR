@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/ShieldofKolog.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri011_R_001",
+      "en": "Are you ready?",
+      "tr": "Hazır mısın?"
+    },
+    {
+      "label": "Npc_Kokiri011_R_011",
+      "en": "{{3:1:0700}}Hey, hero guy! I was told you'd be\ncoming.\n\nBut do you really think you're ready for\nthe {{0:3:0000}}Test of Wood{{0:3:FFFF}}?! Some say it's the\nhardest of the Korok Trials.\n{{3:1:0000}}But it's not complicated—all you need to\ndo is equip this {{0:3:0000}}Korok weapon set{{0:3:FFFF}} and\nreach the shrine at the back of the area.\nAre you ready to try it?{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Hey, kahraman! Geleceğini duymuştum.\n\n\nAma {{0:3:0000}}Ahşap Sınavı'na{{0:3:FFFF}} gerçekten hazır\nmısın?! Bazıları bunun Korok Sınavları'nın\nen zoru olduğunu söyler.\n{{3:1:0000}}Aslında karmaşık değil: Tek yapman\ngereken bu {{0:3:0000}}Korok silah setini{{0:3:FFFF}} kuşanıp\nalanın sonundaki tapınağa ulaşmak.\nDenemeye hazır mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'm ready.",
+      "tr": "Hazırım."
+    },
+    {
+      "label": "0001",
+      "en": "Maybe later.",
+      "tr": "Belki sonra."
+    },
+    {
+      "label": "Npc_Kokiri011_R_031",
+      "en": "{{3:1:0900}}I see. Well, come back when you're\nready.",
+      "tr": "{{3:1:0900}}Anladım. Peki, hazır olduğunda yine gel."
+    },
+    {
+      "label": "Npc_Kokiri011_R_041",
+      "en": "{{3:1:060B}}All you have to do is reach the {{0:3:0000}}shrine {{0:3:FFFF}}in\nthe back of the area. Off you go!",
+      "tr": "{{3:1:060B}}Tek yapman gereken alanın sonundaki\n{{0:3:0000}}tapınağa{{0:3:FFFF}} ulaşmak. Haydi bakalım!"
+    },
+    {
+      "label": "Npc_Kokiri011_S10_021",
+      "en": "Gotta get the area ready...",
+      "tr": "Alanı hazırlamam lazım..."
+    },
+    {
+      "label": "Npc_Kokiri011_S10_031",
+      "en": "{{3:1:0000}}Huh?{{5:1}} Your inventory is full!{{0:4}}You need to make some space for a\nsword, a shield, and a bow before we\ncan get started.",
+      "tr": "{{3:1:0000}}Ha?{{5:1}} Envanterin dolu!{{0:4}}Başlamadan önce bir kılıç, bir kalkan ve\nbir yay için yer açmalısın."
+    },
+    {
+      "label": "0002",
+      "en": "Let's do this.",
+      "tr": "Başlayalım."
+    },
+    {
+      "label": "0003",
+      "en": "Wait a second.",
+      "tr": "Bir saniye."
+    },
+    {
+      "label": "Npc_Kokiri011_S10_051",
+      "en": "{{3:1:0700}}All right. Go get 'em!{{0:4}}{{3:1:0000}}You have to keep the {{0:3:0000}}sword{{0:3:FFFF}}, {{0:3:0000}}bow{{0:3:FFFF}}, and\n{{0:3:0000}}shield {{0:3:FFFF}}equipped the whole time. If they\nbreak or you unequip them, you're out!",
+      "tr": "{{3:1:0700}}Harika. Göster kendini!{{0:4}}{{3:1:0000}}{{0:3:0000}}Kılıcı{{0:3:FFFF}}, {{0:3:0000}}yayı{{0:3:FFFF}} ve {{0:3:0000}}kalkanı{{0:3:FFFF}} sınav boyunca\nkuşanmış olmalısın. Kırılırlarsa ya da\nçıkarırsan elenirsin!"
+    },
+    {
+      "label": "Npc_Kokiri011_S10_061",
+      "en": "{{3:1:0000}}Let me know when you're ready.",
+      "tr": "{{3:1:0000}}Hazır olduğunda haber ver."
+    },
+    {
+      "label": "Npc_Kokiri011_S20_001",
+      "en": "{{4:1:08CD}}{{0:2:7D00}}DISQUALIFIED!{{5:0}} You lose!{{0:2:6400}}{{0:4}}You have to keep all three forest-dweller\nitems equipped the whole time!\n\nThat's the forest dweller's sword,\nthe forest dweller's bow, and the\nforest dweller's shield.",
+      "tr": "{{4:1:08CD}}{{0:2:7D00}}ELENDİN!{{5:0}} Kaybettin!{{0:2:6400}}{{0:4}}Üç Orman Sakini ekipmanını da sınav\nboyunca kuşanmış olmalısın!\n\nYani Orman Sakini Kılıcı, Orman Sakini\nYayı ve Orman Sakini Kalkanı."
+    },
+    {
+      "label": "Npc_Kokiri011_S20_051",
+      "en": "{{4:1:01CD}}{{0:2:7D00}}Gooooooooal!{{0:2:6400}}",
+      "tr": "{{4:1:01CD}}{{0:2:7D00}}Hedeeeeeef!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kokiri011_S20_052",
+      "en": "{{4:1:09CD}}CONGRATULATIONS!\nYou've passed the {{0:3:0000}}Test of Wood{{0:3:FFFF}}!\n\nWell done, hero man!{{5:1}}\nHappiness awaits you at the shrine.",
+      "tr": "{{4:1:09CD}}TEBRİKLER!\n{{0:3:0000}}Ahşap Sınavı'nı{{0:3:FFFF}} geçtin!\n\nAferin sana, kahraman!{{5:1}}\nTapınakta seni mutluluk bekliyor."
+    },
+    {
+      "label": "Npc_Kokiri011_S20_053",
+      "en": "{{4:1:11CD}}Oh, yeah!{{0:4}}If you ever want to do the trial again,\njust let me know.\n{{4:1:07CD}}See ya!",
+      "tr": "{{4:1:11CD}}Ha, doğru ya!{{0:4}}Sınava tekrar girmek istersen haber\nvermen yeter.\n{{4:1:07CD}}Görüşürüz!"
+    },
+    {
+      "label": "Npc_Kokiri011_R_071",
+      "en": "{{3:1:0606}}Hold it.\n\n\nYou can't go in there unless you're\ntaking on the trial.",
+      "tr": "{{3:1:0606}}Dur bakalım.\n\n\nSınava girmeden oraya geçemezsin."
+    },
+    {
+      "label": "Npc_Kokiri011_R_081",
+      "en": "{{3:1:0000}}You can sign up for the {{0:3:0000}}Test of Wood{{0:3:FFFF}}\nhere.\n\nTo pass the test, you just need to equip\nthe {{0:3:0000}}Korok weapon set{{0:3:FFFF}} and reach the\ngoal. Nothing to it!\nWant to give it a try?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Ahşap Sınavı'na{{0:3:FFFF}} buradan kayıt\nolabilirsin.\n\nSınavı geçmek için {{0:3:0000}}Korok silah setini{{0:3:FFFF}}\nkuşanıp hedefe ulaşman yeter. Çocuk\noyuncağı!\nDenemek ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Kokiri011_S10_071",
+      "en": "{{3:1:0000}}Are you ready to take the {{0:3:0000}}Test of Wood{{0:3:FFFF}}?{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Ahşap Sınavı'na{{0:3:FFFF}} girmeye hazır mısın?{{1:4:020003000001}}"
+    },
+    {
+      "label": "Npc_Kokiri011_R_091",
+      "en": "{{3:1:0613}}HEY!\n\n\nThat equipment is for trial participants\nonly!",
+      "tr": "{{3:1:0613}}HEY!\n\n\nO ekipmanlar sadece sınava katılanlar\niçin!"
+    },
+    {
+      "label": "Npc_Kokiri011_R_101",
+      "en": "{{3:1:0A16}}GAAAH!\n\n\nKnock it off, pyro!",
+      "tr": "{{3:1:0A16}}AAAH!\n\n\nKes şunu, kundakçı!"
+    },
+    {
+      "label": "Npc_Kokiri011_R_111",
+      "en": "{{3:1:0612}}Phew...\n\n\nThat was a close one.",
+      "tr": "{{3:1:0612}}Oh...\n\n\nUcuz atlattık."
+    },
+    {
+      "label": "Npc_Kokiri011_S20_061",
+      "en": "{{3:1:0A00}}Hey, guy!\n\n\nWhere are you going?! The {{0:3:0000}}trial{{0:3:FFFF}} is \nthataway! You're not Cuccoing out,\nare ya?{{1:4:040005000002}}",
+      "tr": "{{3:1:0A00}}Hey, dostum!\n\n\nNereye gidiyorsun?! {{0:3:0000}}Sınav{{0:3:FFFF}} şu tarafta!\nCucco gibi kaçmıyorsun ya?{{1:4:040005000002}}"
+    },
+    {
+      "label": "0004",
+      "en": "I'll never give up!",
+      "tr": "Asla pes etmem!"
+    },
+    {
+      "label": "0005",
+      "en": "I give up...",
+      "tr": "Pes ediyorum..."
+    },
+    {
+      "label": "Npc_Kokiri011_S20_071",
+      "en": "{{3:1:0B02}}Oh, my, hero guy!\nDid you get lost in the mist?\nDo you want to give up on the {{0:3:0000}}trial{{0:3:FFFF}}?{{1:4:040005000001}}",
+      "tr": "{{3:1:0B02}}Eyvah, kahraman!\nSiste mi kayboldun?\n{{0:3:0000}}Sınavdan{{0:3:FFFF}} vazgeçmek mi istiyorsun?{{1:4:040005000001}}"
+    },
+    {
+      "label": "Npc_Kokiri011_S20_081",
+      "en": "{{3:1:0B0C}}Too bad, Mr. Hero...{{5:0}}\nWe all fail sometimes.\n\n{{3:1:0000}}Do you want to try again right away?{{1:4:020003000001}}",
+      "tr": "{{3:1:0B0C}}Tüh, Bay Kahraman...{{5:0}}\nHepimiz ara sıra başarısız oluruz.\n\n{{3:1:0000}}Hemen tekrar denemek ister misin?{{1:4:020003000001}}"
+    }
+  ]
+}

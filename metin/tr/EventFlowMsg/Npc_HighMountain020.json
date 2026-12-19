@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain020.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "label": "0002",
+      "en": "Until morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0003",
+      "en": "Until noon.",
+      "tr": "Öğlene kadar."
+    },
+    {
+      "label": "0004",
+      "en": "Until night.",
+      "tr": "Geceye kadar."
+    },
+    {
+      "label": "0005",
+      "en": "Actually, never mind.",
+      "tr": "Aslında boş ver."
+    },
+    {
+      "label": "0006",
+      "en": "Standard bed.",
+      "tr": "Standart yatak."
+    },
+    {
+      "label": "0007",
+      "en": "Rito-down bed.",
+      "tr": "Rito tüyü yatak."
+    },
+    {
+      "label": "0008",
+      "en": "Rito-down bed?",
+      "tr": "Rito tüyü yatak mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0001}}A standard bed will run you {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{5:0}}\nA Rito-down bed will cost you\n{{0:3:0000}}80 rupees{{0:3:FFFF}}.{{1:6:06000700080005000003}}",
+      "tr": "{{3:1:0001}}Standart yatak {{0:3:0000}}20 rupi{{0:3:FFFF}}.{{5:0}}\nRito tüyü yatak ise {{0:3:0000}}80 rupi{{0:3:FFFF}} tutar.{{1:6:06000700080005000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}All right.{{5:0}}\nStop by again whenever you are feeling\ntired.",
+      "tr": "{{3:1:0001}}Pekala.{{5:0}}\nNe zaman yorgun hissedersen yine uğra."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B08}}Hmm?{{5:0}} Looks like you are short on\nrupees.\n\n{{3:1:0001}}Come back after you save up.",
+      "tr": "{{3:1:0B08}}Hımm?{{5:0}} Görünüşe göre rupin yetmiyor.\n\n\n{{3:1:0001}}Biraz biriktirince tekrar gel."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}How late would you like to sleep?{{1:6:02000300040005000003}}",
+      "tr": "{{3:1:0001}}Ne zamana kadar uyumak istersin?{{1:6:02000300040005000003}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}All right. Take care.",
+      "tr": "{{3:1:0000}}Pekala. Kendine iyi bak."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Good morning.{{5:0}} Hope you slept well.",
+      "tr": "{{3:1:0001}}Günaydın.{{5:0}} Umarım rahat uyumuşsundur."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}Hello.{{5:2}} The sun has been up for quite\nsome time.",
+      "tr": "{{3:1:0001}}Merhaba.{{5:2}} Güneş çoktan yükseldi."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Did you sleep well?{{5:0}}\nYou must have a reason to get up in the\nmiddle of the night like this...",
+      "tr": "{{3:1:0001}}İyi uyudun mu?{{5:0}}\nGecenin bir yarısı kalktığına göre önemli\nbir sebebin olmalı..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}It must have been tough braving this\nweather.",
+      "tr": "{{3:1:0000}}Bu havada yola dayanmak zor olmuştur."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Did you get wet out in the rain?",
+      "tr": "{{3:1:0000}}Yağmurda ıslandın mı?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Only Stalkoblins have reason to be up\nthis late, traveler.",
+      "tr": "{{3:1:0000}}Bu kadar geç saatte sadece İskelet Bokoblinler\nayakta olur, gezgin."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Thanks for stopping by.",
+      "tr": "{{3:1:0000}}Uğradığın için teşekkürler."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}This is {{0:3:0200}}Swallow's Roost{{0:3:FFFF}}, Rito Village's\npremiere—and only—inn.",
+      "tr": "{{3:1:0001}}Burası {{0:3:0200}}Kırlangıç Yuvası{{0:3:FFFF}}, Rito Köyü'nün\nen seçkin -ve tek- hanı."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}All right. I will wake you come morning.{{5:2}}\nSweet dreams.",
+      "tr": "{{3:1:0001}}Tamamdır. Sabah olunca seni uyandırırım.{{5:2}}\nTatlı rüyalar."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}All right. I will wake you up at noon.{{5:2}}\nPleasant dreams.",
+      "tr": "{{3:1:0001}}Tamamdır. Öğlen olunca seni uyandırırım.{{5:2}}\nHoş rüyalar."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}All right. I will wake you come nighttime.{{5:2}}\nRest up until then.",
+      "tr": "{{3:1:0001}}Tamamdır. Gece olunca seni uyandırırım.{{5:2}}\nO zamana dek dinlen."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0009}}Good morning!{{5:0}} Did you sleep well on the\nRito-down bed?",
+      "tr": "{{3:1:0009}}Günaydın!{{5:0}} Rito tüyü yatakta rahat\nuyudun mu?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0009}}How was the Rito-down bed?{{5:2}}\nFeeling fully rested?",
+      "tr": "{{3:1:0009}}Rito tüyü yatak nasıldı?{{5:2}}\nİyice dinlenmiş hissediyor musun?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0009}}Night has already fallen,{{5:1}} though I do not\nblame you for sleeping in.\nThat Rito-down bed is hard to beat.",
+      "tr": "{{3:1:0009}}Gece çöktü bile{{5:1}} ama uyuyakaldığın için\nseni suçlayamam.\nO Rito tüyü yatağın üstüne yoktur."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0004}}The Rito-down bed is made using only\ngenuine Rito feathers.\n\nI will warn you—{{5:1}}sleep a night on this\nbed,{{5:1}} and you will never want to sleep on\na stable bed ever again!\n{{3:1:0709}}Should you not wake up full of energy in\nthe morning,{{5:1}} I'll eat my own tailfeathers!{{5:1}}\nGUARANTEED!",
+      "tr": "{{3:1:0004}}Rito tüyü yatak yalnızca hakiki Rito\ntüylerinden yapılır.\n\nSeni uyarayım...{{5:1}} Bu yatakta bir gece uyu,{{5:1}}\nbir daha asla ahır yatağında uyumak\nistemezsin!\n{{3:1:0709}}Sabah enerji dolu uyanmazsan{{5:1}} kendi kuyruk\ntüylerimi yerim!{{5:1}} GARANTİ VERİYORUM!"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_010.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}My husband seems to be hale and\nhearty. Thank you, from the bottom of\nour hearts.",
+      "tr": "{{3:1:0112}}Eşim sapasağlam görünüyor. İkimiz\nadına da tüm kalbimle teşekkür ederim."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0112}}Thank you for rescuing us from the\nclutches of those vile things. I hope\nthis is a sufficient reward.",
+      "tr": "{{3:1:0112}}Bizi o alçak yaratıkların pençesinden\nkurtardığın için sağ ol. Umarım bu\nyeterli bir ödüldür."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0700}}You're exceptionally strong to have dealt\nwith those fiends. {{5:0}}We're more grateful\nthan we can express!",
+      "tr": "{{3:1:0700}}O canavarlarla başa çıkabildiğine göre\nolağanüstü güçlüsün. {{5:0}}Sana ne kadar\nminnettarız anlatamam!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0112}}I feared what fate had in store for us\nuntil you came along. {{5:0}}Thank you so very\nmuch for your aid.",
+      "tr": "{{3:1:0112}}Sen gelene kadar sonumuzun ne\nolacağından korkuyordum. {{5:0}}Yardımın\niçin çok ama çok teşekkür ederim."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}Thank you... {{5:0}}My husband and I would\nsurely have breathed our last without\nyour assistance.",
+      "tr": "{{3:1:0700}}Teşekkür ederim... {{5:0}}Senin yardımın\nolmasa eşim de ben de son nefesimizi\nvermiştik."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0700}}Our debt to you is incalculable. I hope\nthat this goes some way toward\nassuaging it.",
+      "tr": "{{3:1:0700}}Sana borcumuz ödenmez. Umarım bu\nbir nebze olsun karşılığı olur."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}I still feel faint... {{5:0}}Is my husband Tye safe,\nas well?",
+      "tr": "{{3:1:0900}}Hala başım dönüyor... {{5:0}}Eşim Tye de\ngüvende mi?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}The last several minutes are a blur in\nmy mind.{{0:4}}I recall those monsters' ambush, but\neverything between then and now is\nhazy. {{5:0}}I take it I have you to thank?",
+      "tr": "{{3:1:0900}}Son birkaç dakika zihnimde bulanık.{{0:4}}Canavarların pusu kurduğunu\nhatırlıyorum ama sonrası sisli. {{5:0}}\nSanırım sana teşekkür etmeliyim?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Hylia preserve us!",
+      "tr": "{{3:1:032A}}Hylia bizi korusun!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}We were unprepared...",
+      "tr": "{{3:1:032A}}Hazırlıksız yakalandık..."
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:032A}}Tye... Stay with me...",
+      "tr": "{{3:1:032A}}Tye... Dayan, bırakma beni..."
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:0316}}Nooo! Light of my heart!",
+      "tr": "{{3:1:0316}}Hayııır! Kalbimin ışığı!"
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:032A}}Stand firm, Tye! You must!",
+      "tr": "{{3:1:032A}}Dayan, Tye! Dayanmalısın!"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:032A}}Oh, do save my husband!",
+      "tr": "{{3:1:032A}}Ah, lütfen eşimi kurtar!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:092A}}A Guardian has arrived!",
+      "tr": "{{3:1:092A}}Bir Muhafız geldi!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0004}}I could withstand any hardship so long\nas I am at my husband's side. {{5:0}}While we\nare together, I fear nothing!",
+      "tr": "{{3:1:0004}}Eşimin yanında olduğum sürece her\nzorluğa katlanırım. {{5:0}}Birlikte olduğumuz\nsürece hiçbir şeyden korkmam!"
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:0900}}I do hope I haven't been a burden on my\nhusband by insisting that I accompany\nhim on his trek.\nBut I was so frightened by the idea of\nsomething happening to him that I\ncouldn't stand idly by at home.\n{{3:1:0101}}It will all be worth it when we pluck our\nown {{0:3:0200}}silent princess {{0:3:FFFF}}and I swear my\neternal love to him.",
+      "tr": "{{3:1:0900}}Yolculuğunda ona eşlik etmek için ısrar\nederek eşime yük olmamışımdır umarım.\n\nAma başına bir şey gelmesinden o kadar\nkorktum ki evde elim kolum bağlı\noturamadım.\n{{3:1:0101}}Kendi {{0:3:0200}}sessiz prensesimizi{{0:3:FFFF}} koparıp ona\nsonsuz aşk yemini ettiğimde her şeye\ndeğecek."
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0900}}Why, Sorelia... I have never considered\nyou to be a burden.{{0:4}}{{3:1:0101}}I couldn't be happier to travel the\ncountryside with you!",
+      "tr": "{{3:1:0900}}Olur mu hiç Sorelia... Seni asla yük\nolarak görmedim.{{0:4}}{{3:1:0101}}Seninle birlikte diyarları gezmekten\ndaha mutlu olamazdım!"
+    },
+    {
+      "label": "Meeting03",
+      "en": "{{3:1:0700}}Oh, Tye... Light of my heart...",
+      "tr": "{{3:1:0700}}Ah, Tye... Kalbimin ışığı..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}We are traveling in search of a flower\nknown as the silent princess, that we\nmight pluck one for ourselves. {{0:4}}{{3:1:0301}}I knew the risks of roaming the\ncountryside with monsters about\nwhen I insisted on accompanying Tye.\n{{3:1:0101}}But I firmly believe that my husband and\nI can withstand any kind of hardship,\nso long as we are together.",
+      "tr": "{{3:1:0004}}Kendimiz koparabilelim diye sessiz\nprenses adlı çiçeği arayarak\nyolculuk ediyoruz. {{0:4}}{{3:1:0301}}Tye'a eşlik etmekte ısrar ederken\netrafta canavarlar varken yola çıkmanın\nrisklerini biliyordum.\n{{3:1:0101}}Ama eşimle birlikte olduğumuz sürece\nher türlü zorluğa göğüs gerebileceğimize\nyürekten inanıyorum."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}We are saved...",
+      "tr": "{{4:1:10CD}}Kurtulduk..."
+    },
+    {
+      "label": "Near01",
+      "en": "Dearest Tye!",
+      "tr": "Sevgili Tye!"
+    }
+  ]
+}

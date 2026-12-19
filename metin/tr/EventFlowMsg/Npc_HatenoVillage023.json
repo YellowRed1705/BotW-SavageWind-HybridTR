@@ -1,0 +1,190 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage023.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Doğru."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "Peaceful?",
+      "tr": "Huzurlu mu?"
+    },
+    {
+      "label": "0004",
+      "en": "The Calamity?",
+      "tr": "Felaket mi?"
+    },
+    {
+      "label": "0005",
+      "en": "Hyrule Castle?",
+      "tr": "Hyrule Kalesi mi?"
+    },
+    {
+      "label": "0006",
+      "en": "Castle Town?",
+      "tr": "Kale Kasabası mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Er...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0003}}Oh, my, how unusual...\n\n\nI thought that {{0:3:0200}}blue flame{{0:3:FFFF}}{{5:0}} was only ever\nwielded by Purah...",
+      "tr": "{{3:1:0003}}Aman Allah'ım, ne kadar sıra dışı...\n\n\nO {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}}{{5:0}} yalnızca Purah taşıyabiliyor\nsanardım..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B10}}...Which reminds me, {{5:0}}I haven't seen\nPurah around here lately.\n\nI hope she's all right...",
+      "tr": "{{3:1:0B10}}...Aklıma gelmişken, {{5:0}}son zamanlarda\nPurah'yı buralarda hiç görmedim.\n\nUmarım sağlığı sıhhati yerindedir..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Yes, good mornin' indeed.",
+      "tr": "{{3:1:0000}}Evet, gerçekten de hayırlı sabahlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Yes, good day, indeed.",
+      "tr": "{{3:1:0000}}Evet, gerçekten de iyi günler."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Yes, good evenin', indeed.",
+      "tr": "{{3:1:0000}}Evet, gerçekten de iyi akşamlar."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}Now then... {{5:1}}I suppose I should start\ngetting ready for bed.",
+      "tr": "{{3:1:0004}}Pekala... {{5:1}}Artık yatağa hazırlanmaya\nbaşlasam iyi olacak."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:000C}}It's time for everyone to head home.",
+      "tr": "{{3:1:000C}}Herkesin evine dönme vakti geldi."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:000C}}I've got an early mornin' again tomorrow,\nso I'm gonna just head home now...",
+      "tr": "{{3:1:000C}}Yarın yine sabah erkenden kalkacağım,\no yüzden artık evime geçeyim..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{0:2:5000}}{{3:1:0000}}*mumble*...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}*mırıldanır*...{{0:2:6400}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:2:5000}}{{3:1:0000}}Zzz... Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}Zzz... Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0501}}Are you some sorta traveler?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0501}}Sen bir çeşit gezgin misin evladım?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Yes, good-bye.",
+      "tr": "{{3:1:0000}}Evet, güle güle."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}Oh...{{5:0}} You must have moved here pretty\nrecently then, hm?",
+      "tr": "{{3:1:0004}}Aa...{{5:0}} O halde buralara pek yakın zamanda\ntaşınmış olmalısın, hı?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0104}}Well, I'll be...",
+      "tr": "{{3:1:0104}}Vay canına..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}The village has grown to be quite a lively\nplace. I suppose that's on account of\nthings bein' so peaceful in general. {{1:4:030002000001}}",
+      "tr": "{{3:1:0001}}Köyümüz büyüyüp epey cıvıl cıvıl bir yer\noldu. Genel olarak her şeyin böylesine\nhuzurlu olmasından kaynaklanıyor herhalde. {{1:4:030002000001}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}Oh, dear. You must be in a hurry...",
+      "tr": "{{3:1:0000}}Vah vah. Acelen var herhalde..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0009}}Oh, yes... {{5:0}}When I was a child, this\nwhole region wasn't in a state fit to be\nsown, much less harvested.\n{{3:1:0301}}{{0:3:0200}}Hyrule Castle{{0:3:FFFF}} and {{0:3:0200}}Castle Town {{0:3:FFFF}}had\nbeen destroyed, and all the lovely folks\nthere fell victim to...\n{{3:1:0001}}Well...{{5:1}}back in bygone days, we called it\nthe {{0:3:0200}}Calamity{{0:3:FFFF}}.\n\nBut words often fall meaningless when\nwe try to describe tragic events of\na certain magnitude...",
+      "tr": "{{3:1:0009}}Ah, evet... {{5:0}}Ben çocukken bütün bu bölge\nbırak hasat almayı, tohum ekilecek halde\nbile değildi.\n{{3:1:0301}}{{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ve {{0:3:0200}}Kale Kasabası{{0:3:FFFF}} yerle bir\nedilmiş, oradaki tüm o güzel insanlar da\nkurban gitmişti...\n{{3:1:0001}}Şey...{{5:1}} o eski günlerde biz buna {{0:3:0200}}Felaket{{0:3:FFFF}}\nderdik.\n\nGelgelelim belli bir büyüklüğü aşan trajik\nyıkımları anlatmaya çalıştığımızda kelimeler\nçoğu zaman anlamsız kalır..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Yes, yes, you are a traveler, are you not?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Evet, evet, gezginsin sen, değil mi?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Yes, yes...",
+      "tr": "{{3:1:0000}}Evet, evet..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}And now how could an old lady like me\nhelp you out there?{{1:6:04000500060002000003}}",
+      "tr": "{{3:1:0001}}Peki benim gibi yaşlı bir kadın sana nasıl\nyardımcı olabilir bakalım?{{1:6:04000500060002000003}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:030C}}The {{0:3:0200}}Calamity{{0:3:FFFF}}, yes...\n\n\nI didn't come along until everything was\nalready over...{{5:1}} I was born during the\nAge of Burning Fields.\n{{3:1:0001}}By the time I was old enough to be aware\nof it, the plants around Hateno Village\nwere budding...{{5:0}} We were self-sufficient.\nEven so, {{0:3:0200}}Hyrule Castle{{0:3:FFFF}} and the {{0:3:0200}}Castle\nTown{{0:3:FFFF}}{{5:0}} remain a home ground for the\nforces of the {{0:3:0200}}Calamity{{0:3:FFFF}} to this very day...\nThose who are older than I might know\nmore about it...",
+      "tr": "{{3:1:030C}}{{0:3:0200}}Felaket{{0:3:FFFF}}, evet...\n\n\nBen her şey olup bittikten sonra dünyaya\ngelmişim...{{5:1}} Yanan Tarlalar Çağı'nda\ndoğmuşum.\n{{3:1:0001}}Aklım ermeye başladığında Hateno Köyü\nçevresindeki bitkiler filizlenmeye başlamıştı...{{5:0}}\nKendi kendimize yetebiliyorduk.\nBuna rağmen {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ve {{0:3:0200}}Kale Kasabası{{0:3:FFFF}}{{5:0}}\nbugün bile hala {{0:3:0200}}Felaket'in{{0:3:FFFF}} güçlerine\nyurtluk ediyor...\nYaşı benden daha geçkin olanlar belki\ndaha fazlasını biliyordur..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{0:3:0200}}{{3:1:0010}}Hyrule Castle {{0:3:FFFF}}was the governing center\nof Hyrule, home to the king and the\nbeautiful princess.\nBrave souls from nearby villages would\nall set their sights there, do great deeds,\nand return home draped in glory.\n{{0:3:0200}}{{3:1:000C}}Hyrule Castle{{0:3:FFFF}}, once strong and proud,\nwas corrupted by the {{0:3:0200}}Calamity{{0:3:FFFF}}...{{5:0}}and it's\nstill in that state today.",
+      "tr": "{{0:3:0200}}{{3:1:0010}}Hyrule Kalesi{{0:3:FFFF}}, krala ve güzeller güzeli\nprensese ev sahipliği yapan, Hyrule'un\nyönetim merkeziydi.\nÇevre köylerdeki cesur yürekler gözünü\noraya diker, büyük kahramanlıklar gösterip\nşan ve şerefle evlerine dönerlerdi.\n{{0:3:0200}}{{3:1:000C}}Hyrule Kalesi{{0:3:FFFF}} bir zamanlar güçlü ve\nmağrurdu; lakin {{0:3:0200}}Felaket{{0:3:FFFF}} tarafından\nyozlaştırıldı...{{5:0}} ve bugün hala o halde."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}They say that {{0:3:0200}}Castle Town{{0:3:FFFF}} was once a\ncenter both for commerce and\nknowledge. {{5:0}}{{3:1:0006}}That reminds me...\nDo you have a {{0:3:0200}}map{{0:3:FFFF}}?\n\n\nYou should be able to see the ruins of\n{{0:3:0200}}Castle Town {{0:3:FFFF}}in the center of your map.\n\nJust looking at those ruins now...it really\ngives you an idea of the destruction\nthat went on there.",
+      "tr": "{{3:1:0001}}Anlatılanlara göre {{0:3:0200}}Kale Kasabası{{0:3:FFFF}} bir\nzamanlar hem ticaretin hem de ilmin\nmerkeziymiş. {{5:0}}{{3:1:0006}}Aklıma gelmişken...\nYanında {{0:3:0200}}harita{{0:3:FFFF}} var mı?\n\n\nHaritanın tam ortasında {{0:3:0200}}Kale Kasabası'nın{{0:3:FFFF}}\nharabelerini görebilirsin.\n\nBugün o harabelere bakmak bile... orada\nyaşanan yıkımın boyutu hakkında insana\nfikir vermeye yetiyor."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0003}}Oh, how unusual.\n\n\nThat {{0:3:0200}}blue flame {{0:3:FFFF}}undoubtedly belongs to\nthe {{0:3:0200}}Director{{0:3:FFFF}}...",
+      "tr": "{{3:1:0003}}Aa, ne kadar sıra dışı.\n\n\nO {{0:3:0200}}Mavi Alev{{0:3:FFFF}} şüphesiz {{0:3:0200}}Müdür'e{{0:3:FFFF}} ait..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B00}}...Which reminds me,{{5:0}} I haven't seen the\n{{0:3:0200}}director {{0:3:FFFF}}around here lately. {{5:0}}I hope\neverything's all right...",
+      "tr": "{{3:1:0B00}}...Aklıma gelmişken,{{5:0}} son zamanlarda\n{{0:3:0200}}müdürü{{0:3:FFFF}} buralarda hiç görmedim. {{5:0}}Umarım\nher şey yolundadır..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}Unfortunate weather we're having today,\nisn't it?",
+      "tr": "{{3:1:0001}}Bugün pek tatsız bir hava var, değil mi?"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0500}}Huh? {{5:0}}You need that?{{1:10:070001CD}}",
+      "tr": "{{3:1:0500}}Ha? {{5:0}}Ona ihtiyacın mı var?{{1:10:070001CD}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Take it.{{5:2}} I'll explain to the villagers.\nYou eat your fill.",
+      "tr": "{{3:1:0000}}Al senin olsun.{{5:2}} Köylülere ben açıklarım.\nKarnını güzelce doyur."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}Did you wanna hear about anything else?{{1:6:04000500060002000003}}",
+      "tr": "{{3:1:0001}}Dinlemek istediğin başka bir şey var mıydı?{{1:6:04000500060002000003}}"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "file": "StaticMsg/SpecialStatus.msbt",
+  "entries": [
+    {
+      "label": "GutsRecover_Name",
+      "en": "Stamina Recovery",
+      "tr": "Dayanıklılık Yenileme"
+    },
+    {
+      "label": "ExGutsMaxUp_Name",
+      "en": "Extra Stamina",
+      "tr": "Ekstra Dayanıklılık"
+    },
+    {
+      "label": "LifeMaxUp_Name",
+      "en": "Extra Hearts",
+      "tr": "Ekstra Kalp"
+    },
+    {
+      "label": "ResistHot_Name",
+      "en": "Heat Resistance",
+      "tr": "Sıcak Direnci"
+    },
+    {
+      "label": "ResistCold_Name",
+      "en": "Cold Resistance",
+      "tr": "Soğuk Direnci"
+    },
+    {
+      "label": "ResistElectric_Name",
+      "en": "Shock Resistance",
+      "tr": "Elektrik Direnci"
+    },
+    {
+      "label": "ResistLightning_Name",
+      "en": "Lightning Proof",
+      "tr": "Yıldırım Koruması"
+    },
+    {
+      "label": "AllSpeed_Name",
+      "en": "Speed Up",
+      "tr": "Hız Artışı"
+    },
+    {
+      "label": "AttackUp_Name",
+      "en": "Attack Up",
+      "tr": "Saldırı Artışı"
+    },
+    {
+      "label": "DefenseUp_Name",
+      "en": "Defense Up",
+      "tr": "Savunma Artışı"
+    },
+    {
+      "label": "Quietness_Name",
+      "en": "Stealth Up",
+      "tr": "Gizlilik Artışı"
+    },
+    {
+      "label": "SwimSpeedUp_Name",
+      "en": "Swim Speed Up",
+      "tr": "Yüzme Hızı Artışı"
+    },
+    {
+      "label": "ClimbSpeedUp_Name",
+      "en": "Climb Speed Up",
+      "tr": "Tırmanma Hızı Artışı"
+    },
+    {
+      "label": "SandMoveSpeedUp_Name",
+      "en": "Sand Speed Up",
+      "tr": "Kumda Hız Artışı"
+    },
+    {
+      "label": "SnowMovingSpeed_Name",
+      "en": "Snow Speed Up",
+      "tr": "Karda Hız Artışı"
+    },
+    {
+      "label": "AddPower_Name",
+      "en": "Attack Up +{{2:13}}",
+      "tr": "Saldırı Artışı +{{2:13}}"
+    },
+    {
+      "label": "AddLife_Name",
+      "en": "Durability Up",
+      "tr": "Dayanıklılık Artışı"
+    },
+    {
+      "label": "Critical_Name",
+      "en": "Critical Hit",
+      "tr": "Kritik Vuruş"
+    },
+    {
+      "label": "AddGuard_Name",
+      "en": "Shield Guard Up +{{2:13}}",
+      "tr": "Kalkan Savunması Artışı +{{2:13}}"
+    },
+    {
+      "label": "AddPowerPlus_Name",
+      "en": "Attack Up +{{2:13}}",
+      "tr": "Saldırı Artışı +{{2:13}}"
+    },
+    {
+      "label": "AddLifePlus_Name",
+      "en": "Durability Up +",
+      "tr": "Dayanıklılık Artışı +"
+    },
+    {
+      "label": "AddGuardPlus_Name",
+      "en": "Shield Guard Up +{{2:13}}",
+      "tr": "Kalkan Savunması Artışı +{{2:13}}"
+    },
+    {
+      "label": "LongThrow_Name",
+      "en": "Long Throw",
+      "tr": "Uzak Fırlatma"
+    },
+    {
+      "label": "SpreadFire_Name",
+      "en": "Five-Shot Burst",
+      "tr": "Beşli Atış"
+    },
+    {
+      "label": "RapidFire_Name",
+      "en": "Quick Shot",
+      "tr": "Hızlı Atış"
+    },
+    {
+      "label": "SurfMaster_Name",
+      "en": "Shield Surf Up",
+      "tr": "Kalkan Sörfü Artışı"
+    },
+    {
+      "label": "Fireproof_Name",
+      "en": "Flame Guard",
+      "tr": "Alev Koruması"
+    },
+    {
+      "label": "ReduceAncientEnemyDamge_Name",
+      "en": "Guardian Resist Up",
+      "tr": "Muhafız Direnci Artışı"
+    },
+    {
+      "label": "ResistFreeze_Name",
+      "en": "Unfreezable",
+      "tr": "Donmazlık"
+    },
+    {
+      "label": "Cb_DecSwimEnergy_Name",
+      "en": "Swim Dash Stamina Up",
+      "tr": "Hızlı Yüzme Dayanıklılığı"
+    },
+    {
+      "label": "Cb_ResistElectric_Name",
+      "en": "Shock Damage Resist",
+      "tr": "Elektrik Hasarı Direnci"
+    },
+    {
+      "label": "Cb_ResistHot_Name",
+      "en": "Heat-Resistant",
+      "tr": "Sıcağa Dayanıklı"
+    },
+    {
+      "label": "Cb_ResistFreeze_Name",
+      "en": "Unfreezable",
+      "tr": "Donmazlık"
+    },
+    {
+      "label": "Cb_ResistFire_Name",
+      "en": "Fireproof",
+      "tr": "Yanmazlık"
+    },
+    {
+      "label": "Cb_ResistLightning_Name",
+      "en": "Unshockable",
+      "tr": "Elektrik Geçirmez"
+    },
+    {
+      "label": "Cb_NightMoveSpeedUp_Name",
+      "en": "Night Speed Up",
+      "tr": "Gece Hız Artışı"
+    },
+    {
+      "label": "Cb_DecWallJumpEnergy_Name",
+      "en": "Climbing Jump Stamina Up",
+      "tr": "Tırmanış Zıplama Dayanıklılığı"
+    },
+    {
+      "label": "Cb_NightGlow_Name",
+      "en": "Disguise; Bone Atk. Up",
+      "tr": "Kılık Değişimi; Kemik Saldırı +"
+    },
+    {
+      "label": "Cb_AncientWeaponPowUp_Name",
+      "en": "Ancient Proficiency",
+      "tr": "Kadim Ustalığı"
+    },
+    {
+      "label": "Cb_TerrorAndNightMoveSpeedUp_Name",
+      "en": "Night Speed Up",
+      "tr": "Gece Hız Artışı"
+    },
+    {
+      "label": "Cb_ChargeAttackEnergy_Name",
+      "en": "Charge Atk. Stamina Up",
+      "tr": "Yüklü Saldırı Dayanıklılığı"
+    },
+    {
+      "label": "Cb_MasterSwordPowUp_Name",
+      "en": "Master Sword Beam Up",
+      "tr": "Usta Kılıç Işını Artışı"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Kakariko_Ch_006.msbt",
+  "entries": [
+    {
+      "label": "QL_Kakariko_Ch_006_Name",
+      "en": "Arrows of Burning Heat",
+      "tr": "Yakıcı Alev Okları"
+    },
+    {
+      "label": "QL_Kakariko_Ch_006_Desc",
+      "en": "When Rola, owner of the general store, judged\nyou as a capable archer, she wasted no time\nrecruiting you for a seemingly simple job.\n\nAll she asked was that you \"{{0:3:0000}}light the torches\nby the Goddess Statue{{0:3:FFFF}}\" in the village, but her\nsuspiciously sweet smile made it clear that\nthis task would require unconventional methods.",
+      "tr": "Genel dükkanın sahibi Rola senin maharetli\nbir okçu olduğunu anlayınca, ilk bakışta basit\ngörünen bir iş için hemen seni görevlendirdi.\n\nSenden tek istediği köydeki \"{{0:3:0000}}Tanrıça Heykeli'nin\nyanındaki meşaleleri yakman{{0:3:FFFF}}\" oldu; ama o tuhaf\nderecede tatlı gülümsemesi, bu işin alışılmışın\ndışında yöntemler gerektirdiğini belli ediyordu."
+    },
+    {
+      "label": "QL_Kakariko_Ch_006_Light",
+      "en": "\"{{0:3:0000}}Light the torches by the Goddess Statue{{0:3:FFFF}}.\"\n\nYou did as Rola asked and lit the torches.\nGo to her general store and tell her that\nwhat she requested is done.",
+      "tr": "\"{{0:3:0000}}Tanrıça Heykeli'nin yanındaki meşaleleri yak{{0:3:FFFF}}.\"\n\nRola'nın dediğini yapıp meşaleleri yaktın.\nGenel dükkanına git ve istediği işin tamam\nolduğunu ona haber ver."
+    },
+    {
+      "label": "QL_Kakariko_Ch_006_Finish",
+      "en": "In lighting the torches, you seem to have also\nignited Rola's passion. The day that she\ncan reunite with her husband may not be so\nfar off.",
+      "tr": "Meşaleleri yakarken Rola'nın tutkusunu da\nalevlendirmiş görünüyorsun. Kocasına\nkavuşacağı gün belki de pek uzak değildir."
+    }
+  ]
+}

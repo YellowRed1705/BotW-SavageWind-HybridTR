@@ -1,0 +1,295 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage022.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "*mumble mumble*",
+      "tr": "*mırıl mırıl*"
+    },
+    {
+      "label": "0000",
+      "en": "Yep.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "Nope.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0002",
+      "en": "Right, right.",
+      "tr": "Tabii, tabii."
+    },
+    {
+      "label": "0003",
+      "en": "Sounds...weird.",
+      "tr": "Tuhafmış..."
+    },
+    {
+      "label": "0004",
+      "en": "Beauties?",
+      "tr": "Güzeller mi?"
+    },
+    {
+      "label": "0005",
+      "en": "Sounds tough.",
+      "tr": "Zor işmiş."
+    },
+    {
+      "label": "0006",
+      "en": "Princess?",
+      "tr": "Prenses mi?"
+    },
+    {
+      "label": "0007",
+      "en": "Great Calamity?",
+      "tr": "Büyük Felaket mi?"
+    },
+    {
+      "label": "0008",
+      "en": "\"Checkin' out?\"",
+      "tr": "\"Süzmek\" mi?"
+    },
+    {
+      "label": "0009",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0010",
+      "en": "Do you know Prima?",
+      "tr": "Prima'yı tanır mısın?"
+    },
+    {
+      "label": "0011",
+      "en": "I talked to Prima.",
+      "tr": "Prima'yla konuştum."
+    },
+    {
+      "label": "0012",
+      "en": "I got the goods!",
+      "tr": "Emanetleri getirdim!"
+    },
+    {
+      "label": "0013",
+      "en": "Are you...checkin'?",
+      "tr": "Etrafı mı... süzüyorsun?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0406}}Whoa! I haven't seen that {{0:3:0200}}blue flame{{0:3:FFFF}} in\na long time!",
+      "tr": "{{3:1:0406}}Vay canına! Şu {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} görmeyeli\nuzun zaman olmuştu!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}Ever stayed at the {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}?{{1:4:000001000002}}",
+      "tr": "{{3:1:0001}}Hiç {{0:3:0200}}Ton Pu Hanı'nda{{0:3:FFFF}} kaldın mı?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Makes no difference to me, but...",
+      "tr": "{{3:1:0001}}Benim için fark etmez gerçi ama..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}If you're not staying there, then...",
+      "tr": "{{3:1:0001}}Orada kalmıyorsan o zaman..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:020E}}I'm supposed to check out everyone who\ncomes into town.{{1:4:020003000002}}",
+      "tr": "{{3:1:020E}}Kasabaya gelen herkesi tepeden tırnağa\nsüzmem gerekiyor.{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Thought so.",
+      "tr": "{{3:1:0001}}Tahmin etmiştim."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0B00}}I know things have been peaceful \nrecently, {{5:0}}but the outside world is\nstill pretty dangerous, yeah?\n{{3:1:0000}}So I gotta check and make sure if any\nbeauties—{{5:0}}er, I mean—suspicious\nfolks have come around here.{{1:4:040005000002}}",
+      "tr": "{{3:1:0B00}}Son zamanlarda ortalık sakin biliyorum,{{5:0}}\nama dış dünya hala oldukça tehlikeli,\ndeğil mi?\n{{3:1:0000}}Bu yüzden buralara hiç afet-i devran...\n{{5:0}}şey, yani şüpheli tipler gelmiş mi diye\ngöz kulak olmam şart.{{1:4:040005000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0810}}YOUR job is weird.\n\n\n{{3:1:0601}}...Whatever it is you do.",
+      "tr": "{{3:1:0810}}Asıl SENİN işin tuhaf.\n\n\n{{3:1:0601}}...Her ne iş yapıyorsan artık."
+    },
+    {
+      "label": "talk08",
+      "en": "{{0:3:0300}}{{0:2:5000}}{{3:1:000F}}*sigh*{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0300}}{{0:2:5000}}{{3:1:000F}}*iç çeker*{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}Yeah. It is a tough job! I'm over here\nmakin' it look easy.",
+      "tr": "{{3:1:0001}}Evet. Gerçekten zor zanaat! Ben kolaymış\ngibi gösteriyorum tabii."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0109}}Don't matter if it's rain or dark or\nwhatever else, I gotta check\neveryone out...",
+      "tr": "{{3:1:0109}}Yağmur yağmış, hava kararmış fark etmez;\ngelen geçen herkesi süzmem lazım..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}This is totally unrelated, but this village\nhas its share of beauties, huh?\nLike Prima at the Ton Pu Inn.\nI bet that Purah{{5:0}} was a looker when she\nwas young too, y'know?",
+      "tr": "{{3:1:0001}}Konuyla hiç alakası yok ama bu köyde de\nne güzeller var, değil mi?\nTon Pu Hanı'ndaki Prima mesela.\nBahse girerim şu Purah da{{5:0}} gençliğinde\nepey canlar yakmıştır, değil mi?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0013}}Checkin' everyone out today, too. The\ncheckin' just never stops...",
+      "tr": "{{3:1:0013}}Bugün de gelen geçeni süzüyoruz bakalım.\nGözetleme mesaisi hiç bitmez..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:001A}}Night or day, don't matter. Gotta check\neveryone out...",
+      "tr": "{{3:1:001A}}Gece gündüz fark etmez. Herkesi süzmek\nlazım..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0109}}Even in the rain, still gotta check\neveryone out...",
+      "tr": "{{3:1:0109}}Yağmur altında bile herkesi süzmeye\ndevam..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B00}}You need somethin'?{{1:8:0700240048006100740065006E006F004E00500043003000320032005F00470061006E006F006E000600240048006100740065006E006F004E00500043003000320032005F005A0065006C00640061000D000000090000000003}}",
+      "tr": "{{3:1:0B00}}Bir şey mi lazımdı?{{1:8:0700240048006100740065006E006F004E00500043003000320032005F00470061006E006F006E000600240048006100740065006E006F004E00500043003000320032005F005A0065006C00640061000D000000090000000003}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0006}}Yeah?",
+      "tr": "{{3:1:0006}}Efendim?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}See ya later.",
+      "tr": "{{3:1:0001}}Sonra görüşürüz."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Just checking out the beauties—\ner, I mean tourists—er, I mean—\nsuspicious folk! {{5:0}}That's what I'm doing!\nWell...if we're gonna talk about beauties,\nthough, no one can hold a candle to\nPrima, y'know?\nThey say the {{0:3:0200}}princess{{0:3:FFFF}} of {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}\nwho lived 100 years ago was super\npretty, too.\nMaybe she coulda given Prima a run for\nher beauty, but that's the level we're\ntalkin' about here.",
+      "tr": "{{3:1:0000}}Sadece güzelleri... şey, yani turistleri...\nyok canım, şüpheli tipleri süzüyorum! {{5:0}}\nYaptığım iş tam olarak bu!\nGerçi... güzellikten söz açacaksak kimse\nPrima'nın eline su dökemez, bilirsin!\n\n100 yıl önce yaşamış {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}}\n{{0:3:0200}}prensesinin{{0:3:FFFF}} de dünyalar güzeli olduğunu\nsöylerler.\nBelki güzellikte Prima'yla yarışabilirdi;\nyani bahsettiğimiz seviye o derece yüksek."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B00}}Really?! {{5:0}}Are you serious?\n\n\n{{3:1:0000}}The {{0:3:0200}}princess{{0:3:FFFF}} of Hyrule Castle who got\nswallowed up by the {{0:3:0200}}Great Calamity{{0:3:FFFF}}!\n\nThat's the only reason we got peace here\nnow. We really owe that {{0:3:0200}}princess{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Gerçekten mi?! {{5:0}}Ciddi misin sen?\n\n\n{{3:1:0000}}{{0:3:0200}}Büyük Felaket'in{{0:3:FFFF}} yuttuğu o Hyrule Kalesi\n{{0:3:0200}}prensesi{{0:3:FFFF}} canım!\n\nBugün burada huzur içinde yaşamamızın\ntek sebebi odur. O {{0:3:0200}}prensese{{0:3:FFFF}} çok şey borçluyuz."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Great Calamity {{0:3:FFFF}}was that awful thing\nfrom 100 years ago! {{5:0}}You been asleep\ninside a cave or somethin'?!\nSome people will say it was some kind\nof {{0:3:0200}}serpent{{0:3:FFFF}}.{{5:0}} Others say it was like some\nkind of {{0:3:0200}}black fog {{0:3:FFFF}}or something.\nI didn't see it myself, so I don't really\nknow. But the old timers around here\nmight know more about it.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Büyük Felaket{{0:3:FFFF}}, 100 yıl önce yaşanan o\nkorkunç olaydı! {{5:0}}Mağarada falan mı\nuyuyordun bunca zamandır?!\nKimisi dev bir {{0:3:0200}}yılan{{0:3:FFFF}} gibi bir şey olduğunu\nsöyler.{{5:0}} Kimisi de {{0:3:0200}}kara bir sis{{0:3:FFFF}} bulutuna\nbenzediğini anlatır.\nKendi gözümle görmediğim için pek\nbilmiyorum. Ama buranın yaşlıları daha\nfazlasını bilir."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B01}}What is it?{{1:9:FFFF0000FFFF0000FFFF00000C00220048006100740065006E006F004E00500043003000320032005F0048006500720065000B00240048006100740065006E006F004E00500043003000320032005F00480065006100720064000A00000008000000090000000007}}",
+      "tr": "{{3:1:0B01}}Ne vardı?{{1:9:FFFF0000FFFF0000FFFF00000C00220048006100740065006E006F004E00500043003000320032005F0048006500720065000B00240048006100740065006E006F004E00500043003000320032005F00480065006100720064000A00000008000000090000000007}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}You need anything else?{{1:9:FFFF0000FFFF0000FFFF00000C00220048006100740065006E006F004E00500043003000320032005F0048006500720065000B00240048006100740065006E006F004E00500043003000320032005F00480065006100720064000A00000008000000090000000007}}",
+      "tr": "{{3:1:0001}}Başka bir şey lazım mı?{{1:9:FFFF0000FFFF0000FFFF00000C00220048006100740065006E006F004E00500043003000320032005F0048006500720065000B00240048006100740065006E006F004E00500043003000320032005F00480065006100720064000A00000008000000090000000007}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}If you're lucky enough to stay at the\n{{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}, you'll see what I mean.\nSay hullo to Prima for me if you do.\n{{0:2:5000}}Not that she even knows who I am...{{0:2:6400}}",
+      "tr": "{{3:1:0001}}Şansın yaver gider de {{0:3:0200}}Ton Pu Hanı'nda{{0:3:FFFF}}\nkonaklarsan ne demek istediğimi anlarsın.\nGidersen Prima'ya benden selam söyle.\n{{0:2:5000}}Gerçi benim kim olduğumu bile bilmiyor ya...{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0800}}That's Ms. Prima to you! {{5:0}}{{3:1:0000}}You ever been\nto the inn here?",
+      "tr": "{{3:1:0800}}Bayan Prima diyeceksin! {{5:0}}{{3:1:0000}}Hiç buradaki\nhana gittin mi?"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0B00}}{{0:3:0300}}{{0:2:5000}}This is tough...{{5:0}} I have to give her SOMETHING...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0B00}}{{0:3:0300}}{{0:2:5000}}Çok zor iş...{{5:0}} Ona BİR ŞEYLER hediye etmem şart...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0610}}What kind of gift do you think Prima at\nthe {{0:3:0200}}Ton Pu Inn {{0:3:FFFF}}would want? Just take\na guess.\nIt's not for me, you understand.{{5:1}}\nIt's for...{{5:0}}my buddy's friend.",
+      "tr": "{{3:1:0610}}Sence {{0:3:0200}}Ton Pu Hanı'ndaki{{0:3:FFFF}} Prima ne tür bir\nhediye isterdi? Tahmin yürüt bakalım.\n\nBenim için değil tabii, yanlış anlama.{{5:1}}\nŞey için... {{5:0}}bir arkadaşımın arkadaşı için."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0A00}}What? {{5:0}}Prima told you what she wants?!\n{{0:2:5000}}{{3:1:0001}}{{0:3:0300}}Prima{{0:3:FFFF}}{{0:2:6400}}{{0:3:0300}}{{0:2:5000}}...{{5:0}}never even talks to me...{{0:2:6400}}{{0:3:FFFF}}\n\n{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}*ahem*{{5:0}} I mean, that's cool, that's cool...\n\n\nSO THEN, WHAT IS IT?!",
+      "tr": "{{3:1:0A00}}Ne? {{5:0}}Prima sana ne istediğini mi söyledi?!\n{{0:2:5000}}{{3:1:0001}}{{0:3:0300}}Prima{{0:3:FFFF}}{{0:2:6400}}{{0:3:0300}}{{0:2:5000}}... {{5:0}}benimle tek kelime bile konuşmuyor...{{0:2:6400}}{{0:3:FFFF}}\n\n{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}*öhm*{{5:0}} Yani süper, harika olmuş...\n\n\nEEE, NE İSTİYORMUŞ PEKİ?!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0A00}}You have some {{0:3:0000}}restless crickets{{0:3:FFFF}}\nalready?! {{5:2}}Wow, that was fast!\n\n{{0:2:5000}}{{3:1:0001}}{{0:3:0300}}I haven't even caught one yet...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}Şimdiden {{0:3:0000}}huzursuz cırcır böceği{{0:3:FFFF}} buldun mu\nyoksa?! {{5:2}}Vay be, amma hızlısın!\n\n{{0:2:5000}}{{3:1:0001}}{{0:3:0300}}Ben daha bir tanecik bile yakalayamadım...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}You really got them?{{5:1}} I thought you\nwere just messing with me.",
+      "tr": "{{3:1:0001}}Gerçekten topladın mı?{{5:1}} Benimle kafa\nbuluyorsun sanmıştım."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0212}}...Uh, I'm no counting scientist, but I\nthink that's less than {{0:3:0000}}10{{0:3:FFFF}}.\n\n{{3:1:0001}}C'mon, man! I got a date with Prima\nriding on this! Help me out.",
+      "tr": "{{3:1:0212}}...Şey, matematik profesörü değilim ama\nbunlar {{0:3:0000}}10{{0:3:FFFF}} taneden az gibi duruyor.\n\n{{3:1:0001}}Yapma be dostum! İşin ucunda Prima'yla\nrandevu var! Yardım et kardeşine."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0009}}OK, so... {{5:0}}Hrm...\n\n\nYup, that's {{0:3:0000}}10{{0:3:FFFF}}. Thanks, I'll take 'em.",
+      "tr": "{{3:1:0009}}Pekala, bakalım... {{5:0}}Hım...\n\n\nEvet, tam {{0:3:0000}}10{{0:3:FFFF}} tane. Sağ olasın, alıyorum\nbunları."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0001}}A little somethin' for your troubles...",
+      "tr": "{{3:1:0001}}Zahmetinin karşılığı olarak ufak bir şey..."
+    },
+    {
+      "label": "talk36",
+      "en": "{{0:3:0000}}{{3:1:0100}}{{0:3:FFFF}}Prima wants {{0:3:0000}}{{3:1:0A00}}restless crickets{{0:3:FFFF}}? And {{0:3:0000}}100\nof them{{0:3:FFFF}}?!{{5:1}} {{3:1:0000}}Hahaha! What a small world!\n\nI love {{0:3:0000}}restless crickets{{0:3:FFFF}}! I'm a\nconnoisseur of them! \n\n{{0:2:5000}}{{0:3:0300}}{{5:1}}I think that's what that word means...{{0:3:FFFF}}{{0:2:6400}}\n\n\n{{3:1:0B00}}But catching {{0:3:0000}}100{{0:3:FFFF}} of them is gonna be\ntough.{{5:0}} Think you could help me get\nstarted on those?\n{{3:1:0000}}How about you get me...{{0:3:0000}}10{{0:3:FFFF}} of them? I'll\nget you something nice for your trouble.",
+      "tr": "{{0:3:0000}}{{3:1:0100}}{{0:3:FFFF}}Prima {{0:3:0000}}{{3:1:0A00}}huzursuz cırcır böceği{{0:3:FFFF}} mi istiyor?\nHem de {{0:3:0000}}100 tane{{0:3:FFFF}}?!{{5:1}} {{3:1:0000}}Hahaha! Dünya ne\nkadar küçük!\nBen {{0:3:0000}}huzursuz cırcır böceklerine{{0:3:FFFF}} bayılırım!\nTam bir cırcır böceği gurmesiyimdir!\n\n{{0:2:5000}}{{0:3:0300}}{{5:1}}Sanırım o kelime bu anlama geliyordu...{{0:3:FFFF}}{{0:2:6400}}\n\n\n{{3:1:0B00}}Ama {{0:3:0000}}100{{0:3:FFFF}} tanesini yakalamak epey zor\nolacak.{{5:0}} Başlangıç için bana biraz el\natabilir misin dersin?\n{{3:1:0000}}Mesela bana... {{0:3:0000}}10{{0:3:FFFF}} tane getirsen nasıl olur?\nZahmetine karşılık sana güzel bir kıyak\nyaparım."
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0001}}Right then! I'll go ahead and catch the\nrest of 'em.\n\n{{3:1:0009}}Then I'll take 'em to Prima{{5:0}} and we'll have\nthat d-d-date...\n\n{{3:1:0001}}{{0:2:5000}}{{0:3:0300}}Oh, no! My s-s-s-stutter...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0001}}Tamamdır öyleyse! Geri kalanını da ben\ngidip yakalarım.\n\n{{3:1:0009}}Sonra hepsini Prima'ya götürürüm{{5:0}} ve o\nr-r-randevuya çıkarız...\n\n{{3:1:0001}}{{0:2:5000}}{{0:3:0300}}Eyvah! Yine k-k-k-kekelemeye başladım...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:020E}}There's weird, suspicious folks out there!{{5:0}}\nSo I gotta check everyone out to make\nsure no one dangerous gets through.\n{{3:1:0010}}I'm volunteerin' my own time because\nit's an important service for the village.",
+      "tr": "{{3:1:020E}}Dışarıda tuhaf, tekinsiz tipler kaynıyor!{{5:0}}\nTehlikeli biri içeri sızmasın diye herkesi\nsüzmem şart.\n{{3:1:0010}}Köy için çok önemli bir hizmet olduğundan\nkendi vaktimden feragat edip gönüllü\nyapıyorum bu işi."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0510}}That's Purah's, right? {{5:1}}I haven't seen her\nin a while. Wonder how she's doing...",
+      "tr": "{{3:1:0510}}O Purah'nınki, değil mi? {{5:1}}Uzun zamandır\nkendisini görmedim. Nasıldır acaba..."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0510}}That's the {{0:3:0200}}lab director{{0:3:FFFF}}'s, right? I wonder\nhow they're all doin' up there...",
+      "tr": "{{3:1:0510}}O {{0:3:0200}}laboratuvar müdürününki{{0:3:FFFF}}, değil mi?\nYukarıda ne yapıyorlar acaba..."
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0001}}Well, lemme see those {{0:3:0000}}restless crickets{{0:3:FFFF}}\nyou caught!",
+      "tr": "{{3:1:0001}}Hadi yakaladığın şu {{0:3:0000}}huzursuz cırcır\nböceklerini{{0:3:FFFF}} göster bakalım!"
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0800}}I already told you, that's Ms. Prima!",
+      "tr": "{{3:1:0800}}Sana söyledim ya, Bayan Prima diyeceksin!"
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0001}}Prima works at the {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}. She's\nthe lady at the front desk.",
+      "tr": "{{3:1:0001}}Prima, {{0:3:0200}}Ton Pu Hanı'nda{{0:3:FFFF}} çalışıyor.\nResepsiyonda duran hanımefendi kendisi."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0001}}Prima is the clerk over at the {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Prima, {{0:3:0200}}Ton Pu Hanı'ndaki{{0:3:FFFF}} görevlidir."
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0513}}Hrm?\n",
+      "tr": "{{3:1:0513}}Hım?\n"
+    }
+  ]
+}

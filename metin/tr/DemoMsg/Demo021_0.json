@@ -1,0 +1,95 @@
+{
+  "file": "DemoMsg/Demo021_0.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Let's go.",
+      "tr": "Hadi gidelim."
+    },
+    {
+      "label": "0001",
+      "en": "I need to prepare.",
+      "tr": "Hazırlanmam gerek."
+    },
+    {
+      "label": "0002",
+      "en": "Back to Flight Range.",
+      "tr": "Uçuş Alanı'na dönelim."
+    },
+    {
+      "label": "0003",
+      "en": "Let's go back.",
+      "tr": "Geri dönelim."
+    },
+    {
+      "label": "0004",
+      "en": "Let's keep going.",
+      "tr": "Devam edelim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0600}}All right. It's showtime.\n\n\nMan, even I feel like I'm going to freeze\nup here!",
+      "tr": "{{3:1:0600}}Pekala. Gösteri vakti.\n\n\nOf, burada benim bile içim donacak\ngibi oluyor!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}There's {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\n\n\n{{3:1:0201}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}It has its {{0:3:0200}}barrier{{0:3:FFFF}} up again.{{5:2}}\nWhat a pain...\n\nWhat's wrong, Link?{{5:2}}\nToo scared to talk?\n\nLet's go over the plan.",
+      "tr": "{{3:1:0000}}İşte {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}.\n\n\n{{3:1:0201}}{{4:2:1E0043007500730074006F006D004C0061007500670068004E006F0073006500}}{{0:3:0200}}Bariyerini{{0:3:FFFF}} yine kaldırmış.{{5:2}}\nNe bela ama...\n\nNeyin var, Link?{{5:2}}\nKorkudan dilin mi tutuldu?\n\nPlanın üstünden geçelim."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0600}}You see those {{0:3:0000}}cannons{{0:3:FFFF}}?{{5:2}} I'll draw their\nfire.{{5:2}}\n\nWhile I'm doing that, use your\n{{0:3:0200}}bomb arrows {{0:3:FFFF}}to {{0:3:0000}}destroy the cannons{{0:3:FFFF}}.{{0:3:0000}}{{5:2}}{{0:3:FFFF}}\nGot it so far?\nIf you need to withdraw for a bit, just\n{{0:3:0000}}spread your cloth{{0:3:FFFF}} and float {{0:3:0000}}straight up{{0:3:FFFF}}\nin the updraft for a while.\nI'll take that as a sign that we need to\nregroup.\n\nDon't bother aiming for anything covered\nby {{0:3:0200}}Medoh's barrier{{0:3:FFFF}}. It's impenetrable.{{5:2}}\n\nAnd whatever you do, don't get close\nenough to touch it.\n\n{{3:1:0600}}And finally—{{5:2}}I know I've said this a few\ntimes already,{{5:0}} but don't forget your {{0:3:0200}}cold\nprotection{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Şu {{0:3:0000}}topları{{0:3:FFFF}} görüyor musun?{{5:2}} Ateşlerini\nüzerime çekeceğim.{{5:2}}\n\nBen onları oyalarken sen de {{0:3:0200}}bomba oklarınla {{0:3:FFFF}}\n{{0:3:0000}}topları yok et{{0:3:FFFF}}.{{0:3:0000}}{{5:2}}{{0:3:FFFF}}\nBuraya kadar anlaştık mı?\nBir süreliğine geri çekilmen gerekirse,\n{{0:3:0000}}bezini açıp{{0:3:FFFF}} hava akımında {{0:3:0000}}dosdoğru yukarı{{0:3:FFFF}}\nsüzül.\nBunu toparlanmamız gerektiği yönünde bir\nişaret olarak alırım.\n\n{{0:3:0200}}Medoh'un bariyeriyle{{0:3:FFFF}} korunan hiçbir şeye\nnişan alma. Aşılması imkansız.{{5:2}}\n\nVe ne yaparsan yap, ona değecek kadar\nyaklaşma.\n\n{{3:1:0600}}Ve son olarak - {{5:2}}bunu birkaç kez\nsöyledim biliyorum,{{5:0}} ama {{0:3:0200}}soğuk\nkorumanı{{0:3:FFFF}} sakın unutma."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}All right. {{5:2}}Now go blow up those {{0:3:0000}}cannons{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Pekala. {{5:2}}Şimdi git ve şu {{0:3:0000}}topları{{0:3:FFFF}} havaya uçur!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0600}}Hnnn. Keep it together.",
+      "tr": "{{3:1:0600}}Hımm. Kendini toparla."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0900}}Are you sure?{{5:2}} You really want to go\nback?{{1:4:030004000102}}",
+      "tr": "{{3:1:0900}}Emin misin?{{5:2}} Gerçekten geri dönmek\nmi istiyorsun?{{1:4:030004000102}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0600}}Understood.{{5:1}} Let's head back to the \nground for a bit.",
+      "tr": "{{3:1:0600}}Anlaşıldı.{{5:1}} Bir süreliğine yere\ninelim."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}We can move whenever you're ready!{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0000}}Ne zaman hazır olursan harekete geçeriz!{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}You ready? {{5:2}}Let's go.{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0000}}Hazır mısın? {{5:2}}Hadi gidelim.{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0600}}You...{{5:0}}still good to go?{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0600}}Sen...{{5:0}}hala devam etmeye hazır mısın?{{1:5:0000010002000103}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Last time could have gone better, but\nwe've got it this time.{{5:2}} Are you all good\non {{0:3:0200}}bomb arrows{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Geçen sefer daha iyi gidebilirdi ama bu\nsefer başaracağız.{{5:2}} {{0:3:0200}}Bomba okların{{0:3:FFFF}} yeterli mi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0600}}I'll draw the {{0:3:0000}}cannon {{0:3:FFFF}}fire.{{5:2}} Meanwhile, you\n{{0:3:0000}}destroy the cannons{{0:3:FFFF}} with your\n{{0:3:0200}}bomb arrows{{0:3:FFFF}}. And be quick about it.",
+      "tr": "{{3:1:0600}}{{0:3:0000}}Top {{0:3:FFFF}}ateşini üzerime çekeceğim.{{5:2}} O sırada\n{{0:3:0200}}bomba oklarınla{{0:3:FFFF}} {{0:3:0000}}topları yok et{{0:3:FFFF}}. Ve çabuk ol."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}But, man, it's cold.{{5:2}} Make sure you eat\n{{0:3:0200}}something that will warm you up {{0:3:FFFF}}before\nyou go!{{1:5:0000010002000103}}",
+      "tr": "{{3:1:0000}}Ama of, ne soğuk be.{{5:2}} Gitmeden önce\n{{0:3:0200}}içini ısıtacak bir şeyler {{0:3:FFFF}}yemeyi unutma!{{1:5:0000010002000103}}"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain041.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "♪La la! Da dee doo!♪",
+      "tr": "♪La la! Da di du!♪"
+    },
+    {
+      "label": "near01",
+      "en": "I'm beat...",
+      "tr": "Bittim tükendim..."
+    },
+    {
+      "label": "0000",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0002",
+      "en": "That's not true.",
+      "tr": "Öyle değil."
+    },
+    {
+      "label": "0003",
+      "en": "Oh, really...",
+      "tr": "Aa, cidden mi..."
+    },
+    {
+      "label": "0004",
+      "en": "Sure thing.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0005",
+      "en": "No way.",
+      "tr": "Asla."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0610}}Morning, morning!",
+      "tr": "{{3:1:0610}}Günaydın, günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}G'day!",
+      "tr": "{{3:1:0000}}İyi günler!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}G'night!",
+      "tr": "{{3:1:0000}}İyi geceler!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0010}}It's coming down!",
+      "tr": "{{3:1:0010}}Bardaktan boşanırcasına yağıyor!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0709}}HA!{{5:0}} Let me guess—{{5:1}}you had to sell the\nshirt off of your back to afford staying at\nthe inn here.{{5:2}} This place is the worst.",
+      "tr": "{{3:1:0709}}HA!{{5:0}} Tahmin edeyim...{{5:1}} Buradaki handa\nkalabilmek için üstündeki gömleği bile\nsatmak zorunda kaldın.{{5:2}} Burası berbat."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0B06}}Whoa... I just realized that you're {{0:3:0200}}Hylian{{0:3:FFFF}}!{{5:2}}\nYou just wandering around Hyrule?\nTrying to find yourself?{{1:4:000001000002}}",
+      "tr": "{{3:1:0B06}}Vay... {{0:3:0200}}Hylian{{0:3:FFFF}} olduğunu yeni fark ettim!{{5:2}}\nÖyle Hyrule'u mu dolaşıyorsun?\nKendini bulmaya mı çalışıyorsun?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Let me tell you... This village is straight\nup BOOOOORING.{{1:4:030002000001}}",
+      "tr": "{{3:1:0001}}Sana bir şey diyeyim mi... Bu köy\nresmen ÇOOOK SIKICI.{{1:4:030002000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0109}}You serious?{{5:2}} Cheers!\nJust hold out your hand.",
+      "tr": "{{3:1:0109}}Ciddi misin?{{5:2}} Harikasın!\nElini uzat bakalım."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0601}}I'm here on my honeymoon. But this\ntown is seriously a hole.\n\nIn Gerudo Town, they've got jewelry to\nbuy. Zora's Domain is always a hoot with\nall of the weird, spiritual fish people...\n{{3:1:0310}}But here...I just want to go home already.{{1:4:030002000001}}",
+      "tr": "{{3:1:0601}}Balayı için buradayım. Ama bu kasaba\nresmen bir delik.\n\nGerudo Kasabası'nda alabileceğin mücevherler\nvar. Zora Diyarı o tuhaf, maneviyatçı balık\ninsanlarla hep çok eğlencelidir...\n{{3:1:0310}}Ama burada... Artık eve dönmek istiyorum.{{1:4:030002000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}I can't believe my husband brought me\nhere for our honeymoon...\n\nHe already apologized, but if he doesn't\nwant a divorce, I told him he'd better\nbring me a {{0:3:0200}}baked apple{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Kocamın beni balayı için buraya getirdiğine\ninanamıyorum...\n\nÇoktan özür diledi ama boşanmak istemiyorsa\nbana bir {{0:3:0200}}fırınlanmış elma{{0:3:FFFF}} getirse iyi\nolacağını söyledim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:070A}}Where's your shirt?{{5:1}} I didn't realize this\nvillage was THAT kind of honeymoon\nresort...",
+      "tr": "{{3:1:070A}}Gömleğin nerede senin?{{5:1}} Bu köyün ÖYLE\nbir balayı tesisi olduğunu bilmiyordum..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Heyyyy...",
+      "tr": "{{3:1:0000}}Heyyyy..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0922}}Haaah...{{5:0}} I'm exhausted...",
+      "tr": "{{3:1:0922}}Haaah...{{5:0}} Çok yoruldum..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0922}}SO tired...",
+      "tr": "{{3:1:0922}}ÇOK yorgunum..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0201}}Oh, wow.",
+      "tr": "{{3:1:0201}}Vay be."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:020E}}What{{5:1}} a{{5:1}} cheapskate.",
+      "tr": "{{3:1:020E}}Ne{{5:1}} kadar{{5:1}} cimrisin."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0021}}*SNOOOOOOORE*",
+      "tr": "{{3:1:0021}}*HORRRRRR*"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0413}}*sniff sniff* {{5:0}}\nI know that smell!{{5:2}}\nYou've got a {{0:3:0200}}baked apple{{0:3:FFFF}}!",
+      "tr": "{{3:1:0413}}*koklar*{{5:0}}\nBu kokuyu tanırım!{{5:2}}\nYanında {{0:3:0200}}fırınlanmış elma{{0:3:FFFF}} var!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0310}}Really? He REALLY thought this freezing-\ncold town in the middle of nowhere was\na good place to celebrate our love?",
+      "tr": "{{3:1:0310}}Cidden mi? Aşkımızı kutlamak için dünyanın\nbir ucundaki bu buz gibi kasabanın iyi bir\nyer olduğunu mu düşündü GERÇEKTEN?"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Can I have {{0:3:0200}}one{{0:3:FFFF}}?{{5:0}} I'll give you a present!{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Bir tane{{0:3:FFFF}} alabilir miyim?{{5:0}} Sana bir hediye\nveririm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}Can I have {{0:3:0200}}five{{0:3:FFFF}}?{{5:0}} I'll give you a present!{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Beş tane{{0:3:FFFF}} alabilir miyim?{{5:0}} Sana bir hediye\nveririm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}Can I have {{0:3:0200}}10{{0:3:FFFF}}?{{5:0}} I'll give you a present!{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}10 tane{{0:3:FFFF}} alabilir miyim?{{5:0}} Sana bir hediye\nveririm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}Can I have {{0:3:0200}}30{{0:3:FFFF}}?{{5:0}} I'll give you a present!{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}30 tane{{0:3:FFFF}} alabilir miyim?{{5:0}} Sana bir hediye\nveririm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0001}}Can I have {{0:3:0200}}50{{0:3:FFFF}}?{{5:0}} I'll give you a present!{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}50 tane{{0:3:FFFF}} alabilir miyim?{{5:0}} Sana bir hediye\nveririm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0001}}Can I have {{0:3:0200}}100{{0:3:FFFF}}?{{5:0}} I'll give you a present!{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}100 tane{{0:3:FFFF}} alabilir miyim?{{5:0}} Sana bir hediye\nveririm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0310}}Give me a break already!",
+      "tr": "{{3:1:0310}}Yeter artık ya!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0001}}Now if I could only get my husband to\ncook me a {{0:3:0200}}baked apple{{0:3:FFFF}} every once in a\nwhile.",
+      "tr": "{{3:1:0001}}Keşke kocam da arada bir bana {{0:3:0200}}fırınlanmış\nelma{{0:3:FFFF}} pişirse."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}I've got a second stomach and a hollow\nleg for {{0:3:0200}}baked apples{{0:3:FFFF}}{{5:0}}. Bring me as many\nas you possibly can.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Fırınlanmış elmaya{{0:3:FFFF}}{{5:0}} asla doymam. Ne kadar\ngetirebilirsen getir."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}The more you bring me, the more I'll pay\nyou for each one.",
+      "tr": "{{3:1:0001}}Ne kadar çok getirirsen tanesine o kadar\nfazla öderim."
+    }
+  ]
+}

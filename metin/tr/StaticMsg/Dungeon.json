@@ -1,0 +1,2360 @@
+{
+  "file": "StaticMsg/Dungeon.msbt",
+  "entries": [
+    {
+      "label": "Dungeon000",
+      "en": "Tah Muhl Shrine",
+      "tr": "Tah Muhl Tapınağı"
+    },
+    {
+      "label": "Dungeon000_master",
+      "en": "Tah Muhl",
+      "tr": "Tah Muhl"
+    },
+    {
+      "label": "Dungeon000_sub",
+      "en": "Passing the Flame",
+      "tr": "Alevi Aktarmak"
+    },
+    {
+      "label": "Dungeon001",
+      "en": "Jee Noh Shrine",
+      "tr": "Jee Noh Tapınağı"
+    },
+    {
+      "label": "Dungeon001_master",
+      "en": "Jee Noh",
+      "tr": "Jee Noh"
+    },
+    {
+      "label": "Dungeon001_sub",
+      "en": "On the Move",
+      "tr": "Hareket Halinde"
+    },
+    {
+      "label": "Dungeon002",
+      "en": "Sah Dahaj Shrine",
+      "tr": "Sah Dahaj Tapınağı"
+    },
+    {
+      "label": "Dungeon002_master",
+      "en": "Sah Dahaj",
+      "tr": "Sah Dahaj"
+    },
+    {
+      "label": "Dungeon002_sub",
+      "en": "Power of Fire",
+      "tr": "Ateşin Gücü"
+    },
+    {
+      "label": "Dungeon003",
+      "en": "Hawa Koth Shrine",
+      "tr": "Hawa Koth Tapınağı"
+    },
+    {
+      "label": "Dungeon003_master",
+      "en": "Hawa Koth",
+      "tr": "Hawa Koth"
+    },
+    {
+      "label": "Dungeon003_sub",
+      "en": "The Current Solution",
+      "tr": "Akımın Çözümü"
+    },
+    {
+      "label": "Dungeon004",
+      "en": "Zalta Wa Shrine",
+      "tr": "Zalta Wa Tapınağı"
+    },
+    {
+      "label": "Dungeon004_master",
+      "en": "Zalta Wa",
+      "tr": "Zalta Wa"
+    },
+    {
+      "label": "Dungeon004_sub",
+      "en": "Two Orbs to Guide You",
+      "tr": "Yol Gösteren İki Küre"
+    },
+    {
+      "label": "Dungeon005",
+      "en": "Ne'ez Yohma Shrine",
+      "tr": "Ne'ez Yohma Tapınağı"
+    },
+    {
+      "label": "Dungeon005_master",
+      "en": "Ne'ez Yohma",
+      "tr": "Ne'ez Yohma"
+    },
+    {
+      "label": "Dungeon005_sub",
+      "en": "Pushing Power",
+      "tr": "İtme Gücü"
+    },
+    {
+      "label": "Dungeon006",
+      "en": "Yah Rin Shrine",
+      "tr": "Yah Rin Tapınağı"
+    },
+    {
+      "label": "Dungeon006_master",
+      "en": "Yah Rin",
+      "tr": "Yah Rin"
+    },
+    {
+      "label": "Dungeon006_sub",
+      "en": "A Weighty Decision",
+      "tr": "Ağır Bir Karar"
+    },
+    {
+      "label": "Dungeon007",
+      "en": "Bosh Kala Shrine",
+      "tr": "Bosh Kala Tapınağı"
+    },
+    {
+      "label": "Dungeon007_master",
+      "en": "Bosh Kala",
+      "tr": "Bosh Kala"
+    },
+    {
+      "label": "Dungeon007_sub",
+      "en": "The Wind Guides You",
+      "tr": "Rüzgar Sana Yol Gösterir"
+    },
+    {
+      "label": "Dungeon008",
+      "en": "Bareeda Naag Shrine",
+      "tr": "Bareeda Naag Tapınağı"
+    },
+    {
+      "label": "Dungeon008_master",
+      "en": "Bareeda Naag",
+      "tr": "Bareeda Naag"
+    },
+    {
+      "label": "Dungeon008_sub",
+      "en": "Cannon",
+      "tr": "Top Atışı"
+    },
+    {
+      "label": "Dungeon009",
+      "en": "Owa Daim Shrine",
+      "tr": "Owa Daim Tapınağı"
+    },
+    {
+      "label": "Dungeon009_master",
+      "en": "Owa Daim",
+      "tr": "Owa Daim"
+    },
+    {
+      "label": "Dungeon009_sub",
+      "en": "Stasis Trial",
+      "tr": "Durağanlık Sınavı"
+    },
+    {
+      "label": "Dungeon010",
+      "en": "Kay Noh Shrine",
+      "tr": "Kay Noh Tapınağı"
+    },
+    {
+      "label": "Dungeon010_master",
+      "en": "Kay Noh",
+      "tr": "Kay Noh"
+    },
+    {
+      "label": "Dungeon010_sub",
+      "en": "Power of Electricity",
+      "tr": "Elektriğin Gücü"
+    },
+    {
+      "label": "Dungeon011",
+      "en": "Monya Toma Shrine",
+      "tr": "Monya Toma Tapınağı"
+    },
+    {
+      "label": "Dungeon011_master",
+      "en": "Monya Toma",
+      "tr": "Monya Toma"
+    },
+    {
+      "label": "Dungeon011_sub",
+      "en": "Drawing Parabolas",
+      "tr": "Parabol Çizmek"
+    },
+    {
+      "label": "Dungeon012",
+      "en": "Voo Lota Shrine",
+      "tr": "Voo Lota Tapınağı"
+    },
+    {
+      "label": "Dungeon012_master",
+      "en": "Voo Lota",
+      "tr": "Voo Lota"
+    },
+    {
+      "label": "Dungeon012_sub",
+      "en": "The Winding Route",
+      "tr": "Dolambaçlı Yol"
+    },
+    {
+      "label": "Dungeon013",
+      "en": "Katosa Aug Shrine",
+      "tr": "Katosa Aug Tapınağı"
+    },
+    {
+      "label": "Dungeon013_master",
+      "en": "Katosa Aug",
+      "tr": "Katosa Aug"
+    },
+    {
+      "label": "Dungeon013_sub",
+      "en": "Katosa Aug Apparatus",
+      "tr": "Katosa Aug Düzeneği"
+    },
+    {
+      "label": "Dungeon014",
+      "en": "Kam Urog Shrine",
+      "tr": "Kam Urog Tapınağı"
+    },
+    {
+      "label": "Dungeon014_master",
+      "en": "Kam Urog",
+      "tr": "Kam Urog"
+    },
+    {
+      "label": "Dungeon014_sub",
+      "en": "Trial of Passage",
+      "tr": "Geçiş Sınavı"
+    },
+    {
+      "label": "Dungeon015",
+      "en": "Toto Sah Shrine",
+      "tr": "Toto Sah Tapınağı"
+    },
+    {
+      "label": "Dungeon015_master",
+      "en": "Toto Sah",
+      "tr": "Toto Sah"
+    },
+    {
+      "label": "Dungeon015_sub",
+      "en": "Toto Sah Apparatus",
+      "tr": "Toto Sah Düzeneği"
+    },
+    {
+      "label": "Dungeon016",
+      "en": "Rucco Maag Shrine",
+      "tr": "Rucco Maag Tapınağı"
+    },
+    {
+      "label": "Dungeon016_master",
+      "en": "Rucco Maag",
+      "tr": "Rucco Maag"
+    },
+    {
+      "label": "Dungeon016_sub",
+      "en": "Five Flames",
+      "tr": "Beş Alev"
+    },
+    {
+      "label": "Dungeon017",
+      "en": "Shee Vaneer Shrine",
+      "tr": "Shee Vaneer Tapınağı"
+    },
+    {
+      "label": "Dungeon017_master",
+      "en": "Shee Vaneer",
+      "tr": "Shee Vaneer"
+    },
+    {
+      "label": "Dungeon017_sub",
+      "en": "Twin Memories",
+      "tr": "İkiz Anılar"
+    },
+    {
+      "label": "Dungeon018",
+      "en": "Rok Uwog Shrine",
+      "tr": "Rok Uwog Tapınağı"
+    },
+    {
+      "label": "Dungeon018_master",
+      "en": "Rok Uwog",
+      "tr": "Rok Uwog"
+    },
+    {
+      "label": "Dungeon018_sub",
+      "en": "Power of Reach",
+      "tr": "Erişim Gücü"
+    },
+    {
+      "label": "Dungeon019",
+      "en": "Dow Na'eh Shrine",
+      "tr": "Dow Na'eh Tapınağı"
+    },
+    {
+      "label": "Dungeon019_master",
+      "en": "Dow Na'eh",
+      "tr": "Dow Na'eh"
+    },
+    {
+      "label": "Dungeon019_sub",
+      "en": "Three Boxes",
+      "tr": "Üç Kutu"
+    },
+    {
+      "label": "Dungeon020",
+      "en": "Sheem Dagoze Shrine",
+      "tr": "Sheem Dagoze Tapınağı"
+    },
+    {
+      "label": "Dungeon020_master",
+      "en": "Sheem Dagoze",
+      "tr": "Sheem Dagoze"
+    },
+    {
+      "label": "Dungeon020_sub",
+      "en": "Moving in Parallel",
+      "tr": "Paralel Hareket"
+    },
+    {
+      "label": "Dungeon021",
+      "en": "Toh Yahsa Shrine",
+      "tr": "Toh Yahsa Tapınağı"
+    },
+    {
+      "label": "Dungeon021_master",
+      "en": "Toh Yahsa",
+      "tr": "Toh Yahsa"
+    },
+    {
+      "label": "Dungeon021_sub",
+      "en": "Buried Secrets",
+      "tr": "Gömülü Sırlar"
+    },
+    {
+      "label": "Dungeon022",
+      "en": "Keo Ruug Shrine",
+      "tr": "Keo Ruug Tapınağı"
+    },
+    {
+      "label": "Dungeon022_master",
+      "en": "Keo Ruug",
+      "tr": "Keo Ruug"
+    },
+    {
+      "label": "Dungeon022_sub",
+      "en": "Fateful Stars",
+      "tr": "Kaderin Yıldızları"
+    },
+    {
+      "label": "Dungeon023",
+      "en": "Sheh Rata Shrine",
+      "tr": "Sheh Rata Tapınağı"
+    },
+    {
+      "label": "Dungeon023_master",
+      "en": "Sheh Rata",
+      "tr": "Sheh Rata"
+    },
+    {
+      "label": "Dungeon023_sub",
+      "en": "Speed of Light",
+      "tr": "Işık Hızı"
+    },
+    {
+      "label": "Dungeon024",
+      "en": "Mezza Lo Shrine",
+      "tr": "Mezza Lo Tapınağı"
+    },
+    {
+      "label": "Dungeon024_master",
+      "en": "Mezza Lo",
+      "tr": "Mezza Lo"
+    },
+    {
+      "label": "Dungeon024_sub",
+      "en": "Ancient Trifecta",
+      "tr": "Kadim Üçlü"
+    },
+    {
+      "label": "Dungeon025",
+      "en": "Kayra Mah Shrine",
+      "tr": "Kayra Mah Tapınağı"
+    },
+    {
+      "label": "Dungeon025_master",
+      "en": "Kayra Mah",
+      "tr": "Kayra Mah"
+    },
+    {
+      "label": "Dungeon025_sub",
+      "en": "Greedy Hill",
+      "tr": "Açgözlü Tepe"
+    },
+    {
+      "label": "Dungeon026",
+      "en": "Shae Mo'sah Shrine",
+      "tr": "Shae Mo'sah Tapınağı"
+    },
+    {
+      "label": "Dungeon026_master",
+      "en": "Shae Mo'sah",
+      "tr": "Shae Mo'sah"
+    },
+    {
+      "label": "Dungeon026_sub",
+      "en": "Swinging Flames",
+      "tr": "Salınan Alevler"
+    },
+    {
+      "label": "Dungeon027",
+      "en": "Rota Ooh Shrine",
+      "tr": "Rota Ooh Tapınağı"
+    },
+    {
+      "label": "Dungeon027_master",
+      "en": "Rota Ooh",
+      "tr": "Rota Ooh"
+    },
+    {
+      "label": "Dungeon027_sub",
+      "en": "Passing of the Gates",
+      "tr": "Kapılardan Geçiş"
+    },
+    {
+      "label": "Dungeon028",
+      "en": "Shora Hah Shrine",
+      "tr": "Shora Hah Tapınağı"
+    },
+    {
+      "label": "Dungeon028_master",
+      "en": "Shora Hah",
+      "tr": "Shora Hah"
+    },
+    {
+      "label": "Dungeon028_sub",
+      "en": "Blue Flame",
+      "tr": "Mavi Alev"
+    },
+    {
+      "label": "Dungeon029",
+      "en": "Hila Rao Shrine",
+      "tr": "Hila Rao Tapınağı"
+    },
+    {
+      "label": "Dungeon029_master",
+      "en": "Hila Rao",
+      "tr": "Hila Rao"
+    },
+    {
+      "label": "Dungeon029_sub",
+      "en": "Drifting",
+      "tr": "Sürükleniş"
+    },
+    {
+      "label": "Dungeon030",
+      "en": "Joloo Nah Shrine",
+      "tr": "Joloo Nah Tapınağı"
+    },
+    {
+      "label": "Dungeon030_master",
+      "en": "Joloo Nah",
+      "tr": "Joloo Nah"
+    },
+    {
+      "label": "Dungeon030_sub",
+      "en": "Joloo Nah Apparatus",
+      "tr": "Joloo Nah Düzeneği"
+    },
+    {
+      "label": "Dungeon031",
+      "en": "Mo'a Keet Shrine",
+      "tr": "Mo'a Keet Tapınağı"
+    },
+    {
+      "label": "Dungeon031_master",
+      "en": "Mo'a Keet",
+      "tr": "Mo'a Keet"
+    },
+    {
+      "label": "Dungeon031_sub",
+      "en": "Metal Makes a Path",
+      "tr": "Metal Yol Açar"
+    },
+    {
+      "label": "Dungeon032",
+      "en": "Dako Tah Shrine",
+      "tr": "Dako Tah Tapınağı"
+    },
+    {
+      "label": "Dungeon032_master",
+      "en": "Dako Tah",
+      "tr": "Dako Tah"
+    },
+    {
+      "label": "Dungeon032_sub",
+      "en": "Electric Path",
+      "tr": "Elektrikli Yol"
+    },
+    {
+      "label": "Dungeon033",
+      "en": "Daka Tuss Shrine",
+      "tr": "Daka Tuss Tapınağı"
+    },
+    {
+      "label": "Dungeon033_master",
+      "en": "Daka Tuss",
+      "tr": "Daka Tuss"
+    },
+    {
+      "label": "Dungeon033_sub",
+      "en": "Sunken Scoop",
+      "tr": "Batık Kepçe"
+    },
+    {
+      "label": "Dungeon034",
+      "en": "Kah Yah Shrine",
+      "tr": "Kah Yah Tapınağı"
+    },
+    {
+      "label": "Dungeon034_master",
+      "en": "Kah Yah",
+      "tr": "Kah Yah"
+    },
+    {
+      "label": "Dungeon034_sub",
+      "en": "Quick Thinking",
+      "tr": "Kıvrak Zeka"
+    },
+    {
+      "label": "Dungeon035",
+      "en": "Akh Va'quot Shrine",
+      "tr": "Akh Va'quot Tapınağı"
+    },
+    {
+      "label": "Dungeon035_master",
+      "en": "Akh Va'quot",
+      "tr": "Akh Va'quot"
+    },
+    {
+      "label": "Dungeon035_sub",
+      "en": "Windmills",
+      "tr": "Yel Değirmenleri"
+    },
+    {
+      "label": "Dungeon036",
+      "en": "Sho Dantu Shrine",
+      "tr": "Sho Dantu Tapınağı"
+    },
+    {
+      "label": "Dungeon036_master",
+      "en": "Sho Dantu",
+      "tr": "Sho Dantu"
+    },
+    {
+      "label": "Dungeon036_sub",
+      "en": "Two Bombs",
+      "tr": "İki Bomba"
+    },
+    {
+      "label": "Dungeon037",
+      "en": "Shae Loya Shrine",
+      "tr": "Shae Loya Tapınağı"
+    },
+    {
+      "label": "Dungeon037_master",
+      "en": "Shae Loya",
+      "tr": "Shae Loya"
+    },
+    {
+      "label": "Dungeon037_sub",
+      "en": "Aim for the Moment",
+      "tr": "Doğru Anı Yakala"
+    },
+    {
+      "label": "Dungeon038",
+      "en": "Oman Au Shrine",
+      "tr": "Oman Au Tapınağı"
+    },
+    {
+      "label": "Dungeon038_master",
+      "en": "Oman Au",
+      "tr": "Oman Au"
+    },
+    {
+      "label": "Dungeon038_sub",
+      "en": "Magnesis Trial",
+      "tr": "Manyetizma Sınavı"
+    },
+    {
+      "label": "Dungeon039",
+      "en": "Myahm Agana Shrine",
+      "tr": "Myahm Agana Tapınağı"
+    },
+    {
+      "label": "Dungeon039_master",
+      "en": "Myahm Agana",
+      "tr": "Myahm Agana"
+    },
+    {
+      "label": "Dungeon039_sub",
+      "en": "Myahm Agana Apparatus",
+      "tr": "Myahm Agana Düzeneği"
+    },
+    {
+      "label": "Dungeon040",
+      "en": "Kaam Ya'tak Shrine",
+      "tr": "Kaam Ya'tak Tapınağı"
+    },
+    {
+      "label": "Dungeon040_master",
+      "en": "Kaam Ya'tak",
+      "tr": "Kaam Ya'tak"
+    },
+    {
+      "label": "Dungeon040_sub",
+      "en": "Trial of Power",
+      "tr": "Güç Sınavı"
+    },
+    {
+      "label": "Dungeon041",
+      "en": "Ja Baij Shrine",
+      "tr": "Ja Baij Tapınağı"
+    },
+    {
+      "label": "Dungeon041_master",
+      "en": "Ja Baij",
+      "tr": "Ja Baij"
+    },
+    {
+      "label": "Dungeon041_sub",
+      "en": "Bomb Trial",
+      "tr": "Bomba Sınavı"
+    },
+    {
+      "label": "Dungeon042",
+      "en": "Rin Oyaa Shrine",
+      "tr": "Rin Oyaa Tapınağı"
+    },
+    {
+      "label": "Dungeon042_master",
+      "en": "Rin Oyaa",
+      "tr": "Rin Oyaa"
+    },
+    {
+      "label": "Dungeon042_sub",
+      "en": "Directing the Wind",
+      "tr": "Rüzgarı Yönlendirmek"
+    },
+    {
+      "label": "Dungeon043",
+      "en": "Kuh Takkar Shrine",
+      "tr": "Kuh Takkar Tapınağı"
+    },
+    {
+      "label": "Dungeon043_master",
+      "en": "Kuh Takkar",
+      "tr": "Kuh Takkar"
+    },
+    {
+      "label": "Dungeon043_sub",
+      "en": "Melting Ice Hazard",
+      "tr": "Eriyen Buz Tehlikesi"
+    },
+    {
+      "label": "Dungeon044",
+      "en": "Shee Venath Shrine",
+      "tr": "Shee Venath Tapınağı"
+    },
+    {
+      "label": "Dungeon044_master",
+      "en": "Shee Venath",
+      "tr": "Shee Venath"
+    },
+    {
+      "label": "Dungeon044_sub",
+      "en": "Twin Memories",
+      "tr": "İkiz Anılar"
+    },
+    {
+      "label": "Dungeon045",
+      "en": "Ha Dahamar Shrine",
+      "tr": "Ha Dahamar Tapınağı"
+    },
+    {
+      "label": "Dungeon045_master",
+      "en": "Ha Dahamar",
+      "tr": "Ha Dahamar"
+    },
+    {
+      "label": "Dungeon045_sub",
+      "en": "The Water Guides",
+      "tr": "Su Yol Gösterir"
+    },
+    {
+      "label": "Dungeon046",
+      "en": "Shada Naw Shrine",
+      "tr": "Shada Naw Tapınağı"
+    },
+    {
+      "label": "Dungeon046_master",
+      "en": "Shada Naw",
+      "tr": "Shada Naw"
+    },
+    {
+      "label": "Dungeon046_sub",
+      "en": "Red Giveaway",
+      "tr": "Kızıl İpucu"
+    },
+    {
+      "label": "Dungeon047",
+      "en": "Ree Dahee Shrine",
+      "tr": "Ree Dahee Tapınağı"
+    },
+    {
+      "label": "Dungeon047_master",
+      "en": "Ree Dahee",
+      "tr": "Ree Dahee"
+    },
+    {
+      "label": "Dungeon047_sub",
+      "en": "Timing Is Critical",
+      "tr": "Kritik Zamanlama"
+    },
+    {
+      "label": "Dungeon048",
+      "en": "Ze Kasho Shrine",
+      "tr": "Ze Kasho Tapınağı"
+    },
+    {
+      "label": "Dungeon048_master",
+      "en": "Ze Kasho",
+      "tr": "Ze Kasho"
+    },
+    {
+      "label": "Dungeon048_sub",
+      "en": "Ze Kasho Apparatus",
+      "tr": "Ze Kasho Düzeneği"
+    },
+    {
+      "label": "Dungeon049",
+      "en": "Kaya Wan Shrine",
+      "tr": "Kaya Wan Tapınağı"
+    },
+    {
+      "label": "Dungeon049_master",
+      "en": "Kaya Wan",
+      "tr": "Kaya Wan"
+    },
+    {
+      "label": "Dungeon049_sub",
+      "en": "Shields from Water",
+      "tr": "Sudan Kalkanlar"
+    },
+    {
+      "label": "Dungeon050",
+      "en": "Shai Utoh Shrine",
+      "tr": "Shai Utoh Tapınağı"
+    },
+    {
+      "label": "Dungeon050_master",
+      "en": "Shai Utoh",
+      "tr": "Shai Utoh"
+    },
+    {
+      "label": "Dungeon050_sub",
+      "en": "Halt the Tilt",
+      "tr": "Eğimi Durdur"
+    },
+    {
+      "label": "Dungeon051",
+      "en": "Maka Rah Shrine",
+      "tr": "Maka Rah Tapınağı"
+    },
+    {
+      "label": "Dungeon051_master",
+      "en": "Maka Rah",
+      "tr": "Maka Rah"
+    },
+    {
+      "label": "Dungeon051_sub",
+      "en": "Steady Thy Heart",
+      "tr": "Yüreğini Sabit Tut"
+    },
+    {
+      "label": "Dungeon052",
+      "en": "Gee Ha'rah Shrine",
+      "tr": "Gee Ha'rah Tapınağı"
+    },
+    {
+      "label": "Dungeon052_master",
+      "en": "Gee Ha'rah",
+      "tr": "Gee Ha'rah"
+    },
+    {
+      "label": "Dungeon052_sub",
+      "en": "Tandem",
+      "tr": "İkili Uyum"
+    },
+    {
+      "label": "Dungeon053",
+      "en": "Sha Warvo Shrine",
+      "tr": "Sha Warvo Tapınağı"
+    },
+    {
+      "label": "Dungeon053_master",
+      "en": "Sha Warvo",
+      "tr": "Sha Warvo"
+    },
+    {
+      "label": "Dungeon053_sub",
+      "en": "Path of Hidden Winds",
+      "tr": "Gizli Rüzgarlar Yolu"
+    },
+    {
+      "label": "Dungeon054",
+      "en": "Ka'o Makagh Shrine",
+      "tr": "Ka'o Makagh Tapınağı"
+    },
+    {
+      "label": "Dungeon054_master",
+      "en": "Ka'o Makagh",
+      "tr": "Ka'o Makagh"
+    },
+    {
+      "label": "Dungeon054_sub",
+      "en": "Metal Doors Open the Way",
+      "tr": "Metal Kapılar Yolu Açar"
+    },
+    {
+      "label": "Dungeon055",
+      "en": "Dunba Taag Shrine",
+      "tr": "Dunba Taag Tapınağı"
+    },
+    {
+      "label": "Dungeon055_master",
+      "en": "Dunba Taag",
+      "tr": "Dunba Taag"
+    },
+    {
+      "label": "Dungeon055_sub",
+      "en": "Build and Release",
+      "tr": "Biriktir ve Bırak"
+    },
+    {
+      "label": "Dungeon056",
+      "en": "Mirro Shaz Shrine",
+      "tr": "Mirro Shaz Tapınağı"
+    },
+    {
+      "label": "Dungeon056_master",
+      "en": "Mirro Shaz",
+      "tr": "Mirro Shaz"
+    },
+    {
+      "label": "Dungeon056_sub",
+      "en": "Tempered Power",
+      "tr": "Ölçülü Güç"
+    },
+    {
+      "label": "Dungeon057",
+      "en": "Wahgo Katta Shrine",
+      "tr": "Wahgo Katta Tapınağı"
+    },
+    {
+      "label": "Dungeon057_master",
+      "en": "Wahgo Katta",
+      "tr": "Wahgo Katta"
+    },
+    {
+      "label": "Dungeon057_sub",
+      "en": "Metal Connections",
+      "tr": "Metal Bağlantılar"
+    },
+    {
+      "label": "Dungeon058",
+      "en": "Mogg Latan Shrine",
+      "tr": "Mogg Latan Tapınağı"
+    },
+    {
+      "label": "Dungeon058_master",
+      "en": "Mogg Latan",
+      "tr": "Mogg Latan"
+    },
+    {
+      "label": "Dungeon058_sub",
+      "en": "Synced Swing",
+      "tr": "Eş Zamanlı Salınım"
+    },
+    {
+      "label": "Dungeon059",
+      "en": "Kah Okeo Shrine",
+      "tr": "Kah Okeo Tapınağı"
+    },
+    {
+      "label": "Dungeon059_master",
+      "en": "Kah Okeo",
+      "tr": "Kah Okeo"
+    },
+    {
+      "label": "Dungeon059_sub",
+      "en": "Wind Guide",
+      "tr": "Rüzgar Rehberi"
+    },
+    {
+      "label": "Dungeon060",
+      "en": "Daqo Chisay Shrine",
+      "tr": "Daqo Chisay Tapınağı"
+    },
+    {
+      "label": "Dungeon060_master",
+      "en": "Daqo Chisay",
+      "tr": "Daqo Chisay"
+    },
+    {
+      "label": "Dungeon060_sub",
+      "en": "The Whole Picture",
+      "tr": "Büyük Resim"
+    },
+    {
+      "label": "Dungeon061",
+      "en": "Shoda Sah Shrine",
+      "tr": "Shoda Sah Tapınağı"
+    },
+    {
+      "label": "Dungeon061_master",
+      "en": "Shoda Sah",
+      "tr": "Shoda Sah"
+    },
+    {
+      "label": "Dungeon061_sub",
+      "en": "Impeccable Timing",
+      "tr": "Kusursuz Zamanlama"
+    },
+    {
+      "label": "Dungeon062",
+      "en": "Sha Gehma Shrine",
+      "tr": "Sha Gehma Tapınağı"
+    },
+    {
+      "label": "Dungeon062_master",
+      "en": "Sha Gehma",
+      "tr": "Sha Gehma"
+    },
+    {
+      "label": "Dungeon062_sub",
+      "en": "Shift and Lock",
+      "tr": "Kaydır ve Kilitle"
+    },
+    {
+      "label": "Dungeon063",
+      "en": "Kema Zoos Shrine",
+      "tr": "Kema Zoos Tapınağı"
+    },
+    {
+      "label": "Dungeon063_master",
+      "en": "Kema Zoos",
+      "tr": "Kema Zoos"
+    },
+    {
+      "label": "Dungeon063_sub",
+      "en": "A Delayed Puzzle",
+      "tr": "Gecikmeli Bulmaca"
+    },
+    {
+      "label": "Dungeon064",
+      "en": "Daqa Koh Shrine",
+      "tr": "Daqa Koh Tapınağı"
+    },
+    {
+      "label": "Dungeon064_master",
+      "en": "Daqa Koh",
+      "tr": "Daqa Koh"
+    },
+    {
+      "label": "Dungeon064_sub",
+      "en": "Stalled Flight",
+      "tr": "Duraksayan Uçuş"
+    },
+    {
+      "label": "Dungeon065",
+      "en": "Keh Namut Shrine",
+      "tr": "Keh Namut Tapınağı"
+    },
+    {
+      "label": "Dungeon065_master",
+      "en": "Keh Namut",
+      "tr": "Keh Namut"
+    },
+    {
+      "label": "Dungeon065_sub",
+      "en": "Cryonis Trial",
+      "tr": "Buzul Sınavı"
+    },
+    {
+      "label": "Dungeon066",
+      "en": "Kah Mael Shrine",
+      "tr": "Kah Mael Tapınağı"
+    },
+    {
+      "label": "Dungeon066_master",
+      "en": "Kah Mael",
+      "tr": "Kah Mael"
+    },
+    {
+      "label": "Dungeon066_sub",
+      "en": "Drop and Rise",
+      "tr": "Düşüş ve Yükseliş"
+    },
+    {
+      "label": "Dungeon067",
+      "en": "Qua Raym Shrine",
+      "tr": "Qua Raym Tapınağı"
+    },
+    {
+      "label": "Dungeon067_master",
+      "en": "Qua Raym",
+      "tr": "Qua Raym"
+    },
+    {
+      "label": "Dungeon067_sub",
+      "en": "A Balanced Approach",
+      "tr": "Dengeli Bir Yaklaşım"
+    },
+    {
+      "label": "Dungeon068",
+      "en": "Ya Naga Shrine",
+      "tr": "Ya Naga Tapınağı"
+    },
+    {
+      "label": "Dungeon068_master",
+      "en": "Ya Naga",
+      "tr": "Ya Naga"
+    },
+    {
+      "label": "Dungeon068_sub",
+      "en": "Shatter the Heavens",
+      "tr": "Gökleri Parçala"
+    },
+    {
+      "label": "Dungeon069",
+      "en": "Ishto Soh Shrine",
+      "tr": "Ishto Soh Tapınağı"
+    },
+    {
+      "label": "Dungeon069_master",
+      "en": "Ishto Soh",
+      "tr": "Ishto Soh"
+    },
+    {
+      "label": "Dungeon069_sub",
+      "en": "Bravery's Grasp",
+      "tr": "Cesaretin Kavrayışı"
+    },
+    {
+      "label": "Dungeon070",
+      "en": "Soh Kofi Shrine",
+      "tr": "Soh Kofi Tapınağı"
+    },
+    {
+      "label": "Dungeon070_master",
+      "en": "Soh Kofi",
+      "tr": "Soh Kofi"
+    },
+    {
+      "label": "Dungeon070_sub",
+      "en": "A Minor Test of Strength",
+      "tr": "Küçük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon071",
+      "en": "Pumaag Nitae Shrine",
+      "tr": "Pumaag Nitae Tapınağı"
+    },
+    {
+      "label": "Dungeon071_master",
+      "en": "Pumaag Nitae",
+      "tr": "Pumaag Nitae"
+    },
+    {
+      "label": "Dungeon071_sub",
+      "en": "A Minor Test of Strength",
+      "tr": "Küçük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon072",
+      "en": "Dah Kaso Shrine",
+      "tr": "Dah Kaso Tapınağı"
+    },
+    {
+      "label": "Dungeon072_master",
+      "en": "Dah Kaso",
+      "tr": "Dah Kaso"
+    },
+    {
+      "label": "Dungeon072_sub",
+      "en": "A Minor Test of Strength",
+      "tr": "Küçük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon073",
+      "en": "Katah Chuki Shrine",
+      "tr": "Katah Chuki Tapınağı"
+    },
+    {
+      "label": "Dungeon073_master",
+      "en": "Katah Chuki",
+      "tr": "Katah Chuki"
+    },
+    {
+      "label": "Dungeon073_sub",
+      "en": "A Minor Test of Strength",
+      "tr": "Küçük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon074",
+      "en": "Noya Neha Shrine",
+      "tr": "Noya Neha Tapınağı"
+    },
+    {
+      "label": "Dungeon074_master",
+      "en": "Noya Neha",
+      "tr": "Noya Neha"
+    },
+    {
+      "label": "Dungeon074_sub",
+      "en": "A Minor Test of Strength",
+      "tr": "Küçük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon075",
+      "en": "Dah Hesho Shrine",
+      "tr": "Dah Hesho Tapınağı"
+    },
+    {
+      "label": "Dungeon075_master",
+      "en": "Dah Hesho",
+      "tr": "Dah Hesho"
+    },
+    {
+      "label": "Dungeon075_sub",
+      "en": "A Minor Test of Strength",
+      "tr": "Küçük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon076",
+      "en": "Sasa Kai Shrine",
+      "tr": "Sasa Kai Tapınağı"
+    },
+    {
+      "label": "Dungeon076_master",
+      "en": "Sasa Kai",
+      "tr": "Sasa Kai"
+    },
+    {
+      "label": "Dungeon076_sub",
+      "en": "A Modest Test of Strength",
+      "tr": "Orta Güç Sınavı"
+    },
+    {
+      "label": "Dungeon077",
+      "en": "Ke'nai Shakah Shrine",
+      "tr": "Ke'nai Shakah Tapınağı"
+    },
+    {
+      "label": "Dungeon077_master",
+      "en": "Ke'nai Shakah",
+      "tr": "Ke'nai Shakah"
+    },
+    {
+      "label": "Dungeon077_sub",
+      "en": "A Modest Test of Strength",
+      "tr": "Orta Güç Sınavı"
+    },
+    {
+      "label": "Dungeon078",
+      "en": "Mijah Rokee Shrine",
+      "tr": "Mijah Rokee Tapınağı"
+    },
+    {
+      "label": "Dungeon078_master",
+      "en": "Mijah Rokee",
+      "tr": "Mijah Rokee"
+    },
+    {
+      "label": "Dungeon078_sub",
+      "en": "A Modest Test of Strength",
+      "tr": "Orta Güç Sınavı"
+    },
+    {
+      "label": "Dungeon079",
+      "en": "Namika Ozz Shrine",
+      "tr": "Namika Ozz Tapınağı"
+    },
+    {
+      "label": "Dungeon079_master",
+      "en": "Namika Ozz",
+      "tr": "Namika Ozz"
+    },
+    {
+      "label": "Dungeon079_sub",
+      "en": "A Modest Test of Strength",
+      "tr": "Orta Güç Sınavı"
+    },
+    {
+      "label": "Dungeon080",
+      "en": "Shoqa Tatone Shrine",
+      "tr": "Shoqa Tatone Tapınağı"
+    },
+    {
+      "label": "Dungeon080_master",
+      "en": "Shoqa Tatone",
+      "tr": "Shoqa Tatone"
+    },
+    {
+      "label": "Dungeon080_sub",
+      "en": "A Modest Test of Strength",
+      "tr": "Orta Güç Sınavı"
+    },
+    {
+      "label": "Dungeon081",
+      "en": "Muwo Jeem Shrine",
+      "tr": "Muwo Jeem Tapınağı"
+    },
+    {
+      "label": "Dungeon081_master",
+      "en": "Muwo Jeem",
+      "tr": "Muwo Jeem"
+    },
+    {
+      "label": "Dungeon081_sub",
+      "en": "A Modest Test of Strength",
+      "tr": "Orta Güç Sınavı"
+    },
+    {
+      "label": "Dungeon082",
+      "en": "Chaas Qeta Shrine",
+      "tr": "Chaas Qeta Tapınağı"
+    },
+    {
+      "label": "Dungeon082_master",
+      "en": "Chaas Qeta",
+      "tr": "Chaas Qeta"
+    },
+    {
+      "label": "Dungeon082_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon083",
+      "en": "Tena Ko'sah Shrine",
+      "tr": "Tena Ko'sah Tapınağı"
+    },
+    {
+      "label": "Dungeon083_master",
+      "en": "Tena Ko'sah",
+      "tr": "Tena Ko'sah"
+    },
+    {
+      "label": "Dungeon083_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon084",
+      "en": "Tutsuwa Nima Shrine",
+      "tr": "Tutsuwa Nima Tapınağı"
+    },
+    {
+      "label": "Dungeon084_master",
+      "en": "Tutsuwa Nima",
+      "tr": "Tutsuwa Nima"
+    },
+    {
+      "label": "Dungeon084_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon085",
+      "en": "Kema Kosassa Shrine",
+      "tr": "Kema Kosassa Tapınağı"
+    },
+    {
+      "label": "Dungeon085_master",
+      "en": "Kema Kosassa",
+      "tr": "Kema Kosassa"
+    },
+    {
+      "label": "Dungeon085_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon086",
+      "en": "Goma Asaagh Shrine",
+      "tr": "Goma Asaagh Tapınağı"
+    },
+    {
+      "label": "Dungeon086_master",
+      "en": "Goma Asaagh",
+      "tr": "Goma Asaagh"
+    },
+    {
+      "label": "Dungeon086_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon087",
+      "en": "Mozo Shenno Shrine",
+      "tr": "Mozo Shenno Tapınağı"
+    },
+    {
+      "label": "Dungeon087_master",
+      "en": "Mozo Shenno",
+      "tr": "Mozo Shenno"
+    },
+    {
+      "label": "Dungeon087_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon088",
+      "en": "Hia Miu Shrine",
+      "tr": "Hia Miu Tapınağı"
+    },
+    {
+      "label": "Dungeon088_master",
+      "en": "Hia Miu",
+      "tr": "Hia Miu"
+    },
+    {
+      "label": "Dungeon088_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon089",
+      "en": "Saas Ko'sah Shrine",
+      "tr": "Saas Ko'sah Tapınağı"
+    },
+    {
+      "label": "Dungeon089_master",
+      "en": "Saas Ko'sah",
+      "tr": "Saas Ko'sah"
+    },
+    {
+      "label": "Dungeon089_sub",
+      "en": "A Major Test of Strength",
+      "tr": "Büyük Güç Sınavı"
+    },
+    {
+      "label": "Dungeon090",
+      "en": "Suma Sahma Shrine",
+      "tr": "Suma Sahma Tapınağı"
+    },
+    {
+      "label": "Dungeon090_master",
+      "en": "Suma Sahma",
+      "tr": "Suma Sahma"
+    },
+    {
+      "label": "Dungeon090_sub",
+      "en": "Suma Sahma's Blessing",
+      "tr": "Suma Sahma'nın Lütfu"
+    },
+    {
+      "label": "Dungeon091",
+      "en": "Gorae Torr Shrine",
+      "tr": "Gorae Torr Tapınağı"
+    },
+    {
+      "label": "Dungeon091_master",
+      "en": "Gorae Torr",
+      "tr": "Gorae Torr"
+    },
+    {
+      "label": "Dungeon091_sub",
+      "en": "Gorae Torr's Blessing",
+      "tr": "Gorae Torr'un Lütfu"
+    },
+    {
+      "label": "Dungeon092",
+      "en": "Maag No'rah Shrine",
+      "tr": "Maag No'rah Tapınağı"
+    },
+    {
+      "label": "Dungeon092_master",
+      "en": "Maag No'rah",
+      "tr": "Maag No'rah"
+    },
+    {
+      "label": "Dungeon092_sub",
+      "en": "Maag No'rah's Blessing",
+      "tr": "Maag No'rah'ın Lütfu"
+    },
+    {
+      "label": "Dungeon093",
+      "en": "Raqa Zunzo Shrine",
+      "tr": "Raqa Zunzo Tapınağı"
+    },
+    {
+      "label": "Dungeon093_master",
+      "en": "Raqa Zunzo",
+      "tr": "Raqa Zunzo"
+    },
+    {
+      "label": "Dungeon093_sub",
+      "en": "Raqa Zunzo's Blessing",
+      "tr": "Raqa Zunzo'nun Lütfu"
+    },
+    {
+      "label": "Dungeon094",
+      "en": "Tho Kayu Shrine",
+      "tr": "Tho Kayu Tapınağı"
+    },
+    {
+      "label": "Dungeon094_master",
+      "en": "Tho Kayu",
+      "tr": "Tho Kayu"
+    },
+    {
+      "label": "Dungeon094_sub",
+      "en": "Tho Kayu's Blessing",
+      "tr": "Tho Kayu'nun Lütfu"
+    },
+    {
+      "label": "Dungeon095",
+      "en": "Kuhn Sidajj Shrine",
+      "tr": "Kuhn Sidajj Tapınağı"
+    },
+    {
+      "label": "Dungeon095_master",
+      "en": "Kuhn Sidajj",
+      "tr": "Kuhn Sidajj"
+    },
+    {
+      "label": "Dungeon095_sub",
+      "en": "Kuhn Sidajj's Blessing",
+      "tr": "Kuhn Sidajj'ın Lütfu"
+    },
+    {
+      "label": "Dungeon096",
+      "en": "Qukah Nata Shrine",
+      "tr": "Qukah Nata Tapınağı"
+    },
+    {
+      "label": "Dungeon096_master",
+      "en": "Qukah Nata",
+      "tr": "Qukah Nata"
+    },
+    {
+      "label": "Dungeon096_sub",
+      "en": "Qukah Nata's Blessing",
+      "tr": "Qukah Nata'nın Lütfu"
+    },
+    {
+      "label": "Dungeon097",
+      "en": "Korgu Chideh Shrine",
+      "tr": "Korgu Chideh Tapınağı"
+    },
+    {
+      "label": "Dungeon097_master",
+      "en": "Korgu Chideh",
+      "tr": "Korgu Chideh"
+    },
+    {
+      "label": "Dungeon097_sub",
+      "en": "Korgu Chideh's Blessing",
+      "tr": "Korgu Chideh'in Lütfu"
+    },
+    {
+      "label": "Dungeon098",
+      "en": "Daag Chokah Shrine",
+      "tr": "Daag Chokah Tapınağı"
+    },
+    {
+      "label": "Dungeon098_master",
+      "en": "Daag Chokah",
+      "tr": "Daag Chokah"
+    },
+    {
+      "label": "Dungeon098_sub",
+      "en": "Daag Chokah's Blessing",
+      "tr": "Daag Chokah'ın Lütfu"
+    },
+    {
+      "label": "Dungeon099",
+      "en": "Ta'loh Naeg Shrine",
+      "tr": "Ta'loh Naeg Tapınağı"
+    },
+    {
+      "label": "Dungeon099_master",
+      "en": "Ta'loh Naeg",
+      "tr": "Ta'loh Naeg"
+    },
+    {
+      "label": "Dungeon099_sub",
+      "en": "Ta'loh Naeg's Teaching",
+      "tr": "Ta'loh Naeg'in Öğretisi"
+    },
+    {
+      "label": "Dungeon100",
+      "en": "Keeha Yoog Shrine",
+      "tr": "Keeha Yoog Tapınağı"
+    },
+    {
+      "label": "Dungeon100_master",
+      "en": "Keeha Yoog",
+      "tr": "Keeha Yoog"
+    },
+    {
+      "label": "Dungeon100_sub",
+      "en": "Keeha Yoog's Blessing",
+      "tr": "Keeha Yoog'un Lütfu"
+    },
+    {
+      "label": "Dungeon101",
+      "en": "Dagah Keek Shrine",
+      "tr": "Dagah Keek Tapınağı"
+    },
+    {
+      "label": "Dungeon101_master",
+      "en": "Dagah Keek",
+      "tr": "Dagah Keek"
+    },
+    {
+      "label": "Dungeon101_sub",
+      "en": "Dagah Keek's Blessing",
+      "tr": "Dagah Keek'in Lütfu"
+    },
+    {
+      "label": "Dungeon102",
+      "en": "Zuna Kai Shrine",
+      "tr": "Zuna Kai Tapınağı"
+    },
+    {
+      "label": "Dungeon102_master",
+      "en": "Zuna Kai",
+      "tr": "Zuna Kai"
+    },
+    {
+      "label": "Dungeon102_sub",
+      "en": "Zuna Kai's Blessing",
+      "tr": "Zuna Kai'nin Lütfu"
+    },
+    {
+      "label": "Dungeon103",
+      "en": "Dila Maag Shrine",
+      "tr": "Dila Maag Tapınağı"
+    },
+    {
+      "label": "Dungeon103_master",
+      "en": "Dila Maag",
+      "tr": "Dila Maag"
+    },
+    {
+      "label": "Dungeon103_sub",
+      "en": "Dila Maag's Blessing",
+      "tr": "Dila Maag'ın Lütfu"
+    },
+    {
+      "label": "Dungeon104",
+      "en": "Lanno Kooh Shrine",
+      "tr": "Lanno Kooh Tapınağı"
+    },
+    {
+      "label": "Dungeon104_master",
+      "en": "Lanno Kooh",
+      "tr": "Lanno Kooh"
+    },
+    {
+      "label": "Dungeon104_sub",
+      "en": "Lanno Kooh's Blessing",
+      "tr": "Lanno Kooh'un Lütfu"
+    },
+    {
+      "label": "Dungeon105",
+      "en": "Tu Ka'loh Shrine",
+      "tr": "Tu Ka'loh Tapınağı"
+    },
+    {
+      "label": "Dungeon105_master",
+      "en": "Tu Ka'loh",
+      "tr": "Tu Ka'loh"
+    },
+    {
+      "label": "Dungeon105_sub",
+      "en": "Tu Ka'loh's Blessing",
+      "tr": "Tu Ka'loh'un Lütfu"
+    },
+    {
+      "label": "Dungeon106",
+      "en": "Maag Halan Shrine",
+      "tr": "Maag Halan Tapınağı"
+    },
+    {
+      "label": "Dungeon106_master",
+      "en": "Maag Halan",
+      "tr": "Maag Halan"
+    },
+    {
+      "label": "Dungeon106_sub",
+      "en": "Maag Halan's Blessing",
+      "tr": "Maag Halan'ın Lütfu"
+    },
+    {
+      "label": "Dungeon107",
+      "en": "Misae Suma Shrine",
+      "tr": "Misae Suma Tapınağı"
+    },
+    {
+      "label": "Dungeon107_master",
+      "en": "Misae Suma",
+      "tr": "Misae Suma"
+    },
+    {
+      "label": "Dungeon107_sub",
+      "en": "Misae Suma's Blessing",
+      "tr": "Misae Suma'nın Lütfu"
+    },
+    {
+      "label": "Dungeon108",
+      "en": "Ketoh Wawai Shrine",
+      "tr": "Ketoh Wawai Tapınağı"
+    },
+    {
+      "label": "Dungeon108_master",
+      "en": "Ketoh Wawai",
+      "tr": "Ketoh Wawai"
+    },
+    {
+      "label": "Dungeon108_sub",
+      "en": "Ketoh Wawai's Blessing",
+      "tr": "Ketoh Wawai'nin Lütfu"
+    },
+    {
+      "label": "Dungeon109",
+      "en": "Ritaag Zumo Shrine",
+      "tr": "Ritaag Zumo Tapınağı"
+    },
+    {
+      "label": "Dungeon109_master",
+      "en": "Ritaag Zumo",
+      "tr": "Ritaag Zumo"
+    },
+    {
+      "label": "Dungeon109_sub",
+      "en": "Ritaag Zumo's Blessing",
+      "tr": "Ritaag Zumo'nun Lütfu"
+    },
+    {
+      "label": "Dungeon110",
+      "en": "Korsh O'hu Shrine",
+      "tr": "Korsh O'hu Tapınağı"
+    },
+    {
+      "label": "Dungeon110_master",
+      "en": "Korsh O'hu",
+      "tr": "Korsh O'hu"
+    },
+    {
+      "label": "Dungeon110_sub",
+      "en": "Korsh O'hu's Blessing",
+      "tr": "Korsh O'hu'nun Lütfu"
+    },
+    {
+      "label": "Dungeon111",
+      "en": "Tawa Jinn Shrine",
+      "tr": "Tawa Jinn Tapınağı"
+    },
+    {
+      "label": "Dungeon111_master",
+      "en": "Tawa Jinn",
+      "tr": "Tawa Jinn"
+    },
+    {
+      "label": "Dungeon111_sub",
+      "en": "Tawa Jinn's Blessing",
+      "tr": "Tawa Jinn'in Lütfu"
+    },
+    {
+      "label": "Dungeon112",
+      "en": "Lakna Rokee Shrine",
+      "tr": "Lakna Rokee Tapınağı"
+    },
+    {
+      "label": "Dungeon112_master",
+      "en": "Lakna Rokee",
+      "tr": "Lakna Rokee"
+    },
+    {
+      "label": "Dungeon112_sub",
+      "en": "Lakna Rokee's Blessing",
+      "tr": "Lakna Rokee'nin Lütfu"
+    },
+    {
+      "label": "Dungeon113",
+      "en": "Shae Katha Shrine",
+      "tr": "Shae Katha Tapınağı"
+    },
+    {
+      "label": "Dungeon113_master",
+      "en": "Shae Katha",
+      "tr": "Shae Katha"
+    },
+    {
+      "label": "Dungeon113_sub",
+      "en": "Shae Katha's Blessing",
+      "tr": "Shae Katha'nın Lütfu"
+    },
+    {
+      "label": "Dungeon114",
+      "en": "Shai Yota Shrine",
+      "tr": "Shai Yota Tapınağı"
+    },
+    {
+      "label": "Dungeon114_master",
+      "en": "Shai Yota",
+      "tr": "Shai Yota"
+    },
+    {
+      "label": "Dungeon114_sub",
+      "en": "Shai Yota's Blessing",
+      "tr": "Shai Yota'nın Lütfu"
+    },
+    {
+      "label": "Dungeon115",
+      "en": "Rona Kachta Shrine",
+      "tr": "Rona Kachta Tapınağı"
+    },
+    {
+      "label": "Dungeon115_master",
+      "en": "Rona Kachta",
+      "tr": "Rona Kachta"
+    },
+    {
+      "label": "Dungeon115_sub",
+      "en": "Rona Kachta's Blessing",
+      "tr": "Rona Kachta'nın Lütfu"
+    },
+    {
+      "label": "Dungeon116",
+      "en": "Qaza Tokki Shrine",
+      "tr": "Qaza Tokki Tapınağı"
+    },
+    {
+      "label": "Dungeon116_master",
+      "en": "Qaza Tokki",
+      "tr": "Qaza Tokki"
+    },
+    {
+      "label": "Dungeon116_sub",
+      "en": "Qaza Tokki's Blessing",
+      "tr": "Qaza Tokki'nin Lütfu"
+    },
+    {
+      "label": "Dungeon117",
+      "en": "Jitan Sa'mi Shrine",
+      "tr": "Jitan Sa'mi Tapınağı"
+    },
+    {
+      "label": "Dungeon117_master",
+      "en": "Jitan Sa'mi",
+      "tr": "Jitan Sa'mi"
+    },
+    {
+      "label": "Dungeon117_sub",
+      "en": "Jitan Sa'mi's Blessing",
+      "tr": "Jitan Sa'mi'nin Lütfu"
+    },
+    {
+      "label": "Dungeon118",
+      "en": "To Quomo Shrine",
+      "tr": "To Quomo Tapınağı"
+    },
+    {
+      "label": "Dungeon118_master",
+      "en": "To Quomo",
+      "tr": "To Quomo"
+    },
+    {
+      "label": "Dungeon118_sub",
+      "en": "To Quomo's Blessing",
+      "tr": "To Quomo'nun Lütfu"
+    },
+    {
+      "label": "Dungeon119",
+      "en": "Tahno O'ah Shrine",
+      "tr": "Tahno O'ah Tapınağı"
+    },
+    {
+      "label": "Dungeon119_master",
+      "en": "Tahno O'ah",
+      "tr": "Tahno O'ah"
+    },
+    {
+      "label": "Dungeon119_sub",
+      "en": "Tahno O'ah's Blessing",
+      "tr": "Tahno O'ah'ın Lütfu"
+    },
+    {
+      "label": "EnduranceDungeon",
+      "en": "Sword Monk's Shrine",
+      "tr": "Kılıç Keşişi Tapınağı"
+    },
+    {
+      "label": "EnduranceDungeon_master",
+      "en": "Sword Monk",
+      "tr": "Kılıç Keşişi"
+    },
+    {
+      "label": "EnduranceDungeon_sub",
+      "en": "Beginning Trials",
+      "tr": "Başlangıç Sınavları"
+    },
+    {
+      "label": "EnduranceDungeon_floor",
+      "en": "Beginning Trials",
+      "tr": "Başlangıç Sınavları"
+    },
+    {
+      "label": "EnduranceDungeon_floor1_sub",
+      "en": "Underground Floor 1",
+      "tr": "1. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor2_sub",
+      "en": "Underground Floor 2",
+      "tr": "2. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor3_sub",
+      "en": "Underground Floor 3",
+      "tr": "3. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor4_sub",
+      "en": "Underground Floor 4",
+      "tr": "4. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor5_sub",
+      "en": "Underground Floor 5",
+      "tr": "5. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor6_sub",
+      "en": "Underground Floor 6",
+      "tr": "6. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor7_sub",
+      "en": "Underground Floor 7",
+      "tr": "7. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor8_sub",
+      "en": "Underground Floor 8",
+      "tr": "8. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor9_sub",
+      "en": "Underground Floor 9",
+      "tr": "9. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor10_sub",
+      "en": "Underground Floor 10",
+      "tr": "10. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor11_sub",
+      "en": "Underground Floor 11",
+      "tr": "11. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon_floor12_sub",
+      "en": "Underground Floor 12",
+      "tr": "12. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01",
+      "en": "Sword Monk's Shrine",
+      "tr": "Kılıç Keşişi Tapınağı"
+    },
+    {
+      "label": "EnduranceDungeon01_master",
+      "en": "Sword Monk",
+      "tr": "Kılıç Keşişi"
+    },
+    {
+      "label": "EnduranceDungeon01_sub",
+      "en": "Middle Trials",
+      "tr": "Orta Sınavlar"
+    },
+    {
+      "label": "EnduranceDungeon01_floor",
+      "en": "Middle Trials",
+      "tr": "Orta Sınavlar"
+    },
+    {
+      "label": "EnduranceDungeon01_floor1_sub",
+      "en": "Underground Floor 1",
+      "tr": "1. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor2_sub",
+      "en": "Underground Floor 2",
+      "tr": "2. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor3_sub",
+      "en": "Underground Floor 3",
+      "tr": "3. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor4_sub",
+      "en": "Underground Floor 4",
+      "tr": "4. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor5_sub",
+      "en": "Underground Floor 5",
+      "tr": "5. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor6_sub",
+      "en": "Underground Floor 6",
+      "tr": "6. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor7_sub",
+      "en": "Underground Floor 7",
+      "tr": "7. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor8_sub",
+      "en": "Underground Floor 8",
+      "tr": "8. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor9_sub",
+      "en": "Underground Floor 9",
+      "tr": "9. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor10_sub",
+      "en": "Underground Floor 10",
+      "tr": "10. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor11_sub",
+      "en": "Underground Floor 11",
+      "tr": "11. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor12_sub",
+      "en": "Underground Floor 12",
+      "tr": "12. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor13_sub",
+      "en": "Underground Floor 13",
+      "tr": "13. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor14_sub",
+      "en": "Underground Floor 14",
+      "tr": "14. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor15_sub",
+      "en": "Underground Floor 15",
+      "tr": "15. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon01_floor16_sub",
+      "en": "Underground Floor 16",
+      "tr": "16. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02",
+      "en": "Sword Monk's Shrine",
+      "tr": "Kılıç Keşişi Tapınağı"
+    },
+    {
+      "label": "EnduranceDungeon01_master_00",
+      "en": "Sword Monk",
+      "tr": "Kılıç Keşişi"
+    },
+    {
+      "label": "EnduranceDungeon02_sub",
+      "en": "Final Trials",
+      "tr": "Son Sınavlar"
+    },
+    {
+      "label": "EnduranceDungeon02_floor",
+      "en": "Final Trials",
+      "tr": "Son Sınavlar"
+    },
+    {
+      "label": "EnduranceDungeon02_floor1_sub",
+      "en": "Underground Floor 1",
+      "tr": "1. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor2_sub",
+      "en": "Underground Floor 2",
+      "tr": "2. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor3_sub",
+      "en": "Underground Floor 3",
+      "tr": "3. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor4_sub",
+      "en": "Underground Floor 4",
+      "tr": "4. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor5_sub",
+      "en": "Underground Floor 5",
+      "tr": "5. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor6_sub",
+      "en": "Underground Floor 6",
+      "tr": "6. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor7_sub",
+      "en": "Underground Floor 7",
+      "tr": "7. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor8_sub",
+      "en": "Underground Floor 8",
+      "tr": "8. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor9_sub",
+      "en": "Underground Floor 9",
+      "tr": "9. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor10_sub",
+      "en": "Underground Floor 10",
+      "tr": "10. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor11_sub",
+      "en": "Underground Floor 11",
+      "tr": "11. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor12_sub",
+      "en": "Underground Floor 12",
+      "tr": "12. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor13_sub",
+      "en": "Underground Floor 13",
+      "tr": "13. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor14_sub",
+      "en": "Underground Floor 14",
+      "tr": "14. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor15_sub",
+      "en": "Underground Floor 15",
+      "tr": "15. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor16_sub",
+      "en": "Underground Floor 16",
+      "tr": "16. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor17_sub",
+      "en": "Underground Floor 17",
+      "tr": "17. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor18_sub",
+      "en": "Underground Floor 18",
+      "tr": "18. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor19_sub",
+      "en": "Underground Floor 19",
+      "tr": "19. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor20_sub",
+      "en": "Underground Floor 20",
+      "tr": "20. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor21_sub",
+      "en": "Underground Floor 21",
+      "tr": "21. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor22_sub",
+      "en": "Underground Floor 22",
+      "tr": "22. Yeraltı Katı"
+    },
+    {
+      "label": "EnduranceDungeon02_floor23_sub",
+      "en": "Underground Floor 23",
+      "tr": "23. Yeraltı Katı"
+    },
+    {
+      "label": "Dungeon120",
+      "en": "Yowaka Ita Shrine",
+      "tr": "Yowaka Ita Tapınağı"
+    },
+    {
+      "label": "Dungeon120_master",
+      "en": "Yowaka Ita",
+      "tr": "Yowaka Ita"
+    },
+    {
+      "label": "Dungeon120_sub",
+      "en": "Collected Soul",
+      "tr": "Dingin Ruh"
+    },
+    {
+      "label": "Dungeon121",
+      "en": "Kihiro Moh Shrine",
+      "tr": "Kihiro Moh Tapınağı"
+    },
+    {
+      "label": "Dungeon121_master",
+      "en": "Kihiro Moh",
+      "tr": "Kihiro Moh"
+    },
+    {
+      "label": "Dungeon121_sub",
+      "en": "Inside the Box",
+      "tr": "Kutunun İçinde"
+    },
+    {
+      "label": "Dungeon122",
+      "en": "Etsu Korima Shrine",
+      "tr": "Etsu Korima Tapınağı"
+    },
+    {
+      "label": "Dungeon122_master",
+      "en": "Etsu Korima",
+      "tr": "Etsu Korima"
+    },
+    {
+      "label": "Dungeon122_sub",
+      "en": "Path of Light",
+      "tr": "Işık Yolu"
+    },
+    {
+      "label": "Dungeon123",
+      "en": "Rohta Chigah Shrine",
+      "tr": "Rohta Chigah Tapınağı"
+    },
+    {
+      "label": "Dungeon123_master",
+      "en": "Rohta Chigah",
+      "tr": "Rohta Chigah"
+    },
+    {
+      "label": "Dungeon123_sub",
+      "en": "Stop to Start",
+      "tr": "Başlamak İçin Dur"
+    },
+    {
+      "label": "Dungeon124",
+      "en": "Sato Koda Shrine",
+      "tr": "Sato Koda Tapınağı"
+    },
+    {
+      "label": "Dungeon124_master",
+      "en": "Sato Koda",
+      "tr": "Sato Koda"
+    },
+    {
+      "label": "Dungeon124_sub",
+      "en": "Support and Guidance",
+      "tr": "Destek ve Rehberlik"
+    },
+    {
+      "label": "Dungeon125",
+      "en": "Kee Dafunia Shrine",
+      "tr": "Kee Dafunia Tapınağı"
+    },
+    {
+      "label": "Dungeon125_master",
+      "en": "Kee Dafunia",
+      "tr": "Kee Dafunia"
+    },
+    {
+      "label": "Dungeon125_sub",
+      "en": "The Melting Point",
+      "tr": "Erime Noktası"
+    },
+    {
+      "label": "Dungeon126",
+      "en": "Mah Eliya Shrine",
+      "tr": "Mah Eliya Tapınağı"
+    },
+    {
+      "label": "Dungeon126_master",
+      "en": "Mah Eliya",
+      "tr": "Mah Eliya"
+    },
+    {
+      "label": "Dungeon126_sub",
+      "en": "Secret Stairway",
+      "tr": "Gizli Merdiven"
+    },
+    {
+      "label": "Dungeon127",
+      "en": "Noe Rajee Shrine",
+      "tr": "Noe Rajee Tapınağı"
+    },
+    {
+      "label": "Dungeon127_master",
+      "en": "Noe Rajee",
+      "tr": "Noe Rajee"
+    },
+    {
+      "label": "Dungeon127_sub",
+      "en": "The Four Winds",
+      "tr": "Dört Rüzgar"
+    },
+    {
+      "label": "Dungeon128",
+      "en": "Kiah Toza Shrine",
+      "tr": "Kiah Toza Tapınağı"
+    },
+    {
+      "label": "Dungeon128_master",
+      "en": "Kiah Toza",
+      "tr": "Kiah Toza"
+    },
+    {
+      "label": "Dungeon128_sub",
+      "en": "Master the Orb",
+      "tr": "Küreye Hükmet"
+    },
+    {
+      "label": "Dungeon129",
+      "en": "Shira Gomar Shrine",
+      "tr": "Shira Gomar Tapınağı"
+    },
+    {
+      "label": "Dungeon129_master",
+      "en": "Shira Gomar",
+      "tr": "Shira Gomar"
+    },
+    {
+      "label": "Dungeon129_sub",
+      "en": "Aim for Stillness",
+      "tr": "Dinginliği Hedefle"
+    },
+    {
+      "label": "Dungeon130",
+      "en": "Kamia Omuna Shrine",
+      "tr": "Kamia Omuna Tapınağı"
+    },
+    {
+      "label": "Dungeon130_master",
+      "en": "Kamia Omuna",
+      "tr": "Kamia Omuna"
+    },
+    {
+      "label": "Dungeon130_sub",
+      "en": "Moving Targets",
+      "tr": "Hareketli Hedefler"
+    },
+    {
+      "label": "Dungeon131",
+      "en": "Rinu Honika Shrine",
+      "tr": "Rinu Honika Tapınağı"
+    },
+    {
+      "label": "Dungeon131_master",
+      "en": "Rinu Honika",
+      "tr": "Rinu Honika"
+    },
+    {
+      "label": "Dungeon131_sub",
+      "en": "Block the Blaze",
+      "tr": "Alevleri Engelle"
+    },
+    {
+      "label": "Dungeon132",
+      "en": "Sharo Lun Shrine",
+      "tr": "Sharo Lun Tapınağı"
+    },
+    {
+      "label": "Dungeon132_master",
+      "en": "Sharo Lun",
+      "tr": "Sharo Lun"
+    },
+    {
+      "label": "Dungeon132_sub",
+      "en": "Blind Spots",
+      "tr": "Kör Noktalar"
+    },
+    {
+      "label": "Dungeon133",
+      "en": "Keive Tala Shrine",
+      "tr": "Keive Tala Tapınağı"
+    },
+    {
+      "label": "Dungeon133_master",
+      "en": "Keive Tala",
+      "tr": "Keive Tala"
+    },
+    {
+      "label": "Dungeon133_sub",
+      "en": "Big or Small",
+      "tr": "Büyük ya da Küçük"
+    },
+    {
+      "label": "Dungeon134",
+      "en": "Takama Shiri Shrine",
+      "tr": "Takama Shiri Tapınağı"
+    },
+    {
+      "label": "Dungeon134_master",
+      "en": "Takama Shiri",
+      "tr": "Takama Shiri"
+    },
+    {
+      "label": "Dungeon134_sub",
+      "en": "Dual Purpose",
+      "tr": "Çifte Amaç"
+    },
+    {
+      "label": "Dungeon135",
+      "en": "Ruvo Korbah Shrine",
+      "tr": "Ruvo Korbah Tapınağı"
+    },
+    {
+      "label": "Dungeon135_master",
+      "en": "Ruvo Korbah",
+      "tr": "Ruvo Korbah"
+    },
+    {
+      "label": "Dungeon135_sub",
+      "en": "A Major Test of Strength+",
+      "tr": "Büyük Güç Sınavı+"
+    }
+  ]
+}

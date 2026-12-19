@@ -1,0 +1,210 @@
+{
+  "file": "EventFlowMsg/Npc_Road_012.msbt",
+  "entries": [
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0012}}Are the monsters gone now?",
+      "tr": "{{3:1:0012}}Canavarlar gitti mi artık?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}That could've been bad, huh? {{5:1}}Once was\nenough for me!",
+      "tr": "{{3:1:0012}}Kötü olabilirdi, ha? {{5:1}}Bir kere yaşamak\nyetti bana!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0012}}I don't know how, but I made it!",
+      "tr": "{{3:1:0012}}Nasıl oldu bilmem ama kurtuldum!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0312}}You OK?{{5:1}} No broken bones or anything?",
+      "tr": "{{3:1:0312}}İyi misin?{{5:1}} Kırık çıkık falan yok, değil mi?"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:030C}}Sa'oten! Why are there so many\nmonsters all over the place?!",
+      "tr": "{{3:1:030C}}Sa'oten! Her yerde neden bu kadar çok\ncanavar var?!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:030C}}*pant pant*... {{5:0}}How do I get into these\nscrapes?",
+      "tr": "{{3:1:030C}}*hoh hoh*... {{5:0}}Böyle belalara nasıl\nbulaşıyorum ben?"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}I'm—{{5:1}} I'm alive! Praise the gods!",
+      "tr": "{{3:1:030C}}Ya...{{5:1}} Yaşıyorum! Tanrılara şükür!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}Oof...{{5:1}} Curse those monsters!",
+      "tr": "{{3:1:030C}}Of...{{5:1}} Lanet olası canavarlar!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0320}}I should have stomped all over such a\nweak monster. {{5:0}}Where did I go wrong?",
+      "tr": "{{3:1:0320}}Böyle zayıf bir canavarı ezip geçmeliydim.{{5:0}}\nNerede hata yaptım?"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:0320}}If I was just a few years younger, that\nmonster would rue the day it met me.",
+      "tr": "{{3:1:0320}}Birkaç yaş daha genç olsam, o canavar\nbenimle karşılaştığı güne lanet ederdi."
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Here. {{5:0}}If you want it, it's yours.",
+      "tr": "{{3:1:010B}}Al. {{5:0}}İstiyorsan senin olsun."
+    },
+    {
+      "label": "Near00",
+      "en": "Where's that treasure...",
+      "tr": "Nerede o hazine..."
+    },
+    {
+      "label": "Near01",
+      "en": "Leviathan bones...",
+      "tr": "Leviathan kemikleri..."
+    },
+    {
+      "label": "Near02",
+      "en": "In the desert, though?",
+      "tr": "Çölde mi ama?"
+    },
+    {
+      "label": "Near03",
+      "en": "If only I had a sand seal...",
+      "tr": "Keşke bir kum fokum olsaydı..."
+    },
+    {
+      "label": "MSG_Gerud_00",
+      "en": "{{3:1:0002}}I'm a legendary treasure hunter. {{5:0}}Been at\nit for 20 years...{{0:4}}{{3:1:0004}}The whole town's buzzing about that\n{{0:3:0000}}Yiga Clan{{0:3:FFFF}}. {{5:0}}You heard of 'em?{{0:4}}If you ask me, treasure hunters are a few\ncuts above common bandits... {{5:1}}But in an\nodd sense, they're my competition.",
+      "tr": "{{3:1:0002}}Ben efsanevi hazine avcısıyım. {{5:0}}20 yıldır\nbu işteyim...{{0:4}}{{3:1:0004}}Tüm kasaba şu {{0:3:0000}}Yiga Klanı'nı{{0:3:FFFF}} konuşuyor.{{5:0}}\nDuydun mu onları?{{0:4}}Bana sorarsan hazine avcıları sıradan\nhaydutlardan birkaç gömlek üstündür...{{5:1}}\nAma tuhaf bir biçimde benim rakibim\nsayılırlar."
+    },
+    {
+      "label": "MSG_Gerud_00_1",
+      "en": "{{3:1:0004}}The whole town's been buzzing about\nthat {{0:3:0000}}Yiga Clan{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Tüm kasaba şu {{0:3:0000}}Yiga Klanı'nı{{0:3:FFFF}} konuşuyor."
+    },
+    {
+      "label": "MSG_Gerud_0100",
+      "en": "{{3:1:0002}}I'm a legendary treasure hunter, and \nyou caught me in a good mood.{{0:4}}{{3:1:010B}}They finally cracked the {{0:3:0000}}Yiga Clan{{0:3:FFFF}} case!{{5:1}}\nNow I can hunt for voe—I mean\ntreasure—without worrying about it.",
+      "tr": "{{3:1:0002}}Ben efsanevi hazine avcısıyım ve beni\nkeyifli anımda yakaladın.{{0:4}}{{3:1:010B}}{{0:3:0000}}Yiga Klanı{{0:3:FFFF}} meselesini sonunda çözmüşler!{{5:1}}\nArtık dert etmeden voe... yani hazine\navlayabilirim."
+    },
+    {
+      "label": "MSG_Gerud_0100_1",
+      "en": "{{3:1:010B}}Now that they cracked the {{0:3:0000}}Yiga Clan{{0:3:FFFF}}\ncase, I can hunt for voe—I mean\ntreasure—without worrying about it.",
+      "tr": "{{3:1:010B}}{{0:3:0000}}Yiga Klanı{{0:3:FFFF}} meselesini çözdüklerine göre\nartık dert etmeden voe... yani hazine\navlayabilirim."
+    },
+    {
+      "label": "MSG_Gerud_01",
+      "en": "{{3:1:0002}}You're looking at Calisa, legendary\ntreasure hunter. {{5:0}}The treasure I'm\nafter these days is voe.\n{{3:1:010B}}I think your word for voe is...\"man\"?{{5:0}}\nThat sounds right. {{5:1}}I'm after the roughest,\ntoughest voe this world has to offer!",
+      "tr": "{{3:1:0002}}Karşında efsanevi hazine avcısı Calisa\nduruyor. {{5:0}}Bu aralar peşinde olduğum\nhazine ise voe.\n{{3:1:010B}}Sizin dilde voe...\"erkek\" demekti galiba?{{5:0}}\nÖyle olmalı. {{5:1}}Bu dünyanın en sert, en\nsağlam voe'sunun peşindeyim!"
+    },
+    {
+      "label": "MSG_Gerud_01_1",
+      "en": "{{3:1:010B}}The main treasure I'm after right now\nis a big, strapping voe.{{0:4}}I think your word for voe is...\"man\"?{{5:1}}\nAnd not just any voe. {{5:0}}The roughest,\ntoughest voe I can find!",
+      "tr": "{{3:1:010B}}Şu an peşinde olduğum asıl hazine iri\nyarı, güçlü bir voe.{{0:4}}Sizin dilde voe...\"erkek\" demekti galiba?{{5:1}}\nÖyle herhangi bir voe değil. {{5:0}}Bulabileceğim\nen sert, en sağlam voe!"
+    },
+    {
+      "label": "MSG_Gerud_02",
+      "en": "{{3:1:0006}}If you're searching for Calisa, legendary\ntreasure hunter, then your search is over.{{5:0}}\nYou're looking at her!\nI've been in the game for over 20 years.{{5:1}}\n{{3:1:0004}}When I set my sights on a treasure, you\ncan be sure that I'll claim it.",
+      "tr": "{{3:1:0006}}Efsanevi hazine avcısı Calisa'yı\narıyorsan arayışın bitti.{{5:0}}\nTam karşında duruyor!\n20 yılı aşkın süredir bu işteyim.{{5:1}}\n{{3:1:0004}}Bir hazineye gözümü diktim mi, onu\nmutlaka ele geçiririm."
+    },
+    {
+      "label": "MSG_Gerud_02_1",
+      "en": "{{3:1:0004}}I never rest until I get my hands on the\ntreasure I'm after. {{5:0}}I've been at this job\nfor 20 years, after all!",
+      "tr": "{{3:1:0004}}Peşinde olduğum hazineyi elime geçirene\nkadar durmam. {{5:0}}Ne de olsa 20 yıldır\nbu işi yapıyorum!"
+    },
+    {
+      "label": "MSG_Gerud_03",
+      "en": "{{3:1:0002}}You're in the presence of the legendary\ntreasure hunter Calisa. {{5:0}}I'm chasing down\nrumors of treasure chests in the desert.\n{{3:1:0006}}No idea if people buried them or if the\nsands claimed them...{{5:1}} I care more about\ndigging them up and opening them!",
+      "tr": "{{3:1:0002}}Efsanevi hazine avcısı Calisa'nın\nhuzurundasın. {{5:0}}Çöldeki hazine sandıkları\nsöylentisinin peşindeyim.\n{{3:1:0006}}İnsanlar mı gömmüş yoksa kumlar mı\nyutmuş bilmem...{{5:1}} Benim derdim onları\nkazıp çıkarmak ve açmak!"
+    },
+    {
+      "label": "MSG_Gerud_03_1",
+      "en": "{{3:1:0004}}They say there's buried chests in these\nsands. {{5:0}}I aim to dig them up and find out\nwhat's inside.",
+      "tr": "{{3:1:0004}}Bu kumlarda gömülü sandıklar varmış. {{5:0}}\nOnları kazıp çıkarıp içlerinde ne var\nbakacağım."
+    },
+    {
+      "label": "MSG_Gerud_04",
+      "en": "{{3:1:0002}}I'm Calisa, legendary treasure hunter.{{5:0}}\nRight now I've got my eye on the voe\nat this stable.\n{{3:1:010B}}I wouldn't rate any of them as treasure,\nthough... {{5:1}}Except maybe you.",
+      "tr": "{{3:1:0002}}Ben Calisa, efsanevi hazine avcısı.{{5:0}}\nŞu an gözümü bu ahırdaki voe'lara\ndiktim.\n{{3:1:010B}}Hiçbirine hazine demem gerçi... {{5:1}}\nBelki sen hariç."
+    },
+    {
+      "label": "MSG_Gerud_04_1",
+      "en": "{{3:1:010B}}I look at the voe at this stable with a\ntreasure hunter's eye. {{5:1}}Not much value\nin these runts, sad to say.",
+      "tr": "{{3:1:010B}}Bu ahırdaki voe'lara hazine avcısı\ngözüyle bakıyorum. {{5:1}}Bu ufaklıklarda pek\niş yok, ne yazık ki."
+    },
+    {
+      "label": "RetMSG_Gerud_00",
+      "en": "{{3:1:0002}}My name is Ca{{5:0}}li{{5:0}}sa! {{5:1}}Legendary treasure\nhunter!{{0:4}}{{3:1:010B}}And when I find a voe who meets\nmy standards...{{5:1}} I'll lock him in my vault,\nheh heh.",
+      "tr": "{{3:1:0002}}Adım Ca{{5:0}}li{{5:0}}sa! {{5:1}}Efsanevi hazine avcısı!{{0:4}}{{3:1:010B}}Standartlarıma uyan bir voe bulduğumda...{{5:1}}\nOnu kasama kilitleyeceğim, heh heh."
+    },
+    {
+      "label": "RetMSG_Gerud_00_1",
+      "en": "{{3:1:010B}}Any treasure, or any voe, I get my hands\non is mine forever. {{5:1}}Heh heh.",
+      "tr": "{{3:1:010B}}Elime geçirdiğim her hazine ya da voe\nsonsuza dek benimdir. {{5:1}}Heh heh."
+    },
+    {
+      "label": "RetMSG_Gerud_01",
+      "en": "{{3:1:0006}}A runt like you wants to cross the \ndesert? {{5:0}}You have a Gerudo's daring,\nlittle one!\n{{3:1:0004}}I like that, so I'll share a secret with you.{{5:0}}\nBuried in those sands somewhere is a\ngreat treasure.",
+      "tr": "{{3:1:0006}}Senin gibi bir ufaklık çölü mü geçmek\nistiyor? {{5:0}}Bir Gerudo'nun cesareti var\nsende, küçük!\n{{3:1:0004}}Bu hoşuma gitti, o yüzden sana bir sır\nvereyim.{{5:0}} O kumların bir yerinde büyük\nbir hazine gömülüymüş."
+    },
+    {
+      "label": "RetMSG_Gerud_01_1",
+      "en": "{{3:1:0004}}They say that buried in those sands\nsomewhere is a great treasure.",
+      "tr": "{{3:1:0004}}O kumların bir yerinde büyük bir hazine\ngömülüymüş diyorlar."
+    },
+    {
+      "label": "RetMSG_Gerud_02",
+      "en": "{{3:1:0510}}Crossing the desert on foot would be\nhard even for me. With a {{0:3:0000}}sand seal{{0:3:FFFF}},\nthough, it's another story.\n{{3:1:0004}}You have a sand seal and a shield,\nthey do all the work for you!",
+      "tr": "{{3:1:0510}}Çölü yürüyerek geçmek benim için bile\nzor olur. Ama bir {{0:3:0000}}kum fokuyla{{0:3:FFFF}} işler\ndeğişir.\n{{3:1:0004}}Bir kum fokun ve kalkanın varsa bütün\nişi onlar halleder!"
+    },
+    {
+      "label": "RetMSG_Gerud_02_1",
+      "en": "{{3:1:0004}}If only we had {{0:3:0000}}sand seals{{0:3:FFFF}}, then we\nwouldn't need to think twice about\ntraveling across these sands.",
+      "tr": "{{3:1:0004}}Keşke {{0:3:0000}}kum foklarımız{{0:3:FFFF}} olsaydı, o zaman\nbu kumları aşarken iki kere düşünmezdik."
+    },
+    {
+      "label": "RetMSG_Gerud_03",
+      "en": "{{3:1:0006}}How do you wring such strength, such\nendurance, out of that runty body?{{0:4}}{{3:1:0004}}Very few have ever seen the {{0:3:0000}}leviathan\nbones{{0:3:FFFF}}, but keep an eye out in the desert\nand you might just get lucky!",
+      "tr": "{{3:1:0006}}O ufak tefek bedenden bu kadar güç,\nbu kadar dayanıklılık nasıl çıkıyor?{{0:4}}{{3:1:0004}}{{0:3:0000}}Leviathan kemiklerini{{0:3:FFFF}} çok az kişi\ngörmüştür ama çölde gözünü dört açarsan\nşansın yaver gidebilir!"
+    },
+    {
+      "label": "RetMSG_Gerud_03_1",
+      "en": "{{3:1:0004}}Few travelers have seen the {{0:3:0000}}leviathan\nbones{{0:3:FFFF}}, but keep an eye out in the desert\nand you might just get lucky!",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Leviathan kemiklerini{{0:3:FFFF}} çok az gezgin\ngörmüştür ama çölde gözünü dört açarsan\nşansın yaver gidebilir!"
+    },
+    {
+      "label": "RetMSG_Gerud_04",
+      "en": "{{3:1:0002}}You're talking to none other than Calisa,\nlegendary treasure hunter. {{5:1}}Right now I\nhave my eye on the voe at this stable.\n{{3:1:0510}}Calling any of these runts a treasure is\na stretch, though. {{5:1}}When will the voe who\ncan steal my heart arrive?",
+      "tr": "{{3:1:0002}}Karşında efsanevi hazine avcısı\nCalisa'dan başkası yok. {{5:1}}Şu an gözümü\nbu ahırdaki voe'lara diktim.\n{{3:1:0510}}Bu ufaklıklardan birine hazine demek\nbiraz abartı olur gerçi. {{5:1}}Kalbimi çalacak\no voe ne zaman çıkacak karşıma?"
+    },
+    {
+      "label": "RetMSG_Gerud_04_1",
+      "en": "{{3:1:0004}}When I get bored of treasure hunting,\nI come to this stable to check out\nthe voe.\nI'm looking for the voe who'll steal my\nheart for good...{{5:1}}but it sure isn't any\nof these.",
+      "tr": "{{3:1:0004}}Hazine avından sıkılınca bu ahıra gelip\nvoe'ları incelerim.\n\nKalbimi temelli çalacak voe'yu arıyorum...{{5:1}}\nama bunların hiçbiri değil kesin."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}Have you heard of Calisa, legendary\ntreasure hunter?{{0:4}}If not, let me inform you that you have\nthe honor of looking upon her.{{0:4}}I've traveled to {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}},\n{{0:3:0200}}Gerudo Canyon Stable{{0:3:FFFF}}, and beyond in\nsearch of desert treasures.",
+      "tr": "{{3:1:0000}}Efsanevi hazine avcısı Calisa'yı duydun\nmu?{{0:4}}Duymadıysan söyleyeyim, şu an ona bakma\nşerefine nail oluyorsun.{{0:4}}Çöl hazineleri aramak için {{0:3:0200}}Kara Kara\nPazarı'na{{0:3:FFFF}}, {{0:3:0200}}Gerudo Kanyonu Ahırı'na{{0:3:FFFF}} ve\nçok daha ötesine gittim."
+    }
+  ]
+}

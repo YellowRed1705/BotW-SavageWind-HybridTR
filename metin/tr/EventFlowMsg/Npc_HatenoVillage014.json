@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage014.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near01",
+      "en": "Ahhh...",
+      "tr": "Ahhh..."
+    },
+    {
+      "label": "near02",
+      "en": "Welcome!",
+      "tr": "Hoş geldiniz!"
+    },
+    {
+      "label": "0000",
+      "en": "Regular bed, please.",
+      "tr": "Normal yatak lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "Yeah...a soft bed!",
+      "tr": "Evet... yumuşak yatak!"
+    },
+    {
+      "label": "0002",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0003",
+      "en": "Morning.",
+      "tr": "Sabah."
+    },
+    {
+      "label": "0004",
+      "en": "Noon.",
+      "tr": "Öğle."
+    },
+    {
+      "label": "0005",
+      "en": "Night.",
+      "tr": "Gece."
+    },
+    {
+      "label": "0006",
+      "en": "Actually...never mind.",
+      "tr": "Aslında... vazgeçtim."
+    },
+    {
+      "label": "0009",
+      "en": "This place is great!",
+      "tr": "Burası harikaymış!"
+    },
+    {
+      "label": "0010",
+      "en": "Nothing really...",
+      "tr": "Hiçbir şey..."
+    },
+    {
+      "label": "0011",
+      "en": "What do you like?",
+      "tr": "Nelerden hoşlanırsın?"
+    },
+    {
+      "label": "0012",
+      "en": "Your ideal partner?",
+      "tr": "İdeal eşin nasıl biri?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0400}}Sir, {{5:0}}that {{0:3:0200}}blue flame {{0:3:FFFF}}you are carrying{{5:0}}\ncould disturb our other guests. {{3:1:0001}}Please\ndispose of that before coming in.",
+      "tr": "{{3:1:0400}}Beyefendi, {{5:0}}taşıdığın şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}{{5:0}} diğer\nmisafirlerimizi rahatsız edebilir. {{3:1:0001}}Lütfen\niçeri girmeden önce onu söndür."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Welcome to {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Ton Pu Hanı'na{{0:3:FFFF}} hoş geldin."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Come back again soon.",
+      "tr": "{{3:1:0000}}Yakında yine bekleriz."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}...{{5:1}}I'll take your payment now... \n\n\n{{3:1:0B11}}Ah, I'm sorry...but it looks like you don't\nhave enough rupees.\n\n{{3:1:0001}}Come back again anytime.",
+      "tr": "{{3:1:0001}}...{{5:1}}Şimdi ödemeni alayım...\n\n\n{{3:1:0B11}}Ah, çok üzgünüm... ama görünüşe göre\nyeterli rupin yok.\n\n{{3:1:0001}}Ne zaman istersen yine bekleriz."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0009}}Very good.{{5:0}} One regular bed. One guest.\n{{5:0}}When would you like to be woken up?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0009}}Pekala.{{5:0}} Bir normal yatak. Bir misafir.\n{{5:0}}Ne zaman uyandırılmak istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:000A}}Very good. So that'll be one extra-soft\ndowny bed for one. {{5:0}}And when would\nyou like to be woken up?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:000A}}Pekala. Öyleyse tek kişilik ekstra yumuşak\nkuştüyü yatak hazırlıyorum. {{5:0}}Peki ne zaman\nuyandırılmak istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Please enjoy your stay.",
+      "tr": "{{3:1:0000}}Lütfen konaklamanın keyfini çıkar."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Good mornin'.",
+      "tr": "{{3:1:0001}}Günaydın."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}Did you sleep well?",
+      "tr": "{{3:1:0001}}İyi uyudun mu?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}You look very well rested.",
+      "tr": "{{3:1:0001}}Çok iyi dinlenmiş görünüyorsun."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:000A}}Come back again soon.",
+      "tr": "{{3:1:000A}}Yakında yine bekleriz."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:042B}}Sir, {{5:0}}your behavior could disturb our other\nguests. I must ask that you stop that.",
+      "tr": "{{3:1:042B}}Beyefendi, {{5:0}}bu davranışın diğer misafirlerimizi\nrahatsız edebilir. Buna son vermeni rica edeceğim."
+    },
+    {
+      "label": "talk12",
+      "en": "{{0:2:5000}}{{0:3:0300}}{{3:1:0201}}What is this guy's problem...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}{{3:1:0201}}Bu çocuğun derdi ne acaba...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}Sir...{{5:0}}did you need something from me?{{1:8:0C00340048006100740065006E006F004E00500043003000310034005F0052006900640065005F004600610076006F0072006900740065000B002A0048006100740065006E006F004E00500043003000310034005F004600610076006F007200690074006500090000000A0000000003}}",
+      "tr": "{{3:1:0004}}Beyefendi... {{5:0}}benden bir isteğin mi vardı?{{1:8:0C00340048006100740065006E006F004E00500043003000310034005F0052006900640065005F004600610076006F0072006900740065000B002A0048006100740065006E006F004E00500043003000310034005F004600610076006F007200690074006500090000000A0000000003}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{0:2:5000}}{{0:3:0300}}{{3:1:0201}}Do the lunatics only come in during my shift?{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}{{3:1:0201}}Bütün çatlaklar hep benim vardiyama mı denk geliyor?{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Sounds good.",
+      "tr": "{{3:1:0001}}Pekala."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0109}}Oh, thank you for being so kind!",
+      "tr": "{{3:1:0109}}Aa, bu güzel sözlerin için çok teşekkürler!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}If you would like a room, we can work\nthat out...{{5:0}}if you could just step to the\nother side of the counter.",
+      "tr": "{{3:1:0001}}Oda tutmak istersen hemen ayarlayabiliriz...{{5:0}}\ntabii tezgahın öbür tarafına geçersen."
+    },
+    {
+      "label": "talk18",
+      "en": "{{0:2:5000}}{{3:1:0400}}{{0:3:0300}}Why is he asking?{{5:2}} Whatever, I'll just say \nsomething random...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0400}}{{0:3:0300}}Niye soruyor ki?{{5:2}} Aman neyse, kafadan bir şey\nuydurup geçeyim...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0010}}I'll tell you something that I really like...{{5:0}}\n{{0:3:0000}}Crickets{{0:3:FFFF}}.{{5:2}}\n\nIt's my dream to have my very own\ncollection of {{0:3:0000}}100 restless crickets{{0:3:FFFF}}.",
+      "tr": "{{3:1:0010}}Gerçekten çok sevdiğim bir şeyi söyleyeyim...{{5:0}}\n{{0:3:0000}}Cırcır böcekleri{{0:3:FFFF}}.{{5:2}}\n\nKendime ait {{0:3:0000}}100 huzursuz cırcır böceğinden{{0:3:FFFF}}\noluşan bir koleksiyon yapmak en büyük hayalim."
+    },
+    {
+      "label": "talk20",
+      "en": "{{0:2:5000}}{{0:3:0300}}As if...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}Tabii canım, kesin öyledir...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{0:2:5000}}{{0:3:0300}}What's the deal here? {{5:0}}Why so persistent?{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}Ne dönüyor burada? {{5:0}}Bu neyin ısrarı?{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{0:3:0300}}{{0:2:5000}}{{3:1:0501}}Well definitely not Manny anyway...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0300}}{{0:2:5000}}{{3:1:0501}}Manny olmadığı kesin de...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{0:2:5000}}{{3:1:0500}}{{0:3:0300}}I need to get rid of this guy...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0500}}{{0:3:0300}}Şunu başımdan savmam lazım...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:3:0300}}{{0:2:5000}}If I had to choose, maybe Medda...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0300}}{{0:2:5000}}İlla seçmem gerekirse belki Medda...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}A regular bed is {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{0:3:0000}}{{5:1}} {{0:3:FFFF}}Or, if you're\nlooking for a more relaxing and\nrestorative mind and body experience...\nYou can have one of our extra-soft\ndowny beds for {{0:3:0000}}40 rupees{{0:3:FFFF}}.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Normal yatak {{0:3:0000}}20 rupi{{0:3:FFFF}}.{{0:3:0000}}{{5:1}}{{0:3:FFFF}} Yok eğer hem\nbedenini hem zihnini dinlendirecek çok\ndaha rahatlatıcı bir uyku arıyorsan...\n{{0:3:0000}}40 rupiye{{0:3:FFFF}} ekstra yumuşak kuştüyü\nyataklarımızdan birinde kalabilirsin.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{0:2:5000}}{{0:3:0300}}What is this all about...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}Nereden çıktı şimdi bu sorular...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0019}}Maybe someone who's very...patient,\nI guess?",
+      "tr": "{{3:1:0019}}Belki çok... sabırlı biri olabilir sanırım?"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0019}}Maybe someone who's kind, perhaps?",
+      "tr": "{{3:1:0019}}Nazik ve iyi kalpli biri olabilir belki?"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0019}}Well...someone who likes kids, maybe?",
+      "tr": "{{3:1:0019}}Şey... çocukları seven biri olabilir mi?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0019}}Someone who is a hard worker?",
+      "tr": "{{3:1:0019}}Çalışkan biri mesela?"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0004}}Good morning.",
+      "tr": "{{3:1:0004}}Günaydın."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0004}}Hullo!",
+      "tr": "{{3:1:0004}}Selam!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0004}}Good evening.",
+      "tr": "{{3:1:0004}}İyi akşamlar."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0004}}Thanks for coming here in the rain.",
+      "tr": "{{3:1:0004}}Bu yağmurda buralara kadar geldiğin için\nteşekkürler."
+    }
+  ]
+}

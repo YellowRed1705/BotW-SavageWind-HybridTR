@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_010.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0900}}Excuse me... Do you know which way I\nshould go if I wanted to get to the\nGerudo Desert?{{1:4:000001000001}}",
+      "tr": "{{3:1:0900}}Affedersin... Gerudo Çölü'ne gitmek\nistiyorum da hangi yöne gitmem\ngerektiğini biliyor musun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I know.",
+      "tr": "Biliyorum."
+    },
+    {
+      "label": "0001",
+      "en": "I don't know.",
+      "tr": "Bilmiyorum."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0700}}Oh, good. I was fortunate to meet a kind\nsoul like you. Now I can bring back\nsomething valuable from my journey...",
+      "tr": "{{3:1:0700}}Oh, harika. Senin gibi iyi kalpli birine\nrastladığım için şanslıyım. Artık\nyolculuğumdan değerli bir şeyle dönebilirim..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0101}}It's...{{5:1}}{{4:1:07CD}}your head!",
+      "tr": "{{3:1:0101}}O da...{{5:1}}{{4:1:07CD}} senin kellen!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0900}}Really? That's unfortunate... I know it's\nin the southwest direction, anyway...",
+      "tr": "{{3:1:0900}}Öyle mi? Ne yazık... Zaten güneybatı\nyönünde olduğunu biliyorum..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0B00}}Oh? Really?{{5:1}} I was sure I'd seen you\nnear the desert before...",
+      "tr": "{{3:1:0B00}}Ya? Sahiden mi?{{5:1}} Seni daha önce çöl\nyakınlarında gördüğüme emindim..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0101}}You aren't...{{5:1}}{{4:1:07CD}}Link, are you?",
+      "tr": "{{3:1:0101}}Sen yoksa...{{5:1}}{{4:1:07CD}} Link değil misin?"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0001}}Oh, I'm so glad!{{5:0}} I was sure you wouldn't\ntell me.",
+      "tr": "{{3:1:0001}}Oh, çok sevindim!{{5:0}} Söylemezsin\nsanmıştım."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0109}}We meet again...Link.",
+      "tr": "{{3:1:0109}}Yine karşılaştık... Link."
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Your life is mine!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Canın benimdir!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Begone, enemy of my master!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Yok ol, ustamın düşmanı!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0BCD}}I'm lost...",
+      "tr": "{{4:1:0BCD}}Kayboldum..."
+    }
+  ]
+}

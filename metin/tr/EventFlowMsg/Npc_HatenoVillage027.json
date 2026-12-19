@@ -1,0 +1,175 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage027.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hee hee...",
+      "tr": "Hihihi..."
+    },
+    {
+      "label": "near02",
+      "en": "Umm...",
+      "tr": "Şeeey..."
+    },
+    {
+      "label": "near03",
+      "en": "Retreat!",
+      "tr": "Geri çekilin!"
+    },
+    {
+      "label": "near04",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "What?",
+      "tr": "Ne var?"
+    },
+    {
+      "label": "0001",
+      "en": "Sorry.",
+      "tr": "Kusura bakma."
+    },
+    {
+      "label": "talk00",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}Whoa! Keep your space!{{0:2:6400}}\n\n\n{{3:1:0001}}Us spies are on a top-secret mission!{{5:0}}\nDon't follow us or you'll blow our cover!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Hop! Mesafeni koru!{{0:2:6400}}\n\n\n{{3:1:0001}}Biz casuslar çok gizli bir görevdeyiz!{{5:0}}\nPeşimize takılma, kimliğimizi açık edeceksin!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A00}}Ahh... {{5:0}}I've seen this before...{{5:2}}\nOl' granny Purah was carrying it.",
+      "tr": "{{3:1:0A00}}Haa... {{5:0}}Bunu daha önce de görmüştüm...{{5:2}}\nYaşlı Purah Nine taşıyordu."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B00}}Hey, mister...{{5:0}} Just how do you know\nPurah, anyway?",
+      "tr": "{{3:1:0B00}}Hey abi...{{5:0}} Sen Purah'yı nereden\ntanıyorsun bakayım?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0322}}I'm sleepy, so I'm going home...{{5:0}}\nLet's be spies some more tomorrow.",
+      "tr": "{{3:1:0322}}Uykum geldi, eve gidiyorum...{{5:0}}\nYarın yine casusçuluk oynarız."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0322}}I'm sleepy, so I'm going home...",
+      "tr": "{{3:1:0322}}Uykum geldi, eve gidiyorum..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{0:2:5000}}{{3:1:0021}}A {{0:3:0000}}girl{{0:3:FFFF}}... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Bir {{0:3:0000}}kız{{0:3:FFFF}}... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{0:2:5000}}{{3:1:0021}}At the {{0:3:0200}}research lab{{0:3:FFFF}}... {{5:0}}There's a {{0:3:0000}}girl{{0:3:FFFF}}...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}{{0:3:0200}}Araştırma laboratuvarında{{0:3:FFFF}}... {{5:0}}Bir {{0:3:0000}}kız{{0:3:FFFF}} var...{{0:2:6400}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0800}}Is there really{{5:0}} a {{0:3:0000}}girl{{0:3:FFFF}} there?",
+      "tr": "{{3:1:0800}}Orada gerçekten{{5:0}} bir {{0:3:0000}}kız{{0:3:FFFF}} var mı?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0800}}There aren't any {{0:3:0000}}girls{{0:3:FFFF}} around here...{{5:0}}\nWas Karin lying to us?",
+      "tr": "{{3:1:0800}}Buralarda hiç {{0:3:0000}}kız{{0:3:FFFF}} falan yok...{{5:0}}\nKarin bize yalan mı söyledi yoksa?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0A00}}Ahh... {{5:0}}I've seen this before...{{5:2}}\nThe {{0:3:0200}}director{{0:3:FFFF}} was carrying it.",
+      "tr": "{{3:1:0A00}}Haa... {{5:0}}Bunu daha önce de görmüştüm...{{5:2}}\n{{0:3:0200}}Müdür{{0:3:FFFF}} taşıyordu."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B00}}Hey, mister, {{5:0}}how do you know the\n{{0:3:0200}}director{{0:3:FFFF}}?{{5:2}} Heehee...",
+      "tr": "{{3:1:0B00}}Hey abi, {{5:0}}sen {{0:3:0200}}müdürü{{0:3:FFFF}} nereden\ntanıyorsun?{{5:2}} Hihihi..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0703}}Sefaro!{{5:2}} How do things look over there?",
+      "tr": "{{3:1:0703}}Sefaro!{{5:2}} O tarafta durumlar nasıl?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}No luck! {{5:2}}There's nothing here!",
+      "tr": "{{3:1:0000}}Tık yok! {{5:2}}Burada hiçbir şey görünmüyor!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0522}}Ughh... I'm so sleepy...",
+      "tr": "{{3:1:0522}}Öfff... Çok uykum geldi..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0009}}We're playing spies. I love espi'nage!",
+      "tr": "{{3:1:0009}}Casusçuluk oynuyoruz. Casusluğa bayılırım!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0009}}I wonder if we'll see her today...\nThat {{0:3:0000}}girl{{0:3:FFFF}}, I mean...",
+      "tr": "{{3:1:0009}}Acaba bugün onu görebilecek miyiz...\nŞu {{0:3:0000}}kızı{{0:3:FFFF}} diyorum yani..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{0:2:5000}}{{3:1:0703}}{{0:2:6400}}The {{0:3:0000}}girl{{0:3:FFFF}}... {{5:2}}She won't come out!",
+      "tr": "{{0:2:5000}}{{3:1:0703}}{{0:2:6400}}Şu {{0:3:0000}}kız{{0:3:FFFF}}... {{5:2}}Dışarı çıkmıyor bir türlü!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0703}}Sefaro!{{5:2}} Have you seen the {{0:3:0000}}girl{{0:3:FFFF}}?",
+      "tr": "{{3:1:0703}}Sefaro!{{5:2}} {{0:3:0000}}Kızı{{0:3:FFFF}} gördün mü?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0900}}Ummm...",
+      "tr": "{{3:1:0900}}Şeeey..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0900}}Hey, hey...",
+      "tr": "{{3:1:0900}}Hey, baksana..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0501}}I can't see anything if you stand there...{{1:8:FFFF0000FFFF000000000000010000000003}}",
+      "tr": "{{3:1:0501}}Orada dikilirsen hiçbir şey göremem...{{1:8:FFFF0000FFFF000000000000010000000003}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0301}}I can't see! Move!{{1:8:FFFF0000FFFF000000000000010000000003}}",
+      "tr": "{{3:1:0301}}Göremiyorum! Çekilsene!{{1:8:FFFF0000FFFF000000000000010000000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}Ya... {{5:0}}Yeah.",
+      "tr": "{{3:1:0001}}E... {{5:0}}evet."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:000B}}I heard that there is a {{0:3:0000}}Sheikah-tribe girl{{0:3:FFFF}}\nwho is super cute with really big eyes.\nKarin said as much!",
+      "tr": "{{3:1:000B}}Duyduğuma göre kocaman gözlü, aşırı tatlı,\n{{0:3:0000}}Sheikah kabilesinden bir kız{{0:3:FFFF}} varmış.\nKarin öyle söyledi!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:000C}}I'd like to go visit that{{0:3:0000}} Sheikah-tribe girl{{0:3:FFFF}},\nbut I really hate fighting the rain...",
+      "tr": "{{3:1:000C}}Gidip {{0:3:0000}}Sheikah kabilesinden gelen o kızı{{0:3:FFFF}}\ngörmek isterdim ama yağmurla boğuşmaktan\nnefret ediyorum..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:000C}}I wonder if I can see that {{0:3:0000}}Sheikah-tribe\ngirl {{0:3:FFFF}}once the sun comes out...",
+      "tr": "{{3:1:000C}}Güneş açtığında {{0:3:0000}}Sheikah kabilesinden gelen\no kızı{{0:3:FFFF}} görebilir miyim acaba..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}It's hard enough to see with just the\nrain,{{5:0}} but you're also in the way!{{1:8:FFFF0000FFFF000000000000010000000003}}",
+      "tr": "{{3:1:0001}}Yağmur yüzünden etrafı görmek zaten\nzor,{{5:0}} bir de sen önümü kapatıyorsun!{{1:8:FFFF0000FFFF000000000000010000000003}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0901}}You're ruining a beautiful, sunny time\nby just standing there, y'know?{{1:8:FFFF0000FFFF000000000000010000000003}}",
+      "tr": "{{3:1:0901}}Öylece dikilip şu güzelim güneşli günün\ntadını kaçırıyorsun, farkında mısın?{{1:8:FFFF0000FFFF000000000000010000000003}}"
+    }
+  ]
+}

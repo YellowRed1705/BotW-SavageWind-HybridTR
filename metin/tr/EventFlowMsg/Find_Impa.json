@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Find_Impa.msbt",
+  "entries": [
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0A07}}You there! Who are you?! How dare you\ntrespass upon {{0:3:0200}}Lady Impa{{0:3:FFFF}}'s abode!",
+      "tr": "{{3:1:0A07}}Hey, sen! Kimsin sen?! Ne cüretle\n{{0:3:0200}}Leydi Impa'nın{{0:3:FFFF}} hanesine izinsiz girersin!"
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0000}}Hm? {{5:2}}\n\n\n{{3:1:0A00}}Is that...{{5:1}}a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}?\n\n\n{{3:1:0000}}But that would mean you are...{{5:1}}\nNo, it's not possible. {{5:0}}Can it be?",
+      "tr": "{{3:1:0000}}Hm? {{5:2}}\n\n\n{{3:1:0A00}}Bu yoksa...{{5:1}} bir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} mi?\n\n\n{{3:1:0000}}Ama bu demek oluyor ki sen...{{5:1}}\nHayır, imkansız. {{5:0}}Gerçekten olabilir mi?"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0004}}Please forgive us for behaving so rudely.{{5:2}}",
+      "tr": "{{3:1:0004}}Kabalığımız için lütfen bizi bağışlayın.{{5:2}}"
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0000}}Of course we have heard the legends\nfrom Lady Impa herself. {{5:2}}Please, friend...{{5:0}}\nGo ahead and step inside.",
+      "tr": "{{3:1:0000}}Efsaneleri bizzat Leydi Impa'dan dinledik\nelbette. {{5:2}}Buyurun dostum...{{5:0}}\nLütfen içeri geçin."
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0004}}Though it was simple ignorance, I must\napologize again for my actions.\n\nLately the {{0:3:0200}}Yiga Clan{{0:3:FFFF}} has been stirring up\ntrouble. We are all on high alert. Still...{{5:0}}\nThat is no excuse for my behavior.{{1:4:060007000001}}",
+      "tr": "{{3:1:0004}}Cehaletimden kaynaklansa da davranışım\niçin bir kez daha özür dilerim.\n\nSon zamanlarda {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} ortalığı\nkarıştırıyor. Hepimiz tetikteyiz. Yine de...{{5:0}}\nBu, tavrım için bir mazeret olamaz.{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Yiga Clan?",
+      "tr": "Yiga Klanı mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0000}}We of the Sheikah tribe have long been\nheralded as a people of great wisdom.\n\nOur technology became the key to\nsealing {{0:3:0000}}Ganon {{0:3:FFFF}}away during the Great\nCalamity,{{5:0}} some ten thousand years ago.\nAt one point, our technology was praised\nas the power of the gods...{{5:0}}but eventually\nthe people turned on it. Turned on us.\nOur creations came to be viewed as a\nthreat to the kingdom. The Sheikah\nbecame outcasts, forced into exile.\nSome, like us, chose to cast off our\ntechnological advances and strove\nto live normal lives.\nOthers fostered a hatred toward the\nkingdom that shunned them.{{5:0}} These sad\nsouls swore their allegiance to {{0:3:0000}}Ganon{{0:3:FFFF}}.\nThey now call themselves the {{0:3:0200}}Yiga Clan{{0:3:FFFF}}.\n\n\nTheir sole mission is to eliminate all who\nstand against {{0:3:0000}}Ganon{{0:3:FFFF}}.{{5:0}} Please, dear hero...\nbe careful out there.",
+      "tr": "{{3:1:0000}}Biz Sheikah kabilesi, çok eski çağlardan\nberi engin bilgeliğimizle anılırız.\n\nTeknolojimiz, yaklaşık on bin yıl önceki\nBüyük Felaket sırasında {{0:3:0000}}Ganon'u{{0:3:FFFF}}{{5:0}}\nmühürlemenin anahtarı olmuştu.\nBir dönem teknolojimiz tanrıların gücü\ndiye övüldü...{{5:0}} fakat zamanla halk ona\nsırt çevirdi. Bize de sırt çevirdi.\nEserlerimiz krallığa bir tehdit olarak\ngörülmeye başlandı. Sheikah halkı dışlandı\nve sürgüne zorlandı.\nBizim gibi kimileri, teknolojik birikimini\nbırakıp sade bir hayat sürmeyi seçti.\n\nKimileriyse kendilerini dışlayan krallığa\nkarşı kin besledi.{{5:0}} Bu zavallı ruhlar\n{{0:3:0000}}Ganon'a{{0:3:FFFF}} bağlılık yemini etti.\nŞimdi kendilerine {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} diyorlar.\n\n\nTek gayeleri, {{0:3:0000}}Ganon'un{{0:3:FFFF}} karşısında duran\nherkesi ortadan kaldırmak.{{5:0}} Lütfen aziz\nkahraman... Dışarıda çok dikkatli olun."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0004}}Though it was simple ignorance, I must\napologize again for my actions.\n\nLately the {{0:3:0200}}Yiga Clan{{0:3:FFFF}} has been stirring up\ntrouble. We are all on high alert. Still...{{5:0}}\nThat is no excuse for my behavior.\nIn any case, {{0:3:0200}}Lady Impa{{0:3:FFFF}} is waiting.{{5:0}}\nPlease come inside.{{1:5:0600020007000002}}",
+      "tr": "{{3:1:0004}}Cehaletimden kaynaklansa da davranışım\niçin bir kez daha özür dilerim.\n\nSon zamanlarda {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} ortalığı\nkarıştırıyor. Hepimiz tetikteyiz. Yine de...{{5:0}}\nBu, tavrım için bir mazeret olamaz.\nHer neyse, {{0:3:0200}}Leydi Impa{{0:3:FFFF}} sizi bekliyor.{{5:0}}\nLütfen içeri buyurun.{{1:5:0600020007000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Aren't you cold?",
+      "tr": "Üşümüyor musun?"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:010B}}No need to worry yourself.{{5:0}} Upon my\nperson, I bear the traditional Sheikah\ntribe garb.\nIt is designed to withstand any condition\nso that we may always fulfill our duties.\nRain like this is no concern at all.",
+      "tr": "{{3:1:010B}}Endişelenmenize hiç gerek yok.{{5:0}} Üzerimde\nSheikah kabilesinin geleneksel giysisini\ntaşıyorum.\nGörevimizi her koşulda yerine getirelim\ndiye her şarta dayanacak şekilde üretildi.\nBöyle bir yağmur hiç sorun değil."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}Metallic objects attract lightning.\nPlease be careful on rainy days.",
+      "tr": "{{3:1:0000}}Metal eşyalar yıldırımı çeker.\nYağmurlu günlerde lütfen dikkatli olun."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0004}}Lady Impa is waiting.\nPlease hurry inside.",
+      "tr": "{{3:1:0004}}Leydi Impa sizi bekliyor.\nLütfen bir an önce içeri geçin."
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0000}}Lady Impa has been waiting on you for a\nlong time.\n\nThere is much I would like to tell you\nas well... But first, please hurry and see\nwhat Lady Impa has to say.",
+      "tr": "{{3:1:0000}}Leydi Impa çok uzun zamandır yolunuzu\ngözlüyor.\n\nSize anlatmak istediğim pek çok şey var\nama... Önce lütfen acele edin ve Leydi\nImpa'nın söyleyeceklerini dinleyin."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0004}}Lady Impa has been waiting on you for a\nlong time.\n\nYou are the lone hope of the \nSheikah tribe... Please, hero.\nHurry to Lady Impa's side.{{1:4:040005000001}}",
+      "tr": "{{3:1:0004}}Leydi Impa çok uzun zamandır yolunuzu\ngözlüyor.\n\nSheikah kabilesinin tek umudu sizsiniz...\nLütfen ey kahraman, vakit kaybetmeden\nLeydi Impa'nın huzuruna çıkın.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "You're drenched!",
+      "tr": "Sırılsıklam olmuşsun!"
+    },
+    {
+      "label": "0005",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:070B}}Ha!{{5:0}} Is that how I appear?\n\n\n{{3:1:0000}}You know... The Sheikah tribe was once\nrenowned for its technological ingenuity.\n\nThere were even those who believed\nwe had the power of the gods at our\ncommand.\nThis outfit I wear was specially designed\nusing that very technology.\n\nIt was made to withstand any condition,\nincluding all types of weather. Even a\nlightning strike poses no threat.\nIt may look sopping wet and heavy with\nrain, but I assure you, it is dry as a bone\nand light beyond reason.",
+      "tr": "{{3:1:070B}}Ha!{{5:0}} Dışarıdan öyle mi görünüyorum?\n\n\n{{3:1:0000}}Bilirsiniz... Sheikah kabilesi bir zamanlar\nteknolojideki ustalığıyla nam salmıştı.\n\nTanrıların gücüne hükmettiğimize\ninananlar bile vardı.\n\nÜzerimdeki bu giysi de tam olarak o\nteknolojiyle özel üretildi.\n\nHer türlü hava şartı dahil her koşula\ndayanacak şekilde tasarlandı. Yıldırım\nçarpması bile tehdit oluşturmaz.\nYağmurdan sırılsıklam ve ağırlaşmış gibi\ngörünebilir ama emin olun kupkuru ve\ninanılmaz derecede hafiftir."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0016}}{{0:2:7D00}}A man?!{{5:2}}{{0:2:6400}}",
+      "tr": "{{3:1:0016}}{{0:2:7D00}}Bir erkek mi?!{{5:2}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0A08}}Huh? {{5:0}}Is that—?!{{5:0}}",
+      "tr": "{{3:1:0A08}}Ha? {{5:0}}Yoksa o-?!{{5:0}}"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0A01}}It's...{{5:0}}a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A01}}Bu...{{5:0}} bir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0000}}Could you be the hero my grandmother\ntold me about? What was his name?{{5:2}}\nLi... {{5:0}}Lin... {{5:0}}Ummm...{{5:0}}",
+      "tr": "{{3:1:0000}}Yoksa büyükannemin bana anlattığı\nkahraman siz misiniz? Adı neydi?{{5:2}}\nLi... {{5:0}}Lin... {{5:0}}Şeey...{{5:0}}"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0000}}Oh, it's not that I forgot...I'm just bad\nwith speaking.{{5:1}} As for me, my name is\nPa... {{5:0}}Paaa... {{5:0}}Paaay...{{5:0}}\nOh! {{5:1}}My name is Paya!",
+      "tr": "{{3:1:0000}}Ah, unuttuğumdan değil... Sadece konuşma\nkonusunda pek iyi değilim.{{5:1}} Benim adımsa\nPa... {{5:0}}Paaa... {{5:0}}Paaay...{{5:0}}\nAh! {{5:1}}Benim adım Paya!"
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0112}}Phew! {{0:2:5000}}{{5:1}}{{0:2:6400}}I got it out...",
+      "tr": "{{3:1:0112}}Oh be! {{0:2:5000}}{{5:1}}{{0:2:6400}}Söyleyebildim..."
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0000}}I know I should be able to say that easily,{{5:0}}\nseeing as how it's my own name and all.\n\n{{3:1:0000}}I'm so...{{5:0}}sorry.\n\n\nAnyway, my grandmother's been awaiting\nyour return ever since I was little.\n\nPlea...{{5:0}}please hurry inside. ",
+      "tr": "{{3:1:0000}}Kendi adım olduğu düşünülürse bunu\nkolayca söyleyebilmem gerekirdi, biliyorum.{{5:0}}\n\n{{3:1:0000}}Çok...{{5:0}} özür dilerim.\n\n\nHer neyse, büyükannem ben küçücük bir\nçocukken bile dönüşünüzü beklerdi.\n\nLüt...{{5:0}} lütfen hemen içeri geçin."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0A15}}AHHHH!{{5:2}}\n\n\nMaster...{{5:0}}Master Link!{{5:0}} You...{{5:0}}you're very\nclose to me right now!{{5:2}} I just...\n\nMy...{{5:0}}my grandmother is waiting for you\nat her abode.{{5:0}} Please hurry to her!",
+      "tr": "{{3:1:0A15}}AAAAH!{{5:2}}\n\n\nEfendi...{{5:0}} Efendi Link!{{5:0}} Şu...{{5:0}} şu an bana\nfazlasıyla yakınsınız!{{5:2}} Ben şey...\n\nBü...{{5:0}} büyükannem hanesinde sizi bekliyor.{{5:0}}\nLütfen bir an önce yanına gidin!"
+    },
+    {
+      "label": "near00",
+      "en": "Whoa!",
+      "tr": "Ay!"
+    },
+    {
+      "label": "near01",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "near03",
+      "en": "Waaaaah...",
+      "tr": "Aaaah..."
+    }
+  ]
+}

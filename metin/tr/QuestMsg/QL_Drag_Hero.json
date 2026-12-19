@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Drag_Hero.msbt",
+  "entries": [
+    {
+      "label": "QL_Drag_Hero_Name",
+      "en": "Forbidden City Entry",
+      "tr": "Yasak Şehre Giriş"
+    },
+    {
+      "label": "QL_Drag_Hero_Desc",
+      "en": "You heard of a man at the Kara Kara Bazaar\nwho found a way to sneak into Gerudo Town,\na place men are forbidden from entering.\n\nTry and locate some people who know\nhis whereabouts.",
+      "tr": "Kara Kara Çarşısı'nda, erkeklerin girmesinin\nyasak olduğu Gerudo Kasabası'na gizlice\ngirmenin yolunu bulan bir adamın adını duydun.\n\nOnun nerede olduğunu bilen kişileri bulmaya\nçalış."
+    },
+    {
+      "label": "QL_Drag_Hero_Step1",
+      "en": "You were able to find the man who snuck into\nGerudo Town, and you got a Gerudo outfit\nfrom him.\n\nPut that on and you'll be able to pass\nfor a woman while you're wearing it...",
+      "tr": "Gerudo Kasabası'na gizlice giren adamı bulmayı\nbaşardın ve ondan bir Gerudo kıyafeti aldın.\n\nBunu giydiğin sürece kadın kılığında kasabaya\ngirebileceksin..."
+    },
+    {
+      "label": "QL_Drag_Hero_Finish",
+      "en": "You snuck into Gerudo Town successfully!\n\nYou were able to fool the town guards by\ndisguising yourself in a Gerudo outfit.",
+      "tr": "Gerudo Kasabası'na gizlice girmeyi başardın!\n\nGerudo kıyafetiyle kılık değiştirerek kasaba\nmuhafızlarını kandırmayı becerdin."
+    }
+  ]
+}

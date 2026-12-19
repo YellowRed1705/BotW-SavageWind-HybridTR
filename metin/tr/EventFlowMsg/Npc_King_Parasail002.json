@@ -1,0 +1,270 @@
+{
+  "file": "EventFlowMsg/Npc_King_Parasail002.msbt",
+  "entries": [
+    {
+      "label": "Appear01",
+      "en": "{{3:1:0001}}My, my...{{5:1}} It would seem we have\nquite the enigma here.",
+      "tr": "{{3:1:0001}}Vay, vay...{{5:1}} Görünüşe göre karşımızda\nbüyük bir muamma var."
+    },
+    {
+      "label": "Appear02",
+      "en": "{{3:1:000D}}This tower and others just like it\nhave erupted across the land,\none after another.\nIt is almost as though...{{5:1}}a long-dormant\npower has awoken quite suddenly.",
+      "tr": "{{3:1:000D}}Bu kule ve tıpkı bunun gibiler, diyarın\ndört bir yanında birbiri ardına yerden\nyükseldi.\nSanki...{{5:1}} uzun süredir uykuda olan bir\ngüç aniden uyanmış gibi."
+    },
+    {
+      "label": "Appear03",
+      "en": "{{3:1:0001}}If you do not mind me asking...\nDid anything...{{5:1}}odd occur while\nyou were atop that tower?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Sormamın bir sakıncası yoksa...\nO kulenin tepesindeyken...{{5:1}} tuhaf bir\nşey oldu mu?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I heard a voice.",
+      "tr": "Bir ses duydum."
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Appear04",
+      "en": "{{4:1:09CD}}Well now! {{5:1}}A voice, you say?",
+      "tr": "{{4:1:09CD}}Vay canına! {{5:1}}Bir ses demek?"
+    },
+    {
+      "label": "Appear05",
+      "en": "{{4:1:02CD}}You need not conceal the truth from me.\nTruth be told, I saw the whole thing\nunfold from afar.",
+      "tr": "{{4:1:02CD}}Gerçeği benden saklamana gerek yok.\nDoğrusunu söylemek gerekirse, olan\nbiteni uzaktan izledim."
+    },
+    {
+      "label": "Appear06",
+      "en": "Although I could not hear anything, I did\nsee you react as if you heard something\ncoming from the direction of the castle...",
+      "tr": "Hiçbir şey duyamasam da kale yönünden\ngelen bir şeye kulak kabartır gibi tepki\nverdiğini gördüm..."
+    },
+    {
+      "label": "Appear07",
+      "en": "{{4:1:07CD}}Hit the nail on the head, did I?",
+      "tr": "{{4:1:07CD}}Tam isabet, değil mi?"
+    },
+    {
+      "label": "Appear08",
+      "en": "{{3:1:0001}}And did you happen to recognize this\nmysterious voice?{{1:4:020003000001}}",
+      "tr": "{{3:1:0001}}Peki bu gizemli sesi tanıdın mı?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0003",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Appear09",
+      "en": "{{4:1:0BCD}}I see.{{5:1}} Well, that is unfortunate.",
+      "tr": "{{4:1:0BCD}}Anlıyorum.{{5:1}} Bu üzücü."
+    },
+    {
+      "label": "Appear10",
+      "en": "{{4:1:0BCD}}It seems I have some work to do as far as\nearning your trust goes. {{5:1}}I suppose that is\nunderstandable.",
+      "tr": "{{4:1:0BCD}}Görünüşe göre güvenini kazanmak için\nbiraz daha çabalamam gerekecek. {{5:1}}\nSanırım bu anlaşılabilir bir durum."
+    },
+    {
+      "label": "Appear11",
+      "en": "I assume you caught sight of that\natrocity enshrouding the castle.",
+      "tr": "Kaleyi saran o dehşet verici şeyi\ngördüğünü varsayıyorum."
+    },
+    {
+      "label": "Appear12",
+      "en": "{{3:1:0005}}That...{{5:2}}is {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}.{{5:1}}\nOne hundred years ago, that vile entity \nbrought the kingdom of {{0:3:0200}}Hyrule {{0:3:FFFF}}to ruin.\nIt appeared suddenly{{5:0}} and destroyed\neverything in its path. So many innocent\nlives were lost in its wake.\nFor a century, the very symbol of our\nkingdom, Hyrule Castle, has managed\nto contain that evil. {{5:1}}But just barely.\nThere it festers, building its strength for\nthe moment it will unleash its blight upon\nthe land once again.\nIt would appear that moment is fast\napproaching...",
+      "tr": "{{3:1:0005}}O...{{5:2}} {{0:3:0000}}Felaket Ganon{{0:3:FFFF}}.{{5:1}}\nYüz yıl önce o alçak varlık {{0:3:0200}}Hyrule{{0:3:FFFF}}\nkrallığını harabeye çevirdi.\nAnsızın ortaya çıktı{{5:0}} ve yoluna çıkan her\nşeyi yok etti. Ardında sayısız masum\ncan bıraktı.\nBir asırdır krallığımızın simgesi olan\nHyrule Kalesi o kötülüğü zapt etmeyi\nbaşardı. {{5:1}}Ama zar zor.\nOrada pusuda bekliyor, belasını bu\ndiyara bir kez daha salacağı an için\ngüç topluyor.\nGörünüşe göre o an hızla yaklaşıyor..."
+    },
+    {
+      "label": "Appear13",
+      "en": "{{3:1:0004}}I must ask you, courageous one...{{5:1}}\nDo you intend to make your way to\nthe castle?{{1:4:040005000001}}",
+      "tr": "{{3:1:0004}}Sana sormam gerek, cesur genç...{{5:1}}\nKaleye gitmeye niyetin var mı?{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "I do.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0005",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Appear14",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}I had a feeling you would say that.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Böyle diyeceğini tahmin etmiştim."
+    },
+    {
+      "label": "Appear15",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}You need not say a word.{{5:1}} Your eyes\nreveal the determination within.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Tek kelime etmene gerek yok.{{5:1}} Gözlerin\niçindeki kararlılığı ele veriyor."
+    },
+    {
+      "label": "Appear16",
+      "en": "{{3:1:0001}}Here, on this isolated plateau, {{5:0}}we are\nsurrounded on all sides by steep cliffs,\nwith no way down.",
+      "tr": "{{3:1:0001}}Burada, bu ıssız platoda, {{5:0}}dört bir\nyanımız sarp uçurumlarla çevrili;\naşağı inecek yol yok."
+    },
+    {
+      "label": "Appear17",
+      "en": "If you were to try to jump off, well...{{5:1}}\nno death could be more certain.{{5:1}}\nOr more foolish.",
+      "tr": "Atlamaya kalkışırsan, eh...{{5:1}} bundan\ndaha kesin bir ölüm olamaz.{{5:1}}\nYa da daha aptalca bir ölüm."
+    },
+    {
+      "label": "Appear18",
+      "en": "{{3:1:0004}}Of course, if you had a paraglider\nlike mine, that would be quite\nanother story.{{1:4:060007000002}}",
+      "tr": "{{3:1:0004}}Tabii benimki gibi bir planörün olsaydı,\no zaman iş değişirdi.{{1:4:060007000002}}"
+    },
+    {
+      "label": "0006",
+      "en": "Hand it over!",
+      "tr": "Ver onu bana!"
+    },
+    {
+      "label": "0007",
+      "en": "Paraglider?",
+      "tr": "Planör mü?"
+    },
+    {
+      "label": "Appear19",
+      "en": "{{3:1:070A}}Oho!{{5:1}} Certainly! Why not?{{5:0}}{{3:1:0001}} But there is no\nsuch thing as a free item in this world,\nyou know.",
+      "tr": "{{3:1:070A}}Oho!{{5:1}} Elbette! Neden olmasın?{{5:0}}{{3:1:0001}} Ama bu\ndünyada bedava eşya diye bir şey\nyoktur, bilirsin."
+    },
+    {
+      "label": "Appear20",
+      "en": "{{3:1:070A}}Oho! Piqued your interest, have I?{{5:1}}\nYes, I didn't come soaring down here\non my own feathery wings, you know!\n{{3:1:0105}}Worry not—I will happily agree to give\nyou my paraglider.{{5:1}} But not for nothing.",
+      "tr": "{{3:1:070A}}Oho! İlgini çektim, değil mi?{{5:1}} Evet,\nburaya kendi kanatlarımla süzülerek\ninmedim herhalde!\n{{3:1:0105}}Merak etme, planörümü sana memnuniyetle\nveririm.{{5:1}} Ama karşılıksız değil."
+    },
+    {
+      "label": "Appear21",
+      "en": "{{4:1:0ECD}}Let's see now...\n\n\nHow about I trade it for a bit of treasure\nthat slumbers nearby?",
+      "tr": "{{4:1:0ECD}}Bakalım...\n\n\nYakınlarda uyuyan küçük bir hazineyle\ntakas etmeye ne dersin?"
+    },
+    {
+      "label": "Appear22",
+      "en": "{{4:1:00CD}}Come. Let me show you something.",
+      "tr": "{{4:1:00CD}}Gel. Sana bir şey göstereyim."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0009}}Don't be hasty now. Just follow me.",
+      "tr": "{{3:1:0009}}Acele etme. Sadece beni takip et."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0004}}Do you see that structure there?\nThe one shining with a strange light?",
+      "tr": "{{3:1:0004}}Şuradaki yapıyı görüyor musun?\nTuhaf bir ışıkla parlayanı?"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}It began glowing at the exact moment\nthose towers rose up from the ground.",
+      "tr": "{{3:1:0001}}O kuleler yerden yükseldiği tam o anda\nparlamaya başladı."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}I would think such a place might house\nsome sort of treasure, wouldn't you?",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Böyle bir yerde bir tür hazine saklıdır\ndiye düşünüyorum, sen ne dersin?"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0002}}I want you to go there and fetch me\nany treasure you find inside.",
+      "tr": "{{3:1:0002}}Oraya gidip içeride bulduğun hazineyi\nbana getirmeni istiyorum."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0002}}I want you to go to that shrine there and\nfetch me any treasure you find inside.{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0002}}Şuradaki tapınağa gidip içeride bulduğun\nhazineyi bana getirmeni istiyorum.{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "1000",
+      "en": "And you are?",
+      "tr": "Peki sen kimsin?"
+    },
+    {
+      "label": "1001",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0004}}Go on! Fetch me any treasure you find\ninside that shrine.",
+      "tr": "{{3:1:0004}}Hadi! O tapınağın içinde bulduğun\nhazineyi bana getir."
+    },
+    {
+      "label": "Anataha00",
+      "en": "{{4:1:04CD}}Only now you want to know who I am?!{{5:1}}\nWell...{{5:0}}I'm just an old man. One who has\nroamed this land for a long, long time.",
+      "tr": "{{4:1:04CD}}Kim olduğumu ancak şimdi mi merak\nettim?!{{5:1}} Eh...{{5:0}} Ben sadece yaşlı bir\nadamım. Bu toprakları uzun zamandır gezen biri."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}Treasure for the {{0:3:0200}}paraglider{{0:3:FFFF}}.\nA fair exchange, I believe.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Planör{{0:3:FFFF}} karşılığında hazine.\nAdil bir takas bence."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0001}}I am looking forward to your\nsuccessful return.",
+      "tr": "{{3:1:0001}}Başarıyla dönmeni sabırsızlıkla\nbekliyorum."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir o?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcacık..."
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hım..."
+    }
+  ]
+}

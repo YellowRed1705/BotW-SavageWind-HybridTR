@@ -1,0 +1,325 @@
+{
+  "file": "EventFlowMsg/Npc_Zora002.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "How's business?",
+      "tr": "İşler nasıl?"
+    },
+    {
+      "label": "0001",
+      "en": "I want to sell.",
+      "tr": "Satış yapacağım."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}This is our general store, {{5:0}}the Coral Reef!\nHere we have {{0:3:0200}}swift violets {{0:3:FFFF}}that will help\nyou run faster if you cook and eat 'em.\nWe also carry arrows for travelers.{{5:2}}\nIf you see something you like,\njust go grab it from the table.\n{{3:1:0418}}Oh! {{5:0}}Unless you have some other\nbusiness with me?{{1:8:010000000300000000000000020000000003}}",
+      "tr": "{{3:1:0102}}Burası bizim genel eşya dükkanımız,{{5:0}}\nMercan Resifi! Pişirip yediğinde daha hızlı\nkoşmanı sağlayan {{0:3:0200}}hızlı menekşelerimiz {{0:3:FFFF}}var.\nGezginler için ok da bulunduruyoruz.{{5:2}}\nBeğendiğin bir şey görürsen masadan\nalman yeterli.\n{{3:1:0418}}Aa! {{5:0}}Yoksa benimle başka bir işin mi\nvardı?{{1:8:010000000300000000000000020000000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Oh, hello!",
+      "tr": "{{3:1:0102}}Aa, merhaba!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}Good evening!",
+      "tr": "{{3:1:0102}}İyi akşamlar!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0101}}Did you need me for something?{{1:8:010000000300000000000000020000000003}}",
+      "tr": "{{3:1:0101}}Benden bir isteğin mi vardı?{{1:8:010000000300000000000000020000000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0109}}Not bad!\n\n\n{{3:1:0500}}Or...{{5:0}}I'd like to say that, but it actually\nhasn't been that great lately.\n\nOur goods are mostly for travelers...{{5:0}}\nbut we haven't been getting too many\nof those around here lately.",
+      "tr": "{{3:1:0109}}Fena değil!\n\n\n{{3:1:0500}}Yani...{{5:0}} öyle demek isterdim ama son\nzamanlarda işler pek de parlak gitmiyor.\n\nMallarımız çoğunlukla gezginlere hitap\nediyor...{{5:0}} gelgelelim son günlerde buralara\npek gezgin uğramaz oldu."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0511}}Things haven't been so great lately...",
+      "tr": "{{3:1:0511}}Son zamanlarda işler pek iyi gitmiyor..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0118}}Come back soon!",
+      "tr": "{{3:1:0118}}Yine bekleriz!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0118}}Thanks! {{5:0}}Be careful if you go out\nafter dark!",
+      "tr": "{{3:1:0118}}Teşekkürler! {{5:0}}Hava karardıktan sonra\ndışarı çıkacaksan dikkatli ol!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0118}}Not bad!\n\n\nWith this break in the bad weather,{{5:0}}\nit looks like we're finally getting\nmore tourists around here.",
+      "tr": "{{3:1:0118}}Fena değil!\n\n\nKötü havanın dağılmasıyla birlikte{{5:0}}\nsonunda buralara yeniden daha fazla\nturist gelmeye başladı."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B0C}}*sigh*{{5:0}} At this rate, {{5:0}}we may have to close\nour doors like the armor shop did...",
+      "tr": "{{3:1:0B0C}}*iç çeker*{{5:0}} Böyle giderse{{5:0}} biz de zırh\ndükkanı gibi kepenk indirmek zorunda\nkalabiliriz..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0101}}Need anything else?{{1:8:010000000300000000000000020000000003}}",
+      "tr": "{{3:1:0101}}Başka bir arzunuz var mı?{{1:8:010000000300000000000000020000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0101}}At this rate, {{5:0}}it looks like we won't have to\nclose our doors like the armor shop did!",
+      "tr": "{{3:1:0101}}Böyle giderse{{5:0}} zırh dükkanı gibi kepenk\nindirmemize gerek kalmayacak gibi\ngörünüyor!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0109}}Yes, I'm getting along just fine...\nsomehow.",
+      "tr": "{{3:1:0109}}Evet, zar zor idare edip gidiyoruz\nişte."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:010B}}This is our general store, the Coral Reef.{{5:0}}\nIf you are in the market for fresh fish,{{5:0}}\nyou have come to the right place!\nI have already told you that we carry\narrows,{{5:0}} but you should know the only\nones we can't sell are {{0:3:0200}}shock arrows{{0:3:FFFF}}.\n{{3:1:0B0D}}We Zora are a water-dwelling people,{{5:1}}\nso we're weak to electricity...",
+      "tr": "{{3:1:010B}}Burası bizim dükkanımız, Mercan Resifi.{{5:0}}\nTaze balık arıyorsan{{5:0}} tam yerine geldin!\n\nOk sattığımızı zaten söylemiştim{{5:0}} ama\nsatamadığımız tek ok türünün {{0:3:0200}}elektrik oku{{0:3:FFFF}}\nolduğunu bilmelisin.\n{{3:1:0B0D}}Biz Zoralar suda yaşayan bir halkız,{{5:1}}\nbu yüzden elektriğe karşı dayanıksızız..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0110}}You just went and bought all of them,\ndid you?{{5:2}} I'll be sure to stock up soon!",
+      "tr": "{{3:1:0110}}Hepsini silip süpürdün demek, ha?{{5:2}}\nYakında mutlaka yeni mal getireceğim!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:010A}}Thank you for that spending spree!{{5:0}}\nYou cleaned us out, so I'll restock.",
+      "tr": "{{3:1:010A}}Bu cömert alışveriş için teşekkürler!{{5:0}}\nRafları boşalttığına göre yeniden mal\ndizeceğim."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0109}}Thank you very much!{{5:2}} I see we\nran out of some items. {{5:0}}I'm working\non replenishing our stock here!",
+      "tr": "{{3:1:0109}}Çok teşekkür ederim!{{5:2}} Bazı ürünlerimiz\ntükenmiş görünüyor. {{5:0}}Stoklarımızı\nyenilemek için çalışıyorum!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:010B}}Thank you for buying so much!{{5:0}}\nBe sure to come back soon when\nwe've restocked!",
+      "tr": "{{3:1:010B}}Bu kadar çok alışveriş yaptığın için\nteşekkürler!{{5:0}} Stoklarımızı yenilediğimizde\nyine uğra mutlaka!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0104}}Certainly.{{5:2}} What would you like to sell?",
+      "tr": "{{3:1:0104}}Elbette.{{5:2}} Ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{4:3}}How about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}? Is that OK?{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl? Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0104}}Thank you.{{5:2}} Do you have anything else\nto sell?",
+      "tr": "{{3:1:0104}}Teşekkür ederim.{{5:2}} Satmak istediğin başka\nbir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0104}}Understood.{{5:2}} Would you like me to take\nanything else off your hands?",
+      "tr": "{{3:1:0104}}Anlaşıldı.{{5:2}} Elinden çıkarmak istediğin\nbaşka bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:0104}}Thanks!",
+      "tr": "{{3:1:0104}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:010B}}Yes, OK then...{{5:2}} Is there anything else\nyou would like to sell?",
+      "tr": "{{3:1:010B}}Pekala o halde...{{5:2}} Satmak istediğin\nbaşka bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:000C}}Oh, really? That's too bad.",
+      "tr": "{{3:1:000C}}Aa, öyle mi? Yazık oldu."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0101}}I'll buy anything you want to sell.",
+      "tr": "{{3:1:0101}}Satmak istediğin her şeyi alırım."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0101}}What do you have for me?",
+      "tr": "{{3:1:0101}}Benim için neyin var bakalım?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0101}}Take your time.",
+      "tr": "{{3:1:0101}}Acele etme, rahatça seç."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0101}}What would you like to sell?",
+      "tr": "{{3:1:0101}}Ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "{{3:1:0101}}What would you like to buy?",
+      "tr": "{{3:1:0101}}Ne satın almak istersin?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{3:1:000C}}I'm sorry...{{5:0}} We're all sold out of that.",
+      "tr": "{{3:1:000C}}Üzgünüm...{{5:0}} Ondan hiç kalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{3:1:0010}}Oh...{{5:0}} I'm sorry. It would seem you don't\nhave enough rupees...",
+      "tr": "{{3:1:0010}}Ah...{{5:0}} Üzgünüm. Görünüşe göre yeterli\nrupin yok..."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{3:1:0010}}Oh...{{5:2}} It looks like your inventory is full.\n\n\nYou can sell whatever you don't need,\nor you can throw some stuff away.{{5:0}}\nPlease come back when you're ready.",
+      "tr": "{{3:1:0010}}Ah...{{5:2}} Çantan tamamen dolmuş görünüyor.\n\n\nİhtiyacın olmayan şeyleri satabilir ya da\nbir kısmını atabilirsin.{{5:0}} Hazır olduğunda\nlütfen tekrar gel."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "{{4:3}}You want to buy this, then?{{1:4:7E157F150001}}",
+      "tr": "{{4:3}}Bunu satın almak istiyorsun, değil mi?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{3:1:010B}}Thank you for your business!",
+      "tr": "{{3:1:010B}}Alışverişin için teşekkür ederim!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{3:1:0109}}Please come again!",
+      "tr": "{{3:1:0109}}Yine beklerim!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{3:1:0104}}Thank you very much!",
+      "tr": "{{3:1:0104}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{3:1:0104}}Thanks for your business!",
+      "tr": "{{3:1:0104}}Alışverişin için teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{3:1:0104}}We have a fine selection of items here,\nso please take your time looking around.",
+      "tr": "{{3:1:0104}}Burada harika ürünlerimiz var,\nlütfen acele etmeden göz at."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{4:3}}You want to sell this, right? How many\ndo you want to sell?{{1:5:7C1584157F150002}}",
+      "tr": "{{4:3}}Bunu satmak istiyorsun, değil mi?\nKaç tane satacaksın?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{4:3}}I'd say {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} amounts to{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}...{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder...{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0010}}My sincerest apologies...{{5:2}}\nI cannot buy that from you.",
+      "tr": "{{3:1:0010}}Çok özür dilerim...{{5:2}}\nBunu senden satın alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0010}}I'm so sorry...{{5:2}}but could you possibly\nremove that article of clothing before\nyou try to sell it to me?",
+      "tr": "{{3:1:0010}}Çok üzgünüm...{{5:2}} ama bana satmaya\nçalışmadan önce üzerindeki o giysiyi\nçıkarabilir misin?"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "{{4:3}}How many?{{1:5:7E1583157F150002}}",
+      "tr": "{{4:3}}Kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{4:3}}Just one, right?{{5:0}}\nHow about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}Sadece bir tane, değil mi?{{5:0}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} ne dersin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "{{4:3}}All of them? That will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}Hepsi mi? Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "{{4:3}}All of them?{{5:2}} That will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}Hepsini mi?{{5:2}} Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "That comes to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that\nacceptable?{{1:4:7C157D150001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} yapıyor.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_51",
+      "en": "How many do you need?{{1:5:7E1583157F150002}}",
+      "tr": "Kaç tane lazım?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_52",
+      "en": "{{3:1:0000}}I think {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} will come to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{3:1:0101}}Oh, did you change your mind?",
+      "tr": "{{3:1:0101}}Aa, fikrini mi değiştirdin?"
+    },
+    {
+      "label": "Com_Talk_54",
+      "en": "{{3:1:0010}}I'm so sorry...{{5:2}} I must inform you that\nyou don't have enough rupees.",
+      "tr": "{{3:1:0010}}Çok üzgünüm...{{5:2}} Yeterli rupin olmadığını\nbildirmek zorundayım."
+    },
+    {
+      "label": "Com_Talk_55",
+      "en": "{{3:1:0010}}Your pouch is full...{{5:2}} If there's anything\nyou don't need, I'd be happy to take it\noff your hands.",
+      "tr": "{{3:1:0010}}Çantan dolu...{{5:2}} İhtiyacın olmayan bir şey\nvarsa senden satın almaktan memnuniyet\nduyarım."
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}Just one, right?{{5:2}} If so, that will\nbe {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}Sadece bir tane, değil mi?{{5:2}} Öyleyse\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5502",
+      "en": "Buy.",
+      "tr": "Satın al."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/Npc_LakeSideHatago006.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}Did you need something?{{5:0}}\nWell, I'm going to sleep now.\nSee you tomorrow.",
+      "tr": "{{3:1:0006}}Bir şey mi lazımdı?{{5:0}}\nBen artık yatmaya gidiyorum.\nYarın görüşürüz."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0021}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Rain...{{5:0}}\nBut I'm safe {{5:0}}thanks to you!",
+      "tr": "{{3:1:0000}}Yağmur...{{5:0}}\nAma senin sayende{{5:0}} güvendeyim!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Did you check out the falls at\nLake Floria?{{5:0}} There are 10 different falls\nthere, big and small!\nEach one is unique and absolutely worth\na look.",
+      "tr": "{{3:1:0000}}Floria Gölü'ndeki şelaleleri gördün mü?{{5:0}}\nOrada irili ufaklı 10 farklı şelale var!\n\nHer biri eşsiz, kesinlikle görülmeye\ndeğer."
+    }
+  ]
+}

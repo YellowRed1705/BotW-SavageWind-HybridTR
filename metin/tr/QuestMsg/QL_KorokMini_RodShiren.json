@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_KorokMini_RodShiren.msbt",
+  "entries": [
+    {
+      "label": "QL_KorokMini_RodShiren_Name",
+      "en": "A Freezing Rod",
+      "tr": "Dondurucu Asa"
+    },
+    {
+      "label": "QL_KorokMini_RodShiren_Desc",
+      "en": "Kula asked you to show him a \"rod with the\npower of ice.\" {{0:3:0200}}Ice Wizzrobes {{0:3:FFFF}}are known to\ncarry them.",
+      "tr": "Kula senden ona \"buz gücüne sahip bir asa\"\ngöstermeni istedi. {{0:3:0200}}Buz Wizzrobelarının{{0:3:FFFF}}\nbu asaları taşıdığı biliniyor."
+    },
+    {
+      "label": "QL_KorokMini_RodShiren_Finish",
+      "en": "You showed Kula a rod that harnesses the\npower of ice!\n\nThe magical rod you now have can send blasts\nof ice at monsters to freeze them solid. It should\nbe very handy in battle.",
+      "tr": "Kula'ya buzun gücünü kullanan bir asa\ngösterdin!\n\nArtık elindeki bu büyülü asa canavarlara buz\ndalgaları göndererek onları kaskatı dondurabilir.\nSavaşta çok işine yarayacaktır."
+    }
+  ]
+}

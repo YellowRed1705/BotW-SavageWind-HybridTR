@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_My_Hero.msbt",
+  "entries": [
+    {
+      "label": "QL_My_Hero_Name",
+      "en": "My Hero",
+      "tr": "Benim Kahramanım"
+    },
+    {
+      "label": "QL_My_Hero_Desc",
+      "en": "Aliza waits for the hero's return around a stable\nat the edge of the plain. She says that she'll\nknow him by the {{0:3:0000}}sword of legend {{0:3:FFFF}}he carries.",
+      "tr": "Aliza, ovanın kıyısındaki bir ahırın çevresinde\nkahramanın dönüşünü bekliyor. Onu taşıdığı\n{{0:3:0000}}efsanevi kılıçtan{{0:3:FFFF}} tanıyacağını söylüyor."
+    },
+    {
+      "label": "QL_My_Hero_Finish",
+      "en": "Aliza was waiting for the hero's return around a\nstable at the plain's edge. When you showed\nher the Master Sword, she acknowledged you\nas the one she had been waiting for.",
+      "tr": "Aliza, ovanın kıyısındaki bir ahırın çevresinde\nkahramanın dönüşünü bekliyordu. Ona Usta Kılıç'ı\ngösterdiğinde beklediği kişinin sen olduğunu\nkabul etti."
+    }
+  ]
+}

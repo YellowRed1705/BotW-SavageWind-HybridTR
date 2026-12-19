@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_026.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}Well, I'll be.{{5:0}} I survived!{{5:1}} You young folks\nnowadays certainly are a capable bunch.",
+      "tr": "{{3:1:0112}}Vay canına.{{5:0}} Hayatta kaldım!{{5:1}} Şimdiki\ngençler gerçekten çok becerikli."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}Rescued by a youngster, yet again.{{5:0}}\nThank you kindly!",
+      "tr": "{{3:1:010B}}Yine bir genç tarafından kurtarıldım.{{5:0}}\nÇok teşekkür ederim!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0510}}You know, I've been around them my \nwhole life, {{5:0}}but I just can't cotton to\nmonsters.",
+      "tr": "{{3:1:0510}}Biliyor musun, ömrüm boyunca etrafımda\noldular{{5:0}} ama şu canavarlara bir türlü\nısınamadım."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:030C}}Well, thank you,{{5:0}} but it'd sure be a shame\nif someone like you, in the prime of your\nlife, got hurt helping this old-timer.",
+      "tr": "{{3:1:030C}}Teşekkürler{{5:0}} ama hayatının baharında\nsenin gibi birinin bu ihtiyara yardım\nederken incinmesine çok üzülürdüm."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0512}}You aren't hurt, are you?{{5:1}} I think I pulled\nthrough all right.",
+      "tr": "{{3:1:0512}}Yaralanmadın, değil mi?{{5:1}} Ben sağ\nsalim atlattım galiba."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0112}}Imagine the irony—me, a doctor making\nmy rounds, almost wound up needing\none! {{5:1}}Thanks so much for your help.",
+      "tr": "{{3:1:0112}}Şu işe bak, hasta ziyaretine giden bir\ndoktor olarak az kalsın doktora muhtaç\nkalıyordum! {{5:1}}Yardımın için çok sağ ol."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0920}}Oof...{{5:0}} *pant...*{{5:0}} I think I'm done for...",
+      "tr": "{{3:1:0920}}Of...{{5:0}} *nefes nefese...*{{5:0}} İşim bitti\ngaliba..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0920}}Heart palpitations, shortness of breath...{{5:1}}\nAh, me...{{5:1}} Looks like I need to start taking\nmy own advice. Heal thyself, physician!",
+      "tr": "{{3:1:0920}}Kalp çarpıntısı, nefes darlığı...{{5:1}}\nAh, ah...{{5:1}} Kendi tavsiyelerimi dinlemeye\nbaşlamalıyım. Hekim, önce kendini iyileştir!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030C}}Hmm...{{5:1}} I need to look after my horse.",
+      "tr": "{{3:1:030C}}Hım...{{5:1}} Atıma göz kulak olmam gerek."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:030C}}I'm going to be late for my rounds,{{5:0}} but\nit can't be helped.",
+      "tr": "{{3:1:030C}}Hasta ziyaretlerime geç kalacağım,{{5:0}}\nama elimden bir şey gelmez."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:042A}}A Guardian!{{5:0}} Get out of here! Quickly!",
+      "tr": "{{3:1:042A}}Bir Muhafız!{{5:0}} Buradan uzaklaş! Çabuk!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0100}}I don't have much to offer you, but{{5:0}}\nplease, take this as thanks.",
+      "tr": "{{3:1:0100}}Sana verecek çok şeyim yok ama{{5:0}}\nlütfen bunu teşekkürüm olarak kabul et."
+    },
+    {
+      "label": "Near00",
+      "en": "Got a fever?",
+      "tr": "Ateşin mi var?"
+    },
+    {
+      "label": "Near01",
+      "en": "Got a cough?",
+      "tr": "Öksürüğün mü var?"
+    },
+    {
+      "label": "Near02",
+      "en": "Broken bones?",
+      "tr": "Kırık kemik mi?"
+    },
+    {
+      "label": "Near03",
+      "en": "Feeling woozy?",
+      "tr": "Başın mı dönüyor?"
+    },
+    {
+      "label": "Near04",
+      "en": "Don't catch cold!",
+      "tr": "Üşütme sakın!"
+    },
+    {
+      "label": "MSG_Rane_00",
+      "en": "{{3:1:0000}}Wetland Stable can wait 'til later.{{5:0}} Right\nnow, I'm headed for the Riverside Stable.\n\nAs a doctor, I spend a lot of time on the\nroad,{{5:0}} making the rounds, visiting the\nsick.",
+      "tr": "{{3:1:0000}}Sulak Alan Ahırı sonra da olur.{{5:0}} Şu an\nNehir Kenarı Ahırı'na gidiyorum.\n\nBir doktor olarak yollarda çok vakit\ngeçiriyorum,{{5:0}} dolaşıp hastaları ziyaret\nediyorum."
+    },
+    {
+      "label": "MSG_Rane_00_1",
+      "en": "{{3:1:0000}}I'm headed for the Riverside Stable. As a\ndoctor, I spend a lot of time on the road,{{5:0}}\nmaking the rounds, visiting the sick.",
+      "tr": "{{3:1:0000}}Nehir Kenarı Ahırı'na gidiyorum. Bir\ndoktor olarak yollarda çok vakit\ngeçiriyorum,{{5:0}} hastaları ziyaret ediyorum."
+    },
+    {
+      "label": "MSG_Rane_01",
+      "en": "{{3:1:0000}}As a doctor, I was struck to the core\nwhen I heard there was a medicine\nthat could cure all kinds of sicknesses.\n{{3:1:0500}}It's called {{0:3:0000}}Naydra's scale{{0:3:FFFF}}, and my\nresearch suggests it's connected to the\nattendant to a sacred fountain...",
+      "tr": "{{3:1:0000}}Bir doktor olarak her türlü hastalığı\niyileştirebilen bir ilaç olduğunu\nduyunca kalbimden vuruldum.\n{{3:1:0500}}Adı {{0:3:0000}}Naydra'nın pulu{{0:3:FFFF}}, araştırmalarıma\ngöre kutsal bir pınarın hizmetkarıyla\nbağlantılı..."
+    },
+    {
+      "label": "MSG_Rane_01_1",
+      "en": "{{3:1:0500}}{{0:3:0000}}Naydra's scale{{0:3:FFFF}} is a powerful medicine\nthat stories say is connected to the\nattendant to a sacred fountain...",
+      "tr": "{{3:1:0500}}{{0:3:0000}}Naydra'nın pulu{{0:3:FFFF}} hikayelere göre kutsal\nbir pınarın hizmetkarıyla bağlantılı,\ngüçlü bir ilaç..."
+    },
+    {
+      "label": "MSG_Rane_02",
+      "en": "{{3:1:0000}}I once overheard a court secret of the\nroyal family in the course of doing my\nrounds...{{5:0}}{{5:2}}\nIf you startle a Cucco, it'll lay an egg!{{5:1}}\n{{3:1:0100}}...Wait, that's not a court secret.{{5:0}} It's\na Cuccourt secret.",
+      "tr": "{{3:1:0000}}Bir keresinde hasta ziyaretindeyken\nkraliyet sarayının bir sırrına kulak\nmisafiri oldum...{{5:0}}{{5:2}}\nBir Cucco'yu korkutursan yumurtlar!{{5:1}}\n{{3:1:0100}}...Dur, bu saray sırrı değil.{{5:0}} Bu\nbir tavuk kümesi sırrı."
+    },
+    {
+      "label": "MSG_Rane_02_1",
+      "en": "{{3:1:010B}}If you startle a Cucco, it'll lay an egg!{{5:1}}\n{{5:0}}It's a Cuccourt secret.",
+      "tr": "{{3:1:010B}}Bir Cucco'yu korkutursan yumurtlar!{{5:1}}\n{{5:0}}Bu bir tavuk kümesi sırrı."
+    },
+    {
+      "label": "MSG_Rane_03",
+      "en": "{{3:1:0504}}I may have already told you this, but...{{5:0}}\nThere is a legend about three sacred\nsprings...{{5:1}}\n{{3:1:0000}}They can be found in Mount Lanayru,\nFaron Woods, and the Eldin Mountains.{{5:0}}\nThe stories all say the same thing...\nThat these springs call to dragon scales.{{5:0}}\nAlthough what that means, no one has\nyet been able to decipher.",
+      "tr": "{{3:1:0504}}Bunu sana daha önce söylemiş olabilirim\nama...{{5:0}} Üç kutsal pınar hakkında bir\nefsane var...{{5:1}}\n{{3:1:0000}}Lanayru Dağı'nda, Faron Ormanı'nda ve\nEldin Dağları'nda bulunurlarmış.{{5:0}}\nHikayelerin hepsi aynı şeyi söyler...\nBu pınarlar ejderha pullarına seslenirmiş.{{5:0}}\nAma bunun ne anlama geldiğini henüz\nkimse çözememiş."
+    },
+    {
+      "label": "MSG_Rane_03_1",
+      "en": "{{3:1:0000}}Three sacred springs in Mount Lanayru,\nFaron Woods, and the Eldin Mountains...{{5:0}}\nAnd the stories all say the same thing...\nThat these springs call to dragon scales.{{5:0}}\nAlthough what that means, no one has\nyet been able to decipher.",
+      "tr": "{{3:1:0000}}Lanayru Dağı, Faron Ormanı ve Eldin\nDağları'ndaki üç kutsal pınar...{{5:0}}\nHikayelerin hepsi aynı şeyi söyler...\nBu pınarlar ejderha pullarına seslenirmiş.{{5:0}}\nAma bunun ne anlama geldiğini henüz\nkimse çözememiş."
+    },
+    {
+      "label": "MSG_Rane_04",
+      "en": "{{3:1:0504}}Here's a little something I learned\nwhen I was running around in my\nundies one day...{{5:0}}\n{{3:1:0100}}You can swim a little faster...{{5:2}}{{5:2}}if you're\nwearing a little less. ",
+      "tr": "{{3:1:0504}}Bir gün iç çamaşırımla ortalıkta\nkoştururken öğrendiğim ufak bir şey...{{5:0}}\n\n{{3:1:0100}}Üstünde daha az şey varken...{{5:2}}{{5:2}}\nbiraz daha hızlı yüzebiliyorsun."
+    },
+    {
+      "label": "MSG_Rane_04_1",
+      "en": "{{3:1:0100}}I hear you can swim really fast...{{5:2}}{{5:2}}when\nyou're swimming in your skivvies.",
+      "tr": "{{3:1:0100}}İç çamaşırıyla yüzünce...{{5:2}}{{5:2}} gerçekten\nhızlı yüzülüyormuş diyorlar."
+    },
+    {
+      "label": "RetMSG_Rane_00",
+      "en": "{{3:1:0012}}It was rough going, what with all the\nmonster attacks along the way,{{5:0}} but I\nmade it to {{0:3:0200}}Wetland Stable {{0:3:FFFF}}in one piece.\nAs long as no one needs any medical\nattention, I can just relax and be a\nnormal person.{{5:1}} I think I've earned it...",
+      "tr": "{{3:1:0012}}Yoldaki canavar saldırıları yüzünden\nzor oldu ama{{5:0}} {{0:3:0200}}Sulak Alan Ahırı'na{{0:3:FFFF}}\ntek parça halinde vardım.\nKimsenin tıbbi yardıma ihtiyacı olmadığı\nsürece rahatlayıp sıradan bir insan\nolabilirim.{{5:1}} Bunu hak ettim bence..."
+    },
+    {
+      "label": "RetMSG_Rane_00_1",
+      "en": "{{3:1:0000}}A doctor with no one to care for is just\na regular person.{{5:1}} I think I've earned\na rest...",
+      "tr": "{{3:1:0000}}Bakacak hastası olmayan bir doktor\nsıradan bir insandır.{{5:1}} Dinlenmeyi hak\nettim bence..."
+    },
+    {
+      "label": "RetMSG_Rane_01",
+      "en": "{{3:1:0506}}I've been researching {{0:3:0000}}Naydra's scale{{0:3:FFFF}},\nsome sort of miraculous medicine that\nworks against all kinds of ailments.{{5:1}}\nFrom what I've read, it can be found at\nthe{{0:3:0200}} Spring of Wisdom {{0:3:FFFF}}on Mount Lanayru.\n\n{{3:1:0000}}The legends also spoke of a spirit there,\na spirit called {{0:3:0000}}Naydra{{0:3:FFFF}} that takes the form\nof a dragon.",
+      "tr": "{{3:1:0506}}Her türlü derde deva mucizevi bir ilaç\nolan {{0:3:0000}}Naydra'nın pulunu{{0:3:FFFF}} araştırıyorum.{{5:1}}\n\nOkuduklarıma göre Lanayru Dağı'ndaki\n{{0:3:0200}}Bilgelik Pınarı'nda{{0:3:FFFF}} bulunuyormuş.\n\n{{3:1:0000}}Efsaneler orada bir ruhtan da söz eder,\nejderha biçiminde {{0:3:0000}}Naydra{{0:3:FFFF}} adında bir\nruh."
+    },
+    {
+      "label": "RetMSG_Rane_01_1",
+      "en": "{{3:1:0000}}{{0:3:0000}}Naydra's scale{{0:3:FFFF}} can cure any sickness.\nYou can find it on Mount Lanayru,{{5:0}} at\nthe {{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}, I hear.\nThe legends spoke of a spirit there—a\nspirit called {{0:3:0000}}Naydra{{0:3:FFFF}} that takes the form\nof a dragon.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Naydra'nın pulu{{0:3:FFFF}} her hastalığı iyileştirir.\nLanayru Dağı'nda,{{5:0}} {{0:3:0200}}Bilgelik Pınarı'nda{{0:3:FFFF}}\nbulunuyormuş.\nEfsaneler orada bir ruhtan söz eder,\nejderha biçiminde {{0:3:0000}}Naydra{{0:3:FFFF}} adında bir\nruh."
+    },
+    {
+      "label": "RetMSG_Rane_02",
+      "en": "{{3:1:0510}}You're young and strong. Maybe you\ncould take up that challenge.{{5:1}} I'm talking\nabout climbing Mount Lanayru.\n{{0:3:0000}}Naydra's scale{{0:3:FFFF}} can cure any illness. I\ndon't know of any doctor alive who\nwouldn't thrill at the prospect.{{5:0}}\nI'd do it myself, but that mountain is far\ntoo cold for these old bones.",
+      "tr": "{{3:1:0510}}Genç ve güçlüsün. Belki bu zorluğun\nüstesinden sen gelirsin.{{5:1}} Lanayru Dağı'na\ntırmanmaktan bahsediyorum.\n{{0:3:0000}}Naydra'nın pulu{{0:3:FFFF}} her hastalığı iyileştirir.\nBunu duyup da heyecanlanmayacak tek\nbir doktor tanımıyorum.{{5:0}}\nKendim tırmanırdım ama o dağ benim\nyaşlı kemiklerim için fazla soğuk."
+    },
+    {
+      "label": "RetMSG_Rane_02_1",
+      "en": "{{3:1:0510}}{{0:3:0000}}Naydra's scale{{0:3:FFFF}} can cure any illness. I\ndon't know of any doctor alive who\nwouldn't thrill at the prospect.{{5:0}}\nI'd climb Mount Lanayru, but that\nmountain is far too cold for these\nold bones.",
+      "tr": "{{3:1:0510}}{{0:3:0000}}Naydra'nın pulu{{0:3:FFFF}} her hastalığı iyileştirir.\nBunu duyup da heyecanlanmayacak tek\nbir doktor tanımıyorum.{{5:0}}\nLanayru Dağı'na tırmanırdım ama o dağ\nbenim yaşlı kemiklerim için fazla soğuk."
+    },
+    {
+      "label": "RetMSG_Rane_03",
+      "en": "{{3:1:0000}}I've never been there myself,{{5:0}} but they\nsay there's a spirit called Naydra at the\n{{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}.\nThey say it looks like a dragon,{{5:0}} but like\nI said, I've never been there myself,\nso I wouldn't know.",
+      "tr": "{{3:1:0000}}Kendim hiç gitmedim ama{{5:0}} {{0:3:0200}}Bilgelik\nPınarı'nda{{0:3:FFFF}} Naydra adında bir ruh\nvarmış.\nEjderhaya benziyormuş ama{{5:0}} dediğim gibi\nhiç gitmedim, bilemem."
+    },
+    {
+      "label": "RetMSG_Rane_03_1",
+      "en": "{{3:1:0000}}I've never been there myself,{{5:0}} but they\nsay there's a spirit called Naydra at the\n{{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Kendim hiç gitmedim ama{{5:0}} {{0:3:0200}}Bilgelik\nPınarı'nda{{0:3:FFFF}} Naydra adında bir ruh\nvarmış."
+    },
+    {
+      "label": "RetMSG_Rane_04",
+      "en": "{{3:1:0109}}I might not look it, but I'm a plum doctor.{{5:0}}\nWhy, I can even teach you how to make\nyour own medicine. Nothing fancy, mind.\n{{3:1:0000}}The basic idea here{{5:0}} is to just mix up\ninsects with monster parts.{{5:1}} Experiment\na little, and see what you end up with.",
+      "tr": "{{3:1:0109}}Öyle görünmeyebilirim ama has doktorum.{{5:0}}\nHatta sana kendi ilacını nasıl yapacağını\nbile öğretebilirim. Öyle süslü değil ama.\n{{3:1:0000}}Temel mantık şu:{{5:0}} böceklerle canavar\nparçalarını karıştır.{{5:1}} Biraz dene, bak\nbakalım ne çıkacak."
+    },
+    {
+      "label": "RetMSG_Rane_04_1",
+      "en": "{{3:1:0000}}Making medicine isn't too hard, once you\nknow the basics. Just mix up insects with\nmonster parts and see what happens.",
+      "tr": "{{3:1:0000}}Temelini bilince ilaç yapmak zor değil.\nBöceklerle canavar parçalarını karıştır\nve ne olacağını gör."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}I'm a doctor,{{5:0}} but I prefer not to keep \nmy own office. I'd rather make my rounds\nand go where I can do the most good.\nI spend each and every day running my\npoor horse ragged, going between the\n{{0:3:0200}}Wetland Stable {{0:3:FFFF}}and {{0:3:0200}}Riverside Stable{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Doktorum ama{{5:0}} kendi muayenehanemde\noturmayı sevmem. Dolaşıp en çok faydamın\ndokunacağı yerlere gitmeyi yeğlerim.\nHer gün zavallı atımı koştura koştura\n{{0:3:0200}}Sulak Alan Ahırı{{0:3:FFFF}} ile {{0:3:0200}}Nehir Kenarı Ahırı{{0:3:FFFF}}\narasında mekik dokurum."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:030C}}Even I get a sore back sometimes\nwith all the riding I do.",
+      "tr": "{{3:1:030C}}Bu kadar at sürmekten bazen benim bile\nsırtım ağrıyor."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}Rain is nice every once in a while.{{5:0}}\nListening to the sound of rainfall is a\nnice way to calm yourself down.",
+      "tr": "{{3:1:0510}}Arada bir yağmur yağması güzeldir.{{5:0}}\nYağmur sesini dinlemek insanı güzelce\nsakinleştirir."
+    }
+  ]
+}

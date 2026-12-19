@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage001.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0102}}Welcome!{{5:1}}\nYou must be tired from your long trip.\nDo you want to stay?",
+      "tr": "{{3:1:0102}}Hoş geldin!{{5:1}}\nUzun yolculuktan yorulmuş olmalısın.\nKonaklamak ister misin?"
+    },
+    {
+      "label": "0000",
+      "en": "Normal bed, please.",
+      "tr": "Normal yatak lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "Fluffy bed for me!",
+      "tr": "Yumuşacık yatak olsun!"
+    },
+    {
+      "label": "0007",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0001}}How long would you like to rest?{{1:6:02000300040005000003}}",
+      "tr": "{{3:1:0001}}Ne zamana kadar dinlenmek istersin?{{1:6:02000300040005000003}}"
+    },
+    {
+      "label": "0002",
+      "en": "Until morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0003",
+      "en": "Until noon.",
+      "tr": "Öğlene kadar."
+    },
+    {
+      "label": "0004",
+      "en": "Until night.",
+      "tr": "Geceye kadar."
+    },
+    {
+      "label": "0005",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0104}}All right then.{{5:0}} Go get some rest!",
+      "tr": "{{3:1:0104}}Pekala öyleyse.{{5:0}} Geçip güzelce dinlen!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0006}}I see...{{5:0}}\nCome stay with us some other\ntime, then!",
+      "tr": "{{3:1:0006}}Anlıyorum...{{5:0}}\nÖyleyse başka bir zaman bekleriz!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0006}}Sir, you don't have enough rupees...{{5:0}}\nCome back when you do.",
+      "tr": "{{3:1:0006}}Beyefendi, yeterli rupin yok...{{5:0}}\nParan olduğunda tekrar gel."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0104}}Did you sleep well?{{5:0}}\n\n\nAs a little treat for staying with us,\nplease feel free to use the {{0:3:0000}}raft {{0:3:FFFF}}at the\ndock.{{5:0}} Come again!",
+      "tr": "{{3:1:0104}}İyi uyudun mu?{{5:0}}\n\n\nBizde konakladığın için küçük bir ikram\nolarak iskeledeki {{0:3:0000}}salı{{0:3:FFFF}} dilediğin gibi\nkullanabilirsin.{{5:0}} Yine bekleriz!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0001}}A normal bed would be {{0:3:0000}}20 rupees{{0:3:FFFF}}. If you\nwant to soothe your body and soul,{{5:0}} I can\noffer you the fluffy bed for {{0:3:0000}}40 rupees{{0:3:FFFF}}.{{1:5:0000010007000002}}",
+      "tr": "{{3:1:0001}}Normal yatak {{0:3:0000}}20 rupi{{0:3:FFFF}}. Bedenini ve ruhunu\ndinlendirmek istersen{{5:0}} {{0:3:0000}}40 rupi{{0:3:FFFF}} karşılığında\nyumuşacık yatak sunabilirim.{{1:5:0000010007000002}}"
+    },
+    {
+      "label": "Near00",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    }
+  ]
+}

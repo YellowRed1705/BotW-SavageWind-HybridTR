@@ -1,0 +1,15 @@
+{
+  "file": "EventFlowMsg/Npc_HorseBuyer.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0004}}Hey, hey, you're that traveler who sold\nme the horse before! Really appreciate\nthat, seriously!\n{{3:1:0101}}Thanks to you, I made it back to \ncivilization. Yeah, and after I got back, \nI made a niiiiice profit selling it to...\n{{3:1:0401}}Erm... I mean... Hey, HEY!\nI am taking great care of the horse!\nMy trusted partner! Real great care!\n{{0:3:0300}}{{0:2:5000}}{{3:1:0001}}Almost blabbed the whole thing... \nThat was too close...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0004}}Hey, hey, sen bana daha önce at satan\no gezginsin! Gerçekten çok sağ olasın!\n\n{{3:1:0101}}Sayende medeniyete sağ salim döndüm.\nEvet, dönünce de onu satıp çooook\ngüzel bir kar ettim...\n{{3:1:0401}}Öhöm... Yani... Hey, HEY!\nAta gözüm gibi bakıyorum!\nEn sadık dostum o benim! Gözüm gibi!\n{{0:3:0300}}{{0:2:5000}}{{3:1:0001}}Az kalsın her şeyi yumurtluyordum...\nUcuz atlattık...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0004}}Be sure to say hello if you see me on\nyour travels!",
+      "tr": "{{3:1:0004}}Yolculuklarında bana rastlarsan\nmutlaka selam ver!"
+    }
+  ]
+}

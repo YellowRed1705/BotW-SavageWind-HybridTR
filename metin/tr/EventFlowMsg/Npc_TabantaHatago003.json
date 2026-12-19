@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaHatago003.msbt",
+  "entries": [
+    {
+      "label": "talk_0001",
+      "en": "{{3:1:0700}}It must be so great! {{5:1}}You do know what\nI'm talking about, right?{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Çok harika olmalı!{{5:1}} Neden bahsettiğimi\nbiliyorsun, değil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0001",
+      "en": "Not a clue.",
+      "tr": "Hiç fikrim yok."
+    },
+    {
+      "label": "talk_0002",
+      "en": "{{3:1:0700}}I knew you would! It's every dreamer's\ndearest dream, isn't it?!\n\nHaving a sword that shoots light all like\nWHAM and mows down all kinds of\nmonsters like KAPOW would be amazing!\n{{3:1:0000}}I mean, even the name—{{0:3:0000}}the sword\nthat seals the darkness{{0:3:FFFF}}—is just the\ncoolest thing ever!",
+      "tr": "{{3:1:0700}}Bileceğini biliyordum! Her hayalperestin\nen büyük düşü, değil mi?!\n\nGÜM diye ışık saçan ve çeşit çeşit\ncanavarı PAT KÜT biçen bir kılıca sahip\nolmak müthiş olurdu!\n{{3:1:0000}}Yani adı bile, {{0:3:0000}}karanlığı mühürleyen\nkılıç{{0:3:FFFF}}, şimdiye kadar duyduğum en\nhavalı şey!"
+    },
+    {
+      "label": "talk_0003",
+      "en": "{{3:1:0A09}}I'm talking about {{0:3:0000}}the sword that seals\nthe darkness{{0:3:FFFF}}, of course! Legend has it\nthat it's hidden somewhere in Hyrule!\n{{3:1:0B01}}A single swing shoots out sacred light\nbeams...{{5:1}}mows down wicked monsters...{{5:1}}\nand restores peace and stuff...\nAhhhh, it's every dreamer's dearest\ndream come true, I tell ya!",
+      "tr": "{{3:1:0A09}}{{0:3:0000}}Karanlığı mühürleyen kılıçtan{{0:3:FFFF}}\nbahsediyorum tabii! Efsaneye göre\nHyrule'un bir yerinde gizliymiş!\n{{3:1:0B01}}Tek savuruşta kutsal ışık huzmeleri\nsaçıyor...{{5:1}} kötü canavarları biçiyor...{{5:1}}\nbarışı geri getiriyor falan...\nAhhhh, her hayalperestin en büyük\ndüşünün gerçeğe dönüşmesi bu!"
+    },
+    {
+      "label": "talk_0004",
+      "en": "{{3:1:0B01}}What if I were the one to find {{0:3:0000}}the sword\nthat seals the darkness{{0:3:FFFF}}?{{5:2}} Yeah, what if?!\nThat'd be swell...\n{{3:1:0700}}I could use the sword's sacred light to\nbeat the stuffing out of every single\nmonster on the {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}!",
+      "tr": "{{3:1:0B01}}Ya {{0:3:0000}}karanlığı mühürleyen kılıcı{{0:3:FFFF}} bulan\nben olsaydım?{{5:2}} Evet, ya olsaydım?!\nNe şahane olurdu...\n{{3:1:0700}}Kılıcın kutsal ışığıyla {{0:3:0200}}Hebra\nDağları'ndaki{{0:3:FFFF}} her bir canavarın\npostunu delik deşik ederdim!"
+    },
+    {
+      "label": "talk_0050",
+      "en": "{{3:1:0700}}I knew you would! It's every dreamer's\ndearest dream, isn't it?!\n\nHaving a sword that shoots light all like\nWHAM and mows down all kinds of\nmonsters like KAPOW would be amazing!\n{{3:1:0000}}I mean, even the name—{{0:3:0000}}the sword\nthat seals the darkness{{0:3:FFFF}}—is just the\ncoolest thing ever!{{1:4:020003000001}}",
+      "tr": "{{3:1:0700}}Bileceğini biliyordum! Her hayalperestin\nen büyük düşü, değil mi?!\n\nGÜM diye ışık saçan ve çeşit çeşit\ncanavarı PAT KÜT biçen bir kılıca sahip\nolmak müthiş olurdu!\n{{3:1:0000}}Yani adı bile, {{0:3:0000}}karanlığı mühürleyen\nkılıç{{0:3:FFFF}}, şimdiye kadar duyduğum en\nhavalı şey!{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk_0051",
+      "en": "{{3:1:0A09}}I'm talking about {{0:3:0000}}the sword that seals\nthe darkness{{0:3:FFFF}}, of course! Legend has it\nthat it's hidden somewhere in Hyrule!\n{{3:1:0B01}}A single swing shoots out sacred light\nbeams...{{5:1}}mows down wicked monsters...{{5:1}}\nand restores peace and stuff...\nAhhhh, it's every dreamer's dearest\ndream come true, I tell ya!{{1:4:020003000001}}",
+      "tr": "{{3:1:0A09}}{{0:3:0000}}Karanlığı mühürleyen kılıçtan{{0:3:FFFF}}\nbahsediyorum tabii! Efsaneye göre\nHyrule'un bir yerinde gizliymiş!\n{{3:1:0B01}}Tek savuruşta kutsal ışık huzmeleri\nsaçıyor...{{5:1}} kötü canavarları biçiyor...{{5:1}}\nbarışı geri getiriyor falan...\nAhhhh, her hayalperestin en büyük\ndüşünün gerçeğe dönüşmesi bu!{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "This sword here?",
+      "tr": "Bu kılıç mı?"
+    },
+    {
+      "label": "0003",
+      "en": "I completely agree.",
+      "tr": "Kesinlikle katılıyorum."
+    },
+    {
+      "label": "talk_0052",
+      "en": "{{3:1:0A13}}HUH?! That's the {{0:3:0000}}sword that seals \nthe darkness{{0:3:FFFF}}? I can't believe it!\n\n{{3:1:0B01}}Deep breaths... Deeeeep breaths...{{5:0}}\nOK. I see, I see... {{5:0}}Hmmm...\n\n{{3:1:0019}}Honestly, it's a tad slimmer than\nI imagined.\n\nSince it's the legendary sword,\nI thought it would be as big as me!\nWith, like...jewels everywhere.\n{{3:1:0101}}Wow, it's still amazing, though. I can feel\nthe power.{{5:0}} Hey, thanks for showing that\nto me! I'll never forget this day!",
+      "tr": "{{3:1:0A13}}HA?! {{0:3:0000}}Karanlığı mühürleyen kılıç{{0:3:FFFF}} bu\nmu? İnanamıyorum!\n\n{{3:1:0B01}}Derin nefes... Deriiiin nefes...{{5:0}}\nTamam. Görüyorum, görüyorum...{{5:0}} Hmmm...\n\n{{3:1:0019}}Açıkçası hayal ettiğimden biraz daha\ninceymiş.\n\nEfsanevi kılıç olunca benim boyum kadar\nfalan olur sanmıştım! Her yeri\nmücevherlerle kaplı falan.\n{{3:1:0101}}Vay be, yine de muhteşem. Gücünü\nhissedebiliyorum.{{5:0}} Hey, bunu bana\ngösterdiğin için sağ ol! Bu günü asla\nunutmayacağım!"
+    },
+    {
+      "label": "talk_0053",
+      "en": "{{3:1:0000}}I'd love to see it one day...",
+      "tr": "{{3:1:0000}}Bir gün onu görmeyi çok isterdim..."
+    },
+    {
+      "label": "talk_0054",
+      "en": "{{3:1:0000}}If the legends are true, the {{0:3:0000}}sword that\nseals the darkness {{0:3:FFFF}}is the blade of the\nchosen hero... {{5:0}}Are YOU that hero?!\nIf so, you'll likely face many hardships\nin your life...but never give up!\nPromise me that.",
+      "tr": "{{3:1:0000}}Efsaneler doğruysa {{0:3:0000}}karanlığı mühürleyen\nkılıç{{0:3:FFFF}} seçilmiş kahramanın kılıcıdır...{{5:0}}\nO kahraman SEN misin?!\nÖyleyse hayatında pek çok zorlukla\nkarşılaşacaksın... ama asla pes etme!\nBana söz ver."
+    },
+    {
+      "label": "talk_0100",
+      "en": "{{3:1:0000}}If you plan to roam the {{0:3:0200}}Hebra Mountains{{0:3:FFFF}},\nyou should make some food to help you\nwithstand the extreme cold.\nFeel free to use my cooking pot outside.\nGoing to a snowy mountain unprepared\nis unacceptable for a true adventurer!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Hebra Dağları'nda{{0:3:FFFF}} dolaşmayı\ndüşünüyorsan aşırı soğuğa dayanmanı\nsağlayacak yemekler yapmalısın.\nDışarıdaki tenceremi çekinmeden kullan.\nKarlı dağa hazırlıksız çıkmak gerçek\nbir maceracıya yakışmaz!"
+    },
+    {
+      "label": "talk_1000",
+      "en": "{{0:2:5000}}{{4:1:1FCD}}Sword that...seals the darkness... Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:1FCD}}Karanlığı... mühürleyen kılıç... Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "near_0001",
+      "en": "Oof! It's freezing...",
+      "tr": "Of! Dondurucu soğuk..."
+    }
+  ]
+}

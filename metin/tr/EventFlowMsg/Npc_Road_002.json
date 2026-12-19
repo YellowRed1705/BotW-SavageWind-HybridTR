@@ -1,0 +1,435 @@
+{
+  "file": "EventFlowMsg/Npc_Road_002.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0101}}I carry only the finest meats.{{5:0}}\nI guarantee these are top-choice\nprovisions, or your rupees back!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}Bende sadece en kaliteli etler bulunur.{{5:0}}\nBirinci sınıf erzak garantisi veriyorum,\nbeğenmezsen rupin iade!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0101}}Anything else you need?{{5:1}} Be a shame\nto let all this meat go to waste.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}Başka bir istediğin var mı?{{5:1}} Bunca güzel\netin ziyan olmasına gönlüm razı olmaz.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll buy some meat.",
+      "tr": "Biraz et alacağım."
+    },
+    {
+      "label": "0001",
+      "en": "I'd rather sell.",
+      "tr": "Bir şeyler satacağım."
+    },
+    {
+      "label": "0002",
+      "en": "I'm good, thanks.",
+      "tr": "Gerek yok, sağ ol."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0104}}Thanks for stoppin' by.{{5:0}}\nGood luck out there!",
+      "tr": "{{3:1:0104}}Uğradığın için sağ ol.{{5:0}}\nYolun açık olsun!"
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0612}}Phew!{{5:0}} I coulda sworn I was about to\nget eaten!{{5:1}} Which would have been bad\nfor everyone, because I taste AWFUL.",
+      "tr": "{{3:1:0612}}Oh be!{{5:0}} Az kalsın yem oluyordum!{{5:1}}\nHerkes için kötü olurdu doğrusu,\nçünkü tadım BERBATTIR."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0612}}Phew!{{5:1}} Sure is dangerous out here.\nI probably...{{5:0}}shouldn't have gone alone...",
+      "tr": "{{3:1:0612}}Oh be!{{5:1}} Buralar gerçekten tehlikeli.\nSanırım...{{5:0}} tek başıma çıkmamalıydım..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0800}}Aw, dang!{{5:1}} I guess I'm nothin' but a\nwalkin' pile of monster grub!",
+      "tr": "{{3:1:0800}}Hay aksi!{{5:1}} Canavarların gözünde yürüyen\nbir ziyafetten farkım yok galiba!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0800}}Aw, dang!{{5:0}} They must have been\nlured by the many fine meats I've\ngot here in my bag!",
+      "tr": "{{3:1:0800}}Hay aksi!{{5:0}} Çantamdaki şu enfes etlerin\nkokusunu alıp geldiler herhalde!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0612}}Oh me, oh my...{{5:0}} I coulda sworn I was\ngonna be somethin's dinner right there!",
+      "tr": "{{3:1:0612}}Aman aman...{{5:0}} Az kalsın bir canavarın\nakşam yemeği oluyordum!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0612}}Oh me, oh my...{{5:0}} At least my delicious\nselection of meats didn't get damaged!",
+      "tr": "{{3:1:0612}}Aman aman...{{5:0}} Neyse ki şu nefis\netlerime bir şey olmadı!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}What took you so long?{{5:0}} I was about to\nbe some fiend's meaty treat!",
+      "tr": "{{3:1:0900}}Nerede kaldın be?{{5:0}} Az kalsın bir\ncanavarın etli lokması oluyordum!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Gosh...{{5:1}} Being eaten was about the last\nthing I wanted to spend my day doing!",
+      "tr": "{{3:1:0900}}Of...{{5:1}} Bugün başıma gelmesini en son\nisteyeceğim şey yenmekti!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0800}}Go on, get!{{5:0}} Dang ol' monsters!{{5:0}}\nYou wanna fight? Is that it?",
+      "tr": "{{3:1:0800}}Hadi, defolun!{{5:0}} Pis canavarlar!{{5:0}}\nKavga mı istiyorsunuz? Öyle mi?"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:0800}}You gotta be real tough to go toe-to-\ntoe with some of the monsters out here.",
+      "tr": "{{3:1:0800}}Buralardaki canavarlarla başa çıkmak\niçin bayağı sağlam olmak lazım."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}Oh man, oh man, oh man! Get outta\nhere! There's a {{0:3:0200}}Guardian{{0:3:FFFF}} a-comin'!",
+      "tr": "{{3:1:0416}}Eyvah, eyvah, eyvah! Kaç buradan!\nBir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}Thank you for saving me.{{5:2}} Here, I want\nyou to have this.",
+      "tr": "{{3:1:0101}}Beni kurtardığın için sağ ol.{{5:2}}\nAl, bunu sana vermek istiyorum."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:18CD}}Top-quality steak!",
+      "tr": "{{4:1:18CD}}Birinci sınıf biftek!"
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:18CD}}Tasty meats!",
+      "tr": "{{4:1:18CD}}Leziz etler!"
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:18CD}}Farm fresh and ready!",
+      "tr": "{{4:1:18CD}}Çiftlikten taze taze!"
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:18CD}}Juicy sirloin!",
+      "tr": "{{4:1:18CD}}Sulu antrikot!"
+    },
+    {
+      "label": "Near04",
+      "en": "It's raining...",
+      "tr": "Yağmur yağıyor..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}Whatcha got?",
+      "tr": "{{4:1:02CD}}Elinde ne var?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Sound good?{{1:4:7C157D150001}}",
+      "tr": "Buna {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Great! You wanna sell anything else?",
+      "tr": "{{4:1:09CD}}Harika! Satmak istediğin başka bir şey\nvar mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Thanks! You're doin' me a real\nservice here.",
+      "tr": "{{4:1:09CD}}Sağ ol! Bana büyük iyilik ettin."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:02CD}}Thank you much!",
+      "tr": "{{4:1:02CD}}Çok teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}Anything else I can do for you?",
+      "tr": "{{4:1:02CD}}Senin için yapabileceğim başka bir şey\nvar mı?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ECD}}Well, that's a shame.",
+      "tr": "{{4:1:0ECD}}Eh, yazık oldu."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "Whatever you're sellin', I'm buyin'!",
+      "tr": "Ne satıyorsan alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "If you've got somethin' to sell,\nshow me what it is!",
+      "tr": "Satacak bir şeyin varsa göster bakalım!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "You gonna sell me somethin' or what?",
+      "tr": "Bana bir şey satacak mısın, ne diyorsun?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "Why don't we just take a little look-see?",
+      "tr": "Şöyle bir göz atalım bakalım!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "Which one did you want?",
+      "tr": "Hangisini istedin?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ECD}}Sorry, I'm fresh out.",
+      "tr": "{{4:1:0ECD}}Kusura bakma, ondan hiç kalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0CCD}}What are you tryin' to pull? You don't\nhave enough rupees!",
+      "tr": "{{4:1:0CCD}}Ne yapmaya çalışıyorsun? Yeterli rupin\nyok ki!"
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ECD}}Your inventory's full up. You gotta make\nsome room. Maybe toss some stuff or,\nI don't know, sell it to me?",
+      "tr": "{{4:1:0ECD}}Çantan ağzına kadar dolu. Biraz yer\naçman lazım. Bir şeyler at ya da,\nbilmem, bana sat?"
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "Everything look good to you?{{1:4:7E157F150001}}",
+      "tr": "Her şey yolunda mı?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Remember, if you want meat, you want\nMezer! That's my motto.",
+      "tr": "{{4:1:02CD}}Unutma, et lazımsa adresin Mezer!\nBenim sloganım bu."
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Thank you.",
+      "tr": "{{4:1:09CD}}Teşekkürler."
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:02CD}}If you're after some choice meat,\nyou come find me, all right?",
+      "tr": "{{4:1:02CD}}Kaliteli et ararsan beni bul, tamam mı?"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Thanks, pal!",
+      "tr": "{{4:1:09CD}}Sağ olasın dostum!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}Mm, you can't beat {{0:3:0200}}raw prime meat{{0:3:FFFF}},\nunless you've got {{0:3:0200}}raw bird thigh{{0:3:FFFF}}!{{5:1}} \nNothing compares to rare!",
+      "tr": "{{4:1:02CD}}Mmm, {{0:3:0200}}çiğ kaliteli etin{{0:3:FFFF}} yerini hiçbir şey\ntutmaz, tabii {{0:3:0200}}çiğ kuş budu{{0:3:FFFF}} hariç!{{5:1}}\nAz bulunur olanın tadı başkadır!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "And how many did you want\nto sell me?{{1:5:7C1584157F150002}}",
+      "tr": "Peki bana kaç tane satmak istiyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "I could do {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nSound good?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}You want me to buy what?{{5:0}}\nNo, thanks! I'm not interested.",
+      "tr": "{{4:1:0ECD}}Bana ne satmak istiyorsun?{{5:0}}\nYok, kalsın! İlgilenmiyorum."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ACD}}If you're fixin' to sell your clothes, you\nmight want to take 'em off first.{{5:0}} But\nnot in front of me!",
+      "tr": "{{4:1:0ACD}}Üstündeki kıyafetleri satacaksan önce\nçıkarman gerekir.{{5:0}} Ama benim önümde\ndeğil!"
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:09CD}}Look at you, chasing after adventure\nno matter the weather! You know what\nyou need? Some raw gourmet meat!",
+      "tr": "{{4:1:09CD}}Şu haline bak, hava nasıl olursa olsun\nmacera peşindesin! Sana ne lazım biliyor\nmusun? Biraz çiğ gurme et!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "That comes to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nSound good?{{1:4:7E157F150001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.\nUygun mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "And how many are you after?{{1:5:7E1583157F150002}}",
+      "tr": "Kaç tane alacaksın?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Let's say {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Sound good?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} diyelim. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "You want to buy all I've got? Sure thing!{{5:0}}\nIt'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}for all {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, OK?{{1:4:7C157D150001}}",
+      "tr": "Elimdekilerin hepsini mi alacaksın?{{5:0}}\nHayhay! {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}},\ntamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "You want to sell all of them, right?{{5:2}} I'll\nbuy them all for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, OK?{{1:4:7C157D150001}}",
+      "tr": "Hepsini satmak istiyorsun, değil mi?{{5:2}}\nTümüne {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}That's the last of it.{{5:2}} I'm afraid I've sold\nevery last thing I've got.",
+      "tr": "{{4:1:09CD}}Sonuncusu da gitti.{{5:2}} Elimde avucumda\nhiçbir şey kalmadı."
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:0ECD}}I don't have anything left to sell today...{{5:2}}\nTell you what, though. You want a quick\npeek at what I'll be ordering next?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:0ECD}}Bugün satacak hiçbir şeyim kalmadı...{{5:2}}\nAma bak ne diyeceğim, bir sonraki\nsiparişimde neler geleceğine bakmak\nister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "That comes to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nSound good?{{1:4:7E157F150001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.\nUygun mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0B06}}Huh?{{5:0}} What's the matter?{{5:0}}\nWhy the grumbles?{{5:0}}\n\n{{3:1:0001}}Well, if it's your tummy that's grumblin', \nyou're talkin' to the right guy. I'm a\nbutcher, as luck would have it!\n{{3:1:0101}}I'd be happy to sell you whatever\nI've got in stock.",
+      "tr": "{{3:1:0B06}}Ha?{{5:0}} Ne oldu?{{5:0}}\nNiye öyle homurdanıyorsun?{{5:0}}\n\n{{3:1:0001}}Eğer guruldayan karnınsa doğru adamla\nkonuşuyorsun. Şansına kasabım!\n\n{{3:1:0101}}Elimde ne varsa sana seve seve\nsatarım."
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0104}}You hungry?{{5:2}} Then you're talkin' to the\nright meat man!",
+      "tr": "{{3:1:0104}}Acıktın mı?{{5:2}} O zaman doğru etçiye\ndenk geldin!"
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0B10}}What?{{5:0}} You smell it, don't you? {{5:0}}\nLike raw meat, wafting through the air?\nWell, you guessed right! It's me!{{5:1}}\n{{3:1:0104}}I'm Mezer.{{5:0}} I'm a wandering butcher.\nHuh. That sounds a touch weird when\nI say it out loud like that.\n{{3:1:0700}}How 'bout I whet your appetite with a\nlittle cooking tip?{{5:1}} I've got just the thing\nto make your cuisine sizzle!\n{{3:1:0101}}All you gotta do...{{5:0}}is add a dash of\n{{0:3:0200}}rock salt {{0:3:FFFF}}to double your dish's\ndeliciousness!",
+      "tr": "{{3:1:0B10}}Ne?{{5:0}} Kokuyu aldın, değil mi?{{5:0}}\nHavada yayılan o çiğ et kokusu...\nDoğru tahmin! Benden geliyor!{{5:1}}\n{{3:1:0104}}Ben Mezer.{{5:0}} Gezgin bir kasabım.\nHım. Böyle sesli söyleyince kulağa\nbiraz tuhaf geldi doğrusu.\n{{3:1:0700}}İştahını açacak küçük bir yemek tüyosu\nvereyim mi?{{5:1}} Yemeğini şenlendirecek\nharika bir fikrim var!\n{{3:1:0101}}Tek yapman gereken...{{5:0}} bir tutam\n{{0:3:0200}}kaya tuzu{{0:3:FFFF}} eklemek; lezzeti ikiye\nkatlanır!"
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0104}}The secret to delicious meat is to grill\nit well!{{5:2}} And adding a dash of {{0:3:0200}}rock salt{{0:3:FFFF}}\ndoubles down on the deliciousness.\nYou feel that sensation? That's your\nmouth watering. That's what makes me\nsuch a good salesman right there.",
+      "tr": "{{3:1:0104}}Lezzetli etin sırrı onu güzelce\nkızartmaktır!{{5:2}} Bir tutam {{0:3:0200}}kaya tuzu{{0:3:FFFF}}\neklersen lezzeti ikiye katlanır.\nO hissi duyuyor musun? Ağzın sulandı.\nİşte beni bu kadar iyi bir satıcı yapan\nda bu."
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0B06}}What's goin' on with you?{{5:0}}\nAre you lost or somethin'?\n\n{{0:3:0200}}{{3:1:0001}}Kakariko Village {{0:3:FFFF}}is a ways north of here.{{5:1}}\nIf you're goin' to {{0:3:0200}}Dueling Peaks Stable{{0:3:FFFF}},\nit's not much farther from here.\n{{3:1:0104}}You can usually find me at the stables,{{5:0}}\nbut if you can't wait, we can do a little\nbusiness right here.",
+      "tr": "{{3:1:0B06}}Neler oluyor?{{5:0}}\nKayboldun mu yoksa?\n\n{{0:3:0200}}{{3:1:0001}}Kakariko Köyü{{0:3:FFFF}} buranın biraz kuzeyinde.{{5:1}}\n{{0:3:0200}}Düello Zirveleri Ahırı'na{{0:3:FFFF}} gidiyorsan\nçok da uzak sayılmaz.\n{{3:1:0104}}Beni genelde ahırlarda bulabilirsin,{{5:0}}\nama bekleyemem diyorsan burada da\nalışveriş yapabiliriz."
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0104}}{{0:3:0200}}Kakariko Village {{0:3:FFFF}}is a bit farther north of\nhere.{{5:2}} If what you're looking for is a little\nfresh meat, I'm willing to trade with you.",
+      "tr": "{{3:1:0104}}{{0:3:0200}}Kakariko Köyü{{0:3:FFFF}} buranın biraz daha\nkuzeyinde.{{5:2}} Taze et arıyorsan seninle\nticaret yapmaya hazırım."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0B06}}What's up?{{5:0}} You lookin' for someone\nto talk to?\n\n{{3:1:0001}}Fine by me, as long as we're talkin'\nmeat, 'cuz that's all I really have\nthat's worth talking about.\n{{3:1:0109}}Finest meat in the land, a-yup.{{5:0}}\nYou, uh, fixin' to buy some?",
+      "tr": "{{3:1:0B06}}Ne var ne yok?{{5:0}} Konuşacak birini mi\narıyorsun?\n\n{{3:1:0001}}Benim için hava hoş, yeter ki etten\nkonuşalım; çünkü konuşmaya değer tek\nbildiğim şey o.\n{{3:1:0109}}Diyarın en iyi eti bende, evet.{{5:0}}\nBiraz almaya ne dersin?"
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0104}}Speaking of meat, {{0:2:5000}}and I'm sure we were{{0:2:6400}},{{5:0}}\nI'm selling some, so if you want to buy,\nlet's get down to business!",
+      "tr": "{{3:1:0104}}Etten bahsetmişken, {{0:2:5000}}ki kesin bahsediyorduk{{0:2:6400}},{{5:0}}\nsatılık etim var; alacaksan hemen\nişe koyulalım!"
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0B06}}Huh?{{5:0}} You got opinions about where\nI rest my head at night? Well, I can't\nsee how it's any of your business.\n{{3:1:0001}}Sure, I'd love to stay in a nice, comfy\nbed. Who wouldn't? But the meat trade\nain't exactly rakin' in the dough.\n{{3:1:0109}}Why not help a fella out by stockin'\nup,{{5:1}} as long as you're here?",
+      "tr": "{{3:1:0B06}}Ha?{{5:0}} Gece başımı nereye koyduğuma\nmı takıldın? Bunun seni ne ilgilendirdiğini\nanlayamadım.\n{{3:1:0001}}Elbette yumuşacık bir yatakta yatmak\nisterdim. Kim istemez? Ama et ticareti\nöyle pek para kazandırmıyor.\n{{3:1:0109}}Hazır buradayken biraz stok yapıp{{5:1}}\ngaribanın yüzünü güldürsene?"
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0104}}Hey. Hey, buddy.{{5:0}} You wanna buy\nsome meat?",
+      "tr": "{{3:1:0104}}Hey. Hey, dostum.{{5:0}} Biraz et almak\nister misin?"
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0B06}}What?{{5:0}} Don't give me that look!\n\n\n{{3:1:0001}}Yeah, maybe it's a bit of a wasteland\nhere...{{5:0}} But I find it peaceful, being all\nalone out in the wilderness.\n{{3:1:0109}}If you've got time to judge, you've got\ntime to buy some meat from me!{{5:1}}\nMaybe I can even cut you a deal.",
+      "tr": "{{3:1:0B06}}Ne?{{5:0}} Bana öyle bakma!\n\n\n{{3:1:0001}}Evet, buralar biraz ıssız sayılır...{{5:0}}\nAma doğada tek başıma olmak bana\nhuzur veriyor.\n{{3:1:0109}}Beni yargılayacak vaktin varsa benden\net alacak vaktin de vardır!{{5:1}}\nBelki sana bir güzellik bile yaparım."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0104}}You know what would cheer me up right\nnow? If you bought some of my meat.\nThat's what.",
+      "tr": "{{3:1:0104}}Şu an keyfimi ne yerine getirir biliyor\nmusun? Benden biraz et alman.\nİşte bu."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0B06}}What is it?{{5:0}} That face...{{5:0}} Is that...the face\nof hunger? You can't adventure on an\nempty stomach.{{5:1}}\n{{3:1:0109}}Grill some meat to get your strength\nback! In fact, why don't you give me\na sec, and I'll sell you some meat.",
+      "tr": "{{3:1:0B06}}Ne oldu?{{5:0}} O yüz...{{5:0}} O... açlık ifadesi mi?\nBoş mideyle maceraya çıkılmaz.{{5:1}}\n\n{{3:1:0109}}Gücünü toplamak için biraz et kızart!\nHatta bir saniye bekle, sana hemen\nbiraz et satayım."
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0106}}What's the matter? Aren't you hungry?{{5:2}}\nI'll sell ya some meat.",
+      "tr": "{{3:1:0106}}Ne oldu? Acıkmadın mı?{{5:2}}\nSana biraz et satayım."
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0B06}}Huh?{{5:0}} What's your problem?{{5:0}}\nYou look real salty...{{5:0}} Wait, is that what\nyou're after? Well, you're in luck!{{5:1}}\n{{3:1:0109}}I sell rock salt and meat, and I tell you\nwhat, they do go great together!",
+      "tr": "{{3:1:0B06}}Ha?{{5:0}} Derdin ne?{{5:0}}\nPek bir tuzlu görünüyorsun...{{5:0}} Dur, yoksa\naradığın o mu? Öyleyse şanslısın!{{5:1}}\n{{3:1:0109}}Hem kaya tuzu hem et satıyorum; bak\nsöyleyeyim, ikisi harika gidiyor!"
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0104}}If you're not getting enough salt in your\ndiet, I'll sell you some rock salt.{{5:2}} And\nwhy not some meat while I'm at it?",
+      "tr": "{{3:1:0104}}Yemeğin tuzu eksik geliyorsa sana kaya\ntuzu satayım.{{5:2}} Yanına biraz da et\nvereyim mi?"
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0B06}}Huh? What's the matter with you?{{5:0}}\nYou look right tuckered out. You know,\n{{0:3:0200}}Dueling Peaks Stable {{0:3:FFFF}}is real close.{{5:0}}\n{{3:1:0109}}If you're feelin' a mite peckish, I've\ngot just the thing to get your strength\nback. A nice hunk o' meat!",
+      "tr": "{{3:1:0B06}}Ha? Neyin var senin?{{5:0}}\nBayağı bitkin görünüyorsun. Bak,\n{{0:3:0200}}Düello Zirveleri Ahırı{{0:3:FFFF}} hemen şurada.{{5:0}}\n{{3:1:0109}}Biraz açlık hissediyorsan gücünü\ntoplayacak şey bende. Güzel bir parça\net!"
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0104}}{{0:3:0200}}Dueling Peaks Stable{{0:3:FFFF}} is right over there.{{5:0}}\nIf you're feeling too tired to make it, how\nabout a little meat to charge you up?",
+      "tr": "{{3:1:0104}}{{0:3:0200}}Düello Zirveleri Ahırı{{0:3:FFFF}} hemen ileride.{{5:0}}\nOraya varamayacak kadar yorgunsan\nenerji toplamak için biraz ete ne dersin?"
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0B06}}Huh? {{5:1}}You fixin' to buy some meat?\n\n\n{{3:1:0101}}I was just about to set myself down\nfor some sleep,{{5:0}} but business always\ncomes first! And meat is my business!\nI'll let you in on a little secret of mine...{{5:0}}\nPersonally? I don't touch the stuff. I'm\nmore of a fruit-and-veggies guy myself.",
+      "tr": "{{3:1:0B06}}Ha?{{5:1}} Et mi alacaksın?\n\n\n{{3:1:0101}}Tam uyumak için uzanacaktım,{{5:0}} ama iş\nher zaman önce gelir! Benim işim de et!\n\nSana küçük bir sırrımı vereyim...{{5:0}}\nŞahsen ağzıma bile sürmem. Ben daha\nçok meyve sebze insanıyım."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0104}}I was just headed back to my camp,{{5:0}} but\ncustomers come first. Well...second,\nbecause meat always comes first!",
+      "tr": "{{3:1:0104}}Tam kampıma dönüyordum,{{5:0}} ama müşteri\nönce gelir. Yani... ikinci sırada,\nçünkü et her zaman önce gelir!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0B06}}Huh?{{5:0}} Me?{{5:1}} I gotta rest sometime,\ndon't I?{{5:0}} Of course, my body may\nneed rest, but meat waits for no one!\n{{3:1:0101}}So you better believe I'm open for\nbusiness. I sell...{{5:0}}{{4:1:07CD}}{{5:0}}meat.",
+      "tr": "{{3:1:0B06}}Ha?{{5:0}} Ben mi?{{5:1}} Arada dinlenmem lazım,\ndeğil mi?{{5:0}} Gerçi bedenim dinlenmek\nistese de et kimseyi beklemez!\n{{3:1:0101}}O yüzden dükkanım her daim açık.\nSattığım şey...{{5:0}}{{4:1:07CD}}{{5:0}} et."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}When the weather's taken a turn for\nthe worse,{{5:0}} it's best to take it easy and\ncatch up on your rest.\n{{3:1:0101}}At least that's what I do.{{5:0}} Of course, the\nweather may be crummy, but meat waits\nfor no one!\nSo you better believe I'm open for\nbusiness. I sell...{{4:1:07CD}}{{5:1}}meat.",
+      "tr": "{{3:1:0000}}Hava bozmaya başladığında{{5:0}} en iyisi\nacele etmeyip biraz dinlenmektir.\n\n{{3:1:0101}}En azından ben öyle yapıyorum.{{5:0}} Gerçi\nhava berbat olsa da et kimseyi\nbeklemez!\nO yüzden dükkanım her daim açık.\nSattığım şey...{{4:1:07CD}}{{5:1}} et."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0412}}Oh, man!{{5:0}} It's raining fierce out!{{5:1}} Guess\nI'll have to take cover for a while.\n\n{{3:1:0101}}But even though I'm wet to the bone,{{5:0}}\nmeat waits for no one!\n\nSo you better believe I'm open for\nbusiness. I sell...{{4:1:07CD}}{{5:1}}meat.",
+      "tr": "{{3:1:0412}}Eyvah!{{5:0}} Bardaktan boşanırcasına yağıyor!{{5:1}}\nBir süre sığınacak yer bulsam iyi olacak.\n\n{{3:1:0101}}İliklerime kadar ıslansam da{{5:0}}\net kimseyi beklemez!\n\nO yüzden dükkanım her daim açık.\nSattığım şey...{{4:1:07CD}}{{5:1}} et."
+    }
+  ]
+}

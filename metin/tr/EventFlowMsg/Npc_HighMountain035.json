@@ -1,0 +1,75 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain035.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0900}}They say it's too dangerous to go\noutside of the village right now.\n\nBut all I want to do is go sing with my\nsisters at {{0:3:0000}}Warbler's Nest{{0:3:FFFF}}...\n\n{{3:1:0800}}{{0:2:7D00}}That {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}is\na big jerk!{{0:2:6400}}",
+      "tr": "{{3:1:0900}}Şu an köyün dışına çıkmak çok tehlikeli\ndiyorlar.\n\nOysa tek istediğim ablalarımla {{0:3:0000}}Ötleğen\nYuvası'nda{{0:3:FFFF}} şarkı söylemek...\n\n{{3:1:0800}}{{0:2:7D00}}O {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}\nkoca bir pislik!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0201}}{{4:2:18005300750072007000720069007300650053005F0030003100}}Kheel! {{5:0}}Watch your language!",
+      "tr": "{{3:1:0201}}{{4:2:18005300750072007000720069007300650053005F0030003100}}Kheel!{{5:0}} Ağzından çıkanı kulağın duysun!"
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0900}}But, but...",
+      "tr": "{{3:1:0900}}Ama, ama..."
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0900}}Could you...maybe tell that {{0:3:0200}}Medoh{{0:3:FFFF}} thing\nto go somewhere else? I want to go\npractice my singing at {{0:3:0000}}Warbler's Nest{{0:3:FFFF}}.",
+      "tr": "{{3:1:0900}}Şu {{0:3:0200}}Medoh{{0:3:FFFF}} denen şeye başka bir yere\ngitmesini söyler misin? {{0:3:0000}}Ötleğen Yuvası'nda{{0:3:FFFF}}\nşarkı çalışmak istiyorum."
+    },
+    {
+      "label": "Talk_010",
+      "en": "{{3:1:0000}}I'm headed to {{0:3:0000}}Warbler's Nest{{0:3:FFFF}}!\nI hope it's safe there.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Ötleğen Yuvası'na{{0:3:FFFF}} gidiyorum!\nUmarım orası güvenlidir."
+    },
+    {
+      "label": "Talk_020",
+      "en": "{{3:1:0900}}{{0:3:0200}}Medoh {{0:3:FFFF}}was up there all day today.\nI wish it would go away...",
+      "tr": "{{3:1:0900}}{{0:3:0200}}Medoh{{0:3:FFFF}} bugün bütün gün tepedeydi.\nKeşke çekip gitse..."
+    },
+    {
+      "label": "Talk_030",
+      "en": "{{4:1:1FCD}}*sniff*",
+      "tr": "{{4:1:1FCD}}*burnunu çeker*"
+    },
+    {
+      "label": "Talk_100",
+      "en": "{{3:1:0700}}When I told the {{0:3:0200}}village elder{{0:3:FFFF}} that this\nshrine popped out of the ground, he was\nso surprised!\nI guess shrines like playing hide-and-\nseek too!",
+      "tr": "{{3:1:0700}}{{0:3:0200}}Köy bilgesine{{0:3:FFFF}} bu tapınağın yerden\nfırladığını anlattığımda çok şaşırdı!\n\nTapınaklar da saklambaç oynamayı seviyor\ngaliba!"
+    },
+    {
+      "label": "Talk_101",
+      "en": "{{3:1:0000}}Poppy used to sing about shrines\nin his songs.\n\n{{3:1:0901}}But...{{5:0}}he never comes home anymore...{{5:0}}\nI miss...{{5:0}}his voice.",
+      "tr": "{{3:1:0000}}Babacığım şarkılarında hep tapınakları\nanlatırdı.\n\n{{3:1:0901}}Ama...{{5:0}} artık hiç eve gelmiyor...{{5:0}}\nSesini...{{5:0}} özledim."
+    },
+    {
+      "label": "Talk_110",
+      "en": "{{3:1:0700}}We're all going to go sing.\nYou should come listen to us!",
+      "tr": "{{3:1:0700}}Hepimiz şarkı söylemeye gidiyoruz.\nGelip bizi dinlemelisin!"
+    },
+    {
+      "label": "Talk_120",
+      "en": "{{3:1:0000}}I've been getting better and better at\nsinging! Gonna do my best tomorrow\ntoo!",
+      "tr": "{{3:1:0000}}Şarkı söylemede gittikçe daha iyi oluyorum!\nYarın da elimden geleni yapacağım!"
+    },
+    {
+      "label": "Talk_200",
+      "en": "{{3:1:0700}}♪{{0:2:7D00}}La la laaaa!♪{{0:2:6400}}\n\n\nPoppy's back! We're all gonna sing\ntogether!",
+      "tr": "{{3:1:0700}}♪{{0:2:7D00}}La la laaaa!♪{{0:2:6400}}\n\n\nBabacığım döndü! Hep birlikte şarkı\nsöyleyeceğiz!"
+    },
+    {
+      "label": "Talk_201",
+      "en": "{{3:1:0700}}We're all gonna sing with Poppy!\nCome listen to us!",
+      "tr": "{{3:1:0700}}Babacığımla hep beraber şarkı söyleyeceğiz!\nGelip bizi dinle!"
+    },
+    {
+      "label": "Talk_202",
+      "en": "{{3:1:0000}}It's so fun singing with everyone!",
+      "tr": "{{3:1:0000}}Herkesle birlikte şarkı söylemek çok\neğlenceli!"
+    }
+  ]
+}

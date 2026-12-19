@@ -1,0 +1,2220 @@
+{
+    "file":  "ActorType/NPC.msbt",
+    "entries":  [
+                    {
+                        "label":  "Npc_AncientDoctor_Name",
+                        "en":  "Purah",
+                        "tr":  "Purah"
+                    },
+                    {
+                        "label":  "Npc_AncientAssistant001_Name",
+                        "en":  "Symin",
+                        "tr":  "Symin"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage032_Name",
+                        "en":  "Bolson",
+                        "tr":  "Bolson"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage031_Name",
+                        "en":  "Hudson",
+                        "tr":  "Hudson"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage030_Name",
+                        "en":  "Karson",
+                        "tr":  "Karson"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage002_Name",
+                        "en":  "Pruce",
+                        "tr":  "Pruce"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage020_Name",
+                        "en":  "Amira",
+                        "tr":  "Amira"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage003_Name",
+                        "en":  "Ivee",
+                        "tr":  "Ivee"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage027_Name",
+                        "en":  "Azu",
+                        "tr":  "Azu"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage023_Name",
+                        "en":  "Uma",
+                        "tr":  "Uma"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage_Name",
+                        "en":  "Reede",
+                        "tr":  "Reede"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage018_Name",
+                        "en":  "Clavia",
+                        "tr":  "Clavia"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage029_Name",
+                        "en":  "Karin",
+                        "tr":  "Karin"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage012_Name",
+                        "en":  "Medda",
+                        "tr":  "Medda"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage026_Name",
+                        "en":  "Aster",
+                        "tr":  "Aster"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage001_Name",
+                        "en":  "Sayge",
+                        "tr":  "Sayge"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage009_Name",
+                        "en":  "Senna",
+                        "tr":  "Senna"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage021_Name",
+                        "en":  "Sefaro",
+                        "tr":  "Sefaro"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage004_Name",
+                        "en":  "Seldon",
+                        "tr":  "Seldon"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage019_Name",
+                        "en":  "Sophie",
+                        "tr":  "Sophie"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage015_Name",
+                        "en":  "Thadd",
+                        "tr":  "Thadd"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage033_Name",
+                        "en":  "Tamana",
+                        "tr":  "Tamana"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage028_Name",
+                        "en":  "Teebo",
+                        "tr":  "Teebo"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage014_Name",
+                        "en":  "Prima",
+                        "tr":  "Prima"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage010_Name",
+                        "en":  "Leop",
+                        "tr":  "Leop"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage013_Name",
+                        "en":  "Tokk",
+                        "tr":  "Tokk"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage016_Name",
+                        "en":  "Dantz",
+                        "tr":  "Dantz"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage025_Name",
+                        "en":  "Koyin",
+                        "tr":  "Koyin"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage005_Name",
+                        "en":  "Nack",
+                        "tr":  "Nack"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage006_Name",
+                        "en":  "Nikki",
+                        "tr":  "Nikki"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage008_Name",
+                        "en":  "Nebb",
+                        "tr":  "Nebb"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage007_Name",
+                        "en":  "Narah",
+                        "tr":  "Narah"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage022_Name",
+                        "en":  "Manny",
+                        "tr":  "Manny"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage017_Name",
+                        "en":  "Rhodes",
+                        "tr":  "Rhodes"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage024_Name",
+                        "en":  "Ralera",
+                        "tr":  "Ralera"
+                    },
+                    {
+                        "label":  "Npc_HatenoVillage011_Name",
+                        "en":  "Worten",
+                        "tr":  "Worten"
+                    },
+                    {
+                        "label":  "Npc_HatenoGate002_Name",
+                        "en":  "Mimos",
+                        "tr":  "Mimos"
+                    },
+                    {
+                        "label":  "Npc_UMiiVillage008_Name",
+                        "en":  "Moggs",
+                        "tr":  "Moggs"
+                    },
+                    {
+                        "label":  "Npc_UMiiVillage007_Name",
+                        "en":  "Monari",
+                        "tr":  "Monari"
+                    },
+                    {
+                        "label":  "Npc_UMiiVillage009_Name",
+                        "en":  "Hagie",
+                        "tr":  "Hagie"
+                    },
+                    {
+                        "label":  "Npc_UMiiVillage010_Name",
+                        "en":  "Ruli",
+                        "tr":  "Ruli"
+                    },
+                    {
+                        "label":  "Npc_UMiiVillage003_Name",
+                        "en":  "Hunnie",
+                        "tr":  "Hunnie"
+                    },
+                    {
+                        "label":  "Npc_AncientAssistant003_Name",
+                        "en":  "Granté",
+                        "tr":  "Granté"
+                    },
+                    {
+                        "label":  "Npc_Kakariko001_Name",
+                        "en":  "Impa",
+                        "tr":  "Impa"
+                    },
+                    {
+                        "label":  "Npc_Kakariko002_Name",
+                        "en":  "Paya",
+                        "tr":  "Paya"
+                    },
+                    {
+                        "label":  "Npc_Kakariko006_Name",
+                        "en":  "Olkin",
+                        "tr":  "Olkin"
+                    },
+                    {
+                        "label":  "Npc_Kakariko008_Name",
+                        "en":  "Mellie",
+                        "tr":  "Mellie"
+                    },
+                    {
+                        "label":  "Npc_Kakariko005_Name",
+                        "en":  "Cado",
+                        "tr":  "Cado"
+                    },
+                    {
+                        "label":  "Npc_Kakariko010_Name",
+                        "en":  "Rola",
+                        "tr":  "Rola"
+                    },
+                    {
+                        "label":  "Npc_Kakariko007_Name",
+                        "en":  "Dorian",
+                        "tr":  "Dorian"
+                    },
+                    {
+                        "label":  "Npc_Kakariko003_Name",
+                        "en":  "Koko",
+                        "tr":  "Koko"
+                    },
+                    {
+                        "label":  "Npc_Kakariko004_Name",
+                        "en":  "Cottla",
+                        "tr":  "Cottla"
+                    },
+                    {
+                        "label":  "Npc_Kakariko013_Name",
+                        "en":  "Steen",
+                        "tr":  "Steen"
+                    },
+                    {
+                        "label":  "Npc_Kakariko014_Name",
+                        "en":  "Trissa",
+                        "tr":  "Trissa"
+                    },
+                    {
+                        "label":  "Npc_Kakariko012_Name",
+                        "en":  "Claree",
+                        "tr":  "Claree"
+                    },
+                    {
+                        "label":  "Npc_Kakariko016_Name",
+                        "en":  "Lasli",
+                        "tr":  "Lasli"
+                    },
+                    {
+                        "label":  "Npc_Kakariko015_Name",
+                        "en":  "Nanna",
+                        "tr":  "Nanna"
+                    },
+                    {
+                        "label":  "Npc_Kakariko011_Name",
+                        "en":  "Ollie",
+                        "tr":  "Ollie"
+                    },
+                    {
+                        "label":  "Npc_Zora003_Name",
+                        "en":  "King Dorephan",
+                        "tr":  "Kral Dorephan"
+                    },
+                    {
+                        "label":  "Npc_ZoraB001_Name",
+                        "en":  "Sidon",
+                        "tr":  "Sidon"
+                    },
+                    {
+                        "label":  "Npc_Zora004_Name",
+                        "en":  "Muzu",
+                        "tr":  "Muzu"
+                    },
+                    {
+                        "label":  "Npc_Zora020_Name",
+                        "en":  "Kayden",
+                        "tr":  "Kayden"
+                    },
+                    {
+                        "label":  "Npc_Zora008_Name",
+                        "en":  "Kodah",
+                        "tr":  "Kodah"
+                    },
+                    {
+                        "label":  "Npc_Zora033_Name",
+                        "en":  "Dento",
+                        "tr":  "Dento"
+                    },
+                    {
+                        "label":  "Npc_Zora009_Name",
+                        "en":  "Marot",
+                        "tr":  "Marot"
+                    },
+                    {
+                        "label":  "Npc_Zora002_Name",
+                        "en":  "Cleff",
+                        "tr":  "Cleff"
+                    },
+                    {
+                        "label":  "Npc_Zora032_Name",
+                        "en":  "Bazz",
+                        "tr":  "Bazz"
+                    },
+                    {
+                        "label":  "Npc_Zora037_Name",
+                        "en":  "Dunma",
+                        "tr":  "Dunma"
+                    },
+                    {
+                        "label":  "Npc_Zora031_Name",
+                        "en":  "Rivan",
+                        "tr":  "Rivan"
+                    },
+                    {
+                        "label":  "Npc_Zora001_Name",
+                        "en":  "Tottika",
+                        "tr":  "Tottika"
+                    },
+                    {
+                        "label":  "Npc_Zora034_Name",
+                        "en":  "Gaddison",
+                        "tr":  "Gaddison"
+                    },
+                    {
+                        "label":  "Npc_Zora013_Name",
+                        "en":  "Ledo",
+                        "tr":  "Ledo"
+                    },
+                    {
+                        "label":  "Npc_Zora025_Name",
+                        "en":  "Tona",
+                        "tr":  "Tona"
+                    },
+                    {
+                        "label":  "Npc_Zora028_Name",
+                        "en":  "Tula",
+                        "tr":  "Tula"
+                    },
+                    {
+                        "label":  "Npc_Zora036_Name",
+                        "en":  "Torfeau",
+                        "tr":  "Torfeau"
+                    },
+                    {
+                        "label":  "Npc_Zora029_Name",
+                        "en":  "Gruve",
+                        "tr":  "Gruve"
+                    },
+                    {
+                        "label":  "Npc_Zora015_Name",
+                        "en":  "Laflat",
+                        "tr":  "Laflat"
+                    },
+                    {
+                        "label":  "Npc_Zora026_Name",
+                        "en":  "Finley",
+                        "tr":  "Finley"
+                    },
+                    {
+                        "label":  "Npc_Zora126_Name",
+                        "en":  "Finley",
+                        "tr":  "Finley"
+                    },
+                    {
+                        "label":  "Npc_Zora006_Name",
+                        "en":  "Fronk",
+                        "tr":  "Fronk"
+                    },
+                    {
+                        "label":  "Npc_Zora010_Name",
+                        "en":  "Mei",
+                        "tr":  "Mei"
+                    },
+                    {
+                        "label":  "Npc_Zora011_Name",
+                        "en":  "Tumbo",
+                        "tr":  "Tumbo"
+                    },
+                    {
+                        "label":  "Npc_Zora012_Name",
+                        "en":  "Keye",
+                        "tr":  "Keye"
+                    },
+                    {
+                        "label":  "Npc_Zora007_Name",
+                        "en":  "Laruta",
+                        "tr":  "Laruta"
+                    },
+                    {
+                        "label":  "Npc_Zora027_Name",
+                        "en":  "Trello",
+                        "tr":  "Trello"
+                    },
+                    {
+                        "label":  "Npc_Zora035_Name",
+                        "en":  "Jiahto",
+                        "tr":  "Jiahto"
+                    },
+                    {
+                        "label":  "Npc_Zora014_Name",
+                        "en":  "Seggin",
+                        "tr":  "Seggin"
+                    },
+                    {
+                        "label":  "Npc_Zora005_Name",
+                        "en":  "Kapson",
+                        "tr":  "Kapson"
+                    },
+                    {
+                        "label":  "Npc_Lanayru003_Name",
+                        "en":  "Douma",
+                        "tr":  "Douma"
+                    },
+                    {
+                        "label":  "Npc_Bottle_Mes001_Name",
+                        "en":  "Sasan",
+                        "tr":  "Sasan"
+                    },
+                    {
+                        "label":  "Npc_Lanayru004_Name",
+                        "en":  "Eryck",
+                        "tr":  "Eryck"
+                    },
+                    {
+                        "label":  "Npc_ZoraGoron_001_Name",
+                        "en":  "Reagah",
+                        "tr":  "Reagah"
+                    },
+                    {
+                        "label":  "Npc_King_Vagrant001_Name",
+                        "en":  "Old Man",
+                        "tr":  "Yaşlı Adam"
+                    },
+                    {
+                        "label":  "Npc_Goron012_Name",
+                        "en":  "Dorill",
+                        "tr":  "Dorill"
+                    },
+                    {
+                        "label":  "Npc_Goron013_Name",
+                        "en":  "Jengo",
+                        "tr":  "Jengo"
+                    },
+                    {
+                        "label":  "Npc_Goron014_Name",
+                        "en":  "Bohrin",
+                        "tr":  "Bohrin"
+                    },
+                    {
+                        "label":  "Npc_Goron023_Name",
+                        "en":  "Greyson",
+                        "tr":  "Greyson"
+                    },
+                    {
+                        "label":  "Npc_Goron025_Name",
+                        "en":  "Pelison",
+                        "tr":  "Pelison"
+                    },
+                    {
+                        "label":  "Npc_Goron015_Name",
+                        "en":  "Axyl",
+                        "tr":  "Axyl"
+                    },
+                    {
+                        "label":  "Npc_DeathEastHatago_002_Name",
+                        "en":  "Kima",
+                        "tr":  "Kima"
+                    },
+                    {
+                        "label":  "Npc_Goron006_Name",
+                        "en":  "Bludo",
+                        "tr":  "Bludo"
+                    },
+                    {
+                        "label":  "Npc_Goron020_Name",
+                        "en":  "Yunobo",
+                        "tr":  "Yunobo"
+                    },
+                    {
+                        "label":  "Npc_goron001_Name",
+                        "en":  "Tray",
+                        "tr":  "Tray"
+                    },
+                    {
+                        "label":  "Npc_goron026_Name",
+                        "en":  "Volcon",
+                        "tr":  "Volcon"
+                    },
+                    {
+                        "label":  "Npc_goron002_Name",
+                        "en":  "Tanko",
+                        "tr":  "Tanko"
+                    },
+                    {
+                        "label":  "Npc_Goron005_Name",
+                        "en":  "Aji",
+                        "tr":  "Aji"
+                    },
+                    {
+                        "label":  "Npc_Goron033_Name",
+                        "en":  "Offrak",
+                        "tr":  "Offrak"
+                    },
+                    {
+                        "label":  "Npc_goron004_Name",
+                        "en":  "Rogaro",
+                        "tr":  "Rogaro"
+                    },
+                    {
+                        "label":  "Npc_goron003_Name",
+                        "en":  "Pyle",
+                        "tr":  "Pyle"
+                    },
+                    {
+                        "label":  "Npc_Goron022_Name",
+                        "en":  "Krane",
+                        "tr":  "Krane"
+                    },
+                    {
+                        "label":  "Npc_Goron021_Name",
+                        "en":  "Bargoh",
+                        "tr":  "Bargoh"
+                    },
+                    {
+                        "label":  "Npc_Goron030_Name",
+                        "en":  "Drak",
+                        "tr":  "Drak"
+                    },
+                    {
+                        "label":  "Npc_Goron016_Name",
+                        "en":  "Rohan",
+                        "tr":  "Rohan"
+                    },
+                    {
+                        "label":  "Npc_Goron011_Name",
+                        "en":  "Slergo",
+                        "tr":  "Slergo"
+                    },
+                    {
+                        "label":  "Npc_Goron017_Name",
+                        "en":  "Fugo",
+                        "tr":  "Fugo"
+                    },
+                    {
+                        "label":  "Npc_Goron032_Name",
+                        "en":  "Grapp",
+                        "tr":  "Grapp"
+                    },
+                    {
+                        "label":  "Npc_Goron031_Name",
+                        "en":  "Dugby",
+                        "tr":  "Dugby"
+                    },
+                    {
+                        "label":  "Npc_Goron110_Name",
+                        "en":  "Bladon",
+                        "tr":  "Bladon"
+                    },
+                    {
+                        "label":  "Npc_Goron109_Name",
+                        "en":  "Gonguron",
+                        "tr":  "Gonguron"
+                    },
+                    {
+                        "label":  "Npc_Goron018_Name",
+                        "en":  "Ramella",
+                        "tr":  "Ramella"
+                    },
+                    {
+                        "label":  "Npc_HatenoGate003_Name",
+                        "en":  "Garill",
+                        "tr":  "Garill"
+                    },
+                    {
+                        "label":  "Npc_HatenoGate001_Name",
+                        "en":  "Calip",
+                        "tr":  "Calip"
+                    },
+                    {
+                        "label":  "Npc_HighMountain004_Name",
+                        "en":  "Kaneli",
+                        "tr":  "Kaneli"
+                    },
+                    {
+                        "label":  "Npc_ValleyVillage010_Name",
+                        "en":  "Teba",
+                        "tr":  "Teba"
+                    },
+                    {
+                        "label":  "Npc_HighMountain005_Name",
+                        "en":  "Saki",
+                        "tr":  "Saki"
+                    },
+                    {
+                        "label":  "Npc_HighMountain001_Name",
+                        "en":  "Tulin",
+                        "tr":  "Tulin"
+                    },
+                    {
+                        "label":  "Npc_HighMountain009_Name",
+                        "en":  "Harth",
+                        "tr":  "Harth"
+                    },
+                    {
+                        "label":  "Npc_HighMountain003_Name",
+                        "en":  "Molli",
+                        "tr":  "Molli"
+                    },
+                    {
+                        "label":  "Npc_HighMountain011_Name",
+                        "en":  "Mazli",
+                        "tr":  "Mazli"
+                    },
+                    {
+                        "label":  "Npc_HighMountain037_Name",
+                        "en":  "Gesane",
+                        "tr":  "Gesane"
+                    },
+                    {
+                        "label":  "Npc_HighMountain030_Name",
+                        "en":  "Laissa",
+                        "tr":  "Laissa"
+                    },
+                    {
+                        "label":  "Npc_HighMountain012_Name",
+                        "en":  "Bedoli",
+                        "tr":  "Bedoli"
+                    },
+                    {
+                        "label":  "Npc_HighMountain036_Name",
+                        "en":  "Amali",
+                        "tr":  "Amali"
+                    },
+                    {
+                        "label":  "Npc_HighMountain031_Name",
+                        "en":  "Notts",
+                        "tr":  "Notts"
+                    },
+                    {
+                        "label":  "Npc_HighMountain032_Name",
+                        "en":  "Kotts",
+                        "tr":  "Kotts"
+                    },
+                    {
+                        "label":  "Npc_HighMountain033_Name",
+                        "en":  "Genli",
+                        "tr":  "Genli"
+                    },
+                    {
+                        "label":  "Npc_HighMountain034_Name",
+                        "en":  "Cree",
+                        "tr":  "Cree"
+                    },
+                    {
+                        "label":  "Npc_HighMountain035_Name",
+                        "en":  "Kheel",
+                        "tr":  "Kheel"
+                    },
+                    {
+                        "label":  "Npc_HighMountain020_Name",
+                        "en":  "Cecili",
+                        "tr":  "Cecili"
+                    },
+                    {
+                        "label":  "Npc_HighMountain025_Name",
+                        "en":  "Verla",
+                        "tr":  "Verla"
+                    },
+                    {
+                        "label":  "Npc_HighMountain008_Name",
+                        "en":  "Nekk",
+                        "tr":  "Nekk"
+                    },
+                    {
+                        "label":  "Npc_HighMountain013_Name",
+                        "en":  "Huck",
+                        "tr":  "Huck"
+                    },
+                    {
+                        "label":  "Npc_HighMountain021_Name",
+                        "en":  "Misa",
+                        "tr":  "Misa"
+                    },
+                    {
+                        "label":  "Npc_HighMountain010_Name",
+                        "en":  "Fyson",
+                        "tr":  "Fyson"
+                    },
+                    {
+                        "label":  "Npc_HighMountain041_Name",
+                        "en":  "Juney",
+                        "tr":  "Juney"
+                    },
+                    {
+                        "label":  "Npc_HighMountain040_Name",
+                        "en":  "Jogo",
+                        "tr":  "Jogo"
+                    },
+                    {
+                        "label":  "Npc_oasis050_Name",
+                        "en":  "Rhondson",
+                        "tr":  "Rhondson"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis001_Name",
+                        "en":  "Strade",
+                        "tr":  "Strade"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis002_Name",
+                        "en":  "Guy",
+                        "tr":  "Guy"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis003_Name",
+                        "en":  "Shaillu",
+                        "tr":  "Shaillu"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis004_Name",
+                        "en":  "Kachoo",
+                        "tr":  "Kachoo"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis006_Name",
+                        "en":  "Benja",
+                        "tr":  "Benja"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis005_Name",
+                        "en":  "Robsten",
+                        "tr":  "Robsten"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis007_Name",
+                        "en":  "Nobiro",
+                        "tr":  "Nobiro"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis008_Name",
+                        "en":  "Vilia",
+                        "tr":  "Vilia"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis009_Name",
+                        "en":  "Maike",
+                        "tr":  "Maike"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis010_Name",
+                        "en":  "Emri",
+                        "tr":  "Emri"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis011_Name",
+                        "en":  "Ripp",
+                        "tr":  "Ripp"
+                    },
+                    {
+                        "label":  "Npc_SmallOasis012_Name",
+                        "en":  "Konora",
+                        "tr":  "Konora"
+                    },
+                    {
+                        "label":  "Npc_OasisHylia_003_Name",
+                        "en":  "Tauma",
+                        "tr":  "Tauma"
+                    },
+                    {
+                        "label":  "Npc_OasisHylia_002_Name",
+                        "en":  "Bozai",
+                        "tr":  "Bozai"
+                    },
+                    {
+                        "label":  "Npc_OasisHylia_001_Name",
+                        "en":  "Jules",
+                        "tr":  "Jules"
+                    },
+                    {
+                        "label":  "Npc_OasisHighMountain_001_Name",
+                        "en":  "Frita",
+                        "tr":  "Frita"
+                    },
+                    {
+                        "label":  "Npc_OasisGoron_001_Name",
+                        "en":  "Lyndae",
+                        "tr":  "Lyndae"
+                    },
+                    {
+                        "label":  "Npc_oasis043_Name",
+                        "en":  "Ardin",
+                        "tr":  "Ardin"
+                    },
+                    {
+                        "label":  "Npc_oasis001_Name",
+                        "en":  "Isha",
+                        "tr":  "Isha"
+                    },
+                    {
+                        "label":  "Npc_oasis006_Name",
+                        "en":  "Romah",
+                        "tr":  "Romah"
+                    },
+                    {
+                        "label":  "Npc_oasis005_Name",
+                        "en":  "Greta",
+                        "tr":  "Greta"
+                    },
+                    {
+                        "label":  "Npc_oasis032_Name",
+                        "en":  "Essa",
+                        "tr":  "Essa"
+                    },
+                    {
+                        "label":  "Npc_oasis044_Name",
+                        "en":  "Spera",
+                        "tr":  "Spera"
+                    },
+                    {
+                        "label":  "Npc_oasis046_Name",
+                        "en":  "Estan",
+                        "tr":  "Estan"
+                    },
+                    {
+                        "label":  "Npc_oasis019_Name",
+                        "en":  "Olu",
+                        "tr":  "Olu"
+                    },
+                    {
+                        "label":  "Npc_oasis013_Name",
+                        "en":  "Kalani",
+                        "tr":  "Kalani"
+                    },
+                    {
+                        "label":  "Npc_OasisStep_A_Name",
+                        "en":  "Katta",
+                        "tr":  "Katta"
+                    },
+                    {
+                        "label":  "Npc_OasisWaterChannel_Name",
+                        "en":  "Calyban",
+                        "tr":  "Calyban"
+                    },
+                    {
+                        "label":  "Npc_oasis029_Name",
+                        "en":  "Kohm",
+                        "tr":  "Kohm"
+                    },
+                    {
+                        "label":  "Npc_oasis041_Name",
+                        "en":  "Kotta",
+                        "tr":  "Kotta"
+                    },
+                    {
+                        "label":  "Npc_oasis015_Name",
+                        "en":  "Saula",
+                        "tr":  "Saula"
+                    },
+                    {
+                        "label":  "Npc_oasis036_Name",
+                        "en":  "Reeza",
+                        "tr":  "Reeza"
+                    },
+                    {
+                        "label":  "Npc_OasisMilk_B_Name",
+                        "en":  "Sumati",
+                        "tr":  "Sumati"
+                    },
+                    {
+                        "label":  "Npc_OasisSoldier_B_Name",
+                        "en":  "Smaude",
+                        "tr":  "Smaude"
+                    },
+                    {
+                        "label":  "Npc_oasis025_Name",
+                        "en":  "Teake",
+                        "tr":  "Teake"
+                    },
+                    {
+                        "label":  "Npc_oasis026_Name",
+                        "en":  "Ploka",
+                        "tr":  "Ploka"
+                    },
+                    {
+                        "label":  "Npc_oasis016_Name",
+                        "en":  "Dalia",
+                        "tr":  "Dalia"
+                    },
+                    {
+                        "label":  "Npc_OasisStudent_C_Name",
+                        "en":  "Dina",
+                        "tr":  "Dina"
+                    },
+                    {
+                        "label":  "Npc_oasis002_Name",
+                        "en":  "Danda",
+                        "tr":  "Danda"
+                    },
+                    {
+                        "label":  "Npc_OasisMilk_D_Name",
+                        "en":  "Deltan",
+                        "tr":  "Deltan"
+                    },
+                    {
+                        "label":  "Npc_oasis024_Name",
+                        "en":  "Dorrah",
+                        "tr":  "Dorrah"
+                    },
+                    {
+                        "label":  "Npc_oasis021_Name",
+                        "en":  "Nali",
+                        "tr":  "Nali"
+                    },
+                    {
+                        "label":  "Npc_oasis018_Name",
+                        "en":  "Nellie",
+                        "tr":  "Nellie"
+                    },
+                    {
+                        "label":  "Npc_oasis017_Name",
+                        "en":  "Pearle",
+                        "tr":  "Pearle"
+                    },
+                    {
+                        "label":  "Npc_oasis047_Name",
+                        "en":  "Padda",
+                        "tr":  "Padda"
+                    },
+                    {
+                        "label":  "Npc_OasisMilk_C_Name",
+                        "en":  "Pyra",
+                        "tr":  "Pyra"
+                    },
+                    {
+                        "label":  "Npc_oasis007_Name",
+                        "en":  "Buliara",
+                        "tr":  "Buliara"
+                    },
+                    {
+                        "label":  "Npc_OasisStudent_A_Name",
+                        "en":  "Pasha",
+                        "tr":  "Pasha"
+                    },
+                    {
+                        "label":  "Npc_oasis020_Name",
+                        "en":  "Frelly",
+                        "tr":  "Frelly"
+                    },
+                    {
+                        "label":  "Npc_oasis022_Name",
+                        "en":  "Fegran",
+                        "tr":  "Fegran"
+                    },
+                    {
+                        "label":  "Npc_oasis008_Name",
+                        "en":  "Pritana",
+                        "tr":  "Pritana"
+                    },
+                    {
+                        "label":  "Npc_OasisMilk_E_Name",
+                        "en":  "Furosa",
+                        "tr":  "Furosa"
+                    },
+                    {
+                        "label":  "Npc_OasisSoldier_C_Name",
+                        "en":  "Babi",
+                        "tr":  "Babi"
+                    },
+                    {
+                        "label":  "Npc_OasisSoldier_A_Name",
+                        "en":  "Marta",
+                        "tr":  "Marta"
+                    },
+                    {
+                        "label":  "Npc_oasis010_Name",
+                        "en":  "Merina",
+                        "tr":  "Merina"
+                    },
+                    {
+                        "label":  "Npc_oasis045_Name",
+                        "en":  "Lorn",
+                        "tr":  "Lorn"
+                    },
+                    {
+                        "label":  "Npc_oasis011_Name",
+                        "en":  "Makure",
+                        "tr":  "Makure"
+                    },
+                    {
+                        "label":  "Npc_oasis012_Name",
+                        "en":  "Cara",
+                        "tr":  "Cara"
+                    },
+                    {
+                        "label":  "Npc_OasisStep_B_Name",
+                        "en":  "Bertri",
+                        "tr":  "Bertri"
+                    },
+                    {
+                        "label":  "Npc_oasis028_Name",
+                        "en":  "Malena",
+                        "tr":  "Malena"
+                    },
+                    {
+                        "label":  "Npc_OasisMilk_A_Name",
+                        "en":  "Yaido",
+                        "tr":  "Yaido"
+                    },
+                    {
+                        "label":  "Npc_oasis009_Name",
+                        "en":  "Laine",
+                        "tr":  "Laine"
+                    },
+                    {
+                        "label":  "Npc_oasis023_Name",
+                        "en":  "Lashley",
+                        "tr":  "Lashley"
+                    },
+                    {
+                        "label":  "Npc_oasis042_Name",
+                        "en":  "Liana",
+                        "tr":  "Liana"
+                    },
+                    {
+                        "label":  "Npc_OasisStudent_B_Name",
+                        "en":  "Risa",
+                        "tr":  "Risa"
+                    },
+                    {
+                        "label":  "Npc_oasis014_Name",
+                        "en":  "Rima",
+                        "tr":  "Rima"
+                    },
+                    {
+                        "label":  "Npc_oasis040_Name",
+                        "en":  "Leena",
+                        "tr":  "Leena"
+                    },
+                    {
+                        "label":  "Npc_oasis003_Name",
+                        "en":  "Riju",
+                        "tr":  "Riju"
+                    },
+                    {
+                        "label":  "Npc_oasis027_Name",
+                        "en":  "Rotana",
+                        "tr":  "Rotana"
+                    },
+                    {
+                        "label":  "Npc_OasisTeacher_Name",
+                        "en":  "Ashai",
+                        "tr":  "Ashai"
+                    },
+                    {
+                        "label":  "Npc_oasis037_Name",
+                        "en":  "Traysi",
+                        "tr":  "Traysi"
+                    },
+                    {
+                        "label":  "Npc_oasis038_Name",
+                        "en":  "Tali",
+                        "tr":  "Tali"
+                    },
+                    {
+                        "label":  "Npc_oasis039_Name",
+                        "en":  "Shabonne",
+                        "tr":  "Shabonne"
+                    },
+                    {
+                        "label":  "Npc_OasisGoddess_Name",
+                        "en":  "Muava",
+                        "tr":  "Muava"
+                    },
+                    {
+                        "label":  "Npc_Kokiri008_Name",
+                        "en":  "Chio",
+                        "tr":  "Chio"
+                    },
+                    {
+                        "label":  "Npc_OldKorok_Name",
+                        "en":  "Hestu",
+                        "tr":  "Hestu"
+                    },
+                    {
+                        "label":  "Npc_Kokiri010_Name",
+                        "en":  "Zooki",
+                        "tr":  "Zooki"
+                    },
+                    {
+                        "label":  "Npc_kokiri003_Name",
+                        "en":  "Daz",
+                        "tr":  "Daz"
+                    },
+                    {
+                        "label":  "Npc_kokiri001_Name",
+                        "en":  "Tasho",
+                        "tr":  "Tasho"
+                    },
+                    {
+                        "label":  "Npc_Kokiri011_Name",
+                        "en":  "Damia",
+                        "tr":  "Damia"
+                    },
+                    {
+                        "label":  "Npc_kokiri009_Name",
+                        "en":  "Oaki",
+                        "tr":  "Oaki"
+                    },
+                    {
+                        "label":  "Npc_kokiri004_Name",
+                        "en":  "Natie",
+                        "tr":  "Natie"
+                    },
+                    {
+                        "label":  "Npc_kokiri002_Name",
+                        "en":  "Walton",
+                        "tr":  "Walton"
+                    },
+                    {
+                        "label":  "Npc_Kokiri007_Name",
+                        "en":  "Peeks",
+                        "tr":  "Peeks"
+                    },
+                    {
+                        "label":  "Npc_kokiri006_Name",
+                        "en":  "Pepp",
+                        "tr":  "Pepp"
+                    },
+                    {
+                        "label":  "Npc_kokiri005_Name",
+                        "en":  "Maca",
+                        "tr":  "Maca"
+                    },
+                    {
+                        "label":  "Npc_kokiri012_Name",
+                        "en":  "Kula",
+                        "tr":  "Kula"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage007_Name",
+                        "en":  "Kiana",
+                        "tr":  "Kiana"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage009_Name",
+                        "en":  "Zuta",
+                        "tr":  "Zuta"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage008_Name",
+                        "en":  "Kinov",
+                        "tr":  "Kinov"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage006_Name",
+                        "en":  "Sebasto",
+                        "tr":  "Sebasto"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage001_Name",
+                        "en":  "Chessica",
+                        "tr":  "Chessica"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillageGambler_Name",
+                        "en":  "Cloyne",
+                        "tr":  "Cloyne"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage010_Name",
+                        "en":  "Numar",
+                        "tr":  "Numar"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage012_Name",
+                        "en":  "Flavi",
+                        "tr":  "Flavi"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage005_Name",
+                        "en":  "Mubs",
+                        "tr":  "Mubs"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage004_Name",
+                        "en":  "Armes",
+                        "tr":  "Armes"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage014_Name",
+                        "en":  "Garini",
+                        "tr":  "Garini"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage013_Name",
+                        "en":  "Rozel",
+                        "tr":  "Rozel"
+                    },
+                    {
+                        "label":  "Npc_FarthestIsland002_Name",
+                        "en":  "Mimo",
+                        "tr":  "Mimo"
+                    },
+                    {
+                        "label":  "Npc_TamourHatago005_Name",
+                        "en":  "Rudi",
+                        "tr":  "Rudi"
+                    },
+                    {
+                        "label":  "Npc_TamourHatago001_Name",
+                        "en":  "Aya",
+                        "tr":  "Aya"
+                    },
+                    {
+                        "label":  "Npc_TamourHatago002_Name",
+                        "en":  "Nobo",
+                        "tr":  "Nobo"
+                    },
+                    {
+                        "label":  "Npc_TamourHatago003_Name",
+                        "en":  "Khini",
+                        "tr":  "Khini"
+                    },
+                    {
+                        "label":  "Npc_TamourHatago004_Name",
+                        "en":  "Hoz",
+                        "tr":  "Hoz"
+                    },
+                    {
+                        "label":  "Npc_TamourPlainHatago_004_Name",
+                        "en":  "Dmitri",
+                        "tr":  "Dmitri"
+                    },
+                    {
+                        "label":  "HorseAssociationCustum001_Name",
+                        "en":  "Tenne",
+                        "tr":  "Tenne"
+                    },
+                    {
+                        "label":  "Npc_TamourPlainHatago_001_Name",
+                        "en":  "Kaifa",
+                        "tr":  "Kaifa"
+                    },
+                    {
+                        "label":  "Npc_TamourPlainHatago_002_Name",
+                        "en":  "Jana",
+                        "tr":  "Jana"
+                    },
+                    {
+                        "label":  "Npc_TamourPlainHatago_003_Name",
+                        "en":  "Gleema",
+                        "tr":  "Gleema"
+                    },
+                    {
+                        "label":  "Npc_TamourHatago2_001_Name",
+                        "en":  "Rex",
+                        "tr":  "Rex"
+                    },
+                    {
+                        "label":  "Npc_MamonoShop_Name",
+                        "en":  "Kilton",
+                        "tr":  "Kilton"
+                    },
+                    {
+                        "label":  "Npc_AncientDoctor_Hateno_Name",
+                        "en":  "Robbie",
+                        "tr":  "Robbie"
+                    },
+                    {
+                        "label":  "Npc_AncientAssistant004_Name",
+                        "en":  "Jerrin",
+                        "tr":  "Jerrin"
+                    },
+                    {
+                        "label":  "Npc_Bowling_Name",
+                        "en":  "Pondo",
+                        "tr":  "Pondo"
+                    },
+                    {
+                        "label":  "Npc_IceVillage011_Name",
+                        "en":  "Selmie",
+                        "tr":  "Selmie"
+                    },
+                    {
+                        "label":  "Npc_DressFairy_03_Name",
+                        "en":  "Tera",
+                        "tr":  "Tera"
+                    },
+                    {
+                        "label":  "Npc_DressFairy_02_Name",
+                        "en":  "Kaysa",
+                        "tr":  "Kaysa"
+                    },
+                    {
+                        "label":  "HorseGod001_Name",
+                        "en":  "Malanya",
+                        "tr":  "Malanya"
+                    },
+                    {
+                        "label":  "Npc_DressFairy_01_Name",
+                        "en":  "Mija",
+                        "tr":  "Mija"
+                    },
+                    {
+                        "label":  "Npc_DressFairy_00_Name",
+                        "en":  "Cotera",
+                        "tr":  "Cotera"
+                    },
+                    {
+                        "label":  "GreatFairyBeforeRevival_Name",
+                        "en":  "???",
+                        "tr":  "???"
+                    },
+                    {
+                        "label":  "Npc_HiddenKorokGround_Name",
+                        "en":  "Korok",
+                        "tr":  "Korok"
+                    },
+                    {
+                        "label":  "Npc_HiddenKorokFly_Name",
+                        "en":  "Korok",
+                        "tr":  "Korok"
+                    },
+                    {
+                        "label":  "Npc_Musician_001_Name",
+                        "en":  "Kass",
+                        "tr":  "Kass"
+                    },
+                    {
+                        "label":  "Npc_TripMaster_00_Name",
+                        "en":  "Beedle",
+                        "tr":  "Beedle"
+                    },
+                    {
+                        "label":  "NPC_artist_000_Name",
+                        "en":  "Pikango",
+                        "tr":  "Pikango"
+                    },
+                    {
+                        "label":  "Npc_Assassin_001_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_002_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_003_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_004_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_005_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_006_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_007_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_008_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_009_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Assassin_010_Name",
+                        "en":  "Traveler",
+                        "tr":  "Gezgin"
+                    },
+                    {
+                        "label":  "Npc_Road_001_Name",
+                        "en":  "Botrick",
+                        "tr":  "Botrick"
+                    },
+                    {
+                        "label":  "Npc_Road_017_Name",
+                        "en":  "Glendo",
+                        "tr":  "Glendo"
+                    },
+                    {
+                        "label":  "Npc_Road_002_Name",
+                        "en":  "Mezer",
+                        "tr":  "Mezer"
+                    },
+                    {
+                        "label":  "Npc_Road_018_Name",
+                        "en":  "Brokka",
+                        "tr":  "Brokka"
+                    },
+                    {
+                        "label":  "Npc_Road_019_Name",
+                        "en":  "Bugut",
+                        "tr":  "Bugut"
+                    },
+                    {
+                        "label":  "Npc_Road_004_Name",
+                        "en":  "Agus",
+                        "tr":  "Agus"
+                    },
+                    {
+                        "label":  "Npc_Road_008_Name",
+                        "en":  "Toma",
+                        "tr":  "Toma"
+                    },
+                    {
+                        "label":  "Npc_Road_020_Name",
+                        "en":  "Teli",
+                        "tr":  "Teli"
+                    },
+                    {
+                        "label":  "Npc_Road_021_Name",
+                        "en":  "Joute",
+                        "tr":  "Joute"
+                    },
+                    {
+                        "label":  "Npc_Road_022_Name",
+                        "en":  "Celessa",
+                        "tr":  "Celessa"
+                    },
+                    {
+                        "label":  "Npc_Road_003_Name",
+                        "en":  "Rik",
+                        "tr":  "Rik"
+                    },
+                    {
+                        "label":  "Npc_Road_023_Name",
+                        "en":  "Kazul",
+                        "tr":  "Kazul"
+                    },
+                    {
+                        "label":  "Npc_Road_024_Name",
+                        "en":  "Cambo",
+                        "tr":  "Cambo"
+                    },
+                    {
+                        "label":  "Npc_Road_025_Name",
+                        "en":  "Endai",
+                        "tr":  "Endai"
+                    },
+                    {
+                        "label":  "Npc_Road_026_Name",
+                        "en":  "Spoone",
+                        "tr":  "Spoone"
+                    },
+                    {
+                        "label":  "Npc_Road_009_Name",
+                        "en":  "Letty",
+                        "tr":  "Letty"
+                    },
+                    {
+                        "label":  "Npc_Road_013_Name",
+                        "en":  "Meeshy",
+                        "tr":  "Meeshy"
+                    },
+                    {
+                        "label":  "Npc_Road_014_Name",
+                        "en":  "Spinch",
+                        "tr":  "Spinch"
+                    },
+                    {
+                        "label":  "Npc_Road_015_Name",
+                        "en":  "Chumin",
+                        "tr":  "Chumin"
+                    },
+                    {
+                        "label":  "Npc_Road_016_Name",
+                        "en":  "Totsuna",
+                        "tr":  "Totsuna"
+                    },
+                    {
+                        "label":  "Npc_Road_006_Name",
+                        "en":  "Zorona",
+                        "tr":  "Zorona"
+                    },
+                    {
+                        "label":  "Npc_Road_028_Name",
+                        "en":  "Boldon",
+                        "tr":  "Boldon"
+                    },
+                    {
+                        "label":  "Npc_Road_029_Name",
+                        "en":  "Karsh",
+                        "tr":  "Karsh"
+                    },
+                    {
+                        "label":  "Npc_Road_007_Name",
+                        "en":  "Kairo",
+                        "tr":  "Kairo"
+                    },
+                    {
+                        "label":  "Npc_Road_027_Name",
+                        "en":  "Dayto",
+                        "tr":  "Dayto"
+                    },
+                    {
+                        "label":  "Npc_Road_011_Name",
+                        "en":  "Kyra",
+                        "tr":  "Kyra"
+                    },
+                    {
+                        "label":  "Npc_Road_012_Name",
+                        "en":  "Calisa",
+                        "tr":  "Calisa"
+                    },
+                    {
+                        "label":  "Npc_Road_030_Name",
+                        "en":  "Gartan",
+                        "tr":  "Gartan"
+                    },
+                    {
+                        "label":  "Npc_Road_031_Name",
+                        "en":  "Maypin",
+                        "tr":  "Maypin"
+                    },
+                    {
+                        "label":  "Npc_Road_032_Name",
+                        "en":  "Lukan",
+                        "tr":  "Lukan"
+                    },
+                    {
+                        "label":  "Npc_Road_010_Name",
+                        "en":  "Yammo",
+                        "tr":  "Yammo"
+                    },
+                    {
+                        "label":  "Npc_Road_033_Name",
+                        "en":  "Nazbi",
+                        "tr":  "Nazbi"
+                    },
+                    {
+                        "label":  "Npc_Road_034_Name",
+                        "en":  "Ronn",
+                        "tr":  "Ronn"
+                    },
+                    {
+                        "label":  "Npc_Road_035_Name",
+                        "en":  "Baddek",
+                        "tr":  "Baddek"
+                    },
+                    {
+                        "label":  "Npc_Road_036_Name",
+                        "en":  "Savelle",
+                        "tr":  "Savelle"
+                    },
+                    {
+                        "label":  "Npc_Road_005_Name",
+                        "en":  "Kanny",
+                        "tr":  "Kanny"
+                    },
+                    {
+                        "label":  "Npc_Road_037_Name",
+                        "en":  "Falmark",
+                        "tr":  "Falmark"
+                    },
+                    {
+                        "label":  "Npc_Road_040_Name",
+                        "en":  "Baumar",
+                        "tr":  "Baumar"
+                    },
+                    {
+                        "label":  "Npc_Road_041_Name",
+                        "en":  "Pitar",
+                        "tr":  "Pitar"
+                    },
+                    {
+                        "label":  "Npc_Road_042_Name",
+                        "en":  "Naddon",
+                        "tr":  "Naddon"
+                    },
+                    {
+                        "label":  "Npc_Road_043_Name",
+                        "en":  "Laroba",
+                        "tr":  "Laroba"
+                    },
+                    {
+                        "label":  "Npc_Road_044_Name",
+                        "en":  "Stamm",
+                        "tr":  "Stamm"
+                    },
+                    {
+                        "label":  "Npc_Road_045_Name",
+                        "en":  "Lonni",
+                        "tr":  "Lonni"
+                    },
+                    {
+                        "label":  "Npc_FirstColony004_Name",
+                        "en":  "Dai",
+                        "tr":  "Dai"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods006_Name",
+                        "en":  "Brigo",
+                        "tr":  "Brigo"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods007_Name",
+                        "en":  "Giro",
+                        "tr":  "Giro"
+                    },
+                    {
+                        "label":  "Npc_Road_Firone002_Name",
+                        "en":  "Suzuna",
+                        "tr":  "Suzuna"
+                    },
+                    {
+                        "label":  "Npc_Attacked_008_Name",
+                        "en":  "Nat",
+                        "tr":  "Nat"
+                    },
+                    {
+                        "label":  "Npc_Attacked_009_Name",
+                        "en":  "Meghyn",
+                        "tr":  "Meghyn"
+                    },
+                    {
+                        "label":  "Npc_Attacked_004_Name",
+                        "en":  "Tye",
+                        "tr":  "Tye"
+                    },
+                    {
+                        "label":  "Npc_Attacked_010_Name",
+                        "en":  "Sorelia",
+                        "tr":  "Sorelia"
+                    },
+                    {
+                        "label":  "Npc_Attacked_006_Name",
+                        "en":  "Mils",
+                        "tr":  "Mils"
+                    },
+                    {
+                        "label":  "Npc_Attacked_011_Name",
+                        "en":  "Mina",
+                        "tr":  "Mina"
+                    },
+                    {
+                        "label":  "Npc_Attacked_003_Name",
+                        "en":  "Regan",
+                        "tr":  "Regan"
+                    },
+                    {
+                        "label":  "Npc_Attacked_005_Name",
+                        "en":  "Chabi",
+                        "tr":  "Chabi"
+                    },
+                    {
+                        "label":  "Npc_Attacked_001_Name",
+                        "en":  "Leekah",
+                        "tr":  "Leekah"
+                    },
+                    {
+                        "label":  "Npc_Attacked_012_Name",
+                        "en":  "Nell",
+                        "tr":  "Nell"
+                    },
+                    {
+                        "label":  "Npc_Attacked_002_Name",
+                        "en":  "Dillie",
+                        "tr":  "Dillie"
+                    },
+                    {
+                        "label":  "Npc_Attacked_007_Name",
+                        "en":  "Jora",
+                        "tr":  "Jora"
+                    },
+                    {
+                        "label":  "Npc_RiverSideHatago003_Name",
+                        "en":  "Ember",
+                        "tr":  "Ember"
+                    },
+                    {
+                        "label":  "Npc_RiverSideHatago001_Name",
+                        "en":  "Gotter",
+                        "tr":  "Gotter"
+                    },
+                    {
+                        "label":  "Npc_RiverSideHatago002_Name",
+                        "en":  "Parcy",
+                        "tr":  "Parcy"
+                    },
+                    {
+                        "label":  "Npc_HyruleWestHatago006_Name",
+                        "en":  "Chork",
+                        "tr":  "Chork"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago004_Name",
+                        "en":  "Geggle",
+                        "tr":  "Geggle"
+                    },
+                    {
+                        "label":  "Npc_TabantaBridgeHatago006_Name",
+                        "en":  "Dabi",
+                        "tr":  "Dabi"
+                    },
+                    {
+                        "label":  "Npc_TabantaBridgeHatago001_Name",
+                        "en":  "Banji",
+                        "tr":  "Banji"
+                    },
+                    {
+                        "label":  "Npc_TabantaBridgeHatago002_Name",
+                        "en":  "Kenyo",
+                        "tr":  "Kenyo"
+                    },
+                    {
+                        "label":  "Npc_TabantaBridgeHatago004_Name",
+                        "en":  "Sho",
+                        "tr":  "Sho"
+                    },
+                    {
+                        "label":  "Npc_TabantaBridgeHatago003_Name",
+                        "en":  "Ena",
+                        "tr":  "Ena"
+                    },
+                    {
+                        "label":  "Npc_TabantaBridgeHatago005_Name",
+                        "en":  "Toren",
+                        "tr":  "Toren"
+                    },
+                    {
+                        "label":  "Npc_HyruleWestHatago005_Name",
+                        "en":  "Sprinn",
+                        "tr":  "Sprinn"
+                    },
+                    {
+                        "label":  "Npc_HyruleWestHatago001_Name",
+                        "en":  "Zumi",
+                        "tr":  "Zumi"
+                    },
+                    {
+                        "label":  "Npc_HyruleWestHatago004_Name",
+                        "en":  "Akrah",
+                        "tr":  "Akrah"
+                    },
+                    {
+                        "label":  "Npc_HyruleWestHatago002_Name",
+                        "en":  "Garshon",
+                        "tr":  "Garshon"
+                    },
+                    {
+                        "label":  "Npc_HyruleWestHatago003_Name",
+                        "en":  "Onya",
+                        "tr":  "Onya"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago005_Name",
+                        "en":  "Embry",
+                        "tr":  "Embry"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago002_Name",
+                        "en":  "Myti",
+                        "tr":  "Myti"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago001_Name",
+                        "en":  "Haite",
+                        "tr":  "Haite"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago003_Name",
+                        "en":  "Trott",
+                        "tr":  "Trott"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago006_Name",
+                        "en":  "Aliza",
+                        "tr":  "Aliza"
+                    },
+                    {
+                        "label":  "Npc_HyruleDepthHatago007_Name",
+                        "en":  "Toffa",
+                        "tr":  "Toffa"
+                    },
+                    {
+                        "label":  "HorseAssociationCustum003_Name",
+                        "en":  "Canni",
+                        "tr":  "Canni"
+                    },
+                    {
+                        "label":  "Npc_Minigame_BirdMan001_Name",
+                        "en":  "Branli",
+                        "tr":  "Branli"
+                    },
+                    {
+                        "label":  "Npc_MiniGame_Crosscountry_Name",
+                        "en":  "Konba",
+                        "tr":  "Konba"
+                    },
+                    {
+                        "label":  "Npc_Challenge093Lady_Name",
+                        "en":  "Magda",
+                        "tr":  "Magda"
+                    },
+                    {
+                        "label":  "Npc_NorthHateru_around001_Name",
+                        "en":  "Benny",
+                        "tr":  "Benny"
+                    },
+                    {
+                        "label":  "Npc_GerudoCanyonHatago001_Name",
+                        "en":  "Piaffe",
+                        "tr":  "Piaffe"
+                    },
+                    {
+                        "label":  "NPC_oasis004_fr02_Name",
+                        "en":  "Flaxel",
+                        "tr":  "Flaxel"
+                    },
+                    {
+                        "label":  "NPC_oasis004_fr04_Name",
+                        "en":  "Oliff",
+                        "tr":  "Oliff"
+                    },
+                    {
+                        "label":  "NPC_oasis004_Name",
+                        "en":  "Sesami",
+                        "tr":  "Sesami"
+                    },
+                    {
+                        "label":  "NPC_oasis004_fr01_Name",
+                        "en":  "Canolo",
+                        "tr":  "Canolo"
+                    },
+                    {
+                        "label":  "NPC_oasis004_fr03_Name",
+                        "en":  "Palme",
+                        "tr":  "Palme"
+                    },
+                    {
+                        "label":  "Npc_gerudovalley001_Name",
+                        "en":  "Pirou",
+                        "tr":  "Pirou"
+                    },
+                    {
+                        "label":  "Npc_GerudoDesert003_Name",
+                        "en":  "Anche",
+                        "tr":  "Anche"
+                    },
+                    {
+                        "label":  "Npc_GerudoDesert002_Name",
+                        "en":  "Pokki",
+                        "tr":  "Pokki"
+                    },
+                    {
+                        "label":  "Npc_GerudoDesert001_Name",
+                        "en":  "Sudrey",
+                        "tr":  "Sudrey"
+                    },
+                    {
+                        "label":  "Npc_HorseBuyer_Name",
+                        "en":  "Zyle",
+                        "tr":  "Zyle"
+                    },
+                    {
+                        "label":  "Npc_GerudoDesert004_Name",
+                        "en":  "Barta",
+                        "tr":  "Barta"
+                    },
+                    {
+                        "label":  "Npc_Strange_Beacon_Name",
+                        "en":  "Moza",
+                        "tr":  "Moza"
+                    },
+                    {
+                        "label":  "Npc_DeathEastHatago_001_Name",
+                        "en":  "Ozunda",
+                        "tr":  "Ozunda"
+                    },
+                    {
+                        "label":  "Npc_DeathEastHatago_003_Name",
+                        "en":  "Gaile",
+                        "tr":  "Gaile"
+                    },
+                    {
+                        "label":  "Npc_DeathMt001_Name",
+                        "en":  "Mayro",
+                        "tr":  "Mayro"
+                    },
+                    {
+                        "label":  "Npc_DeathWestHatago_002_Name",
+                        "en":  "Kish",
+                        "tr":  "Kish"
+                    },
+                    {
+                        "label":  "HorseAssociationCustum004_Name",
+                        "en":  "Breen",
+                        "tr":  "Breen"
+                    },
+                    {
+                        "label":  "Npc_HyrulePlain005_Name",
+                        "en":  "Ashe",
+                        "tr":  "Ashe"
+                    },
+                    {
+                        "label":  "Npc_HyrulePlain004_Name",
+                        "en":  "Shamae",
+                        "tr":  "Shamae"
+                    },
+                    {
+                        "label":  "Npc_HyrulePlain006_Name",
+                        "en":  "Molo",
+                        "tr":  "Molo"
+                    },
+                    {
+                        "label":  "Npc_Goron_Camp003_Name",
+                        "en":  "Kabetta",
+                        "tr":  "Kabetta"
+                    },
+                    {
+                        "label":  "Npc_Goron_Camp001_Name",
+                        "en":  "Bayge",
+                        "tr":  "Bayge"
+                    },
+                    {
+                        "label":  "Npc_Goron_Camp002_Name",
+                        "en":  "Heehl",
+                        "tr":  "Heehl"
+                    },
+                    {
+                        "label":  "Npc_NorthHatelHatago006_Name",
+                        "en":  "Lawdon",
+                        "tr":  "Lawdon"
+                    },
+                    {
+                        "label":  "Npc_NorthHatelHatago002_Name",
+                        "en":  "Ami",
+                        "tr":  "Ami"
+                    },
+                    {
+                        "label":  "Npc_NorthHatelHatago001_Name",
+                        "en":  "Izra",
+                        "tr":  "Izra"
+                    },
+                    {
+                        "label":  "Npc_NorthHateru003_Name",
+                        "en":  "Yolero",
+                        "tr":  "Yolero"
+                    },
+                    {
+                        "label":  "Npc_NorthHateru005_Name",
+                        "en":  "Quince",
+                        "tr":  "Quince"
+                    },
+                    {
+                        "label":  "NPC_Lanayru002_Name",
+                        "en":  "Fin",
+                        "tr":  "Fin"
+                    },
+                    {
+                        "label":  "NPC_Lanayru001_Name",
+                        "en":  "Russ",
+                        "tr":  "Russ"
+                    },
+                    {
+                        "label":  "Npc_RitoHatago004_Name",
+                        "en":  "Galli",
+                        "tr":  "Galli"
+                    },
+                    {
+                        "label":  "Npc_RitoHatago002_Name",
+                        "en":  "Ariane",
+                        "tr":  "Ariane"
+                    },
+                    {
+                        "label":  "Npc_RitoHatago003_Name",
+                        "en":  "Ponthos",
+                        "tr":  "Ponthos"
+                    },
+                    {
+                        "label":  "Npc_RitoHatago001_Name",
+                        "en":  "Lester",
+                        "tr":  "Lester"
+                    },
+                    {
+                        "label":  "Npc_Hunters_Lost_Name",
+                        "en":  "Juannelle",
+                        "tr":  "Juannelle"
+                    },
+                    {
+                        "label":  "Npc_TabantaHatago004_Name",
+                        "en":  "Varke",
+                        "tr":  "Varke"
+                    },
+                    {
+                        "label":  "Npc_TabantaHatago003_Name",
+                        "en":  "Danton",
+                        "tr":  "Danton"
+                    },
+                    {
+                        "label":  "Npc_TabantaHatago002_Name",
+                        "en":  "Harlow",
+                        "tr":  "Harlow"
+                    },
+                    {
+                        "label":  "Npc_TabantaHatago001_Name",
+                        "en":  "Monkton",
+                        "tr":  "Monkton"
+                    },
+                    {
+                        "label":  "Npc_MiniGame_Golf_Name",
+                        "en":  "Modar",
+                        "tr":  "Modar"
+                    },
+                    {
+                        "label":  "Npc_HutagoHatago_Woman_01_Name",
+                        "en":  "Sagessa",
+                        "tr":  "Sagessa"
+                    },
+                    {
+                        "label":  "Npc_HutagoHatago_001_Name",
+                        "en":  "Tasseren",
+                        "tr":  "Tasseren"
+                    },
+                    {
+                        "label":  "Npc_SouthHateru005_Name",
+                        "en":  "Shibo",
+                        "tr":  "Shibo"
+                    },
+                    {
+                        "label":  "Npc_HutagoHatago_002_Name",
+                        "en":  "Darton",
+                        "tr":  "Darton"
+                    },
+                    {
+                        "label":  "Npc_SouthHateru007_Name",
+                        "en":  "Hino",
+                        "tr":  "Hino"
+                    },
+                    {
+                        "label":  "Npc_SouthHateru006_Name",
+                        "en":  "Rensa",
+                        "tr":  "Rensa"
+                    },
+                    {
+                        "label":  "subchallnpc000_Name",
+                        "en":  "Domidak",
+                        "tr":  "Domidak"
+                    },
+                    {
+                        "label":  "subchallnpc000_twin_Name",
+                        "en":  "Prissen",
+                        "tr":  "Prissen"
+                    },
+                    {
+                        "label":  "Npc_LakeSideHatago006_Name",
+                        "en":  "Cima",
+                        "tr":  "Cima"
+                    },
+                    {
+                        "label":  "Npc_LakeSideHatago004_Name",
+                        "en":  "Anly",
+                        "tr":  "Anly"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods003_Name",
+                        "en":  "Shay",
+                        "tr":  "Shay"
+                    },
+                    {
+                        "label":  "Npc_LakeSideHatago005_Name",
+                        "en":  "Kampo",
+                        "tr":  "Kampo"
+                    },
+                    {
+                        "label":  "HorseAssociationCustum002_Name",
+                        "en":  "Phanna",
+                        "tr":  "Phanna"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods009_Name",
+                        "en":  "Jini",
+                        "tr":  "Jini"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods008_Name",
+                        "en":  "Straia",
+                        "tr":  "Straia"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods010_Name",
+                        "en":  "Blynne",
+                        "tr":  "Blynne"
+                    },
+                    {
+                        "label":  "Npc_FaronHatago_001_Name",
+                        "en":  "Padok",
+                        "tr":  "Padok"
+                    },
+                    {
+                        "label":  "Npc_FaronWoods001_Name",
+                        "en":  "Perosa",
+                        "tr":  "Perosa"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage016_Name",
+                        "en":  "Wabbin",
+                        "tr":  "Wabbin"
+                    },
+                    {
+                        "label":  "Npc_SouthernVillage015_Name",
+                        "en":  "Perda",
+                        "tr":  "Perda"
+                    },
+                    {
+                        "label":  "Npc_Remains_Fancier001_Name",
+                        "en":  "Loone",
+                        "tr":  "Loone"
+                    },
+                    {
+                        "label":  "NPC_SystemTextDemonStatue_Name",
+                        "en":  "Horned Statue",
+                        "tr":  "Boynuzlu Heykel"
+                    },
+                    {
+                        "label":  "NPC_SystemTextBoard_Name",
+                        "en":  "Stone Tablet",
+                        "tr":  "Taş Tablet"
+                    },
+                    {
+                        "label":  "NPC_SystemTextBook_Name",
+                        "en":  "Old Journal",
+                        "tr":  "Eski Günlük"
+                    },
+                    {
+                        "label":  "UnKnownNPC_2_Name",
+                        "en":  "Zelda",
+                        "tr":  "Zelda"
+                    },
+                    {
+                        "label":  "Dm_DLC_GerudoBigPointLight_A_01_Name",
+                        "en":  "Champion demo 663 Gerudo Town point light (small)",
+                        "tr":  "Champion demo 663 Gerudo Town point light (small)"
+                    },
+                    {
+                        "label":  "Dm_DLC_GerudoBigPointLight_B_01_Name",
+                        "en":  "Champion demo 663 Gerudo Town point light (big)",
+                        "tr":  "Champion demo 663 Gerudo Town point light (big)"
+                    },
+                    {
+                        "label":  "Dm_Npc_Hyrule_KingSoul_Name",
+                        "en":  "King Rhoam",
+                        "tr":  "Kral Rhoam"
+                    },
+                    {
+                        "label":  "Dm_Npc_Rito_Hero_Name",
+                        "en":  "Revali",
+                        "tr":  "Revali"
+                    },
+                    {
+                        "label":  "Dm_Npc_Zora_Hero_Name",
+                        "en":  "Mipha",
+                        "tr":  "Mipha"
+                    },
+                    {
+                        "label":  "Dm_Npc_Goron_Hero_Name",
+                        "en":  "Daruk",
+                        "tr":  "Daruk"
+                    },
+                    {
+                        "label":  "Dm_Npc_Gerdo_Hero_Name",
+                        "en":  "Urbosa",
+                        "tr":  "Urbosa"
+                    }
+                ]
+}

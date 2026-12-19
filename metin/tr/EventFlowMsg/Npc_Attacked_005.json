@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_005.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:030C}}Hmph... I would have been fine on my\nown.{{5:0}}{{3:1:0001}}You probably expect a reward,\nhuh? Unbelievable.{{5:0}} Fine. Here.",
+      "tr": "{{3:1:030C}}Hıh... Kendi başımın çaresine\nbakardım.{{5:0}}{{3:1:0001}} Ödül bekliyorsundur şimdi,\ndeğil mi? İnanılmaz.{{5:0}} Al bakalım."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:020E}}So, what, you saw the sword and shield\nand thought, \"She looks like she needs\nme to save her\"? {{5:0}}Whatever...",
+      "tr": "{{3:1:020E}}Ne yani, kılıç kalkanı görünce \"Bunun\nkurtarılmaya ihtiyacı var\" diye mi\ndüşündün? {{5:0}}Neyse..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0312}}OK, I admit you helped. {{5:0}}{{3:1:0001}}I didn't need it,\nso don't expect any thanks, but you can\nhave this if you want.",
+      "tr": "{{3:1:0312}}Tamam, yardımın dokundu kabul. {{5:0}}{{3:1:0001}}İhtiyacım\nyoktu, o yüzden teşekkür bekleme ama\nistersen bunu alabilirsin."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0001}}Well, you sure made that simpler than it\nwould've been otherwise. {{5:0}}{{3:1:0001}}I should do\nsomething to thank you, I suppose.",
+      "tr": "{{3:1:0001}}Eh, işi epey kolaylaştırdın doğrusu. {{5:0}}{{3:1:0001}}\nTeşekkür niyetine bir şey vermeliyim\nsanırım."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0920}}Thanks... I might've bitten off more than\nI could chew with that one.{{0:4}}{{3:1:0001}}I don't have much, but take it. It's yours.",
+      "tr": "{{3:1:0920}}Teşekkürler... Sanırım bunda boyumdan\nbüyük işe kalkıştım.{{0:4}}{{3:1:0001}}Pek bir şeyim yok ama al. Senin olsun."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0004}}I see you can handle yourself in a fight.\nSo can I...most of the time. {{0:4}}I wish I had more to give you than this,\nbut times are tough all over, right?",
+      "tr": "{{3:1:0004}}Dövüşte fena değilmişsin. Ben de\nfena değilimdir... çoğu zaman. {{0:4}}Keşke bundan fazlasını verebilseydim\nama devir zor, değil mi?"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Hmph... I would've sworn I could take\nthat thing. {{5:0}}I must be slipping...",
+      "tr": "{{3:1:0900}}Hıh... Onu haklayacağıma yemin\nedebilirdim. {{5:0}}Paslanmaya başlamışım..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Oww... What hurts worst is my pride for\nletting them get the drop on me.\n{{3:1:0201}}Never again!",
+      "tr": "{{3:1:0900}}Ah... En çok da beni gafil avlamalarına\nizin verdiğim için gururum incindi.\n{{3:1:0201}}Bir daha asla!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:020E}}This one's all mine!",
+      "tr": "{{3:1:020E}}Bu tamamen benim!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}What's the matter? Come and get me!",
+      "tr": "{{3:1:020E}}Ne oldu? Gel de al beni!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0216}}It's a Guardian! Time to go!",
+      "tr": "{{3:1:0216}}Bu bir Muhafız! Kaçma vakti!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0000}}{{0:3:0000}}Kilton{{0:3:FFFF}} at {{0:3:0000}}Fang and Bone{{0:3:FFFF}} is way more\ninterested in researching monsters than\nany normal person should be.\nI'd kind of like to meet him just to see\nwhat kind of weirdo loves monsters\nTHAT much.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Diş ve Kemik'teki{{0:3:FFFF}} {{0:3:0000}}Kilton{{0:3:FFFF}}, canavar\naraştırmaya normal bir insanın\nolacağından çok daha meraklı.\nCanavarları BU kadar seven nasıl bir\ntuhaf adammış, tanışıp görmek isterdim."
+    },
+    {
+      "label": "After01",
+      "en": "{{3:1:0B00}}The most reliable tip I've heard for\nmeeting him is to hang around a {{0:3:0200}}skull-\nshaped lake {{0:3:FFFF}}out near Akkala.",
+      "tr": "{{3:1:0B00}}Onu bulmak için duyduğum en sağlam\nipucu, Akkala yakınlarındaki {{0:3:0200}}kafatası\nşeklindeki gölün{{0:3:FFFF}} oralarda takılmak."
+    },
+    {
+      "label": "After02",
+      "en": "{{3:1:0001}}He's been sighted all over the place now,\nnot just Akkala. {{5:0}}Should I be worried?{{0:4}}{{3:1:0B00}}The creepiest part of the stories is how\nhe's supposed to pop up out of nowhere\nonce night falls.\nI'm not as sure as I used to be that I\nactually want to meet him...",
+      "tr": "{{3:1:0001}}Artık sadece Akkala'da değil, her yerde\ngörülmüş. {{5:0}}Endişelenmeli miyim?{{0:4}}{{3:1:0B00}}Hikayelerin en ürpertici yanı, gece\nçökünce birdenbire ortaya çıkması.\n\nOnunla gerçekten tanışmak istediğimden\neskisi kadar emin değilim..."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B06}}So you're probably wondering what that\nstuff is.",
+      "tr": "{{3:1:0B06}}Bunun ne olduğunu merak ediyorsundur."
+    },
+    {
+      "label": "Talk00_1",
+      "en": "{{3:1:0B06}}I see you've got some monster extract.{{5:1}}\nDo you know where to find {{0:3:0000}}Kilton{{0:3:FFFF}} and his\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}, then?",
+      "tr": "{{3:1:0B06}}Bakıyorum da sende canavar özü var.{{5:1}}\nO halde {{0:3:0000}}Kilton{{0:3:FFFF}} ile {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} dükkanını\nnerede bulacağını biliyorsun?"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}It's called monster extract.{{5:1}} A guy\nnamed {{0:3:0000}}Kilton{{0:3:FFFF}} brews this stuff up at\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}.\nIt's a kind of flavoring that makes any\nfood taste amazing.{{5:0}} I know it's made of\nmonsters, but it's good stuff.",
+      "tr": "{{3:1:0000}}Buna canavar özü denir.{{5:1}} {{0:3:0000}}Kilton{{0:3:FFFF}} diye\nbiri {{0:3:0000}}Diş ve Kemik'te{{0:3:FFFF}} hazırlıyor bunu.\n\nHer yemeğe harika tat katan bir çeşit\nçeşni.{{5:0}} Canavarlardan yapıldığını\nbiliyorum ama gerçekten iyi."
+    },
+    {
+      "label": "Talk01_01",
+      "en": "{{3:1:0B00}}There are some weird stories going\naround about that Kilton character.{{5:0}}\nHe's obsessed with monsters.\nThey say he does all kinds of hair-raising\nresearch with them and came up with\na bunch of strange stuff as a result.\n{{3:1:0000}}I kind of want to meet him at least once\nto see if the rumors are true, but he's\na hard guy to track down.",
+      "tr": "{{3:1:0B00}}O Kilton hakkında acayip hikayeler\ndolaşıyor.{{5:0}} Canavarlara takıntılıymış.\n\nOnlarla tüyler ürpertici araştırmalar\nyapıp bir sürü tuhaf şey üretiyormuş.\n\n{{3:1:0000}}Söylentiler doğru mu diye en azından\nbir kez tanışmak istiyorum ama izini\nsürmesi çok zor."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}You seem to get around. You know much\nabout this {{0:3:0000}}Kilton{{0:3:FFFF}} and his {{0:3:0000}}Fang and Bone{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Çok gezmişe benziyorsun. Bu {{0:3:0000}}Kilton{{0:3:FFFF}} ve\n{{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} hakkında bilgin var mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I've heard of him.",
+      "tr": "Adını duydum."
+    },
+    {
+      "label": "0001",
+      "en": "Doesn't ring a bell.",
+      "tr": "Hiç tanıdık gelmiyor."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0006}}Huh! And here I thought he was more\nobscure than that.{{5:0}} Well, I'll tell you what\nlittle I know. Take this for helping me.",
+      "tr": "{{3:1:0006}}Vay! Ben de onu kimse bilmez\nsanıyordum.{{5:0}} Eh, bildiğim azıcık şeyi\nsana anlatayım. Yardımın için bunu al."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0006}}Are you interested in finding out more?\nI could use some help with the hunt.\nTake this, too, for helping me.",
+      "tr": "{{3:1:0006}}Daha fazlasını öğrenmek ister misin?\nAramada biraz yardım fena olmaz.\nYardımın için bunu da al."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B00}}One source I trust says he's most often\nfound at a {{0:3:0000}}{{0:3:0200}}skull-shaped lake{{0:3:0000}} {{0:3:FFFF}}in Akkala,\nbut I don't know the place.",
+      "tr": "{{3:1:0B00}}Güvendiğim bir kaynak, en çok\nAkkala'daki {{0:3:0000}}{{0:3:0200}}kafatası şeklindeki gölde{{0:3:0000}}{{0:3:FFFF}}\nbulunduğunu söyledi ama orayı bilmem."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0004}}Apparently, he shows up after dark\nwhere you least expect him. {{5:0}}It could\nbe anywhere in the world.\nBut mark my words...I'll find him\nsomeday!",
+      "tr": "{{3:1:0004}}Görünüşe göre hava karardıktan sonra\nhiç beklemediğin yerde beliriyormuş.{{5:0}}\nDünyanın herhangi bir yeri olabilir.\nAma unutma... Bir gün onu mutlaka\nbulacağım!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0A00}}You've MET him?! Lucky you! I've been\nhunting for him forever!{{5:0}} Is he as\nobsessed with monsters as I've heard?\n{{3:1:0B00}}They say he does all kinds of hair-raising\nresearch with them and came up with\na bunch of strange stuff as a result.\n{{3:1:0001}}I'd love to meet him at least once to see\nif the rumors are true, but he's a hard\nguy to track down.",
+      "tr": "{{3:1:0A00}}Onunla TANIŞTIN MI?! Ne şanslısın!\nBen ne zamandır peşindeyim!{{5:0}} Duyduğum\nkadar canavar takıntılı mı?\n{{3:1:0B00}}Onlarla tüyler ürpertici araştırmalar\nyapıp bir sürü tuhaf şey üretiyormuş.\n\n{{3:1:0001}}Söylentiler doğru mu diye en azından\nbir kez tanışmak isterdim ama izini\nsürmesi çok zor."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0900}}I'm so embarrassed you had to rescue\nme AGAIN. Ugh.{{5:0}} Anyway...\n\nI haven't given up the search for that\nKilton guy and his {{0:3:0000}}Fang and Bone{{0:3:FFFF}}, but I\nhaven't gotten anywhere yet either.",
+      "tr": "{{3:1:0900}}Beni YİNE kurtarmak zorunda kaldığın\niçin çok utandım. Of.{{5:0}} Neyse...\n\nO Kilton'ı ve {{0:3:0000}}Diş ve Kemik'i{{0:3:FFFF}} aramaktan\nvazgeçmedim ama henüz bir arpa boyu\nyol alamadım."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    }
+  ]
+}

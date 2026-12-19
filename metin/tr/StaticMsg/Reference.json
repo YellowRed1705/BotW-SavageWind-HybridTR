@@ -1,0 +1,515 @@
+{
+  "file": "StaticMsg/Reference.msbt",
+  "entries": [
+    {
+      "label": "Zelda",
+      "en": "Zelda",
+      "tr": "Zelda"
+    },
+    {
+      "label": "PlayerName",
+      "en": "Link",
+      "tr": "Link"
+    },
+    {
+      "label": "WolfLink",
+      "en": "Wolf Link",
+      "tr": "Kurt Link"
+    },
+    {
+      "label": "KingHyrule",
+      "en": "Rhoam Bosphoramus Hyrule",
+      "tr": "Rhoam Bosphoramus Hyrule"
+    },
+    {
+      "label": "KingdomOfHyrule",
+      "en": "Hyrule",
+      "tr": "Hyrule"
+    },
+    {
+      "label": "Hyrule_People",
+      "en": "Hylian",
+      "tr": "Hylian"
+    },
+    {
+      "label": "SeeKerTower",
+      "en": "Sheikah Tower",
+      "tr": "Sheikah Kulesi"
+    },
+    {
+      "label": "Item",
+      "en": "Rune",
+      "tr": "Rün"
+    },
+    {
+      "label": "Porch",
+      "en": "Inventory",
+      "tr": "Envanter"
+    },
+    {
+      "label": "MAP",
+      "en": "Map",
+      "tr": "Harita"
+    },
+    {
+      "label": "MAP_00",
+      "en": "Scope",
+      "tr": "Dürbün"
+    },
+    {
+      "label": "Stamp",
+      "en": "Stamp",
+      "tr": "Damga"
+    },
+    {
+      "label": "MapPin",
+      "en": "Pin",
+      "tr": "İşaretçi"
+    },
+    {
+      "label": "Gambari",
+      "en": "Stamina",
+      "tr": "Dayanıklılık"
+    },
+    {
+      "label": "Pocketbook",
+      "en": "Adventure Log",
+      "tr": "Macera Günlüğü"
+    },
+    {
+      "label": "Guardian",
+      "en": "Guardian",
+      "tr": "Muhafız"
+    },
+    {
+      "label": "4Relic",
+      "en": "Four Divine Beasts",
+      "tr": "Dört İlahi Canavar"
+    },
+    {
+      "label": "Heros",
+      "en": "Champion",
+      "tr": "Şampiyon"
+    },
+    {
+      "label": "RemainsWind_NickName",
+      "en": "Medoh",
+      "tr": "Medoh"
+    },
+    {
+      "label": "RemainsFire_NickName",
+      "en": "Rudania",
+      "tr": "Rudania"
+    },
+    {
+      "label": "RemainsElectric_NickName",
+      "en": "Naboris",
+      "tr": "Naboris"
+    },
+    {
+      "label": "RemainsWater_NickName",
+      "en": "Ruta",
+      "tr": "Ruta"
+    },
+    {
+      "label": "Rito_Protection",
+      "en": "Revali's Gale",
+      "tr": "Revali'nin Rüzgarı"
+    },
+    {
+      "label": "Goron_Protection",
+      "en": "Daruk's Protection",
+      "tr": "Daruk'un Koruması"
+    },
+    {
+      "label": "Gerudo_Protection",
+      "en": "Urbosa's Fury",
+      "tr": "Urbosa'nın Öfkesi"
+    },
+    {
+      "label": "Zora_Protection",
+      "en": "Mipha's Grace",
+      "tr": "Mipha'nın Lütfu"
+    },
+    {
+      "label": "Dungeon_Shline",
+      "en": "Ancient Shrine",
+      "tr": "Kadim Tapınak"
+    },
+    {
+      "label": "Shline",
+      "en": "Shrine",
+      "tr": "Tapınak"
+    },
+    {
+      "label": "WarpPoint",
+      "en": "Travel Gate",
+      "tr": "Yolculuk Kapısı"
+    },
+    {
+      "label": "DungeonPriest",
+      "en": "Monk",
+      "tr": "Keşiş"
+    },
+    {
+      "label": "Engine",
+      "en": "Main Control Unit",
+      "tr": "Ana Kontrol Birimi"
+    },
+    {
+      "label": "PowerPlant",
+      "en": "Terminal",
+      "tr": "Terminal"
+    },
+    {
+      "label": "ColdSleep",
+      "en": "Slumber of Restoration",
+      "tr": "Yenilenme Uykusu"
+    },
+    {
+      "label": "BlueFire",
+      "en": "Blue Flame",
+      "tr": "Mavi Alev"
+    },
+    {
+      "label": "Ancient_Downloader",
+      "en": "Guidance Stone",
+      "tr": "Rehber Taşı"
+    },
+    {
+      "label": "TamulPowerPlant",
+      "en": "Ancient Furnace",
+      "tr": "Kadim Ocak"
+    },
+    {
+      "label": "Ancient_Furnace",
+      "en": "Furnace",
+      "tr": "Ocak"
+    },
+    {
+      "label": "SheikerMicrowave",
+      "en": "Cherry",
+      "tr": "Cherry"
+    },
+    {
+      "label": "AncientEquipment",
+      "en": "Ancient Soldier Gear",
+      "tr": "Kadim Asker Teçhizatı"
+    },
+    {
+      "label": "AncientCandlestick",
+      "en": "Lantern",
+      "tr": "Fener"
+    },
+    {
+      "label": "PicturePack",
+      "en": "Picture Pack",
+      "tr": "Fotoğraf Paketi"
+    },
+    {
+      "label": "Picture",
+      "en": "Picture",
+      "tr": "Fotoğraf"
+    },
+    {
+      "label": "Stand_Weapon",
+      "en": "Weapon Rack",
+      "tr": "Silah Askısı"
+    },
+    {
+      "label": "Stand_Bow",
+      "en": "Bow Rack",
+      "tr": "Yay Askısı"
+    },
+    {
+      "label": "Stand_Shield",
+      "en": "Shield Rack",
+      "tr": "Kalkan Askısı"
+    },
+    {
+      "label": "Storehouse",
+      "en": "vault",
+      "tr": "mahzen"
+    },
+    {
+      "label": "VolcanicBomb",
+      "en": "Magma Bomb",
+      "tr": "Magma Bombası"
+    },
+    {
+      "label": "SearchMachine",
+      "en": "Sentry",
+      "tr": "Gözcü"
+    },
+    {
+      "label": "GoronCannon",
+      "en": "cannon",
+      "tr": "top"
+    },
+    {
+      "label": "FireRelic_SerchLight",
+      "en": "Searchlight",
+      "tr": "Işıldak"
+    },
+    {
+      "label": "Goron_Boss",
+      "en": "Boss",
+      "tr": "Patron"
+    },
+    {
+      "label": "DeathMountainTop",
+      "en": "Death Mountain Summit",
+      "tr": "Ölüm Dağı Zirvesi"
+    },
+    {
+      "label": "Korok",
+      "en": "Korok",
+      "tr": "Korok"
+    },
+    {
+      "label": "DekuTree_Korok",
+      "en": "Great Deku Tree",
+      "tr": "Büyük Deku Ağacı"
+    },
+    {
+      "label": "Bonfire",
+      "en": "Fire",
+      "tr": "Ateş"
+    },
+    {
+      "label": "MamonoShop",
+      "en": "Fang and Bone",
+      "tr": "Diş ve Kemik"
+    },
+    {
+      "label": "MamonoMoney",
+      "en": "Mon",
+      "tr": "Mon"
+    },
+    {
+      "label": "MamonoMaterial",
+      "en": "Monster Parts",
+      "tr": "Canavar Parçaları"
+    },
+    {
+      "label": "MamonoGoods",
+      "en": "Monster Gear",
+      "tr": "Canavar Eşyaları"
+    },
+    {
+      "label": "MamonoGoods_00",
+      "en": "Monster",
+      "tr": "Canavar"
+    },
+    {
+      "label": "Bokobrin",
+      "en": "Bokoblin",
+      "tr": "Bokoblin"
+    },
+    {
+      "label": "Endurance",
+      "en": "Trial",
+      "tr": "Sınav"
+    },
+    {
+      "label": "Dlc2_Doushi",
+      "en": "Maz Koshia",
+      "tr": "Maz Koshia"
+    },
+    {
+      "label": "HatenoShop_Yorozu",
+      "en": "East Wind",
+      "tr": "Doğu Rüzgarı"
+    },
+    {
+      "label": "HatenoShop_Bougu",
+      "en": "Ventest Clothing",
+      "tr": "Ventest Giyim"
+    },
+    {
+      "label": "HatenoShop_Yado",
+      "en": "Ton Pu Inn",
+      "tr": "Ton Pu Hanı"
+    },
+    {
+      "label": "HatenoShop_Somemono",
+      "en": "Kochi Dye Shop",
+      "tr": "Kochi Boya Dükkanı"
+    },
+    {
+      "label": "RitoShop_Yorozu",
+      "en": "Slippery Falcon",
+      "tr": "Kıvrak Şahin"
+    },
+    {
+      "label": "RitoShop_Bougu",
+      "en": "Brazen Beak",
+      "tr": "Cesur Gaga"
+    },
+    {
+      "label": "RitoShop_Yado",
+      "en": "Swallow's Roost",
+      "tr": "Kırlangıç Yuvası"
+    },
+    {
+      "label": "GoronShop_Yorozu",
+      "en": "Goron Gusto Shop",
+      "tr": "Goron Lezzet Dükkanı"
+    },
+    {
+      "label": "GoronShop_Bougu",
+      "en": "Ripped and Shredded",
+      "tr": "Sert ve Sağlam"
+    },
+    {
+      "label": "GoronShop_Yado",
+      "en": "Rollin' Inn",
+      "tr": "Yuvarlanan Han"
+    },
+    {
+      "label": "GoronShop_Ishiyaki",
+      "en": "Protein Palace",
+      "tr": "Protein Sarayı"
+    },
+    {
+      "label": "IchikaraShop_Yorozu",
+      "en": "Slippery Falcon (Tarrey Town Branch)",
+      "tr": "Kıvrak Şahin (Tarrey Kasabası Şubesi)"
+    },
+    {
+      "label": "IchikaraShop_Bougu",
+      "en": "Rhondson Armor",
+      "tr": "Rhondson Zırh"
+    },
+    {
+      "label": "IchikaraShop_Gem",
+      "en": "Ore and More",
+      "tr": "Cevher ve Daha Fazlası"
+    },
+    {
+      "label": "KorokShop_Yado",
+      "en": "Great Deku Tree's Navel",
+      "tr": "Büyük Deku Ağacı'nın Göbeği"
+    },
+    {
+      "label": "KorokShop_Kinoko",
+      "en": "Spore Store",
+      "tr": "Spor Dükkanı"
+    },
+    {
+      "label": "KorokShop_Yorozu",
+      "en": "General Shoppe",
+      "tr": "Genel Dükkan"
+    },
+    {
+      "label": "ZoraShop_Yorozu",
+      "en": "Coral Reef",
+      "tr": "Mercan Resifi"
+    },
+    {
+      "label": "ZoraShop_Yado",
+      "en": "Seabed Inn",
+      "tr": "Deniz Yatağı Hanı"
+    },
+    {
+      "label": "ZoraShop_Factory",
+      "en": "The Hammerhead",
+      "tr": "Çekiçbaş"
+    },
+    {
+      "label": "AncientOven",
+      "en": "Ancient Oven",
+      "tr": "Kadim Fırın"
+    },
+    {
+      "label": "RockGolem",
+      "en": "Talus",
+      "tr": "Talus"
+    },
+    {
+      "label": "ForestGiant",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "SandWorm",
+      "en": "Molduga",
+      "tr": "Molduga"
+    },
+    {
+      "label": "FireproofMedicine",
+      "en": "Fireproof Elixir",
+      "tr": "Yanmaz İksir"
+    },
+    {
+      "label": "GutsRecoverMedicine",
+      "en": "Energizing Elixir",
+      "tr": "Canlandırıcı İksir"
+    },
+    {
+      "label": "ExGutsMaxUpMedicine",
+      "en": "Endurance Elixir",
+      "tr": "Zindelik İksiri"
+    },
+    {
+      "label": "LifeMaxUpMedicine",
+      "en": "Hearty Elixir",
+      "tr": "Doyurucu İksir"
+    },
+    {
+      "label": "ResistHotMedicine",
+      "en": "Cooling Elixir",
+      "tr": "Serinletici İksir"
+    },
+    {
+      "label": "ResistColdMedicine",
+      "en": "Warming Elixir",
+      "tr": "Isıtıcı İksir"
+    },
+    {
+      "label": "ResistElectricMedicine",
+      "en": "Electro Elixir",
+      "tr": "Elektrikli İksir"
+    },
+    {
+      "label": "AllSpeedMedicine",
+      "en": "Hasty Elixir",
+      "tr": "Hızlı İksir"
+    },
+    {
+      "label": "AttackUpMedicine",
+      "en": "Mighty Elixir",
+      "tr": "Güçlü İksir"
+    },
+    {
+      "label": "DefenseUpMedicine",
+      "en": "Tough Elixir",
+      "tr": "Sağlam İksir"
+    },
+    {
+      "label": "QuietnessMedicine",
+      "en": "Sneaky Elixir",
+      "tr": "Sessiz İksir"
+    },
+    {
+      "label": "System_MainCH",
+      "en": "Main Quest",
+      "tr": "Ana Görev"
+    },
+    {
+      "label": "System_SubCH",
+      "en": "Shrine Quest",
+      "tr": "Tapınak Görevi"
+    },
+    {
+      "label": "System_MiniCH",
+      "en": "Side Quest",
+      "tr": "Yan Görev"
+    },
+    {
+      "label": "System_Demo",
+      "en": "Memories",
+      "tr": "Anılar"
+    }
+  ]
+}

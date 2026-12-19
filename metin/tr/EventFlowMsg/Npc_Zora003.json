@@ -1,0 +1,60 @@
+{
+  "file": "EventFlowMsg/Npc_Zora003.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:010B}}Link!{{1:0:0A000000}} I am truly and eternally grateful\nto you for saving Zora's Domain!\n\n{{3:1:0101}}Everyone is rejoicing.{{1:0:14000000}} There is no\nhappier place in the world!",
+      "tr": "{{3:1:010B}}Link!{{1:0:0A000000}} Zora Diyarı'nı kurtardığın için sana\nyürekten ve ebediyen minnettarım!\n\n{{3:1:0101}}Herkes bayram ediyor.{{1:0:14000000}} Şu an dünyada\nburadan daha mutlu bir yer yok!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0506}}But Link...{{1:0:14000000}} There is something I wish\nto ask you.\n\n{{3:1:0001}}You journeyed within {{0:3:0200}}Ruta{{0:3:FFFF}}, the Divine\nBeast of Water...\n\n{{3:1:0301}}Now you are back, but Mipha has still\nyet to return...\n\n{{3:1:0310}}Is it as I feared?{{1:0:14000000}} Were we too late?{{1:10:000001CD}}",
+      "tr": "{{3:1:0506}}Fakat Link...{{1:0:14000000}} Sana sormak istediğim\nbir şey var.\n\n{{3:1:0001}}Suyun İlahi Canavarı {{0:3:0200}}Ruta'nın{{0:3:FFFF}} içine\ngirdin...\n\n{{3:1:0301}}Şimdi sen döndün ama Mipha hala\ndönmedi...\n\n{{3:1:0310}}Yoksa korktuğum şey mi oldu?{{1:0:14000000}}\nÇok mu geç kaldık?{{1:10:000001CD}}"
+    },
+    {
+      "label": "0000",
+      "en": "I met her spirit.",
+      "tr": "Ruhuyla karşılaştım."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0406}}Her spirit?!\n\n\nSo that means Mipha really is...{{1:0:14000000}}\nDid...did she say anything to you?",
+      "tr": "{{3:1:0406}}Ruhuyla mı?!\n\n\nDemek Mipha gerçekten de...{{1:0:14000000}}\nSana... sana bir şey söyledi mi?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:030C}}I see. My dear Mipha...{{1:0:14000000}} I simply cannot\nbelieve it. There was nothing I could do\nto save her...\n{{3:1:0501}}Still...{{1:0:14000000}} Mipha fulfilled her heroic duty\nas Champion.\n\nAnd she will never be alone...{{1:0:14000000}}\nIt is my duty as her father to\nwatch over her, even now.\n...{{1:0:16000000}}\n\n\n{{3:1:0004}}Link...{{1:0:14000000}}\nShe really loved you, you know.\n\n{{3:1:0101}}There is no mistaking that even now she\nis overjoyed to be able to help you.\n\n{{3:1:0106}}Promise me...that you will always\nremember her. Promise me that.{{1:4:020003000002}}",
+      "tr": "{{3:1:030C}}Anlıyorum. Benim canım Mipha'm...{{1:0:14000000}}\nİnanamıyorum. Onu kurtarmak için\nelimden hiçbir şey gelmedi...\n{{3:1:0501}}Yine de...{{1:0:14000000}} Mipha bir Şampiyon olarak\nkahramanca görevini yerine getirdi.\n\nVe asla yalnız kalmayacak...{{1:0:14000000}}\nBabası olarak şimdi bile ona göz kulak\nolmak benim görevim.\n...{{1:0:16000000}}\n\n\n{{3:1:0004}}Link...{{1:0:14000000}}\nSeni gerçekten çok severdi, biliyorsun.\n\n{{3:1:0101}}Hiç şüphesiz şu anda bile sana yardım\nedebildiği için sevinçten uçuyordur.\n\n{{3:1:0106}}Söz ver bana... onu her zaman\nhatırlayacağına söz ver. Söz ver bana.{{1:4:020003000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "I'll never forget her.",
+      "tr": "Onu asla unutmayacağım."
+    },
+    {
+      "label": "0003",
+      "en": "We are united now.",
+      "tr": "Artık onunla biriz."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0109}}I appreciate you saying that.{{1:0:14000000}}\nYou are a good man.",
+      "tr": "{{3:1:0109}}Böyle söylemen beni çok mutlu etti.{{1:0:14000000}}\nSen iyi bir insansın."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0109}}Thank you for saying so.{{1:0:14000000}}\nI truly appreciate it.",
+      "tr": "{{3:1:0109}}Bu sözlerin için teşekkür ederim.{{1:0:14000000}}\nBuna gerçekten minnettarım."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0504}}If you ever run into trouble,{{1:0:14000000}} know that\nyou are always welcome here.\n\n{{3:1:0101}}No matter the time, we shall all greet\nyou with open fins!\n\nLink...{{1:0:14000000}} Thank you. Thank you from the\nbottom of my heart.",
+      "tr": "{{3:1:0504}}Başın ne zaman derde girerse girsin,{{1:0:14000000}}\nburada her zaman başımızın üstünde\nyerin olduğunu bil.\n{{3:1:0101}}Ne zaman gelirsen gel, hepimiz seni\nyüzgeçlerimizi açarak karşılayacağız!\n\nLink...{{1:0:14000000}} Teşekkür ederim. Sana tüm\nkalbimle teşekkür ederim."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:010B}}Thank you, Link.{{1:0:14000000}} You have saved us all.\n\n\nI am certain that Mipha is thrilled to be\nwith you, as she ever was.\n\nI shall watch over Mipha's fight\nfrom here, and yours as well.",
+      "tr": "{{3:1:010B}}Teşekkür ederim Link.{{1:0:14000000}} Hepimizi kurtardın.\n\n\nEminim Mipha da eskiden olduğu gibi\nyine seninle olmaktan büyük mutluluk\nduyuyordur.\nBuradan hem Mipha'nın hem de senin\nmücadeleni gözeteceğim."
+    }
+  ]
+}

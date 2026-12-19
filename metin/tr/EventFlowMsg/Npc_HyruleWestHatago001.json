@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleWestHatago001.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}Since you're a traveler, you should\nprobably know this:\n\nOn the other side of {{0:3:0200}}Mount Drena{{0:3:FFFF}},\nnortheast of this stable, there are\n{{0:3:0000}}ruins that are dark even during the day{{0:3:FFFF}}!\nI've never met anyone who's been in\nthere, so either no one has ever gone\nin...or no one has ever come out!\nOr maybe I just haven't met everyone\nyet...{{5:2}} But in any case, you'd best forget\nabout going in there!\n{{3:1:0100}}{{0:2:5000}}{{0:3:0300}}You should probably stay here forever just to be\nsafe.{{5:1}} Teehee!{{0:3:FFFF}}{{0:2:6400}}{{0:3:0300}}{{5:1}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0006}}Gezgin olduğuna göre şunu bilmelisin:\n\n\nBu ahırın kuzeydoğusunda, {{0:3:0200}}Drena Dağı'nın{{0:3:FFFF}}\nöbür tarafında {{0:3:0000}}gündüz bile karanlık\nolan harabeler{{0:3:FFFF}} var!\nOraya giren kimseyle tanışmadım; ya\nkimse girmedi... ya da giren bir daha\nçıkamadı!\nYa da belki henüz herkesle tanışmamışımdır...{{5:2}}\nHer halükarda oraya gitmeyi aklından\nbile geçirme!\n{{3:1:0100}}{{0:2:5000}}{{0:3:0300}}Güvende olmak için sonsuza dek burada\nkalmalısın bence.{{5:1}} Kıkır!{{0:3:FFFF}}{{0:2:6400}}{{0:3:0300}}{{5:1}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk01",
+      "en": "It's just common sense that traveling\ndark roads at night is dangerous!{{5:1}}\n\nBut on the other side of {{0:3:0200}}Mount Drena{{0:3:FFFF}},\nnortheast of this stable, there are\n{{0:3:0000}}ruins that are dark even during the day{{0:3:FFFF}}!\n{{3:1:0506}}But no one who has gone there has\never come back!{{5:0}} So you'd best forget\nabout going there!\n{{3:1:0100}}{{0:3:0300}}{{0:2:5000}}You could always...stay here with me forever.{{5:1}}\nTeehee...{{5:1}}{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "Gece karanlık yollarda seyahat etmenin\ntehlikeli olduğu herkesin malumu!{{5:1}}\n\nAma bu ahırın kuzeydoğusunda, {{0:3:0200}}Drena\nDağı'nın{{0:3:FFFF}} öbür tarafında {{0:3:0000}}gündüz bile\nkaranlık olan harabeler{{0:3:FFFF}} var!\n{{3:1:0506}}Oraya gidip de geri dönen kimse olmadı!{{5:0}}\nO yüzden gitmeyi aklından bile geçirme!\n\n{{3:1:0100}}{{0:3:0300}}{{0:2:5000}}İstersen... sonsuza dek burada benimle\nkalabilirsin.{{5:1}} Kıkır...{{5:1}}{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk02",
+      "en": "Nothing to do in this weather but stay\nhere at {{0:3:0200}}Serenne Stable {{0:3:FFFF}}and relax.\n\nThat's probably why these {{0:3:0000}}leviathan{{0:3:FFFF}}\nresearchers are here at the stable.\n\n{{3:1:0100}}{{0:3:0300}}{{0:2:5000}}And because they TOTALLY have a thing for me...\nTeehee!{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "Bu havada {{0:3:0200}}Serenne Ahırı'nda{{0:3:FFFF}} kalıp\ndinlenmekten başka yapılacak bir şey yok.\n\nŞu {{0:3:0000}}leviathan{{0:3:FFFF}} araştırmacılarının ahırda\nolmasının sebebi de budur herhalde.\n\n{{3:1:0100}}{{0:3:0300}}{{0:2:5000}}Bir de bana KESİNLİKLE abayı yaktıkları\niçin... Kıkır!{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Oh, my! This weather is dreadful!",
+      "tr": "{{3:1:0000}}Aman Tanrım! Bu hava ne berbat!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Oh, my! Good seeing you so late at\nnight!",
+      "tr": "{{3:1:0000}}Aman Tanrım! Gecenin bu saatinde seni\ngörmek ne hoş!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Oh, my, you must be tired from your long\ntrip!\n\nAre you another of those {{0:3:0000}}leviathan{{0:3:FFFF}}\nresearchers? You don't look the type.",
+      "tr": "{{3:1:0000}}Aman Tanrım, uzun yolculuktan yorulmuş\nolmalısın!\n\nYoksa sen de o {{0:3:0000}}leviathan{{0:3:FFFF}}\naraştırmacılarından mısın? Pek o tipe\nbenzemiyorsun."
+    }
+  ]
+}

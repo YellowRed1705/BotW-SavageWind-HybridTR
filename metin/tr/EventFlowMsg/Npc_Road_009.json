@@ -1,0 +1,215 @@
+{
+  "file": "EventFlowMsg/Npc_Road_009.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0520}}It's safe now, right? {{5:1}}Right?",
+      "tr": "{{3:1:0520}}Artık güvendeyiz, değil mi? {{5:1}}Değil mi?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0520}}Everything's OK now, isn't it?{{5:1}} Isn't it?",
+      "tr": "{{3:1:0520}}Her şey yolunda artık, değil mi?{{5:1}}\nDeğil mi?"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0120}}I thought I was a goner for sure!",
+      "tr": "{{3:1:0120}}Kesin işim bitti sanmıştım!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0120}}Uh—I think I've got really bad luck!",
+      "tr": "{{3:1:0120}}Ah... Sanırım acayip şanssızım!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0112}}Thank you...{{5:1}}for saving me...",
+      "tr": "{{3:1:0112}}Teşekkürler...{{5:1}} beni kurtardığın için..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0112}}You're pretty strong... {{5:0}}Thanks.",
+      "tr": "{{3:1:0112}}Epey güçlüsün... {{5:0}}Sağ ol."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:080E}}Curse those monsters!{{5:0}} I'll remember this!",
+      "tr": "{{3:1:080E}}Lanet olası canavarlar!{{5:0}} Bunu\nunutmayacağım!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:032C}}That really hurt! {{5:0}}Curse those monsters!",
+      "tr": "{{3:1:032C}}Çok acıdı! {{5:0}}Lanet olası canavarlar!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Ugh, I'm really tired of this... {{5:0}}Seriously...",
+      "tr": "{{3:1:032A}}Of, bundan gerçekten bıktım... {{5:0}}Cidden..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Oh, geez... {{5:0}}How'd I get myself into\nthis mess...",
+      "tr": "{{3:1:032A}}Ah, aman... {{5:0}}Kendimi bu belaya nasıl\nsoktum ben..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:032A}}Hey! {{5:0}}It's heading this way!{{5:0}} Run!!",
+      "tr": "{{3:1:032A}}Hey! {{5:0}}Bu tarafa geliyor!{{5:0}} Kaç!!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0100}}I've got to give you a reward, huh...",
+      "tr": "{{3:1:0100}}Sana bir ödül vermem gerek, ha..."
+    },
+    {
+      "label": "Near00",
+      "en": "I feel very...something.",
+      "tr": "Kendimi çok... tuhaf hissediyorum."
+    },
+    {
+      "label": "Near01",
+      "en": "This feeling...",
+      "tr": "Bu his..."
+    },
+    {
+      "label": "Near02",
+      "en": "I've gotta cheer up...",
+      "tr": "Keyfimi yerine getirmeliyim..."
+    },
+    {
+      "label": "Near03",
+      "en": "Almost done with today...",
+      "tr": "Bugün neredeyse bitti..."
+    },
+    {
+      "label": "Near04",
+      "en": "Rain—seriously?!",
+      "tr": "Yağmur mu... Cidden mi?!"
+    },
+    {
+      "label": "MSG_Firo_00",
+      "en": "{{3:1:0504}}What is it?{{5:1}} Oh, just thought you'd come\nand talk to me, then?{{5:0}} Well, I'm on my\nway to {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\nThey say the fish and fruit there are\nreally fantastic, so I thought I'd go there\nand add them to my diet!",
+      "tr": "{{3:1:0504}}Ne var?{{5:1}} Ha, gelip benimle konuşmak\nmı istedin?{{5:0}} Şey, {{0:3:0200}}Lurelin Köyü'ne{{0:3:FFFF}}\ngidiyorum.\nOranın balıkları ve meyveleri şahaneymiş,\nben de gidip beslenmeme ekleyeyim\ndedim!"
+    },
+    {
+      "label": "MSG_Firo_00_1",
+      "en": "{{3:1:0500}}I'm on my way to {{0:3:0200}}Lurelin Village{{0:3:FFFF}}...\n\n\nThey say the fish and fruit there are\nreally delicious, {{5:1}}so I thought I'd try and\nadd them to my diet!",
+      "tr": "{{3:1:0500}}{{0:3:0200}}Lurelin Köyü'ne{{0:3:FFFF}} gidiyorum...\n\n\nOranın balıkları ve meyveleri çok\nlezzetliymiş,{{5:1}} ben de gidip beslenmeme\nekleyeyim dedim!"
+    },
+    {
+      "label": "MSG_Firo_01",
+      "en": "{{3:1:0102}}Oh, hey! Hey! {{5:0}}Have you got a second?\nI wanted to ask...{{5:0}} Are you good at\ncooking with fish or fruit?\nYou've had a lot of success combining\nthose ingredients, right?",
+      "tr": "{{3:1:0102}}Hey, hey! {{5:0}}Bir dakikan var mı?\nSoracaktım da...{{5:0}} Balık ya da meyveyle\nyemek yapmakta iyi misin?\nO malzemeleri birleştirip güzel şeyler\nçıkarmışsındır herhalde, değil mi?"
+    },
+    {
+      "label": "MSG_Firo_01_1",
+      "en": "{{3:1:0109}}Have you had a lot of success cooking\nfish or fruit dishes?\n\nYou haven't ended up with dubious meals\nwhile you're learning new recipes,\nhave you?",
+      "tr": "{{3:1:0109}}Balık ya da meyveli yemeklerde epey\nbaşarılı mısın?\n\nYeni tarifler denerken şüpheli yemekler\nyaptığın olmadı, değil mi?"
+    },
+    {
+      "label": "MSG_Firo_02",
+      "en": "{{3:1:0510}}A famous place where love can become\na reality, huh...\n\n{{3:1:0000}}Oh, sorry! I was talking to myself there.{{5:1}}\nI was just thinking about a place called\n{{0:3:0200}}Lover's Pond{{0:3:FFFF}}...\nThey say it's to the south, and I think I\nsaw it on a map once...\n\nIt's literally heart shaped, which was\nsurprising to me...{{5:1}}but I don't know\nwhat I expected.",
+      "tr": "{{3:1:0510}}Aşkın gerçeğe dönüştüğü o meşhur yer,\nha...\n\n{{3:1:0000}}Ah, kusura bakma! Kendi kendime\nkonuşuyordum.{{5:1}} {{0:3:0200}}Aşıklar Göleti{{0:3:FFFF}} diye bir\nyeri düşünüyordum...\nGüneydeymiş, bir keresinde haritada\ngörmüştüm galiba...\n\nBayağı kalp şeklindeymiş, duyunca\nşaşırdım...{{5:1}} gerçi ne bekliyordum ki."
+    },
+    {
+      "label": "MSG_Firo_02_1",
+      "en": "{{3:1:0500}}{{0:3:0200}}Lover's Pond{{0:3:FFFF}}, which they say is to the\nsouth...\n\nAnd it's literally heart shaped, which\nwas surprising to me...{{5:1}}but I don't know\nwhat I expected.",
+      "tr": "{{3:1:0500}}Güneyde olduğu söylenen {{0:3:0200}}Aşıklar\nGöleti{{0:3:FFFF}}...\n\nBayağı kalp şeklindeymiş, duyunca\nşaşırdım...{{5:1}} gerçi ne bekliyordum ki."
+    },
+    {
+      "label": "MSG_Firo_03",
+      "en": "{{3:1:0109}}What's that?{{5:0}} Did you want some\ninformation from me?{{5:0}} Let's see...\n\n{{3:1:0000}}Meat dishes are well suited for refilling\nyour health, and you can expect some\nspecial effects from dishes with fishes.\nHehe. Is that the sort of thing you're\ncurious about?",
+      "tr": "{{3:1:0109}}Ne oldu?{{5:0}} Benden bilgi mi istiyorsun?{{5:0}}\nBakalım...\n\n{{3:1:0000}}Et yemekleri canını doldurmak için\nbirebirdir, balıklı yemeklerden ise\nözel etkiler bekleyebilirsin.\nHehe. Merak ettiğin böyle bir şey miydi?"
+    },
+    {
+      "label": "MSG_Firo_03_1",
+      "en": "{{3:1:0000}}Meat dishes are really great for helping\nyou recover your health. {{5:1}}Fish dishes can\ncontain pretty-special effects, though!",
+      "tr": "{{3:1:0000}}Et yemekleri canını yenilemek için çok\niyidir. {{5:1}}Balık yemeklerinin ise epey\nözel etkileri olabilir!"
+    },
+    {
+      "label": "MSG_Firo_04",
+      "en": "{{3:1:0109}}If you take a boat and head east of\nLurelin Village, you can get all the way\nout to Eventide Island!\nHa! {{5:0}}Such a sudden revelation, I'd expect\nnothing less than for you to make that\nface!",
+      "tr": "{{3:1:0109}}Lurelin Köyü'nden tekneye binip doğuya\ngidersen ta Eventide Adası'na kadar\nulaşabilirsin!\nHa! {{5:0}}Böyle ani bir bilgi verince o\nşaşkın yüz ifadesini bekliyordum zaten!"
+    },
+    {
+      "label": "MSG_Firo_04_1",
+      "en": "{{3:1:0000}}If you hop on a boat and head east of\nLurelin Village, you can get to\nEventide Island!",
+      "tr": "{{3:1:0000}}Lurelin Köyü'nden tekneye atlayıp doğuya\ngidersen Eventide Adası'na ulaşabilirsin!"
+    },
+    {
+      "label": "RetMSG_Firo_00",
+      "en": "{{3:1:011A}}♪La dee da dee da!♪ {{5:1}}\n\n\nLakeside Stable is a great place for me to\ncook loads of different dishes{{5:0}} and\nincrease the number of recipes I know!",
+      "tr": "{{3:1:011A}}♪La di da di da!♪ {{5:1}}\n\n\nGöl Kenarı Ahırı bir sürü farklı yemek\npişirip{{5:0}} bildiğim tarifleri artırmak için\nharika bir yer!"
+    },
+    {
+      "label": "RetMSG_Firo_00_1",
+      "en": "{{3:1:0109}}I think I'm gonna try and cook a bunch\nof different dishes! {{5:1}}It's always good to\nknow a ton of different recipes!",
+      "tr": "{{3:1:0109}}Bir sürü farklı yemek pişirmeyi\ndeneyeceğim! {{5:1}}Bir yığın tarif bilmek\nher zaman iyidir!"
+    },
+    {
+      "label": "RetMSG_Firo_01",
+      "en": "{{3:1:0506}}What's up? Feeling bored?\nLooking for adventure?{{5:1}} Why don't you\ntravel west of the Lakeside Stable, then?\nThere's a place out there called\nHighland Stable. But be careful—there's\na bunch of monsters on the way.",
+      "tr": "{{3:1:0506}}Ne haber? Canın mı sıkıldı?\nMacera mı arıyorsun?{{5:1}} Öyleyse Göl Kenarı\nAhırı'nın batısına gitmeye ne dersin?\nOralarda Yayla Ahırı diye bir yer var.\nAma dikkat et, yolda bir sürü canavar\nvar."
+    },
+    {
+      "label": "RetMSG_Firo_01_1",
+      "en": "{{3:1:0500}}What about trying to head further west\nof Lakeside Stable?\n\nThere's a place called Highland Stable,{{5:0}}\nbut you're bound to run into a bunch of\nmonsters on your way there...",
+      "tr": "{{3:1:0500}}Göl Kenarı Ahırı'nın daha da batısına\ngitmeye ne dersin?\n\nYayla Ahırı diye bir yer var,{{5:0}} ama\noraya giderken bir sürü canavarla\nkarşılaşman işten bile değil..."
+    },
+    {
+      "label": "RetMSG_Firo_02",
+      "en": "{{3:1:0109}}Heya! {{5:0}}Wheeee!{{5:0}} I'm feeling SO darn good\ntoday!\n\nI think I might head south of here to\nLover's Pond and try to find myself\na partner, yessir!",
+      "tr": "{{3:1:0109}}Selam! {{5:0}}Vuhu!{{5:0}} Bugün kendimi ÇOK\niyi hissediyorum!\n\nBuradan güneye, Aşıklar Göleti'ne gidip\nkendime bir eş bulmayı deneyebilirim,\nevet!"
+    },
+    {
+      "label": "RetMSG_Firo_02_1",
+      "en": "{{3:1:0109}}I think I might head south of here and\nfind Lover's Pond! Maybe fortune will\nsmile on me and I'll find a partner!",
+      "tr": "{{3:1:0109}}Buradan güneye gidip Aşıklar Göleti'ni\nbulsam mı diyorum! Belki şans yüzüme\ngüler de bir eş bulurum!"
+    },
+    {
+      "label": "RetMSG_Firo_03",
+      "en": "{{3:1:0506}}Hey! Do you think I'm...{{5:0}}temperamental?{{5:1}}\nYou do? You don't? Do you?! You think\nI've got random mood swings, huh?!\n{{3:1:0000}}Er, sorry...{{5:1}} Here, I'll share some nice info\nI came across as my form of apology.\n\nThe fish in Lurelin Village are pretty fatty.\nAs a result, I hear they're incredibly\ndelicious when you grill them!",
+      "tr": "{{3:1:0506}}Hey! Sence ben...{{5:0}} huysuz muyum?{{5:1}}\nÖyle mi? Değil mi? Öyle mi?! Aniden\nruh halim değişiyor sanıyorsun, değil mi?!\n{{3:1:0000}}Şey, özür dilerim...{{5:1}} Bak, özür olarak\nduyduğum güzel bir bilgiyi paylaşayım.\n\nLurelin Köyü'ndeki balıklar epey yağlı\nolurmuş. O yüzden ızgara yapınca\ninanılmaz lezzetli oluyorlarmış!"
+    },
+    {
+      "label": "RetMSG_Firo_03_1",
+      "en": "{{3:1:0000}}The fish around Lurelin Village are pretty\nfatty...{{5:1}} That means they're unbelievably\ndelicious if you grill them!\nAre you glad I was here to give you such\na great tip?{{5:1}} Of course you are!",
+      "tr": "{{3:1:0000}}Lurelin Köyü civarındaki balıklar epey\nyağlıymış...{{5:1}} Yani ızgara yaparsan\ninanılmaz lezzetli oluyorlarmış!\nSana böyle güzel bir tüyo verdiğim için\nmemnun musun?{{5:1}} Tabii ki öylesin!"
+    },
+    {
+      "label": "RetMSG_Firo_04",
+      "en": "{{3:1:0506}}What now? Whaddya want? *grouse*{{5:1}}\nI don't have any food for your belly, but\nI do have some food for thought...\nApparently, there are ruins on the coast\nnear Lurelin Village!\n\nThat's all!{{5:0}} Did you get all that?\nIt was pretty short, after all.",
+      "tr": "{{3:1:0506}}Yine ne var? Ne istiyorsun? *homur*{{5:1}}\nKarnın için yiyeceğim yok ama aklın\niçin bir bilgim var...\nLurelin Köyü yakınlarındaki sahilde\nharabeler varmış!\n\nHepsi bu!{{5:0}} Anladın mı?\nEpey kısaydı sonuçta."
+    },
+    {
+      "label": "RetMSG_Firo_04_1",
+      "en": "{{3:1:0506}}What?{{5:0}} You want to hear the helpful info I\ngave you again? The really short info?{{5:0}}\nOK...\nApparently, there are ruins not too far\nfrom the coast near Lurelin Village!{{5:2}}\nThat's it!",
+      "tr": "{{3:1:0506}}Ne?{{5:0}} Verdiğim o faydalı bilgiyi tekrar mı\nduymak istiyorsun? Şu kısacık bilgiyi?{{5:0}}\nTamam...\nLurelin Köyü yakınlarındaki sahilden pek\nuzak olmayan harabeler varmış!{{5:2}}\nBu kadar!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0004}}That's right! The Faron Highroad!\nIt's warm and known for its fish and fruit!",
+      "tr": "{{3:1:0004}}Doğru bildin! Faron Anayolu!\nSıcaktır, balığı ve meyvesiyle meşhurdur!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}This rain is really bringing me down.{{5:0}}\nI'm sure I'll feel better when things clear\nup, though... *sigh*",
+      "tr": "{{3:1:0510}}Bu yağmur moralimi çok bozuyor.{{5:0}}\nHava açılınca daha iyi hissederim\nherhalde... *iç çeker*"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0109}}People often tell me that I can be a bit\ntemperamental. That...{{5:1}}doesn't mean I'm\ngetting sick or anything...",
+      "tr": "{{3:1:0109}}İnsanlar bana sık sık biraz huysuz\nolduğumu söyler. Ama bu...{{5:1}} hasta\nolduğum anlamına gelmez..."
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Is this the end?",
+      "tr": "Sonum mu geldi?"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Give me a break...",
+      "tr": "Yeter ama..."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku05.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku05_Name",
+      "en": "EX Treasure: Merchant Hood",
+      "tr": "EX Hazine: Tüccar Başlığı"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku05_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. One of the items stolen\nwas a traveling merchant's hood.\n\nSomewhere in the {{0:3:0000}}Deya Village Ruins{{0:3:FFFF}}\nis a journal that places the location\nof this treasure...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında gezgin bir tüccarın başlığı da vardı.\n\n{{0:3:0000}}Deya Köyü Harabeleri'nde{{0:3:FFFF}} bir yerlerde\nbu hazinenin yerini gösteren bir günlük\nvar..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku05_Step01",
+      "en": "\"The traveling merchant's hood is {{0:3:0000}}in the\nright hand of the dragon that consumes\nthe Spring of Courage at Dracozu Lake{{0:3:FFFF}}.\"\n\nMisko's EX Journal 2 notes where the traveling\nmerchant's hood is hidden...but where could\nthis mysterious {{0:3:0000}}dragon{{0:3:FFFF}} be?",
+      "tr": "\"Gezgin tüccarın başlığı, {{0:3:0000}}Dracozu Gölü'ndeki\nCesaret Pınarı'nı yutan ejderhanın sağ\nelinde{{0:3:FFFF}}.\"\n\nMisko'nun EX Günlüğü 2, gezgin tüccarın\nbaşlığının nerede saklı olduğunu yazıyor...\nama bu gizemli {{0:3:0000}}ejderha{{0:3:FFFF}} nerede olabilir?"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku05_Finish",
+      "en": "\"The traveling merchant's hood is in the\nright hand of the dragon that consumes\nthe Spring of Courage at Dracozu Lake.\"\n\nYou located the treasure chest in the right hand\nof the dragon ruins at Dracozu Lake and got\n{{0:3:0000}}Ravio's Hood{{0:3:FFFF}}!",
+      "tr": "\"Gezgin tüccarın başlığı, Dracozu Gölü'ndeki\nCesaret Pınarı'nı yutan ejderhanın sağ\nelinde.\"\n\nDracozu Gölü'ndeki ejderha harabelerinin sağ\nelindeki hazine sandığını buldun ve {{0:3:0000}}Ravio'nun\nBaşlığı'nı{{0:3:FFFF}} aldın!"
+    }
+  ]
+}

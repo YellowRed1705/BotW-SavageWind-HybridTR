@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_KnightDoll.msbt",
+  "entries": [
+    {
+      "label": "QL_KnightDoll_Name",
+      "en": "The Seven Heroines",
+      "tr": "Yedi Kahraman Kadın"
+    },
+    {
+      "label": "QL_KnightDoll_Desc",
+      "en": "There are statues of {{0:3:0000}}the seven heroines {{0:3:FFFF}}east of \nGerudo Town. They may have something to do\nwith the location of a hidden shrine.\n\nFirst, solve the meaning behind the message:\n\"When the symbols of the seven find their place,\nthe blessed path will be revealed.\"",
+      "tr": "Gerudo Kasabası'nın doğusunda {{0:3:0000}}yedi kahraman\nkadının{{0:3:FFFF}} heykelleri duruyor. Gizli bir tapınağın\nyeriyle ilgileri olabilir.\n\nÖnce şu mesajın ardındaki anlamı çöz:\n\"Yedinin sembolleri yerini bulduğunda,\nkutsanmış yol gözler önüne serilecek.\""
+    },
+    {
+      "label": "QL_KnightDoll_Finish",
+      "en": "\"When the symbols of the seven find their place,\nthe blessed path will be revealed.\"\n\nThe ancient shrine appeared after you matched\nthe symbols on the orbs with the symbols of the\nseven heroines.",
+      "tr": "\"Yedinin sembolleri yerini bulduğunda,\nkutsanmış yol gözler önüne serilecek.\"\n\nKürelerin üzerindeki sembolleri yedi kahraman\nkadının sembolleriyle eşleştirdiğinde kadim\ntapınak ortaya çıktı."
+    }
+  ]
+}

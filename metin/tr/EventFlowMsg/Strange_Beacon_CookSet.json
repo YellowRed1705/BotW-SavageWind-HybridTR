@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/Strange_Beacon_CookSet.msbt",
+  "entries": [
+    {
+      "label": "Text001",
+      "en": "{{0:2:7D00}}{{3:1:020E}}Don't! {{5:0}}Touch!! {{5:0}}A thing!!!{{5:1}}{{0:2:6400}}\nI set the heat to the perfect temperature.\nAn amateur like you will only ruin it!",
+      "tr": "{{0:2:7D00}}{{3:1:020E}}Sakın! {{5:0}}Dokunayım!! {{5:0}}Deme!!!{{5:1}}{{0:2:6400}}\nAteşi en kusursuz sıcaklığa ayarladım.\nSenin gibi bir acemi her şeyi berbat eder!"
+    },
+    {
+      "label": "Text002",
+      "en": "Don't you understand?{{5:1}}\n{{0:2:7D00}}{{3:1:020E}}NO! {{5:0}}TOUCHIE!! {{5:0}}MY!!!{{5:2}}\nCOOKING POT!!!!{{0:2:6400}}\nThe very sweat on your hands\ncould ruin the salt balance!",
+      "tr": "Anlamıyor musun sen?!{{5:1}}\n{{0:2:7D00}}{{3:1:020E}}YEMEK! {{5:0}}TENCEREME!! {{5:0}}ELİNİ!!!{{5:2}}\nSÜRME DEDİM!!!!{{0:2:6400}}\nEllerindeki ter bile yemeğin tuz\ndengesini mahvedebilir!"
+    },
+    {
+      "label": "Text003",
+      "en": "*grumble grumble*{{0:2:5000}}\nBetter not be touching my cooking pot...{{0:2:6400}}",
+      "tr": "*homur homur*{{0:2:5000}}\nYemek tencereme dokunmasan iyi edersin...{{0:2:6400}}"
+    },
+    {
+      "label": "Text004",
+      "en": "{{0:2:7D00}}{{3:1:080E}}Do NOT touch that cooking pot!{{0:2:6400}}\n\n\nI've lowered the heat to start the aging\nprocess, so keep your mitts off it!",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}O yemek tenceresine SAKIN dokunma!{{0:2:6400}}\n\n\nDemlenme sürecini başlatmak için ateşi\nkıstım, o yüzden çek pençelerini üstünden!"
+    }
+  ]
+}

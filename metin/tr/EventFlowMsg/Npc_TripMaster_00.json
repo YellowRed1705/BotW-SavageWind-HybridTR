@@ -1,0 +1,510 @@
+{
+  "file": "EventFlowMsg/Npc_TripMaster_00.msbt",
+  "entries": [
+    {
+      "label": "Near",
+      "en": "{{4:1:18CD}}Come on oooooover!",
+      "tr": "{{4:1:18CD}}Gelin bakalıııııım!"
+    },
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0702}}Oh, hiiiiiiiiiiiiii!\nWe meet again!",
+      "tr": "{{3:1:0702}}Ah, merhabaaaaaa!\nYine karşılaştık!"
+    },
+    {
+      "label": "talk_00",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! I don't believe I've made your\nacquaintance!{{5:1}}",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! Daha önce tanışmadık sanırım!{{5:1}}"
+    },
+    {
+      "label": "talk_37",
+      "en": "{{3:1:0701}}The name's {{0:3:0200}}Beedle{{0:3:FFFF}}, but you can call\nme—{{5:2}} Actually,{{5:0}} let's just stick with {{0:3:0200}}Beedle{{0:3:FFFF}}.\n\nBut even if you forget my face, you can\nremember me by my {{0:3:0200}}beetle-shaped{{0:3:FFFF}}\nbackpack!\n{{3:1:0A14}}Despite these dangerous times, you'll\nfind me traveling all over Hyrule to fulfill\nyour shopping needs.\n{{3:1:0000}}I stock many special bugs and must-have\nitems for travelers, and I always charge\na fair price...{{5:1}}or my name's not {{0:3:0200}}Beedle{{0:3:FFFF}}!\n{{3:1:0709}}I also buy all sorts of things, if you're in\nneed of rupees. {{0:3:0000}}Gemstones {{0:3:FFFF}}in particular\nfetch a high price!\n{{3:1:0101}}{{4:2:140043007500730074006F006D005500720067006500}}How can I help you today?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0701}}Adım {{0:3:0200}}Beedle{{0:3:FFFF}}, ama bana...{{5:2}} Aslında{{5:0}}\nkısaca {{0:3:0200}}Beedle{{0:3:FFFF}} demeye devam et.\n\nYüzümü unutsan bile beni şu {{0:3:0200}}böcek\nşeklindeki{{0:3:FFFF}} sırt çantamdan hemen\ntanırsın!\n{{3:1:0A14}}Bu tehlikeli zamanlara rağmen alışveriş\nihtiyaçlarını karşılamak için Hyrule'un\ndört bir yanını geziyorum.\n{{3:1:0000}}Gezginler için özel böcekler ve olmazsa\nolmaz eşyalar satarım, fiyatlarım da\nhep insaflıdır...{{5:1}} yoksa adım {{0:3:0200}}Beedle{{0:3:FFFF}} değil!\n{{3:1:0709}}Rupiye ihtiyacın varsa her türlü eşyayı\nda alırım. Özellikle {{0:3:0000}}değerli taşlar{{0:3:FFFF}}\nyüksek fiyata gider!\n{{3:1:0101}}{{4:2:140043007500730074006F006D005500720067006500}}Bugün nasıl yardımcı olabilirim?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk_01",
+      "en": "{{3:1:0900}}Oh! That's too bad...{{5:1}}\nHope to see you around.",
+      "tr": "{{3:1:0900}}Ah! Ne yazık...{{5:1}}\nYine görüşmek üzere."
+    },
+    {
+      "label": "talk_02",
+      "en": "{{3:1:0709}}Thank you very much!\nHope to see you again soon!",
+      "tr": "{{3:1:0709}}Çok teşekkür ederim!\nYakında yine beklerim!"
+    },
+    {
+      "label": "talk_36",
+      "en": "{{3:1:0101}}Thanks for the business!{{5:0}}\nDid you need anything else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}Alışverişin için teşekkürler!{{5:0}}\nBaşka bir şeye ihtiyacın var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk_04",
+      "en": "{{3:1:0702}}Hey! It's you again.\nOl'{{0:3:0200}} Beedle{{0:3:FFFF}}'s glad to see you!",
+      "tr": "{{3:1:0702}}Hey! Yine sensin.\nİhtiyar {{0:3:0200}}Beedle{{0:3:FFFF}} seni gördüğüne sevindi!"
+    },
+    {
+      "label": "talk_26",
+      "en": "{{3:1:0702}}Oh! It's you again.{{5:1}} Was there something\nyou forgot to buy?",
+      "tr": "{{3:1:0702}}Ah! Yine sensin.{{5:1}} Almayı unuttuğun\nbir şey mi vardı?"
+    },
+    {
+      "label": "talk_05",
+      "en": "{{3:1:0A00}}Oh! You appear to have a{{5:1}}\n{{0:3:0200}}bladed rhino beetle{{0:3:FFFF}}.\n\n{{3:1:0701}}Beedle loves {{0:3:0200}}bladed rhino beetles{{0:3:FFFF}}!\nWould you consider giving it to me?",
+      "tr": "{{3:1:0A00}}Ah! Sende bir{{5:1}}\n{{0:3:0200}}bıçaklı gergedan böceği{{0:3:FFFF}} var galiba.\n\n{{3:1:0701}}Beedle {{0:3:0200}}bıçaklı gergedan böceklerine{{0:3:FFFF}}\nbayılır! Onu bana vermeyi düşünür müsün?"
+    },
+    {
+      "label": "talk_06",
+      "en": "{{3:1:0A00}}Wow! You have a {{0:3:0200}}rugged rhino beetle{{0:3:FFFF}}\nin your inventory!\n\n{{3:1:0701}}Beedle just loooooooooves\n{{0:3:0200}}rugged rhino beetles{{0:3:FFFF}}! Can I take\nit off your hands?",
+      "tr": "{{3:1:0A00}}Vay canına! Çantanda bir {{0:3:0200}}zırhlı\ngergedan böceği{{0:3:FFFF}} var!\n\n{{3:1:0701}}Beedle {{0:3:0200}}zırhlı gergedan böceklerine{{0:3:FFFF}}\nbayılıııııır! Onu senden alabilir miyim?"
+    },
+    {
+      "label": "talk_07",
+      "en": "{{3:1:0101}}I'll give you something in return, of\ncourse. How does a {{0:3:0200}}Tough Elixir{{0:3:FFFF}} sound?{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0101}}Karşılığında bir şey vereceğim elbette.\nBir {{0:3:0200}}Sağlam İksir'e{{0:3:FFFF}} ne dersin?{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_08",
+      "en": "{{3:1:0101}}You'd get something in return, of course!\nHow about I trade you for this\n{{0:3:0200}}meat and rice bowl{{0:3:FFFF}}?{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0101}}Karşılığını alacaksın elbette!\nŞu {{0:3:0200}}etli pilav kasesiyle{{0:3:FFFF}} takas etmeye\nne dersin?{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_34",
+      "en": "{{3:1:0101}}Will you trade it to me for a\n{{0:3:0200}}vegetable omelet{{0:3:FFFF}}?{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0101}}Onu bana bir {{0:3:0200}}sebzeli omlet{{0:3:FFFF}} karşılığında\nverir misin?{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_35",
+      "en": "{{3:1:0101}}You'd get something in return, of course!\n{{5:0}}How about I give you this {{0:3:0200}}mighty elixir{{0:3:FFFF}}?{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0101}}Karşılığını alacaksın elbette!{{5:0}}\nSana şu {{0:3:0200}}güçlü iksiri{{0:3:FFFF}} versem nasıl olur?{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_09",
+      "en": "{{3:1:0001}}Huh?{{5:1}}\nCould that be?{{5:1}}\n\n{{3:1:0A16}}Th-that's an {{0:3:0200}}energetic rhino beetle{{0:3:FFFF}}!\nIt's a rare beetle you almost never see!\n\n{{3:1:0701}}P-p-please! Would you please consider\ngiving your {{0:3:0200}}energetic rhino beetle{{0:3:FFFF}}\nto Beedle?!",
+      "tr": "{{3:1:0001}}Ha?{{5:1}}\nO olabilir mi?{{5:1}}\n\n{{3:1:0A16}}B-bu bir {{0:3:0200}}enerjik gergedan böceği{{0:3:FFFF}}!\nNeredeyse hiç görülmeyen nadir bir\nböcektir!\n{{3:1:0701}}L-l-lütfen! {{0:3:0200}}Enerjik gergedan böceğini{{0:3:FFFF}}\nBeedle'a vermeyi düşünür müsün?!"
+    },
+    {
+      "label": "talk_10",
+      "en": "{{3:1:0109}}I would certainly offer you something as\nthanks! How about a {{0:3:0200}}hasty elixir{{0:3:FFFF}}?\n\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}Yep, just take a {{0:3:0200}}hot-footed frog {{0:3:FFFF}}and mix\nit with some monster parts, and BAM—\nyou've got yourself a mighty-fine elixir!{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0109}}Teşekkür olarak sana elbette bir şey\nveririm! Bir {{0:3:0200}}hızlı iksire{{0:3:FFFF}} ne dersin?\n\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}Evet, bir {{0:3:0200}}tezayaklı kurbağayı{{0:3:FFFF}} canavar\nparçalarıyla karıştırıyorsun, BAM!\nŞahane bir iksirin oluyor!{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_11",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! Welco...{{5:1}}",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! Hoş gel...{{5:1}}"
+    },
+    {
+      "label": "talk_27",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0014}}You know, I was just thinking about yo—{{5:1}}",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0014}}Biliyor musun, tam da seni düşünü...{{5:1}}"
+    },
+    {
+      "label": "talk_28",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0002}}Ohh! Thanks for coming to see me.{{5:1}}",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0002}}Ohh! Beni görmeye geldiğin için sağ ol.{{5:1}}"
+    },
+    {
+      "label": "talk_29",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! How are you feeling toda—{{5:1}}",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! Bugün nasıl hissediyor...{{5:1}}"
+    },
+    {
+      "label": "talk_12",
+      "en": "{{3:1:0A01}}...{{5:2}}{{0:4}}{{3:1:0B01}}{{4:2:1C0043007500730074006F006D004200610064005400680069006E006B00}}Oh. And here I thought I knew what\nkind of person you were...\n\n{{3:1:0001}}No, it's fine.\n{{0:3:0200}}Beedle{{0:3:FFFF}} just isn't a very good judge of\ncharacter, apparently...{{5:1}}",
+      "tr": "{{3:1:0A01}}...{{5:2}}{{0:4}}{{3:1:0B01}}{{4:2:1C0043007500730074006F006D004200610064005400680069006E006B00}}Ah. Ben de seni nasıl biri sanmıştım...\n\n\n{{3:1:0001}}Yok, sorun değil.\n{{0:3:0200}}Beedle{{0:3:FFFF}} pek iyi insan sarrafı değilmiş\nmeğer...{{5:1}}"
+    },
+    {
+      "label": "talk_13",
+      "en": "{{3:1:070A}}Whooooooa! Thank you so much!\nYou're even more awesome than I\nthought you were!\n{{3:1:0101}}I will cherish this {{0:3:0200}}beetle {{0:3:FFFF}}you have given\nme for the rest of my days.",
+      "tr": "{{3:1:070A}}Vay canınaaaa! Çok teşekkür ederim!\nSandığımdan bile daha harikaymışsın!\n\n{{3:1:0101}}Bana verdiğin bu {{0:3:0200}}böceğe{{0:3:FFFF}} ömrümün\nsonuna dek gözüm gibi bakacağım."
+    },
+    {
+      "label": "talk_32",
+      "en": "{{3:1:070A}}Yahoo! {{0:3:0200}}Beedle{{0:3:FFFF}} is so excited!\nYou're such a sweetheart!\n\n{{3:1:0101}}I'll add this bad boy to my {{0:3:0200}}beetle{{0:3:FFFF}}\ncollection! Yaaaaaaaaaaaaaay!",
+      "tr": "{{3:1:070A}}Yaşasın! {{0:3:0200}}Beedle{{0:3:FFFF}} çok heyecanlandı!\nNe kadar da tatlısın!\n\n{{3:1:0101}}Bu yaman delikanlıyı {{0:3:0200}}böcek{{0:3:FFFF}}\nkoleksiyonuma ekleyeceğim! Yaşasııııın!"
+    },
+    {
+      "label": "talk_14",
+      "en": "{{3:1:0900}}Oh, no...{{5:0}} Your {{0:3:0200}}inventory {{0:3:FFFF}}is full.\nIt's a real shame, but I guess we'll have\nto give up on this for now...",
+      "tr": "{{3:1:0900}}Ah, olamaz...{{5:0}} {{0:3:0200}}Çantan{{0:3:FFFF}} dolu.\nÇok yazık oldu ama şimdilik bundan\nvazgeçmek zorundayız..."
+    },
+    {
+      "label": "talk_15",
+      "en": "{{3:1:0A01}}...{{5:2}}{{0:4}}{{3:1:090C}}Really? But this is such a good deal...{{5:1}}\nand that beetle really wants to be with\nme.\nI just don't understand your thought\nprocess here...\n\n{{3:1:0901}}...{{5:2}}{{0:2:5000}}{{0:4}}{{0:3:0300}}{{3:1:0B01}}{{4:2:1C0043007500730074006F006D004200610064005400680069006E006B00}}Maybe I'll sneak into his inventory and replace it\nwith a common beetle while he's not looking.\nHe won't know the difference... \nNo, I'll hire someone to do it for me.\nNo need to get my hands dirty...{{5:1}}{{0:4}}{{4:2:1C0043007500730074006F006D004200610064005400680069006E006B00}}Hehehehehe...{{5:1}}{{0:4}}{{0:3:FFFF}}{{0:2:6400}}...{{5:2}}\n{{3:1:0013}}Oh, you're still here? I thought you left.{{0:4}}Uh, well let me know if you change your\nmind!",
+      "tr": "{{3:1:0A01}}...{{5:2}}{{0:4}}{{3:1:090C}}Ciddi misin? Oysa çok iyi bir teklifti...{{5:1}}\nhem o böcek de benimle olmak istiyor.\n\nKafandan neler geçiyor hiç\nanlamıyorum...\n\n{{3:1:0901}}...{{5:2}}{{0:2:5000}}{{0:4}}{{0:3:0300}}{{3:1:0B01}}{{4:2:1C0043007500730074006F006D004200610064005400680069006E006B00}}Belki bakmadığı bir an çantasına gizlice\nsızıp sıradan bir böcekle değiştiririm.\nFarkı anlamaz bile...\nYok, benim yerime yapacak birini tutarım.\nElimi kirletmeye ne gerek var...{{5:1}}{{0:4}}{{4:2:1C0043007500730074006F006D004200610064005400680069006E006B00}}Hihihihihi...{{5:1}}{{0:4}}{{0:3:FFFF}}{{0:2:6400}}...{{5:2}}\n{{3:1:0013}}Ah, hala burada mısın? Gittin sandım.{{0:4}}Şey, fikrini değiştirirsen haber ver!"
+    },
+    {
+      "label": "talk_16",
+      "en": "{{3:1:0701}}{{4:2:1C0043007500730074006F006D0042006900670048006100700070007900}}{{0:2:7D00}}Wooooooooow!\nThank you so much!!{{0:2:6400}}{{0:4}}You just don't see these very often!\nThis has to be a sign...",
+      "tr": "{{3:1:0701}}{{4:2:1C0043007500730074006F006D0042006900670048006100700070007900}}{{0:2:7D00}}Vaaaaaay!\nÇok teşekkür ederim!!{{0:2:6400}}{{0:4}}Bunlara pek sık rastlanmaz!\nBu kesin bir işaret..."
+    },
+    {
+      "label": "talk_33",
+      "en": "{{3:1:0701}}{{4:2:1C0043007500730074006F006D0042006900670048006100700070007900}}{{0:2:7D00}}Yaaaay! I'm so happy right now!{{0:2:6400}}{{0:4}}This is a really hard beetle to find!\nThis is a good omen for sure.",
+      "tr": "{{3:1:0701}}{{4:2:1C0043007500730074006F006D0042006900670048006100700070007900}}{{0:2:7D00}}Yaşasııın! Şu an çok mutluyum!{{0:2:6400}}{{0:4}}Bu böceği bulmak çok zordur!\nKesin hayra alamet bu."
+    },
+    {
+      "label": "talk_17",
+      "en": "{{3:1:0101}}{{4:2:140043007500730074006F006D005500720067006500}}What are you looking for?\nOr are you selling?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}{{4:2:140043007500730074006F006D005500720067006500}}Ne arıyorsun?\nYoksa bir şey mi satacaksın?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk_18",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:070B}}Hey! Thanks again for giving me that\n{{0:3:0200}}beetle {{0:3:FFFF}}earlier!",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:070B}}Hey! Az önce bana verdiğin o {{0:3:0200}}böcek{{0:3:FFFF}}\niçin tekrar teşekkürler!"
+    },
+    {
+      "label": "talk_30",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0703}}Oh, hiiiiiiiiii!\nI am still so thankful for and excited\nabout that {{0:3:0200}}beetle {{0:3:FFFF}}you gave me earlier!",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0703}}Ah, merhabaaaaa!\nAz önce bana verdiğin o {{0:3:0200}}böcek{{0:3:FFFF}} yüzünden\nhala minnettar ve heyecanlıyım!"
+    },
+    {
+      "label": "talk_31",
+      "en": "{{3:1:0101}}If you find another, please come again\ntomorrow! I'm just going to concentrate\nall my love on this little guy for today...{{5:1}}",
+      "tr": "{{3:1:0101}}Başka bulursan yarın yine gel lütfen!\nBugün bütün sevgimi bu minik dosta\nayıracağım...{{5:1}}"
+    },
+    {
+      "label": "talk_19",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0714}}Ohhhhhh! So maybe you DO want to give\nBeedle that {{0:3:0200}}energetic rhino beetle{{0:3:FFFF}}?!",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0714}}Ohhhhhh! Demek o {{0:3:0200}}enerjik gergedan\nböceğini{{0:3:FFFF}} Beedle'a GERÇEKTEN vermek\nistiyorsun?!"
+    },
+    {
+      "label": "talk_20",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0714}}Yeah, yeah! So DO you want to give\nBeedle that {{0:3:0200}}bladed rhino beetle{{0:3:FFFF}}?!",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0714}}Evet, evet! Demek o {{0:3:0200}}bıçaklı gergedan\nböceğini{{0:3:FFFF}} Beedle'a GERÇEKTEN vermek\nistiyorsun?!"
+    },
+    {
+      "label": "talk_21",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:070B}}AHHHH! So DO you want to give {{0:3:0200}}Beedle{{0:3:FFFF}}\nthat {{0:3:0200}}rugged rhino beetle{{0:3:FFFF}}?!",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:070B}}AHHHH! Demek o {{0:3:0200}}zırhlı gergedan\nböceğini{{0:3:FFFF}} {{0:3:0200}}Beedle'a{{0:3:FFFF}} GERÇEKTEN vermek\nistiyorsun?!"
+    },
+    {
+      "label": "talk_22",
+      "en": "{{3:1:0109}}Not for free, mind you! How about I trade\nyou a {{0:3:0200}}hearty elixir {{0:3:FFFF}}for it?\n\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}You know, the elixir you get when you\nmix a {{0:3:0200}}hearty lizard {{0:3:FFFF}}with some monster\nparts?{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0109}}Bedavaya değil tabii! Karşılığında bir\n{{0:3:0200}}doyurucu iksir{{0:3:FFFF}} versem nasıl olur?\n\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}Bilirsin, bir {{0:3:0200}}doyurucu kertenkeleyi{{0:3:FFFF}}\ncanavar parçalarıyla karıştırınca çıkan\no iksir?{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_23",
+      "en": "{{3:1:0109}}I just can't leave here without that\nbeetle! I'll trade you a {{0:3:0200}}energizing elixir{{0:3:FFFF}}\nfor it!\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}Just mix a {{0:3:0200}}bright-eyed crab{{0:3:FFFF}} with some\nmonster parts, and you've got yourself a\nnice little elixir!{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0109}}O böcek olmadan buradan ayrılamam!\nKarşılığında sana bir {{0:3:0200}}canlandırıcı\niksir{{0:3:FFFF}} vereceğim!\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}Bir {{0:3:0200}}parıltılı yengeci{{0:3:FFFF}} canavar parçalarıyla\nkarıştırıyorsun, al sana hoş bir iksir!{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_24",
+      "en": "{{3:1:0101}}And if you're on the fence, I've got just\nthe thing for you—a {{0:3:0200}}fairy tonic{{0:3:FFFF}}!\n\n{{0:3:0200}}{{3:1:0109}}{{0:3:FFFF}}Just heat up a little bit of {{0:3:0200}}fairy {{0:3:FFFF}}dust, and\nBAM—you've got yourself something\nreally special!{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0101}}Kararsızsan tam sana göre bir şeyim\nvar: Bir {{0:3:0200}}peri iksiri{{0:3:FFFF}}!\n\n{{0:3:0200}}{{3:1:0109}}{{0:3:FFFF}}Birazcık {{0:3:0200}}peri{{0:3:FFFF}} tozunu ısıtıyorsun, BAM!\nGerçekten özel bir şey çıkıyor ortaya!{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "talk_25",
+      "en": "{{3:1:0001}}Anyway, back to business...{{5:1}}",
+      "tr": "{{3:1:0001}}Neyse, işimize dönelim...{{5:1}}"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0104}}What would you like to sell?",
+      "tr": "{{3:1:0104}}Ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "How does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}sound?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:070B}}Thank you very much! {{5:0}}Is there anything \nelse you would like to sell?",
+      "tr": "{{3:1:070B}}Çok teşekkür ederim! {{5:0}}Satmak istediğin\nbaşka bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0709}}Thank you for your business!{{5:0}}\nDid you want to sell me anything else?",
+      "tr": "{{3:1:0709}}Alışverişin için teşekkürler!{{5:0}}\nBana satmak istediğin başka bir şey\nvar mı?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:070B}}Thank you very much!{{5:0}}\nDid you have anything else?",
+      "tr": "{{3:1:070B}}Çok teşekkür ederim!{{5:0}}\nBaşka bir şeyin var mı?"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:0709}}Thank you for your business!{{5:0}}\nDid you have anything else?",
+      "tr": "{{3:1:0709}}Alışverişin için teşekkürler!{{5:0}}\nBaşka bir şeyin var mı?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:090C}}Oh, no, no...{{5:1}} That's too bad.",
+      "tr": "{{3:1:090C}}Ah, hayır, hayır...{{5:1}} Ne yazık."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0601}}I'll buy aaaaaaanything!",
+      "tr": "{{3:1:0601}}Heeer şeyi alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0601}}Don't hesitate to sell me things!",
+      "tr": "{{3:1:0601}}Bana bir şeyler satmaktan çekinme!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0601}}I'll take anything off your hands!",
+      "tr": "{{3:1:0601}}Elindeki her şeyi alırım!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0601}}Sell me anything you've got!",
+      "tr": "{{3:1:0601}}Elinde ne varsa sat bana!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "Buy whatever you want! I recommend\neeeeeeverything!",
+      "tr": "Ne istersen al! Heeeepsini tavsiye\nederim!"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{3:1:090C}}Oh! So sorry.{{5:1}}\nFresh out of that.",
+      "tr": "{{3:1:090C}}Ah! Çok üzgünüm.{{5:1}}\nOndan yeni bitti."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{3:1:0A0E}}Oh! You don't have enough {{0:3:0200}}rupees{{0:3:FFFF}}.{{5:1}}\nThat's embarrassing.",
+      "tr": "{{3:1:0A0E}}Ah! Yeterli {{0:3:0200}}rupin{{0:3:FFFF}} yok.{{5:1}}\nNe mahcup edici."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{3:1:0910}}Oh! Your {{0:3:0200}}inventory {{0:3:FFFF}}appears to be full.{{5:1}}\nPlease make some room in your\n{{0:3:0200}}inventory{{0:3:FFFF}}, and come back.",
+      "tr": "{{3:1:0910}}Ah! {{0:3:0200}}Çantan{{0:3:FFFF}} dolu görünüyor.{{5:1}}\nLütfen {{0:3:0200}}çantanda{{0:3:FFFF}} biraz yer açıp yine gel."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You want to buy that?{{1:4:7E157F150001}}",
+      "tr": "Onu mu almak istiyorsun?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{3:1:0709}}Thank you for your constant patronage!",
+      "tr": "{{3:1:0709}}Daimi müşterim olduğun için teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{3:1:0709}}Thank you for your business!",
+      "tr": "{{3:1:0709}}Alışverişin için teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{3:1:070B}}Thank you very much!",
+      "tr": "{{3:1:070B}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{3:1:070B}}Thanks again for your business!",
+      "tr": "{{3:1:070B}}Alışverişin için yine teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{3:1:0709}}I'm sure I have something you'll find\nuseful! Please have a good look!",
+      "tr": "{{3:1:0709}}Eminim işine yarayacak bir şeyim vardır!\nLütfen iyice göz at!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "I'll take it. How many would you like\nto sell me?{{1:5:7C1584157F150002}}",
+      "tr": "Alırım. Bana kaç tane satmak istersin?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "I think {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of those would be worth\nabout {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that OK?{{1:4:7C157D150001}}",
+      "tr": "Bunlardan {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi yaklaşık\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0B10}}I'm afraid I can't buy that.\nWish I could, but them's the rules.",
+      "tr": "{{3:1:0B10}}Korkarım bunu alamam.\nAlmak isterdim ama kurallar böyle."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0B10}}Maybe you should take those clothes off\nbefore you try to sell them.",
+      "tr": "{{3:1:0B10}}Satmaya çalışmadan önce o kıyafetleri\nüstünden çıkarsan iyi olur."
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "All right, how many would you like\nto buy?{{1:5:7C1583157F150002}}",
+      "tr": "Pekala, kaç tane almak istersin?{{1:5:7C1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "I think {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of those will run\nyou {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Does that work?{{1:4:7C157D150001}}",
+      "tr": "Bunlardan {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi sana\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} patlar. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_32",
+      "en": "Just one, then? That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupees{{0:3:FFFF}}, please.{{1:4:7E157F150001}}",
+      "tr": "Sadece bir tane mi? {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupi{{0:3:FFFF}} lütfen.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one, then? How does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupees{{0:3:FFFF}} sound?{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi? {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "{{0:3:0200}}{{3:1:0414}}{{0:3:FFFF}}All of them?{{5:0}}\nWell, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. \nHow does that sound?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0414}}{{0:3:FFFF}}Hepsi mi?{{5:0}}\nPeki, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.\nNasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "{{0:3:0200}}{{3:1:0414}}{{0:3:FFFF}}So that's {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}? Which is all of them!\nThat'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nHow does that sound?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0414}}{{0:3:FFFF}}Demek {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane? Yani hepsi!\nToplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.\nNasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{3:1:010B}}Sold out for today!{{5:0}} Thank you for\nbuying so much, and thank you for\nyour business!",
+      "tr": "{{3:1:010B}}Bugünlük her şey tükendi!{{5:0}} Bu kadar\nçok şey aldığın ve alışverişin için çok\nteşekkürler!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{3:1:010B}}Thanks to you, I'm sold out for today!\nBut that's a good thing!\n\n{{3:1:0001}}Would you like to look at the items \nI'm planning to have stocked?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:010B}}Sayende bugünlük her şey tükendi!\nAma bu harika bir şey!\n\n{{3:1:0001}}Yine getirmeyi planladığım eşyalara\ngöz atmak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_talk_17",
+      "en": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! You're a great customer, and since\ntoday is Customer Appreciation Day...",
+      "tr": "{{1:1:CDCC4C3F}}{{3:1:0002}}Hey! Harika bir müşterisin ve bugün\nMüşteri Memnuniyeti Günü olduğundan..."
+    },
+    {
+      "label": "Com_talk_20",
+      "en": "{{3:1:0701}}I want you to have this!",
+      "tr": "{{3:1:0701}}Bunun sende olmasını istiyorum!"
+    },
+    {
+      "label": "Com_talk_18",
+      "en": "{{3:1:0A16}}This even works on those {{0:3:0200}}Guardian {{0:3:FFFF}}\nthings. It's amazing!\n\n{{3:1:0101}}I hear it works best if you hit the\n{{0:3:0200}}Guardians{{0:3:FFFF}} in the eye with it. This old guy\nnamed {{0:3:0200}}Robbie {{0:3:FFFF}}gave it to me.\n{{3:1:0001}}To find him, go waaay north past\nZora's Domain, all the way to\n{{0:3:0000}}Akkala Ancient Tech Lab{{0:3:FFFF}}.\nOld Robbie makes a bunch of other\nweird weapons and clothes and stuff.\n\n{{3:1:050C}}I guess he's what you'd call a {{0:3:0200}}mad\nscientist{{0:3:FFFF}},{{5:0}} which is kind of cool...{{5:1}}\nbut also terrifying.\n{{3:1:0001}}If you want strong weapons and stuff,\nyou should go see him.",
+      "tr": "{{3:1:0A16}}Bu, şu {{0:3:0200}}Muhafız{{0:3:FFFF}} denen şeylere bile\nişliyormuş. İnanılmaz!\n\n{{3:1:0101}}Duyduğuma göre {{0:3:0200}}Muhafızları{{0:3:FFFF}} tam\ngözünden vurunca en iyi sonucu veriyormuş.\nBunu bana {{0:3:0200}}Robbie{{0:3:FFFF}} adında yaşlı biri verdi.\n{{3:1:0001}}Onu bulmak için Zora Diyarı'nı geçip\nçooook kuzeye, {{0:3:0000}}Akkala Kadim Teknoloji\nLaboratuvarı'na{{0:3:FFFF}} gitmelisin.\nİhtiyar Robbie daha bir sürü tuhaf silah,\nkıyafet falan yapıyor.\n\n{{3:1:050C}}Hani {{0:3:0200}}çılgın bilim insanı{{0:3:FFFF}} derler ya,{{5:0}}\nbence tam öyle biri; biraz havalı...{{5:1}}\nama bir o kadar da korkutucu.\n{{3:1:0001}}Güçlü silahlar falan istiyorsan gidip\nonu görmelisin."
+    },
+    {
+      "label": "Com_talk_19",
+      "en": "{{3:1:0A16}}Oh! You've met Robbie too?\nHe must be pretty popular.",
+      "tr": "{{3:1:0A16}}Ah! Robbie'yle sen de mi tanıştın?\nEpey popüler biri olmalı."
+    },
+    {
+      "label": "0000",
+      "en": "What have you got?",
+      "tr": "Neler var?"
+    },
+    {
+      "label": "0001",
+      "en": "Look what I've got.",
+      "tr": "Bende neler var bak."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "1000",
+      "en": "It's a deal!",
+      "tr": "Anlaştık!"
+    },
+    {
+      "label": "1001",
+      "en": "Sorry, but no.",
+      "tr": "Kusura bakma, olmaz."
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "On second thought...",
+      "tr": "Düşündüm de..."
+    },
+    {
+      "label": "5502",
+      "en": "Buy.",
+      "tr": "Satın al."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Oww!",
+      "tr": "Ah!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please stop!",
+      "tr": "Lütfen dur!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "WHOA NOW!",
+      "tr": "HOP DUR!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Haaaaeeeeee!",
+      "tr": "Haaaaaiiiii!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "AHHH!",
+      "tr": "AHHH!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Eeeeeeeeek!",
+      "tr": "İiiiiiiik!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "Hyeeeeeeehh!",
+      "tr": "Hiyeeeeeehh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Ohh!",
+      "tr": "Ohh!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I don't like fire!",
+      "tr": "Ateşi sevmem!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "NOT BEES! AHHHH!",
+      "tr": "ARILAR OLMAZ! AHHHH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Get back!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "{{4:1:10CD}}That was scary...",
+      "tr": "{{4:1:10CD}}Çok korkunçtu..."
+    }
+  ]
+}

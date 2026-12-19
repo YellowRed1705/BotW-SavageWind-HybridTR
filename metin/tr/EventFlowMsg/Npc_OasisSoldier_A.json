@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/Npc_OasisSoldier_A.msbt",
+  "entries": [
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.{{5:2}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.{{5:2}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.{{5:2}}"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0020}}*pant{{5:0}} pant*{{5:0}}\nBabi's training is really tough, but...\n\nIt's our fault the thieves were successful.\nWe have no room to complain.",
+      "tr": "{{3:1:0020}}*hoh{{5:0}} hoh*{{5:0}}\nBabi'nin eğitimi gerçekten çok ağır ama...\n\nHırsızların başarılı olması bizim suçumuz.\nŞikayet etmeye hakkımız yok."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0312}}Thanks to you bringing back the chief's\nheirloom, we can finally take a break...\n\n{{3:1:0B0C}}In theory, anyway. More likely, once we\nfinish repairing our spears, we'll have to\nget started on more special training.\n{{0:2:5000}}*sigh* Babi's always got more special training...{{0:2:6400}}",
+      "tr": "{{3:1:0312}}Şefin yadigarını geri getirmen sayesinde\nnihayet biraz soluklanabiliriz...\n\n{{3:1:0B0C}}En azından teoride. Büyük ihtimalle\nmızraklarımızı onarır onarmaz yine özel\neğitime başlarız.\n{{0:2:5000}}*of* Babi'nin özel eğitimleri hiç bitmez...{{0:2:6400}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Babi is working way too hard, even\nthough the chief's heirloom is back!\n\nI hope I never become as intense\nas her...",
+      "tr": "{{3:1:0000}}Şefin yadigarı geri geldiği halde Babi\nhala kendini parçalarcasına çalışıyor!\n\nUmarım asla onun kadar takıntılı olmam..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0312}}Thanks to your bringing back the chief's\nheirloom, we can finally take a break.\n\n{{3:1:0000}}The team over there is in a tizzy, though,\nbecause Barta disappeared again.\n\nThat kid is always going off by herself\nand getting wrapped up in trouble...",
+      "tr": "{{3:1:0312}}Şefin yadigarını geri getirmen sayesinde\nnihayet biraz nefes alabiliriz.\n\n{{3:1:0000}}Ama şuradaki ekip telaş içinde çünkü\nBarta yine ortadan kayboldu.\n\nO kız hep tek başına bir yerlere gidip\nbaşını derde sokuyor..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}I'm seriously glad that I'm not on the\nsame team as Barta.{{5:2}}\n\n{{0:3:0300}}{{0:2:5000}}I already have my hands full with Babi...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0B00}}Barta ile aynı ekipte olmadığıma cidden\nşükrediyorum.{{5:2}}\n\n{{0:3:0300}}{{0:2:5000}}Babi zaten bana yetiyor da artıyor...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}From what I hear, you're the Hylian that\nrecovered the helm for the chief.\n\nIt's a shame I didn't get to show those\nthieves what I can do with my spear,\nthough.\n{{3:1:0700}}Anyway, maybe someday you and I can\nget a little sparring in? We might both\nlearn something...",
+      "tr": "{{3:1:0000}}Duyduğuma göre şefin miğferini geri\ngetiren Hylian senmişsin.\n\nO hırsızlara mızrağımla neler\nyapabileceğimi gösteremememe yazık oldu.\n\n{{3:1:0700}}Neyse, belki bir gün seninle biraz\ntalim yaparız? İkimiz de yeni şeyler\nöğrenebiliriz..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}From what I hear, you're the Hylian that\nrecovered the helm for the chief.\n\nNot only did you take care of the thieves,\nbut you also had the skill to calm the\nDivine Beast...{{5:2}}\n{{3:1:0700}}Anyway, maybe someday you and I can\nget a little sparring in? I might really\nlearn something...",
+      "tr": "{{3:1:0000}}Duyduğuma göre şefin miğferini geri\ngetiren Hylian senmişsin.\n\nSadece hırsızların icabına bakmakla\nkalmadın, İlahi Canavar'ı da sakinleştirecek\nyetenek varmış sende...{{5:2}}\n{{3:1:0700}}Neyse, belki bir gün seninle biraz\ntalim yaparız? Senden çok şey\nöğrenebilirim..."
+    },
+    {
+      "label": "near00",
+      "en": "So tiiiired...",
+      "tr": "Çoook yoruldum..."
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "That helmet... Is it real?",
+      "tr": "O miğfer... Gerçek mi?"
+    }
+  ]
+}

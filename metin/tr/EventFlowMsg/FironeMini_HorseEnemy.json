@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/FironeMini_HorseEnemy.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}I see.{{1:0:0F000000}}\n\n\nThese plains are home to many quality\nhorses. In the past, nomadic tribes would\ngather here, but...{{1:0:1E000000}}",
+      "tr": "{{3:1:0000}}Anladım.{{1:0:0F000000}}\n\n\nBu ovalar pek çok cins ata ev\nsahipliği yapar. Eskiden göçebe\nkabileler burada toplanırdı ama...{{1:0:1E000000}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0310}}Nowadays, {{0:3:0000}}bands of riders {{0:3:FFFF}}roam the\nplains, acting like they own the place.{{1:0:1E000000}}",
+      "tr": "{{3:1:0310}}Şimdilerde {{0:3:0000}}atlı çeteler{{0:3:FFFF}} ovada\ncirit atıp buraların sahibi gibi\ndavranıyor.{{1:0:1E000000}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0301}}I can only hope that someone steps up\nand deals with those hooligans...{{1:4:000001000001}}",
+      "tr": "{{3:1:0301}}Umarım birileri çıkıp şu serserilerin\nhakkından gelir...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0712}}You took care of the{{0:3:0000}} hooligans{{0:3:FFFF}}?",
+      "tr": "{{3:1:0712}}Şu {{0:3:0000}}serserilerin{{0:3:FFFF}} icabına baktın mı?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0712}}I saw you.{{1:0:0F000000}} You took care of those jerks\nthat thought they owned the plain.\nWe were all fed up with them.",
+      "tr": "{{3:1:0712}}Gördüm seni.{{1:0:0F000000}} Ovayı babasının malı\nsanan o küstahların dersini verdin.\nHepimiz bıkmıştık onlardan."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0100}}This is a small token of my thanks!",
+      "tr": "{{3:1:0100}}Bu da benden ufak bir teşekkür!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0100}}I want to give you something...{{1:0:1E000000}}\nbut your inventory seems to be full.\nCome back later, OK?",
+      "tr": "{{3:1:0100}}Sana bir şey vermek istiyorum...{{1:0:1E000000}}\nama çantan dolu görünüyor.\nSonra tekrar gel, olur mu?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Horses really love it! Try sharing it with\none, and you'll see what I mean!",
+      "tr": "{{3:1:0000}}Atlar buna bayılır! Bir atla paylaş\nda ne demek istediğimi gör!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0712}}Oh, really? I'm so glad to hear that.\nI'm counting on you!",
+      "tr": "{{3:1:0712}}Sahi mi? Bunu duyduğuma çok sevindim.\nSana güveniyorum!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0900}}Oh. Well, sorry for bothering you...",
+      "tr": "{{3:1:0900}}Öyle mi... Kusura bakma, seni de\nrahatsız ettim..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Is this your first time here?{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Buraya ilk kez mi geliyorsun?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0610}}I'm counting on you...{{1:0:1E000000}}\nBut don't overdo it, OK?",
+      "tr": "{{3:1:0610}}Sana güveniyorum...{{1:0:1E000000}}\nAma kendini fazla zorlama, tamam mı?"
+    },
+    {
+      "label": "0000",
+      "en": "Leave it to me!",
+      "tr": "Bana bırak!"
+    },
+    {
+      "label": "0001",
+      "en": "Sorry.",
+      "tr": "Kusura bakma."
+    },
+    {
+      "label": "0002",
+      "en": "It's my first time.",
+      "tr": "İlk kez geliyorum."
+    },
+    {
+      "label": "0003",
+      "en": "No, not my first time.",
+      "tr": "Hayır, ilk gelişim değil."
+    }
+  ]
+}

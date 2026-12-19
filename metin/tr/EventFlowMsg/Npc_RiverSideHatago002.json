@@ -1,0 +1,365 @@
+{
+  "file": "EventFlowMsg/Npc_RiverSideHatago002.msbt",
+  "entries": [
+    {
+      "label": "talk_00",
+      "en": "{{3:1:0000}}Have you gone to the giant castle north\nof here? That's Hyrule Castle.\n\nIt's said to have fallen to ruin over a\nhundred years ago.\n\nI used to sneak in there to salvage\nancient treasures, but it's too dangerous\nto go in there now.\n{{3:1:0B10}}These days it's surrounded by an eerie\nmist and savage machine-like creatures.\n\n{{3:1:0601}}Back when it was safer, I went in looking\nfor this ultra-rare equipment that once\nbelonged to the {{0:3:0000}}royal guard{{0:3:FFFF}}.\nIt's legendary among collectors, but I\nwas never able to find any...",
+      "tr": "{{3:1:0000}}Buranın kuzeyindeki dev kaleye gittin\nmi? Orası Hyrule Kalesi.\n\nYüz yıldan uzun süre önce harabeye\ndöndüğü söylenir.\n\nEskiden kadim hazineler toplamak için\noraya gizlice girerdim ama artık\ngirilmeyecek kadar tehlikeli.\n{{3:1:0B10}}Şimdilerde etrafı tekinsiz bir sisle\nve vahşi makine yaratıklarla sarılı.\n\n{{3:1:0601}}Orası daha güvenliyken, bir zamanlar\n{{0:3:0000}}kraliyet muhafızlarına{{0:3:FFFF}} ait olan aşırı\nnadir ekipmanları aramaya gitmiştim.\nKoleksiyoncular arasında efsanedir ama\nhiç bulamadım..."
+    },
+    {
+      "label": "talk_01",
+      "en": "{{3:1:0000}}I bet you there are still all kinds of \ntreasures hidden away in Hyrule Castle\nthat we don't even know about...",
+      "tr": "{{3:1:0000}}Bahse girerim Hyrule Kalesi'nde hala\nhaberimiz bile olmayan çeşit çeşit\nhazine gizlidir..."
+    },
+    {
+      "label": "talk_hint00",
+      "en": "{{3:1:0014}}What?! You're planning to break into the\ncastle? There are various ways to get in.\nYou want some advice?{{1:4:060007000001}}",
+      "tr": "{{3:1:0014}}Ne?! Kaleye sızmayı mı planlıyorsun?\nİçeri girmenin türlü yolları var.\nBiraz tavsiye ister misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk_hint01",
+      "en": "{{3:1:0000}}Do you want me to give you some advice\non getting into the castle?{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Kaleye girme konusunda sana biraz\ntavsiye vermemi ister misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk_hint02",
+      "en": "{{3:1:0000}}It's deathly dangerous near there so I\ncan't recommend it, but if you're set on\ngoing, make sure you're prepared.",
+      "tr": "{{3:1:0000}}Orası ölümüne tehlikeli, o yüzden\ntavsiye etmem ama gitmeye kararlıysan\nhazırlıklı ol."
+    },
+    {
+      "label": "0006",
+      "en": "Tell me...",
+      "tr": "Anlat..."
+    },
+    {
+      "label": "0007",
+      "en": "Nope, I'm good.",
+      "tr": "Yok, iyiyim."
+    },
+    {
+      "label": "talk_hintSelect00",
+      "en": "{{3:1:0000}}The best way to get into Hyrule Castle is\nto employ the styles of the people of\nHyrule, obviously.",
+      "tr": "{{3:1:0000}}Hyrule Kalesi'ne girmenin en iyi yolu,\nelbette Hyrule halklarının tarzlarını\nkullanmaktır."
+    },
+    {
+      "label": "talk_hintSelect03",
+      "en": "{{3:1:0000}}So what's your style?\nGoron? Rito? Zora?\nOr another way?{{1:6:080009000A000B000004}}",
+      "tr": "{{3:1:0000}}Senin tarzın hangisi?\nGoron? Rito? Zora?\nYoksa başka bir yol mu?{{1:6:080009000A000B000004}}"
+    },
+    {
+      "label": "0008",
+      "en": "Goron style!",
+      "tr": "Goron tarzı!"
+    },
+    {
+      "label": "0009",
+      "en": "Rito style!",
+      "tr": "Rito tarzı!"
+    },
+    {
+      "label": "0010",
+      "en": "Zora style!",
+      "tr": "Zora tarzı!"
+    },
+    {
+      "label": "0011",
+      "en": "Another way!",
+      "tr": "Başka bir yol!"
+    },
+    {
+      "label": "talk_hintSelect01",
+      "en": "{{3:1:0000}}Another way, huh?",
+      "tr": "{{3:1:0000}}Başka bir yol, ha?"
+    },
+    {
+      "label": "talk_hintSelect04",
+      "en": "{{3:1:0000}}Gerudo? Sheikah? Or something else?{{1:5:0C000D000E000003}}",
+      "tr": "{{3:1:0000}}Gerudo? Sheikah? Yoksa bambaşka bir\nşey mi?{{1:5:0C000D000E000003}}"
+    },
+    {
+      "label": "0012",
+      "en": "Gerudo style!",
+      "tr": "Gerudo tarzı!"
+    },
+    {
+      "label": "0013",
+      "en": "Sheikah style!",
+      "tr": "Sheikah tarzı!"
+    },
+    {
+      "label": "0014",
+      "en": "My own way!",
+      "tr": "Kendi tarzım!"
+    },
+    {
+      "label": "talk_hintSelect02",
+      "en": "{{3:1:0000}}Want to hear other ways?{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Başka yolları da dinlemek ister misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk_hintGoron",
+      "en": "{{3:1:0004}}Right, Goron style. Do this if you have\nfaith in your willpower and strength.\nThe way in is simple and clear.\nStorm the castle's front gates! The key\nhere is to bring along food that will\nrestore your health and stamina.",
+      "tr": "{{3:1:0004}}Tamam, Goron tarzı. İradene ve gücüne\ngüveniyorsan bunu yap. Yol basit ve\naçık.\nKalenin ön kapılarından dal! Burada\npüf noktası, canını ve dayanıklılığını\nyenileyecek yemekler götürmektir."
+    },
+    {
+      "label": "talk_hintRito",
+      "en": "{{3:1:0004}}Rito style? If you're comfortable sailing\nthrough the air, this method is for you.\n\nJust head east or west from these plains,\nand swing 'round up the mountain to the\nnorth of the castle.\nThen just fly down toward the castle from\nthere, over the moat, and find a safe spot\nto land.",
+      "tr": "{{3:1:0004}}Rito tarzı mı? Havada süzülmekte\nrahatsan bu yöntem tam sana göre.\n\nBu ovalardan doğuya ya da batıya git,\nkalenin kuzeyindeki dağa doğru dolan.\n\nSonra oradan kaleye doğru süzül,\nhendeğin üzerinden geç ve inecek\ngüvenli bir yer bul."
+    },
+    {
+      "label": "talk_hintZora",
+      "en": "{{3:1:0004}}Ah, Zora style. If you're a strong\nswimmer who can swim up streams and \nwaterfalls, this is a good option.\nThere's a moat surrounding the castle.\nIt's a little tough to swim through, but\nthere are a few waterfalls still running.\nJust swim up one of those and you\nshould be able to make it.",
+      "tr": "{{3:1:0004}}Ah, Zora tarzı. Akıntılara ve şelalelere\nkarşı yüzebilen güçlü bir yüzücüysen\nbu iyi bir seçenek.\nKalenin etrafında bir hendek var.\nİçinde yüzmesi biraz zor ama hala akan\nbirkaç şelale bulunuyor.\nOnlardan birinden yukarı yüzersen\niçeri girebilirsin."
+    },
+    {
+      "label": "talk_hintGerudo",
+      "en": "{{3:1:0004}}Gerudo style? If you have faith in your\ncourage and technique, this is for you.\n\nThere are machine-like monsters called\nGuardians lurking around the castle.\n\nEven if they target you with their lasers,\ndon't back down. Just gallop past\nthrough the ruins of castle town!{{4:1:07CD}}\nIt won't be easy, but if you're confident\nin your archery skills, just aim for the\nGuardians' eyes.\nHitting them in their eyes will stun them\nlong enough for you to slip past\nunharmed.",
+      "tr": "{{3:1:0004}}Gerudo tarzı mı? Cesaretine ve\ntekniğine güveniyorsan bu tam sana göre.\n\nKalenin etrafında Muhafız denen\nmakine canavarlar pusuda bekliyor.\n\nLazerleriyle seni hedef alsalar bile\ngeri adım atma. Kale kasabası harabelerinden\ndörtnala geçip git!{{4:1:07CD}}\nKolay olmayacak ama okçuluğuna\ngüveniyorsan Muhafızların gözlerine\nnişan al.\nGözlerinden vurursan bir süre sersemlerler,\nsen de yara almadan sıvışırsın."
+    },
+    {
+      "label": "talk_hintShiekah",
+      "en": "{{3:1:0004}}Sheikah style, eh?\nThis is the method I use.\n\nObserve from a distance, and then try to\nsneak in a back entrance where there\naren't many monsters patrolling.\n{{4:1:07CD}}{{3:1:0701}}I'll tell you about the two entrances I've\nfound. The first one is called\nEast Passage.\nTo find it, cross Helmhead Bridge to the\neast of the castle, and with the castle on\nyour left, climb up the hill.\nLook closely and you'll see an entrance\nto a tunnel in the middle of the castle.\n\nThe luminous stones near the entrance\nsparkle at night, making it easy to find.\n\n{{4:1:07CD}}{{3:1:0701}}The second entrance is the docks.\n\n\nFrom the island west of the castle, use\nthe raft near the dock to sail to the\nnorth side. You'll find the docks there.\nThose are the only hidden entrances I\nknow of.",
+      "tr": "{{3:1:0004}}Sheikah tarzı, ha?\nBenim kullandığım yöntem bu.\n\nUzaktan gözetle, sonra da pek fazla\ncanavarın devriye gezmediği bir arka\ngirişten sızmaya çalış.\n{{4:1:07CD}}{{3:1:0701}}Bulduğum iki girişten bahsedeyim.\nİlki Doğu Geçidi denen yer.\n\nBulmak için kalenin doğusundaki\nMiğferbaşı Köprüsü'nü geç, kaleyi soluna\nalıp tepeye tırman.\nDikkatli bakarsan kalenin ortalarına\ndoğru bir tünel girişi göreceksin.\n\nGirişin yanındaki ışıklı taşlar gece\nparlar, bulması kolay olur.\n\n{{4:1:07CD}}{{3:1:0701}}İkinci giriş ise rıhtım.\n\n\nKalenin batısındaki adadan, iskele\nyanındaki salı alıp kuzey tarafına\nyelken aç. Rıhtımı orada bulacaksın.\nBildiğim gizli girişler bu kadar."
+    },
+    {
+      "label": "talk_hintSelf",
+      "en": "{{3:1:0000}}If you're so confident, you should do it\nlike the legendary hero himself and just\ncrush all the Guardians on your way in.{{5:1}}\n{{4:1:08CD}}...Ah, just joking.\n{{3:1:0201}}Heh...{{5:1}} I'm just messing with you.\nOnly a fool would try that.",
+      "tr": "{{3:1:0000}}Kendine o kadar güveniyorsan efsanevi\nkahraman gibi yapıp yolundaki bütün\nMuhafızları ezip geçmelisin.{{5:1}}\n{{4:1:08CD}}...Ah, şaka yapıyorum.\n{{3:1:0201}}Heh...{{5:1}} Takılıyorum sadece.\nBunu ancak bir deli dener."
+    },
+    {
+      "label": "talk_showWeaponSword",
+      "en": "{{3:1:0A14}}Wait just a minute! Can you show me\nthat sword you've got there?!",
+      "tr": "{{3:1:0A14}}Bir dakika dur! Şu elindeki kılıcı\nbana gösterebilir misin?!"
+    },
+    {
+      "label": "talk_showWeaponLSword",
+      "en": "{{3:1:0A14}}Wait just a minute! Can you show me\nthat big sword you've got there?!",
+      "tr": "{{3:1:0A14}}Bir dakika dur! Şu elindeki büyük\nkılıcı bana gösterebilir misin?!"
+    },
+    {
+      "label": "talk_showWeaponSpear",
+      "en": "{{3:1:0A14}}Wait just a minute! Can you show me\nthat spear you've got there?!",
+      "tr": "{{3:1:0A14}}Bir dakika dur! Şu elindeki mızrağı\nbana gösterebilir misin?!"
+    },
+    {
+      "label": "talk_showWeaponBow",
+      "en": "{{3:1:0A14}}Wait just a minute! Can you show me\nthat bow you've got there?!",
+      "tr": "{{3:1:0A14}}Bir dakika dur! Şu elindeki yayı\nbana gösterebilir misin?!"
+    },
+    {
+      "label": "talk_showWeaponShield",
+      "en": "{{3:1:0A14}}Wait just a minute! Can you show me\nthat shield you've got there?!",
+      "tr": "{{3:1:0A14}}Bir dakika dur! Şu elindeki kalkanı\nbana gösterebilir misin?!"
+    },
+    {
+      "label": "talk_showWeapon00",
+      "en": "{{3:1:0B12}}This is{{5:1}}...{{1:0:1E000000}}incredible.",
+      "tr": "{{3:1:0B12}}Bu{{5:1}}...{{1:0:1E000000}} inanılmaz."
+    },
+    {
+      "label": "talk_showWeapon01",
+      "en": "{{3:1:0700}}Thank you. You have shown me\nsomething truly spectacular. I need to go\nout and find one of these myself.",
+      "tr": "{{3:1:0700}}Teşekkürler. Bana gerçekten muhteşem\nbir şey gösterdin. Gidip bunlardan\nbir tane de kendim bulmalıyım."
+    },
+    {
+      "label": "talk_showWeapon02",
+      "en": "{{3:1:0000}}Here's a token of my appreciation.",
+      "tr": "{{3:1:0000}}Bu da minnettarlığımın küçük bir\ngöstergesi."
+    },
+    {
+      "label": "0000",
+      "en": "It's yours.",
+      "tr": "Senin olsun."
+    },
+    {
+      "label": "0001",
+      "en": "It's yours.",
+      "tr": "Senin olsun."
+    },
+    {
+      "label": "0002",
+      "en": "It's yours.",
+      "tr": "Senin olsun."
+    },
+    {
+      "label": "0003",
+      "en": "It's yours.",
+      "tr": "Senin olsun."
+    },
+    {
+      "label": "0004",
+      "en": "It's yours.",
+      "tr": "Senin olsun."
+    },
+    {
+      "label": "0005",
+      "en": "I can't trade now.",
+      "tr": "Şimdi takas edemem."
+    },
+    {
+      "label": "talk_sellWeaponSword00",
+      "en": "{{3:1:0000}}Hey, that sword...",
+      "tr": "{{3:1:0000}}Hey, şu kılıç..."
+    },
+    {
+      "label": "talk_sellWeaponSword01",
+      "en": "{{3:1:0000}}Will you trade it for a ruby?{{1:4:000005000001}}",
+      "tr": "{{3:1:0000}}Bir yakutla takas eder misin?{{1:4:000005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSword02",
+      "en": "{{3:1:0000}}Will you trade it for a sapphire?{{1:4:000005000001}}",
+      "tr": "{{3:1:0000}}Bir safirle takas eder misin?{{1:4:000005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSword03",
+      "en": "{{3:1:0000}}Will you trade it for a topaz?{{1:4:000005000001}}",
+      "tr": "{{3:1:0000}}Bir topazla takas eder misin?{{1:4:000005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSword04",
+      "en": "{{3:1:0000}}Will you trade it for a diamond?{{1:4:000005000001}}",
+      "tr": "{{3:1:0000}}Bir elmasla takas eder misin?{{1:4:000005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponLSword00",
+      "en": "{{3:1:0000}}Hey, that big sword...",
+      "tr": "{{3:1:0000}}Hey, şu büyük kılıç..."
+    },
+    {
+      "label": "talk_sellWeaponLSword01",
+      "en": "{{3:1:0000}}Will you trade it for a ruby?{{1:4:010005000001}}",
+      "tr": "{{3:1:0000}}Bir yakutla takas eder misin?{{1:4:010005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponLSword02",
+      "en": "{{3:1:0000}}Will you trade it for a sapphire?{{1:4:010005000001}}",
+      "tr": "{{3:1:0000}}Bir safirle takas eder misin?{{1:4:010005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponLSword03",
+      "en": "{{3:1:0000}}Will you trade it for a topaz?{{1:4:010005000001}}",
+      "tr": "{{3:1:0000}}Bir topazla takas eder misin?{{1:4:010005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponLSword04",
+      "en": "{{3:1:0000}}Will you trade it for a diamond?{{1:4:010005000001}}",
+      "tr": "{{3:1:0000}}Bir elmasla takas eder misin?{{1:4:010005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSpear00",
+      "en": "{{3:1:0000}}Hey, that spear...",
+      "tr": "{{3:1:0000}}Hey, şu mızrak..."
+    },
+    {
+      "label": "talk_sellWeaponSpear01",
+      "en": "{{3:1:0000}}Will you trade it for a ruby?{{1:4:020005000001}}",
+      "tr": "{{3:1:0000}}Bir yakutla takas eder misin?{{1:4:020005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSpear02",
+      "en": "{{3:1:0000}}Will you trade it for a sapphire?{{1:4:020005000001}}",
+      "tr": "{{3:1:0000}}Bir safirle takas eder misin?{{1:4:020005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSpear03",
+      "en": "{{3:1:0000}}Will you trade it for a topaz?{{1:4:020005000001}}",
+      "tr": "{{3:1:0000}}Bir topazla takas eder misin?{{1:4:020005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponSpear04",
+      "en": "{{3:1:0000}}Will you trade it for a diamond?{{1:4:020005000001}}",
+      "tr": "{{3:1:0000}}Bir elmasla takas eder misin?{{1:4:020005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponBow00",
+      "en": "{{3:1:0000}}Hey, that bow...",
+      "tr": "{{3:1:0000}}Hey, şu yay..."
+    },
+    {
+      "label": "talk_sellWeaponBow01",
+      "en": "{{3:1:0000}}Will you trade it for a ruby?{{1:4:030005000001}}",
+      "tr": "{{3:1:0000}}Bir yakutla takas eder misin?{{1:4:030005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponBow02",
+      "en": "{{3:1:0000}}Will you trade it for a sapphire?{{1:4:030005000001}}",
+      "tr": "{{3:1:0000}}Bir safirle takas eder misin?{{1:4:030005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponBow03",
+      "en": "{{3:1:0000}}Will you trade it for a topaz?{{1:4:030005000001}}",
+      "tr": "{{3:1:0000}}Bir topazla takas eder misin?{{1:4:030005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponBow04",
+      "en": "{{3:1:0000}}Will you trade it for a diamond?{{1:4:030005000001}}",
+      "tr": "{{3:1:0000}}Bir elmasla takas eder misin?{{1:4:030005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponShield00",
+      "en": "{{3:1:0000}}Hey, that shield...",
+      "tr": "{{3:1:0000}}Hey, şu kalkan..."
+    },
+    {
+      "label": "talk_sellWeaponShield01",
+      "en": "{{3:1:0000}}Will you trade it for a ruby?{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Bir yakutla takas eder misin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponShield02",
+      "en": "{{3:1:0000}}Will you trade it for a sapphire?{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Bir safirle takas eder misin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponShield03",
+      "en": "{{3:1:0000}}Will you trade it for a topaz?{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Bir topazla takas eder misin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk_sellWeaponShield04",
+      "en": "{{3:1:0000}}Will you trade it for a diamond?{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Bir elmasla takas eder misin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk_notSell",
+      "en": "{{3:1:090C}}I guess it wasn't meant to be...\nWish I had something else to offer you.",
+      "tr": "{{3:1:090C}}Kısmet değilmiş demek...\nKeşke sana önerecek başka bir şeyim\nolsaydı."
+    },
+    {
+      "label": "talk_sellDone",
+      "en": "{{3:1:0700}}Really?! Thank you!",
+      "tr": "{{3:1:0700}}Gerçekten mi?! Teşekkürler!"
+    },
+    {
+      "label": "talk_sellPorchFull",
+      "en": "{{3:1:0000}}Looks like you're full up. Come again\nafter you make room in your pouch.",
+      "tr": "{{3:1:0000}}Çantan dolu görünüyor. Biraz yer\naçınca tekrar gel."
+    },
+    {
+      "label": "talk_sellDiamond",
+      "en": "{{3:1:010A}}I've finally collected everything in the\nroyal guard's series! Thank you!\n\nI'll trade you a ruby for another\nroyal guard weapon.\n\nI already have the entire set, but I want\nto keep collecting them!",
+      "tr": "{{3:1:010A}}Sonunda kraliyet muhafızı serisindeki\nher şeyi topladım! Teşekkürler!\n\nBaşka bir kraliyet muhafızı silahı\ngetirirsen karşılığında yakut veririm.\n\nBütün set tamamlandı ama yine de\ntoplamaya devam etmek istiyorum!"
+    },
+    {
+      "label": "talk_sleep00",
+      "en": "{{3:1:080E}}HEY!{{5:0}} You've got some gall waking up a\nsleeping stranger! Show a little respect!",
+      "tr": "{{3:1:080E}}HEY!{{5:0}} Uyuyan bir yabancıyı uyandırmak\nne cüret! Biraz saygılı ol!"
+    },
+    {
+      "label": "talk_sleep01",
+      "en": "{{3:1:080E}}I'M SLEEPY! GO AWAY!",
+      "tr": "{{3:1:080E}}UYKUM VAR! GİT BAŞIMDAN!"
+    },
+    {
+      "label": "talk_sleep02",
+      "en": "{{3:1:0A15}}HEY! You've got some nerve waking\nup a sleeping stranger. {{5:2}}And...{{5:2}}\nWHERE ARE YOUR CLOTHES?!\n{{3:1:080E}}GET AWAY FROM ME, YOU CREEP!{{3:1:080E}}",
+      "tr": "{{3:1:0A15}}HEY! Uyuyan bir yabancıyı uyandırmaya\nnasıl cüret edersin?{{5:2}} Hem...{{5:2}}\nKIYAFETLERİN NEREDE SENİN?!\n{{3:1:080E}}UZAK DUR BENDEN, SAPKIN!{{3:1:080E}}"
+    },
+    {
+      "label": "talk_sleep03",
+      "en": "{{3:1:080E}}Here's some friendly advice—don't wake\nup strangers when you're not wearing\nclothes,{{5:1}} you little creep.",
+      "tr": "{{3:1:080E}}Sana dostça bir tavsiye; üstünde\nkıyafet yokken yabancıları uyandırma,{{5:1}}\nküçük sapkın."
+    }
+  ]
+}

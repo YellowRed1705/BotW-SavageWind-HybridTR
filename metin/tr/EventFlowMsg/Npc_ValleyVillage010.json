@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_ValleyVillage010.msbt",
+  "entries": [
+    {
+      "label": "0004",
+      "en": "Take care.",
+      "tr": "Kendine iyi bak."
+    },
+    {
+      "label": "0005",
+      "en": "Me too.",
+      "tr": "Ben de."
+    },
+    {
+      "label": "0008",
+      "en": "Are you hurt?",
+      "tr": "Yaralı mısın?"
+    },
+    {
+      "label": "0009",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0010",
+      "en": "Actually...",
+      "tr": "Aslında..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Whoa!",
+      "tr": "Hey!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Nice try!",
+      "tr": "Güzel deneme!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "You're kidding me!",
+      "tr": "Şaka yapıyorsun herhalde!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Whaaaaaaw!",
+      "tr": "Vaaay!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0004}}I guess you talked to the {{0:3:0200}}elder{{0:3:FFFF}}, then.",
+      "tr": "{{3:1:0004}}Demek {{0:3:0200}}bilgeyle{{0:3:FFFF}} konuştun."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0004}}Bringing down {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}\nlike that...{{5:2}}\n\nTo tell you the truth, I might not have\nbeen able to do it alone.{{5:0}} Thanks again.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}} öylece\nalt etmen...{{5:2}}\n\nDoğrusunu istersen bunu tek başıma\nbaşaramayabilirdim.{{5:0}} Tekrar sağ ol."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}The {{0:3:0200}}elder {{0:3:FFFF}}said that the way\n{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}is perched\nup there now is its protective stance.\nThe beam of light that it's sending off...{{5:2}}\nI wonder what's at the other end.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Bilge{{0:3:FFFF}}, {{0:3:0200}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}}\nyukarıda tüneme şeklinin koruma duruşu\nolduğunu söyledi.\nGönderdiği o ışık huzmesi...{{5:2}}\nDiğer ucunda ne var acaba."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B06}}What's next for you?\nCharging headlong into danger?\n\n{{3:1:0000}}As for me...{{5:0}} Heh,{{5:2}} I guess I'll be\nbabysitting Tulin at the {{0:3:0200}}Flight Range{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B06}}Sıradaki hedefin ne?\nYine balıklama tehlikeye mi atılacaksın?\n\n{{3:1:0000}}Bana gelince...{{5:0}} Heh,{{5:2}} sanırım\n{{0:3:0200}}Uçuş Alanı'nda{{0:3:FFFF}} Tulin'e göz kulak olacağım."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0012}}Well then...{{5:2}} I should probably get Tulin\nover to the {{0:3:0200}}Flight Range{{0:3:FFFF}}. {{1:4:040005000001}}",
+      "tr": "{{3:1:0012}}Pekala...{{5:2}} Artık Tulin'i {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürsem iyi olacak. {{1:4:040005000001}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0004}}When Tulin wakes up, I'm going to take\nhim to the {{0:3:0200}}Flight Range{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Tulin uyandığında onu {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötüreceğim."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0004}}When this rain lets up, I think I'll take\nTulin to the {{0:3:0200}}Flight Range{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Bu yağmur dindiğinde Tulin'i {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürürüm sanırım."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Hmm...{{5:2}}\nI see you've got the {{0:3:0200}}Great Eagle Bow{{0:3:FFFF}}\nfrom the {{0:3:0200}}elder{{0:3:FFFF}}. \nThat thing is way too heavy to use in\naerial fighting—I'd end up sacrificing\nall of my speed just to take a shot.\n{{3:1:0B00}}Now, if I had both the strength and\nspeed of Master Revali, that would be a\ndifferent story...\n{{3:1:0000}}But seeing the way you handled your\nbow against {{0:3:0200}}Medoh{{0:3:FFFF}}, I suggested we\nlet you borrow the {{0:3:0200}}Great Eagle Bow{{0:3:FFFF}}.\nTake it with you on your adventure,\nalong with the respect of the Rito...",
+      "tr": "{{3:1:0004}}Hımm...{{5:2}}\nGörüyorum ki {{0:3:0200}}bilgeden{{0:3:FFFF}} {{0:3:0200}}Büyük Kartal Yayı'nı{{0:3:FFFF}}\nalmışsın.\nO yay hava muharebesi için fazla ağır; tek\nbir atış yapmak için bütün hızımdan feragat\netmem gerekirdi.\n{{3:1:0B00}}Tabii Usta Revali'nin hem gücüne hem hızına\nsahip olsaydım iş başka olurdu...\n\n{{3:1:0000}}Ama {{0:3:0200}}Medoh'ya{{0:3:FFFF}} karşı yayını nasıl kullandığını\ngörünce {{0:3:0200}}Büyük Kartal Yayı'nı{{0:3:FFFF}} sana vermemizi\nben önerdim.\nOnu Ritoların saygısıyla birlikte maceranda\nyanında taşı..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0012}}Well then...\n\n\nMy wounds are just about healed,{{5:0}} so I \nguess it's time for me to take Tulin\nto the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\nI'm hoping Tulin grows up to be a\ndistinguished warrior like Master Revali.{{1:4:040005000001}}",
+      "tr": "{{3:1:0012}}Pekala...\n\n\nYaralarım neredeyse iyileşti,{{5:0}} artık Tulin'i\n{{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} götürme vaktim geldi.\n\nTulin'in büyüyünce Usta Revali gibi seçkin\nbir savaşçı olmasını umuyorum.{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0012}}Well then...\n\n\nMy wounds are just about healed,{{5:0}} so\nwhen Tulin wakes up, I think I'll take him\nto the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\nI'm hoping Tulin grows up to be a\ndistinguished warrior like Master Revali.",
+      "tr": "{{3:1:0012}}Pekala...\n\n\nYaralarım neredeyse iyileşti,{{5:0}} Tulin\nuyandığında onu {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} götürürüm\nsanırım.\nTulin'in büyüyünce Usta Revali gibi seçkin\nbir savaşçı olmasını umuyorum."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0012}}Well then...\n\n\nOnce this rain lets up, I'm going to take\nTulin to the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\n\nI'm hoping Tulin grows up to be a\ndistinguished warrior like Master Revali.",
+      "tr": "{{3:1:0012}}Pekala...\n\n\nBu yağmur diner dinmez Tulin'i {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötüreceğim.\n\nTulin'in büyüyünce Usta Revali gibi seçkin\nbir savaşçı olmasını umuyorum."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}I don't have a problem waiting for you,\nbut as soon as you give the word, I'm\nheaded off to the {{0:3:0200}}Flight Range{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Seni beklemek benim için sorun değil ama\nhaber verdiğin an {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} doğru\nyola çıkıyorum."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0006}}Don't tell me...\n\n\nYou're the {{0:3:0200}}Hylian Champion{{0:3:FFFF}}?!\n\n\n...\n\n\n...\n\n\n{{3:1:070A}}Hahaha! {{5:0}}Good one, pal!\n\n\n{{3:1:0800}}Everyone knows that all of the\n{{0:3:0200}}Champions {{0:3:FFFF}}were wiped out by\n{{0:3:0000}}Calamity Ganon{{0:3:FFFF}} 100 years ago.\n{{3:1:0000}}And even if they survived that, they'd be\nold geezers with canes instead of\nswords!",
+      "tr": "{{3:1:0006}}Bana sakın...\n\n\n{{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}} olduğunu söyleme?!\n\n\n...\n\n\n...\n\n\n{{3:1:070A}}Hahaha!{{5:0}} İyi espriydi, dostum!\n\n\n{{3:1:0800}}Herkes tüm {{0:3:0200}}Şampiyonların{{0:3:FFFF}} 100 yıl önce\n{{0:3:0000}}Felaket Ganon{{0:3:FFFF}} tarafından yok edildiğini\nbilir.\n{{3:1:0000}}Ondan sağ çıksalardı bile şimdi ellerinde\nkılıç yerine baston tutan ihtiyarlar\nolurlardı!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}I let the {{0:3:0200}}elder {{0:3:FFFF}}know about what\nhappened with {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}},\nbut you should probably go talk to him.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} ile olanları\n{{0:3:0200}}bilgeye{{0:3:FFFF}} bildirdim ama gidip kendin de\nonunla konuşsan iyi olur."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0700}}Hahah! {{5:2}}Go on.\nThere's nothing to hide!\n\n{{3:1:0000}}Your bowmanship...the way you move\nthrough the air.{{5:2}} There's no doubt about\nit, you have the blood of a {{0:3:0200}}Champion{{0:3:FFFF}}.\n{{3:1:0500}}What? {{5:2}}You look like you've got\nsomething else to say.{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0700}}Hahah!{{5:2}} Hadi ama.\nGizleyecek bir şey yok!\n\n{{3:1:0000}}Okçuluğun... havada süzülüşün.{{5:2}} Hiç kuşku\nyok, damarlarında bir {{0:3:0200}}Şampiyon{{0:3:FFFF}} kanı\nakıyor.\n{{3:1:0500}}Ne?{{5:2}} Söyleyecek başka bir şeyin var gibi\ngörünüyorsun.{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0002}}You...\nI really owe you for what you did.{{1:10:080001CD}}",
+      "tr": "{{3:1:0002}}Sen...\nYaptıkların için sana çok şey borçluyum.{{1:10:080001CD}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0004}}It's fine.{{5:2}} Thanks to my wife, I've\nrecovered to the point where I can stand.\n\nActually,{{5:0}} my wife told me something\nabout you.\n\nShe says you're a descendant of the\n{{0:3:0200}}Champion{{0:3:FFFF}}.{{1:10:090001CD}}",
+      "tr": "{{3:1:0004}}Önemli değil.{{5:2}} Eşim sayesinde ayağa\nkalkabilecek kadar toparlandım.\n\nAslında{{5:0}} eşim senin hakkında bir şey\nsöyledi.\n\n{{0:3:0200}}Şampiyon'un{{0:3:FFFF}} soyundan geldiğini söylüyor.{{1:10:090001CD}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}It's you...",
+      "tr": "{{3:1:0000}}Sensin..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}My leg's healed up enough that I can at\nleast walk around. Sorry if I worried you.\n\nThat reminds me...\n",
+      "tr": "{{3:1:0000}}Bacağım en azından yürüyebileceğim kadar\niyileşti. Endişelendirdiysem kusura bakma.\n\nSahi...\n"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}You haven't told the {{0:3:0200}}elder {{0:3:FFFF}}what\nhappened yet? {{5:2}}I think he should\nhear it straight from you.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Bilgeye{{0:3:FFFF}} olanları henüz anlatmadın mı?{{5:2}}\nDoğrudan senden duyması daha doğru olur."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}The {{0:3:0200}}elder {{0:3:FFFF}}is waiting. You should fill him\nin on the details.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Bilge{{0:3:FFFF}} bekliyor. Ona ayrıntıları\nanlatmalısın."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0002}}OK. Tulin! Let's go to the {{0:3:0200}}Flight Range{{0:3:FFFF}}!",
+      "tr": "{{3:1:0002}}Tamamdır. Tulin! Haydi {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{0:2:7D00}}{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Hahaha!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Hahaha!{{0:2:6400}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}All right, Link.{{5:2}}\nI'll be at the {{0:3:0200}}Flight Range{{0:3:FFFF}} if you need me.",
+      "tr": "{{3:1:0000}}Pekala, Link.{{5:2}}\nBana ihtiyacın olursa {{0:3:0200}}Uçuş Alanı'nda{{0:3:FFFF}}\nolacağım."
+    }
+  ]
+}

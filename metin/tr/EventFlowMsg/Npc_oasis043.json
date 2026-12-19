@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_oasis043.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:001C}}Sav'aaq!{{5:2}}\nIt's another hot one today, huh?{{1:4:010002000001}}",
+      "tr": "{{3:1:001C}}Sav'aaq!{{5:2}}\nBugün yine çok sıcak, değil mi?{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:001B}}Sav'otta!{{5:2}}\nYou've got a lot of energy. More of a\nmorning person, huh?{{1:4:010002000001}}",
+      "tr": "{{3:1:001B}}Sav'otta!{{5:2}}\nNe kadar enerjiksin. Sabah insanısın\ndemek?{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:001D}}Sav'saaba!{{5:0}}\nNow that it's the evening, it's gotten\nmuch cooler, hasn't it?\nYou know, mushrooms enjoy the cool\nweather. You might find some around...{{5:0}}\nTake the time to look.{{1:4:010002000001}}",
+      "tr": "{{3:1:001D}}Sav'saaba!{{5:0}}\nAkşam olunca hava epey serinledi,\ndeğil mi?\nBilirsin, mantarlar serin havayı sever.\nEtrafta birkaç tane bulabilirsin...{{5:0}}\nVakit ayırıp bir bak.{{1:4:010002000001}}"
+    },
+    {
+      "label": "0001",
+      "en": "I've things for sale.",
+      "tr": "Satılık eşyam var."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0002}}If you've got some money, take a look at\nmy mushrooms.",
+      "tr": "{{3:1:0002}}Paran varsa mantarlarıma bir göz at."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0017}}Just between us...{{5:0}} The Gerudo keep their\nskin so beautiful thanks to the\nmushrooms that grow here.\nIt would really be a waste if you left\nGerudo Town without taking some of\nthese mushrooms with you!",
+      "tr": "{{3:1:0017}}Aramızda kalsın...{{5:0}} Gerudoların cildinin\nbu kadar güzel olmasının sırrı burada\nyetişen mantarlardır.\nGerudo Kasabası'ndan bu mantarlardan\nalmadan ayrılırsan gerçekten yazık olur!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0704}}Step right up and sample my wares: rare,\nmysterious mushrooms, only visible to\nthe eyes of the most beautiful!{{5:2}}\n{{3:1:0013}}Oh—it's just you.{{5:1}}\nAfter you bought all my mushrooms,\nI had nothing left to restock my stall...\nBut now, I think people will fall for this.{{1:4:010002000001}}",
+      "tr": "{{3:1:0704}}Buyurun, tezgahıma göz atın: Sadece en\ngüzellerin görebildiği nadir, gizemli\nmantarlar!{{5:2}}\n{{3:1:0013}}Ah, senmişsin.{{5:1}} Bütün mantarlarımı\nalınca tezgaha koyacak hiçbir şeyim\nkalmadı...\nAma buna kanacak çok kişi çıkar bence.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0017}}Just between us...{{5:0}} Mushrooms are\nactually the largest living things in the\nentire world.\n{{3:1:0B00}}There's actually a ton of really\ninteresting info about mushrooms.{{5:0}}\n{{0:3:0300}}{{0:2:5000}}A lot of it I don't even understand, though...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0017}}Aramızda kalsın...{{5:0}} Mantarlar aslında\ndünyadaki en büyük canlılarmış.\n\n{{3:1:0B00}}Mantarlar hakkında gerçekten bir sürü\nilginç bilgi var.{{5:0}}\n{{0:3:0300}}{{0:2:5000}}Gerçi çoğunu ben bile anlamıyorum...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0017}}I'll make sure to restock my mushrooms.\nWhen you have some money to spend,\nplease come back by here.",
+      "tr": "{{3:1:0017}}Mantarlarımı mutlaka yenileyeceğim.\nHarcayacak paran olunca yine uğra."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0013}}Did you need something else?{{1:4:010002000001}}",
+      "tr": "{{3:1:0013}}Başka bir şeye mi ihtiyacın var?{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}The Divine Beast has quieted down now,\nso maybe this town will return to its old,\nlively self...{{5:1}} I'd better be ready.{{1:4:010002000001}}",
+      "tr": "{{3:1:0000}}İlahi Canavar sakinleştiğine göre\nkasaba eski canlı haline döner belki...\n{{5:1}}Hazır olsam iyi olur.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:011B}}Sav'otta!{{5:2}}",
+      "tr": "{{3:1:011B}}Sav'otta!{{5:2}}"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:011C}}Sav'aaq!{{5:2}}",
+      "tr": "{{3:1:011C}}Sav'aaq!{{5:2}}"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:011D}}Sav'saaba!{{5:2}}",
+      "tr": "{{3:1:011D}}Sav'saaba!{{5:2}}"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:011E}}Vasaaq!{{5:2}}",
+      "tr": "{{3:1:011E}}Vasaaq!{{5:2}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0004}}Sarqso!",
+      "tr": "{{3:1:0004}}Sarqso!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0017}}For such a skinny little one, you've got\nquite an appetite.\n\nGood news! Mushrooms are really\nhealthy, so you can eat a bunch,\nno problem!",
+      "tr": "{{3:1:0017}}Ufacık tefecik boyuna göre amma iştahın\nvarmış.\n\nİyi haber! Mantarlar çok sağlıklıdır,\ndilediğin kadar yiyebilirsin!"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0004}}Sarqso!\nEat hearty and grow big!",
+      "tr": "{{3:1:0004}}Sarqso!\nBol bol ye de büyü!"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0004}}Sarqso!\nIf you want to cook, the kitchen is\navailable for any vai to use.\n{{3:1:0109}}\"Any vai,\" haha! {{5:0}}We're all vai here!",
+      "tr": "{{3:1:0004}}Sarqso!\nYemek pişirmek istersen mutfak tüm\nvai'lere açık.\n{{3:1:0109}}\"Tüm vai'lere\", haha! {{5:0}}Burada hepimiz\nvai'yiz zaten!"
+    },
+    {
+      "label": "0003",
+      "en": "Deal!",
+      "tr": "Anlaştık!"
+    },
+    {
+      "label": "0004",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Near001",
+      "en": "Vasaaq!",
+      "tr": "Vasaaq!"
+    },
+    {
+      "label": "Near002",
+      "en": "Mysterious mushrooms!",
+      "tr": "Gizemli mantarlar!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:16CD}}Just show me what you have for now.",
+      "tr": "{{4:1:16CD}}Şimdilik elinde ne var bir göster."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "For that... If {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} is OK\nwith you, I'll buy it.{{1:4:7C157D150001}}",
+      "tr": "Ona... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} uygunsa alırım.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0000}}Sarqso.",
+      "tr": "{{3:1:0000}}Sarqso."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:04CD}}What? Come on, hurry up...",
+      "tr": "{{4:1:04CD}}Ne? Hadi, çabuk ol..."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}And...did you have anything else you\nwanted me to buy?",
+      "tr": "{{3:1:0000}}Peki... almamı istediğin başka bir şey\nvar mı?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "That? OK, how many do you want\nto sell?{{1:5:7C1584157F150002}}",
+      "tr": "O mu? Tamam, kaç tane satmak istiyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them?{{5:0}}\nHow about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?{{5:0}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ACD}}I...can't take that from you.",
+      "tr": "{{4:1:0ACD}}Bunu... senden alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ACD}}I'm not interested in what you're\nwearing.",
+      "tr": "{{4:1:0ACD}}Üstünde giydiğin şeylerle\nilgilenmiyorum."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "One will get you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nWanna sell it?{{1:4:7C157D150001}}",
+      "tr": "Bir tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.\nSatmak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{3:1:0000}}One is {{0:3:0000}}{{2:16:1E0050006C0061006300650064004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}}.{{5:2}} What do you think?\nPretty good price?{{1:4:030004000001}}",
+      "tr": "{{3:1:0000}}Tanesi {{0:3:0000}}{{2:16:1E0050006C0061006300650064004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}}.{{5:2}} Ne dersin?\nİyi fiyat, değil mi?{{1:4:030004000001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{4:1:0ACD}}Oh, did you change your mind?\nThat's too bad.",
+      "tr": "{{4:1:0ACD}}Ah, fikrini mi değiştirdin?\nYazık oldu."
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0017}}Nice wares! Sarqso!",
+      "tr": "{{3:1:0017}}Güzel mal! Sarqso!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:0004}}Heh heh. Sarqso!",
+      "tr": "{{3:1:0004}}Heh heh. Sarqso!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:0004}}Sarqso. I'm pleased with what I've\nbought from you...",
+      "tr": "{{3:1:0004}}Sarqso. Senden aldıklarımdan çok\nmemnunum..."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Nothing more?",
+      "tr": "Başka bir şey yok mu?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Now's the time. Sell me a whole bunch\nof things!",
+      "tr": "Tam zamanı. Bana bir sürü şey sat!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'll buy anything I can from you!",
+      "tr": "Senden alabileceğim her şeyi alırım!"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "All {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of yours? In that case, does \n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound good?{{1:4:7C157D150001}}",
+      "tr": "Elindeki {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanenin hepsi mi? O halde\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} kulağa nasıl geliyor?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_HigakkareMini_RedDragon.msbt",
+  "entries": [
+    {
+      "label": "QL_HigakkareMini_RedDragon_Name",
+      "en": "The Spring of Power",
+      "tr": "Güç Pınarı"
+    },
+    {
+      "label": "QL_HigakkareMini_RedDragon_Desc",
+      "en": "You learned of a legend that says to offer a\n{{0:3:0000}}sacred relic{{0:3:FFFF}} to the {{0:3:0000}}Spring of Power{{0:3:FFFF}}, located\nto the {{0:3:0000}}west{{0:3:FFFF}} of East Akkala Stable.\n\nThe legend didn't say what this {{0:3:0000}}sacred relic{{0:3:FFFF}}\nmight be.",
+      "tr": "Doğu Akkala Ahırı'nın {{0:3:0000}}batısında{{0:3:FFFF}} yer alan\n{{0:3:0000}}Güç Pınarı'na{{0:3:FFFF}} {{0:3:0000}}kutsal bir yadigar{{0:3:FFFF}} sunulmasını\nsöyleyen bir efsane öğrendin.\n\nEfsanede bu {{0:3:0000}}kutsal yadigarın{{0:3:FFFF}} ne olduğu\nbelirtilmiyordu."
+    },
+    {
+      "label": "QL_HigakkareMini_RedDragon_Step1",
+      "en": "You found the {{0:3:0000}}Spring of Power{{0:3:FFFF}} and heard the\nGoddess's voice: \"Offer {{0:3:0000}}Dinraal's scale{{0:3:FFFF}} received\nfrom the red spirit to the Spring of Power.\"\n\nDoes this mean that the sacred relic is\n{{0:3:0000}}Dinraal's scale{{0:3:FFFF}}? Who or what is Dinraal?",
+      "tr": "{{0:3:0000}}Güç Pınarı'nı{{0:3:FFFF}} buldun ve Tanrıça'nın sesini\nduydun: \"Kızıl ruhtan alınan {{0:3:0000}}Dinraal'ın pulunu{{0:3:FFFF}}\nGüç Pınarı'na sun.\"\n\nBu, kutsal yadigarın {{0:3:0000}}Dinraal'ın pulu{{0:3:FFFF}} olduğu\nanlamına mı geliyor? Dinraal kim ya da ne?"
+    },
+    {
+      "label": "QL_HigakkareMini_RedDragon_Finish",
+      "en": "\"Offer Dinraal's scale received from the red spirit\nto the Spring of Power.\"\n\nWhen you carried out the statue's suggestion\nand dropped Dinraal's scale into the\nSpring of Power, an ancient shrine\nrevealed itself.\n\nSo the sacred relic was indeed Dinraal's scale...",
+      "tr": "\"Kızıl ruhtan alınan Dinraal'ın pulunu\nGüç Pınarı'na sun.\"\n\nHeykelin sözünü yerine getirip Dinraal'ın\npulunu Güç Pınarı'na bıraktığında kadim bir\ntapınak ortaya çıktı.\n\nDemek kutsal yadigar gerçekten de Dinraal'ın\npuluymuş..."
+    }
+  ]
+}

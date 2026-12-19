@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_022.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:070B}}Thank you! {{5:0}}Really, I can't believe you\ndid that for me!",
+      "tr": "{{3:1:070B}}Teşekkürler!{{5:0}} Gerçekten, bunu benim\niçin yaptığına inanamıyorum!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:070B}}Thank you!{{5:0}} Thank you so very much!",
+      "tr": "{{3:1:070B}}Teşekkürler!{{5:0}} Çok ama çok teşekkür\nederim!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:070B}}You saved me!{{5:0}} I...I don't have the right\nwords to properly thank you...",
+      "tr": "{{3:1:070B}}Beni kurtardın!{{5:0}} Sana nasıl teşekkür\nedeceğimi bilemiyorum..."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0700}}Because I was so sure I could take care\nof myself, I put you in the position of\nhaving to look after me. {{5:2}}Heh, sorry!",
+      "tr": "{{3:1:0700}}Kendime bakabileceğimden o kadar\nemindim ki seni bana göz kulak olmak\nzorunda bıraktım.{{5:2}} Heh, kusura bakma!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0012}}Thank you for saving me!{{5:1}} Wow, that was\nso scary. I'm still shaking...",
+      "tr": "{{3:1:0012}}Beni kurtardığın için sağ ol!{{5:1}} Aman,\nçok korkunçtu. Hala titriyorum..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0012}}Thank you for helping me!{{5:1}} I'm so sorry\nfor interrupting your journey...",
+      "tr": "{{3:1:0012}}Yardım ettiğin için teşekkürler!{{5:1}}\nYolculuğunu böldüğüm için çok özür\ndilerim..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0512}}You...{{5:0}}you saved me!{{5:1}} I mean, unless I'm\nin heaven right now...",
+      "tr": "{{3:1:0512}}Sen...{{5:0}} beni kurtardın!{{5:1}} Yani, şu an\ncennette değilsem tabii..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0510}}This journey... {{5:0}}I'm feeling a bit uneasy\nabout what lies ahead.{{5:1}} Still, I refuse to\ngive up!",
+      "tr": "{{3:1:0510}}Bu yolculuk...{{5:0}} İleride ne var diye\nbiraz tedirginim.{{5:1}} Yine de vazgeçmeye\nniyetim yok!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}So terrifying...{{5:1}} A real nightmare...",
+      "tr": "{{3:1:032A}}Çok korkunç...{{5:1}} Gerçek bir kabus..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Maybe it would be better to just stay put\nuntil the monsters leave...",
+      "tr": "{{3:1:032A}}Canavarlar gidene kadar olduğum yerde\nkalsam daha iyi olacak..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:081F}}Run away! Hurry, you must escape!{{5:0}}\nDon't let the Guardian see you!",
+      "tr": "{{3:1:081F}}Kaç! Çabuk, kurtulmalısın!{{5:0}}\nMuhafız seni görmesin!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Here. This is a small token of my thanks.",
+      "tr": "{{3:1:010B}}Al. Bu, teşekkürümdür."
+    },
+    {
+      "label": "Near00",
+      "en": "I'm somehow still safe...",
+      "tr": "Hala güvendeyim neyse ki..."
+    },
+    {
+      "label": "Near01",
+      "en": "Princess Zelda...",
+      "tr": "Prenses Zelda..."
+    },
+    {
+      "label": "Near02",
+      "en": "I'm an adventurer...",
+      "tr": "Ben bir maceracıyım..."
+    },
+    {
+      "label": "Near03",
+      "en": "Stay away, monsters...",
+      "tr": "Uzak durun, canavarlar..."
+    },
+    {
+      "label": "Near04",
+      "en": "It's raining...",
+      "tr": "Yağmur yağıyor..."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0002}}The princess named Zelda...{{5:0}}\nDo you know of her?\n\nShe's not just a fairy tale.{{5:0}} She was a\nprincess who actually existed in the\nland of Hyrule.\nIn fact, I'm retracing Princess Zelda's\nfootsteps, trying to find the locations\nwhere she journeyed way back when.\nI think I'm probably moving a lot slower\nthan she did, though...",
+      "tr": "{{3:1:0002}}Zelda adındaki prenses...{{5:0}}\nOnu duydun mu?\n\nO sadece bir masal değil.{{5:0}} Hyrule\ntopraklarında gerçekten yaşamış bir\nprensesti.\nAslında ben Prenses Zelda'nın izinden\ngidip onun vaktiyle gezdiği yerleri\nbulmaya çalışıyorum.\nGerçi ondan çok daha yavaş ilerlediğim\nkesin..."
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0004}}Do you know about Princess Zelda?\n\n\nI'm retracing her steps to visit the places\nshe journeyed to.{{5:2}} I wonder what she was\nfeeling at each of these locations...",
+      "tr": "{{3:1:0004}}Prenses Zelda'yı biliyor musun?\n\n\nOnun gezdiği yerleri görmek için izinden\ngidiyorum.{{5:2}} Her bir yerde neler\nhissettiğini merak ediyorum..."
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0002}}Who, me?{{5:1}} I'm just a traveler trying to\nretrace Princess Zelda's footsteps and\nre-create her journey.\nMy next stop is the {{0:3:0200}}Spring of Wisdom{{0:3:FFFF}} at\nMount Lanayru.{{5:0}} What might have\nPrincess Zelda found there?",
+      "tr": "{{3:1:0002}}Ben mi?{{5:1}} Prenses Zelda'nın izinden\ngidip yolculuğunu yeniden yaşamaya\nçalışan bir gezginim.\nSıradaki durağım Lanayru Dağı'ndaki\n{{0:3:0200}}Bilgelik Pınarı{{0:3:FFFF}}.{{5:0}} Prenses Zelda orada\nneler bulmuştu acaba?"
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0004}}I'm retracing Princess Zelda's steps.{{5:2}}\nNext, I'm off to the {{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}\nat Mount Lanayru.",
+      "tr": "{{3:1:0004}}Prenses Zelda'nın izinden gidiyorum.{{5:2}}\nSırada Lanayru Dağı'ndaki {{0:3:0200}}Bilgelik\nPınarı{{0:3:FFFF}} var."
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0002}}I, too, am a traveler. Or perhaps I should\nsay \"an adventurer.\" {{5:0}}Yes, that's the one.\n\nIn fact, I'm in the middle of a journey.{{5:1}}\nI even had the great honor of meeting\nwith the leader of {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.\nShe is very knowledgeable of the\nhistory of Hyrule,{{5:0}} and she is also\nblessed with a lovely personality.",
+      "tr": "{{3:1:0002}}Ben de bir gezginim. Ya da belki\n\"maceracı\" demeliyim.{{5:0}} Evet, bu daha iyi.\n\nAslında bir yolculuğun ortasındayım.{{5:1}}\n{{0:3:0200}}Kakariko Köyü'nün{{0:3:FFFF}} lideriyle tanışma\nonuruna bile eriştim.\nHyrule tarihi hakkında çok bilgili,{{5:0}}\nüstelik çok da zarif bir kişiliği var."
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0004}}The leader of {{0:3:0200}}Kakariko Village {{0:3:FFFF}}is a\nwonderful woman.{{5:2}} If you can,\nyou should meet with her, as well.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kakariko Köyü'nün{{0:3:FFFF}} lideri harika bir\nkadın.{{5:2}} Fırsatın olursa sen de onunla\ntanışmalısın."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0510}}The traces of an ancient battle linger...{{5:0}}\nCountless precious lives must have been\nlost here...",
+      "tr": "{{3:1:0510}}Kadim bir savaşın izleri hala duruyor...{{5:0}}\nBurada sayısız kıymetli can yitirilmiş\nolmalı..."
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0510}}Just think of all the lives that were\nlost here...{{5:2}} All we can do now is\npray that their souls found peace.",
+      "tr": "{{3:1:0510}}Burada yitirilen bunca canı düşünsene...{{5:2}}\nArtık elimizden gelen tek şey ruhlarının\nhuzur bulması için dua etmek."
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0510}}{{0:3:0200}}Hateno Village {{0:3:FFFF}}managed to escape the\nbrunt of the Great Calamity,{{5:0}} yet somehow\nthe peace here feels so precarious...\nAs one who has traveled and seen so\nmuch of the world,{{5:0}} surely you must\nfeel it too?",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Hateno Köyü{{0:3:FFFF}} Büyük Felaket'in yıkımından\nkurtulmayı başarmış,{{5:0}} ama buradaki\nhuzur yine de çok kırılgan geliyor...\nDünyayı gezip bunca yer görmüş biri\nolarak{{5:0}} bunu sen de hissediyorsundur?"
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0510}}{{0:3:0200}}Hateno Village {{0:3:FFFF}}escaped the brunt of the\nGreat Calamity, but the peace enjoyed\nhere feels precarious...{{5:2}} Do you feel it?",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Hateno Köyü{{0:3:FFFF}} Büyük Felaket'in yıkımından\nkurtulmuş ama buradaki huzur kırılgan\nhissettiriyor...{{5:2}} Sen de hissediyor musun?"
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0002}}Have you already been to the\n{{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}?{{5:0}}\n\nIt is known that Princess Zelda visited\nthe spring in prayer. I have a great deal\nof love and respect for her.",
+      "tr": "{{3:1:0002}}{{0:3:0200}}Bilgelik Pınarı'na{{0:3:FFFF}} gittin mi?{{5:0}}\n\n\nPrenses Zelda'nın dua etmek için o\npınara gittiği bilinir. Ona büyük bir\nsevgi ve saygı duyuyorum."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Spring of Wisdom {{0:3:FFFF}}has strong ties\nto Princess Zelda...{{5:2}}\n\nIt is a place that the princesses of\nHyrule Castle have visited from\ngeneration to generation.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Bilgelik Pınarı'nın{{0:3:FFFF}} Prenses Zelda ile\ngüçlü bağları var...{{5:2}}\n\nHyrule Kalesi prenseslerinin nesiller\nboyu ziyaret ettiği bir yer."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0002}}I do not know the purpose of your\njourney, but...{{5:0}}there is a place that\nI recommend you pay a visit to.\nDeep in the recesses of Mount Lanayru\nlies the {{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}...{{5:1}} It is a storied\nspring to which I am making a pilgrimage.",
+      "tr": "{{3:1:0002}}Yolculuğunun amacını bilmiyorum ama...{{5:0}}\nsana mutlaka görmeni tavsiye edeceğim\nbir yer var.\nLanayru Dağı'nın derinliklerinde {{0:3:0200}}Bilgelik\nPınarı{{0:3:FFFF}} bulunur...{{5:1}} Ben de o efsanevi\npınara bir hac yolculuğu yapıyorum."
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Spring of Wisdom {{0:3:FFFF}}at Mount Lanayru.{{5:1}}\nIt is a storied spring... You can't tell me\nyou're not curious. Care to visit it?",
+      "tr": "{{3:1:0004}}Lanayru Dağı'ndaki {{0:3:0200}}Bilgelik Pınarı{{0:3:FFFF}}.{{5:1}}\nEfsanevi bir pınar... Merak etmediğini\nsöyleyemezsin. Ziyaret etmek ister misin?"
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0510}}This area was once the site of an\nancient battle...\n\nUnlike other well-known ruins,{{5:0}} I don't\nthink imagining what took place here\nwould be very satisfying.\nThe reason I say that is because none of\nthe old stories about the Great Calamity\nmention it being entirely defeated...",
+      "tr": "{{3:1:0510}}Burası bir zamanlar kadim bir savaş\nalanıymış...\n\nDiğer meşhur harabelerin aksine,{{5:0}}\nburada yaşananları hayal etmek pek\nhoş olmasa gerek.\nÇünkü Büyük Felaket'e dair eski\nhikayelerin hiçbiri onun tamamen\nyenildiğinden bahsetmez..."
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0510}}An ancient battle took place here...{{5:2}}\nEven just being near a place so full\nof tragic memories is painful.\nAll we can do...{{5:0}}is honor the brave lives\nthat were lost here...",
+      "tr": "{{3:1:0510}}Burada kadim bir savaş yaşanmış...{{5:2}}\nBöylesine acı anılarla dolu bir yerin\nyakınında olmak bile üzücü.\nElimizden gelen tek şey...{{5:0}} burada\nyitirilen cesur canları anmak..."
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0510}}These are the remains of a fortress that\nwas erected by villagers to try and halt\nthe advance of the {{0:3:0200}}Guardians{{0:3:FFFF}}...\nYou could safely say the fact that any\nof us are alive today{{5:0}} is all thanks to\nthis fortress here.",
+      "tr": "{{3:1:0510}}Bunlar köylülerin {{0:3:0200}}Muhafızların{{0:3:FFFF}}\nilerleyişini durdurmak için diktiği\nkalenin kalıntıları...\nBugün herhangi birimiz hayattaysak{{5:0}}\nbunu bu kaleye borçluyuz desek\nyeridir."
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0510}}This is the fortress said to have\nbeen built to stop the {{0:3:0200}}Guardians{{0:3:FFFF}}.{{5:2}}\nWe have it to thank for our lives.",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Muhafızları{{0:3:FFFF}} durdurmak için yapıldığı\nsöylenen kale burası.{{5:2}} Hayatımızı\nona borçluyuz."
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0002}}Do you have a final destination in mind\nfor your journey?{{5:1}} The last place I want\nto visit is the {{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}.\nI really want to re-create the journey that\nPrincess Zelda experienced.{{5:0}} I just love\nand respect her so very much...",
+      "tr": "{{3:1:0002}}Yolculuğun için aklında bir son durak\nvar mı?{{5:1}} Benim gitmek istediğim son\nyer {{0:3:0200}}Bilgelik Pınarı{{0:3:FFFF}}.\nPrenses Zelda'nın yaptığı yolculuğu\nyeniden yaşamak istiyorum.{{5:0}} Onu\nçok seviyor ve ona saygı duyuyorum..."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0004}}The final destination of my journey is\nthe {{0:3:0200}}Spring of Wisdom{{0:3:FFFF}}.{{5:2}} I hope to feel\nPrincess Zelda's presence there.",
+      "tr": "{{3:1:0004}}Yolculuğumun son durağı {{0:3:0200}}Bilgelik\nPınarı{{0:3:FFFF}}.{{5:2}} Orada Prenses Zelda'nın\nvarlığını hissetmeyi umuyorum."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}I am in the midst of a journey, not unlike\nyou are.{{5:1}} Though, to be frank, mine is\nmore of a pilgrimage.\nI do hope that Princess Zelda's devout\nprayers for peace will touch the lives\nof others {{5:0}}as they have touched mine.",
+      "tr": "{{3:1:0000}}Tıpkı senin gibi ben de bir yolculuğun\nortasındayım.{{5:1}} Gerçi dürüst olmak\ngerekirse benimki daha çok bir hac.\nUmarım Prenses Zelda'nın barış için\nettiği içten dualar, bana dokunduğu gibi{{5:0}}\nbaşkalarının hayatına da dokunur."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}I take a break from my pilgrimage\nwhenever it rains.{{5:0}} It gives me time\nfor introspection.\nIs my heart truly devoted to prayer?{{5:0}}\nAm I deceiving myself in any way?{{5:0}}\nYou know, things like that.",
+      "tr": "{{3:1:0510}}Ne zaman yağmur yağsa yolculuğuma\nmola veririm.{{5:0}} Kendimi dinlememe\nfırsat tanır.\nKalbim gerçekten duaya adanmış mı?{{5:0}}\nKendimi kandırıyor muyum?{{5:0}}\nİşte öyle şeyler."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}I wonder if this same rain is falling on\nHyrule Castle...\n\nMay the spirit of King Rhoam,\nPrincess Zelda's noble father,{{5:0}}\nbe at peace...",
+      "tr": "{{3:1:0510}}Aynı yağmur Hyrule Kalesi'ne de\nyağıyor mudur acaba...\n\nPrenses Zelda'nın asil babası\nKral Rhoam'ın ruhu{{5:0}} huzur içinde\nuyusun..."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_006.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B00}}Hmm...{{5:1}} This stable is surrounded\nby cliffs, {{5:1}}so it lacks striking scenery.",
+      "tr": "{{3:1:0B00}}Hım...{{5:1}} Bu ahırın etrafı uçurumlarla\nçevrili, {{5:1}}pek çarpıcı bir manzarası yok."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Oh! That horse statue! This is at the\n{{0:3:0200}}Sanidin Park Ruins{{0:3:FFFF}}.\n\n{{3:1:0001}}Yes, there are some park ruins on\n{{0:3:0200}}Safula Hill {{0:3:FFFF}}to the {{0:3:0000}}northwest{{0:3:FFFF}} of here.{{5:0}}\nYou'll find this horse statue there.",
+      "tr": "{{3:1:0B04}}Ah! Şu at heykeli! Burası\n{{0:3:0200}}Sanidin Park Harabeleri{{0:3:FFFF}}.\n\n{{3:1:0001}}Evet, buranın {{0:3:0000}}kuzeybatısındaki{{0:3:FFFF}}\n{{0:3:0200}}Safula Tepesi'nde{{0:3:FFFF}} park harabeleri var.{{5:0}}\nBu at heykelini orada bulacaksın."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0109}}Painting is my passion, but even I can\ntell that statue is a true masterpiece.\nIt's worth seeing at least once.",
+      "tr": "{{3:1:0109}}Benim tutkum resim olsa da o heykelin\ngerçek bir başyapıt olduğunu ben bile\ngörebiliyorum. En az bir kez görmeye değer."
+    }
+  ]
+}

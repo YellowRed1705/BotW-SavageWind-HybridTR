@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/Npc_Goron030.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hm?",
+      "tr": "Hm?"
+    },
+    {
+      "label": "0000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0001",
+      "en": "Where am I?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0002",
+      "en": "Bye.",
+      "tr": "Güle güle."
+    },
+    {
+      "label": "0003",
+      "en": "Do you know Yunobo?",
+      "tr": "Yunobo'yu tanıyor musun?"
+    },
+    {
+      "label": "0006",
+      "en": "Boss wants to know.",
+      "tr": "Patron soruyor."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Soooo? Do ya neeeed somethin' else?!{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0000}}Eeeee? Başka bir isteeeeğin var mıydı?!{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B00}}Who, meeee?",
+      "tr": "{{3:1:0B00}}Kim, beeeen mi?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Goooood-bye!",
+      "tr": "{{3:1:0004}}Güle güleeeee!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}Oh. Yooou again.{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0004}}Aa. Yiiine mi sen.{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}This is the {{0:3:0200}}Abandoned North Mine{{0:3:FFFF}}.\nOh, and this is the little ditty we all\nused to siiiiing as we worked:\n{{0:3:0000}}Ammo {{0:3:FFFF}}goes BOOM 'til {{0:3:0200}}ore {{0:3:FFFF}}fills the ROOM!\nGather said {{0:3:0200}}ORE{{0:3:FFFF}} for rupees GALORE!\nDig all the DAY to get the good PAY!\nYeah, this is a famous mine, my maaaan.\nOr it was...until {{0:3:0200}}Divine Beast Vah Rudania{{0:3:FFFF}}\nshowed up. Now it's waaaay too hot!\nThere's tons more lava and all kiiiiiinds\nof monsters out and about.{{5:0}} It's so\ndangerous, we can't dig here anymore!",
+      "tr": "{{3:1:0004}}Burası {{0:3:0200}}Terk Edilmiş Kuzey Madeni{{0:3:FFFF}}.\nHa, çalışırken hep bir ağızdan\nsöyleeediğimiz küçük bir türkümüz vardı:\n{{0:3:0000}}Cephane{{0:3:FFFF}} gümler GÜM, {{0:3:0200}}cevher{{0:3:FFFF}} dolar TÜM!\nTopla bolca {{0:3:0200}}CEVHER{{0:3:FFFF}}, yağsın rupi BİRER BİRER!\nKaz gün boyu DURMADAN, cebin dolsun PARADAN!\nEvet, meşhur bir madendir burası dostuuuum.\nYa da öyleydi... ta ki {{0:3:0200}}İlahi Canavar Vah Rudania{{0:3:FFFF}}\nortaya çıkana dek. Şimdi çooook sıcak!\nHer yer lav doldu, türlü türlüüü canavarlar\ncirit atıyor.{{5:0}} O kadar tehlikeli ki artık\nburayı kazamıyoruz!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0900}}Yeesh!{{5:2}} What's goin' on today?!{{5:0}}\nSo many peeeople out and about!\n\n{{3:1:0000}}You should know it gets much hotter\npast here, and there are also looots of\nmonsters. It's reeeally dangerous!{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0900}}Öf be!{{5:2}} Bugün neler oluyor böyle?!{{5:0}}\nEtrafta ne çooook insan dolaşıyor!\n\n{{3:1:0000}}Haberin olsun, buradan ötesi çok daha\nsıcaktır, üstelik sürüüüyle canavar var.\nGerçeeekten çok tehlikeli!{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}Yunobo?{{5:2}} He went rushin' off to\nGoron City... I think. {{5:0}}Preeeetty sure.\nAll cuz of {{0:3:0200}}Rudania{{0:3:FFFF}}...\nMaaaaybe he went to talk with {{0:3:0200}}Boss{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}Yunobo mu?{{5:2}} Koşa koşa Goron Şehri'ne\ngitti... sanırım. {{5:0}}Büüüüyük ihtimalle.\nHep şu {{0:3:0200}}Rudania{{0:3:FFFF}} yüzünden...\nBeeeelki {{0:3:0200}}Patron{{0:3:FFFF}} ile konuşmaya gitmiştir?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}Why's a stranger like yoooou askin'\nabout Yunobo?{{1:4:060002000001}}",
+      "tr": "{{3:1:0B00}}Senin gibi bir yabancı neeeeden\nYunobo'yu soruyor bakayım?{{1:4:060002000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0004}}Yunobo went to the {{0:3:0200}}Bridge of Eldin{{0:3:FFFF}}...{{5:2}}\nI thiiiiink.{{5:0}} Probably.\n\nTo get to {{0:3:0200}}Death Mountain Summit{{0:3:FFFF}},\njust keep going uuuuup this hill\naaaaall the way to the top!",
+      "tr": "{{3:1:0004}}Yunobo {{0:3:0200}}Eldin Köprüsü'ne{{0:3:FFFF}} gitti...{{5:2}}\nsanıııırım.{{5:0}} Muhtemelen.\n\n{{0:3:0200}}Ölüm Dağı Zirvesi'ne{{0:3:FFFF}} çıkmak için\nbu yokuştan en tepeye kadaaaar\ntırmanman yeter!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}Huuuuh? {{0:3:0200}}{{5:0}}Boss {{0:3:FFFF}}does?!{{0:2:6400}}\n\n\n{{3:1:0000}}Well... {{5:0}}Then I guess I better tell you\nwheeeeere Yunobo is!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Haaaa? {{0:3:0200}}{{5:0}}Patron{{0:3:FFFF}} mu soruyor?!{{0:2:6400}}\n\n\n{{3:1:0000}}Eh... {{5:0}}O zaman Yunobo'nun nereeeede\nolduğunu söylesem iyi olur!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Yunobo...{{5:0}}went to the {{0:3:0200}}vault{{0:3:FFFF}} to fetch some\npainkillers. But now that ya mention it,\nI suppooooose he never came back.",
+      "tr": "{{3:1:0004}}Yunobo...{{5:0}} biraz ağrı kesici almak için\n{{0:3:0200}}mahzene{{0:3:FFFF}} gitmişti. Ama sen söyleyince\nfark ettim, sanırıııım geri dönmedi."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}This place is daaaaangerous, so ya\nprobably shouldn't go lookin' for him.",
+      "tr": "{{3:1:0000}}Burası çooook tehlikeli, o yüzden\nonu aramaya gitmesen iyi edersin."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0A00}}HEY! {{5:0}}Stooop that!{{5:2}} That's {{0:3:0000}}Boss's cannon{{0:3:FFFF}}!\nDon't you daaaare touch that lever!",
+      "tr": "{{3:1:0A00}}HEY! {{5:0}}Duuuur bakalım!{{5:2}} O {{0:3:0000}}Patron'un topu{{0:3:FFFF}}!\nSakıııın o kola dokunayım deme!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B00}}Huuuuh?{{5:2}} Didn't I already teeeell you...",
+      "tr": "{{3:1:0B00}}Haaaa?{{5:2}} Sana daha önce söylemeeemiş miydim..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0700}}They call meeeee...{{5:2}}{{0:3:0200}}Draaaaak{{0:3:FFFF}}!",
+      "tr": "{{3:1:0700}}Bana derleeeer ki...{{5:2}} {{0:3:0200}}Draaaaak{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Ever since {{0:3:0200}}Divine Beast Vah Rudania{{0:3:FFFF}}\nshowed up, there's a tooooon of lava.\n\nIt's waaaay too hot now, and there are\nmore monsters around too.\n\nBoss keeps waaaatch over this area,\nbut he can only do sooo much...",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0200}}İlahi Canavar Vah Rudania{{0:3:FFFF}} ortaya\nçıktığından beri her yer laaaav doldu.\n\nArtık çooook sıcak, üstelik etraftaki\ncanavarlar da çoğaldı.\n\nPatron buraları gözetliiiiyor ama\nonun da elinden ancak bu kadaaaar geliyor..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}This place is daaangerous, so Boss told\nme not to let anyone through...{{5:0}}\nThat means you tooooo, my maaaan.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Burası teeehlikeli olduğu için Patron\nkimseyi geçirmememi söyledi...{{5:0}}\nBuna sen de dahiiilsin dostuuuum."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}Well, OK.{{5:0}} I'll tell you agaaaain.",
+      "tr": "{{3:1:0000}}Peki madem.{{5:0}} Bir dahaaaa anlatayım."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0900}}HEEEY!{{5:0}} YOOOOU!!{{5:2}} Don't mess with\n{{0:3:0000}}Boss's{{0:3:FFFF}} {{0:3:0000}}cannon{{0:3:FFFF}}!\n\n{{3:1:0201}}You dooon't wanna send a cannonball\nflyyyin', so don't even thiiiiink about\nputtin' any explosives inside!{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0900}}HEEEY!{{5:0}} SEEEEN!!{{5:2}} {{0:3:0000}}Patron'un{{0:3:FFFF}} {{0:3:0000}}topunu{{0:3:FFFF}}\nkurcalama!\n\n{{3:1:0201}}Gülle fırlatmaaaak istemiyorsan içine\npatlayıcı koymayı aklındaaaan bile\ngeçirme!{{1:8:030024004E00500043005F0047006F0072006F006E003000330030005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0004}}If you're lookin' for Yunobo, he rushed\noff earlier, baaaack to Goron City.",
+      "tr": "{{3:1:0004}}Yunobo'yu arıyorsan az önce koşa koşa\nGoron Şehri'ne geeri döndü."
+    }
+  ]
+}

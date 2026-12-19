@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_SanrokuMini_Lizard.msbt",
+  "entries": [
+    {
+      "label": "QL_SanrokuMini_Lizard_Name",
+      "en": "Fireproof Lizard Roundup",
+      "tr": "Yanmaz Kertenkele Avı"
+    },
+    {
+      "label": "QL_SanrokuMini_Lizard_Desc",
+      "en": "Kima at the Southern Mine has asked you to\ncatch ten of the {{0:3:0000}}fireproof lizards {{0:3:FFFF}}found on\nDeath Mountain near the Southern Mine.\n\nGo get {{0:3:0000}}10 fireproof lizards{{0:3:FFFF}}, and take them\nto Kima.",
+      "tr": "Güney Madeni'ndeki Kima, Ölüm Dağı'nda\nGüney Madeni yakınlarında bulunan {{0:3:0000}}yanmaz\nkertenkelelerden{{0:3:FFFF}} on tane yakalamanı istedi.\n\nGit {{0:3:0000}}10 yanmaz kertenkele{{0:3:FFFF}} yakala ve onları\nKima'ya götür."
+    },
+    {
+      "label": "QL_SanrokuMini_Lizard_Finish",
+      "en": "As thanks for the {{0:3:0000}}10 fireproof lizards{{0:3:FFFF}},\nKima gave you his flamebreaker armor!\n\nNot only that, but Kima will pay you {{0:3:0000}}20 rupees{{0:3:FFFF}}\nfor every {{0:3:0000}}three{{0:3:FFFF}} {{0:3:0000}}fireproof lizards{{0:3:FFFF}} you bring him.",
+      "tr": "{{0:3:0000}}10 yanmaz kertenkele{{0:3:FFFF}} karşılığında teşekkür\nolarak Kima sana alevkıran zırhını verdi!\n\nÜstelik Kima, ona getireceğin her {{0:3:0000}}üç{{0:3:FFFF}} {{0:3:0000}}yanmaz\nkertenkele{{0:3:FFFF}} için sana {{0:3:0000}}20 rupi{{0:3:FFFF}} ödeyecek."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "file": "EventFlowMsg/Npc_RitoHatago003.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Aynen öyle."
+    },
+    {
+      "label": "0001",
+      "en": "No way.",
+      "tr": "Yok canım."
+    },
+    {
+      "label": "0002",
+      "en": "The...thing?",
+      "tr": "Şey... ne?"
+    },
+    {
+      "label": "0003",
+      "en": "I have to go now.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "0004",
+      "en": "I climbed it.",
+      "tr": "Tırmandım."
+    },
+    {
+      "label": "0005",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "talk_00",
+      "en": "{{3:1:070A}}Gra ha ha!{{5:1}} My guy!{{0:2:7D00}}\n\n\n{{3:1:0000}}{{0:2:6400}}You're here to do...{{5:2}}THE THING,{{5:1}} right?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:070A}}Gra ha ha!{{5:1}} Dostum!{{0:2:7D00}}\n\n\n{{3:1:0000}}{{0:2:6400}}Buraya...{{5:2}} O İŞİ{{5:1}} yapmaya geldin,\ndeğil mi?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk_01",
+      "en": "{{3:1:0406}}HUH?{{5:0}} You actually understood what I\nwas sayin'?{{5:0}} You got some sorta\nsidekick powers or somethin'?",
+      "tr": "{{3:1:0406}}HA?{{5:0}} Ne dediğimi gerçekten anladın mı?{{5:0}}\nSende kafa dengi güçler falan mı var?"
+    },
+    {
+      "label": "talk_02",
+      "en": "{{3:1:0004}}Oh, I'm wrong? I'm wrong!\n\n{{0:2:7D00}}\n{{3:1:070A}}OK. Gra ha hah!!{{0:2:6400}}",
+      "tr": "{{3:1:0004}}Ah, yanıldım mı? Yanıldım!\n\n{{0:2:7D00}}\n{{3:1:070A}}Tamam. Gra ha hah!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0004}}Come on...{{5:0}} You know!{{5:2}}\nTHE THING!{{0:2:7D00}}\n\n{{3:1:0101}}Climbing{{5:1}} the{{5:1}} snowy{{5:1}} mountains!{{0:2:6400}}\n\n\n{{3:1:0000}}I was confident I could handle the cold,{{5:0}}\nso I didn't wear anything special, but the\n{{0:3:0200}}Hebra Mountains {{0:3:FFFF}}are REALLY cold!\nLike seriously cold! {{5:1}}Cold enough to send\nyou to your grave, I'd say! So be careful\nout there, yeah?{{5:1}}\n{{0:2:7D00}}{{3:1:070A}}GRA HA HA HA!{{0:2:6400}}",
+      "tr": "{{3:1:0004}}Hadi ama...{{5:0}} Biliyorsun işte!{{5:2}}\nO İŞ!{{0:2:7D00}}\n\n{{3:1:0101}}O{{5:1}} karlı{{5:1}} dağlara{{5:1}} tırmanmak!{{0:2:6400}}\n\n\n{{3:1:0000}}Soğuğa dayanabileceğimden emindim,{{5:0}}\no yüzden özel bir şey giymedim ama\n{{0:3:0200}}Hebra Dağları{{0:3:FFFF}} GERÇEKTEN çok soğuk!\nCiddi anlamda dondurucu!{{5:1}} İnsanı\nmezara gönderecek kadar soğuk! O yüzden\ndikkatli ol, tamam mı?{{5:1}}\n{{0:2:7D00}}{{3:1:070A}}GRA HA HA HA!{{0:2:6400}}"
+    },
+    {
+      "label": "talk_04",
+      "en": "{{3:1:030D}}Ice cold!",
+      "tr": "{{3:1:030D}}Buz gibi!"
+    },
+    {
+      "label": "talk_05",
+      "en": "{{3:1:0301}}{{4:2:1200570061006B006500750070005F0030003000}}Welp...{{5:0}} I'm gonna get to sleep!",
+      "tr": "{{3:1:0301}}{{4:2:1200570061006B006500750070005F0030003000}}Eh...{{5:0}} Ben uyumaya gidiyorum!"
+    },
+    {
+      "label": "talk_06",
+      "en": "{{3:1:070A}}{{0:2:7D00}}Har har! My guy!\n\n\n{{3:1:0000}}{{0:2:6400}}Did ya already climb that snowy\nmountain?{{1:5:0400050003000002}}",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}Har har! Dostum!\n\n\n{{3:1:0000}}{{0:2:6400}}O karlı dağa tırmandın mı bile?{{1:5:0400050003000002}}"
+    },
+    {
+      "label": "talk_07",
+      "en": "{{3:1:0117}}{{0:2:7D00}}HURRRR?!\nAnd you didn't die or nothin'?{{0:2:6400}}\n\nI s'pose you made it over to the\n{{0:3:0200}}Flight Range{{0:3:FFFF}} at the base of the\n{{0:3:0200}}Hebra Mountains{{0:3:FFFF}} too?\nI'll admit it.{{5:1}} I'm mighty jealous.\n\n\n{{3:1:070A}}{{0:2:7D00}}Gra ha ha!{{0:2:6400}}",
+      "tr": "{{3:1:0117}}{{0:2:7D00}}HAAA?!\nVe donup ölmedin mi?!{{0:2:6400}}\n\n{{0:3:0200}}Hebra Dağları'nın{{0:3:FFFF}} eteğindeki\n{{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} da uğramışsındır o zaman?\n\nİtiraf edeyim.{{5:1}} Fena kıskandım.\n\n\n{{3:1:070A}}{{0:2:7D00}}Gra ha ha!{{0:2:6400}}"
+    },
+    {
+      "label": "talk_08",
+      "en": "{{3:1:0004}}{{0:2:7D00}}Ah, then I'll let you in on a little\nsomethin'!{{0:2:6400}}\n\nI hear there's a little play area for the\nRito people at the base of the\n{{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.\nIt's called the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\nMan, I wanna go play there!{{0:4}}{{0:2:7D00}}{{3:1:070A}}Gra ha ha!{{0:2:6400}}",
+      "tr": "{{3:1:0004}}{{0:2:7D00}}Ah, o zaman sana ufak bir tüyo\nvereyim!{{0:2:6400}}\n\n{{0:3:0200}}Hebra Dağları'nın{{0:3:FFFF}} eteğinde Ritoların\nküçük bir oyun alanı varmış.\n\nAdı {{0:3:0200}}Uçuş Alanı{{0:3:FFFF}}.\nAh, gidip orada oynamayı ne çok\nisterdim!{{0:4}}{{0:2:7D00}}{{3:1:070A}}Gra ha ha!{{0:2:6400}}"
+    },
+    {
+      "label": "talk_09",
+      "en": "{{3:1:070A}}{{0:2:7D00}}Gra ha!{{5:0}} Well look who it is!{{5:2}}\n\n\n{{3:1:0000}}{{0:2:6400}}So you're here to do that thing, right?{{5:1}}\nYou know what I'm talkin' 'bout!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}Gra ha!{{5:0}} Bakın kim gelmiş!{{5:2}}\n\n\n{{3:1:0000}}{{0:2:6400}}O işi yapmaya geldin, değil mi?{{5:1}}\nNeden bahsettiğimi biliyorsun!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk_10",
+      "en": "{{3:1:0702}}Well, another day, another challenge!",
+      "tr": "{{3:1:0702}}Eh, yeni bir gün, yeni bir meydan\nokuma!"
+    },
+    {
+      "label": "talk_11",
+      "en": "{{3:1:0001}}Zzzhaha...{{5:2}} Zzzhaha...{{5:2}}",
+      "tr": "{{3:1:0001}}Zzzhaha...{{5:2}} Zzzhaha...{{5:2}}"
+    },
+    {
+      "label": "talk_12",
+      "en": "{{3:1:0702}}Hey hey, my guy!",
+      "tr": "{{3:1:0702}}Hey hey, dostum!"
+    }
+  ]
+}

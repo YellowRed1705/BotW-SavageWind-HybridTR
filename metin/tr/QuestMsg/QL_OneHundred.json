@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_OneHundred.msbt",
+  "entries": [
+    {
+      "label": "QL_OneHundred_Name",
+      "en": "Missing in Action",
+      "tr": "Kayıp Arkadaşlar"
+    },
+    {
+      "label": "QL_OneHundred_Desc",
+      "en": "Sesami and his friends ran afoul of monsters\nnear the roads at Koukot Plateau. Sesami ran\nfor his life, but his friends vanished into thin air.\n\nSesami was traveling with {{0:3:0000}}four{{0:3:FFFF}} friends. Find them\nquickly and put him at ease.",
+      "tr": "Sesami ve arkadaşları Koukot Platosu'ndaki\nyollar yakınında canavarların saldırısına\nuğradı. Sesami canını zor kurtardı ama\narkadaşları sırra kadem bastı.\n\nSesami {{0:3:0000}}dört{{0:3:FFFF}} arkadaşıyla yolculuk ediyordu.\nOnları çabucak bul ve içini rahatlat."
+    },
+    {
+      "label": "QL_OneHundred_Step1",
+      "en": "You rescued Sesami's friends, who were\nsurrounded by monsters and unable to move.\n\nHurry back to the Gerudo Canyon Stable and\ntell Sesami.",
+      "tr": "Canavarlar tarafından kuşatılıp kıpırdayamaz\nhale gelen Sesami'nin arkadaşlarını kurtardın.\n\nÇabuk Gerudo Kanyonu Ahırı'na dön ve Sesami'ye\nhaber ver."
+    },
+    {
+      "label": "QL_OneHundred_Finish",
+      "en": "You saved all four of Sesami's friends, who had\nbeen pinned down by monsters and unable \nto move. And so, the curtain closes on the\ncase of the Gerudo Canyon disappearances.",
+      "tr": "Canavarlar tarafından köşeye sıkıştırılan\nSesami'nin dört arkadaşını da kurtardın.\nBöylece Gerudo Kanyonu kayıpları vakası da\nkapanmış oldu."
+    }
+  ]
+}

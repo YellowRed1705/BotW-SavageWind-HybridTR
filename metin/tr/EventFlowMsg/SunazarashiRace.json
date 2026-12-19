@@ -1,0 +1,325 @@
+{
+  "file": "EventFlowMsg/SunazarashiRace.msbt",
+  "entries": [
+    {
+      "label": "Talk_0000",
+      "en": "{{3:1:0001}}...{{5:0}}",
+      "tr": "{{3:1:0001}}...{{5:0}}"
+    },
+    {
+      "label": "Talk_0005",
+      "en": "{{3:1:0800}}What do you want?{{5:2}} The great Tali\ndoesn't have time to chat with just\nanyone!\nYou see, now that the {{0:3:0200}}Divine Beast{{0:3:FFFF}} is\ngone, we can finally use the race course.\n\n{{0:3:0200}}Tali{{0:3:FFFF}} is busy focusing her energy for the\n{{0:3:0200}}sand-seal race{{0:3:FFFF}}!{{5:0}}\n\n{{3:1:0019}}Actually...{{5:2}}\n\n\n{{3:1:0001}}Did you want to try to beat Tali's record?{{5:1}}\nI'll warn you—they don't call her Dame\nof the Dunes for nothing.{{1:6:0A000B00150016000003}}",
+      "tr": "{{3:1:0800}}Ne istiyorsun?{{5:2}} Büyük Tali'nin önüne\ngelenle sohbet edecek vakti yok!\n\nBaksana, {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} gittiğine göre\nsonunda yarış parkurunu kullanabiliriz.\n\n{{0:3:0200}}Tali{{0:3:FFFF}} şu an {{0:3:0200}}kum foku yarışı{{0:3:FFFF}} için\nodaklanıyor!{{5:0}}\n\n{{3:1:0019}}Gerçi...{{5:2}}\n\n\n{{3:1:0001}}Tali'nin rekorunu kırmayı mı denemek\nistiyorsun?{{5:1}} Uyarmadı deme, ona boşuna\nKumulların Hanımı demiyorlar.{{1:6:0A000B00150016000003}}"
+    },
+    {
+      "label": "Talk_0028",
+      "en": "{{3:1:0800}}You again!{{5:2}} Don't bother {{0:3:0200}}Tali{{0:3:FFFF}} while she's\ngetting pumped up for the\n{{0:3:0200}}sand-seal race{{0:3:FFFF}}!\nNow that the {{0:3:0200}}Divine Beast{{0:3:FFFF}} is gone, we\ncan finally use the race course!\n\n{{3:1:0019}}Actually...{{5:2}}\n\n\n{{3:1:0001}}Did you want to try to beat Tali's record?{{5:1}}\nI'll warn you—they don't call her Dame\nof the Dunes for nothing.{{1:6:0A000B00150016000003}}",
+      "tr": "{{3:1:0800}}Yine mi sen!{{5:2}} {{0:3:0200}}Tali{{0:3:FFFF}}, {{0:3:0200}}kum foku yarışı{{0:3:FFFF}}\niçin havaya girerken onu rahatsız etme!\n\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} gittiğine göre sonunda\nyarış parkurunu kullanabiliriz!\n\n{{3:1:0019}}Gerçi...{{5:2}}\n\n\n{{3:1:0001}}Tali'nin rekorunu kırmayı mı denemek\nistiyorsun?{{5:1}} Uyarmadı deme, ona boşuna\nKumulların Hanımı demiyorlar.{{1:6:0A000B00150016000003}}"
+    },
+    {
+      "label": "Talk_0030",
+      "en": "{{3:1:0800}}You again!{{5:2}} Tali is too important to be\nmingling with common folk.{{5:1}} She's the\nsand-seal racing champion!\n{{3:1:0019}}Or...{{5:2}}\n\n\n{{3:1:0001}}So you do want to challenge the\nchampion's record after all?{{1:6:0A001700150016000003}}",
+      "tr": "{{3:1:0800}}Yine mi sen!{{5:2}} Tali sıradan insanlarla\nmuhatap olamayacak kadar önemli biri.{{5:1}}\nO kum foku yarışı şampiyonu!\n{{3:1:0019}}Yoksa...{{5:2}}\n\n\n{{3:1:0001}}Sonuçta şampiyonun rekoruna meydan\nokumak mı istiyorsun?{{1:6:0A001700150016000003}}"
+    },
+    {
+      "label": "0010",
+      "en": "Sand-seal race?",
+      "tr": "Kum foku yarışı mı?"
+    },
+    {
+      "label": "0011",
+      "en": "Tali?",
+      "tr": "Tali kim?"
+    },
+    {
+      "label": "0021",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0022",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0023",
+      "en": "I'm ready to race. ",
+      "tr": "Yarışa hazırım."
+    },
+    {
+      "label": "Talk_0006",
+      "en": "{{3:1:0804}}Hey, hey now!\nTali is Tali!\n\nTali is the {{0:3:0200}}sand-seal-racing world\nchampion{{0:3:FFFF}}! Who else would Tali be?",
+      "tr": "{{3:1:0804}}Hey, hey, sakin ol!\nTali, Tali'dir!\n\nTali, {{0:3:0200}}kum foku yarışı dünya\nşampiyonudur{{0:3:FFFF}}! Başka kim olacak?"
+    },
+    {
+      "label": "Talk_0007",
+      "en": "{{3:1:0A13}}You've never heard of Hyrule's pastime?\nThe world-famous {{0:3:0200}}sand-seal racing{{0:3:FFFF}}?",
+      "tr": "{{3:1:0A13}}Hyrule'un en gözde sporunu hiç duymadın\nmı? Dünyaca ünlü {{0:3:0200}}kum foku yarışını{{0:3:FFFF}}?"
+    },
+    {
+      "label": "Talk_0032",
+      "en": "{{3:1:0001}}I thought everyone knew about it.\nIsn't that shocking, Tali?",
+      "tr": "{{3:1:0001}}Herkes bilir sanıyordum.\nŞok edici değil mi, Tali?"
+    },
+    {
+      "label": "Talk_0025",
+      "en": "{{3:1:0000}}You surf with a {{0:3:0200}}sand seal {{0:3:FFFF}}and race to the\nfinish line while also going through the\narches. That's {{0:3:0200}}sand-seal racing{{0:3:FFFF}}!\nAnd if you get off your {{0:3:0000}}shield or\nleave the course bounds{{0:3:FFFF}}, you're\ndisqualified.",
+      "tr": "{{3:1:0000}}Bir {{0:3:0200}}kum fokuyla{{0:3:FFFF}} sörf yapıp kemerlerden\ngeçerek bitiş çizgisine ulaşıyorsun.\nİşte {{0:3:0200}}kum foku yarışı{{0:3:FFFF}} budur!\n{{0:3:0000}}Kalkanından inersen ya da parkur dışına\nçıkarsan{{0:3:FFFF}} diskalifiye olursun."
+    },
+    {
+      "label": "Talk_0008",
+      "en": "{{3:1:0004}}If you must know, I am the one who\nraised Tali into a world champion.\n\n{{4:1:17CD}}She's always been shy, but for some \nreason she opened up to me.\nIsn't that right, Tali?",
+      "tr": "{{3:1:0004}}Merak ediyorsan söyleyeyim, Tali'yi\ndünya şampiyonu olarak yetiştiren\nkişi benim.\n{{4:1:17CD}}Hep utangaç biriydi ama nedense bana\niçini açtı. Değil mi, Tali?"
+    },
+    {
+      "label": "Talk_0029",
+      "en": "{{3:1:0719}}Haha!\nYou're so funny, Tali.",
+      "tr": "{{3:1:0719}}Haha!\nÇok komiksin, Tali."
+    },
+    {
+      "label": "Talk_0009",
+      "en": "{{3:1:0000}}Now we ride!\nNow that the {{0:3:0200}}Divine Beast{{0:3:FFFF}} is gone, we\ncan take the seals out again.\nI doubt anyone in the world can beat\nTali's time, though.{{1:6:0A000B00150016000003}}",
+      "tr": "{{3:1:0000}}İşte başlıyoruz!\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} gittiğine göre fokları\nyeniden çıkarabiliriz.\nGerçi dünyada Tali'nin süresini\ngeçebilecek biri olduğunu hiç\nsanmıyorum.{{1:6:0A000B00150016000003}}"
+    },
+    {
+      "label": "Talk_0031",
+      "en": "{{3:1:0000}}Now we ride!\nNow that the {{0:3:0200}}Divine Beast{{0:3:FFFF}} is gone, we\ncan take the seals out again.\nI doubt anyone in the world can beat\nTali's time, though.{{1:6:0A001700150016000003}}",
+      "tr": "{{3:1:0000}}İşte başlıyoruz!\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} gittiğine göre fokları\nyeniden çıkarabiliriz.\nGerçi dünyada Tali'nin süresini\ngeçebilecek biri olduğunu hiç\nsanmıyorum.{{1:6:0A001700150016000003}}"
+    },
+    {
+      "label": "Talk_0010",
+      "en": "{{3:1:0800}}Hey, are you really just going to leave?!{{5:1}}\nTali wants to see what you've got.\n\nA true vai never backs down from a\nchallenge.",
+      "tr": "{{3:1:0800}}Hey, gerçekten çekip gidecek misin?!{{5:1}}\nTali ne marifetin varmış görmek istiyor.\n\nGerçek bir vai meydan okumadan asla\nkaçmaz."
+    },
+    {
+      "label": "Talk_0027",
+      "en": "{{3:1:0800}}Hey, are you really just going to leave?!{{5:1}}\nTali wants to see what you've got.\n\nA voe's voe wouldn't back down.",
+      "tr": "{{3:1:0800}}Hey, gerçekten çekip gidecek misin?!{{5:1}}\nTali ne marifetin varmış görmek istiyor.\n\nMert bir voe asla geri adım atmaz."
+    },
+    {
+      "label": "Talk_0011",
+      "en": "{{3:1:0001}}The competition will, of course, be\na {{0:3:0200}}sand-seal{{0:3:FFFF}} {{0:3:0200}}race{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Müsabaka elbette bir {{0:3:0200}}kum foku{{0:3:FFFF}}\n{{0:3:0200}}yarışı{{0:3:FFFF}} olacak!"
+    },
+    {
+      "label": "Talk_0012",
+      "en": "{{3:1:0000}}You surf with a {{0:3:0200}}sand seal {{0:3:FFFF}}to compete for\nthe best time while also going through\nthe marked arches.\nIt's been a traditional Gerudo sport since\ntime immemorial!\n\nOh, yes. And if you get off your {{0:3:0000}}shield or\nleave the course bounds{{0:3:FFFF}}, you're\ndisqualified.",
+      "tr": "{{3:1:0000}}İşaretli kemerlerden geçerek en iyi\nsüreyi yapmak için {{0:3:0200}}kum fokuyla{{0:3:FFFF}} sörf\nyapıyorsun.\nÇok eski çağlardan beri geleneksel bir\nGerudo sporudur!\n\nHa, bir de {{0:3:0000}}kalkanından inersen ya da\nparkur dışına çıkarsan{{0:3:FFFF}} diskalifiye\nolursun."
+    },
+    {
+      "label": "Talk_0013",
+      "en": "{{3:1:0000}}Tali's record is {{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004C000000}}{{0:3:FFFF}}:{{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004D000000}}{{0:3:FFFF}}!\nIf you can beat that record,\nthat {{0:3:0200}}trophy{{0:3:FFFF}} is yours. ",
+      "tr": "{{3:1:0000}}Tali'nin rekoru {{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004C000000}}{{0:3:FFFF}}:{{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004D000000}}{{0:3:FFFF}}!\nO rekoru kırabilirsen şu {{0:3:0200}}kupa{{0:3:FFFF}} senin\nolur."
+    },
+    {
+      "label": "Talk_0014",
+      "en": "{{4:1:02CD}}This is the {{0:3:0200}}grand trophy{{0:3:FFFF}} that's been\npassed down by ten thousand years of\nsand-seal-racing champions.",
+      "tr": "{{4:1:02CD}}Bu, on bin yıllık kum foku yarışı\nşampiyonlarının elden ele devrettiği\n{{0:3:0200}}büyük kupa{{0:3:FFFF}}."
+    },
+    {
+      "label": "Talk_0015",
+      "en": "{{3:1:0001}}Tali here is the current champion.\nWill you try challenging her record?{{1:4:0E000F000001}}",
+      "tr": "{{3:1:0001}}Mevcut şampiyon burada, Tali.\nRekoruna meydan okuyacak mısın?{{1:4:0E000F000001}}"
+    },
+    {
+      "label": "0014",
+      "en": "Of course.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0015",
+      "en": "I'll pass.",
+      "tr": "Ben almayayım."
+    },
+    {
+      "label": "Talk_0016",
+      "en": "{{3:1:0A15}}Wha—?\n\n\n...\n\n\n{{3:1:0000}}Oh, well. No point in having some\nnobody try to beat Tali's record anyway.\n\n{{3:1:0800}}She'd sweep the floor with you...\nand mop it, too!",
+      "tr": "{{3:1:0A15}}Ne...?\n\n\n...\n\n\n{{3:1:0000}}Neyse zaten. Senin gibi sıradan birinin\nTali'nin rekorunu denemesinin alemi yok.\n\n{{3:1:0800}}Seni yerden yere vurur... üstüne bir de\npaspas niyetine kullanırdı!"
+    },
+    {
+      "label": "Talk_0022",
+      "en": "{{3:1:0004}}I forgot to mention...\nSince you're racing against the champ's\nrecord, it'll be {{0:3:0000}}50 rupees{{0:3:FFFF}} per race.{{1:4:100011000001}}",
+      "tr": "{{3:1:0004}}Söylemeyi unuttum...\nŞampiyonun rekoruna karşı yarışacağın\niçin yarış başına {{0:3:0000}}50 rupi{{0:3:FFFF}} alıyorum.{{1:4:100011000001}}"
+    },
+    {
+      "label": "0016",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "0017",
+      "en": "Forget it.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Talk_0023",
+      "en": "{{3:1:0709}}All right. Payday!",
+      "tr": "{{3:1:0709}}Harika. Hasat vakti!"
+    },
+    {
+      "label": "Talk_0040",
+      "en": "{{3:1:0800}}Hey, hey, hey!\nYou don't have the 'pees!",
+      "tr": "{{3:1:0800}}Hey, hey, hey!\nRupin yetmiyor!"
+    },
+    {
+      "label": "Talk_0041",
+      "en": "{{3:1:0801}}How dare you bring chump change\nto the house of Tali!",
+      "tr": "{{3:1:0801}}Tali'nin mekanına üç beş kuruşla\ngelmek ne cüret!"
+    },
+    {
+      "label": "Talk_0042",
+      "en": "{{3:1:0000}}Enough talk!\nLet's begin!",
+      "tr": "{{3:1:0000}}Laf yeter!\nBaşlayalım!"
+    },
+    {
+      "label": "Talk_0026",
+      "en": "{{3:1:0A15}}Wha—?!{{5:1}} HAHA!{{5:2}}\n\n\n{{3:1:0000}}You can't even afford the modest price to\nchallenge the champ's time?\n\n{{3:1:0800}}The race is off! It'd be a waste of time\nfor some scrub like you to take on the\ngreat Tali!",
+      "tr": "{{3:1:0A15}}Ne?!{{5:1}} HAHA!{{5:2}}\n\n\n{{3:1:0000}}Şampiyonun süresine meydan okumak için\no ufak ücreti bile karşılayamıyor musun?\n\n{{3:1:0800}}Yarış iptal! Senin gibi bir aceminin\nbüyük Tali'ye kafa tutması vakit kaybı!"
+    },
+    {
+      "label": "Npc_oasis039_R_005",
+      "en": "{{3:1:0700}}Then let's do this!",
+      "tr": "{{3:1:0700}}O halde başlayalım!"
+    },
+    {
+      "label": "Npc_oasis039_R_Near",
+      "en": "Finally, Tali!",
+      "tr": "Sonunda, Tali!"
+    },
+    {
+      "label": "Npc_oasis038_S1_001",
+      "en": "{{3:1:0709}}I didn't think you were a quitter.",
+      "tr": "{{3:1:0709}}Pes edecek birine benzemiyordun zaten."
+    },
+    {
+      "label": "Npc_oasis039_S1_001",
+      "en": "{{3:1:0000}}{{4:1:00CD}}{{0:3:0200}}Sand-seal racing{{0:3:FFFF}}, the traditional\nGerudo sport!\n\nBeat the great Tali's time and walk away\nwith the one and only trophy! Just\n{{0:3:0000}}50 rupees{{0:3:FFFF}} per race. How about it?{{1:5:0800120009000002}}",
+      "tr": "{{3:1:0000}}{{4:1:00CD}}{{0:3:0200}}Kum foku yarışı{{0:3:FFFF}}, geleneksel Gerudo\nsporu!\n\nBüyük Tali'nin süresini geç ve o eşsiz\nkupayı kap! Yarış başına sadece\n{{0:3:0000}}50 rupi{{0:3:FFFF}}. Ne dersin?{{1:5:0800120009000002}}"
+    },
+    {
+      "label": "0008",
+      "en": "Let's do this.",
+      "tr": "Haydi yapalım."
+    },
+    {
+      "label": "0009",
+      "en": "Hold on.",
+      "tr": "Bir saniye."
+    },
+    {
+      "label": "0018",
+      "en": "Tell me the rules.",
+      "tr": "Kuralları anlat."
+    },
+    {
+      "label": "Npc_oasis039_S1_002",
+      "en": "{{3:1:0700}}Excellent. A good answer is a rare thing\nthese days. That'll be {{0:3:0000}}50 rupees{{0:3:FFFF}}.",
+      "tr": "{{3:1:0700}}Mükemmel. Bu devirde böyle güzel cevap\nnadir bulunur. {{0:3:0000}}50 rupi{{0:3:FFFF}} alayım."
+    },
+    {
+      "label": "Npc_oasis039_S1_003",
+      "en": "{{3:1:0001}}Hehe, these stomach butterflies before a\nrace...{{5:2}}\n\nI never get sick of it.",
+      "tr": "{{3:1:0001}}Hihi, yarış öncesi karnımdaki şu\nkelebekler...{{5:2}}\n\nBu hisse hiç doyamıyorum."
+    },
+    {
+      "label": "Npc_oasis039_S1_100",
+      "en": "{{3:1:0000}}Ride the {{0:3:0200}}sand seal {{0:3:FFFF}}to compete for the\nbest time while also going through\nthe marked arches.\nIf you get off your {{0:3:0000}}shield or leave the\ncourse bounds{{0:3:FFFF}}, you're disqualified.\n\n{{3:1:0000}}If you beat the champion's record\nof {{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004C000000}}{{0:3:FFFF}}:{{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004D000000}}{{0:3:FFFF}}, you become the new\nworld champion!\nNot only that, but you'll also receive the\ngrand trophy, which has been passed\ndown for generations!{{5:2}}\nBut that's enough talk. Time to put your\nrupees where your mouth is.\n\n{{4:1:02CD}}It costs {{0:3:0000}}50 rupees{{0:3:FFFF}} per attempt. Are you\nready to challenge the champion's time?{{1:5:0800120009000002}}",
+      "tr": "{{3:1:0000}}İşaretli kemerlerden geçerek en iyi\nsüreyi yapmak için {{0:3:0200}}kum fokuna{{0:3:FFFF}} bin.\n\n{{0:3:0000}}Kalkanından inersen ya da parkur dışına\nçıkarsan{{0:3:FFFF}} diskalifiye olursun.\n\n{{3:1:0000}}Şampiyonun {{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004C000000}}{{0:3:FFFF}}:{{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004D000000}}{{0:3:FFFF}} rekorunu kırarsan\nyeni dünya şampiyonu olursun!\n\nÜstelik nesillerdir aktarılan o büyük\nkupanın da sahibi olacaksın!{{5:2}}\n\nAma bu kadar laf yeter. Şimdi rupini\nortaya koyma vakti.\n\n{{4:1:02CD}}Deneme başına {{0:3:0000}}50 rupi{{0:3:FFFF}}. Şampiyonun\nsüresine meydan okumaya hazır mısın?{{1:5:0800120009000002}}"
+    },
+    {
+      "label": "Npc_oasis039_S2_001",
+      "en": "{{3:1:0800}}Hey, hey, HEY! I told you, {{0:3:0000}}you can't get\noff your shield{{0:3:FFFF}}!\n\nThat's it. The race is over!",
+      "tr": "{{3:1:0800}}Hey, hey, HEY! Sana {{0:3:0000}}kalkanından\ninemezsin{{0:3:FFFF}} demiştim!\n\nBitti. Yarış sona erdi!"
+    },
+    {
+      "label": "Npc_oasis038_S3_001",
+      "en": "{{3:1:0001}}...{{5:0}}\n\n\n{{4:1:02CD}}That was some solid riding...",
+      "tr": "{{3:1:0001}}...{{5:0}}\n\n\n{{4:1:02CD}}Sağlam sürüştü..."
+    },
+    {
+      "label": "Npc_oasis038_S3_002",
+      "en": "{{3:1:0A00}}Heh...\n\n\n{{3:1:0000}}The champion talking to someone\nbesides me? I must admit...\nI'm a little jealous.",
+      "tr": "{{3:1:0A00}}Heh...\n\n\n{{3:1:0000}}Şampiyon benden başkasıyla mı konuşuyor?\nİtiraf etmeliyim... Biraz kıskandım."
+    },
+    {
+      "label": "Npc_oasis039_S3_001",
+      "en": "{{3:1:0000}}Oh...{{5:2}}\n\n\nI guess you're the new champion now.\n\n\nThere's a legend shared among sand-\nseal racers that the grand trophy is the\nkey to finding an ancient treasure.\n...But that's a load of seal snot if you ask\nme.",
+      "tr": "{{3:1:0000}}Oh...{{5:2}}\n\n\nArtık yeni şampiyon sensin demek.\n\n\nKum foku yarışçıları arasında o büyük\nkupanın kadim bir hazinenin anahtarı\nolduğuna dair bir efsane dolaşır.\n...Ama bana sorarsan tamamen fok\nzırvası."
+    },
+    {
+      "label": "Npc_oasis039_S1_007",
+      "en": "{{3:1:0800}}Hey, hey, hey! You don't have a {{0:3:0200}}shield{{0:3:FFFF}}!\n\n\nDidn't they teach you in school that you\nneed a {{0:3:0200}}shield {{0:3:FFFF}}to sand-seal surf?{{5:0}}\nThat's basic knowledge!\nCome back when you've got a {{0:3:0200}}shield{{0:3:FFFF}}.",
+      "tr": "{{3:1:0800}}Hey, hey, hey! {{0:3:0200}}Kalkanın{{0:3:FFFF}} yok!\n\n\nKum foku sörfü için {{0:3:0200}}kalkan{{0:3:FFFF}} gerektiğini\nokulda öğretmediler mi sana?{{5:0}}\nTemel bilgi bu!\nBir {{0:3:0200}}kalkan{{0:3:FFFF}} bulunca geri gel."
+    },
+    {
+      "label": "Npc_oasis039_S2_002",
+      "en": "{{3:1:0101}}{{4:1:07CD}}Pfft... You need some training wheels on\nthat sand seal?",
+      "tr": "{{3:1:0101}}{{4:1:07CD}}Peh... O kum fokuna destek tekerleği\nmi taksak acaba?"
+    },
+    {
+      "label": "Npc_oasis039_S2_004",
+      "en": "{{3:1:0800}}Hey, hey, hey!\n\n\nIf you need something, you talk to me.\n\n\nTali is the world champion! You can't\njust walk up and talk to her!",
+      "tr": "{{3:1:0800}}Hey, hey, hey!\n\n\nBir şey lazımsa benimle konuşacaksın.\n\n\nTali dünya şampiyonu! Öyle elini kolunu\nsallayıp onunla konuşamazsın!"
+    },
+    {
+      "label": "Npc_oasis039_S2_005",
+      "en": "{{3:1:0000}}{{4:1:02CD}}You want to try again? It'll be another\n{{0:3:0000}}50 rupees{{0:3:FFFF}}.{{1:4:130014000001}}",
+      "tr": "{{3:1:0000}}{{4:1:02CD}}Tekrar denemek ister misin? Bir\n{{0:3:0000}}50 rupi{{0:3:FFFF}} daha alırım.{{1:4:130014000001}}"
+    },
+    {
+      "label": "0019",
+      "en": "I want to try again.",
+      "tr": "Tekrar deneyeceğim."
+    },
+    {
+      "label": "0020",
+      "en": "Not right now.",
+      "tr": "Şimdi değil."
+    },
+    {
+      "label": "Npc_oasis039_S2_006",
+      "en": "{{3:1:0700}}{{4:1:07CD}}Heh, I see you now understand how\ndifficult the record is to crack.\n\nOur Tali is a world champion!\nCome back after you get some practice.",
+      "tr": "{{3:1:0700}}{{4:1:07CD}}Heh, rekoru kırmanın ne kadar zor\nolduğunu şimdi anladın.\n\nBizim Tali dünya şampiyonu!\nBiraz pratik yapınca geri gel."
+    },
+    {
+      "label": "Npc_oasis039_S2_003",
+      "en": "{{3:1:0800}}Hey, hey, hey! I told you, {{0:3:0000}}you can't leave\nthe course bounds{{0:3:FFFF}}!\n\nThat's it. This race is over!",
+      "tr": "{{3:1:0800}}Hey, hey, hey! Sana {{0:3:0000}}parkur dışına\nçıkamazsın{{0:3:FFFF}} demiştim!\n\nBitti. Bu yarış sona erdi!"
+    },
+    {
+      "label": "Npc_oasis038_AfterGoal_010",
+      "en": "{{3:1:0000}}Well, you passed through all of the\narches...{{0:4}}But you didn't break the champ's\nrecord of {{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004C000000}}{{0:3:FFFF}}:{{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004D000000}}{{0:3:FFFF}}.\nToo bad.",
+      "tr": "{{3:1:0000}}Eh, tüm kemerlerden geçtin...{{0:4}}Ama şampiyonun {{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004C000000}}{{0:3:FFFF}}:{{0:3:0000}}{{2:14:3400530075006E0061007A0061007200610073006800690052006100630065005F004200650073007400540069006D0065005F004D000000}}{{0:3:FFFF}} rekorunu\nkıramadın.\nYazık oldu."
+    },
+    {
+      "label": "Npc_oasis038_AfterGoal_020",
+      "en": "{{3:1:0000}}You'll have to pass through all {{0:3:0000}}seven{{0:3:FFFF}}\narches on the course, or you'll be\ndisqualified.\nDon't forget!",
+      "tr": "{{3:1:0000}}Parkurdaki {{0:3:0000}}yedi{{0:3:FFFF}} kemerin hepsinden\ngeçmelisin, yoksa diskalifiye olursun.\n\nSakın unutma!"
+    },
+    {
+      "label": "Npc_oasis038_AfterGoal_030",
+      "en": "{{3:1:0000}}{{4:1:07CD}}...Come show us your funky seal\ntechnique again sometime...",
+      "tr": "{{3:1:0000}}{{4:1:07CD}}...Bir ara gel de o havalı fok tekniğini\nbize yine göster..."
+    },
+    {
+      "label": "Npc_oasis039_Demo330_1_510",
+      "en": "{{3:1:0700}}{{4:1:17CD}}Never thought I'd see that record broken\nin my lifetime.",
+      "tr": "{{3:1:0700}}{{4:1:17CD}}Ömrümde bu rekorun kırıldığını göreceğim\nhiç aklıma gelmezdi."
+    },
+    {
+      "label": "Npc_oasis039_Demo330_1_520",
+      "en": "{{3:1:0700}}{{4:1:08CD}}I got so excited seeing a run that good—\nit probably shaved three years off of my\nlife.",
+      "tr": "{{3:1:0700}}{{4:1:08CD}}O kadar müthiş bir sürüş izleyince\nheyecandan ömrümden üç yıl gitti."
+    },
+    {
+      "label": "Npc_oasis038_Demo330_1_530",
+      "en": "{{3:1:0501}}...Just three years?{{5:2}}",
+      "tr": "{{3:1:0501}}...Sadece üç yıl mı?{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis039_Demo330_1_540",
+      "en": "{{3:1:0000}}{{4:1:04CD}}I need to sit down for a moment...",
+      "tr": "{{3:1:0000}}{{4:1:04CD}}Bir anlığına oturmam gerek..."
+    }
+  ]
+}

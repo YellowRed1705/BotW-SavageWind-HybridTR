@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_Lanayru003.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Back at ya.",
+      "tr": "Sana da."
+    },
+    {
+      "label": "0001",
+      "en": "Her name is Mipha.",
+      "tr": "Onun adı Mipha."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Mornin'!",
+      "tr": "{{3:1:0102}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Hello!",
+      "tr": "{{3:1:0102}}Merhaba!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Good evening!",
+      "tr": "{{3:1:0102}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}Hi there.",
+      "tr": "{{3:1:0102}}Selam."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}Zzz... {{5:1}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz... {{5:1}}Zzz..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0322}}I'm going to sleep now...{{5:1}}\nSee ya later.",
+      "tr": "{{3:1:0322}}Ben şimdi uyuyacağım...{{5:1}}\nSonra görüşürüz."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0322}}I'm going to bed now.{{5:0}}\nPlease don't follow me.",
+      "tr": "{{3:1:0322}}Yatmaya gidiyorum.{{5:0}}\nLütfen beni takip etme."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0413}}Huh?! {{5:0}}Aren't you...{{5:0}}that lying little worm\nfrom last time?",
+      "tr": "{{3:1:0413}}Ha?! {{5:0}}Sen...{{5:0}} geçen seferki o yalancı\nufaklık değil misin?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0413}}It's rare to see a Hylian here.{{1:10:000001CD}}",
+      "tr": "{{3:1:0413}}Burada bir Hylian görmek nadirdir.{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0112}}The rain stopped!{{5:0}} That's why I was\nfinally able to reach {{0:3:0200}}Zora's Domain{{0:3:FFFF}}!\n\n{{3:1:0004}}Now I'm gonna stock up on rare\ngoods at the general store here.{{5:0}}\nDon't get in my way, understand?",
+      "tr": "{{3:1:0112}}Yağmur durdu!{{5:0}} Bu sayede nihayet\n{{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} ulaşabildim!\n\n{{3:1:0004}}Şimdi buradaki bakkaldan nadir mallar\nstoklayacağım.{{5:0}} Yoluma çıkma,\nanlaşıldı mı?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0413}}Huh?! {{5:0}}You're...{{5:0}}that guy from last time!",
+      "tr": "{{3:1:0413}}Ha?! {{5:0}}Sen...{{5:0}} geçen seferki adamsın!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0104}}I'm a traveling merchant. {{5:1}}I'm everywhere!\n\n\n{{3:1:0109}}Oh! I should introduce myself...\n\n\nI'm Douma! {{5:1}}Nice to meet ya!\n\n\nYa know, it used to rain aaaall the time\naround here.",
+      "tr": "{{3:1:0104}}Gezgin tüccarım. {{5:1}}Her yerdeyim!\n\n\n{{3:1:0109}}Ah! Kendimi tanıtmalıyım...\n\n\nBen Douma! {{5:1}}Tanıştığıma memnun oldum!\n\n\nBilirsin, eskiden buralarda heeeep\nyağmur yağardı."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0006}}The statue of that girl{{5:1}} is pretty cute!{{1:10:010001CD}}",
+      "tr": "{{3:1:0006}}Şu kızın heykeli{{5:1}} epey sevimli!{{1:10:010001CD}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:000C}}How would I know?!",
+      "tr": "{{3:1:000C}}Ben nereden bileyim?!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:080E}}You don't need to keep telling me that!",
+      "tr": "{{3:1:080E}}Bunu bana sürekli söyleyip durmana\ngerek yok!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}I've arrived at {{0:3:0200}}Zora's Domain{{0:3:FFFF}}, so now I\ncan take a break and enjoy the sights.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} vardım, artık biraz\nmola verip manzaranın tadını\nçıkarabilirim."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0012}}OK, I need to take a break now...{{5:0}}\nTime for some sightseeing!",
+      "tr": "{{3:1:0012}}Tamam, biraz mola vermem lazım...{{5:0}}\nEtrafı gezme vakti!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0012}}I purchased enough for today...{{5:0}}\nTime to take a break!",
+      "tr": "{{3:1:0012}}Bugünlük yeterince mal aldım...{{5:0}}\nMola vakti!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0006}}I'm going to work now.{{5:1}} Don't follow me—\nI'd just bore you.",
+      "tr": "{{3:1:0006}}Şimdi işe gidiyorum.{{5:1}} Beni takip etme,\nsadece sıkılırsın."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0010}}Work, work, work... Every day...{{5:0}}\nHmm, I wonder if the general store has\nanything good today!",
+      "tr": "{{3:1:0010}}İş, iş, iş... Her gün...{{5:0}}\nHım, acaba bakkalda bugün güzel bir\nşeyler var mıdır!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Sasan said...{{5:0}}he was going to stock up on\n{{0:3:0200}}Hylian rice{{0:3:FFFF}}.\n\n{{3:1:0510}}I didn't have the heart to tell him...{{5:1}}\nthey sell that stuff everywhere!",
+      "tr": "{{3:1:0001}}Sasan...{{5:0}} {{0:3:0200}}Hylian pirinci{{0:3:FFFF}} stoklayacağını\nsöyledi.\n\n{{3:1:0510}}Gönlüm elvermedi ama...{{5:1}} onu zaten\nher yerde satıyorlar!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0104}}You can't go wrong by buying some \n{{0:3:0200}}sizzlefin trout{{0:3:FFFF}} here.",
+      "tr": "{{3:1:0104}}Buradan biraz {{0:3:0200}}alevyüzgeç alabalığı{{0:3:FFFF}}\nalsan pişman olmazsın."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0104}}If I were to buy something myself, it'd be\nthe {{0:3:0200}}chillfin trout{{0:3:FFFF}}.{{5:0}} You can't easily find\nthat anywhere else!",
+      "tr": "{{3:1:0104}}Ben kendim bir şey alacak olsam\n{{0:3:0200}}buzyüzgeç alabalığı{{0:3:FFFF}} alırdım.{{5:0}}\nBaşka yerde kolay kolay bulamazsın!"
+    }
+  ]
+}

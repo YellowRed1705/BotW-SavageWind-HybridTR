@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_FironeMini_TerribleThunder.msbt",
+  "entries": [
+    {
+      "label": "QL_FironeMini_TerribleThunder_Name",
+      "en": "Thunder Magnet",
+      "tr": "Yıldırım Mıknatısı"
+    },
+    {
+      "label": "QL_FironeMini_TerribleThunder_Desc",
+      "en": "Cima is feeling really gloomy, likely because of\nall the {{0:3:0000}}lightning{{0:3:FFFF}}.\n\nLakeside Stable seems to attract lightning\nstrikes constantly, and Cima has asked you to\nfigure out why.",
+      "tr": "Cima'nın keyfi epey kaçık; muhtemelen bütün bu\n{{0:3:0000}}yıldırımlar{{0:3:FFFF}} yüzünden.\n\nGöl Kenarı Ahırı sürekli yıldırımları üzerine\nçekiyormuş ve Cima bunun nedenini bulmanı\nistedi."
+    },
+    {
+      "label": "QL_FironeMini_TerribleThunder_Remove",
+      "en": "It turns out the {{0:3:0000}}lightning{{0:3:FFFF}} was drawn to\nLakeside Stable because of a metal weapon\nstuck on top of the building!\n\nHead back to Cima, and let her know what\nwas going on.",
+      "tr": "Meğer {{0:3:0000}}yıldırımları{{0:3:FFFF}} Göl Kenarı Ahırı'na çeken\nşey, binanın tepesine saplanmış metal bir\nsilahmış!\n\nCima'nın yanına dön ve durumu ona anlat."
+    },
+    {
+      "label": "QL_FironeMini_TerribleThunder_Finish",
+      "en": "Cima seems relieved to hear the news, though\nit sounds like she still hates all the noise a\nthunderstorm makes.",
+      "tr": "Cima haberi duyunca rahatlamış görünüyor; yine\nde gök gürültülü fırtınaların çıkardığı sesten\nhala hiç hoşlanmıyor."
+    }
+  ]
+}

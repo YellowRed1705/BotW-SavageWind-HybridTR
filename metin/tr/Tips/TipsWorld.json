@@ -1,0 +1,115 @@
+{
+  "file": "Tips/TipsWorld.msbt",
+  "entries": [
+    {
+      "label": "Bonfire_00",
+      "en": "Time Flies{{0:4}}If you ever want to advance time, seek out a cozy campfire.\nThere, you can pass the time until morning, noon, or night.",
+      "tr": "Zaman Uçup Gider{{0:4}}Zamanı ilerletmek istersen sıcak bir kamp ateşi bul.\nBaşında oturup sabah, öğle ya da geceye kadar vakit geçirebilirsin."
+    },
+    {
+      "label": "Bonfire_01",
+      "en": "Making a Campfire{{0:4}}To start a campfire, simply set some wood ablaze. You can use\na torch or some flint to do just that.",
+      "tr": "Kamp Ateşi Yakma{{0:4}}Kamp ateşi yakmak için birkaç parça odunu tutuşturman yeterlidir.\nBunun için bir meşale ya da çakmaktaşı kullanabilirsin."
+    },
+    {
+      "label": "Bonfire_02",
+      "en": "Time Flies{{0:4}}Monsters thrive at nighttime—as do other things that can make\nadventuring dangerous. If you're low on hearts at night, find a\ncampfire and lay low until morning.",
+      "tr": "Zaman Uçup Gider{{0:4}}Geceleri canavarlar ve yolculuğu tehlikeli kılan başka unsurlar\nkol gezer. Gece vakti kalplerin azaldıysa bir kamp ateşi bulup\nsabaha kadar bekle."
+    },
+    {
+      "label": "Temperature_00",
+      "en": "Temperature Changes{{0:4}}The temperature will change depending on your location and the time\nof day. It's a good idea to pay close attention to fluctuations in\ntemperature when you're out roaming.",
+      "tr": "Sıcaklık Değişimleri{{0:4}}Hava sıcaklığı bulunduğun yere ve günün saatine göre değişir.\nDışarıda gezerken sıcaklık değişimlerine dikkat etmen akıllıca olur."
+    },
+    {
+      "label": "Temperature_01",
+      "en": "Beat the Heat{{0:4}}The strong rays of the sun during a desert day will inflict damage if\nyou're unprepared. You'll need to spend time in the shade or water\nor equip special armor specially made for high temperatures.",
+      "tr": "Sıcağa Karşı Önlem{{0:4}}Gündüz vakti çöl güneşinin yakıcı ışınları hazırlıksızsan sana\nzarar verir. Gölgede ya da suda serinlemeli veya yüksek\nsıcaklıklara özel zırhlar giymelisin."
+    },
+    {
+      "label": "Temperature_02",
+      "en": "Surviving the Cold{{0:4}}Even in frigid climates, the heat of a campfire can keep you warm.\nHolding a lit torch is another good way to stave off the cold.",
+      "tr": "Soğukta Hayatta Kalma{{0:4}}Dondurucu iklimlerde bile bir kamp ateşinin ısısı seni sıcak\ntutabilir. Yanan bir meşale taşımak da soğuğu uzak tutmanın\niyi bir yoludur."
+    },
+    {
+      "label": "Weather_00",
+      "en": "Lightning Strikes{{0:4}}Lightning has a tendency to strike anything metallic. Whenever you\nhear thunder, it's a good idea to remove any metallic equipment\nbefore you get fried.",
+      "tr": "Yıldırım Çarpması{{0:4}}Yıldırım metal olan her şeye düşme eğilimindedir. Gök gürültüsü\nduyduğunda çarpılmadan önce üzerindeki tüm metal ekipmanları\nçıkarman iyi olur."
+    },
+    {
+      "label": "Weather_01",
+      "en": "The Joys of Rain{{0:4}}Some animals love playing in the rain, and there are certain plants\nthat only bloom during rainstorms. Keep an eye out for them!",
+      "tr": "Yağmurun Keyfi{{0:4}}Bazı hayvanlar yağmurda oynamaya bayılır, bazı bitkiler ise yalnızca\nyağmur fırtınalarında açar. Gözünü dört aç!"
+    },
+    {
+      "label": "Time_00",
+      "en": "The Joys of Night{{0:4}}Some animals and insects only come out when it's dark. Keep an eye\nout for them!",
+      "tr": "Gecenin Keyfi{{0:4}}Bazı hayvanlar ve böcekler yalnızca karanlık çöktüğünde ortaya çıkar.\nGözünü dört aç!"
+    },
+    {
+      "label": "Time_01",
+      "en": "Nighttime Monsters{{0:4}}When night falls, skeletal Stal monsters will emerge from the ground.\nStay vigilant!",
+      "tr": "Gece Canavarları{{0:4}}Gece çöktüğünde iskelet Stal canavarları yerin altından çıkar.\nTetikte ol!"
+    },
+    {
+      "label": "Gimmick_00",
+      "en": "Cold Water{{0:4}}Swimming in cold water will lower your body heat and cause you to\ntake damage. Cooked food and special garb won't help you.",
+      "tr": "Soğuk Su{{0:4}}Soğuk suda yüzmek vücut ısını düşürür ve hasar almana yol açar.\nPişmiş yemekler ve özel giysiler bile burada işe yaramaz."
+    },
+    {
+      "label": "Gimmick_01",
+      "en": "Hot Springs{{0:4}}These lush, thermal baths are found throughout the world.\nYou can relax in them for a while to replenish your hearts.",
+      "tr": "Kaplıcalar{{0:4}}Dünyanın dört bir yanında bu doğal sıcak su kaynaklarına rastlarsın.\nİçlerinde bir süre dinlenerek kalplerini yenileyebilirsin."
+    },
+    {
+      "label": "Gimmick_02",
+      "en": "Pools of Malice{{0:4}}Poisonous bogs formed by water that was sullied during the\nGreat Calamity. Coming into contact with one will hurt you.",
+      "tr": "Kötülük Göletleri{{0:4}}Büyük Felaket sırasında kirlenen suların oluşturduğu zehirli\nbataklıklar. Bunlara temas etmek sana zarar verir."
+    },
+    {
+      "label": "Gimmick_03",
+      "en": "Bottomless Bog{{0:4}}A quagmire that will draw you in... Sink in too deeply, and you'll be\nunable to escape.",
+      "tr": "Dipsiz Bataklık{{0:4}}Seni içine çeken bir bataklık... Fazla derine batarsan bir daha\nkurtulamazsın."
+    },
+    {
+      "label": "Gimmick_04",
+      "en": "Rafts{{0:4}}Rafts with sails can move when pushed by the wind. Or you can get\nthem moving yourself if you have a Korok leaf.",
+      "tr": "Sallar{{0:4}}Yelkenli sallar rüzgarın itişiyle hareket eder. Elinde bir Korok\nyaprağı varsa onları kendi başına da ilerletebilirsin."
+    },
+    {
+      "label": "Knowledge_00",
+      "en": "Finding Your Way{{0:4}}If you get lost, try climbing to higher ground and looking around.\nPress {{1:7:22CD}} to pull out your scope so you can see even farther.",
+      "tr": "Yolunu Bulma{{0:4}}Kaybolursan yüksek bir yere çıkıp etrafına bakmayı dene.\nÇok daha uzağı görmek için {{1:7:22CD}} düğmesine basarak dürbününü çıkar."
+    },
+    {
+      "label": "Knowledge_01",
+      "en": "Ancient Furnaces{{0:4}}These energy furnaces glow with a blue flame. They are said to be\ncreations of the ancient Sheikah race. It may be true, as they've\nbeen burning for 10,000 years.",
+      "tr": "Kadim Ocaklar{{0:4}}Mavi bir alevle parlayan bu enerji ocaklarının kadim Sheikah halkı\ntarafından yapıldığı söylenir. 10.000 yıldır hiç sönmeden yandıklarına\ngöre bu doğru olabilir."
+    },
+    {
+      "label": "Knowledge_02",
+      "en": "Setting Fires{{0:4}}Wooden objects and dry grass catch fire easily. Be careful around\nsuch things while holding a lit torch.",
+      "tr": "Ateş Yakma{{0:4}}Ahşap nesneler ve kuru otlar kolayca tutuşur. Elinde yanan bir meşale\nvarken bunların yakınında dikkatli ol."
+    },
+    {
+      "label": "Knowledge_03",
+      "en": "Burning Things{{0:4}}Dry grass catches fire especially easily, and that fire spreads quickly.",
+      "tr": "Alevlerin Yayılması{{0:4}}Kuru otlar özellikle kolay tutuşur ve alevler hızla yayılır."
+    },
+    {
+      "label": "Knowledge_04",
+      "en": "Updrafts{{0:4}}When fire spreads, it creates an updraft. You can use the paraglider\nto catch that updraft and ride it high into the sky.",
+      "tr": "Yükselen Hava Akımları{{0:4}}Ateş yayıldığında yukarı yönlü bir hava akımı oluşturur. Planör ile\nbu akımı yakalayarak gökyüzünde yükselebilirsin."
+    },
+    {
+      "label": "Knowledge_05",
+      "en": "Granters of Boons {{0:4}}At the far reaches of the continent, there is a being\nthat trades in Heart Containers and Stamina Vessels.",
+      "tr": "Lütuf Bahşedenler{{0:4}}Kıtanın uzak bir köşesinde, Kalp Kapları ile Dayanıklılık Kaplarını\ntakas eden gizemli bir varlık bulunur."
+    },
+    {
+      "label": "Knowledge_06",
+      "en": "Goddess Statues{{0:4}}These ancient monuments depict the Goddess worshipped in Hyrule\nsince time out of mind. You can trade four Spirit Orbs to one for \na Stamina Vessel or a Heart Container.",
+      "tr": "Tanrıça Heykelleri{{0:4}}Bu kadim anıtlar, Hyrule'da çok eski çağlardan beri tapınılan\nTanrıça'yı tasvir eder. Dört Ruh Küresi karşılığında bir\nDayanıklılık Kabı veya Kalp Kabı alabilirsin."
+    }
+  ]
+}

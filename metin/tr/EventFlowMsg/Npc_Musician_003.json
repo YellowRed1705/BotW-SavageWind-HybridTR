@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_003.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B04}}I see... {{5:1}}So you were meant to face the\nsun and shoot an arrow from the platform\nas indicated by the tower's shadow...\nI'm amazed you figured that out!\n\n\n{{3:1:0001}}I hope our paths cross again.{{5:0}} May the\nlight illuminate your path.",
+      "tr": "{{3:1:0B04}}Anladım... {{5:1}}Demek kulenin gölgesinin\nişaret ettiği platformdan güneşe dönüp\nok atmak gerekiyormuş...\nBunu çözmene hayran kaldım!\n\n\n{{3:1:0001}}Yollarımızın yine kesişmesini dilerim.{{5:0}}\nIşık yolunu aydınlatsın."
+    },
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:0013}}Oh, forgive me.{{5:0}} It seems I've prattled\non...{{5:1}}",
+      "tr": "{{3:1:0013}}Ah, bağışla.{{5:0}} Çenem düştü yine...{{5:1}}"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    }
+  ]
+}

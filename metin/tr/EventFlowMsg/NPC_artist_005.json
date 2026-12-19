@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_005.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B04}}What a tranquil landscape.{{5:1}} It's nice to\nrelax and paint in a place like this every\nnow and then.",
+      "tr": "{{3:1:0B04}}Ne huzurlu bir manzara.{{5:1}} Ara sıra böyle\nbir yerde dinlenip resim yapmak çok iyi\ngeliyor."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Ah... Here you can see {{0:3:0200}}Hyrule Castle{{0:3:FFFF}} in\nthe distance. So this must be {{0:3:0000}}north of\nthe castle{{0:3:FFFF}}.\nThe south side of the castle is where\nCastle Town used to be, but I don't\nsee any buildings here, which means...\n{{3:1:0001}}Yes, indeed, I'd say this is likely on the\nnorth side, across the castle moat.\nIt should be {{0:3:0000}}southeast{{0:3:FFFF}} of this stable.",
+      "tr": "{{3:1:0B04}}Ah... Burada uzakta {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}}\ngörünüyor. Demek ki burası {{0:3:0000}}kalenin\nkuzeyinde{{0:3:FFFF}} olmalı.\nKalenin güneyinde eskiden Kale Kasabası\nvardı ama burada hiç bina görünmüyor,\nyani...\n{{3:1:0001}}Evet, kesinlikle kuzey tarafında, kale\nhendeğinin karşısında olmalı.\nBu ahırın {{0:3:0000}}güneydoğusuna{{0:3:FFFF}} düşüyor."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B00}}However...{{5:1}} The area around the castle is\nextremely dangerous. If you find yourself\nin trouble, please promise to run. FAST.",
+      "tr": "{{3:1:0B00}}Ancak...{{5:1}} Kalenin çevresi son derece\ntehlikeli. Başın derde girerse lütfen\nkaçacağına söz ver. HEMEN."
+    }
+  ]
+}

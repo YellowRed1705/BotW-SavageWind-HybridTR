@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_004.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}You saved not just me but my wife, as\nwell. {{5:0}}We can't spare much, but we owe\nyou this, at least.",
+      "tr": "{{3:1:0112}}Sadece beni değil, eşimi de kurtardın.\n{{5:0}}Elimizde pek bir şey yok ama en\nazından bunu kabul et."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0112}}Is my wife safe, as well? {{5:0}}Oh, thank\nheavens. {{5:0}}I don't know how I'd go on\nliving without her.",
+      "tr": "{{3:1:0112}}Eşim de güvende mi? {{5:0}}Oh, şükürler\nolsun. {{5:0}}O olmasa nasıl yaşardım\nbilmiyorum."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0700}}You've done what neither my wife nor\nI could have, and we're alive as a result.\nThank you.",
+      "tr": "{{3:1:0700}}Ne eşimin ne de benim başarabildiğimi\nyaptın, sayende hayattayız.\nTeşekkür ederiz."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0700}}Do you wander Hyrule keeping everyone\nsafe? {{5:0}}You're doing good work. {{5:0}}Here,\nthis is to show my appreciation.",
+      "tr": "{{3:1:0700}}Hyrule'u dolaşıp herkesi koruyor\nmusun? {{5:0}}Çok hayırlı bir iş yapıyorsun.\n{{5:0}}Al, bu da minnettarlığımın nişanesi."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}It's a miracle that you stepped in to\nsave us. {{5:0}}Let me do this much for you.",
+      "tr": "{{3:1:0700}}Bizi kurtarmaya yetişmen resmen bir\nmucize. {{5:0}}İzin ver de en azından bunu\nvereyim."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0700}}There aren't many heroes in the world\nlike you anymore. I think Sorelia and I\ncan part with this as a thank-you gift.",
+      "tr": "{{3:1:0700}}Dünyada senin gibi kahraman pek\nkalmadı. Sorelia ile birlikte bunu sana\nteşekkür hediyesi olarak veriyoruz."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:092B}}Heavens... {{5:0}}That was a narrow escape.",
+      "tr": "{{3:1:092B}}Tanrım... {{5:0}}Kıl payı kurtulduk."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:092B}}Curse my weakness for letting that thing\nget the better of me...",
+      "tr": "{{3:1:092B}}Lanet olsun şu güçsüzlüğüme, o yaratığa\nyenik düştüm..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:022C}}Sorelia! Run, quickly!",
+      "tr": "{{3:1:022C}}Sorelia! Kaç, çabuk!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}I can't stand constantly being driven\noff this way!",
+      "tr": "{{3:1:020E}}Sürekli böyle geri püskürtülmeye\ndayanamıyorum!"
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:032C}}Sorelia... Please be all right...",
+      "tr": "{{3:1:032C}}Sorelia... Lütfen iyi ol..."
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:032C}}No... This can't be happening!",
+      "tr": "{{3:1:032C}}Hayır... Bu olamaz!"
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:020E}}Sorelia! Stand fast! I'm coming to\nsave you!",
+      "tr": "{{3:1:020E}}Sorelia! Dayan! Seni kurtarmaya\ngeliyorum!"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:032C}}Please help my wife! She's still in danger\nfrom those monsters!",
+      "tr": "{{3:1:032C}}Lütfen eşime yardım et! O canavarlar\nyüzünden hala tehlikede!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:020E}}Run away! The Guardian is coming!",
+      "tr": "{{3:1:020E}}Kaçın! Muhafız geliyor!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0004}}We've traveled for months in search of\na flower called the {{0:3:0200}}silent princess{{0:3:FFFF}}.{{0:4}}Legend has it that if you swear your love\nbefore its freshly plucked blossom, you\nand your partner will live a charmed life.\n{{3:1:0900}}Alas, all our searching so far has been\nfor naught.",
+      "tr": "{{3:1:0004}}Aylardır {{0:3:0200}}sessiz prenses{{0:3:FFFF}} denen çiçeği\narayarak yollardayız.{{0:4}}Efsaneye göre, yeni koparılmış çiçeğinin\nönünde aşk yemini eden çiftler ömür\nboyu mutlu yaşarmış.\n{{3:1:0900}}Ne yazık ki bunca arayışımız şimdiye\nkadar sonuçsuz kaldı."
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:0004}}I wanted to find a still-living\n{{0:3:0200}}silent princess{{0:3:FFFF}}, which we know\nonly through the tales.{{0:4}}I intended to set out on my own, but\nSorelia would have none of it and\ninsisted on coming along.\n{{3:1:0901}}I felt confident enough in my skill with\na blade to protect myself, but I need to\nreconsider that to keep my beloved safe.",
+      "tr": "{{3:1:0004}}Sadece masallardan bildiğimiz, hala\nyaşayan bir {{0:3:0200}}sessiz prenses{{0:3:FFFF}} bulmak\nistemiştim.{{0:4}}Tek başıma yola çıkacaktım ama\nSorelia hiç oralı olmadı, benimle\ngelmekte ısrar etti.\n{{3:1:0901}}Kendimi koruyacak kadar kılıç bildiğime\ngüveniyordum ama sevdiğimi korumak\niçin daha çok çalışmam gerekecek."
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0709}}I'm happy just to be together with you.",
+      "tr": "{{3:1:0709}}Seninle birlikte olmak bile beni mutlu\nediyor."
+    },
+    {
+      "label": "Meeting03",
+      "en": "{{3:1:0700}}Sorelia... I won't allow any misfortune to\nbefall you! I swear it!",
+      "tr": "{{3:1:0700}}Sorelia... Başına hiçbir kötülük\ngelmesine izin vermeyeceğim! Yemin\nederim!"
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:030C}}I suppose no place in Hyrule is safe\nanymore.{{5:0}} Not even the settlements.{{0:4}}{{3:1:0001}}All the more reason for me to redouble\nmy training in order to help my beloved\nSorelia!",
+      "tr": "{{3:1:030C}}Sanırım Hyrule'da artık güvenli yer\nkalmadı.{{5:0}} Yerleşim yerleri bile öyle.{{0:4}}{{3:1:0001}}Sevgili Sorelia'mı korumak için\ntalimimi iki katına çıkarmam şart!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}I'm saved...",
+      "tr": "{{4:1:10CD}}Kurtuldum..."
+    },
+    {
+      "label": "Near01",
+      "en": "Sorelia...",
+      "tr": "Sorelia..."
+    }
+  ]
+}

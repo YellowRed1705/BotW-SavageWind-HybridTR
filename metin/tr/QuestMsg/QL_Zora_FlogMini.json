@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Zora_FlogMini.msbt",
+  "entries": [
+    {
+      "label": "QL_Zora_FlogMini_Name",
+      "en": "Frog Catching",
+      "tr": "Kurbağa Avı"
+    },
+    {
+      "label": "QL_Zora_FlogMini_Desc",
+      "en": "Tumbo in Zora's Domain wants you to donate\nfive {{0:3:0000}}hot-footed frogs {{0:3:FFFF}}to his cause.\n{{0:3:0000}}{{0:3:FFFF}}\nApparently hot-footed frogs are pretty easy to\nfind on {{0:3:0000}}rainy days{{0:3:FFFF}}.",
+      "tr": "Zora Diyarı'ndaki Tumbo, davasına destek\nolman için beş {{0:3:0000}}çevik kurbağa{{0:3:FFFF}} bağışlamanı\nistiyor.\n{{0:3:0000}}{{0:3:FFFF}}\nGörünüşe göre çevik kurbağaları {{0:3:0000}}yağmurlu\ngünlerde{{0:3:FFFF}} bulmak epey kolaymış."
+    },
+    {
+      "label": "QL_Zora_FlogMini_Finish",
+      "en": "Tumbo gave you an armoranth in exchange for\nfive hot-footed frogs. He seemed pretty\npleased with the whole arrangement.",
+      "tr": "Tumbo beş çevik kurbağa karşılığında sana\nbir zırh çiçeği verdi. Bu anlaşmadan epey\nmemnun görünüyordu."
+    }
+  ]
+}

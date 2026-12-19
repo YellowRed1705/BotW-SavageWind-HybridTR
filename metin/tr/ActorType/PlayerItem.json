@@ -1,0 +1,326 @@
+{
+  "file": "ActorType/PlayerItem.msbt",
+  "entries": [
+    {
+      "label": "Obj_IceMaker_Name",
+      "en": "Cryonis",
+      "tr": "Buzul"
+    },
+    {
+      "label": "Obj_IceMaker_Desc",
+      "en": "{{0:0:020004007F305A30}}水のある{{0:0:04000600703057308730}}場所に{{0:0:04000A0057308730463057308330}}照射すると\n{{0:0:0200060053304A308A30}}氷の{{0:0:020006006F3057308930}}柱を{{0:0:0200040064304F30}}作る{{0:0:0200040053306830}}事が{{0:0:0400040067304D30}}出来る\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術"
+    },
+    {
+      "label": "Obj_IceMaker_MenuDesc",
+      "en": "Activate this ancient Sheikah technology\nwhile aiming at a body of water\nto create an ice pillar.",
+      "tr": "Bir su kütlesine nişan alırken bu kadim\nSheikah teknolojisini etkinleştirerek\nbir buz sütunu oluşturabilirsin."
+    },
+    {
+      "label": "Obj_AmiiboItem_Name",
+      "en": "amiibo",
+      "tr": "amiibo"
+    },
+    {
+      "label": "Obj_AmiiboItem_Desc",
+      "en": "amiiboをかざす{{0:0:0200040053306830}}事で{{0:0:0400080044308D3044308D30}}色々な{{0:0:0200040082306E30}}物を\n{{0:0:020002008830}}呼び{{0:0:020002006030}}出す{{0:0:0200040053306830}}事のできる\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:0A000E004E30583085306430753057304E30}}技術不思議なRune"
+    },
+    {
+      "label": "Obj_AmiiboItem_MenuDesc",
+      "en": "A mysterious rune that can summon various\nthings when an amiibo is tapped.",
+      "tr": "Bir amiibo okutulduğunda çeşitli nesneler\nçağırabilen gizemli bir rün."
+    },
+    {
+      "label": "Obj_SheikPadLv2_Name",
+      "en": "Sheikah Slate",
+      "tr": "Sheikah Tableti"
+    },
+    {
+      "label": "Obj_SheikPadLv2_Desc",
+      "en": "{{0:0:040008005730853046308A30}}修理してもらう{{0:0:0200040053306830}}事で\n{{0:0:040008007B30933089304430}}本来の{{0:0:040006004D306E304630}}機能が{{0:0:04000800753063304B306430}}復活したSheikah Slate"
+    },
+    {
+      "label": "Obj_SheikPadLv2_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Motorcycle_Name",
+      "en": "Master Cycle Zero",
+      "tr": "Master Cycle Zero"
+    },
+    {
+      "label": "Obj_Motorcycle_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Motorcycle_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Magnetglove_Name",
+      "en": "Magnesis",
+      "tr": "Manyetizma"
+    },
+    {
+      "label": "Obj_Magnetglove_Desc",
+      "en": "{{0:0:06000C004D3093305E304F305B304430}}金属製の{{0:0:0200040082306E30}}物に{{0:0:04000A0057308730463057308330}}照射することで\nその{{0:0:04000800763063305F304430}}物体を{{0:0:08000E00483093304B304F305D3046305530}}遠隔操作できるようになる\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術"
+    },
+    {
+      "label": "Obj_Magnetglove_MenuDesc",
+      "en": "{{0:0:06000C004D3093305E304F305B304430}}金属製の{{0:0:0200040082306E30}}物に{{0:0:04000A0057308730463057308330}}照射することで\nその{{0:0:04000800763063305F304430}}物体を{{0:0:08000E00483093304B304F305D3046305530}}遠隔操作できるようになる\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術"
+    },
+    {
+      "label": "Obj_RemoteBomb_Name",
+      "en": "Remote Bomb",
+      "tr": "Kumandalı Bomba"
+    },
+    {
+      "label": "Obj_RemoteBomb_Desc",
+      "en": "{{0:0:0400080070304F306F306430}}爆発による{{0:0:040006006F304B304430}}破壊を{{0:0:0400080082304F3066304D30}}目的とした\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:060008005B30633061305430}}設置後 {{0:0:020002005930}}好きなタイミングで{{0:0:0400080070304F306F306430}}爆発させられる"
+    },
+    {
+      "label": "Obj_RemoteBomb_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemoteBombLv2_Name",
+      "en": "Remote Bomb +",
+      "tr": "Kumandalı Bomba +"
+    },
+    {
+      "label": "Obj_RemoteBombLv2_Desc",
+      "en": "{{0:0:0400080070304F306F306430}}爆発による{{0:0:040006006F304B304430}}破壊を{{0:0:0400080082304F3066304D30}}目的とした\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:0400080070304F306F306430}}爆発の{{0:0:0400080044308A3087304F30}}威力と{{0:0:08000E005D304630663093305D304F306930}}装填速度が{{0:0:04000C00583087304630573087304630}}上昇した"
+    },
+    {
+      "label": "Obj_RemoteBombLv2_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemoteBombBall_Name",
+      "en": "Remote Bomb",
+      "tr": "Kumandalı Bomba"
+    },
+    {
+      "label": "Obj_RemoteBombBall_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemoteBombBall_MenuDesc",
+      "en": "Ancient Sheikah explosive technology.\nCan be detonated remotely to destroy\nobjects and damage enemies.",
+      "tr": "Kadim Sheikah patlayıcı teknolojisi.\nNesneleri parçalamak ve düşmanlara hasar\nvermek için uzaktan patlatılabilir."
+    },
+    {
+      "label": "Obj_RemoteBombBall2_Name",
+      "en": "Remote Bomb +",
+      "tr": "Kumandalı Bomba +"
+    },
+    {
+      "label": "Obj_RemoteBombBall2_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemoteBombBall2_MenuDesc",
+      "en": "{{0:0:0400080070304F306F306430}}爆発による{{0:0:040006006F304B304430}}破壊を{{0:0:0400080082304F3066304D30}}目的とした\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:0400080070304F306F306430}}爆発の{{0:0:0400080044308A3087304F30}}威力と{{0:0:08000E005D304630663093305D304F306930}}装填速度が{{0:0:04000C00583087304630573087304630}}上昇した"
+    },
+    {
+      "label": "Obj_RemoteBombCube_Name",
+      "en": "Remote Bomb",
+      "tr": "Kumandalı Bomba"
+    },
+    {
+      "label": "Obj_RemoteBombCube_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemoteBombCube_MenuDesc",
+      "en": "Ancient Sheikah explosive technology.\nCan be detonated remotely to destroy\nobjects and damage enemies.",
+      "tr": "Kadim Sheikah patlayıcı teknolojisi.\nNesneleri parçalamak ve düşmanlara hasar\nvermek için uzaktan patlatılabilir."
+    },
+    {
+      "label": "Obj_RemoteBombCube2_Name",
+      "en": "Remote Bomb +",
+      "tr": "Kumandalı Bomba +"
+    },
+    {
+      "label": "Obj_RemoteBombCube2_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemoteBombCube2_MenuDesc",
+      "en": "{{0:0:0400080070304F306F306430}}爆発による{{0:0:040006006F304B304430}}破壊を{{0:0:0400080082304F3066304D30}}目的とした\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:0400080070304F306F306430}}爆発の{{0:0:0400080044308A3087304F30}}威力と{{0:0:08000E005D304630663093305D304F306930}}装填速度が{{0:0:04000C00583087304630573087304630}}上昇した"
+    },
+    {
+      "label": "Obj_StopTimer_Name",
+      "en": "Stasis",
+      "tr": "Durağanlık"
+    },
+    {
+      "label": "Obj_StopTimer_Desc",
+      "en": "{{0:0:020004006D308930}}狙って{{0:0:04000A0057308730463057308330}}照射することで {{0:0:0600080080304D3076306430}}無機物の{{0:0:0200040046305430}}動きを\n{{0:0:0A001000443063306630443058304B3093306830}}一定時間止められる{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020002006830}}止めた{{0:0:0200040082306E30}}物には{{0:0:040008005330463052304D30}}攻撃などで{{0:0:04000A0057308730463052304D30}}衝撃を{{0:0:020002005F30}}貯められる"
+    },
+    {
+      "label": "Obj_StopTimer_MenuDesc",
+      "en": "Ancient Sheikah technology that can stop\nan object's motion for a short time. Locked\nobjects can be attacked to build force that\nwill be released when the object is freed.",
+      "tr": "Bir nesnenin hareketini kısa süreliğine\ndurdurabilen kadim Sheikah teknolojisi.\nSabitlenen nesnelere vurularak kuvvet\nbiriktirilir ve nesne serbest kaldığında\nbu kuvvet açığa çıkar."
+    },
+    {
+      "label": "Obj_StopTimerLv2_Name",
+      "en": "Stasis +",
+      "tr": "Durağanlık +"
+    },
+    {
+      "label": "Obj_StopTimerLv2_Desc",
+      "en": "{{0:0:04000A0057308730463057308330}}照射することで {{0:0:0600080080304D3076306430}}無機物と {{0:0:040008005830833042304F30}}邪悪なる{{0:0:0200040082306E30}}者の{{0:0:0200040046305430}}動きを\n{{0:0:0A001000443063306630443058304B3093306830}}一定時間止められる {{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020002006830}}止めた{{0:0:0200040082306E30}}物には{{0:0:040008005330463052304D30}}攻撃などで{{0:0:04000A0057308730463052304D30}}衝撃を{{0:0:020002005F30}}貯められる"
+    },
+    {
+      "label": "Obj_StopTimerLv2_MenuDesc",
+      "en": "{{0:0:020004006D308930}}狙って{{0:0:04000A0057308730463057308330}}照射することで {{0:0:0600080080304D3076306430}}無機物に{{0:0:020004004F308F30}}加え {{0:0:040008005830833042304F30}}邪悪なる{{0:0:0200040082306E30}}者の\n{{0:0:0200040046305430}}動きも{{0:0:0A001000443063306630443058304B3093306830}}一定時間止められる {{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020002006830}}止めた{{0:0:0200040082306E30}}物には{{0:0:040008005330463052304D30}}攻撃などで{{0:0:04000A0057308730463052304D30}}衝撃を{{0:0:020002005F30}}貯められる"
+    },
+    {
+      "label": "Obj_Camera_Name",
+      "en": "Camera",
+      "tr": "Kamera"
+    },
+    {
+      "label": "Obj_Camera_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Camera_MenuDesc",
+      "en": "見ている風景や人物を画像として\nシーカーストーンに残す事ができる\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術"
+    },
+    {
+      "label": "Obj_Album_Name",
+      "en": "Album",
+      "tr": "Albüm"
+    },
+    {
+      "label": "Obj_Album_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Album_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_SheikSensor_Name",
+      "en": "Sheikah Sensor",
+      "tr": "Sheikah Sensörü"
+    },
+    {
+      "label": "Obj_SheikSensor_Desc",
+      "en": "{{0:0:0400060044305B304D30}}遺跡を{{0:0:040006005F3093306130}}探知するために{{0:0:040008004B3044306F306430}}開発された\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020004004A306830}}音と{{0:0:040006004D3087308A30}}距離で{{0:0:0400060044305B304D30}}遺跡まで{{0:0:020006007F3061307330}}導いてくれる"
+    },
+    {
+      "label": "Obj_SheikSensor_MenuDesc",
+      "en": "{{0:0:0400060044305B304D30}}遺跡を{{0:0:040006005F3093306130}}探知するために{{0:0:040008004B3044306F306430}}開発された\n{{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020004004A306830}}音と{{0:0:040006004D3087308A30}}距離で{{0:0:0400060044305B304D30}}遺跡まで{{0:0:020006007F3061307330}}導いてくれる"
+    },
+    {
+      "label": "Obj_SheikSensorLv2_Name",
+      "en": "Sheikah Sensor +",
+      "tr": "Sheikah Sensörü +"
+    },
+    {
+      "label": "Obj_SheikSensorLv2_Desc",
+      "en": "Albumに{{0:0:020004004A305530}}収められた{{0:0:04000800763063305F304430}}物体を\n{{0:0:040006005F3093306130}}探知できる {{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020004004A306830}}音と{{0:0:040006004D3087308A30}}距離で{{0:0:06000E005F30443057308730463076306430}}対象物まで{{0:0:020006007F3061307330}}導いてくれる"
+    },
+    {
+      "label": "Obj_SheikSensorLv2_MenuDesc",
+      "en": "Albumに{{0:0:020004004A305530}}収められた{{0:0:04000800763063305F304430}}物体を\n{{0:0:040006005F3093306130}}探知できる {{0:0:04000600533060304430}}古代シーカー{{0:0:020004005E304F30}}族の{{0:0:040008004E30583085306430}}技術\n{{0:0:020004004A306830}}音と{{0:0:040006004D3087308A30}}距離で{{0:0:06000E005F30443057308730463076306430}}対象物まで{{0:0:020006007F3061307330}}導いてくれる"
+    },
+    {
+      "label": "Obj_PictureBook_Name",
+      "en": "Hyrule Compendium",
+      "tr": "Hyrule Ansiklopedisi"
+    },
+    {
+      "label": "Obj_PictureBook_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_PictureBook_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemainInsideMap_Name",
+      "en": "Relic Map",
+      "tr": "Kalıntı Haritası"
+    },
+    {
+      "label": "Obj_RemainInsideMap_Desc",
+      "en": ""
+    },
+    {
+      "label": "Obj_RemainInsideMap_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Porch_Bow_Name",
+      "en": "Bow Stash",
+      "tr": "Yay Çantası"
+    },
+    {
+      "label": "Obj_Porch_Bow_Desc",
+      "en": "{{0:0:0200040086307F30}}弓をコンパクトに{{0:0:04000A005730853046306E304630}}収納できるInventory\nたくさんあればそれだけ{{0:0:020004004A304A30}}多くの{{0:0:0200040086307F30}}弓を\n{{0:0:020002008230}}持ち{{0:0:020004006F305330}}運べる"
+    },
+    {
+      "label": "Obj_Porch_Bow_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Porch_Shield_Name",
+      "en": "Shield Stash",
+      "tr": "Kalkan Çantası"
+    },
+    {
+      "label": "Obj_Porch_Shield_Desc",
+      "en": "{{0:0:020004005F306630}}盾をコンパクトに{{0:0:04000A005730853046306E304630}}収納できるInventory\nたくさんあればそれだけ{{0:0:020004004A304A30}}多くの{{0:0:020004005F306630}}盾を\n{{0:0:020002008230}}持ち{{0:0:020004006F305330}}運べる"
+    },
+    {
+      "label": "Obj_Porch_Shield_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_Porch_Weapon_Name",
+      "en": "Weapon Stash",
+      "tr": "Silah Çantası"
+    },
+    {
+      "label": "Obj_Porch_Weapon_Desc",
+      "en": "{{0:0:0400040076304D30}}武器をコンパクトに{{0:0:04000A005730853046306E304630}}収納できるInventory\nたくさんあればそれだけ{{0:0:020004004A304A30}}多くの{{0:0:0400040076304D30}}武器を\n{{0:0:020002008230}}持ち{{0:0:020004006F305330}}運べる"
+    },
+    {
+      "label": "Obj_Porch_Weapon_MenuDesc",
+      "en": ""
+    },
+    {
+      "label": "Obj_DRStone_Get_Name",
+      "en": "Sheikah Slate",
+      "tr": "Sheikah Tableti"
+    },
+    {
+      "label": "Obj_DRStone_Get_Desc",
+      "en": "A mysterious tablet with a glowing center.\nYou've never seen this device before, and\nyet...there's something familiar about it.",
+      "tr": "Ortası parlayan gizemli bir tablet.\nBu aygıtı daha önce hiç görmemiş olsan da...\nsana tuhaf biçimde tanıdık geliyor."
+    },
+    {
+      "label": "Obj_DRStone_Get_MenuDesc",
+      "en": "A mysterious rectangular tablet that glows in the\ncenter. You've never seen this device before,\nbut somehow it conjures nostalgic feelings.",
+      "tr": "Ortası parlayan gizemli, dikdörtgen bir tablet.\nBu aygıtı daha önce hiç görmemiş olsan da\nnedense içinde nostaljik duygular uyandırıyor."
+    },
+    {
+      "label": "PlayerStole2_Name",
+      "en": "Paraglider",
+      "tr": "Planör"
+    },
+    {
+      "label": "PlayerStole2_Desc",
+      "en": "An item that you received from the king on\nthe Great Plateau. It allows you to sail\nthrough the sky. Press {{1:7:0CCD}} while you're in\nthe air to use it.",
+      "tr": "Büyük Plato'da kraldan aldığın eşya.\nGökyüzünde süzülmeni sağlar. Kullanmak için\nhavadayken {{1:7:0CCD}} düğmesine bas."
+    },
+    {
+      "label": "PlayerStole2_MenuDesc",
+      "en": "A glider given to you by King Rhoam. \nIt allows you to safely glide down from high\nplaces while enjoying the scenery of Hyrule.",
+      "tr": "Kral Rhoam'ın sana verdiği planör.\nHyrule manzarasının tadını çıkarırken yüksek\nyerlerden güvenle süzülmeni sağlar."
+    }
+  ]
+}

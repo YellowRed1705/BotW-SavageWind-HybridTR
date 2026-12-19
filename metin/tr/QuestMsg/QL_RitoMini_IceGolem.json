@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_RitoMini_IceGolem.msbt",
+  "entries": [
+    {
+      "label": "QL_RitoMini_IceGolem_Name",
+      "en": "Face the Frost Talus ",
+      "tr": "Buz Talusu ile Yüzleş"
+    },
+    {
+      "label": "QL_RitoMini_IceGolem_Desc",
+      "en": "Gesane, a Rito Village guardsman, said he \nsaw a frost Talus over at {{0:3:0000}}Coldsnap Hollow{{0:3:FFFF}}.\n\nIf you encounter a {{0:3:0000}}Frost Talus{{0:3:FFFF}} in your\ntravels there, be sure to destroy it.",
+      "tr": "Rito Köyü muhafızlarından Gesane, {{0:3:0000}}Ayaz\nÇukuru{{0:3:FFFF}} taraflarında bir Buz Talusu gördüğünü\nsöyledi.\n\nOradaki yolculukların sırasında bir {{0:3:0000}}Buz\nTalusu{{0:3:FFFF}} ile karşılaşırsan onu mutlaka yok et."
+    },
+    {
+      "label": "QL_RitoMini_IceGolem_Beated",
+      "en": "You defeated the Frost Talus at\nColdsnap Hollow! {{0:3:0000}}Gesane{{0:3:FFFF}} at Rito Village\nwill surely be pleased once you report\nback to him.",
+      "tr": "Ayaz Çukuru'ndaki Buz Talusu'nu alt ettin!\nRito Köyü'ndeki {{0:3:0000}}Gesane'ye{{0:3:FFFF}} bunu haber\nverdiğinde kesinlikle çok sevinecektir."
+    },
+    {
+      "label": "QL_RitoMini_IceGolem_Finish",
+      "en": "You told the guardsman Gesane at Rito Village\nthat you destroyed the Frost Talus in\nColdsnap Hollow.\n\nGesane offered you rupees as thanks,\nwhich you gracefully accepted.",
+      "tr": "Rito Köyü'ndeki muhafız Gesane'ye Ayaz\nÇukuru'ndaki Buz Talusu'nu yok ettiğini\nsöyledin.\n\nGesane teşekkür olarak sana rupi ikram etti,\nsen de nezaketle kabul ettin."
+    }
+  ]
+}

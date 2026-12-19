@@ -1,0 +1,225 @@
+{
+  "file": "EventFlowMsg/BalladOfHeroZora.msbt",
+  "entries": [
+    {
+      "label": "Npc_Zora001_SD_000",
+      "en": "{{3:1:0314}}Oh! {{5:0}}It's the Champion, Master Link!{{5:0}}\nHow are things?\n\n{{3:1:0001}}As for me, I'm here to protect {{0:3:0200}}Sir Muzu{{0:3:FFFF}}.\n\n\n{{3:1:0101}}I hear at this very location...{{5:1}}is a trial that\n{{0:3:0200}}Princess{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}} herself challenged!\n\nIf you want more information,\nplease talk to {{0:3:0200}}Sir Muzu{{0:3:FFFF}}.",
+      "tr": "{{3:1:0314}}Aa! {{5:0}}Şampiyon Efendi Link!{{5:0}}\nNasılsın?\n\n{{3:1:0001}}Bana gelince, {{0:3:0200}}Efendi Muzu'yu{{0:3:FFFF}} korumak\niçin buradayım.\n\n{{3:1:0101}}Duyduğuma göre tam da burada...{{5:1}}\nbizzat {{0:3:0200}}Prenses{{0:3:FFFF}} {{0:3:0200}}Mipha'nın{{0:3:FFFF}} meydan\nokuduğu bir sınav varmış!\nDaha fazla bilgi istersen lütfen\n{{0:3:0200}}Efendi Muzu{{0:3:FFFF}} ile konuş."
+    },
+    {
+      "label": "Npc_Zora001_SD_100",
+      "en": "{{3:1:0501}}It was a nuisance to get here...{{5:1}}\nMonsters came out and attacked\nus countless times...{{5:1}}\n{{3:1:0104}}But Sir Muzu was determined. He kept\nmumbling to himself, {{5:0}}\"I must prove\nmy usefulness to Prince Sidon.\"",
+      "tr": "{{3:1:0501}}Buraya gelmek tam bir dertti...{{5:1}}\nCanavarlar karşımıza çıkıp defalarca\nbize saldırdı...{{5:1}}\n{{3:1:0104}}Ama Efendi Muzu kararlıydı. Durmadan\nkendi kendine mırıldanıp durdu: {{5:0}}\"Prens\nSidon'a hala işe yaradığımı kanıtlamalıyım.\""
+    },
+    {
+      "label": "Npc_Zora001_SD_200",
+      "en": "{{3:1:0601}}Sir Muzu said to pack up and prepare to\nreturn home.\n\n{{3:1:0510}}Yeesh, but even just thinking about\ntreading the path we took here again\nmakes me miserable...",
+      "tr": "{{3:1:0601}}Efendi Muzu toparlanıp eve dönüş\nhazırlığı yapmamızı söyledi.\n\n{{3:1:0510}}Of ya, buraya geldiğimiz o yoldan tekrar\ndöneceğimizi düşünmek bile içimi\nkarartıyor..."
+    },
+    {
+      "label": "Npc_Zora001_SD_300",
+      "en": "{{3:1:0000}}I was just outside {{0:3:0200}}Zora's Domain{{0:3:FFFF}}, but it\nstill seems pretty dangerous out there.\n\n{{3:1:0704}}I'll have to make sure I'm extra alert\nwhen guarding the domain!",
+      "tr": "{{3:1:0000}}Az önce {{0:3:0200}}Zora Diyarı'nın{{0:3:FFFF}} hemen\ndışındaydım ama dışarısı hala epey\ntehlikeli görünüyor.\n{{3:1:0704}}Diyarı korurken gözümü dört açmam\ngerekecek!"
+    },
+    {
+      "label": "Npc_Zora001_SD_301",
+      "en": "{{3:1:0109}}I overheard Sir Muzu mumble,{{5:0}} \"I finally\nproved my usefulness to Prince Sidon.\" \nHe seemed very happy about it.",
+      "tr": "{{3:1:0109}}Efendi Muzu'nun kendi kendine,{{5:0}}\n\"Sonunda Prens Sidon'a işe yaradığımı\nkanıtladım,\" dediğini duydum.\nBundan çok mutlu görünüyordu."
+    },
+    {
+      "label": "Npc_Zora004_SD_000",
+      "en": "{{3:1:070B}}Ah! It is you, Link. What brings you\nto this place?\n\n{{3:1:0B01}}We are here at the behest of\nPrince Sidon, who tasked us\nwith keeping watch on this area.",
+      "tr": "{{3:1:070B}}Aa! Sensin demek, Link. Seni buralara\nhangi rüzgar attı?\n\n{{3:1:0B01}}Prens Sidon bu bölgeyi gözetlememizi\nemrettiği için buradayız."
+    },
+    {
+      "label": "Npc_Zora004_SD_100",
+      "en": "{{3:1:0000}}This is the land where {{0:3:0200}}Princess Mipha{{0:3:FFFF}}\ncompleted her sacred trial.\n\nNow, the signs that appeared 100 years\nago have returned...",
+      "tr": "{{3:1:0000}}Burası {{0:3:0200}}Prenses Mipha'nın{{0:3:FFFF}} kutsal\nsınavını tamamladığı topraklar.\n\nŞimdiyse 100 yıl önce beliren\nişaretler yeniden ortaya çıktı..."
+    },
+    {
+      "label": "Npc_Zora004_SD_110",
+      "en": "{{3:1:0500}}{{0:3:0200}}Princess Mipha's{{0:3:FFFF}} notes had this phrase...{{5:1}}\n\"While the {{0:3:0000}}morning sun{{0:3:FFFF}} is newly born,\nfollow the {{0:3:0000}}path of light{{0:3:FFFF}} to the trial.\"\nI am not sure where they came from,\nbut she often repeated those mysterious\nwords about the trial...",
+      "tr": "{{3:1:0500}}{{0:3:0200}}Prenses Mipha'nın{{0:3:FFFF}} notlarında şu sözler\nyazıyordu...{{5:1}} \"{{0:3:0000}}Sabah güneşi{{0:3:FFFF}} yeni doğarken,\nsınava giden {{0:3:0000}}ışık yolunu{{0:3:FFFF}} takip et.\"\nBu sözlerin nereden geldiğini bilmiyorum\nama sınavla ilgili bu gizemli cümleyi\nsık sık tekrarlardı..."
+    },
+    {
+      "label": "Npc_Zora004_SD_111",
+      "en": "{{3:1:0500}}Ah! It is you, Link.\n\n\n{{0:3:0200}}Princess Mipha{{0:3:FFFF}}'s notes contained\na phrase related to the trial...\n\n\"While the {{0:3:0000}}morning sun{{0:3:FFFF}} is newly born,\nfollow the {{0:3:0000}}path of light{{0:3:FFFF}} to the trial.\"\n\nI wonder what it means...",
+      "tr": "{{3:1:0500}}Aa! Sensin demek, Link.\n\n\n{{0:3:0200}}Prenses Mipha'nın{{0:3:FFFF}} notlarında sınavla\nilgili şöyle bir ifade yer alıyordu...\n\n\"{{0:3:0000}}Sabah güneşi{{0:3:FFFF}} yeni doğarken,\nsınava giden {{0:3:0000}}ışık yolunu{{0:3:FFFF}} takip et.\"\n\nAcaba ne anlama geliyor..."
+    },
+    {
+      "label": "Npc_Zora004_SD_200",
+      "en": "{{3:1:0415}}Could it be? Have you already figured\nout {{0:3:0200}}Mipha{{0:3:FFFF}}'s riddle? The {{0:3:0000}}path of light{{0:3:FFFF}}...{{5:1}}\nAh! The sun's reflection upon the sea!\n{{3:1:010A}}I cannot believe you solved it so readily!\n{{5:0}}It is ever more apparent why you are the\none who stole {{0:3:0200}}Princess{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}}'s heart.\nI am thoroughly impressed!",
+      "tr": "{{3:1:0415}}Yoksa? {{0:3:0200}}Mipha'nın{{0:3:FFFF}} bilmecesini şimdiden\nçözdün mü? {{0:3:0000}}Işık yolu{{0:3:FFFF}}...{{5:1}} Aa! Güneşin\ndeniz üzerindeki yansıması!\n{{3:1:010A}}Bu kadar çabuk çözebilmene inanamıyorum!\n{{5:0}}{{0:3:0200}}Prenses{{0:3:FFFF}} {{0:3:0200}}Mipha'nın{{0:3:FFFF}} kalbini neden senin\nçaldığın şimdi çok daha iyi anlaşılıyor.\nGerçekten hayran kaldım!"
+    },
+    {
+      "label": "Npc_Zora004_SD_201",
+      "en": "{{3:1:0000}}The {{0:3:0000}}path of light{{0:3:FFFF}}...{{5:1}}is the sun's reflection\nupon the sea!\n\n{{3:1:010A}}It is ever more apparent why you are the\none who stole {{0:3:0200}}Princess{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}}'s heart.\nI am thoroughly impressed!",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Işık yolu{{0:3:FFFF}}...{{5:1}} güneşin deniz üzerindeki\nyansımasıymış demek!\n\n{{3:1:010A}}{{0:3:0200}}Prenses{{0:3:FFFF}} {{0:3:0200}}Mipha'nın{{0:3:FFFF}} kalbini neden senin\nçaldığın şimdi çok daha iyi anlaşılıyor.\nGerçekten hayran kaldım!"
+    },
+    {
+      "label": "Npc_Zora004_SD_300",
+      "en": "{{3:1:070B}}Link!{{1:0:14000000}}\n\n\n{{3:1:0B01}}I've been thinking. Your race has no fins\nor gills, and you sink like a stone in\nthe water.\n{{3:1:010A}}Yet somehow, you managed to complete\nthe same trial as {{0:3:0200}}Princess Mipha{{0:3:FFFF}}!\n\n{{3:1:0101}}It is no wonder our {{0:3:0200}}princess{{0:3:FFFF}} has a\nspecial place in her heart for you.\nI am thoroughly impressed!",
+      "tr": "{{3:1:070B}}Link!{{1:0:14000000}}\n\n\n{{3:1:0B01}}Düşünüyordum da... Senin soyunun ne\nyüzgeci var ne de solungacı; üstelik\nsuda taş gibi batıyorsunuz.\n{{3:1:010A}}Yine de {{0:3:0200}}Prenses Mipha{{0:3:FFFF}} ile\naynı sınavı tamamlamayı başardın!\n\n{{3:1:0101}}{{0:3:0200}}Prensesimizin{{0:3:FFFF}} kalbinde senin için özel\nbir yer olmasına hiç şaşmamalı.\nGerçekten hayran kaldım!"
+    },
+    {
+      "label": "Npc_Zora004_SD_350",
+      "en": "{{3:1:010A}}Somehow, you managed to complete\nthe same trial as {{0:3:0200}}Princess{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}}!\n\nIt is no wonder our {{0:3:0200}}princess{{0:3:FFFF}} has a\nspecial place in her heart for you.\nI am thoroughly impressed!",
+      "tr": "{{3:1:010A}}Nasıl olduysa {{0:3:0200}}Prenses{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}} ile aynı\nsınavı tamamlamayı başardın!\n\n{{0:3:0200}}Prensesimizin{{0:3:FFFF}} kalbinde senin için özel\nbir yer olmasına hiç şaşmamalı.\nGerçekten hayran kaldım!"
+    },
+    {
+      "label": "Npc_Zora014_SD_000",
+      "en": "{{3:1:0000}}Well, Link? Will you please allow my prior\nrudeness to wash away with the tides?{{5:1}}\nSuch is the magic of Zora's Domain.\n...{{5:1}}\n...{{5:1}}\n\n{{3:1:0010}}Ahem, perhaps I am overly dramatic.{{5:1}}\nPlease forgive and forget that as well.\n\n{{3:1:0004}}Now, on to more serious matters!",
+      "tr": "{{3:1:0000}}Pekala Link, önceki kabalığımın gelgitle\nakıp gitmesine izin verir misin lütfen?{{5:1}}\nZora Diyarı'nın büyüsü böyledir işte.\n...{{5:1}}\n...{{5:1}}\n\n{{3:1:0010}}Öhöm, belki biraz fazla abarttım.{{5:1}}\nLütfen bunu da bağışla ve unut gitsin.\n\n{{3:1:0004}}Şimdi daha ciddi konulara geçelim!"
+    },
+    {
+      "label": "Npc_Zora014_SD_003",
+      "en": "{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}The same creatures that appeared when\n{{0:3:0200}}Lady Mipha{{0:3:FFFF}} challenged her sacred trial\nhave returned to {{0:3:0200}}Upland Zorana{{0:3:FFFF}}.",
+      "tr": "{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} kutsal sınavına meydan\nokuduğunda beliren yaratıkların aynısı\n{{0:3:0200}}Zorana Yaylası'na{{0:3:FFFF}} geri döndü."
+    },
+    {
+      "label": "Npc_Zora014_SD_004",
+      "en": "{{3:1:0B10}}{{0:3:0200}}Lady Mipha{{0:3:FFFF}} defeated them with her usual\ngrace and skill. I wonder...is the trial\ncalling to someone new?",
+      "tr": "{{3:1:0B10}}{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} her zamanki zarafeti ve\nustalığıyla onları alt etmişti. Acaba...\nsınav yeni birini mi çağırıyor?"
+    },
+    {
+      "label": "Npc_Zora014_SD_001",
+      "en": "{{3:1:0000}}The same creatures that appeared when\n{{0:3:0200}}Lady Mipha{{0:3:FFFF}} challenged her sacred trial\nhave returned to {{0:3:0200}}Upland Zorana{{0:3:FFFF}}.\n{{3:1:0510}}{{0:3:0200}}Lady Mipha{{0:3:FFFF}} defeated them with her usual\ngrace and skill. I wonder...is the trial\ncalling to someone new?\n{{3:1:0B01}}Could it be...{{5:2}}\n\n\n{{3:1:0401}}ME?!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} kutsal sınavına meydan\nokuduğunda beliren yaratıkların aynısı\n{{0:3:0200}}Zorana Yaylası'na{{0:3:FFFF}} geri döndü.\n{{3:1:0510}}{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} her zamanki zarafeti ve\nustalığıyla onları alt etmişti. Acaba...\nsınav yeni birini mi çağırıyor?\n{{3:1:0B01}}Yoksa...{{5:2}}\n\n\n{{3:1:0401}}BENİ Mİ?!"
+    },
+    {
+      "label": "Npc_Zora014_SD_002",
+      "en": "{{3:1:0000}}Link! {{5:1}}Exquisite timing.{{5:1}}\nLook over there!",
+      "tr": "{{3:1:0000}}Link! {{5:1}}Kusursuz zamanlama.{{5:1}}\nŞuraya bak!"
+    },
+    {
+      "label": "Npc_Zora014_SD_100",
+      "en": "{{3:1:0000}}You seem to have defeated the {{0:3:0200}}Guardians{{0:3:FFFF}}\nthat appeared in {{0:3:0200}}Upland Zorana{{0:3:FFFF}}.\n\n{{3:1:0B10}}I did not imagine you would be able to\nconquer the same trial as {{0:3:0200}}Lady Mipha{{0:3:FFFF}}.\n\n{{3:1:010B}}I suppose that is why you have earned\nthe title of Champion. Please accept\nmy congratulations!",
+      "tr": "{{3:1:0000}}Görünüşe göre {{0:3:0200}}Zorana Yaylası'nda{{0:3:FFFF}}\nbeliren {{0:3:0200}}Muhafızları{{0:3:FFFF}} alt etmişsin.\n\n{{3:1:0B10}}{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} ile aynı sınavın üstesinden\ngelebileceğini hiç tahmin etmezdim.\n\n{{3:1:010B}}Sanırım Şampiyon unvanını tam da bu\nyüzden kazandın. Lütfen tebriklerimi\nkabul et!"
+    },
+    {
+      "label": "Npc_Zora014_SD_101",
+      "en": "{{3:1:0000}}By the way...{{5:1}} Were you the one who\ndefeated the {{0:3:0200}}Guardians{{0:3:FFFF}} that\nappeared in {{0:3:0200}}Upland Zorana{{0:3:FFFF}}?\n{{3:1:0B10}}I did not imagine you would be able to\nconquer the same trial as {{0:3:0200}}Lady Mipha{{0:3:FFFF}}.\n\n{{3:1:010B}}I suppose that is why you have earned\nthe title of Champion. Please accept\nmy congratulations!",
+      "tr": "{{3:1:0000}}Bu arada...{{5:1}} {{0:3:0200}}Zorana Yaylası'nda{{0:3:FFFF}} beliren\n{{0:3:0200}}Muhafızları{{0:3:FFFF}} alt eden kişi sen miydin?\n\n{{3:1:0B10}}{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} ile aynı sınavın üstesinden\ngelebileceğini hiç tahmin etmezdim.\n\n{{3:1:010B}}Sanırım Şampiyon unvanını tam da bu\nyüzden kazandın. Lütfen tebriklerimi\nkabul et!"
+    },
+    {
+      "label": "Npc_Zora032_SD_000",
+      "en": "{{3:1:0606}}Hm?{{5:1}} It is rare to see a Hylian here...\n\n\n{{3:1:070B}}Oh, how silly of me!{{5:1}} It is none other than\nMaster Link! I am happy to see you,\nold friend.\nI must sincerely thank you for your help\nwith that {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}} mess.\n\n{{3:1:0000}}While you are here, I should warn you...{{5:1}}\n{{0:3:0000}}Blue-eyed Guardians{{0:3:FFFF}} have appeared in\n{{0:3:0200}}Upland Zorana{{0:3:FFFF}}.\nApparently, those things last appeared\nwhen {{0:3:0200}}Lady Mipha{{0:3:FFFF}} challenged her\nsacred trial.{{5:1}}\nMy father insists they are no cause\nfor alarm, but I am on high alert\njust in case.",
+      "tr": "{{3:1:0606}}Hm?{{5:1}} Burada bir Hylian görmek nadirdir...\n\n\n{{3:1:070B}}Ah, ne aptallık ettim!{{5:1}} Bu Efendi Link'ten\nbaşkası değilmiş! Seni gördüğüme\nsevindim eski dostum.\nŞu {{0:3:0200}}İlahi Canavar Vah Ruta{{0:3:FFFF}} belasında\nettiğin yardımlar için sana içtenlikle\nteşekkür etmeliyim.\n{{3:1:0000}}Hazır buradayken seni uyarmalıyım...{{5:1}}\n{{0:3:0200}}Zorana Yaylası'nda{{0:3:FFFF}} {{0:3:0000}}mavi gözlü\nMuhafızlar{{0:3:FFFF}} ortaya çıktı.\nGörünüşe göre o şeyler en son\n{{0:3:0200}}Leydi Mipha{{0:3:FFFF}} kutsal sınavına meydan\nokuduğunda belirmişti.{{5:1}}\nBabam endişelenecek bir şey olmadığı\nkonusunda ısrarcı ama ben ne olur ne\nolmaz diye tetikte bekliyorum."
+    },
+    {
+      "label": "Npc_Zora032_SD_001",
+      "en": "{{3:1:0000}}Apparently, those {{0:3:0000}}blue-eyed Guardians{{0:3:FFFF}}\nlast appeared when {{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}}\nchallenged her sacred trial.\n{{3:1:030C}}As captain of the guard, I am concerned\nthose creatures may launch an attack\non {{0:3:0200}}Zora's Domain{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Görünüşe göre o {{0:3:0000}}mavi gözlü Muhafızlar{{0:3:FFFF}}\nen son {{0:3:0200}}Leydi{{0:3:FFFF}} {{0:3:0200}}Mipha{{0:3:FFFF}} kutsal sınavına\nmeydan okuduğunda ortaya çıkmıştı.\n{{3:1:030C}}Muhafız yüzbaşısı olarak o yaratıkların\n{{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} saldırmasından endişe\nediyorum..."
+    },
+    {
+      "label": "Npc_Zora032_SD_100",
+      "en": "{{3:1:0115}}When those {{0:3:0200}}blue-eyed{{0:3:FFFF}} {{0:3:0200}}Guardians{{0:3:FFFF}} left,\na {{0:3:0000}}strange shrine{{0:3:FFFF}} appeared. I knew those\n{{0:3:0200}}Guardians{{0:3:FFFF}} were related to the trial!",
+      "tr": "{{3:1:0115}}O {{0:3:0200}}mavi gözlü{{0:3:FFFF}} {{0:3:0200}}Muhafızlar{{0:3:FFFF}} gittiğinde\n{{0:3:0000}}tuhaf bir tapınak{{0:3:FFFF}} belirdi. O {{0:3:0200}}Muhafızların{{0:3:FFFF}}\nsınavla bağlantılı olduğunu biliyordum!"
+    },
+    {
+      "label": "Npc_Zora032_SD_101",
+      "en": "{{3:1:0510}}Even though {{0:3:0200}}Ruta{{0:3:FFFF}} has been tamed,\nwe must not let our guard down.{{5:1}} I shall\nguard the domain as diligently as ever!",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Ruta{{0:3:FFFF}} dizginlenmiş olsa bile gardımızı\ndüşürmemeliyiz.{{5:1}} Diyarı her zamanki gibi\nözveriyle koruyacağım!"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_000",
+      "en": "{{3:1:070A}}Link! I must thank you for journeying all\nthis way! And, of course, for taming that\nfeisty Divine Beast Vah Ruta!\n{{3:1:0B01}}You somehow overcame the objections\nof the old geezers on our council,\nall to help save our home!\n{{3:1:0B01}}Yes, you are a treasure of a Hylian!\nTaking time out of your journey to come\nto our rain- and monster-ridden home!\n{{3:1:0701}}And here you activated those orbs with\n{{0:3:0200}}shock arrows{{0:3:FFFF}}, freed {{0:3:0200}}Ruta{{0:3:FFFF}}, and released\nmy sister from her lingering regret.\n{{3:1:0009}}Link...{{1:0:14000000}} I simply can't thank you enough!\n{{3:1:0701}}Especially for following me to the end,\npushy and unreasonable as I am!\n{{3:1:0701}}{{0:3:0200}}Zora's Domain{{0:3:FFFF}} would still be in peril if\nnot for you. {{3:1:0704}}You are welcome anytime,\nand we are ever at your service!\n{{3:1:0709}}{{0:2:7D00}}Have I mentioned how incredible\nyou are? And how thankful I am?{{0:4}}{{0:2:6400}}{{3:1:070A}}Because you are! And I am! {{1:0:0A000000}}Yes, you are\nthe greatest of Hylians and my most\ntreasured friend for all time!\n{{3:1:0B01}}Ah...{{5:1}} You must forgive me.{{5:1}} I am but a\nrambling fool, wasting the time of my\ncherished friend and hero of the Zora.\n{{3:1:0709}}I do hope you understand that I carry on\nso only because I am ever so grateful\nfor all you have done and ever will do!\n{{3:1:0004}}But I digress. {{5:1}}Link! {{5:0}}Might I ask what\nbrings you to our beloved domain?{{1:5:0200000001000002}}",
+      "tr": "{{3:1:070A}}Link! Bunca yolu geldiğin için sana\nteşekkür etmeliyim! Ve elbette o hırçın\nİlahi Canavar Vah Ruta'yı dizginlediğin için!\n{{3:1:0B01}}Yuvamızı kurtarmak uğruna konseydeki\nihtiyarların itirazlarını bile aşmayı\nbaşardın!\n{{3:1:0B01}}Evet, sen eşsiz bir Hyliansın! Yolculuğuna\nara verip yağmurun ve canavarların\npençesindeki yuvamıza koştun!\n{{3:1:0701}}Burada {{0:3:0200}}elektrik oklarıyla{{0:3:FFFF}} o küreleri\netkinleştirdin, {{0:3:0200}}Ruta'yı{{0:3:FFFF}} özgür bıraktın ve\nablamı dinmeyen pişmanlığından kurtardın.\n{{3:1:0009}}Link...{{1:0:14000000}} Sana ne kadar teşekkür etsem az!\n{{3:1:0701}}Özellikle de benim gibi ısrarcı ve laf\nanlamaz birinin peşinden sonuna dek\ngeldiğin için!\n{{3:1:0701}}Sen olmasaydın {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} hala tehlikede\nolurdu. {{3:1:0704}}Kapımız sana her zaman açık;\ndaima hizmetindeyiz!\n{{3:1:0709}}{{0:2:7D00}}Ne kadar harika biri olduğunu ve\nsana ne kadar minnettar kaldığımı\nsöylemiş miydim?{{0:4}}{{0:2:6400}}{{3:1:070A}}Çünkü gerçekten öylesin! Ve minnettarım!{{1:0:0A000000}}\nEvet, sen Hylianların en büyüğü ve\nebediyen en değerli dostumsun!\n{{3:1:0B01}}Ah...{{5:1}} Beni bağışla.{{5:1}} Çenesi düşük aptalın\ntekiyim; değerli dostumun, Zoraların\nkahramanının vaktini çalıyorum.\n{{3:1:0709}}Umarım beni anlarsın; böyle coşup\nkonuşmamın tek sebebi yaptığın ve\nyapacağın her şeye duyduğum minnettir!\n{{3:1:0004}}Neyse, konuyu dağıttım. {{5:1}}Link! {{5:0}}Seni sevgili\ndiyarımıza getiren nedir, sorabilir miyim?{{1:5:0200000001000002}}"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_001",
+      "en": "{{3:1:070A}}Link! I must thank you for journeying all\nthis way! And, of course, for taming that\nfeisty Divine Beast Vah Ruta!\n{{3:1:0B01}}You somehow overcame the objections\nof the old geezers on our council,\nall to help save our home!\n{{3:1:0B01}}Yes, you are a treasure of a Hylian!\nTaking time out of your journey to come\nto our rain- and monster-ridden home!\n{{3:1:0701}}And here you activated those orbs with\n{{0:3:0200}}shock arrows{{0:3:FFFF}}, freed {{0:3:0200}}Ruta{{0:3:FFFF}}, and released\nmy sister from her lingering regret.\n{{3:1:0009}}Link...{{1:0:14000000}} I simply can't thank you enough!\n{{3:1:0701}}Especially for following me to the end,\npushy and unreasonable as I am!\n{{3:1:0701}}{{0:3:0200}}Zora's Domain{{0:3:FFFF}} would still be in peril if\nnot for you. {{3:1:0704}}You are welcome anytime,\nand we are ever at your service!\n{{3:1:0709}}{{0:2:7D00}}Have I mentioned how incredible\nyou are? And how thankful I am?{{0:4}}{{0:2:6400}}{{3:1:070A}}Because you are! And I am! {{1:0:0A000000}}Yes, you are\nthe greatest of Hylians and my most\ntreasured friend for all time!\n{{3:1:0B01}}Ah...{{5:1}} You must forgive me.{{5:1}} I am but a\nrambling fool, wasting the time of my\ncherished friend and hero of the Zora.\n{{3:1:0709}}I do hope you understand that I carry on\nso only because I am ever so grateful\nfor all you have done and ever will do!\n{{3:1:0004}}But I digress. {{5:1}}Link! {{5:0}}Might I ask what\nbrings you to our beloved domain?{{1:4:000001000001}}",
+      "tr": "{{3:1:070A}}Link! Bunca yolu geldiğin için sana\nteşekkür etmeliyim! Ve elbette o hırçın\nİlahi Canavar Vah Ruta'yı dizginlediğin için!\n{{3:1:0B01}}Yuvamızı kurtarmak uğruna konseydeki\nihtiyarların itirazlarını bile aşmayı\nbaşardın!\n{{3:1:0B01}}Evet, sen eşsiz bir Hyliansın! Yolculuğuna\nara verip yağmurun ve canavarların\npençesindeki yuvamıza koştun!\n{{3:1:0701}}Burada {{0:3:0200}}elektrik oklarıyla{{0:3:FFFF}} o küreleri\netkinleştirdin, {{0:3:0200}}Ruta'yı{{0:3:FFFF}} özgür bıraktın ve\nablamı dinmeyen pişmanlığından kurtardın.\n{{3:1:0009}}Link...{{1:0:14000000}} Sana ne kadar teşekkür etsem az!\n{{3:1:0701}}Özellikle de benim gibi ısrarcı ve laf\nanlamaz birinin peşinden sonuna dek\ngeldiğin için!\n{{3:1:0701}}Sen olmasaydın {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} hala tehlikede\nolurdu. {{3:1:0704}}Kapımız sana her zaman açık;\ndaima hizmetindeyiz!\n{{3:1:0709}}{{0:2:7D00}}Ne kadar harika biri olduğunu ve\nsana ne kadar minnettar kaldığımı\nsöylemiş miydim?{{0:4}}{{0:2:6400}}{{3:1:070A}}Çünkü gerçekten öylesin! Ve minnettarım!{{1:0:0A000000}}\nEvet, sen Hylianların en büyüğü ve\nebediyen en değerli dostumsun!\n{{3:1:0B01}}Ah...{{5:1}} Beni bağışla.{{5:1}} Çenesi düşük aptalın\ntekiyim; değerli dostumun, Zoraların\nkahramanının vaktini çalıyorum.\n{{3:1:0709}}Umarım beni anlarsın; böyle coşup\nkonuşmamın tek sebebi yaptığın ve\nyapacağın her şeye duyduğum minnettir!\n{{3:1:0004}}Neyse, konuyu dağıttım. {{5:1}}Link! {{5:0}}Seni sevgili\ndiyarımıza getiren nedir, sorabilir miyim?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Tell me about Mipha.",
+      "tr": "Bana Mipha'yı anlat."
+    },
+    {
+      "label": "0001",
+      "en": "Farewell!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "label": "0002",
+      "en": "Tell me about the trial.",
+      "tr": "Bana sınavı anlat."
+    },
+    {
+      "label": "Npc_ZoraB001_SD_010",
+      "en": "{{3:1:0A14}}The sacred trial my sister challenged?\nYou are a keen one, Link!\n\n{{3:1:0B01}}I have recently noticed certain things\nthat last occurred when my dear sister,\n{{0:3:0200}}Mipha{{0:3:FFFF}}, took the trial to master {{0:3:0200}}Ruta{{0:3:FFFF}}.\nThat is why I sent {{0:3:0200}}Muzu{{0:3:FFFF}} and {{0:3:0200}}Tottika{{0:3:FFFF}} to\nstand guard east of {{0:3:0200}}Ulria Grotto{{0:3:FFFF}}. It was\none of the areas associated with the trial.\n{{3:1:070A}}...Link! {{5:1}}Yes, I have figured it out.{{5:1}}\nYOU are challenging the sacred trial!\nI wish you luck, my friend.",
+      "tr": "{{3:1:0A14}}Ablamın meydan okuduğu kutsal sınav mı?\nÇok dikkatlisin Link!\n\n{{3:1:0B01}}Son zamanlarda, sevgili ablam {{0:3:0200}}Mipha{{0:3:FFFF}}\n{{0:3:0200}}Ruta'da{{0:3:FFFF}} ustalaşmak için sınava girdiğinde\nyaşanan bazı olayları yeniden fark ettim.\nBu yüzden {{0:3:0200}}Muzu{{0:3:FFFF}} ile {{0:3:0200}}Tottika'yı{{0:3:FFFF}} {{0:3:0200}}Ulria\nMağarası'nın{{0:3:FFFF}} doğusuna nöbete yolladım.\nOrası sınavla ilişkili bölgelerden biriydi.\n{{3:1:070A}}...Link! {{5:1}}Evet, şimdi anladım.{{5:1}}\nKutsal sınava SEN meydan okuyorsun!\nBol şans dilerim dostum."
+    },
+    {
+      "label": "Npc_ZoraB001_SD_013",
+      "en": "{{3:1:0010}}You wish to speak of my {{0:3:0200}}sister{{0:3:FFFF}}?\nI am always happy to do so.\n\nActually, I recently remembered\nsomething...a fuzzy memory\nfrom my early childhood.\nThere was a swordsman that came by\nevery so often and spent a considerable\namount of time with {{0:3:0200}}Mipha{{0:3:FFFF}}.\n{{3:1:0B01}}At the time, it felt like he was stealing my\nsister away from me. I know better now.{{5:1}}\nBut...{{5:0}}that swordsman...\n{{3:1:070A}}It was you, Link. I am certain of it.{{5:1}}\nI do hope my bluntness has not\noffended you.\n{{3:1:0B01}}Had things turned out differently,\nyou might have been my sister's\nhusband...{{5:1}}my brother-in-law...{{1:0:3C000000}}\n{{3:1:070A}}Oh! My apologies. I got carried away and\nlet my imagination run wild.{{5:1}} Please forget\nmy childish musings, my friend!",
+      "tr": "{{3:1:0010}}{{0:3:0200}}Ablam{{0:3:FFFF}} hakkında mı konuşmak istiyorsun?\nBundan her zaman mutluluk duyarım.\n\nAslına bakarsan geçenlerde bir şey\nhatırladım... Çocukluğumun ilk yıllarından\nkalan bulanık bir anı.\nArada sırada uğrayıp {{0:3:0200}}Mipha{{0:3:FFFF}} ile epey\nvakit geçiren bir kılıç ustası vardı.\n\n{{3:1:0B01}}O zamanlar ablamı benden çalıyormuş\ngibi hissederdim. Şimdi gerçeği biliyorum.{{5:1}}\nAma...{{5:0}} o kılıç ustası...\n{{3:1:070A}}O sendin Link. Bundan eminim.{{5:1}}\nUmarım patavatsızlığım seni\nkırmamıştır.\n{{3:1:0B01}}İşler farklı gelişseydi ablamın eşi...{{5:1}}\nyani eniştem olabilirdin...{{1:0:3C000000}}\n{{3:1:070A}}Ah! Çok özür dilerim. Kendimi kaptırıp\nhayal gücümü fazla serbest bıraktım.{{5:1}}\nBu çocukça sözlerimi unut lütfen dostum!"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_012",
+      "en": "{{3:1:0701}}You ARE intending to challenge the\nsacred trial, are you not? I have no\ndoubt you shall succeed!\n{{3:1:070A}}I am cheering you on, as ever!\nAfter all, you are my most treasured\nfriend and hero of the Zora!",
+      "tr": "{{3:1:0701}}Kutsal sınava meydan okumaya niyetlisin,\ndeğil mi? Başaracağından en ufak bir\nşüphem yok!\n{{3:1:070A}}Her zamanki gibi seni yürekten\ndestekliyorum! Ne de olsa sen en değerli\ndostum ve Zoraların kahramanısın!"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_020",
+      "en": "{{3:1:0004}}Should you ever have need of me,\ndo not hesitate to reach out.\n\n{{3:1:070A}}I shall be cheering you on, as ever!",
+      "tr": "{{3:1:0004}}Bana ne zaman ihtiyacın olursa çekinmeden\nhaber ver.\n\n{{3:1:070A}}Seni her zamanki gibi destekleyeceğim!"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_100",
+      "en": "{{3:1:070A}}Link! I am so happy to see you!{{1:5:0200000001000002}}",
+      "tr": "{{3:1:070A}}Link! Seni gördüğüme çok sevindim!{{1:5:0200000001000002}}"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_101",
+      "en": "{{3:1:000B}}What is it, Link? Is there something else\nyou wish to talk about?{{1:5:0200000001000002}}",
+      "tr": "{{3:1:000B}}Ne oldu Link? Konuşmak istediğin başka\nbir konu mu var?{{1:5:0200000001000002}}"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_102",
+      "en": "{{3:1:0000}}Can I help you in some way?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Sana bir konuda yardım edebilir miyim?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_103",
+      "en": "{{3:1:000B}}Oh, of course. I assume some heroic\nerrand has brought you here.{{1:4:000001000001}}",
+      "tr": "{{3:1:000B}}Ah, elbette. Seni buraya kahramanca bir\ngörevin getirdiğini tahmin ediyorum.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_ZoraB001_SD_104",
+      "en": "{{3:1:0000}}Is there anything else I can\nhelp you with?{{1:5:0200000001000002}}",
+      "tr": "{{3:1:0000}}Yardımcı olabileceğim başka bir şey\nvar mı?{{1:5:0200000001000002}}"
+    },
+    {
+      "label": "Npc_Zora003_SD_000",
+      "en": "{{3:1:0504}}If you ever run into trouble,{{1:0:14000000}} know that\nyou are always welcome here.\n\n{{3:1:0101}}No matter the time, we shall all greet\nyou with open fins!\n\n{{3:1:0000}}Now then...{{5:1}} Is there anything I can\nhelp you with?{{1:4:000001000001}}",
+      "tr": "{{3:1:0504}}Başın ne zaman derde girerse girsin,{{1:0:14000000}}\nburada her zaman başımızın üstünde\nyerin olduğunu bil.\n{{3:1:0101}}Ne zaman gelirsen gel, hepimiz seni\nyüzgeçlerimizi açarak karşılayacağız!\n\n{{3:1:0000}}Öyleyse...{{5:1}} Yardımcı olabileceğim bir\nkonu var mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Zora003_SD_010",
+      "en": "{{3:1:0004}}Yes, of course you wish to hear about\nour dear {{0:3:0200}}Mipha{{0:3:FFFF}}.{{5:1}} I am sure it would bring\nher peace to know she is on your mind.\n{{0:3:0200}}Mipha{{0:3:FFFF}} was always kind, from the day she\nwas born.{{5:1}} She was equally as kind to her\nown as she was to complete strangers.\n{{3:1:0109}}When you first took to visiting us,\nback when you were but a child,\nshe adored you like a brother.\n{{3:1:0500}}However, as you know, Hylians age much\nfaster than us. Eventually you grew so\nmuch, she began to look up to you...{{5:1}}\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}As {{0:3:0200}}Mipha's Diary {{0:3:FFFF}}plainly states...{{5:1}}it was\nnot long before she developed strong\nfeelings for you.\n{{3:1:0109}}A Zora princess falling in love with a\nHylian swordsman...\n\n{{3:1:0501}}It reminds me of a Zora legend of old.\nThat is why I welcomed the idea of you\nand {{0:3:0200}}Mipha{{0:3:FFFF}} becoming husband and wife.{{5:1}}\n{{3:1:030C}}It is a shame you two never had the\nchance to see what might have been...{{1:10:030001CD}}",
+      "tr": "{{3:1:0004}}Evet, elbette sevgili {{0:3:0200}}Mipha'mızı{{0:3:FFFF}} dinlemek\nistiyorsun.{{5:1}} Hala aklında olduğunu bilmek\nonun ruhuna da huzur verirdi eminim.\n{{0:3:0200}}Mipha{{0:3:FFFF}} doğduğu günden beri hep çok\nmerhametliydi.{{5:1}} Kendi halkına olduğu kadar\nhiç tanımadığı yabancılara da nazikti.\n{{3:1:0109}}Daha küçücük bir çocukken bizi ilk\nziyaret etmeye başladığında seni öz\nkardeşi gibi çok severdi.\n{{3:1:0500}}Ancak bildiğin üzere Hylianlar bizden çok\ndaha hızlı büyür. Sonunda öyle büyüdün ki\nsana hayranlıkla bakmaya başladı...{{5:1}}\n{{0:3:0200}}{{3:1:0101}}{{0:3:FFFF}}{{0:3:0200}}Mipha'nın Günlüğü {{0:3:FFFF}}de açıkça gösteriyor ki...{{5:1}}\nkısa süre içinde sana karşı derin hisler\nbeslemeye başladı.\n{{3:1:0109}}Hylian bir kılıç ustasına gönül veren\nZora prensesi...\n\n{{3:1:0501}}Bana eski bir Zora efsanesini hatırlatıyor.\nBu yüzden seninle {{0:3:0200}}Mipha'nın{{0:3:FFFF}} karı koca\nolması fikrini memnuniyetle karşılamıştım.{{5:1}}\n{{3:1:030C}}İkinizin neler olabileceğini görme şansı\nbulamamış olmanız ne büyük talihsizlik...{{1:10:030001CD}}"
+    },
+    {
+      "label": "0003",
+      "en": "Mipha's Diary?",
+      "tr": "Mipha'nın Günlüğü mü?"
+    },
+    {
+      "label": "Npc_Zora003_SD_015",
+      "en": "{{3:1:0104}}Ah, of course. {{0:3:0200}}Mipha's Diary{{0:3:FFFF}} was found\njust recently. Its discovery brought me\nmuch joy. It is on {{0:3:0200}}that table over there{{0:3:FFFF}}.\n{{3:1:0001}}I do not mind if you choose to\nread it. I am sure {{0:3:0200}}Mipha{{0:3:FFFF}} would\nforgive you anything.",
+      "tr": "{{3:1:0104}}Ah, elbette. {{0:3:0200}}Mipha'nın Günlüğü{{0:3:FFFF}} daha çok\nyakın zamanda bulundu. Bulunması beni\nçok sevindirdi. {{0:3:0200}}Şuradaki masanın üzerinde{{0:3:FFFF}}.\n{{3:1:0001}}Okumak istersen benim için hiçbir sakıncası\nyok. Eminim {{0:3:0200}}Mipha{{0:3:FFFF}} söz konusu sen olunca\nher şeyi hoş görürdü."
+    },
+    {
+      "label": "Npc_Zora003_SD_020",
+      "en": "{{3:1:010B}}If you need anything, please know that\nI am always here for you. After all...\nwe are practically family.",
+      "tr": "{{3:1:010B}}Bir şeye ihtiyacın olursa her zaman\nyanında olduğumu bil lütfen. Ne de olsa...\nsayılırız ki bir aileyiz."
+    },
+    {
+      "label": "Npc_Zora003_SD_100",
+      "en": "{{3:1:0104}}If you need anything, I am ever at\nyour disposal.{{1:4:000001000001}}",
+      "tr": "{{3:1:0104}}Bir şeye ihtiyacın olursa her zaman\nhizmetindeyim.{{1:4:000001000001}}"
+    }
+  ]
+}

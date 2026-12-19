@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Obj_Diary_touzoku_02.msbt",
+  "entries": [
+    {
+      "label": "0001",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    },
+    {
+      "label": "0002",
+      "en": "Next page.",
+      "tr": "Sonraki sayfa."
+    },
+    {
+      "label": "0003",
+      "en": "Previous page.",
+      "tr": "Önceki sayfa."
+    },
+    {
+      "label": "0004",
+      "en": "Stop reading.",
+      "tr": "Okumayı bırak."
+    },
+    {
+      "label": "0005",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "0006",
+      "en": "Last page.",
+      "tr": "Son sayfa."
+    },
+    {
+      "label": "Diary_00",
+      "en": "Was this book always here?{{1:5:0500060001000002}}",
+      "tr": "Bu kitap hep burada mıydı?{{1:5:0500060001000002}}"
+    },
+    {
+      "label": "Diary_01",
+      "en": "I hid the six priceless relics I stole from\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}} in treasure chests...\nI shall write down their locations. -{{0:3:0200}}Misko{{0:3:FFFF}}{{1:4:020004000001}}",
+      "tr": "{{0:3:0200}}Hyrule Kalesi'nden{{0:3:FFFF}} çaldığım paha biçilmez\naltı yadigarı hazine sandıklarına gizledim...\nYerlerini buraya yazacağım. -{{0:3:0200}}Misko{{0:3:FFFF}}{{1:4:020004000001}}"
+    },
+    {
+      "label": "Diary_02",
+      "en": "The traveling merchant's hood is {{0:3:0000}}in the\nright hand of the dragon that consumes\nthe Spring of Courage at Dracozu Lake{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Gezgin tüccarın başlığı, {{0:3:0000}}Dracozu\nGölü'ndeki Cesaret Pınarı'nı yutan\nejderhanın sağ elindedir{{0:3:FFFF}}.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_03",
+      "en": "The blue garb of the hero who controlled\nthe wind and traveled the ocean is {{0:3:0000}}where\nthe Menoat River was born{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Rüzgara hükmedip okyanusları aşan\nkahramanın mavi giysisi, {{0:3:0000}}Menoat\nNehri'nin doğduğu yerdedir{{0:3:FFFF}}.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_04",
+      "en": "The helm of the self-proclaimed King of\nShadows is {{0:3:0000}}in the swamp of the valley\nof dead trees, south of Dueling Peaks{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Kendini Gölgelerin Kralı ilan eden kişinin\nmiğferi, {{0:3:0000}}Düello Zirveleri'in güneyindeki\nkurumuş ağaçlar vadisinin bataklığındadır{{0:3:FFFF}}.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_05",
+      "en": "The evil spirit's armor set is hidden\nwithin {{0:3:0000}}Faron's sea of trees{{0:3:FFFF}}.\n\nFind these pieces {{0:3:0000}}at the highest of three\nwaterfalls north of Lake Floria{{0:3:FFFF}}...\n\n{{0:3:0000}}at the bridge between small waterfalls\nover Floria River{{0:3:FFFF}}...\n\nand {{0:3:0000}}at the broken stone bird\nof Ebara Forest{{0:3:FFFF}}.{{1:5:0200030004000002}}\n",
+      "tr": "Kötü ruhun zırh takımı, {{0:3:0000}}Faron'un ağaç\ndenizinde{{0:3:FFFF}} gizlidir.\n\nBu parçaları {{0:3:0000}}Floria Gölü'nün kuzeyindeki\nüç şelalenin en yükseğinde{{0:3:FFFF}}...\n\n{{0:3:0000}}Floria Nehri üzerindeki küçük\nşelalelerin arasındaki köprüde{{0:3:FFFF}}...\n\nve {{0:3:0000}}Ebara Ormanı'ndaki kırık taş\nkuşun yanında{{0:3:FFFF}} bulabilirsin.{{1:5:0200030004000002}}\n"
+    },
+    {
+      "label": "Diary_06",
+      "en": "\"EX 2\" is all that's written on the\nlast page. What could it mean?{{1:4:030004000001}}",
+      "tr": "Son sayfada yalnızca \"EX 2\" yazıyor.\nNe anlama geliyor olabilir?{{1:4:030004000001}}"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "file": "QuestMsg/QL_BalladOfHeroGerudo.msbt",
+  "entries": [
+    {
+      "label": "QL_BalladOfHeroGerudo_Name",
+      "en": "EX Champion Urbosa's Song",
+      "tr": "EX Şampiyon Urbosa'nın Şarkısı"
+    },
+    {
+      "label": "QL_BalladOfHeroGerudo_Desc",
+      "en": "The scattered One-Hit Obliterator led you to a\nlocation where a stone monument with a map of\ntrials appeared. Kass's song seems related...\n\nOne, {{0:3:0000}}fight the brute of the sand{{0:3:FFFF}}.\nTwo, {{0:3:0000}}chase rings upon the land{{0:3:FFFF}}.\nThree, {{0:3:0000}}throw the orb underground{{0:3:FFFF}}.\nChampion, trials abound!\n\nYou still have {{0:3:0000}}three{{0:3:FFFF}} trials to complete.",
+      "tr": "Dağılan Tek Vuruşta Yok Edici seni, üzerinde\nsınav haritası bulunan bir taş anıtın yükseldiği\nyere götürdü. Kass'ın şarkısı bununla ilgili\nolmalı...\n\nBir, {{0:3:0000}}kumun azmanıyla çarpış{{0:3:FFFF}}.\nİki, {{0:3:0000}}toprakta halkalarla yarış{{0:3:FFFF}}.\nÜç, {{0:3:0000}}küreyi yerin dibine at{{0:3:FFFF}}.\nŞampiyon, sınavlar sıralanır kat kat!\n\nTamamlaman gereken {{0:3:0000}}üç{{0:3:FFFF}} sınav kaldı."
+    },
+    {
+      "label": "QL_BalladOfHeroGerudo_Seek1stDungeon",
+      "en": "The scattered One-Hit Obliterator led you to a\nlocation where a stone monument with a map of\ntrials appeared. Kass's song seems related...\n\nOne, {{0:3:0000}}fight the brute of the sand{{0:3:FFFF}}.\nTwo, {{0:3:0000}}chase rings upon the land{{0:3:FFFF}}.\nThree, {{0:3:0000}}throw the orb underground{{0:3:FFFF}}.\nChampion, trials abound!\n\nYou still have {{0:3:0000}}two{{0:3:FFFF}} trials to complete.",
+      "tr": "Dağılan Tek Vuruşta Yok Edici seni, üzerinde\nsınav haritası bulunan bir taş anıtın yükseldiği\nyere götürdü. Kass'ın şarkısı bununla ilgili\nolmalı...\n\nBir, {{0:3:0000}}kumun azmanıyla çarpış{{0:3:FFFF}}.\nİki, {{0:3:0000}}toprakta halkalarla yarış{{0:3:FFFF}}.\nÜç, {{0:3:0000}}küreyi yerin dibine at{{0:3:FFFF}}.\nŞampiyon, sınavlar sıralanır kat kat!\n\nTamamlaman gereken {{0:3:0000}}iki{{0:3:FFFF}} sınav kaldı."
+    },
+    {
+      "label": "QL_BalladOfHeroGerudo_Seek2ndDungeon",
+      "en": "The scattered One-Hit Obliterator led you to a\nlocation where a stone monument with a map of\ntrials appeared. Kass's song seems related...\n\nOne, {{0:3:0000}}fight the brute of the sand{{0:3:FFFF}}.\nTwo, {{0:3:0000}}chase rings upon the land{{0:3:FFFF}}.\nThree, {{0:3:0000}}throw the orb underground{{0:3:FFFF}}.\nChampion, trials abound!\n\nYou still have {{0:3:0000}}one{{0:3:FFFF}} trial to complete.",
+      "tr": "Dağılan Tek Vuruşta Yok Edici seni, üzerinde\nsınav haritası bulunan bir taş anıtın yükseldiği\nyere götürdü. Kass'ın şarkısı bununla ilgili\nolmalı...\n\nBir, {{0:3:0000}}kumun azmanıyla çarpış{{0:3:FFFF}}.\nİki, {{0:3:0000}}toprakta halkalarla yarış{{0:3:FFFF}}.\nÜç, {{0:3:0000}}küreyi yerin dibine at{{0:3:FFFF}}.\nŞampiyon, sınavlar sıralanır kat kat!\n\nTamamlaman gereken {{0:3:0000}}bir{{0:3:FFFF}} sınav kaldı."
+    },
+    {
+      "label": "QL_BalladOfHeroGerudo_Seek3rdDungeon",
+      "en": "You completed the three trials inscribed on the\nstone monument in the Gerudo region.\n\nAfter you collected three of Naboris's Emblems,\nthe monk told you to head to the Divine Beast.\nWhat awaits you there?\n\nGo to the Divine Beast Vah Naboris\nto find out.",
+      "tr": "Gerudo bölgesindeki taş anıta kazınmış üç\nsınavı tamamladın.\n\nÜç Naboris Amblemi topladıktan sonra keşiş\nsana İlahi Canavar'a gitmeni söyledi.\nOrada seni ne bekliyor acaba?\n\nÖğrenmek için İlahi Canavar Vah Naboris'e git."
+    },
+    {
+      "label": "QL_BalladOfHeroGerudo_ToRemains",
+      "en": "When you reached Divine Beast Vah Naboris,\nyou heard the monk's voice again, and a new\ntrial began!\n\nA phantasm of Thunderblight Ganon, born from\nyour own memories and fears, appeared to\nchallenge your resolve.\n\nComplete the trial using {{0:3:0000}}only the tools provided{{0:3:FFFF}}!",
+      "tr": "İlahi Canavar Vah Naboris'e ulaştığında\nkeşişin sesini yeniden duydun ve yeni bir\nsınav başladı!\n\nKendi anılarından ve korkularından doğan bir\nYıldırım Laneti Ganon hayaleti, kararlılığını\nsınamak için karşına dikildi.\n\nSınavı {{0:3:0000}}yalnızca verilen teçhizatla{{0:3:FFFF}} tamamla!"
+    },
+    {
+      "label": "QL_BalladOfHeroGerudo_Finish",
+      "en": "You defeated the phantasm of Thunderblight\nGanon, which was born from your own\nmemories and fears.\n\nKass's composition, entitled {{0:3:0000}}Champion Urbosa's\nSong{{0:3:FFFF}}, was so true and moving that it allowed\nyou to visualize a memory from 100 years ago.\n\nBy conquering the trial, your sacred power has\nincreased and Urbosa's Fury has become more\nefficient than ever.",
+      "tr": "Kendi anılarından ve korkularından doğan\nYıldırım Laneti Ganon hayaletini yendin.\n\nKass'ın {{0:3:0000}}Şampiyon Urbosa'nın Şarkısı{{0:3:FFFF}} adlı\nbestesi öylesine içten ve dokunaklıydı ki 100\nyıl öncesine ait bir anı gözlerinin önünde\ncanlandı.\n\nSınavı aşarak kutsal gücünü artırdın; artık\nUrbosa'nın Öfkesi her zamankinden daha hızlı\ndoluyor."
+    }
+  ]
+}

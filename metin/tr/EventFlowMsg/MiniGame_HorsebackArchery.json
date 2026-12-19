@@ -1,0 +1,375 @@
+{
+  "file": "EventFlowMsg/MiniGame_HorsebackArchery.msbt",
+  "entries": [
+    {
+      "label": "Initial",
+      "en": "{{3:1:0000}}Hello there, young man.{{5:0}} I can tell just\nby looking that you're a trained warrior.{{0:4}}But tell me this:{{5:0}} How confident are you\nin your ability to fight on horseback?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Merhaba delikanlı.{{5:0}} Bakışlarından\neğitimli bir savaşçı olduğun belli.{{0:4}}Peki şunu söyle bana:{{5:0}} At sırtında\ndövüşme becerine ne kadar güveniyorsun?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Rain",
+      "en": "{{3:1:0000}}Training on a rainy day like this can be\nharsh, but it'll do you a world of good\nto tough it out.",
+      "tr": "{{3:1:0000}}Böyle yağmurlu bir günde talim yapmak\nzor olabilir ama buna katlanmak sana\nçok şey katar."
+    },
+    {
+      "label": "Sleep",
+      "en": "{{3:1:0510}}Hm?{{5:1}} You sure are a night owl,\naren't you?{{5:1}}",
+      "tr": "{{3:1:0510}}Hm?{{5:1}} Tam bir gece kuşusun, değil mi?{{5:1}}"
+    },
+    {
+      "label": "0000",
+      "en": "Pretty confident.",
+      "tr": "Oldukça güveniyorum."
+    },
+    {
+      "label": "0001",
+      "en": "Uh, not too confident.",
+      "tr": "Şey, pek güvenmiyorum."
+    },
+    {
+      "label": "0002",
+      "en": "I'm in a hurry...",
+      "tr": "Acelem var..."
+    },
+    {
+      "label": "0000_00",
+      "en": "{{3:1:0506}}Yeah? {{5:0}}You got the skills to back that\nconfidence up?{{0:4}}Nothing's more dangerous than a man\nwho thinks he can handle the worst, only\nto fall apart when the time comes.\nWhat do you think?{{5:1}} Are you confident\nenough to {{0:3:0000}}prove you got the right stuff{{0:3:FFFF}}?{{1:5:0300040005000002}}",
+      "tr": "{{3:1:0506}}Öyle mi?{{5:0}} Bu özgüvenin altını\ndolduracak hünerin var mı bakalım?{{0:4}}Kendini her şeye hazır sanıp da iş\nciddiye binince dağılan adamdan daha\ntehlikelisi yoktur.\nNe dersin?{{5:1}} {{0:3:0000}}Hünerini kanıtlayacak{{0:3:FFFF}}\nkadar güveniyor musun kendine?{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "0000_01",
+      "en": "{{3:1:0000}}Young man...{{5:1}}are you looking to {{0:3:0000}}drill{{0:3:FFFF}}?{{1:5:0300060005000002}}",
+      "tr": "{{3:1:0000}}Delikanlı...{{5:1}} {{0:3:0000}}Talim{{0:3:FFFF}} yapmak ister\nmisin?{{1:5:0300060005000002}}"
+    },
+    {
+      "label": "0003",
+      "en": "Sure, I'm game.",
+      "tr": "Elbette, varım."
+    },
+    {
+      "label": "0004",
+      "en": "Prove it how?",
+      "tr": "Nasıl kanıtlayacağım?"
+    },
+    {
+      "label": "0005",
+      "en": "I've nothing to prove.",
+      "tr": "Kanıtlayacak bir şeyim yok."
+    },
+    {
+      "label": "0001_00",
+      "en": "{{3:1:0510}}Hm...{{5:1}} I don't like the sound of that.\nThe monsters out this way are strong\ncritters.\nYou're sure you don't want to {{0:3:0000}}drill{{0:3:FFFF}} with\nme some?{{1:5:0300060005000002}}",
+      "tr": "{{3:1:0510}}Hm...{{5:1}} Bu hoşuma gitmedi. Bu\ntaraflardaki canavarlar hayli güçlüdür.\n\nBenimle biraz {{0:3:0000}}talim{{0:3:FFFF}} yapmak istemediğine\nemin misin?{{1:5:0300060005000002}}"
+    },
+    {
+      "label": "0006",
+      "en": "How do you mean?",
+      "tr": "Nasıl bir talim?"
+    },
+    {
+      "label": "0002_00",
+      "en": "{{3:1:030C}}My apologies, then. {{5:0}}I didn't mean to\nspeak out of turn. {{5:1}}Happy trails and\nstraight shooting, young man.",
+      "tr": "{{3:1:030C}}Kusura bakma o zaman.{{5:0}} Haddimi aşmak\nistemedim.{{5:1}} Yolun açık, okun keskin\nolsun delikanlı."
+    },
+    {
+      "label": "GameInit_00",
+      "en": "{{3:1:0000}}They say youth breeds impulsiveness,\nbut it's that kind of quick certainty that'll\nsave your hide.{{5:1}} Maybe someday soon.",
+      "tr": "{{3:1:0000}}Gençlik tez canlı olur derler, ama\ninsanın hayatını kurtaran da o çabuk\nkararlılıktır.{{5:1}} Belki başka zaman."
+    },
+    {
+      "label": "GameInit_01",
+      "en": "{{3:1:0000}}Now...{{5:1}}I'm loath to ask, but would you\nmind forking over {{0:3:0000}}20 rupees {{0:3:FFFF}}to cover\nsome of my costs?{{1:4:09000A000001}}",
+      "tr": "{{3:1:0000}}Şimdi...{{5:1}} İstemekten pek hoşlanmam\nama masraflarımı karşılamak için\n{{0:3:0000}}20 rupi{{0:3:FFFF}} verir misin?{{1:4:09000A000001}}"
+    },
+    {
+      "label": "0009",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "0010",
+      "en": "Nothing doing.",
+      "tr": "Olmaz."
+    },
+    {
+      "label": "GameInit_02",
+      "en": "{{3:1:0000}}Much obliged, young man.{{5:1}} I guarantee\nmy {{0:3:0000}}drills {{0:3:FFFF}}are worth twice what you pay.",
+      "tr": "{{3:1:0000}}Eyvallah delikanlı.{{5:1}} Bu {{0:3:0000}}talimlerin{{0:3:FFFF}}\nverdiğin paranın iki katına değeceğine\nsöz veriyorum."
+    },
+    {
+      "label": "GameInit_04",
+      "en": "{{3:1:0B10}}Young man... {{5:0}}A straight shooter checks\nhis wallet before he antes up, not after.{{5:1}}\nSort yourself out, and come back later.",
+      "tr": "{{3:1:0B10}}Delikanlı...{{5:0}} İşini bilen adam kesesine\nsonradan değil, baştan bakar.{{5:1}}\nParanı denkleştir de sonra gel."
+    },
+    {
+      "label": "GameInit_05",
+      "en": "{{3:1:0000}}This here's a service I'm happy to\nprovide, but I can't do it for free.{{5:1}}\nDon't judge a man for his needs.",
+      "tr": "{{3:1:0000}}Bu hizmeti vermekten mutluluk duyarım\nama bedavaya yapamam.{{5:1}} Benim de\nmasraflarım var, kusura bakma."
+    },
+    {
+      "label": "Explanation_00",
+      "en": "{{3:1:0006}}Ever heard of {{0:3:0000}}horseback archery{{0:3:FFFF}}?{{5:1}} They\ninvented it way out east somewhere.{{0:4}}It takes a lot of coordination to shoot\ntargets with a bow and arrow from the\nback of a galloping horse.\nI expect you'll run into mounted\nvarmints now and again, so this'll be a\ngood way to get some practice in.",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Atlı okçuluğu{{0:3:FFFF}} hiç duydun mu?{{5:1}}\nÇok uzaklarda, doğuda icat edilmiş.{{0:4}}Dörtnala giden atın sırtından okla\nhedef vurmak ciddi bir uyum gerektirir.\n\nYolculuğunda atlı haydutlara rastlarsın\nelbet, bu talim bunun için harika bir\nhazırlık olur."
+    },
+    {
+      "label": "Explanation_01",
+      "en": "{{3:1:0000}}Tell you what...{{5:1}} You break {{0:3:0000}}more than 20{{0:3:FFFF}}\ntargets, and I'll hand over my {{0:3:0000}}horse gear{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Bak ne diyeceğim...{{5:1}} {{0:3:0000}}20'den fazla{{0:3:FFFF}}\nhedef vurursan sana kendi {{0:3:0000}}at koşum\ntakımımı{{0:3:FFFF}} vereceğim."
+    },
+    {
+      "label": "Explanation_02",
+      "en": "{{3:1:0000}}Tell you what...{{5:1}} You break {{0:3:0000}}more than 23{{0:3:FFFF}}\ntargets, and I'll hand over my {{0:3:0000}}horse gear{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Bak ne diyeceğim...{{5:1}} {{0:3:0000}}23'ten fazla{{0:3:FFFF}}\nhedef vurursan sana kendi {{0:3:0000}}at koşum\ntakımımı{{0:3:FFFF}} vereceğim."
+    },
+    {
+      "label": "Re_ask",
+      "en": "{{3:1:0000}}So I'll ask you again.{{5:1}} Don't you want\na chance to prove you're not all talk?{{1:5:0700080005000002}}",
+      "tr": "{{3:1:0000}}O halde tekrar sorayım.{{5:1}} Lafının eri\nolduğunu kanıtlamak istemez misin?{{1:5:0700080005000002}}"
+    },
+    {
+      "label": "0007",
+      "en": "I do.",
+      "tr": "İsterim."
+    },
+    {
+      "label": "0008",
+      "en": "Go over it again.",
+      "tr": "Bir daha anlat."
+    },
+    {
+      "label": "GameInit_06",
+      "en": "{{3:1:000B}}Good thinking.{{5:1}} Keep it up and you might\nlive to be my age.",
+      "tr": "{{3:1:000B}}Aferin.{{5:1}} Böyle devam edersen benim\nyaşıma kadar yaşayabilirsin."
+    },
+    {
+      "label": "NoHouse",
+      "en": "{{3:1:0B00}}Now...{{5:0}}for a young man interested in\nhorseback archery, you seem to be in\nwant of a horse. {{5:1}}That's no way to {{0:3:0000}}drill{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Yalnız...{{5:0}} Atlı okçuluğa meraklı bir\ndelikanlıya göre atın eksik gibi.{{5:1}}\nBöyle {{0:3:0000}}talim{{0:3:FFFF}} olmaz."
+    },
+    {
+      "label": "WildHouse_00",
+      "en": "{{3:1:0B00}}Hm...{{5:0}} That horse of yours doesn't look\n{{0:3:0000}}registered{{0:3:FFFF}} to me. Can't have you {{0:3:0000}}drill{{0:3:FFFF}}\non an unregistered horse.\nAny ideas?{{1:4:0B000C000002}}",
+      "tr": "{{3:1:0B00}}Hm...{{5:0}} Altındaki at {{0:3:0000}}kayıtlı{{0:3:FFFF}} değil gibi\nduruyor. Kayıtsız bir atla {{0:3:0000}}talim{{0:3:FFFF}}\nyapmana izin veremem.\nNe yapmayı düşünüyorsun?{{1:4:0B000C000002}}"
+    },
+    {
+      "label": "0011",
+      "en": "I'll register this one.",
+      "tr": "Bu atı kayıt ettireceğim."
+    },
+    {
+      "label": "0012",
+      "en": "I'll call my own horse.",
+      "tr": "Kendi atımı çağıracağım."
+    },
+    {
+      "label": "MyHouse_00",
+      "en": "{{3:1:0104}}Suit yourself. {{5:0}}We'll see how well you and\nyour horse act as a team on the field.",
+      "tr": "{{3:1:0104}}Sen bilirsin.{{5:0}} Bakalım atınla meydanda\nne kadar uyumlu bir ekipsiniz."
+    },
+    {
+      "label": "Register_00",
+      "en": "{{3:1:010B}}Sounds like the right call to me.",
+      "tr": "{{3:1:010B}}Bence de en doğrusu bu."
+    },
+    {
+      "label": "Register_01",
+      "en": "{{3:1:0000}}Head down that path there, and you\nought to come across a {{0:3:0000}}stable{{0:3:FFFF}}.{{0:4}}They'll {{0:3:0000}}register{{0:3:FFFF}} your horse for you so\nyou can come back and drill here.",
+      "tr": "{{3:1:0000}}Şu patikadan aşağı inersen karşına bir\n{{0:3:0000}}ahır{{0:3:FFFF}} çıkacak.{{0:4}}Orada atını {{0:3:0000}}kayıt ettirip{{0:3:FFFF}} buraya talim\nyapmaya dönebilirsin."
+    },
+    {
+      "label": "Accompany_00",
+      "en": "I'd agree that training with your trusty\nhorse is a smart move anytime.",
+      "tr": "Sadık atınla birlikte talim yapmak\nher zaman akıllıca bir karardır."
+    },
+    {
+      "label": "Accompany_01",
+      "en": "{{3:1:0000}}Head down that path there, and you\nought to come across a {{0:3:0000}}stable{{0:3:FFFF}}.{{5:1}} Fetch\nyour steed from them if you got one.",
+      "tr": "{{3:1:0000}}Şu patikadan aşağı inersen karşına bir\n{{0:3:0000}}ahır{{0:3:FFFF}} çıkacak.{{5:1}} Kayıtlı atın varsa\noradan alabilirsin."
+    },
+    {
+      "label": "Accompany_02",
+      "en": "Get a horse, mount up, then come talk\nto me {{0:3:0000}}while you're riding high in the\nsaddle{{0:3:FFFF}}.",
+      "tr": "Bir at bul, eyere yerleş, sonra gelip\n{{0:3:0000}}atının sırtındayken{{0:3:FFFF}} konuş benimle."
+    },
+    {
+      "label": "GameReady_00",
+      "en": "{{3:1:0000}}All right. {{5:0}}Then c'mere, young man.",
+      "tr": "{{3:1:0000}}Pekala.{{5:0}} Gel bakalım delikanlı."
+    },
+    {
+      "label": "GameReady_05",
+      "en": "{{3:1:0004}}I'll explain a bit before we get started.",
+      "tr": "{{3:1:0004}}Başlamadan önce biraz anlatayım."
+    },
+    {
+      "label": "GameReady_06",
+      "en": "{{3:1:0000}}You need a refresher on how this drill\nworks?{{1:4:110012000002}}",
+      "tr": "{{3:1:0000}}Talimin kurallarını tekrar dinlemek\nister misin?{{1:4:110012000002}}"
+    },
+    {
+      "label": "GameReady_01",
+      "en": "{{3:1:0000}}You see the {{0:3:0000}}targets {{0:3:FFFF}}floating out there?{{5:0}}\nI'll judge your skill by {{0:3:0000}}how many of 'em\nyou pop with your arrows{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}İleride havada süzülen {{0:3:0000}}hedefleri{{0:3:FFFF}}\ngörüyor musun?{{5:0}} Hünerini, {{0:3:0000}}oklarınla\nkaç tanesini vurduğuna{{0:3:FFFF}} bakıp ölçeceğim."
+    },
+    {
+      "label": "GameReady_02",
+      "en": "{{3:1:0000}}Don't you worry about when time's up.{{5:0}}\nI'll let you know.{{5:0}} Until then, ride hard\nand shoot straight.\nSuppose this goes without saying,\nbut you get off your horse, and we're\ndone here.\nNo way to practice shooting from\nhorseback when you're standing around\non foot, after all.",
+      "tr": "{{3:1:0000}}Sürenin ne zaman dolacağını dert etme.{{5:0}}\nBen haber veririm.{{5:0}} O zamana kadar hızlı\nsür, isabetli at.\nSöylememe bile gerek yok ama atından\ninersen talim biter.\n\nNe de olsa yerde yürürken atlı okçuluk\nçalışılmaz."
+    },
+    {
+      "label": "GameReady_04",
+      "en": "{{3:1:0004}}Figure I've said my piece now.{{5:0}} Time we\ngot started.{{5:1}} Best of luck, young man.",
+      "tr": "{{3:1:0004}}Diyeceklerim bu kadar.{{5:0}} Başlama vakti\ngeldi.{{5:1}} Bol şans delikanlı."
+    },
+    {
+      "label": "GameReady_07",
+      "en": "{{3:1:0000}}Figure it's time we got started. {{5:0}}Best of\nluck, young man.",
+      "tr": "{{3:1:0000}}Başlama vakti geldi.{{5:0}} Bol şans\ndelikanlı."
+    },
+    {
+      "label": "Halt_00",
+      "en": "{{3:1:0006}}Hm? {{5:0}}What's the matter?{{1:4:0D000E000001}}",
+      "tr": "{{3:1:0006}}Hm?{{5:0}} Bir sorun mu var?{{1:4:0D000E000001}}"
+    },
+    {
+      "label": "Halt_01",
+      "en": "{{3:1:0B00}}That's fair.{{5:0}} Course, you won't get your\nmoney back, if that's what you're after.\nStill planning to quit?{{1:4:0F0010000001}}",
+      "tr": "{{3:1:0B00}}Anladım.{{5:0}} Tabii paranı geri alamazsın,\nonu baştan söyleyeyim.\nYine de bırakmak istiyor musun?{{1:4:0F0010000001}}"
+    },
+    {
+      "label": "Halt_02",
+      "en": "{{3:1:0000}}Good.{{5:0}} No one likes a quitter. {{5:1}}There's\nstill time, so ride hard and shoot straight.",
+      "tr": "{{3:1:0000}}Güzel.{{5:0}} Pes edenleri kimse sevmez.{{5:1}}\nHala vaktin var, hızlı sür ve isabetli at."
+    },
+    {
+      "label": "Halt_03",
+      "en": "{{3:1:0900}}I suppose you have your reasons.{{5:1}}\nHope to see you again someday.",
+      "tr": "{{3:1:0900}}Kendince sebeplerin vardır elbet.{{5:1}}\nBir gün yine görüşmek dileğiyle."
+    },
+    {
+      "label": "0013",
+      "en": "I want to quit.",
+      "tr": "Bırakmak istiyorum."
+    },
+    {
+      "label": "0014",
+      "en": "It's nothing.",
+      "tr": "Bir şey yok."
+    },
+    {
+      "label": "0015",
+      "en": "Yeah, I quit anyway.",
+      "tr": "Evet, yine de bırakıyorum."
+    },
+    {
+      "label": "0016",
+      "en": "Fine, I'll keep going.",
+      "tr": "Tamam, devam edeceğim."
+    },
+    {
+      "label": "GameEnd",
+      "en": "{{3:1:0000}}Hold it!{{5:1}} Head on back here.",
+      "tr": "{{3:1:0000}}Dur bakalım!{{5:1}} Buraya gel."
+    },
+    {
+      "label": "GameResult_00_00",
+      "en": "{{3:1:0900}}Hm... You only hit {{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}}{{0:3:FFFF}}...{{5:1}}\nNothing to write home about.{{0:4}}Might want to shoot from {{0:3:0000}}a trot{{0:3:FFFF}} some\nmore before you jump straight into\nfiring at a gallop.",
+      "tr": "{{3:1:0900}}Hm... Sadece {{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}}{{0:3:FFFF}} hedef...{{5:1}}\nPek övünülecek bir sonuç değil.{{0:4}}Dörtnala atış yapmaya geçmeden önce\n{{0:3:0000}}tırısta{{0:3:FFFF}} biraz daha çalışsan iyi olur."
+    },
+    {
+      "label": "GameResult_01_00",
+      "en": "{{3:1:0B00}}Hm... Well, you hit {{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}}{{0:3:FFFF}}...{{5:1}}\nNot bad, but I'm not rightly convinced\nyou're ready to raise the stakes.\nHitting your mark at a gallop is no small\npotatoes. {{5:0}}Make sure to {{0:3:0000}}keep your eye {{0:3:FFFF}}on\nthe target.\nHere's a reward for seeing it through.{{5:0}}\nKeep drilling and you'll get it.",
+      "tr": "{{3:1:0B00}}Hm... {{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}}{{0:3:FFFF}} hedef vurdun...{{5:1}}\nFena değil ama çıtayı yükseltmeye\nhazır olduğundan pek emin değilim.\nDörtnala giderken hedef vurmak kolay\ndeğildir.{{5:0}} {{0:3:0000}}Gözünü hedeften{{0:3:FFFF}} ayırma.\n\nSonuna kadar getirdiğin için al bu\nödülü.{{5:0}} Talime devam edersen çözersin."
+    },
+    {
+      "label": "GameResult_02_00",
+      "en": "{{3:1:0700}}Hm...{{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}} targets{{0:3:FFFF}}...{{5:1}}\nYou've got some fire in you, young man.{{0:4}}The best archers say {{0:3:0000}}targets seem to\nfreeze when they concentrate on them{{0:3:FFFF}}{{5:0}}.\nI think you could reach that level too.\n{{3:1:0001}}Here's a gift to help you on your travels.{{5:1}}\nHope you find a good use for it.",
+      "tr": "{{3:1:0700}}Hm... {{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}} hedef{{0:3:FFFF}}...{{5:1}}\nİçinde cevher varmış delikanlı.{{0:4}}En usta okçular, {{0:3:0000}}odaklandıklarında\nhedeflerin donmuş gibi göründüğünü{{0:3:FFFF}}{{5:0}}\nsöyler. Sen de o seviyeye çıkabilirsin.\n{{3:1:0001}}Yolculuğunda işine yarasın diye bu\nhediyeyi kabul et.{{5:1}} Güle güle kullan."
+    },
+    {
+      "label": "GameResult_03_00",
+      "en": "{{3:1:0A00}}Hm...{{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}} targets{{0:3:FFFF}}...{{5:1}}\nIt's been a dog's age since I've seen\nsuch talent in someone so young.\nWhat do you mean you're not that\nyoung? {{5:0}}Over 100 years old? {{5:1}}Go ahead,\npull the other one.\n{{3:1:0001}}Anyway, this gift is my thanks for putting\non a good show.{{5:1}} I'm past needing it,\nand I think you should have it.",
+      "tr": "{{3:1:0A00}}Hm... {{0:3:0000}}{{5:0}}{{2:14:50004D0069006E006900470061006D0065005F0048006F007200730065006200610063006B0041007200630068006500720079005F0042007200650061006B005400610072006700650074004E0075006D000000}} hedef{{0:3:FFFF}}...{{5:1}}\nBu kadar genç birinde böylesi bir\nyetenek görmeyeli yıllar oldu.\nNe demek o kadar genç değilim?{{5:0}}\n100 yaşını geçtin mi?{{5:1}} Hadi oradan,\nbeni mi kandırıyorsun?\n{{3:1:0001}}Neyse, bu hediye o müthiş gösterin\niçin teşekkürüm olsun.{{5:1}} Benim artık\nihtiyacım yok, sende kalsın."
+    },
+    {
+      "label": "AskAgain",
+      "en": "{{3:1:0000}}Well? {{5:0}}You want to {{0:3:0000}}drill {{0:3:FFFF}}some more?{{1:4:030002000001}}",
+      "tr": "{{3:1:0000}}Ee?{{5:0}} Biraz daha {{0:3:0000}}talim{{0:3:FFFF}} yapmak ister\nmisin?{{1:4:030002000001}}"
+    },
+    {
+      "label": "AskAgain_00",
+      "en": "{{3:1:0000}}The price hasn't gone down any—\n{{0:3:0000}}20 rupees{{0:3:FFFF}}, same as ever. That fine\nwith you?{{1:4:09000A000001}}",
+      "tr": "{{3:1:0000}}Fiyat değişmedi, her zamanki gibi\n{{0:3:0000}}20 rupi{{0:3:FFFF}}. Uygun mu?{{1:4:09000A000001}}"
+    },
+    {
+      "label": "AskAgain_01",
+      "en": "{{3:1:0000}}Don't be a stranger, young man.{{5:1}}\nI'll be waiting here for you, come wind\nor storm.",
+      "tr": "{{3:1:0000}}Arayı açma delikanlı.{{5:1}} Yağmur çamur\ndemeden burada bekliyor olacağım."
+    },
+    {
+      "label": "WhenFallFromHorse_01",
+      "en": "{{3:1:0604}}You and your horse are something else.{{5:0}}\nPromise me you won't get careless.",
+      "tr": "{{3:1:0604}}Atınla sen bambaşkasınız.{{5:0}} Sakın\ndikkatsiz davranma, söz ver."
+    },
+    {
+      "label": "New",
+      "en": "{{3:1:0000}}I'll go fix up the targets. {{5:0}}Shouldn't\nbe long.",
+      "tr": "{{3:1:0000}}Gidip hedefleri yenileyeyim.{{5:0}}\nUzun sürmez."
+    },
+    {
+      "label": "New_00",
+      "en": "{{3:1:0004}}All done now.{{5:0}} Let's get drilling again.",
+      "tr": "{{3:1:0004}}Tamamdır.{{5:0}} Hadi yeniden talime\nbaşlayalım."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0000}}Can't drill without a {{0:3:0000}}bow and arrows{{0:3:FFFF}}.{{5:0}}\nI'd think that's just common sense.{{0:4}}If you need some, I can sell you a few\nof mine. Or I'm open for any sort of\nbusiness! What do you say?{{1:5:1300140015000002}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Yay ve ok{{0:3:FFFF}} olmadan talim yapılmaz.{{5:0}}\nBunu söylememe bile gerek yok.{{0:4}}Lazımsa elimdekilerden biraz\nsatabilirim. Başka türlü alışverişe\nde açığım! Ne dersin?{{1:5:1300140015000002}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}Anything else you need?{{1:5:1300140015000002}}",
+      "tr": "{{3:1:0000}}Başka bir şeye ihtiyacın var mı?{{1:5:1300140015000002}}"
+    },
+    {
+      "label": "Near00",
+      "en": "Can't miss my drills today.",
+      "tr": "Bugünkü talimi aksatmamalı."
+    },
+    {
+      "label": "Near01",
+      "en": "*snore...*",
+      "tr": "*horultu...*"
+    },
+    {
+      "label": "Near02",
+      "en": "Do your worst, rain.",
+      "tr": "Yağ bakalım yağmur, elinden geleni yap."
+    },
+    {
+      "label": "0017",
+      "en": "Not really.",
+      "tr": "Pek sayılmaz."
+    },
+    {
+      "label": "0018",
+      "en": "That would be nice.",
+      "tr": "İyi olur."
+    },
+    {
+      "label": "0019",
+      "en": "I'll buy.",
+      "tr": "Satın alacağım."
+    },
+    {
+      "label": "0020",
+      "en": "I'll sell.",
+      "tr": "Satacağım."
+    },
+    {
+      "label": "0021",
+      "en": "I'm fine, thanks.",
+      "tr": "İyiyim, sağ ol."
+    }
+  ]
+}

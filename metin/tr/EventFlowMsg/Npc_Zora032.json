@@ -1,0 +1,280 @@
+{
+  "file": "EventFlowMsg/Npc_Zora032.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near02",
+      "en": "Everything is fine here.",
+      "tr": "Burada her şey yolunda."
+    },
+    {
+      "label": "near03",
+      "en": "All is as it should be.",
+      "tr": "Her şey olması gerektiği gibi."
+    },
+    {
+      "label": "near04",
+      "en": "No problems here.",
+      "tr": "Burada sorun yok."
+    },
+    {
+      "label": "near05",
+      "en": "Nothing to report.",
+      "tr": "Vukuat yok."
+    },
+    {
+      "label": "near06",
+      "en": "All clear, sir.",
+      "tr": "Her şey yolunda komutanım."
+    },
+    {
+      "label": "0000",
+      "en": "Thank you.",
+      "tr": "Teşekkürler."
+    },
+    {
+      "label": "0001",
+      "en": "See you around.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0002",
+      "en": "Zora?",
+      "tr": "Zora!"
+    },
+    {
+      "label": "0003",
+      "en": "It's true.",
+      "tr": "Doğrudur."
+    },
+    {
+      "label": "0004",
+      "en": "You're wrong.",
+      "tr": "Yanılıyorsun."
+    },
+    {
+      "label": "0005",
+      "en": "I was sleeping.",
+      "tr": "Uyuyordum."
+    },
+    {
+      "label": "0006",
+      "en": "Umm...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0007",
+      "en": "King Dorephan?",
+      "tr": "Kral Dorephan mı?"
+    },
+    {
+      "label": "0008",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0009",
+      "en": "Mipha?",
+      "tr": "Mipha mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0610}}I must ask something of you, traveler.{{5:2}}\nIf you know it, speak it now. What is\nthe Big Bad Bazz Brigade password?\nFluffy white clouds!{{5:2}}\nClear blue...{{1:10:020001CD}}",
+      "tr": "{{3:1:0610}}Sana bir şey sormalıyım gezgin.{{5:2}}\nBiliyorsan hemen söyle. Yaman Bazz\nTugayı'nın parolası nedir?\nPamuk gibi beyaz bulutlar!{{5:2}}\nBerrak mavi...{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:070B}}Yes! There is no mistaking it! {{5:2}}You are,\nindeed, the real Master Link!{{1:4:030004000002}}",
+      "tr": "{{3:1:070B}}Evet! Hiç şüphe yok! {{5:2}}Sen gerçekten de\nhakiki Efendi Link'sin!{{1:4:030004000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0709}}I knew it! {{5:2}}The only people who know\nthat password {{5:0}}are members of the\nBig Bad Bazz Brigade!",
+      "tr": "{{3:1:0709}}Biliyordum! {{5:2}}Bu parolayı bilen tek kişiler{{5:0}}\nYaman Bazz Tugayı'nın üyeleridir!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0709}}Nope! {{5:2}}The only people who know\nthat password are members of the\nBig Bad Bazz Brigade!",
+      "tr": "{{3:1:0709}}Hayır efendim! {{5:2}}Bu parolayı bilen tek kişiler\nYaman Bazz Tugayı'nın üyeleridir!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0510}}That said, you haven't changed at all...{{5:0}}\nBut what have you been doing for the\nlast 100 years?{{1:4:050006000002}}",
+      "tr": "{{3:1:0510}}Gelgelelim hiç değişmemişsin...{{5:0}}\nPeki son 100 yıldır ne yapıyordun?{{1:4:050006000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0014}}As though you could sleep for that long.\nHmph.",
+      "tr": "{{3:1:0014}}Sanki o kadar uzun süre uyuyabilirmişsin gibi.\nHıh."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0010}}Special circumstances, I take it?{{5:2}}\nWell, I suppose a lot has happened\nin the last 100 years.",
+      "tr": "{{3:1:0010}}Özel bir durum var sanırım?{{5:2}}\nEh, son 100 yılda çok şey yaşandı tabii."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Anyway... I am glad to see you here,\nMaster Link.{{5:2}} {{0:3:0200}}Zora's Domain{{0:3:FFFF}} is in dire\nneed {{5:0}}of a brave Hylian like yourself.\nI would ask that you meet with\n{{0:3:0000}}King Dorephan {{0:3:FFFF}}upstairs.\nRight away, please.",
+      "tr": "{{3:1:0001}}Her neyse... Seni burada gördüğüme sevindim\nEfendi Link.{{5:2}} {{0:3:0200}}Zora Diyarı'nın{{0:3:FFFF}} senin gibi{{5:0}}\ncesur bir Hylianya acilen ihtiyacı var.\nÜst kattaki {{0:3:0000}}Kral Dorephan {{0:3:FFFF}}ile görüşmeni\nrica ediyorum.\nVakit kaybetmeden lütfen."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0006}}What's the matter, Master Link?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}",
+      "tr": "{{3:1:0006}}Sorun nedir Efendi Link?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0109}}Farewell then!",
+      "tr": "{{3:1:0109}}Öyleyse hoşça kal!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}{{0:3:0000}}King Dorephan{{0:3:FFFF}} is upstairs.\n\n\nYou surely remember him, yes?{{5:0}}\nHe is Lady Mipha's father!",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Kral Dorephan{{0:3:FFFF}} üst katta.\n\n\nOnu mutlaka hatırlıyorsundur, değil mi?{{5:0}}\nLeydi Mipha'nın babası!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:010A}}Me? {{5:2}}I am Bazz.\n\n\nA hundred years ago, you frequently\ntrained me in the art of the blade.{{5:2}}\nRemember?",
+      "tr": "{{3:1:010A}}Ben mi? {{5:2}}Ben Bazz.\n\n\nYüz yıl önce bana sık sık kılıç ustalığı\neğitimi verirdin.{{5:2}} Hatırladın mı?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:030C}}However, the Demon Sergeant...{{5:0}}\nSorry, the FORMER Demon Sergeant...{{5:0}}\nWell, he is as he ever was.\nHe is, even now, training to extremes by\npoking {{0:3:0200}}shock arrows {{0:3:FFFF}}to up his tolerance.\nHe does so for Lady Mipha's sake.\nElectricity is banned for all Zora, and for\ngood reason. {{5:2}}Although he is adamant,\nI am sure even he has his limits.",
+      "tr": "{{3:1:030C}}Gelgelelim İblis Çavuş...{{5:0}}\nPardon, ESKİ İblis Çavuş...{{5:0}}\nŞey, o hala bildiğin gibi.\nŞu anda bile Leydi Mipha uğruna direncini\nartırmak için {{0:3:0200}}Elektrik Oklarını {{0:3:FFFF}}dürterek\naşırı ağır idmanlar yapıyor.\nElektrik tüm Zoralara yasaktır ve çok haklı\nbir sebebi vardır. {{5:2}}Ne kadar inatçı olsa da\nonun bile bir sınırı olduğuna eminim."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0414}}Master Link...{{5:0}} Do not tell me you have\nforgotten Lady Mipha...\n\nLady Mipha was admired by everyone\nin the domain.{{5:0}} She was the beloved\nprincess of the Zora.\n{{3:1:0510}}But then... Do you really not remember?{{5:0}}\nLady Mipha was...\n\n...\n\n\n{{3:1:0001}}Actually, I think it would be best if you\nheard this from {{0:3:0000}}King Dorephan{{0:3:FFFF}}.",
+      "tr": "{{3:1:0414}}Efendi Link...{{5:0}} Sakın bana Leydi Mipha'yı\nunuttuğunu söyleme...\n\nLeydi Mipha diyardaki herkesin hayranlık\nduyduğu biriydi.{{5:0}} Zoraların sevgili prensesiydi.\n\n{{3:1:0510}}Ama sonra... Gerçekten hatırlamıyor musun?{{5:0}}\nLeydi Mipha...\n\n...\n\n\n{{3:1:0001}}Aslında bunu {{0:3:0000}}Kral Dorephan'dan{{0:3:FFFF}} duyman\nen doğrusu olur."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B01}}{{0:2:5000}}However, if this person is the Hylian that Prince\nSidon brought, this all sounds too good to be true.\n\nI don't think it's possible, but I'd better ask just to\nbe sure...{{0:2:6400}}",
+      "tr": "{{3:1:0B01}}{{0:2:5000}}Ancak bu kişi Prens Sidon'un getirdiği Hylianysa,\nbütün bunlar gerçek olamayacak kadar iyi.\n\nMümkün olduğunu sanmıyorum ama emin olmak\niçin sorsam iyi olacak...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B01}}{{0:2:5000}}No, but Hylians don't live more than 100 years...{{5:2}}\nI'd better ask, just to be sure...{{0:2:6400}}",
+      "tr": "{{3:1:0B01}}{{0:2:5000}}Yok canım, Hylianlar 100 yıldan fazla yaşamaz ki...{{5:2}}\nYine de emin olmak için sorayım...{{0:2:6400}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}Oh! And thanks to you, my father...{{5:0}}\nthe Demon Sergeant Seggin...{{5:0}}\nis also in good health.",
+      "tr": "{{3:1:0001}}Ha! Sayende babamın...{{5:0}}\nİblis Çavuş Seggin'in de...{{5:0}}\nsağlığı gayet yerinde."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0012}}This really is the most relaxing place...",
+      "tr": "{{3:1:0012}}Burası gerçekten en huzurlu yer..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0010}}I am patrolling the domain.{{5:0}} I must stay\non the lookout for suspicious activity!",
+      "tr": "{{3:1:0010}}Diyarda devriye geziyorum.{{5:0}} Şüpheli\nhareketlere karşı gözümü dört açmalıyım!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0006}}That shrine...{{5:0}}it has been there forever.{{5:2}}\nI wonder who in the world made it...",
+      "tr": "{{3:1:0006}}Şu mabet...{{5:0}} kendimi bildim bileli orada.{{5:2}}\nAcaba kim inşa etti onu..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0510}}I am watching the plaza from up here...{{5:0}}\nI must make sure that no one suspicious\nis allowed through.",
+      "tr": "{{3:1:0510}}Buradan meydanı gözetliyorum...{{5:0}}\nŞüpheli hiç kimsenin geçmesine izin\nvermemeliyim."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0004}}Do you see that huge structure there?\nThat is where King Dorephan is.",
+      "tr": "{{3:1:0004}}Şuradaki devasa yapıyı görüyor musun?\nKral Dorephan orada bulunuyor."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0510}}Everyone is defenseless as they rest...{{5:0}}\nSo it is my duty to patrol the area!",
+      "tr": "{{3:1:0510}}Herkes dinlenirken savunmasızdır...{{5:0}}\nBu yüzden çevrede devriye gezmek benim görevim!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0109}}I am leaving the main gate to Rivan and\nhis daughter...so I don't have to intrude.",
+      "tr": "{{3:1:0109}}Araya girmemek için ana kapıyı Rivan ile\nkızına bırakıyorum."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:010B}}Nothing to report over here, either.{{5:0}}\nThat is good news!",
+      "tr": "{{3:1:010B}}Burada da vukuat yok.{{5:0}}\nBu iyi haber!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0006}}Master Link, do you need me\nfor something?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}",
+      "tr": "{{3:1:0006}}Efendi Link, benden bir isteğin mi var?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0006}}Is there anything else you want to ask?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}",
+      "tr": "{{3:1:0006}}Sormak istediğin başka bir şey var mı?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0006}}Now then, Master Link... {{5:0}}What do you\nneed from me?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}",
+      "tr": "{{3:1:0006}}Evet Efendi Link... {{5:0}}Benden ne istiyorsun?{{1:8:090020004E00700063005F005A006F00720061003000330032005F004D006900660061000700000008000000010000000003}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}He is the father of Princess Mipha and\nPrince Sidon.\n\n{{3:1:030C}}Princess Mipha fell to {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}...{{5:0}}\n100 years ago.\n\nIt has certainly been difficult ever since.",
+      "tr": "{{3:1:0001}}Kendisi Prenses Mipha ve Prens Sidon'un\nbabasıdır.\n\n{{3:1:030C}}Prenses Mipha, {{0:3:0000}}Felaket Ganon{{0:3:FFFF}} karşısında\ncan verdi...{{5:0}} 100 yıl önce.\n\nO günden beri işler hiç kolay olmadı."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0101}}Thanks to that, I made great progress\nwith my sword training, and now I am\ncaptain of the {{0:3:0200}}Zora's Domain{{0:3:FFFF}} guard!\n{{3:1:070A}}I am in your debt, Master Link.",
+      "tr": "{{3:1:0101}}O sayede kılıç talimimde büyük ilerleme\nkaydettim ve şimdi {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} muhafız\nbirliğinin yüzbaşısıyım!\n{{3:1:070A}}Sana minnettarım Efendi Link."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:070B}}Look at this clear sky!{{5:0}} The rain has\nstopped for the first time in a long while.\n\n{{3:1:0001}}It's clear...{{5:0}} Almost too clear!",
+      "tr": "{{3:1:070B}}Şu berrak gökyüzüne bak!{{5:0}} Uzun bir aradan\nsonra yağmur nihayet dindi.\n\n{{3:1:0001}}Hava öyle açık ki...{{5:0}} Neredeyse fazla açık!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{0:2:7D00}}{{3:1:0716}}Master Link!{{0:2:6400}}\n\n\nWho would have dreamed that the one to\nstop the {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}...\n\nwould be Master Link, who miraculously\nreappeared after {{0:3:0000}}100 years{{0:3:FFFF}}!",
+      "tr": "{{0:2:7D00}}{{3:1:0716}}Efendi Link!{{0:2:6400}}\n\n\n{{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}} durduracak kişinin...\n\n\n{{0:3:0000}}100 yıl{{0:3:FFFF}} sonra mucize eseri yeniden\nortaya çıkan Efendi Link olacağı kimin\naklına gelirdi!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0509}}I have been so angry about so much\nfor so long...{{5:0}} I simply do not know\nwhat is what anymore.",
+      "tr": "{{3:1:0509}}Uzun zamandır pek çok şeye öyle öfkeliydim ki...{{5:0}}\nArtık neyin ne olduğunu bile şaşırdım."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:030C}}As captain of the guard, that should've\nbeen my responsibility. {{5:2}}But {{0:3:0200}}shock arrows{{0:3:FFFF}}\nare the one thing I just can't handle.",
+      "tr": "{{3:1:030C}}Muhafız yüzbaşısı olarak bu sorumluluk\nbenim olmalıydı. {{5:2}}Ama {{0:3:0200}}Elektrik Okları{{0:3:FFFF}}\nbaşa çıkamadığım tek şey."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:010B}}Master Link! Thank you!",
+      "tr": "{{3:1:010B}}Efendi Link! Teşekkür ederim!"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:030C}}Father is old enough to know better\nthan to seek revenge for Lady Mipha!{{5:2}}\nI...{{5:0}}I really wish I could stop him.",
+      "tr": "{{3:1:030C}}Babam, Leydi Mipha'nın intikamının peşine\ndüşmeyecek kadar olgun bir yaşta olmalıydı!{{5:2}}\nKeşke...{{5:0}} keşke onu durdurabilseydim."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0510}}Even though {{0:3:0200}}Ruta{{0:3:FFFF}} has been appeased,\nI must not let my guard down...\n\nI must continue to serve and defend\nthis domain as I always have!",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Ruta{{0:3:FFFF}} dizginlenmiş olsa da gardımı\ndüşürmemeliyim...\n\nHer zaman olduğu gibi bu diyara hizmet\netmeye ve onu korumaya devam etmeliyim!"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0002}}Hello, and welcome!\n\n\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}} is currently searching\nfor a Hylian like you.\n\n{{0:2:5000}}{{3:1:0B10}}{{0:3:0300}}That said, this Hylian...{{5:2}} I get the feeling I've\nseen him before... Perhaps a long time ago...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0002}}Merhaba, hoş geldin!\n\n\n{{0:3:0200}}Zora Diyarı{{0:3:FFFF}} şu sıralar senin gibi bir\nHylian arıyor.\n\n{{0:2:5000}}{{3:1:0B10}}{{0:3:0300}}Gerçi bu Hylian...{{5:2}} Onu daha önce görmüşüm gibi\nbir his var içimde... Belki de çok uzun zaman önce...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk40",
+      "en": "{{0:2:5000}}{{3:1:0A01}}{{0:3:0300}}Now I remember!{{5:0}} This person is...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0A01}}{{0:3:0300}}Şimdi hatırladım!{{5:0}} Bu kişi...{{0:3:FFFF}}{{0:2:6400}}"
+    }
+  ]
+}

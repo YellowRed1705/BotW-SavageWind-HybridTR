@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage007.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}We're havin' {{0:3:0200}}seafood paella{{0:3:FFFF}} tonight!",
+      "tr": "{{3:1:0000}}Bu akşam {{0:3:0200}}deniz mahsullü paella{{0:3:FFFF}} yiyeceğiz!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Now what should I cook for tonight's\ndinner?",
+      "tr": "{{3:1:0000}}Bu akşam yemeğe ne pişirsem acaba?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Do you cook?{{5:0}} Feel free to use our\ncooking pot if you need it!",
+      "tr": "{{3:1:0000}}Yemek yapar mısın?{{5:0}} İhtiyacın olursa\ntenceremizi çekinmeden kullanabilirsin!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0311}}The worst part about rainy days like\nthese is that I can't do my laundry.",
+      "tr": "{{3:1:0311}}Böyle yağmurlu günlerin en kötü yanı\nçamaşır yıkayamamam."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}It's not easy keeping on top of the\nlaundry when your family is as big as\nmine. It's almost a full-time job.",
+      "tr": "{{3:1:0000}}Benimki kadar kalabalık bir ailen olunca\nçamaşırlara yetişmek hiç kolay olmuyor.\nNeredeyse tam zamanlı mesai gibi."
+    },
+    {
+      "label": "Near00",
+      "en": "Humm humm...",
+      "tr": "Hım hım..."
+    },
+    {
+      "label": "Near01",
+      "en": "Mmm...",
+      "tr": "Mmm..."
+    },
+    {
+      "label": "Near02",
+      "en": "It's starting to rain!",
+      "tr": "Yağmur başlıyor!"
+    },
+    {
+      "label": "Near03",
+      "en": "Let's go to sleep...",
+      "tr": "Haydi uyuyalım..."
+    },
+    {
+      "label": "Near04",
+      "en": "Wish this rain would quit.",
+      "tr": "Şu yağmur bir dinseydi."
+    }
+  ]
+}

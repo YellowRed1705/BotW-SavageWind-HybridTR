@@ -1,0 +1,190 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage033.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "I'm helping!",
+      "tr": "Yardım ediyorum!"
+    },
+    {
+      "label": "0001",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Yeah, I think you did.",
+      "tr": "Evet, öyle demiştin."
+    },
+    {
+      "label": "0003",
+      "en": "I don't think so.",
+      "tr": "Hiç sanmıyorum."
+    },
+    {
+      "label": "0004",
+      "en": "Good work!",
+      "tr": "Kolay gelsin!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}... The {{0:3:0200}}lab director{{0:3:FFFF}} was\ncarrying something like that before...{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}O {{0:3:0200}}mavi alev{{0:3:FFFF}}... Daha önce {{0:3:0200}}laboratuvar müdürü{{0:3:FFFF}}\nde buna benzer bir şey taşıyordu...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0109}}Oh, really? Well look at you! Nice boys\nlike you get a treat!",
+      "tr": "{{3:1:0109}}Aa, gerçekten mi? Aferin sana! Senin gibi\nuslu çocuklara bir ödül yakışır!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}But this isn't ol' Purah's house, I'm\nsorry to say.",
+      "tr": "{{3:1:0001}}Ama maalesef burası bizim Purah'nın\nevi değil."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}But{{5:0}} this isn't the director's house,\nI'm afraid.",
+      "tr": "{{3:1:0001}}Ama{{5:0}} korkarım burası müdürün evi değil."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}Shouldn't you...hurry?",
+      "tr": "{{3:1:0001}}Acele etmen... gerekmiyor mu?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} You should get it to\nthe{{0:3:0200}} lab{{0:3:FFFF}} quickly.",
+      "tr": "{{3:1:0004}}O {{0:3:0200}}mavi alevi{{0:3:FFFF}}...{{5:0}} Çabucak {{0:3:0200}}laboratuvara{{0:3:FFFF}}\ngötürmelisin."
+    },
+    {
+      "label": "talk06",
+      "en": "{{0:3:0200}}{{3:1:0001}}Hateno Ancient Tech Lab {{0:3:FFFF}}is{{5:0}} over at the\ntop of the closest hill here.",
+      "tr": "{{0:3:0200}}{{3:1:0001}}Hateno Kadim Teknoloji Laboratuvarı{{0:3:FFFF}},{{5:0}} şuradaki\nen yakın tepenin zirvesinde."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Oh. You're not much for conversation...",
+      "tr": "{{3:1:0001}}Aa. Pek konuşkan biri değilsin galiba..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0A16}}Hey! This is private property here! Don't\nmake me call...{{5:0}}uh...{{5:1}}someone!\n\n{{3:1:0501}}...\n\n\n{{3:1:0900}}I'm sorry. That wasn't very nice of me\nat all...{{5:1}} You're not a weirdo—I can tell.\nYou're probably a great person to talk to.\n{{3:1:0414}}...Oh, no! {{5:0}}There I go again, just talking\nwith no purpose.{{5:1}} I get carried away\nand just don't know when to quit.\nIt really drives my husband crazy when\nI just can't find my point...\n\n{{3:1:020E}}I guess... {{5:1}}Could you just go somewhere\nelse, please?",
+      "tr": "{{3:1:0A16}}Hey! Burası özel mülk! Bana... {{5:0}}şey... {{5:1}}birini\nçağırtma şimdi!\n\n{{3:1:0501}}...\n\n\n{{3:1:0900}}Özür dilerim. Hiç hoş davranmadım...{{5:1}}\nTuhaf biri değilsin, anlayabiliyorum.\nMuhtemelen sohbeti çok hoş birisindir.\n{{3:1:0414}}...Eyvah! {{5:0}}Yine başladım boş boş çene\nçalmaya.{{5:1}} Kendimi kaptırınca nerede\nduracağımı bilemiyorum.\nLafı bir türlü sadede getirememem kocamı\nresmen çıldırtıyor...\n\n{{3:1:020E}}Şey... {{5:1}}Lütfen başka bir yere gidebilir misin?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:000E}}I think I told you to leave, didn't I?{{1:4:020003000002}}",
+      "tr": "{{3:1:000E}}Sanırım sana gitmeni söylemiştim, değil mi?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}I thought so. I'm sure I had a good\nreason... Or did I?",
+      "tr": "{{3:1:0001}}Tahmin etmiştim. Eminim geçerli bir\nsebebim vardır... Yoksa yok muydu?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0B06}}Oh, I didn't say that? {{5:0}}Well, I meant to...",
+      "tr": "{{3:1:0B06}}Aa, öyle dememiş miydim? {{5:0}}Yani diyecektim..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0506}}Wait, did you answer the question,\nor did I?{{1:10:020001CD}}\n\n{{3:1:0009}}Well, you'll be happy with your purchase!\nIt's chock-full of nutrients,{{5:0}} so please\nuse it in all sorts of cooking.\n{{3:1:0506}}...Oh, darn it.{{5:0}} I just gave away that egg{{5:0}}\nI was supposed to sell at the {{0:3:0200}}general\nstore{{0:3:FFFF}}...{{5:0}}again!\n{{3:1:0009}}I'm such a softy. I can't help it!\n\n\n{{3:1:0A16}}It just doesn't seem right to make money\noff of it. {{5:0}}But tell that to my husband!",
+      "tr": "{{3:1:0506}}Dur bakayım, soruya sen mi cevap verdin\nyoksa ben mi?{{1:10:020001CD}}\n\n{{3:1:0009}}Neyse, aldığın şeye çok sevineceksin!\nBesin değeri çok yüksektir,{{5:0}} o yüzden lütfen\nher türlü yemekte kullan.\n{{3:1:0506}}...Ah, kahretsin.{{5:0}} {{0:3:0200}}Bakkala{{0:3:FFFF}} satmam gereken\nyumurtayı{{5:0}} yine bedavaya dağıttım!{{5:0}}\n\n{{3:1:0009}}O kadar yufka yürekliyim ki. Elimde değil!\n\n\n{{3:1:0A16}}Bundan para kazanmak bana pek doğru\ngelmiyor. {{5:0}}Ama gel de bunu kocama anlat!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Our {{0:3:0200}}bird eggs {{0:3:FFFF}}are chock-full of\nnutrients, {{5:0}}and you can cook them with all\nsorts of different ingredients!",
+      "tr": "{{3:1:0000}}Bizim {{0:3:0200}}kuş yumurtaları{{0:3:FFFF}} besin açısından çok\nzengindir{{5:0}} ve onları her çeşit malzemeyle\npişirebilirsin!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Oh, hullo...",
+      "tr": "{{3:1:0000}}Aa, merhaba..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Mornin'.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}Oh...{{5:0}}yes, hullo.",
+      "tr": "{{3:1:0000}}Aa... {{5:0}}evet, merhaba."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Evenin'.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}I have to clean the yard today, so I'm\nwaiting for it to clear up a bit.{{1:4:040001000001}}",
+      "tr": "{{3:1:0001}}Bugün bahçeyi temizlemem lazım, o yüzden\nhavanın biraz açmasını bekliyorum.{{1:4:040001000001}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0B00}}But I'm not actually doing any work...",
+      "tr": "{{3:1:0B00}}Ama şu an aslında hiçbir iş yapmıyorum..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:030C}}I'm going to bed now.",
+      "tr": "{{3:1:030C}}Ben artık yatmaya gidiyorum."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}So that means...don't follow me.{{5:0}}\nObviously.",
+      "tr": "{{3:1:0001}}Yani bu da demek oluyor ki... peşimden gelme.{{5:0}}\nHaliyle."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}I said \"don't follow me,\" didn't I?{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Sana \"peşimden gelme\" demiştim, değil mi?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0021}}Zzz... {{5:0}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz... {{5:0}}Zzz..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}I'd love to give you another {{0:3:0200}}bird egg{{0:3:FFFF}}...\nBut then I'd have some explaining to do\nat home.\nWe sell 'em to that shop {{0:3:0200}}East Wind{{0:3:FFFF}},\nthough. So look for them there.",
+      "tr": "{{3:1:0001}}Sana bir {{0:3:0200}}kuş yumurtası{{0:3:FFFF}} daha vermeyi çok\nisterdim... Ama o zaman evde hesap\nvermem gerekir.\nGerçi onları {{0:3:0200}}Doğu Rüzgarı{{0:3:FFFF}} adlı dükkana\nsatıyoruz. Orada bulabilirsin."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:001A}}Just more cleaning today...\n\n\n{{3:1:0B01}}...\n\n\n...\n\n\nCan I help you with something?",
+      "tr": "{{3:1:001A}}Bugün de temizliğe devam...\n\n\n{{3:1:0B01}}...\n\n\n...\n\n\nYardımcı olabileceğim bir konu mu var?"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0001}}Um...I don't really have anything to\ntalk about, so...{{5:2}} Maybe we're done here?",
+      "tr": "{{3:1:0001}}Şey... Konuşacak pek bir şeyim yok da...{{5:2}}\nBelki de artık bitirmeliyiz?"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0214}}Don't you have somewhere better to be?",
+      "tr": "{{3:1:0214}}Gitmen gereken daha iyi bir yer yok mu?"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}Oh! Everyone on the farm has gotten\nused to scrambled eggs for breakfast...\nKnow why?\nWell, I married into this poultry farm a\nfew years ago, {{5:0}}but I still drop eggs like\nthey're dipped in butter.\nSo if you guessed that it's a rare thing\nfor an egg to survive in my hands, you\nguessed right!\n{{3:1:0109}}Congratulations! For your winning guess,\nyou get this egg I haven't smashed to\npieces yet! Yay!",
+      "tr": "{{3:1:0001}}Aa! Çiftlikteki herkes kahvaltıda çırpılmış\nyumurta yemeye alıştı... Neden biliyor musun?\n\nBirkaç yıl önce bu tavuk çiftliğine gelin\ngeldim{{5:0}} ama hala yumurtaları tereyağına\nbulanmış gibi elimden düşürüp duruyorum.\nYani elimde bir yumurtanın sağlam kalmasının\nnadir bir olay olduğunu tahmin ettiysen\ntam üstüne bastın!\n{{3:1:0109}}Tebrikler! Doğru tahminin için henüz tuzla\nbuz etmediğim bu yumurtayı kazandın! Yaşasın!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0001}}Please enjoy this apology egg.",
+      "tr": "{{3:1:0001}}Lütfen bu özür yumurtasının tadını çıkar."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}You seem to really like hanging around\nhere for some reason, huh?",
+      "tr": "{{3:1:0000}}Nedense buralarda takılmayı gerçekten\nçok seviyorsun galiba, ha?"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0900}}I'm sorry for speaking so harshly...",
+      "tr": "{{3:1:0900}}Az önce o kadar sert konuştuğum için özür dilerim..."
+    }
+  ]
+}

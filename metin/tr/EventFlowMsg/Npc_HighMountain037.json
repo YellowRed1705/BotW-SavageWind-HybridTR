@@ -1,0 +1,280 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain037.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Phew...",
+      "tr": "Oh..."
+    },
+    {
+      "label": "0000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0001",
+      "en": "Um...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0002",
+      "en": "Village?",
+      "tr": "Köy mü?"
+    },
+    {
+      "label": "0003",
+      "en": "The Rito?",
+      "tr": "Ritolar mı?"
+    },
+    {
+      "label": "0004",
+      "en": "I defeated it.",
+      "tr": "Onu yendim."
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0006",
+      "en": "Where's Teba?",
+      "tr": "Teba nerede?"
+    },
+    {
+      "label": "0007",
+      "en": "Flight Range?",
+      "tr": "Uçuş Alanı mı?"
+    },
+    {
+      "label": "0008",
+      "en": "How are you?",
+      "tr": "Nasılsın?"
+    },
+    {
+      "label": "0010",
+      "en": "What's this big lake?",
+      "tr": "Bu büyük göl ne?"
+    },
+    {
+      "label": "0011",
+      "en": "Frost Talus?",
+      "tr": "Buz Talusu mu?"
+    },
+    {
+      "label": "0012",
+      "en": "Not interested.",
+      "tr": "İlgilenmiyorum."
+    },
+    {
+      "label": "0013",
+      "en": "Frost Talus?",
+      "tr": "Buz Talusu mu?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Good morning.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Good day.",
+      "tr": "{{3:1:0000}}İyi günler."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Good evening.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Hello.",
+      "tr": "{{3:1:0000}}Merhaba."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}I am Gesane of the Rito.{{1:10:030001CD}}",
+      "tr": "{{3:1:0001}}Ben Ritolardan Gesane.{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}Rito Village is just across these bridges.\n\n\nWe're all a bit...{{5:1}}preoccupied right\nnow,{{5:0}} but I'm sure the shops would\nappreciate your business.",
+      "tr": "{{3:1:0004}}Rito Köyü şu köprülerin hemen ötesinde.\n\n\nŞu an hepimiz biraz...{{5:1}} meşgulüz{{5:0}} ama\ndükkanlar müşteri görmekten memnun olur."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B00}}Teba? You mean...our Teba?",
+      "tr": "{{3:1:0B00}}Teba mı? Yani... bizim Teba mı?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}He stormed off to the {{0:3:0200}}Flight Range{{0:3:FFFF}}\nwith an angry look on his face.\n\n{{3:1:0010}}Bit of a loose cannon that one. I'm\nguessing he went to get revenge for\nHarth by himself.\n{{3:1:0001}}The {{0:3:0200}}Flight Range {{0:3:FFFF}}is where Rito warriors\ntrain for battle.\n\nHe probably went there to stock up on\n{{0:3:0200}}bows{{0:3:FFFF}} and {{0:3:0200}}bomb arrows{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Öfkeli bir yüzle {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} doğru\nfırlayıp gitti.\n\n{{3:1:0010}}Biraz gözü karadır o. Tahminimce Harth'ın\nintikamını tek başına almaya gitti.\n\n{{3:1:0001}}{{0:3:0200}}Uçuş Alanı{{0:3:FFFF}}, Rito savaşçılarının savaş\ntalimi yaptığı yerdir.\n\nMuhtemelen oraya {{0:3:0200}}yay{{0:3:FFFF}} ve {{0:3:0200}}bomba oku{{0:3:FFFF}}\ntoplamaya gitmiştir."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}The {{0:3:0200}}Flight Range{{0:3:FFFF}} is beyond\n{{0:3:0200}}Dronoc's Pass{{0:3:FFFF}} on the other side of\n{{0:3:0200}}Lake Totori{{0:3:FFFF}}.\n{{3:1:0013}}If you're going to go around {{0:3:0200}}Lake Totori{{0:3:FFFF}}\nto get there, there's a big difference\nbetween the east and the west sides.\nFor a {{0:3:0200}}Hylian{{0:3:FFFF}} like yourself...{{5:0}}\nI'd suggest the west side. It's flatter.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Uçuş Alanı{{0:3:FFFF}}, {{0:3:0200}}Totori Gölü'nün{{0:3:FFFF}} karşı\nkıyısında, {{0:3:0200}}Dronoc Geçidi'nin{{0:3:FFFF}} ötesindedir.\n\n{{3:1:0013}}Oraya gitmek için {{0:3:0200}}Totori Gölü'nün{{0:3:FFFF}} etrafından\ndolanacaksan doğu ile batı kıyısı arasında\nbüyük fark var.\nSenin gibi bir {{0:3:0200}}Hylian{{0:3:FFFF}} için...{{5:0}}\nbatı yakasını öneririm. Daha düzdür."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}I imagine you've traveled a long way to\nget here.{{5:2}} Do you need something?{{1:5:0600070005000002}}",
+      "tr": "{{3:1:0000}}Buraya gelmek için uzun yol tepmişsindir.{{5:2}}\nBir şeye mi ihtiyacın var?{{1:5:0600070005000002}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0406}}I'm impressed you're walking around like\nthat in this weather.",
+      "tr": "{{3:1:0406}}Bu havada öyle dolaşabilmene hayran kaldım."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}Farewell.",
+      "tr": "{{3:1:0001}}Hoşça kal."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Ah, {{5:0}}hello again.{{1:5:0600070005000002}}",
+      "tr": "{{3:1:0000}}Ah,{{5:0}} yeniden merhaba.{{1:5:0600070005000002}}"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0000}}Do you have any more questions?{{1:5:0600070005000002}}",
+      "tr": "{{3:1:0000}}Başka sorun var mı?{{1:5:0600070005000002}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Yes.",
+      "tr": "{{3:1:0000}}Evet."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}Did you need something?{{1:6:000002000A0005000003}}",
+      "tr": "{{3:1:0001}}Bir şeye mi ihtiyacın var?{{1:6:000002000A0005000003}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}was kicking\nup a storm just a while ago, but he's\ncalmed down now.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} az öncesine kadar\nfırtına koparıyordu ama artık sakinleşti."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Are you a Hylian?",
+      "tr": "{{3:1:0000}}Hylian mısın?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}You've come at a good time...",
+      "tr": "{{3:1:0000}}İyi bir zamanda geldin..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}You're Hylian, aren't you?{{5:0}}\nWell done making it here in this weather.",
+      "tr": "{{3:1:0000}}Hyliansın, değil mi?{{5:0}}\nBu havada buraya kadar gelebilmişsin, helal."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0013}}Hmm? {{5:0}}Did you need something?{{1:8:FFFF00000D002A005200690074006F005F004E00500043003000330037005F004700610063006800690052006F0063006B0008002A005200690074006F005F004E00500043003000330037005F0048006F00770041007200650059006F007500050000000003}}",
+      "tr": "{{3:1:0013}}Hımm?{{5:0}} Bir şeye mi ihtiyacın var?{{1:8:FFFF00000D002A005200690074006F005F004E00500043003000330037005F004700610063006800690052006F0063006B0008002A005200690074006F005F004E00500043003000330037005F0048006F00770041007200650059006F007500050000000003}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0401}}Never mind that. Please listen to this!{{5:2}}\nI was out for a walk earlier, and I saw...{{5:0}}\na {{0:3:0200}}Frost Talus{{0:3:FFFF}}{{1:4:0B000C000001}}!",
+      "tr": "{{3:1:0401}}Onu boş ver. Lütfen şunu dinle!{{5:2}}\nAz önce yürüyüşe çıkmıştım ve...{{5:0}}\nbir {{0:3:0200}}Buz Talusu{{0:3:FFFF}} gördüm!{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0301}}You ever heard of a \"cold shoulder\"?{{5:1}}\nThat's nothing compared to a soggy,\nfrozen shoulder. Brrrrrr!",
+      "tr": "{{3:1:0301}}Soğuk rüzgar yedim mi hiç sevmem{{5:1}} ama\nsırılsıklam donmak gibisi yok. Brrrrr!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}This is {{0:3:0200}}Lake Totori{{0:3:FFFF}}.\n\n\nAs you can see, it's surrounded by steep\ncliffs with no way up, so don't go falling\nin.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}Burası {{0:3:0200}}Totori Gölü{{0:3:FFFF}}.\n\n\nGördüğün gibi çıkışı olmayan dik kayalıklarla\nçevrili, o yüzden sakın içine düşme."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0001}}A {{0:3:0200}}Hylian{{0:3:FFFF}} like yourself should tread\nespecially carefully. Falling in would\nmean certain death.\nUnless you could magically travel to\nsafety,{{5:1}} of course,{{5:1}} but let's be real.",
+      "tr": "{{3:1:0001}}Senin gibi bir {{0:3:0200}}Hylian{{0:3:FFFF}} özellikle dikkatli\nyürümelidir. Düşersen kurtuluşun olmaz.\n\nTabii büyüyle güvenli bir yere ışınlanamıyorsan{{5:1}}\nama{{5:1}} gerçekçi olalım şimdi."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}Yes! It's a giant monster made of\nenchanted ice!{{5:0}}\n\nI was out running an errand when I saw\nit...{{5:2}} It was incredible...{{5:1}}and terrifying.\nIt was incredibly terrifying.\nI believe I saw it over in {{0:3:0200}}Coldsnap Hollow{{0:3:FFFF}}\nbefore my adrenaline kicked in and I fled\nlike the wind.\n{{3:1:0B00}}In any case, it was enormous. But I bet a\n{{0:3:0200}}Champion {{0:3:FFFF}}could have taken it down\nno problem.",
+      "tr": "{{3:1:0001}}Evet! Büyülü buzdan oluşmuş dev bir\ncanavar!{{5:0}}\n\nBir iş için dışarı çıkmıştım ki onu gördüm...{{5:2}}\nİnanılmazdı...{{5:1}} ve korkunçtu. İnanılmaz\nderecede korkunçtu.\nKorkuyla rüzgar gibi kaçmadan önce onu\n{{0:3:0200}}Ayaz Çukuru{{0:3:FFFF}} taraflarında gördüm sanırım.\n\n{{3:1:0B00}}Her neyse, devasaydı. Ama bahse girerim\nbir {{0:3:0200}}Şampiyon{{0:3:FFFF}} onu gözünü kırpmadan\nindirebilirdi."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0001}}A {{0:3:0200}}Frost Talus {{0:3:FFFF}}is a giant made entirely of\nenchanted ice. \n\nI saw one over by {{0:3:0200}}Coldsnap Hollow{{0:3:FFFF}}.\nIf you want to keep breathing, I suggest\nyou stay far away from there.\n{{3:1:0B00}}I'm pretty good in a fight, but I wouldn't\nwant to bump into that thing in a dark\nvalley.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Buz Talusu{{0:3:FFFF}}, tamamen büyülü buzdan\noluşmuş bir devdir.\n\n{{0:3:0200}}Ayaz Çukuru{{0:3:FFFF}} civarında bir tane gördüm.\nNefes almaya devam etmek istiyorsan\noradan uzak durmanı öneririm.\n{{3:1:0B00}}Dövüşte fena sayılmam ama karanlık bir\nvadide o şeyle burun buruna gelmek istemem."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0A00}}WHAT?!{{5:0}} You defeated the {{0:3:0200}}Frost Talus{{0:3:FFFF}} in\n{{0:3:0200}}Coldsnap Hollow{{0:3:FFFF}}?!\n\n{{3:1:0001}}I never would have thought a {{0:3:0200}}Hylian{{0:3:FFFF}}\ncould take down something that big.{{5:2}}\nNo offense.\n{{3:1:0012}}Well, that's a relief.{{5:2}} If that thing had\nwandered this way,{{5:0}} the entire village\nwould've been in danger!",
+      "tr": "{{3:1:0A00}}NE?!{{5:0}} {{0:3:0200}}Ayaz Çukuru'ndaki{{0:3:FFFF}} {{0:3:0200}}Buz Talusu'nu{{0:3:FFFF}}\nmu yendin?!\n\n{{3:1:0001}}Bir {{0:3:0200}}Hylian'ın{{0:3:FFFF}} o kadar büyük bir şeyi\nalt edebileceğini hiç düşünmezdim.{{5:2}}\nAlınma sakın.\n{{3:1:0012}}Neyse, içim rahatladı.{{5:2}} O şey buralara\nkadar gelseydi{{5:0}} bütün köy tehlikeye girerdi!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}It's not much, but I'd like to reward you\nfor your trouble.",
+      "tr": "{{3:1:0001}}Çok bir şey değil ama zahmetin için seni\nödüllendirmek isterim."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}How am I?{{5:0}} Can't complain, I suppose...",
+      "tr": "{{3:1:0001}}Nasıl mıyım?{{5:0}} Şikayetim yok diyelim..."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0000}}Like I said—can't complain.",
+      "tr": "{{3:1:0000}}Dediğim gibi, şikayetim yok."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0001}}Do you need something?{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}Bir şeye mi ihtiyacın var?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0000}}To think you felled the {{0:3:0200}}Frost Talus{{0:3:FFFF}} in\n{{0:3:0200}}Coldsnap Hollow{{0:3:FFFF}}. It boggles the mind.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Ayaz Çukuru'ndaki{{0:3:FFFF}} {{0:3:0200}}Buz Talusu'nu{{0:3:FFFF}}\nyıktığına hala aklım ermiyor."
+    },
+    {
+      "label": "talk37",
+      "en": "{{0:3:0200}}{{3:1:0001}}Medoh {{0:3:FFFF}}is calm now, so Rito Village\nshould be at peace.",
+      "tr": "{{0:3:0200}}{{3:1:0001}}Medoh{{0:3:FFFF}} artık sakinleşti, Rito Köyü\nhuzura kavuşmalı."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0001}}But this world's chock-full of savage\nmonsters and terrifying beasts. I must\nremain ever vigilant.",
+      "tr": "{{3:1:0001}}Ama bu dünya vahşi canavarlar ve korkunç\nyaratıklarla kaynıyor. Her daim tetikte\nolmalıyım."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0000}}Yes...",
+      "tr": "{{3:1:0000}}Evet..."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0001}}Did you need something?{{1:10:000001CD}}",
+      "tr": "{{3:1:0001}}Bir şeye mi ihtiyacın var?{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0000}}Did you have any more questions?{{1:6:000002000A0005000003}}",
+      "tr": "{{3:1:0000}}Başka sorun var mı?{{1:6:000002000A0005000003}}"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0001}}\"The Rito of {{0:3:0200}}Lake Totori{{0:3:FFFF}}. Where the men\nare fine archers {{5:0}}and the women better\nsingers.\"",
+      "tr": "{{3:1:0001}}\"{{0:3:0200}}Totori Gölü'nün{{0:3:FFFF}} Ritoları. Erkekleri yaman\nokçu,{{5:0}} kadınları daha da yaman şarkıcıdır.\""
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0B01}}You being a {{0:3:0200}}Hylian{{0:3:FFFF}}{{5:0}}, I'm surprised you\nhaven't heard that before.\n\n{{3:1:0000}}You should visit the {{0:3:0200}}village {{0:3:FFFF}}if you get\na chance.",
+      "tr": "{{3:1:0B01}}Bir {{0:3:0200}}Hylian{{0:3:FFFF}}{{5:0}} olarak bunu daha önce\nduymamış olmana şaşırdım.\n\n{{3:1:0000}}Fırsatın olursa {{0:3:0200}}köye{{0:3:FFFF}} mutlaka uğra."
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0001}}Now then...",
+      "tr": "{{3:1:0001}}Pekala..."
+    }
+  ]
+}

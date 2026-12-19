@@ -1,0 +1,585 @@
+{
+  "file": "ActorType/Enemy.msbt",
+  "entries": [
+    {
+      "label": "Enemy_Keese_Name",
+      "en": "Keese",
+      "tr": "Keese"
+    },
+    {
+      "label": "Enemy_Keese_PictureBook",
+      "en": "The unpredictable flight pattern of this\nnocturnal bat-like species can make fighting\nthem a nuisance, but they're weak enough\nto fell with a single strike. Sometimes they'll\nattack in packs, but even then, a pack can\nbe sent packing with a single attack.",
+      "tr": "Yarasayı andıran bu gececi türün kestirilemez\nuçuş düzeni, onlarla savaşmayı can sıkıcı hale\ngetirebilir; ancak tek darbede alt edilecek\nkadar zayıftırlar. Bazen sürü halinde\nsaldırırlar, fakat o zaman bile tek bir saldırı\nsürüyü dağıtmaya yeter."
+    },
+    {
+      "label": "Enemy_Keese_Fire_Name",
+      "en": "Fire Keese",
+      "tr": "Ateş Keese"
+    },
+    {
+      "label": "Enemy_Keese_Fire_PictureBook",
+      "en": "The fire that engulfs the bodies of these bat-\nlike Keese makes them more dangerous than\nthe standard type. They're capable of setting\nfire to anything they touch.",
+      "tr": "Yarasayı andıran bu Keese türünün bedenini\nsaran ateş, onları sıradan türden daha tehlikeli\nkılar. Dokundukları her şeyi tutuşturabilirler."
+    },
+    {
+      "label": "Enemy_Keese_Ice_Name",
+      "en": "Ice Keese",
+      "tr": "Buz Keese"
+    },
+    {
+      "label": "Enemy_Keese_Ice_PictureBook",
+      "en": "The intense frost that engulfs the bodies of\nthese bat-like Keese makes them more\ndangerous than the standard type. They're\ncapable of freezing anything they touch.",
+      "tr": "Yarasayı andıran bu Keese türünün bedenini\nsaran şiddetli ayaz, onları sıradan türden\ndaha tehlikeli kılar. Dokundukları her şeyi\ndondurabilirler."
+    },
+    {
+      "label": "Enemy_Keese_Electric_Name",
+      "en": "Electric Keese",
+      "tr": "Elektrik Keese"
+    },
+    {
+      "label": "Enemy_Keese_Electric_PictureBook",
+      "en": "The electricity that engulfs the bodies of these\nbat-like Keese makes them more dangerous\nthan the standard type. They're capable of\nshocking anything they touch.",
+      "tr": "Yarasayı andıran bu Keese türünün bedenini\nsaran elektrik, onları sıradan türden daha\ntehlikeli kılar. Dokundukları her şeye\nelektrik çarpabilirler."
+    },
+    {
+      "label": "Enemy_Octarock_Name",
+      "en": "Water Octorok",
+      "tr": "Su Octorok"
+    },
+    {
+      "label": "Enemy_Octarock_PictureBook",
+      "en": "Although they spend most of their time in\nwater, the drop in barometric pressure that\noccurs when it rains causes an air sac\nwithin these octopus-like monsters to inflate\nand lift them into the air. The rocks they spit\nout can be bounced back with a shield.",
+      "tr": "Vakitlerinin çoğunu suda geçirseler de yağmur\nyağarken düşen hava basıncı, ahtapotu andıran\nbu canavarların içindeki hava kesesini şişirip\nonları havaya kaldırır. Tükürdükleri taşlar\nbir kalkanla geri sektirilebilir."
+    },
+    {
+      "label": "Enemy_Octarock_Forest_Name",
+      "en": "Forest Octorok",
+      "tr": "Orman Octorok"
+    },
+    {
+      "label": "Enemy_Octarock_Forest_PictureBook",
+      "en": "Although originally an aquatic species, this\ntype has adapted to life in the forest. They\nhide among the trees, disguising themselves\nas grass or unassuming shrubbery, and then\nattack when someone wanders by.",
+      "tr": "Kökeni sucul bir tür olsa da bu çeşit orman\nyaşamına uyum sağlamıştır. Ağaçların arasında\not ya da masum çalı görünümüne bürünerek\nsaklanır ve yakınından biri geçtiğinde saldırır."
+    },
+    {
+      "label": "Enemy_Octarock_Stone_Name",
+      "en": "Rock Octorok",
+      "tr": "Kaya Octorok"
+    },
+    {
+      "label": "Enemy_Octarock_Stone_PictureBook",
+      "en": "This octopus-like species of monster lives in\nvolcanic regions. When they inhale, they're\npreparing to spit out flaming rocks but have\nbeen known to suck up weapons or bombs\nin the same breath.",
+      "tr": "Ahtapotu andıran bu canavar türü volkanik\nbölgelerde yaşar. İçlerine hava çektiklerinde\nalevli taşlar tükürmeye hazırlanırlar; ancak\naynı nefeste silahları veya bombaları da\nyuttukları bilinmektedir."
+    },
+    {
+      "label": "Enemy_Octarock_Snow_Name",
+      "en": "Snow Octorok",
+      "tr": "Kar Octorok"
+    },
+    {
+      "label": "Enemy_Octarock_Snow_PictureBook",
+      "en": "These octopus-like monsters live in snowy\nfields and disguise themselves as grass.\nWhen someone wanders by, they spring\ninto action and attack by spitting snowballs.",
+      "tr": "Ahtapotu andıran bu canavarlar karlı\novalarda yaşar ve kendilerini ot gibi gizler.\nYakınlarından biri geçtiğinde harekete geçip\nkartopu tükürerek saldırırlar."
+    },
+    {
+      "label": "Enemy_Octarock_Desert_Name",
+      "en": "Treasure Octorok",
+      "tr": "Hazine Octorok"
+    },
+    {
+      "label": "Enemy_Octarock_Desert_PictureBook",
+      "en": "These particularly clever monsters bury\nthemselves in deep sand or snow and\ndisguise themselves as treasure chests.\nAnyone who approaches the chests is\nattacked. The treasure chests are not\nmagnetic, which proves that they are\nactually a part of these monsters' bodies.",
+      "tr": "Son derece kurnaz olan bu canavarlar derin\nkum veya kar altına gömülüp kendilerini hazine\nsandığı gibi gizler. Sandığa yaklaşan herkese\nsaldırırlar. Bu sandıkların manyetik olmaması,\naslında canavarın bedeninin bir parçası\nolduğunu kanıtlar."
+    },
+    {
+      "label": "Enemy_Wizzrobe_Fire_Name",
+      "en": "Fire Wizzrobe",
+      "tr": "Ateş Wizzrobe"
+    },
+    {
+      "label": "Enemy_Wizzrobe_Fire_PictureBook",
+      "en": "These spell-casting monsters can be found\nall over Hyrule. They use their fire rods to\nhurl fireballs or to summon flaming monsters\nand have been known to severely raise the\ntemperature around them. The weather will\nnormalize once the Wizzrobe is defeated.",
+      "tr": "Hyrule'un dört bir yanında görülebilen büyücü\ncanavarlardır. Ateş asalarını kullanarak ateş\ntopları fırlatır ya da alevli canavarlar\nçağırır; çevrelerindeki sıcaklığı aşırı ölçüde\nyükselttikleri bilinir. Wizzrobe yenildiğinde\nhava normale döner."
+    },
+    {
+      "label": "Enemy_Wizzrobe_Ice_Name",
+      "en": "Ice Wizzrobe",
+      "tr": "Buz Wizzrobe"
+    },
+    {
+      "label": "Enemy_Wizzrobe_Ice_PictureBook",
+      "en": "These spell-casting monsters can be found\nall over Hyrule. They use their ice rods to\ncreate freezing blasts of air or to summon\nfrozen monsters and have been known to\ncause blizzards to severely decrease the\ntemperature around them. The weather will\nnormalize once the Wizzrobe is defeated.",
+      "tr": "Hyrule'un dört bir yanında görülebilen büyücü\ncanavarlardır. Buz asalarını kullanarak\ndondurucu soğuk dalgaları yayar ya da donmuş\ncanavarlar çağırır; tipi çıkarıp çevredeki\nsıcaklığı aşırı ölçüde düşürdükleri bilinir.\nWizzrobe yenildiğinde hava normale döner."
+    },
+    {
+      "label": "Enemy_Wizzrobe_Electric_Name",
+      "en": "Electric Wizzrobe",
+      "tr": "Elektrik Wizzrobe"
+    },
+    {
+      "label": "Enemy_Wizzrobe_Electric_PictureBook",
+      "en": "These spell-casting monsters can be found\nall over Hyrule. They use their lightning rods\nto hurl balls of electricity or to summon\nmonsters surging with electricity and have\nbeen known to cause thunderstorms in the\narea. The weather will normalize once the\nWizzrobe is defeated.",
+      "tr": "Hyrule'un dört bir yanında görülebilen büyücü\ncanavarlardır. Yıldırım asalarını kullanarak\nelektrik topları fırlatır ya da elektrik yüklü\ncanavarlar çağırır; bölgede gök gürültülü\nfırtınalar çıkardıkları bilinir. Wizzrobe\nyenildiğinde hava normale döner."
+    },
+    {
+      "label": "Enemy_Wizzrobe_Fire_Senior_Name",
+      "en": "Meteo Wizzrobe",
+      "tr": "Meteor Wizzrobe"
+    },
+    {
+      "label": "Enemy_Wizzrobe_Fire_Senior_PictureBook",
+      "en": "These spell-casting monsters can be found\nall over Hyrule. They use their meteor rods\nto hurl fireballs or to summon flaming monsters\nand have been known to severely raise the\ntemperature around them. The weather will\nnormalize once the Wizzrobe is defeated.",
+      "tr": "Hyrule'un dört bir yanında görülebilen büyücü\ncanavarlardır. Meteor asalarını kullanarak\nateş topları fırlatır ya da alevli canavarlar\nçağırır; çevrelerindeki sıcaklığı aşırı ölçüde\nyükselttikleri bilinir. Wizzrobe yenildiğinde\nhava normale döner."
+    },
+    {
+      "label": "Enemy_Wizzrobe_Ice_Senior_Name",
+      "en": "Blizzrobe",
+      "tr": "Tipi Wizzrobe"
+    },
+    {
+      "label": "Enemy_Wizzrobe_Ice_Senior_PictureBook",
+      "en": "These spell-casting monsters can be found\nall over Hyrule. They use their blizzard rods\nto create freezing blasts of air or to summon\nfrozen monsters and have been known to\ncause blizzards to severely decrease the\ntemperature around them. The weather will\nnormalize once the Blizzrobe is defeated.",
+      "tr": "Hyrule'un dört bir yanında görülebilen büyücü\ncanavarlardır. Tipi asalarını kullanarak\ndondurucu soğuk dalgaları yayar ya da donmuş\ncanavarlar çağırır; tipi çıkarıp çevredeki\nsıcaklığı aşırı ölçüde düşürdükleri bilinir.\nTipi Wizzrobe yenildiğinde hava normale döner."
+    },
+    {
+      "label": "Enemy_Wizzrobe_Electric_Senior_Name",
+      "en": "Thunder Wizzrobe",
+      "tr": "Yıldırım Wizzrobe"
+    },
+    {
+      "label": "Enemy_Wizzrobe_Electric_Senior_PictureBook",
+      "en": "These spell-casting monsters can be found\nall over Hyrule. They use their\nthunderstorm rods to hurl balls of electricity\nor to summon monsters surging with electricity\nand have been known to cause thunderstorms\nin the area. The weather will normalize once\nthe Wizzrobe is defeated.",
+      "tr": "Hyrule'un dört bir yanında görülebilen büyücü\ncanavarlardır. Fırtına asalarını kullanarak\nelektrik topları fırlatır ya da elektrik yüklü\ncanavarlar çağırır; bölgede gök gürültülü\nfırtınalar çıkardıkları bilinir. Wizzrobe\nyenildiğinde hava normale döner."
+    },
+    {
+      "label": "Enemy_Bokoblin_Junior_Name",
+      "en": "Bokoblin",
+      "tr": "Bokoblin"
+    },
+    {
+      "label": "Enemy_Bokoblin_Junior_PictureBook",
+      "en": "This common species is a nuisance all\nover Hyrule. Some have unified in the time\nfollowing the Great Calamity and have formed\nfactions of bandits. While not very clever,\nthey are at least intelligent enough to hunt\nbeasts and grill the meat for food. Though\nthey're typically ferocious carnivores, they\nactually enjoy fruit as well.",
+      "tr": "Hyrule'un dört bir yanında baş belası olan\nyaygın bir türdür. Bazıları Büyük Felaket'in\nardından birleşip haydut çeteleri kurmuştur.\nPek zeki olmasalar da avlanıp etini ızgarada\npişirecek kadar akılları çalışır. Genellikle\nvahşi etoburlar olsalar da aslında meyveyi de\nseverler."
+    },
+    {
+      "label": "Enemy_Bokoblin_Middle_Name",
+      "en": "Blue Bokoblin",
+      "tr": "Mavi Bokoblin"
+    },
+    {
+      "label": "Enemy_Bokoblin_Middle_PictureBook",
+      "en": "This common species is a nuisance all\nover Hyrule. They're tougher and have\nstronger weapons than the red Bokoblins—\nand are a little more clever, as well. At the\nvery least, they figured out that they can\nsimply kick a Remote Bomb out of the way\nto avoid its blast.",
+      "tr": "Hyrule'un dört bir yanında baş belası olan\nyaygın bir türdür. Kırmızı Bokoblinlerden daha\ndayanıklı, daha güçlü silahlara sahip ve biraz\ndaha kurnazdırlar. En azından, Kumandalı\nBomba'nın patlamasından kurtulmak için onu\ntekmeleyip uzaklaştırabileceklerini çözmüşlerdir."
+    },
+    {
+      "label": "Enemy_Bokoblin_Senior_Name",
+      "en": "Black Bokoblin",
+      "tr": "Siyah Bokoblin"
+    },
+    {
+      "label": "Enemy_Bokoblin_Senior_PictureBook",
+      "en": "Although Bokoblins are generally a nuisance,\nthe Black Bokoblins are among the most\ndangerous type. They're extremely resilient,\nand many are armed with advanced weapons.",
+      "tr": "Bokoblinler genel olarak baş belası olsa da\nSiyah Bokoblinler en tehlikeli türler\narasındadır. Son derece dayanıklıdırlar ve\nçoğu gelişmiş silahlarla kuşanmıştır."
+    },
+    {
+      "label": "Enemy_Bokoblin_Bone_Junior_Name",
+      "en": "Stalkoblin",
+      "tr": "İskelet Bokoblin"
+    },
+    {
+      "label": "Enemy_Bokoblin_Bone_Junior_PictureBook",
+      "en": "The remains of Bokoblins appear in the dark\nof the night. While they're fragile enough to\ncrumble from a single blow, as long as a\nskull remains intact, they'll continue to pull\nthemselves back together and go on\nfighting. Sometimes the body will pick up\nthe wrong skull, but this doesn't seem to\nbe a problem...",
+      "tr": "Gecenin karanlığında ortaya çıkan Bokoblin\nkalıntılarıdır. Tek bir darbeyle dağılacak\nkadar kırılgan olsalar da kafatası sağlam\nkaldığı sürece yeniden birleşip savaşmaya\ndevam ederler. Bazen gövde yanlış kafatasını\nkapar ama bunu pek dert ediyor gibi\ngörünmezler..."
+    },
+    {
+      "label": "Enemy_Bokoblin_Dark_Name",
+      "en": "Silver Bokoblin",
+      "tr": "Gümüş Bokoblin"
+    },
+    {
+      "label": "Enemy_Bokoblin_Dark_PictureBook",
+      "en": "You would be foolish to call these Silver\nBokoblins a mere nuisance. They have\nbeen influenced by Ganon's fiendish\nmagic, so they are stronger than even the\nBlack Bokoblins. They're called \"silver\"\nnot only because of their coloring but\nalso to denote their rarity. The purple\nmarkings help them stand out even more.",
+      "tr": "Bu Gümüş Bokoblinlere sıradan bir baş belası\ndemek büyük hata olur. Ganon'un şeytani\nbüyüsünden etkilendikleri için Siyah\nBokoblinlerden bile daha güçlüdürler. Onlara\n\"gümüş\" denmesinin nedeni hem renkleri hem de\nnadir olmalarıdır. Mor desenleri onları daha da\nbelirgin kılar."
+    },
+    {
+      "label": "Enemy_Moriblin_Junior_Name",
+      "en": "Moblin",
+      "tr": "Moblin"
+    },
+    {
+      "label": "Enemy_Moriblin_Junior_PictureBook",
+      "en": "This heavyweight species of monster can be\nfound all over Hyrule. They're physically very\nstrong, their legs alone strong enough to\nresist the force of a bomb blast. They're\nmuch more dangerous than Bokoblins. In\nfact, Moblins have been known to pick up\nBokoblins and throw them as makeshift\nprojectile weapons.",
+      "tr": "Hyrule'un dört bir yanında görülebilen ağır\nsıklet bir canavar türüdür. Fiziksel olarak çok\ngüçlüdürler; yalnızca bacakları bile bir bomba\npatlamasının şiddetine dayanabilir. Bokoblinlerden\nçok daha tehlikelidirler. Hatta Moblinlerin,\nBokoblinleri yakalayıp derme çatma bir silah gibi\nfırlattıkları bilinmektedir."
+    },
+    {
+      "label": "Enemy_Moriblin_Middle_Name",
+      "en": "Blue Moblin",
+      "tr": "Mavi Moblin"
+    },
+    {
+      "label": "Enemy_Moriblin_Middle_PictureBook",
+      "en": "These heavyweight monsters can be found all\nover Hyrule. They're much tougher than their\nstandard counterparts and often have much\nstronger weapons equipped.",
+      "tr": "Hyrule'un dört bir yanında görülebilen ağır\nsıklet canavarlardır. Sıradan türdaşlarından çok\ndaha dayanıklıdırlar ve genellikle çok daha\ngüçlü silahlar taşırlar."
+    },
+    {
+      "label": "Enemy_Moriblin_Senior_Name",
+      "en": "Black Moblin",
+      "tr": "Siyah Moblin"
+    },
+    {
+      "label": "Enemy_Moriblin_Senior_PictureBook",
+      "en": "These heavyweight monsters can be found\nall over Hyrule and are among the most\ndangerous types of Moblin. They're extremely\nresilient and are often armed with some of\nthe strongest weapons Moblins can carry.",
+      "tr": "Hyrule'un dört bir yanında görülebilen bu ağır\nsıklet canavarlar, en tehlikeli Moblin türleri\narasındadır. Son derece dayanıklıdırlar ve\ngenellikle bir Moblin'in taşıyabileceği en güçlü\nsilahlarla kuşanmışlardır."
+    },
+    {
+      "label": "Enemy_Moriblin_Bone_Junior_Name",
+      "en": "Stalmoblin",
+      "tr": "İskelet Moblin"
+    },
+    {
+      "label": "Enemy_Moriblin_Bone_Junior_PictureBook",
+      "en": "The remains of Moblins appear in the dark\nof the night. Even the toughest Moblins\nbecome fragile when they're little more\nthan a pile of bones, so they'll crumble\nafter just a few attacks. However, as\nlong as a skull remains intact, they'll\ncontinue to pull themselves back\ntogether and go on fighting.",
+      "tr": "Gecenin karanlığında ortaya çıkan Moblin\nkalıntılarıdır. En çetin Moblinler bile bir\nkemik yığınına döndüğünde kırılganlaşır ve\nbirkaç darbede dağılır. Ancak bir kafatası\nsağlam kaldığı sürece yeniden birleşip\nsavaşmaya devam ederler."
+    },
+    {
+      "label": "Enemy_Moriblin_Dark_Name",
+      "en": "Silver Moblin",
+      "tr": "Gümüş Moblin"
+    },
+    {
+      "label": "Enemy_Moriblin_Dark_PictureBook",
+      "en": "The strongest of all Moblins, Ganon's fiendish\nmagic has allowed them to surpass even\nthe Black Moblins in strength and resilience.\nThey're called \"silver\" for both their body\ncolor as well as their rarity. The purple\npatterns on their bodies also help them\nto stand out.",
+      "tr": "Tüm Moblinlerin en güçlüsüdür; Ganon'un şeytani\nbüyüsü, güç ve dayanıklılık bakımından Siyah\nMoblinleri bile aşmalarını sağlamıştır. Hem\nbeden renkleri hem de nadir olmaları nedeniyle\n\"gümüş\" diye anılırlar. Vücutlarındaki mor\ndesenler de onları iyice belirgin kılar."
+    },
+    {
+      "label": "Enemy_Lizalfos_Junior_Name",
+      "en": "Lizalfos",
+      "tr": "Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Junior_PictureBook",
+      "en": "These quick-witted, lizard-like monsters can\nbe found all over Hyrule. They're a sly species\nthat lurks underwater or uses camouflage\nto blend in with the environment to launch\nambushes. Moreover, they never sleep.\nThey're meat eaters by nature but will\nenjoy the occasional insect or two.",
+      "tr": "Hyrule'un dört bir yanında görülebilen, kıvrak\nzekalı, kertenkeleyi andıran canavarlardır. Su\naltında pusuya yatan ya da çevreye uyum\nsağlayıp gizlenerek baskın yapan kurnaz bir\ntürdür. Üstelik hiç uyumazlar. Doğaları gereği\netoburdurlar, ancak arada bir iki böceğe de\nhayır demezler."
+    },
+    {
+      "label": "Enemy_Lizalfos_Middle_Name",
+      "en": "Blue Lizalfos",
+      "tr": "Mavi Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Middle_PictureBook",
+      "en": "These quick-witted, lizard-like monsters\ncan be found all over Hyrule. Compared\nto the green Lizalfos, many of these carry\nmuch stronger weapons and are generally\nmuch tougher.",
+      "tr": "Hyrule'un dört bir yanında görülebilen, kıvrak\nzekalı, kertenkeleyi andıran canavarlardır.\nYeşil Lizalfoslara kıyasla çoğu çok daha güçlü\nsilahlar taşır ve genel olarak çok daha\ndayanıklıdır."
+    },
+    {
+      "label": "Enemy_Lizalfos_Senior_Name",
+      "en": "Black Lizalfos",
+      "tr": "Siyah Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Senior_PictureBook",
+      "en": "These quick-witted, lizard-like monsters can\nbe found all over Hyrule. This particular type\ntends to carry some pretty strong weapons,\nso they are among the most dangerous\nLizalfos.",
+      "tr": "Hyrule'un dört bir yanında görülebilen, kıvrak\nzekalı, kertenkeleyi andıran canavarlardır. Bu\ntür oldukça güçlü silahlar taşıma eğiliminde\nolduğundan en tehlikeli Lizalfoslar arasında\nyer alır."
+    },
+    {
+      "label": "Enemy_Lizalfos_Bone_Junior_Name",
+      "en": "Stalizalfos",
+      "tr": "İskelet Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Bone_Junior_PictureBook",
+      "en": "The remains of Lizalfos appear in the dark of\nthe night. They're as sly as ever, even now\nthat they're just some bones stacked atop\neach other. However, their bodies are much\nmore fragile, and a single solid hit can reduce\nthem to pieces. If a skull remains intact, they\nwill pull themselves back up and continue to\nfight. They've been known to grab the wrong\nskull at times, but they never seem to mind...",
+      "tr": "Gecenin karanlığında ortaya çıkan Lizalfos\nkalıntılarıdır. Üst üste dizilmiş kemiklerden\nibaret olsalar da eskisi kadar kurnazdırlar.\nFakat bedenleri çok daha kırılgandır ve tek bir\nsağlam darbe onları paramparça edebilir. Bir\nkafatası sağlam kalırsa yeniden ayağa kalkıp\nsavaşmaya devam ederler. Bazen yanlış kafatasını\nkaptıkları olur ama hiç umursamazlar..."
+    },
+    {
+      "label": "Enemy_Lizalfos_Fire_Name",
+      "en": "Fire-Breath Lizalfos",
+      "tr": "Ateş Nefesli Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Fire_PictureBook",
+      "en": "These quick-witted, lizard-like monsters can\nbe found all over Hyrule. Their fiery breath\nmakes them pretty dangerous, but exposure\nto cold will kill them instantly. They mainly\nmake their homes in volcanic areas but have\nalso been sighted in the Akkala region.",
+      "tr": "Hyrule'un dört bir yanında görülebilen, kıvrak\nzekalı, kertenkeleyi andıran canavarlardır.\nAlevli nefesleri onları hayli tehlikeli kılar,\nancak soğuğa maruz kaldıklarında anında ölürler.\nBaşlıca volkanik bölgelerde yaşasalar da Akkala\nbölgesinde de görülmüşlerdir."
+    },
+    {
+      "label": "Enemy_Lizalfos_Ice_Name",
+      "en": "Ice-Breath Lizalfos",
+      "tr": "Buz Nefesli Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Ice_PictureBook",
+      "en": "These quick-witted, lizard-like monsters can\nbe found all over Hyrule. The balls of ice they\nspit make them particularly troublesome, but\nexposure to fire will kill them instantly. Their\nhomes are mainly on snowy mountains.",
+      "tr": "Hyrule'un dört bir yanında görülebilen, kıvrak\nzekalı, kertenkeleyi andıran canavarlardır.\nTükürdükleri buz topları onları özellikle zahmetli\nkılar, ancak ateşe maruz kaldıklarında anında\nölürler. Çoğunlukla karlı dağlarda yaşarlar."
+    },
+    {
+      "label": "Enemy_Lizalfos_Electric_Name",
+      "en": "Electric Lizalfos",
+      "tr": "Elektrik Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Electric_PictureBook",
+      "en": "These quick-witted, lizard-like monsters can\nbe found all over Hyrule. They can emit strong\nelectrical currents from their bodies, so don't\nget too close. Their horns are brimming with\nelectricity, which will discharge and arc to\nnearby areas if struck by an arrow. They\ntend to live in desert climates.",
+      "tr": "Hyrule'un dört bir yanında görülebilen, kıvrak\nzekalı, kertenkeleyi andıran canavarlardır.\nBedenlerinden güçlü elektrik akımları yayarlar,\nbu yüzden fazla yaklaşma. Elektrikle dolup taşan\nboynuzlarına bir ok isabet ederse yük boşalıp\nçevreye sıçrar. Genellikle çöl iklimlerinde\nyaşarlar."
+    },
+    {
+      "label": "Enemy_Lizalfos_Dark_Name",
+      "en": "Silver Lizalfos",
+      "tr": "Gümüş Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Dark_PictureBook",
+      "en": "These Lizalfos have been influenced by\nGanon's fiendish magic to become the\nstrongest Lizalfos of all. They're called\n\"silver\" for their unique coloring and\nalso to denote their rarity. Their purple\npattern makes them even more distinct.",
+      "tr": "Ganon'un şeytani büyüsünden etkilenerek tüm\nLizalfosların en güçlüsüne dönüşmüşlerdir.\nEşsiz renkleri ve nadir olmaları nedeniyle\n\"gümüş\" diye anılırlar. Mor desenleri onları\ndaha da ayırt edici kılar."
+    },
+    {
+      "label": "Enemy_Lynel_Junior_Name",
+      "en": "Lynel",
+      "tr": "Lynel"
+    },
+    {
+      "label": "Enemy_Lynel_Junior_PictureBook",
+      "en": "These fearsome monsters have lived in Hyrule\nsince ancient times. They possess intense\nintelligence, resilience, and strength, making\nthem among the most dangerous monsters in\nall the land. This is compounded by the fact\nthat they have a natural resistance to all\nelements. You would be wise to challenge\na Lynel only if you're very well prepared.",
+      "tr": "Kadim zamanlardan beri Hyrule'da yaşayan\nkorkunç canavarlardır. Keskin zekaları, yüksek\ndayanıklılıkları ve güçleriyle diyardaki en\ntehlikeli canavarlar arasında yer alırlar.\nBuna tüm elementlere karşı doğal dirençleri de\neklenir. Bir Lynel'a yalnızca çok iyi\nhazırlıklıysan meydan okuman akıllıca olur."
+    },
+    {
+      "label": "Enemy_Lynel_Middle_Name",
+      "en": "Blue-Maned Lynel",
+      "tr": "Mavi Yeleli Lynel"
+    },
+    {
+      "label": "Enemy_Lynel_Middle_PictureBook",
+      "en": "These fearsome monsters have lived in\nHyrule since ancient times. Compared to the\nstandard Lynel, those with blue manes are\nmuch tougher and are equipped with much\nstronger weapons. Facing off against a Lynel\nis ill-advised, but if you must, be sure you're\nwell prepared.",
+      "tr": "Kadim zamanlardan beri Hyrule'da yaşayan\nkorkunç canavarlardır. Sıradan Lynellara\nkıyasla mavi yeleli olanlar çok daha dayanıklı\nve çok daha güçlü silahlarla kuşanmıştır.\nBir Lynel ile yüzleşmek önerilmez; ancak\nmecbur kalırsan iyi hazırlandığından emin ol."
+    },
+    {
+      "label": "Enemy_Lynel_Senior_Name",
+      "en": "White-Maned Lynel",
+      "tr": "Beyaz Yeleli Lynel"
+    },
+    {
+      "label": "Enemy_Lynel_Senior_PictureBook",
+      "en": "These fearsome monsters have lived in Hyrule\nsince ancient times. Their ability to breathe\nfire makes White-Maned Lynels among the\ntoughest of the species; each one of their\nattacks is an invitation to the grave. There\nare so few eyewitness accounts of this breed\nbecause a White-Maned Lynel is not one to\nlet even simple passersby escape with\ntheir lives.",
+      "tr": "Kadim zamanlardan beri Hyrule'da yaşayan\nkorkunç canavarlardır. Ateş püskürtme yeteneği,\nBeyaz Yeleli Lynelları bu türün en çetin\nüyelerinden biri yapar; her saldırıları adeta\nölüme davetiyedir. Yoldan geçip gidenleri bile\nsağ bırakmadıkları için bu türe dair görgü\ntanığı anlatıları son derece azdır."
+    },
+    {
+      "label": "Enemy_Lynel_Dark_Name",
+      "en": "Silver Lynel",
+      "tr": "Gümüş Lynel"
+    },
+    {
+      "label": "Enemy_Lynel_Dark_PictureBook",
+      "en": "Silver Lynels are not to be trifled with. They\nhave been influenced by Ganon's fiendish\nmagic, so they are the strongest among the\nLynel species, surpassing even the strength\nof those with white manes. The term \"silver\"\ndenotes not only their color but also their\nrarity. The purple stripes help them to stand\nout even more.",
+      "tr": "Gümüş Lynellar asla hafife alınmamalıdır.\nGanon'un şeytani büyüsünden etkilendikleri için\nbeyaz yeleli olanların bile gücünü aşarak Lynel\ntürünün en güçlüsü olmuşlardır. \"Gümüş\" adı\nyalnızca renklerini değil, nadirliklerini de\nifade eder. Mor çizgileri onları daha da\nbelirgin kılar."
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Baby_Name",
+      "en": "Guardian Scout I",
+      "tr": "Keşif Muhafızı I"
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Baby_PictureBook",
+      "en": "Guardians were originally designed by an\nancient civilization to combat Ganon, but\nthese smaller models were placed inside\nshrines as part of the trials found within.\nThe multiple legs and beam functionality\nwere scaled down but kept mostly intact.",
+      "tr": "Muhafızlar aslında kadim bir uygarlık\ntarafından Ganon'la savaşmak üzere tasarlandı;\nancak bu küçük modeller, sınavların bir parçası\nolarak tapınaklara yerleştirildi. Çoklu bacak\nyapısı ve ışın işlevi küçültülerek büyük ölçüde\nkorunmuştur."
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Junior_Name",
+      "en": "Guardian Scout II",
+      "tr": "Keşif Muhafızı II"
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Junior_PictureBook",
+      "en": "Although originally designed by an ancient\ncivilization to combat Ganon, these scaled-\ndown Guardians were placed inside shrines\nas part of the trials. In addition to the beam\nfunctionality, this particular model was\ndesigned to handle weaponry as a means\nof further testing the combat prowess of one\nundertaking the trials. It takes some serious\nskill to go toe-to-toe with one of these.",
+      "tr": "Aslen kadim bir uygarlık tarafından Ganon'la\nsavaşmak üzere tasarlanan bu küçültülmüş\nMuhafızlar, sınavların parçası olarak\ntapınaklara yerleştirildi. Bu model, ışın\nişlevine ek olarak sınava giren kişinin dövüş\nhünerini sınamak için silah kullanabilecek\nbiçimde tasarlanmıştır. Biriyle başa baş\nkapışmak ciddi bir ustalık gerektirir."
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Middle_Name",
+      "en": "Guardian Scout III",
+      "tr": "Keşif Muhafızı III"
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Middle_PictureBook",
+      "en": "Although originally designed by an ancient\ncivilization to combat Ganon, these scaled-\ndown Guardians were placed inside shrines\nas part of the trials. This model is equipped\nwith twin-blade functionality to further test the\ncombat prowess of one undertaking the trials.\nIt takes a nimble fighter to overcome this one.",
+      "tr": "Aslen kadim bir uygarlık tarafından Ganon'la\nsavaşmak üzere tasarlanan bu küçültülmüş\nMuhafızlar, sınavların parçası olarak\ntapınaklara yerleştirildi. Bu model, sınava\ngirenin dövüş hünerini daha da zorlamak için\nçift silah kullanma işleviyle donatılmıştır.\nBunun üstesinden gelmek çevik bir savaşçı ister."
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Senior_Name",
+      "en": "Guardian Scout IV",
+      "tr": "Keşif Muhafızı IV"
+    },
+    {
+      "label": "Enemy_Guardian_Mini_Senior_PictureBook",
+      "en": "An ancient civilization originally designed\nGuardians to combat Ganon but then scaled\nthem down to place in shrines as part of the\ntrials. This model is very resilient and has been\noutfitted with triple-blade functionality, allowing\nit to wield three weapons. This will put any\nwould-be hero to the test for sure. A great\ndeal of strength and confidence alike are\nrequired to contend with one of these.",
+      "tr": "Kadim bir uygarlık, aslen Ganon'la savaşmak\niçin tasarladığı Muhafızları küçültüp sınavların\nparçası olarak tapınaklara yerleştirdi. Son\nderece dayanıklı olan bu model, üç silah birden\nkullanmasını sağlayan üçlü işlevle donatılmıştır.\nKahraman adaylarını zorlu bir sınavdan geçirir;\nbiriyle başa çıkmak için büyük bir güç ve\nözgüven gerekir."
+    },
+    {
+      "label": "Enemy_Assassin_Junior_Name",
+      "en": "Yiga Footsoldier",
+      "tr": "Yiga Piyadesi"
+    },
+    {
+      "label": "Enemy_Assassin_Junior_PictureBook",
+      "en": "The lowest-ranked members of the Yiga Clan.\nThey've been dispatched all across Hyrule\nwith a single task: seek out Link and end\nhis life. They're a crafty bunch, sometimes\ndisguising themselves as simple travelers\nor villagers to get the jump on you. Be\nwary of suspicious people you encounter.\nThey're very agile and carry a bow and a\none-handed sword.",
+      "tr": "Yiga Klanı'nın en alt rütbeli üyeleridir. Tek\nbir görevle Hyrule'un dört bir yanına\ndağıtılmışlardır: Link'i bulmak ve canına\nkıymak. Seni gafil avlamak için zaman zaman\nsıradan gezgin ya da köylü kılığına giren\nkurnaz bir topluluktur. Karşılaştığın şüpheli\nkişilere karşı tetikte ol. Son derece çeviktirler;\nbir yay ve tek elli bir kılıç taşırlar."
+    },
+    {
+      "label": "Enemy_Assassin_Middle_Name",
+      "en": "Yiga Blademaster",
+      "tr": "Yiga Kılıç Ustası"
+    },
+    {
+      "label": "Enemy_Assassin_Middle_PictureBook",
+      "en": "These are the elite soldiers of the Yiga Clan.\nThey favor the windcleaver blade and are\nextremely agile despite their bulky build.\nAt this Yiga Clan rank, they have mastered a\ntechnique that allows them to manipulate the\nvery earth. By striking the ground, they can\ncreate stone pillars and blasts of air.",
+      "tr": "Yiga Klanı'nın seçkin savaşçılarıdır. Rüzgaryaran\nkılıcını tercih ederler ve iri yapılı olmalarına\nrağmen son derece çeviktirler. Yiga Klanı'nın\nbu rütbesinde toprağı yönlendirmelerini sağlayan\nbir teknikte ustalaşmışlardır. Yere vurarak taş\nsütunlar ve rüzgar dalgaları çıkarabilirler."
+    },
+    {
+      "label": "Enemy_Assassin_Senior_Name",
+      "en": "Master Kohga",
+      "tr": "Usta Kohga"
+    },
+    {
+      "label": "Enemy_Assassin_Senior_PictureBook",
+      "en": "The leader of the Yiga Clan, a group formed\nwith just a single objective: eliminate Link. He\nsends his minions all over Hyrule in search of\nyou but tends to spend most of his own time\nnapping and generally loafing about. Despite\nthis, his mastery of the esoteric arts has\nearned him a deep respect. Even if he\nwere to die, his followers would never\ngive up their one and only task.",
+      "tr": "Tek bir amaç uğruna kurulan Yiga Klanı'nın\nlideridir: Link'i ortadan kaldırmak. Adamlarını\nseni aramaları için Hyrule'un dört bir yanına\nyollar, ancak kendisi vaktinin çoğunu kestirip\naylaklık ederek geçirir. Buna rağmen gizli\nsanatlara hakimiyeti ona derin bir saygı\nkazandırmıştır. Ölse bile takipçileri tek ve\nbiricik görevlerinden asla vazgeçmez."
+    },
+    {
+      "label": "Enemy_Golem_Little_Name",
+      "en": "Stone Pebblit",
+      "tr": "Taş Pebblit"
+    },
+    {
+      "label": "Enemy_Golem_Little_PictureBook",
+      "en": "A very young Stone Talus. Their bodies\ntoughen as they mature, becoming as\ntough as boulders by adulthood. As a\nchild, however, their bodies are light\nenough to be lifted and fragile enough\nto break when thrown.",
+      "tr": "Henüz çok genç bir Taş Talusu. Büyüdükçe\nbedenleri sertleşir ve yetişkinliğe ulaştığında\nkaya kütleleri kadar sağlam olur. Ancak\nyavruyken bedenleri kaldırılabilecek kadar\nhafif, fırlatılınca parçalanacak kadar\nkırılgandır."
+    },
+    {
+      "label": "Enemy_Golem_Little_Fire_Name",
+      "en": "Igneo Pebblit",
+      "tr": "Ateş Pebblit"
+    },
+    {
+      "label": "Enemy_Golem_Little_Fire_PictureBook",
+      "en": "A very young Igneo Talus. Their bodies\ntoughen as they mature and convert\nfully into lava by adulthood. As a child,\nhowever, while still covered in fire, their\nbodies are fragile and light enough to\nbe blown away by a bomb's blast.",
+      "tr": "Henüz çok genç bir Ateş Talusu. Büyüdükçe\nbedenleri sertleşir ve yetişkinliğe ulaştığında\ntamamen lava dönüşür. Ancak yavruyken hala\nateşle kaplı olsalar da bedenleri kırılgandır\nve bir bomba patlamasıyla savrulabilecek kadar\nhafiftir."
+    },
+    {
+      "label": "Enemy_Golem_Little_Ice_Name",
+      "en": "Frost Pebblit",
+      "tr": "Buz Pebblit"
+    },
+    {
+      "label": "Enemy_Golem_Little_Ice_PictureBook",
+      "en": "A very young Frost Talus. Their bodies\ntoughen and frost over as they mature,\nbecoming entirely made of ice by\nadulthood. As a child, however, their\nbodies are awfully fragile and are\nlight enough to be blown away by\na bomb's blast.",
+      "tr": "Henüz çok genç bir Buz Talusu. Büyüdükçe\nbedenleri sertleşip buzlanır ve yetişkinliğe\nulaştığında tamamen buzdan oluşur. Ancak\nyavruyken bedenleri son derece kırılgandır ve\nbir bomba patlamasıyla savrulabilecek kadar\nhafiftir."
+    },
+    {
+      "label": "Enemy_GanonGrudge_Name",
+      "en": "Cursed Bokoblin",
+      "tr": "Lanetli Bokoblin"
+    },
+    {
+      "label": "Enemy_GanonGrudge_PictureBook",
+      "en": "The Malice has given these Bokoblin skulls\na sort of life. Devoid of any intelligence the\nBokoblin it once belonged to may have had,\nthese pitiful things now exist only to attack\nanything that gets too close.",
+      "tr": "Kötülük, bu Bokoblin kafataslarına bir tür\ncan vermiştir. Bir zamanlar ait oldukları\nBokoblin'in sahip olabileceği her türlü akıldan\nyoksun bu zavallı varlıklar, artık yalnızca fazla\nyaklaşan her şeye saldırmak için vardır."
+    },
+    {
+      "label": "Enemy_GanonGrudge_01_Name",
+      "en": "Cursed Moblin",
+      "tr": "Lanetli Moblin"
+    },
+    {
+      "label": "Enemy_GanonGrudge_01_PictureBook",
+      "en": "The Malice has given these Moblin skulls a\npitiful life after death. The only fragment of\ntheir former selves they've held on to is the\nferocity innate to all Moblins, so they will\nattack anyone that approaches. They're\ntougher than Bokoblin skulls.",
+      "tr": "Kötülük, bu Moblin kafataslarına ölümden sonra\nzavallı bir yaşam vermiştir. Eski benliklerinden\ngeriye kalan tek şey tüm Moblinlerin doğasında\nbulunan vahşettir; bu yüzden yaklaşan herkese\nsaldırırlar. Bokoblin kafataslarından daha\ndayanıklıdırlar."
+    },
+    {
+      "label": "Enemy_GanonGrudge_02_Name",
+      "en": "Cursed Lizalfos",
+      "tr": "Lanetli Lizalfos"
+    },
+    {
+      "label": "Enemy_GanonGrudge_02_PictureBook",
+      "en": "The Malice has given these Lizalfos skulls a\nsorry form of life after death. Only the slyness\nof their former selves remains, making them\nfaster than Bokoblin skulls. They thoughtlessly\nattack anyone who approaches.",
+      "tr": "Kötülük, bu Lizalfos kafataslarına ölümden\nsonra acınası bir yaşam vermiştir. Eski\nbenliklerinden yalnızca kurnazlıkları kalmıştır,\nbu da onları Bokoblin kafataslarından daha\nhızlı kılar. Yaklaşan herkese düşüncesizce\nsaldırırlar."
+    },
+    {
+      "label": "Enemy_GanonBeast_Name",
+      "en": "Dark Beast Ganon",
+      "tr": "Karanlık Canavar Ganon"
+    },
+    {
+      "label": "Enemy_GanonBeast_PictureBook",
+      "en": "After Ganon was defeated by Link, the\nremaining Malice pulled itself together to\nform this bestial creature. Its appearance\nand fiendish magic earned it the name of\nDark Beast. This form is considered to be\nGanon's original, although in this state, his\nawareness has been consumed entirely\nby Malice, and all he knows is a desire to\nrampage and destroy.",
+      "tr": "Ganon, Link tarafından yenilgiye uğratıldıktan\nsonra geriye kalan Kötülük bir araya gelerek\nbu vahşi yaratığı oluşturmuştur. Görünümü ve\nşeytani büyüsü ona Karanlık Canavar adını\nkazandırmıştır. Ganon'un asıl sureti olduğu\ndüşünülen bu halinde bilinci Kötülük tarafından\ntamamen yutulmuştur; tek bildiği yakıp yıkmak\nve yok etme arzusudur."
+    },
+    {
+      "label": "Enemy_Bokoblin_Gold_Name",
+      "en": "Golden Bokoblin",
+      "tr": "Altın Bokoblin"
+    },
+    {
+      "label": "Enemy_Bokoblin_Gold_PictureBook",
+      "en": "With brutal strength and extreme resilience,\nthis type of Bokoblin somehow surpasses\nSilver Bokoblins in sheer power. It is said they\nare actually Silver Bokoblins who mysteriously\ntransformed after being struck by lightning.\nPerhaps that is why they have such a high\ntolerance for electric attacks.",
+      "tr": "Acımasız gücü ve aşırı dayanıklılığıyla bu\nBokoblin türü, saf güç bakımından Gümüş\nBokoblinleri bile geride bırakır. Aslında\nyıldırım çarpmasının ardından gizemli biçimde\ndönüşen Gümüş Bokoblinler oldukları söylenir.\nElektrik saldırılarına karşı böylesine yüksek\ndirenç göstermeleri belki de bu yüzdendir."
+    },
+    {
+      "label": "Enemy_Moriblin_Gold_Name",
+      "en": "Golden Moblin",
+      "tr": "Altın Moblin"
+    },
+    {
+      "label": "Enemy_Moriblin_Gold_PictureBook",
+      "en": "With brutal strength and extreme resilience,\nthis type of Moblin somehow surpasses\nSilver Moblins in sheer power. It is said they\nare actually Silver Moblins who mysteriously\ntransformed after being struck by lightning.\nPerhaps that is why they have such a high\ntolerance for electric attacks.",
+      "tr": "Acımasız gücü ve aşırı dayanıklılığıyla bu\nMoblin türü, saf güç bakımından Gümüş\nMoblinleri bile geride bırakır. Aslında\nyıldırım çarpmasının ardından gizemli biçimde\ndönüşen Gümüş Moblinler oldukları söylenir.\nElektrik saldırılarına karşı böylesine yüksek\ndirenç göstermeleri belki de bu yüzdendir."
+    },
+    {
+      "label": "Enemy_Lizalfos_Gold_Name",
+      "en": "Golden Lizalfos",
+      "tr": "Altın Lizalfos"
+    },
+    {
+      "label": "Enemy_Lizalfos_Gold_PictureBook",
+      "en": "With brutal strength and extreme resilience,\nthis type of Lizalfos somehow surpasses\nSilver Lizalfos in sheer power. It is said they\nare actually Silver Lizalfos who mysteriously\ntransformed after being struck by lightning.\nPerhaps that is why they have such a high\ntolerance for electric attacks.",
+      "tr": "Acımasız gücü ve aşırı dayanıklılığıyla bu\nLizalfos türü, saf güç bakımından Gümüş\nLizalfosları bile geride bırakır. Aslında\nyıldırım çarpmasının ardından gizemli biçimde\ndönüşen Gümüş Lizalfoslar oldukları söylenir.\nElektrik saldırılarına karşı böylesine yüksek\ndirenç göstermeleri belki de bu yüzdendir."
+    },
+    {
+      "label": "Enemy_Lynel_Gold_Name",
+      "en": "Golden Lynel",
+      "tr": "Altın Lynel"
+    },
+    {
+      "label": "Enemy_Lynel_Gold_PictureBook",
+      "en": "With brutal strength and extreme resilience,\nthis type of Lynel somehow surpasses\nSilver Lynels in sheer power. It is said they\nare actually Silver Lynels who mysteriously\ntransformed after being struck by lightning.\nIf you see one, get away as fast as you can.",
+      "tr": "Acımasız gücü ve aşırı dayanıklılığıyla bu\nLynel türü, saf güç bakımından Gümüş Lynelları\nbile geride bırakır. Aslında yıldırım\nçarpmasının ardından gizemli biçimde dönüşen\nGümüş Lynellar oldukları söylenir. Birini\ngörürsen olabildiğince hızlı uzaklaş."
+    },
+    {
+      "label": "Enemy_AirOctarock_Name",
+      "en": "Sky Octorok",
+      "tr": "Gök Octorok"
+    },
+    {
+      "label": "Enemy_AirOctarock_PictureBook",
+      "en": "These low-level, octopus-like monsters used\nto be aquatic, but their inflatable air sacs\nevolved so that they are able to float around\nin the air. Other monsters are known to take\nadvantage of this ability, using them to make\nfloating fortresses. They are trained to ascend\nwhen they hear a whistle, but they will\nnot attack.",
+      "tr": "Ahtapotu andıran bu düşük seviyeli canavarlar\neskiden suda yaşardı; ancak şişebilen hava\nkeseleri havada süzülebilecek şekilde evrimleşti.\nDiğer canavarların bu yetenekten faydalanıp\nonları yüzen kaleler kurmak için kullandığı\nbilinmektedir. Islık duyduklarında yükselmeye\neğitilmişlerdir ama saldırmazlar."
+    },
+    {
+      "label": "Priest_Boss_Normal_Name",
+      "en": "Monk Maz Koshia",
+      "tr": "Keşiş Maz Koshia"
+    },
+    {
+      "label": "Priest_Boss_Normal_PictureBook",
+      "en": "The arbiter of worthiness for the hero who\nwishes to control a Divine Beast, following\na revelation from the Goddess Hylia.\n\nAs the last part of the final trial, the monk\noffers a challenge of ancient techniques.",
+      "tr": "Tanrıça Hylia'nın vahyini izleyerek bir\nİlahi Canavar'ı yönetmek isteyen kahramanın\nlayıklığını sınayan yargıçtır.\n\nNihai sınavın son aşaması olarak keşiş, kadim\ntekniklerle dolu bir meydan okuma sunar."
+    },
+    {
+      "label": "RemainsFire_Drone_A_01_Name",
+      "en": "Sentry",
+      "tr": "Gözcü"
+    },
+    {
+      "label": "RemainsFire_Drone_A_01_PictureBook",
+      "en": "These sentries dispatched from Divine Beast\nVah Rudania are equipped with searchlights\nthat can spot intruders.",
+      "tr": "İlahi Canavar Vah Rudania'dan gönderilen bu\ngözcüler, izinsiz girenleri tespit edebilen\nışıldaklarla donatılmıştır."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/UotoriMini_RecipeSea.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0604}}What should I cook for tonight's dinner?",
+      "tr": "{{3:1:0604}}Bu akşam yemeğe ne pişirsem acaba?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}That settles it!{{5:1}}\nI'll make some {{0:3:0200}}seafood paella{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Karar verildi!{{5:1}}\n{{0:3:0200}}Deniz mahsullü paella{{0:3:FFFF}} yapacağım."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:010B}}All right, I'll take those, then.{{5:0}}\nNow to start cooking.",
+      "tr": "{{3:1:010B}}Pekala, şunları alayım öyleyse.{{5:0}}\nŞimdi pişirme vakti."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Since you found the missing ingredients, {{5:0}}\nwhy don't you eat with us?\nIt'll be done soon.",
+      "tr": "{{3:1:0000}}Eksik malzemeleri bulduğuna göre{{5:0}}\nneden bizimle yemiyorsun?\nBirazdan hazır olur."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}You made room in your inventory for my\nsignature dish!",
+      "tr": "{{3:1:0000}}Özel yemeğim için çantanda yer açmışsın!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0109}}Go on, dig in!\nIt's deeeee-lish!",
+      "tr": "{{3:1:0109}}Haydi, yumul bakalım!\nParmaaaaklarını yersin!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Are you a traveler?{{5:0}}\n\n\nThis is Lurelin Village. We're a small\nfishing town and proud of it!\n\nMy husband is a fisherman, and I have\ntwo sons who will probably grow up to\nbe fishermen too.",
+      "tr": "{{3:1:0000}}Gezgin misin?{{5:0}}\n\n\nBurası Lurelin Köyü. Küçük bir balıkçı\nkasabasıyız ve bununla gurur duyarız!\n\nKocam balıkçıdır, muhtemelen büyüyünce\nbabaları gibi balıkçı olacak iki de oğlum var."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Are you a traveler?{{5:0}}\nGood timing. Why don't you join us for\ndinner?\nWe're having {{0:3:0200}}salt-grilled fish{{0:3:FFFF}}!\nThe fish here are deeeee-lish!",
+      "tr": "{{3:1:0000}}Gezgin misin?{{5:0}}\nTam vaktinde geldin. Akşam yemeğinde\nbize katılsana?\n{{0:3:0200}}Tuzda ızgara balık{{0:3:FFFF}} yiyeceğiz!\nBuranın balığı enfeeeestir!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Here's a little something...{{5:0}}",
+      "tr": "{{3:1:0000}}Bu da küçük bir ikram...{{5:0}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0021}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0022}}Hey,{{5:0}} don't you think it's a little late to be\nmaking small talk? We're going to bed.\nCome back tomorrow.",
+      "tr": "{{3:1:0022}}Hey,{{5:0}} sence de sohbet etmek için biraz\ngeç olmadı mı? Biz yatmaya gidiyoruz.\nYarın tekrar gel."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Oh, join us for dinner!{{5:0}}\nWe're having {{0:3:0200}}salt-grilled fish{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Aa, akşam yemeğinde bize katıl!{{5:0}}\n{{0:3:0200}}Tuzda ızgara balık{{0:3:FFFF}} yiyeceğiz!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}We seem to be a bit short on ingredients\nthough.{{5:1}} We'll need {{0:3:0000}}goat butter {{0:3:FFFF}}and a\n{{0:3:0000}}hearty blueshell snail{{0:3:FFFF}}.{{5:0}}",
+      "tr": "{{3:1:0B00}}Gerçi malzemelerimiz biraz eksik gibi.{{5:1}}\nBize {{0:3:0000}}keçi tereyağı{{0:3:FFFF}} ve bir adet\n{{0:3:0000}}doyurucu mavi kabuklu salyangoz{{0:3:FFFF}} lazım.{{5:0}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0500}}I'm so busy with housework that I don't\nhave time to go shopping for ingredients.{{5:2}}",
+      "tr": "{{3:1:0500}}Ev işleriyle o kadar meşgulüm ki malzeme\nalışverişine çıkacak vaktim bile yok.{{5:2}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0500}}I can't go shopping for ingredients in\nthis rain.{{5:2}}",
+      "tr": "{{3:1:0500}}Bu yağmurda malzeme alışverişine\nçıkamam.{{5:2}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0601}}Oh, I know! Could you go and get me\nthe ingredients we're missing?{{1:4:000001000001}}",
+      "tr": "{{3:1:0601}}Aa, buldum! Gidip eksik malzemeleri\nbenim için getirebilir misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0700}}Really? I'm happy to hear that.{{5:0}}\nI'll be waiting!",
+      "tr": "{{3:1:0700}}Gerçekten mi? Bunu duyduğuma sevindim.{{5:0}}\nSeni bekleyeceğim!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0311}}I see... That's a shame.",
+      "tr": "{{3:1:0311}}Anlıyorum... Ne yazık."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Oh! You have the ingredients!{{5:0}}\nCan I have them?{{1:4:000002000001}}",
+      "tr": "{{3:1:0000}}Aa! Malzemeler yanında!{{5:0}}\nOnları alabilir miyim?{{1:4:000002000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0311}}My, aren't we feeling grumpy...",
+      "tr": "{{3:1:0311}}Aman da aman, bugün biraz huysuzuz galiba..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Now, I'm going to need some\n{{0:3:0000}}goat butter {{0:3:FFFF}}and a {{0:3:0000}}hearty blueshell snail{{0:3:FFFF}}.\nThink you can help me out?",
+      "tr": "{{3:1:0000}}Şimdi bana biraz {{0:3:0000}}keçi tereyağı{{0:3:FFFF}} ve bir adet\n{{0:3:0000}}doyurucu mavi kabuklu salyangoz{{0:3:FFFF}} lazım.\nYardımcı olabilir misin?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Oh, it's you.{{5:0}}\nYou brought the ingredients?\n\nWell, I thought you forgot about us, so\nI went ahead and made dinner already.",
+      "tr": "{{3:1:0000}}Aa, sensin.{{5:0}}\nMalzemeleri getirdin mi?\n\nŞey, bizi unuttuğunu sanıp akşam yemeğini\nçoktan hazırladım bile."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}I thought you forgot about us, so I went\nahead and made dinner already.\n\nBut I'd still like to make {{0:3:0200}}seafood paella{{0:3:FFFF}}\nfor tomorrow night!",
+      "tr": "{{3:1:0000}}Bizi unuttuğunu sanıp akşam yemeğini\nçoktan hazırladım bile.\n\nAma yarın akşam için hala {{0:3:0200}}deniz mahsullü\npaella{{0:3:FFFF}} yapmak istiyorum!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0900}}Aw... Your pouch is full.{{5:1}} I can't give you\nfood until you make space for it.",
+      "tr": "{{3:1:0900}}Tüh... Çantan dolu.{{5:1}} Yer açana kadar\nsana yemeği veremem."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Can't talk now. It's past the kids'\nbedtime.\n\nWhatever you need will have\nto wait until tomorrow.",
+      "tr": "{{3:1:0000}}Şimdi konuşamam. Çocukların uyku\nsaati geçti.\n\nNe lazımsa yarına kadar beklemek\nzorunda."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0001}}{{0:2:5000}}Shhhh! You'll wake the kids.{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:5000}}Şşşşt! Çocukları uyandıracaksın.{{0:2:6400}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Make your {{0:3:0200}}seafood paella{{0:3:FFFF}}! It's so good\nand yummy and great!",
+      "tr": "{{3:1:0000}}Meşhur {{0:3:0200}}deniz mahsullü paella{{0:3:FFFF}} yemeğini yap!\nO kadar nefis, lezzetli ve harika ki!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0700}}Yaaaaay!",
+      "tr": "{{3:1:0700}}Yaşasıııın!"
+    },
+    {
+      "label": "0000",
+      "en": "Sure.",
+      "tr": "Tabii."
+    },
+    {
+      "label": "0001",
+      "en": "I'm busy.",
+      "tr": "Meşgulüm."
+    },
+    {
+      "label": "0002",
+      "en": "You can't have them.",
+      "tr": "Veremem."
+    }
+  ]
+}

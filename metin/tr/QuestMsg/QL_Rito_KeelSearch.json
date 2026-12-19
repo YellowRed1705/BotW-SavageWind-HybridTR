@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Rito_KeelSearch.msbt",
+  "entries": [
+    {
+      "label": "QL_Rito_KeelSearch_Name",
+      "en": "Find Kheel",
+      "tr": "Kheel'i Bul"
+    },
+    {
+      "label": "QL_Rito_KeelSearch_Desc",
+      "en": "Amali's daughter Kheel has disappeared.\n\nShe may have gone to {{0:3:0000}}Warbler's Nest{{0:3:FFFF}} alone.\nFind Kheel and quell a worried mother's fears.",
+      "tr": "Amali'nin kızı Kheel ortadan kayboldu.\n\nTek başına {{0:3:0000}}Ötleğen Yuvası'na{{0:3:FFFF}} gitmiş olabilir.\nKheel'i bul ve endişeli annesinin korkularını\ndindir."
+    },
+    {
+      "label": "QL_Rito_KeelSearch_Step1",
+      "en": "Kheel was at Warbler's Nest practicing a song.\nLet {{0:3:0000}}Amali {{0:3:FFFF}}know she's safe.",
+      "tr": "Kheel, Ötleğen Yuvası'nda şarkı provası\nyapıyordu. {{0:3:0000}}Amali'ye{{0:3:FFFF}} onun güvende olduğunu\nhaber ver."
+    },
+    {
+      "label": "QL_Rito_KeelSearch_Finish",
+      "en": "Amali was relieved to hear that Kheel was only\npracticing her singing at Warbler's Nest.\n\nNow that you've assured her mother, Kheel\nhas a favor for you as well.",
+      "tr": "Amali, Kheel'in yalnızca Ötleğen Yuvası'nda\nşarkı provası yaptığını duyunca rahat bir\nnefes aldı.\n\nAnnesinin içini rahatlattığına göre, Kheel'in\nde senden bir ricası var."
+    }
+  ]
+}

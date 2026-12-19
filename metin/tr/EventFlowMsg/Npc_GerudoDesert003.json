@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/Npc_GerudoDesert003.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}So you've found the Gerudo icehouse.\nLong trek out here, huh?{{0:4}}It's really the only place where we can\ncut the ice we need. More precious than\ndiamonds, this stuff.",
+      "tr": "{{3:1:0000}}Demek Gerudo buzhanemizi buldun.\nUzun bir yürüyüş oldu, ha?{{0:4}}İhtiyacımız olan buzu kesebildiğimiz\ntek yer burası. Elmastan bile kıymetlidir\nbu meret."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0815}}You!{{5:0}} What's the idea, bringing that fire\ninto the icehouse?!{{5:0}} Get out of here with\nthat! {{5:0}}You're gonna ruin our supply!",
+      "tr": "{{3:1:0815}}Sen!{{5:0}} Buzhaneye ateşle girmenin mantığı\nne?!{{5:0}} Çık dışarı onunla!{{5:0}}\nBütün stoğumuzu mahvedeceksin!"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0816}}{{0:2:7D00}}Hey! {{5:0}}Enough of that!{{0:2:6400}}{{0:4}}If that ice melts, you better believe you'll\nbe sorry! {{5:1}}Get out!",
+      "tr": "{{3:1:0816}}{{0:2:7D00}}Hey! {{5:0}}Yeter artık!{{0:2:6400}}{{0:4}}O buz erirse çok pişman olursun, benden\nsöylemesi! {{5:1}}Çık dışarı!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0810}}{{0:2:7D00}}YOU {{5:0}}ARE {{5:0}}SO {{5:0}}DEAD!{{0:2:6400}}{{0:4}}{{3:1:0301}}{{0:2:5000}}Go ahead, tear up the ice room... I won't be held\nresponsible for what happens next...{{0:2:6400}}",
+      "tr": "{{3:1:0810}}{{0:2:7D00}}SEN {{5:0}}VAR {{5:0}}YA {{5:0}}BİTTİN!{{0:2:6400}}{{0:4}}{{3:1:0301}}{{0:2:5000}}Devam et, buz odasını dağıt bakalım... Sonra\nolacaklardan ben sorumlu değilim...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{0:2:7D00}}{{3:1:080E}}GET OUT!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}DIŞARI ÇIK!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0A00}}Fire?! WHO DID THAT?!",
+      "tr": "{{3:1:0A00}}Ateş mi?! BUNU KİM YAPTI?!"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0206}}Hey. {{5:1}}Did you see anyone suspicious\nskulking around outside?\n\nSome ruffian must have snuck in here\nand played with fire while I was having\na rest. There was...some melting.\nI HATE melting! If I ever find the culprit,{{5:0}}\nthey will feel the wrath of a true Gerudo!",
+      "tr": "{{3:1:0206}}Hey. {{5:1}}Dışarıda gizlice dolaşan şüpheli\nbirini gördün mü?\n\nBen dinlenirken serserinin biri içeri\nsızıp ateşle oynamış. Biraz... erime\nolmuş.\nErimekten NEFRET ederim! Suçluyu bir\nbulursam,{{5:0}} gerçek bir Gerudo'nun gazabını\ntadacak!"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleWestHatago006.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0004}}You stayin' here at our stable?\nThat's nice, but check this out.\n\nGo way out south of here, and you'll \nfind a flat hill called {{0:3:0200}}Washa's Bluff{{0:3:FFFF}}.\n\n{{3:1:0B00}}On that hill, there's this mysterious-\nlookin' platform thingie...{{5:1}}\n\nMe and Geggle tried all day to figure out\nwhat it does, but we're stumped...{{5:1}}",
+      "tr": "{{3:1:0004}}Ahırımızda mı kalıyorsun?\nGüzel, ama şunu bir dinle.\n\nBuradan epey güneye gidersen\n{{0:3:0200}}Washa Kayalığı{{0:3:FFFF}} denen düz bir tepe\ngöreceksin.\n{{3:1:0B00}}O tepede gizemli görünüşlü bir\nplatform zımbırtısı var...{{5:1}}\n\nGeggle ile bütün gün ne işe yaradığını\nçözmeye çalıştık ama işin içinden\nçıkamadık...{{5:1}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}If you want to see the platform thingie, \ngo south toward {{0:3:0200}}Washa's Bluff{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}O platform zımbırtısını görmek\nistiyorsan güneye, {{0:3:0200}}Washa Kayalığı'na{{0:3:FFFF}}\ndoğru git."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}There was this one...{{0:3:0200}}Rito{{0:3:FFFF}} guy that went\nflying to the south after I told him about\nit.\nHe was a big ol' bard with some fancy\ninstrument thingie. He probably wanted\nto see the altar thingie himself.",
+      "tr": "{{3:1:0000}}Geçenlerde bir... {{0:3:0200}}Rito{{0:3:FFFF}} vardı,\nona bundan bahsedince güneye doğru\nuçup gitti.\nElinde süslü bir çalgı zımbırtısı olan\niriyarı bir ozandı. O sunak zımbırtısını\nkendi gözleriyle görmek istedi herhalde."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0A00}}Huh?! An {{0:3:0200}}ancient shrine{{0:3:FFFF}} thingie\nappeared? Who'da thunk that platform\nthingie was hidin' a mystery like that!{{5:1}}\n{{3:1:0000}}I guess that means I have to solve the\nmystery of the shrine thingie now.",
+      "tr": "{{3:1:0A00}}Ha?! Bir {{0:3:0200}}kadim tapınak{{0:3:FFFF}} zımbırtısı\nmı ortaya çıktı? O platform zımbırtısının\nböyle bir sır sakladığını kim bilebilirdi!{{5:1}}\n{{3:1:0000}}Şimdi de tapınak zımbırtısının sırrını\nçözmem gerekecek demek."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B00}}{{0:3:0200}}Ancient shrine{{0:3:FFFF}}...{{5:1}}\nThe mystery deepens...{{5:1}}",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Kadim tapınak{{0:3:FFFF}}...{{5:1}}\nGizem derinleşiyor...{{5:1}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}Oooh, I don't have time to be lookin'\nafter mountain goats right now...{{5:1}}",
+      "tr": "{{3:1:0B00}}Oooh, şu an dağ keçileriyle ilgilenecek\nvaktim yok...{{5:1}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B00}}Oooh, I don't have time to be drinkin'\nright now...{{5:1}}",
+      "tr": "{{3:1:0B00}}Oooh, şu an içecek vaktim yok...{{5:1}}"
+    }
+  ]
+}

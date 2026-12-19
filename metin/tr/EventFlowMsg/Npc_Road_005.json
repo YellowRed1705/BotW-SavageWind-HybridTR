@@ -1,0 +1,435 @@
+{
+  "file": "EventFlowMsg/Npc_Road_005.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0001}}Would you like to browse my selection of\nspecialty mushrooms?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Özel mantar seçkime göz atmak ister\nmisin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}Anything else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Başka bir şey?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Show me your goods.",
+      "tr": "Mallarını göster."
+    },
+    {
+      "label": "0001",
+      "en": "I'm selling.",
+      "tr": "Satış yapacağım."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}'Til next time.",
+      "tr": "{{3:1:0004}}Bir dahaki sefere."
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:010B}}Wow, you're really tough!",
+      "tr": "{{3:1:010B}}Vay canına, gerçekten çok güçlüsün!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}Thanks for the save!",
+      "tr": "{{3:1:010B}}Kurtardığın için sağ ol!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}You saved me! Thanks!",
+      "tr": "{{3:1:010B}}Beni kurtardın! Teşekkürler!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0414}}You...{{5:0}}you saved me?{{5:1}}\nYou did. {{5:0}}You saved me!",
+      "tr": "{{3:1:0414}}Sen...{{5:0}} beni mi kurtardın?{{5:1}}\nGerçekten.{{5:0}} Beni kurtardın!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}I owe you BIG-TIME!",
+      "tr": "{{3:1:0700}}Sana ÇOK şey borçluyum!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0700}}You owe me your life now!{{5:1}}\n\n\n{{3:1:0001}}...Wait.{{5:1}} That's backward!\n\n\n{{3:1:0700}}I owe you my life now!",
+      "tr": "{{3:1:0700}}Artık bana can borçlusun!{{5:1}}\n\n\n{{3:1:0001}}...Dur bir dakika.{{5:1}} Tam tersi oldu!\n\n\n{{3:1:0700}}Artık sana can borçluyum!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}That was so scary. I thought I was\ngoing to die...",
+      "tr": "{{3:1:0900}}Çok korkunçtu. Öleceğimi sandım..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}I thought I was done for...",
+      "tr": "{{3:1:0900}}İşimin bittiğini sanmıştım..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}I'm just barely keeping it together here...",
+      "tr": "{{3:1:032A}}Burada kendimi zor tutuyorum..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}I hate it here...",
+      "tr": "{{3:1:032A}}Buradan nefret ediyorum..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}What are you doing?! {{5:0}}Run away!{{5:1}} \nA {{0:3:0200}}Guardian{{0:3:FFFF}} is coming!",
+      "tr": "{{3:1:0416}}Ne yapıyorsun?!{{5:0}} Kaç!{{5:1}}\nBir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}Take this... {{5:0}}It's a token of my gratitude!",
+      "tr": "{{3:1:0101}}Şunu al...{{5:0}} Minnettarlığımın nişanesi!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:18CD}}Mushrooms in the morn...",
+      "tr": "{{4:1:18CD}}Sabah sabah mantar..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:18CD}}Yummy, yummy shrooms...",
+      "tr": "{{4:1:18CD}}Nefis mi nefis mantarlar..."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:18CD}}Snowy shrooms...",
+      "tr": "{{4:1:18CD}}Kar mantarları..."
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:18CD}}Mushrooms in the evenin'!",
+      "tr": "{{4:1:18CD}}Akşam akşam mantar!"
+    },
+    {
+      "label": "Near04",
+      "en": "This weather...",
+      "tr": "Şu havaya bak..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:04CD}}What do you want to sell?",
+      "tr": "{{4:1:04CD}}Ne satmak istiyorsun?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "I can give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} for that.\nDoes that work for you?{{1:4:7C157D150001}}",
+      "tr": "Ona {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:02CD}}Thanks!{{5:0}} Did you need something else?",
+      "tr": "{{4:1:02CD}}Sağ ol!{{5:0}} Başka bir şeye ihtiyacın var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:02CD}}Thanks!",
+      "tr": "{{4:1:02CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Thank you so much!",
+      "tr": "{{4:1:09CD}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}Thanky, thanky!",
+      "tr": "{{4:1:09CD}}Teşekkürler, teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ECD}}That's too bad...",
+      "tr": "{{4:1:0ECD}}Yazık oldu..."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy something off of you!",
+      "tr": "Senden bir şeyler alabilirim!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "You'll sell me something?",
+      "tr": "Bana bir şey mi satacaksın?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "Which would you like to buy?",
+      "tr": "Hangisini almak istersin?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ECD}}I'm out of that right now...",
+      "tr": "{{4:1:0ECD}}Şu an elimde ondan kalmadı..."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0ECD}}You don't have enough rupees.{{5:0}} You'll\njust have to earn some and come back.",
+      "tr": "{{4:1:0ECD}}Yeterli rupin yok.{{5:0}} Biraz kazanıp\ntekrar gelmelisin."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ECD}}Your inventory is full.{{5:0}} You'll have to sell\nor discard something.",
+      "tr": "{{4:1:0ECD}}Çantan dolu.{{5:0}} Bir şeyler satman ya da\natman gerekecek."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "Ooo, good choice.{{1:4:7E157F150001}}",
+      "tr": "Ooo, güzel seçim.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Thanks!",
+      "tr": "{{4:1:02CD}}Sağ ol!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Oh, thank you!",
+      "tr": "{{4:1:09CD}}Ah, teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:02CD}}Thanky.",
+      "tr": "{{4:1:02CD}}Sağ olasın."
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Thank you so much.",
+      "tr": "{{4:1:09CD}}Çok teşekkürler."
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}I'm quite proud of my assortment of\nshrooms.{{5:0}} Take your time looking.",
+      "tr": "{{4:1:02CD}}Mantar çeşitlerimle gurur duyarım.{{5:0}}\nAcele etme, rahatça bak."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "And how many do you want to sell?{{1:5:7C1584157F150002}}",
+      "tr": "Peki kaç tane satmak istiyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "You're selling {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them?{{5:1}} I'll give you\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi satıyorsun?{{5:1}} Sana\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}Yeah, I can't buy those here.",
+      "tr": "{{4:1:0ECD}}Yok, bunu burada alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:04CD}}Who tries to sell something they're still\nwearing?{{5:0}} If you want to sell it, take\nit off first.",
+      "tr": "{{4:1:04CD}}Üstündeki kıyafeti satmaya kalkan mı\nolur?{{5:0}} Satmak istiyorsan önce çıkar."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:02CD}}I'm running a little bad-weather special\ntoday.{{5:0}} Check out my rare mushrooms.",
+      "tr": "{{4:1:02CD}}Bugün kötü hava indirimi yapıyorum.{{5:0}}\nNadir mantarlarıma bir göz at."
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "It'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} for {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them.\nIs that OK?{{1:4:7E157F150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.\nUygun mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "How many do you want to buy?{{1:5:7E1583157F150002}}",
+      "tr": "Kaç tane almak istiyorsun?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "I can offer you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} for that.{{1:4:7C157D150001}}",
+      "tr": "Buna {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} teklif edebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "That will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "I have {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them, so that comes out\nto {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Deal?{{1:4:7C157D150001}}",
+      "tr": "Elimde {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane var, yani toplam\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder. Anlaştık mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}for {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of\nthem. Deal?{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesine {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.\nAnlaştık mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}That was the last of it.{{5:0}} Thanks for being\nsuch a great customer!",
+      "tr": "{{4:1:09CD}}Sonuncusuydu.{{5:0}} Böyle harika bir müşteri\nolduğun için teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:0ECD}}Thanks to you, I have nothing left to sell!\n\n\nI'll restock soon.{{5:0}} Want to take a look at\nwhat's coming in?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:0ECD}}Sayende satacak hiçbir şeyim kalmadı!\n\n\nYakında yeni mal getireceğim.{{5:0}} Neler\ngeleceğine bakmak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yeah.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No, thanks.",
+      "tr": "Yok, sağ ol."
+    },
+    {
+      "label": "5502",
+      "en": "I'll take it.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Taba_00",
+      "en": "{{3:1:0104}}People come from far and wide to buy\nmushrooms from Kanny, the mushroom\nman!\n{{3:1:0001}}I was actually on my way to\n{{0:3:0200}}Snowfield Stable{{0:3:FFFF}}, but I can spare\na minute or two.",
+      "tr": "{{3:1:0104}}İnsanlar mantarcı Kanny'den mantar\nalmak için ta uzaklardan gelir!\n\n{{3:1:0001}}Aslında {{0:3:0200}}Kar Ovası Ahırı'na{{0:3:FFFF}} gidiyordum\nama sana bir iki dakika ayırabilirim."
+    },
+    {
+      "label": "MSG_Taba_00_1",
+      "en": "{{3:1:0000}}It's about time to head back to\n{{0:3:0200}}Snowfield Stable {{0:3:FFFF}}to refresh my stock.",
+      "tr": "{{3:1:0000}}Stoklarımı yenilemek için {{0:3:0200}}Kar Ovası\nAhırı'na{{0:3:FFFF}} dönme vaktim geldi."
+    },
+    {
+      "label": "MSG_Taba_01",
+      "en": "{{3:1:0004}}Yeah, the road from {{0:3:0200}}Rito Stable {{0:3:FFFF}}to\n{{0:3:0200}}Snowfield Stable {{0:3:FFFF}}is a cold one.\n\nBut that cold is what makes their\nspecialty produce so good.",
+      "tr": "{{3:1:0004}}Evet, {{0:3:0200}}Rito Ahırı'ndan{{0:3:FFFF}} {{0:3:0200}}Kar Ovası\nAhırı'na{{0:3:FFFF}} giden yol bayağı soğuktur.\n\nAma buranın özel ürünlerini bu kadar\nkaliteli yapan da o soğuk."
+    },
+    {
+      "label": "MSG_Taba_01_1",
+      "en": "{{3:1:0000}}The road to {{0:3:0200}}Snowfield Stable {{0:3:FFFF}}is cold,{{5:0}}\nbut the cold helps the shrooms stay\nfresh.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Kar Ovası Ahırı'na{{0:3:FFFF}} giden yol soğuktur,{{5:0}}\nama soğuk sayesinde mantarlar taze\nkalır."
+    },
+    {
+      "label": "MSG_Taba_02",
+      "en": "{{3:1:030C}}Brrrrrrr...{{5:1}} So cold.\n\n\nThis breeze coming off of the\n{{0:3:0200}}Hebra Mountains {{0:3:FFFF}}is likely to freeze me to\nmy horse.",
+      "tr": "{{3:1:030C}}Brrrrrrr...{{5:1}} Çok soğuk.\n\n\n{{0:3:0200}}Hebra Dağları'ndan{{0:3:FFFF}} esen şu rüzgar beni\natıma dondurup yapıştıracak neredeyse."
+    },
+    {
+      "label": "MSG_Taba_02_1",
+      "en": "{{3:1:030C}}This cold wind blowing off of the\n{{0:3:0200}}Hebra Mountains{{0:3:FFFF}}...{{5:0}} Hahhhhh...{{5:0}}\nIt's likely to freeze me to my horse.",
+      "tr": "{{3:1:030C}}{{0:3:0200}}Hebra Dağları'ndan{{0:3:FFFF}} esen bu soğuk\nrüzgar...{{5:0}} Hahhhhh...{{5:0}}\nBeni atıma donduracak neredeyse."
+    },
+    {
+      "label": "MSG_Taba_03",
+      "en": "{{3:1:0004}}Good work making it this far.\n\n\nIf you're going north of here, don't\nforget to bring warm clothes.",
+      "tr": "{{3:1:0004}}Buraya kadar iyi gelmişsin.\n\n\nBuranın kuzeyine gideceksen yanına\nkalın kıyafetler almayı unutma."
+    },
+    {
+      "label": "MSG_Taba_03_1",
+      "en": "{{3:1:0000}}If you're going north of here, don't\nforget to bring warm clothes.",
+      "tr": "{{3:1:0000}}Buranın kuzeyine gideceksen yanına\nkalın kıyafetler almayı unutma."
+    },
+    {
+      "label": "MSG_Taba_04",
+      "en": "{{3:1:0004}}Welcome to my stomping grounds,\n{{0:3:0200}}Serenne Stable{{0:3:FFFF}}.\n\nWe've got the best mushrooms in all of\nHyrule here. That's why I call this place\n\"mushroom country.\"\nI'm the only one who calls it that though.\nYou can start calling it that too, if you\nwant.",
+      "tr": "{{3:1:0004}}Benim mekanıma, {{0:3:0200}}Serenne Ahırı'na{{0:3:FFFF}}\nhoş geldin.\n\nHyrule'un en iyi mantarları burada\nyetişir. O yüzden buraya \"mantar diyarı\"\nderim.\nGerçi böyle diyen tek kişi benim.\nİstersen sen de öyle demeye\nbaşlayabilirsin."
+    },
+    {
+      "label": "MSG_Taba_04_1",
+      "en": "{{3:1:0000}}Welcome to my stomping grounds,\n{{0:3:0200}}Serenne Stable{{0:3:FFFF}}. You won't find better\nshrooms anywhere.",
+      "tr": "{{3:1:0000}}Benim mekanıma, {{0:3:0200}}Serenne Ahırı'na{{0:3:FFFF}}\nhoş geldin. Hiçbir yerde daha iyi mantar\nbulamazsın."
+    },
+    {
+      "label": "RetMSG_Taba_00",
+      "en": "{{3:1:0006}}You're a traveler?\n\n\n{{0:3:0200}}Rito Stable {{0:3:FFFF}}here is a nice place, but \nyou should really cross that rope bridge\nthere and check out the village.\nThey've got these comfy feather beds\nthat will seriously knock you out.{{5:1}}\nYou've gotta try them at least once.",
+      "tr": "{{3:1:0006}}Gezgin misin?\n\n\nBuradaki {{0:3:0200}}Rito Ahırı{{0:3:FFFF}} güzel yerdir ama\nşu asma köprüden geçip köyü mutlaka\ngörmelisin.\nİnsanı anında mışıl mışıl uyutan kuş\ntüyü yatakları var.{{5:1}} En azından bir kez\ndenemelisin."
+    },
+    {
+      "label": "RetMSG_Taba_00_1",
+      "en": "{{3:1:0000}}Once you cross that rope bridge, you're\nin the village of the Rito people. The\nvillage inn has the comfiest feather beds.",
+      "tr": "{{3:1:0000}}Şu asma köprüyü geçince Ritoların\nköyüne varırsın. Köyün hanında en rahat\nkuş tüyü yataklar var."
+    },
+    {
+      "label": "RetMSG_Taba_01",
+      "en": "{{3:1:0004}}{{0:3:0200}}Rito Stable{{0:3:FFFF}} is just up ahead.{{5:1}} Want to\ngo there with me?\n\nI'm hoping to sell the rest of my stock\nof frozen mushrooms at the stable.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Rito Ahırı{{0:3:FFFF}} hemen ileride.{{5:1}} Benimle\ngelmek ister misin?\n\nKalan donmuş mantarlarımı ahırda\nsatmayı umuyorum."
+    },
+    {
+      "label": "RetMSG_Taba_01_1",
+      "en": "{{3:1:0000}}{{0:3:0200}}Rito Stable {{0:3:FFFF}}is just up ahead. I'm hoping\nto sell the rest of my stock of specialty\nmushrooms there.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Rito Ahırı{{0:3:FFFF}} hemen ileride. Kalan özel\nmantarlarımı orada satmayı umuyorum."
+    },
+    {
+      "label": "RetMSG_Taba_02",
+      "en": "{{3:1:0004}}I like the snow and all, but I wish it\nwasn't so cold.\n\nIf you ever happen to be in the area, you\nshould visit the small cabin on\n{{0:3:0200}}Hebra East Summit{{0:3:FFFF}}.\nYou young folk are crazy about {{0:3:0000}}shield\nsurfing{{0:3:FFFF}}, and I don't blame you. It's a\ngreat way to forget about the cold.",
+      "tr": "{{3:1:0004}}Karı severim de keşke bu kadar soğuk\nolmasa.\n\nYolun düşerse {{0:3:0200}}Doğu Hebra Zirvesi'ndeki{{0:3:FFFF}}\nküçük kulübeye mutlaka uğra.\n\nSiz gençler {{0:3:0000}}kalkan sörfüne{{0:3:FFFF}} bayılıyorsunuz,\nhak da veriyorum. Soğuğu unutmak için\nharika bir yol."
+    },
+    {
+      "label": "RetMSG_Taba_02_1",
+      "en": "{{3:1:0000}}If you're interested in {{0:3:0000}}shield surfing{{0:3:FFFF}},{{5:0}}\nvisit the cabin on {{0:3:0200}}Hebra East Summit{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Kalkan sörfüne{{0:3:FFFF}} meraklıysan{{5:0}} {{0:3:0200}}Doğu Hebra\nZirvesi'ndeki{{0:3:FFFF}} kulübeye uğra."
+    },
+    {
+      "label": "RetMSG_Taba_03",
+      "en": "{{3:1:0004}}You look like you know your way around\na sword, but how good are you with a\nshield?\nYou should consider heading over to the\nsmall cabin on {{0:3:0200}}Hebra East Summit {{0:3:FFFF}}to\nexperience the highs of {{0:3:0000}}shield surfing{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Kılıç kullanmayı biliyor gibisin, peki\nkalkanla aran nasıl?\n\n{{0:3:0000}}Kalkan sörfünün{{0:3:FFFF}} heyecanını tatmak için\n{{0:3:0200}}Doğu Hebra Zirvesi'ndeki{{0:3:FFFF}} küçük kulübeye\ngitmeyi düşünebilirsin."
+    },
+    {
+      "label": "RetMSG_Taba_03_1",
+      "en": "{{3:1:0000}}You should consider heading over to the\nsmall cabin on {{0:3:0200}}Hebra East Summit {{0:3:FFFF}}to\nexperience the highs of {{0:3:0000}}shield surfing{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Kalkan sörfünün{{0:3:FFFF}} heyecanını tatmak için\n{{0:3:0200}}Doğu Hebra Zirvesi'ndeki{{0:3:FFFF}} küçük kulübeye\ngitmeyi düşünebilirsin."
+    },
+    {
+      "label": "RetMSG_Taba_04",
+      "en": "{{3:1:0004}}I'm off to {{0:3:0200}}Rito Stable {{0:3:FFFF}}to sell my specialty\nmushrooms from the land of ice and\nsnow.\nI decided to be adventurous and\noverstock a little.{{5:1}} Not quite like the\nadventures you have, I imagine.",
+      "tr": "{{3:1:0004}}Kar ve buz diyarından getirdiğim özel\nmantarları satmak için {{0:3:0200}}Rito Ahırı'na{{0:3:FFFF}}\ngidiyorum.\nBiraz macera yaşayıp gereğinden fazla\nstok yaptım.{{5:1}} Tabii senin yaşadığın\nmaceralara benzemez."
+    },
+    {
+      "label": "RetMSG_Taba_04_1",
+      "en": "{{3:1:0000}}I'm off to {{0:3:0200}}Rito Stable {{0:3:FFFF}}to sell my\nspecialty mushrooms from the land\nof ice and snow.",
+      "tr": "{{3:1:0000}}Kar ve buz diyarından getirdiğim özel\nmantarları satmak için {{0:3:0200}}Rito Ahırı'na{{0:3:FFFF}}\ngidiyorum."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0004}}This area is known for its mushrooms.{{5:0}}\nWe've got warm ones, cool ones, and\nstamina ones. Lots of varieties.",
+      "tr": "{{3:1:0004}}Bu bölge mantarlarıyla meşhurdur.{{5:0}}\nIsıtanı, serinleteni, dayanıklılık vereni...\nÇeşit çeşit."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0010}}I don't like to venture out on days like\nthis.{{5:1}} With the snow swirling like that,\nyou're bound to get lost.\nAll the same, I can't sit here on my duff\nwith people waiting for my mushrooms.",
+      "tr": "{{3:1:0010}}Böyle günlerde yola çıkmayı sevmem.{{5:1}}\nKar böyle savrulurken kaybolmamak\nelde değil.\nYine de insanlar mantarlarımı beklerken\nburada oturup kalamam."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0010}}Seems there's a storm on Hebra\nMountain.{{0:3:0200}}{{0:3:FFFF}}\n\nYou'd have to be stone-cold crazy to go\n{{0:3:0000}}shield surfing{{0:3:FFFF}} in weather like that.",
+      "tr": "{{3:1:0010}}{{0:3:0200}}Hebra Dağı'nda{{0:3:FFFF}} fırtına var gibi.\n\n\nBöyle bir havada {{0:3:0000}}kalkan sörfüne{{0:3:FFFF}}\nçıkmak için zırdeli olmak lazım."
+    }
+  ]
+}

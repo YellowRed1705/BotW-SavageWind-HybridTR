@@ -1,0 +1,215 @@
+{
+  "file": "EventFlowMsg/Npc_oasis001.msbt",
+  "entries": [
+    {
+      "label": "Talk021",
+      "en": "{{3:1:0000}}{{4:1:1CCD}}Vasaaq.{{5:2}}",
+      "tr": "{{3:1:0000}}{{4:1:1CCD}}Vasaaq.{{5:2}}"
+    },
+    {
+      "label": "Talk001",
+      "en": "{{3:1:0000}}Thanks to your hard work, our lives are\nfinally back to normal. Sarqso!\n\n{{4:1:07CD}}To show my thanks, I'll offer you a\nspecial price. Just pick up any {{0:3:0200}}accessory{{0:3:FFFF}}\nyou're interested in.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Emeğin sayesinde hayatımız nihayet\nnormale döndü. Sarqso!\n\n{{4:1:07CD}}Teşekkür olarak sana özel fiyat\nuygulayacağım. İlgini çeken herhangi bir\n{{0:3:0200}}takıyı{{0:3:FFFF}} seçmen yeterli.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk012",
+      "en": "{{3:1:0000}}I have enough {{0:3:0200}}flint {{0:3:FFFF}}now, so I can work\nevery day! {{4:1:07CD}}If you want any {{0:3:0200}}accessories{{0:3:FFFF}},\ncould you pick them yourself?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Artık yeterince {{0:3:0200}}çakmaktaşım{{0:3:FFFF}} var, her\ngün çalışabiliyorum! {{4:1:07CD}}İstediğin bir {{0:3:0200}}takı{{0:3:FFFF}}\nvarsa kendin seçer misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk013",
+      "en": "{{3:1:0000}}When a vai wears something beautiful,\nit makes her absolutely sparkle.\n\n{{4:1:07CD}}Can you let me know if you see\nan {{0:3:0200}}accessory{{0:3:FFFF}} that makes you\nsparkle?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Bir vai güzel bir şey taktığında\nadeta ışıl ışıl parlar.\n\n{{4:1:07CD}}Seni parlatacak bir {{0:3:0200}}takı{{0:3:FFFF}} görürsen\nbana haber verir misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk014",
+      "en": "{{3:1:0000}}There is a certain special connection\nbetween a vai and fine jewelry.\n\nWhatever accessory you feel a tie to...\nThat is your destined {{0:3:0200}}accessory{{0:3:FFFF}}.\n\n{{4:1:07CD}}If there's anything that catches your eye,\ncan you let me know?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Bir vai ile zarif mücevherler arasında\nözel bir bağ vardır.\n\nHangi takıya yakınlık hissediyorsan...\nKaderindeki {{0:3:0200}}takı{{0:3:FFFF}} odur.\n\n{{4:1:07CD}}Gözüne çarpan bir şey olursa bana\nsöyler misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk019",
+      "en": "{{3:1:0000}}With the Divine Beast calmed, the town\nhas really returned to its lively self.\n\n{{4:1:07CD}}Oh, but don't think I don't know... {{5:1}}You\nplayed a part in calming the Divine\nBeast...\nYou're not the type to brag about your\naccomplishments, though. I can tell.\nI could learn a thing or two from you...\n{{4:1:02CD}}Anyway...{{5:1}} What does the heroine of\nGerudo Town need from me today,\nI wonder?{{1:4:010002000001}}",
+      "tr": "{{3:1:0000}}İlahi Canavar sakinleşince kasaba\nyeniden eski canlılığına kavuştu.\n\n{{4:1:07CD}}Ah, bilmediğimi sanma... {{5:1}}İlahi Canavar'ın\nsakinleşmesinde senin de payın var...\n\nGerçi başarılarınla övünecek biri\ndeğilsin, belli. Senden öğreneceğim\nçok şey var...\n{{4:1:02CD}}Neyse...{{5:1}} Gerudo Kasabası'nın kahramanı\nbugün benden ne ister acaba?{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk020",
+      "en": "{{3:1:0000}}If I were you, I'd have had them put up a\ngreat big statue in honor of my saving\nGerudo Town...\n{{4:1:07CD}}Heheh, and it would be absolutely\ncovered in jewels, of course.",
+      "tr": "{{3:1:0000}}Senin yerinde olsaydım, Gerudo Kasabası'nı\nkurtardığım için kocaman bir heykelimi\ndiktirirdim...\n{{4:1:07CD}}Heheh, tabii tepeden tırnağa mücevherle\nkaplı olurdu."
+    },
+    {
+      "label": "0000",
+      "en": "Accessories?",
+      "tr": "Takılar?"
+    },
+    {
+      "label": "0001",
+      "en": "I've got things to sell.",
+      "tr": "Satacak şeylerim var."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk007",
+      "en": "{{3:1:0000}}You see, each gem contains its own\nspecial power. Wearing one will grant you\na form of protection.\nFor example, {{0:3:0200}}sapphires{{0:3:FFFF}} offer resistance\nto intense heat, and {{0:3:0200}}rubies{{0:3:FFFF}} have the\npower to resist chilling temperatures.\nI'm able to craft {{0:3:0200}}circlets{{0:3:FFFF}} or {{0:3:0200}}earrings{{0:3:FFFF}} that\nchannel these powers to protect the\nwearer.\n{{3:1:0B00}}Sadly, the materials to make such items\nare difficult to get ahold of... That's why\nyou have to bring me the materials.",
+      "tr": "{{3:1:0000}}Bak, her değerli taşın kendine has bir\ngücü vardır. Birini taktığında sana özel\nbir koruma sağlar.\nÖrneğin {{0:3:0200}}safirler{{0:3:FFFF}} kavurucu sıcağa,\n{{0:3:0200}}yakutlar{{0:3:FFFF}} ise dondurucu soğuğa karşı\ndirenç verir.\nBu güçleri takanı korumak için kullanan\n{{0:3:0200}}taçlar{{0:3:FFFF}} veya {{0:3:0200}}küpeler{{0:3:FFFF}} işleyebiliyorum.\n\n{{3:1:0B00}}Ne yazık ki malzemelerini bulmak çok\nzor... Bu yüzden malzemeleri senin\ngetirmen gerekiyor."
+    },
+    {
+      "label": "Talk002",
+      "en": "{{3:1:0000}}Ever since reopening the shop, Cara\nhas been enthusiastic about making\naccessories, too!\n{{4:1:07CD}}I'm incredibly grateful! Sarqso!",
+      "tr": "{{3:1:0000}}Dükkanı yeniden açtığımızdan beri Cara\nda takı yapmaya çok heveslendi!\n\n{{4:1:07CD}}Sana minnettarım! Sarqso!"
+    },
+    {
+      "label": "Talk015",
+      "en": "{{3:1:0000}}I don't know what would have happened \nto my shop without you!{{5:2}}\n{{4:1:07CD}}I'm incredibly grateful! Sarqso!",
+      "tr": "{{3:1:0000}}Sen olmasaydın dükkanıma ne olurdu\nbilmiyorum!{{5:2}}\n{{4:1:07CD}}Sana minnettarım! Sarqso!"
+    },
+    {
+      "label": "Talk009",
+      "en": "{{3:1:0000}}{{4:1:07CD}}Come again!\nDon't ever pass up a chance to sell\nsomething!",
+      "tr": "{{3:1:0000}}{{4:1:07CD}}Yine gel!\nBir şeyler satma fırsatını asla kaçırma!"
+    },
+    {
+      "label": "Talk008",
+      "en": "{{3:1:0000}}It'll take some time, but there's nothing\nthat'll satisfy you more than that.\n\nOh, and don't forget that voe and vai\nalike can enjoy these. {{4:1:07CD}}They're great gifts\nif you want to impress someone, hehe.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Biraz zaman alır ama seni ondan daha\nfazla mutlu edecek bir şey bulamazsın.\n\nHa, unutma, bunları hem voe'lar hem\nvai'ler takabilir. {{4:1:07CD}}Birini etkilemek\nistiyorsan harika hediyedir, hehe.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk006",
+      "en": "{{3:1:0000}}Heehee, sarqso.",
+      "tr": "{{3:1:0000}}Hihi, sarqso."
+    },
+    {
+      "label": "Talk016",
+      "en": "{{3:1:0009}}Heehee.{{5:0}} May you have the protection of\nthe gems.",
+      "tr": "{{3:1:0009}}Hihi.{{5:0}} Mücevherlerin koruması seninle\nolsun."
+    },
+    {
+      "label": "Talk017",
+      "en": "{{3:1:0000}}Sarqso!{{5:0}} That accessory really is your\nstyle!",
+      "tr": "{{3:1:0000}}Sarqso!{{5:0}} O takı tam senin tarzın!"
+    },
+    {
+      "label": "Talk018",
+      "en": "{{3:1:0000}}Sarqso.{{5:0}} May you have the\nprotection of that gem.",
+      "tr": "{{3:1:0000}}Sarqso.{{5:0}} O taşın koruması seninle olsun."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "Any self-respecting vai would have her\ninventory well organized.",
+      "tr": "Kendine saygısı olan her vai, çantasını\nderli toplu tutar."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "That's what you've decided on? I can\ngive you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Buna mı karar verdin? Sana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nverebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0000}}Sarqso! Is it already time to say sav'orq?",
+      "tr": "{{3:1:0000}}Sarqso! Şimdiden sav'orq vakti mi geldi?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0000}}{{4:1:09CD}}Oh, to waver on a decision... That is one\nsuch way to heighten anticipation.",
+      "tr": "{{3:1:0000}}{{4:1:09CD}}Ah, kararsız kalmak... Beklentiyi\nyükseltmenin yollarından biri de budur."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}{{4:1:09CD}}To act boldly when the time is right...\nThat truly makes a vai beautiful.",
+      "tr": "{{3:1:0000}}{{4:1:09CD}}Doğru zamanda cesur davranmak...\nBir vai'yi asıl güzelleştiren budur."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "How many?{{1:5:7C1584157F150002}}",
+      "tr": "Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, then?\nHow does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound?{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}I'm sorry, but I have to decline buying\nthat.{{5:1}} I really am sorry...",
+      "tr": "{{4:1:0ECD}}Üzgünüm ama bunu almam mümkün değil.{{5:1}}\nGerçekten kusura bakma..."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ECD}}You're going to undress here? Even for\na vai as beautiful as yourself, there are\nsome societal rules you should follow...",
+      "tr": "{{4:1:0ECD}}Burada mı soyunacaksın? Senin kadar\ngüzel bir vai bile olsa uyman gereken\nbazı görgü kuralları var..."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one, right?{{5:0}}\nIn that case, how's {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}\nsound to you?{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane, değil mi?{{5:0}}\nO halde {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nnasıl olur?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}I'm glad it's such a beautiful item.",
+      "tr": "{{4:1:09CD}}Böyle güzel bir eşya olmasına sevindim."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Sarqso!",
+      "tr": "{{4:1:09CD}}Sarqso!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}What a great item.\nSarqso.",
+      "tr": "{{4:1:09CD}}Harika bir eşya.\nSarqso."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0000}}Care to sell anything else?\nHopefully something of great beauty...",
+      "tr": "{{3:1:0000}}Başka satacağın bir şey var mı?\nUmarım çok güzel bir şeydir..."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0000}}It's interesting how one vai's trash \nis another vai's treasure.",
+      "tr": "{{3:1:0000}}Bir vai'nin çöpünün başka bir vai'nin\nhazinesi olması ne ilginç."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "If it's beautiful,\nplease show it to me!",
+      "tr": "Güzelse lütfen bana göster!"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "All {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them? Then it'll be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} altogether, OK?{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesinin hepsi mi? O zaman\ntoplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_60",
+      "en": "That can be yours for {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}}. {{1:4:7C157D150001}}",
+      "tr": "Bu {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}} karşılığında senin olabilir.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_61",
+      "en": "{{4:1:07CD}}Take your time choosing. You've gotta \ntake your time when selecting gems\nand voe.",
+      "tr": "{{4:1:07CD}}Acele etmeden seç. Mücevher ve voe\nseçerken aceleye gelmez."
+    },
+    {
+      "label": "5500",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "I'll sell them all.",
+      "tr": "Hepsini satacağım."
+    }
+  ]
+}

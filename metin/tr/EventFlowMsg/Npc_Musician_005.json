@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_005.msbt",
+  "entries": [
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:070B}}I'd expect no less from a well-worn\ntraveler like yourself.\n\n{{3:1:0000}}Me? {{5:1}}I stay nice and dry. My feathers\nrepel the rain rather well.\n\nAnd my instrument was designed to\nwithstand extreme moisture.\n\n{{3:1:0109}}When your livelihood revolves around\nancient songs, you've got to be prepared\nfor a few raindrops.",
+      "tr": "{{3:1:070B}}Senin gibi gün görmüş bir gezginden de\naşağısı beklenmezdi.\n\n{{3:1:0000}}Ben mi? {{5:1}}Kupkuruyum. Tüylerim\nyağmuru pek güzel savuşturur.\n\nÇalgım da yoğun neme dayanacak şekilde\nyapılmıştır.\n\n{{3:1:0109}}Geçimin kadim şarkılardan olunca\nbirkaç yağmur damlasına hazırlıklı\nolman gerekir."
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Gah!",
+      "tr": "Ah!"
+    }
+  ]
+}

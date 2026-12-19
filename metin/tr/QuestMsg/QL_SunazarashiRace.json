@@ -1,0 +1,40 @@
+{
+  "file": "QuestMsg/QL_SunazarashiRace.msbt",
+  "entries": [
+    {
+      "label": "QL_SunazarashiRace_Name",
+      "en": "The Undefeated Champ",
+      "tr": "Yenilmez Şampiyon"
+    },
+    {
+      "label": "QL_SunazarashiRace_Desc",
+      "en": "You've decided to challenge the sand-seal\nracing world champion, Tali!\n\nIt seems that, if you can beat the race record,\nthe way to a shrine will open for you.\n\nThe champion's current record stands at {{0:3:0000}}1\nminute and 30 seconds{{0:3:FFFF}}.\n\nThis won't be easy.",
+      "tr": "Kum foku yarışının dünya şampiyonu Tali'ye\nmeydan okumaya karar verdin!\n\nGörünüşe göre yarış rekorunu kırabilirsen\nbir tapınağa giden yol senin için açılacak.\n\nŞampiyonun mevcut rekoru {{0:3:0000}}1 dakika\n30 saniye{{0:3:FFFF}}.\n\nBu hiç kolay olmayacak."
+    },
+    {
+      "label": "QL_SunazarashiRace_Step1",
+      "en": "You've decided to challenge the sand-seal\nracing world champion, Tali, but beating her\ncurrent record of {{0:3:0000}}1 minute and 30 seconds{{0:3:FFFF}} \nwon't be easy.\n\nHowever, it's the only way to open the shrine,\nso you should keep trying!",
+      "tr": "Kum foku yarışının dünya şampiyonu Tali'ye\nmeydan okumaya karar verdin ama {{0:3:0000}}1 dakika\n30 saniyelik{{0:3:FFFF}} rekorunu kırmak kolay olmayacak.\n\nYine de tapınağı açmanın tek yolu bu,\no yüzden denemeye devam etmelisin!"
+    },
+    {
+      "label": "QL_SunazarashiRace_Step2",
+      "en": "You beat Tali's sand-seal-racing record!\n\nAs proof of your victory, you've received a {{0:3:0000}}jewel{{0:3:FFFF}}!\nWhat happens when you place this {{0:3:0000}}jewel{{0:3:FFFF}} on\nthe pedestal?",
+      "tr": "Tali'nin kum foku yarışı rekorunu kırdın!\n\nZaferinin kanıtı olarak bir {{0:3:0000}}mücevher{{0:3:FFFF}} kazandın!\nBu {{0:3:0000}}mücevheri{{0:3:FFFF}} kaideye yerleştirdiğinde ne\nolacak acaba?"
+    },
+    {
+      "label": "QL_SunazarashiRace_IfGetOff",
+      "en": "You beat Tali's sand-seal-racing record!\n\nAs proof of your victory, you've received a {{0:3:0000}}jewel{{0:3:FFFF}}!\nWhat happens when you place this {{0:3:0000}}jewel{{0:3:FFFF}} on\nthe pedestal?",
+      "tr": "Tali'nin kum foku yarışı rekorunu kırdın!\n\nZaferinin kanıtı olarak bir {{0:3:0000}}mücevher{{0:3:FFFF}} kazandın!\nBu {{0:3:0000}}mücevheri{{0:3:FFFF}} kaideye yerleştirdiğinde ne\nolacak acaba?"
+    },
+    {
+      "label": "QL_SunazarashiRace_Step3",
+      "en": "You beat Tali's sand-seal-racing record!\n\nAs proof of your victory, you've received a {{0:3:0000}}jewel{{0:3:FFFF}}!\nWhat happens when you place this {{0:3:0000}}jewel{{0:3:FFFF}} on\nthe pedestal?",
+      "tr": "Tali'nin kum foku yarışı rekorunu kırdın!\n\nZaferinin kanıtı olarak bir {{0:3:0000}}mücevher{{0:3:FFFF}} kazandın!\nBu {{0:3:0000}}mücevheri{{0:3:FFFF}} kaideye yerleştirdiğinde ne\nolacak acaba?"
+    },
+    {
+      "label": "QL_SunazarashiRace_Finish",
+      "en": "When you placed the jewel on the pedestal,\na shrine appeared!\n\nYou're now able to {{0:3:0000}}enter{{0:3:FFFF}} a sand-seal race any\ntime you want, too. Aim to set a new record!",
+      "tr": "Mücevheri kaideye yerleştirdiğinde bir tapınak\nortaya çıktı!\n\nArtık dilediğin zaman kum foku yarışına da\n{{0:3:0000}}katılabilirsin{{0:3:FFFF}}. Yeni bir rekor kırmayı hedefle!"
+    }
+  ]
+}

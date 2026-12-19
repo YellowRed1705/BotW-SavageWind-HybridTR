@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain032.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0B00}}I...I'm scared of the {{0:3:0000}}bird monster{{0:3:FFFF}}.\nI hope it doesn't eat me...\n\nDid the {{0:3:0200}}village elder{{0:3:FFFF}} tell you about it?\nAre you scared of it too?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0B00}}Ben... o {{0:3:0000}}kuş canavardan{{0:3:FFFF}} korkuyorum.\nUmarım beni yemez...\n\n{{0:3:0200}}Köy bilgesi{{0:3:FFFF}} sana ondan bahsetti mi?\nSen de korkuyor musun ondan?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0B00}}Aren't you scared of the {{0:3:0000}}bird monster{{0:3:FFFF}}?\nYou don't look very scared.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0B00}}{{0:3:0000}}Kuş canavardan{{0:3:FFFF}} korkmuyor musun?\nHiç korkmuş gibi görünmüyorsun.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Not scared at all.",
+      "tr": "Hiç korkmuyorum."
+    },
+    {
+      "label": "0001",
+      "en": "I'm a little scared.",
+      "tr": "Biraz korkuyorum."
+    },
+    {
+      "label": "0002",
+      "en": "Bird monster?",
+      "tr": "Kuş canavar mı?"
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0A0B}}Whoa! Really? Are you a {{0:3:0200}}Champion{{0:3:FFFF}} or\nsomething?",
+      "tr": "{{3:1:0A0B}}Vay! Gerçekten mi? Sen bir {{0:3:0200}}Şampiyon{{0:3:FFFF}}\nfalan mısın?"
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0900}}But you're much bigger than me!\nIf you're scared, I'm doomed!\nWhat should I do?\n{{3:1:0701}}OH! I've got it! {{5:1}}I'll feed it lots of fish until\nit's too stuffed to eat me!\n\n{{3:1:0A16}}AHHH!{{5:1}} But what if when I try to give it\nthe fish, it eats me instead! {{5:1}}*gulp*",
+      "tr": "{{3:1:0900}}Ama sen benden çok daha büyüksün!\nSen bile korkuyorsan ben yandım!\nNe yapsam ki?\n{{3:1:0701}}AA! Buldum!{{5:1}} Ona bir sürü balık yediririm,\nöyle tıka basa doyar ki beni yiyemez!\n\n{{3:1:0A16}}AAAH!{{5:1}} Ya balıkları vermeye çalışırken\nbeni yerse!{{5:1}} *yutkunur*"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0006}}You haven't heard? Then you should go\ntalk to the elder.\n\nYou can always ask me to hold your hand\nif the story gets too scary.",
+      "tr": "{{3:1:0006}}Duymadın mı? O zaman gidip bilgeyle\nkonuşmalısın.\n\nHikaye fazla korkunç gelirse elini tutmamı\nisteyebilirsin."
+    },
+    {
+      "label": "Talk_010",
+      "en": "{{3:1:0600}}I'm gonna go visit the elder. Want to\ncome along?",
+      "tr": "{{3:1:0600}}Bilgeyi ziyarete gidiyorum. Sen de gelmek\nister misin?"
+    },
+    {
+      "label": "Talk_020",
+      "en": "{{3:1:0000}}Got to get home quick or the bird\nmonster might eat me!{{5:1}}\n♪La dee DAAAAAH!♪",
+      "tr": "{{3:1:0000}}Çabuk eve gitmeliyim yoksa kuş canavar\nbeni yiyebilir!{{5:1}}\n♪La di DAAAAH!♪"
+    },
+    {
+      "label": "Talk_030",
+      "en": "{{4:1:1FCD}}Hrmm...",
+      "tr": "{{4:1:1FCD}}Hımm..."
+    },
+    {
+      "label": "Talk_100",
+      "en": "{{3:1:0702}}♪Fishy fish fish!♪\n\n\n{{3:1:0000}}So how was the inside of that shrine?\nWere there lots of fish there?{{1:5:0300040005000002}}",
+      "tr": "{{3:1:0702}}♪Balıkçık balık balık!♪\n\n\n{{3:1:0000}}Ee, o tapınağın içi nasıldı?\nİçeride bir sürü balık var mıydı?{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "0003",
+      "en": "Yeah, tons.",
+      "tr": "Evet, sürüyle."
+    },
+    {
+      "label": "0004",
+      "en": "Fishless.",
+      "tr": "Hiç balık yoktu."
+    },
+    {
+      "label": "0005",
+      "en": "Haven't gone in yet.",
+      "tr": "Henüz girmedim."
+    },
+    {
+      "label": "Talk_102",
+      "en": "{{3:1:0A0B}}Wow! {{5:1}}When I grow up, I'm going to go\nin there and pig out!",
+      "tr": "{{3:1:0A0B}}Vay canına!{{5:1}} Büyüyünce oraya girip\ntıka basa balık yiyeceğim!"
+    },
+    {
+      "label": "Talk_103",
+      "en": "{{3:1:0900}}That's too bad. Maybe all the fish got\nbored of waiting in there and left.",
+      "tr": "{{3:1:0900}}Tüh ya. Belki bütün balıklar içeride\nbeklemekten sıkılıp gitmiştir."
+    },
+    {
+      "label": "Talk_104",
+      "en": "{{3:1:0A00}}What, you haven't gone yet?\n\n\nWell what are you waiting for? Go and\nbring me back some ancient fish!",
+      "tr": "{{3:1:0A00}}Ne, henüz girmedin mi?\n\n\nEe ne bekliyorsun? Git de bana birkaç\nkadim balık getir!"
+    },
+    {
+      "label": "Talk_105",
+      "en": "{{3:1:0700}}♪Loo la la! Fishy fish fish!♪",
+      "tr": "{{3:1:0700}}♪Lu la la! Balıkçık balık balık!♪"
+    },
+    {
+      "label": "Talk_110",
+      "en": "{{3:1:0600}}I want to go catch some fish, but Kheel \nwill get mad at me if I don't practice my\nsinging.",
+      "tr": "{{3:1:0600}}Balık tutmaya gitmek istiyorum ama şarkı\nçalışmazsam Kheel bana kızar."
+    },
+    {
+      "label": "Talk_120",
+      "en": "{{3:1:0900}}Maybe I'll have time to catch some fish\ntomorrow...",
+      "tr": "{{3:1:0900}}Belki yarın balık tutmaya vaktim olur..."
+    },
+    {
+      "label": "Talk_200",
+      "en": "{{3:1:0702}}Dad taught me how to catch fish.{{5:1}}\nYou just dive-bomb them while they're\nswimming!\nBut the hard part is getting back out of\nthe water.{{5:1}} I don't know how to swim...",
+      "tr": "{{3:1:0702}}Babam bana balık tutmayı öğretti.{{5:1}}\nYüzerlerken tepelerinden dalış yapıyorsun!\n\nAma zor kısmı sudan geri çıkmak.{{5:1}}\nBen yüzme bilmiyorum..."
+    },
+    {
+      "label": "Talk_201",
+      "en": "{{3:1:0700}}When you spot a fish, swim right up to it\nand nab it!",
+      "tr": "{{3:1:0700}}Bir balık gördün mü yüzerek yanına gidip\nkapıver!"
+    },
+    {
+      "label": "Talk_210",
+      "en": "{{3:1:0600}}I want to go catch some fish, but Kheel\nwill get mad at me if I don't practice my\nsinging.",
+      "tr": "{{3:1:0600}}Balık tutmaya gitmek istiyorum ama şarkı\nçalışmazsam Kheel bana kızar."
+    },
+    {
+      "label": "Talk_220",
+      "en": "{{3:1:0900}}Maybe I'll have time to catch some fish\ntomorrow.",
+      "tr": "{{3:1:0900}}Belki yarın balık tutmaya vaktim olur."
+    }
+  ]
+}

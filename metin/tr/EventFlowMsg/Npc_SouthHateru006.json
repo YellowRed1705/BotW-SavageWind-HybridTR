@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_SouthHateru006.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0100}}Welcome to {{0:3:0200}}Dueling Peaks Stable{{0:3:FFFF}}!\nWhat do you think of the place?\nPretty nice, yeah?\n{{3:1:0500}}It might be hard to imagine now, but this\nplace was nearly destroyed about 100\nyears ago.\n{{3:1:0101}}However, thanks to the blessings of the\n{{0:3:0200}}Dueling Peaks{{0:3:FFFF}}, everything is full of life\nagain.\nEven the wild horses are back. There's a\nlot of energy in this place!\n\n{{3:1:0000}}So where are you heading? Both\nKakariko Village and Hateno Village\nare nearby.{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0100}}{{0:3:0200}}Düello Zirveleri Ahırı'na{{0:3:FFFF}} hoş geldin!\nBurayı nasıl buldun?\nEpey güzel, değil mi?\n{{3:1:0500}}Şimdi hayal etmesi zor olabilir ama\nburası 100 yıl kadar önce neredeyse\nyok olmuştu.\n{{3:1:0101}}Ancak {{0:3:0200}}Düello Zirveleri'nin{{0:3:FFFF}} bereketi\nsayesinde her yer yeniden canlandı.\n\nYabani atlar bile geri döndü. Burada\nmüthiş bir enerji var!\n\n{{3:1:0000}}Ee, nereye gidiyorsun? Hem Kakariko\nKöyü hem de Hateno Köyü yakında.{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Ya know, someone who can handle a\nhorse has a real leg up on the \ncompetition when it comes to ladies...\nI know what I'm talking about! I took\nsecond in the Hyrule Horse-Taming\nCompetition!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Bilirsin, attan anlayan biri kadınlar\nkonusunda rakiplerinin hep bir adım\nönündedir...\nNe dediğimi biliyorum! Hyrule At\nEhlileştirme Yarışması'nda ikinci\noldum!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Wild horses?",
+      "tr": "Yabani atlar mı?"
+    },
+    {
+      "label": "0001",
+      "en": "Kakariko Village?",
+      "tr": "Kakariko Köyü mü?"
+    },
+    {
+      "label": "0002",
+      "en": "Hateno Village?",
+      "tr": "Hateno Köyü mü?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B00}}Huh? Did you not see any horses on\nyour way here?\n\nCertainly not as many as in years past,\nbut there are still quite a few around...\n\n{{3:1:0000}}Horses in the wild are...well, wild!\nNo one has trained or cared for them.\n\nIf you manage to catch one, let my\nbrother Tasseren know. He'll register the\nhorse for you! \nMy boys are wellsprings of information\nabout horses, so feel free to pick\ntheir brains.",
+      "tr": "{{3:1:0B00}}Ha? Buraya gelirken hiç at görmedin\nmi?\n\nEski yıllardaki kadar çok değiller\nelbette ama etrafta hala epey var...\n\n{{3:1:0000}}Doğadaki atlar... adı üstünde, yabani!\nKimse onları eğitmemiş, bakmamış.\n\nBirini yakalamayı başarırsan kardeşim\nTasseren'e haber ver. Atı senin adına\nkaydeder!\nOğullarım atlar konusunda bilgi\nküpüdür, dilediğin gibi sorabilirsin."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}You're asking me now?\n\n\nThere certainly are not as many as in\nyears past, but there are still quite a few\naround...\n{{3:1:0000}}If you manage to catch one, let my\nbrother Tasseren know. He'll register the\nhorse for you!\nMy boys are wellsprings of information\nabout horses, but I'm sure you don't\nneed another lecture.\n{{3:1:0700}}After all, you're the one who beat me,\nthe guy who took second in the Hyrule\nHorse-Taming Competition.",
+      "tr": "{{3:1:0B00}}Bana şimdi mi soruyorsun?\n\n\nEski yıllardaki kadar çok değiller\nelbette ama etrafta hala epey var...\n\n{{3:1:0000}}Birini yakalamayı başarırsan kardeşim\nTasseren'e haber ver. Atı senin adına\nkaydeder!\nOğullarım atlar konusunda bilgi\nküpüdür ama senin başka derse\nihtiyacın yoktur eminim.\n{{3:1:0700}}Ne de olsa Hyrule At Ehlileştirme\nYarışması'nın ikincisi olan beni\nyenen sensin."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Kakariko Village is the village where the\nSheikah clan lives.\n\n{{3:1:0B00}}It's said that, some time ago, they had\nadvanced techniques that were more\npowerful than anything anyone had seen.\nBut that power put them at odds with the\nking at the time, and they were scattered\nacross the land...\n{{3:1:0000}}Anyway, if you leave here and follow the\nroad straight to the north, you'll find a\nbig bridge.\nCross that and keep following the path,\nand you'll come to the Kakariko Village\ngate.",
+      "tr": "{{3:1:0004}}Kakariko Köyü, Sheikah klanının\nyaşadığı köydür.\n\n{{3:1:0B00}}Eskiden kimsenin görmediği kadar güçlü,\ngelişmiş tekniklere sahip oldukları\nsöylenir.\nAma o güç yüzünden dönemin kralıyla\naraları açılmış ve dört bir yana\ndağılmışlar...\n{{3:1:0000}}Neyse, buradan çıkıp yolu dosdoğru\nkuzeye takip edersen büyük bir köprü\ngöreceksin.\nOnu geçip patikadan devam edersen\nKakariko Köyü'nün kapısına varırsın."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}Hateno Village is a village on the\nedge of Hyrule.\n\nIt was largely unaffected by the events\nof the {{0:3:0000}}Great Calamity{{0:3:FFFF}}, so the people\nthere are pretty easygoing.\n{{3:1:0B00}}I hear they even have a {{0:3:0200}}research\ncenter{{0:3:FFFF}}...{{5:0}} But folks tend to avoid the\nweird scientist who lives there...\n{{3:1:0000}}Anyway, head north from here until you\nreach a fork in the road. Then go east\nand just follow the road.\nIt's a little far if you walk it, but with a\nhorse, you should get there in under\na day!",
+      "tr": "{{3:1:0004}}Hateno Köyü, Hyrule'un ucunda bir\nköydür.\n\n{{0:3:0000}}Büyük Felaket{{0:3:FFFF}} olaylarından pek\netkilenmediği için oranın halkı epey\nrahattır.\n{{3:1:0B00}}Duyduğuma göre bir {{0:3:0200}}araştırma\nmerkezleri{{0:3:FFFF}} bile varmış...{{5:0}} Ama millet\noradaki tuhaf bilim insanından uzak\nduruyor...\n{{3:1:0000}}Neyse, buradan kuzeye git, yol ayrımına\ngelince doğuya dön ve yolu takip et.\n\nYürüyerek biraz uzak ama atla bir\ngünden kısa sürede varırsın!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Leave it to Rensa to tell you about the\nroads around this area.{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Bu çevredeki yolları Rensa'ya sor,\ngerisini ona bırak.{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0B00}}Everything looks just as it always has,\nbut the effects of the {{0:3:0000}}Great Calamity{{0:3:FFFF}}\nstill linger.\n{{3:1:0000}}For example, a lot of {{0:3:0200}}monsters{{0:3:FFFF}} come out\nat night, so be careful when the\nsun sets...",
+      "tr": "{{3:1:0B00}}Her şey eskisi gibi görünse de {{0:3:0000}}Büyük\nFelaket'in{{0:3:FFFF}} etkileri hala sürüyor.\n\n{{3:1:0000}}Mesela geceleri bir sürü {{0:3:0200}}canavar{{0:3:FFFF}}\nortaya çıkıyor, o yüzden güneş\nbatınca dikkatli ol..."
+    },
+    {
+      "label": "near00",
+      "en": "{{4:1:01CD}}I can give you directions!",
+      "tr": "{{4:1:01CD}}Yol tarifi verebilirim!"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_HyrulePlain005.msbt",
+  "entries": [
+    {
+      "label": "0002",
+      "en": "Eldin?",
+      "tr": "Eldin mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Hyrule Field?",
+      "tr": "Hyrule Ovası mı?"
+    },
+    {
+      "label": "0004",
+      "en": "No thank you.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0005",
+      "en": "Hyrule Forest?",
+      "tr": "Hyrule Ormanı mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Some weather we're having.",
+      "tr": "{{3:1:0002}}Ne hava ama."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}Heh... If you're making time to talk to \nan old man like me,{{5:0}} you must be in need \nof something.",
+      "tr": "{{3:1:0001}}Heh... Benim gibi yaşlı bir adamla\nkonuşmaya vakit ayırdığına göre,{{5:0}}\nbir şeye ihtiyacın olmalı."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}Ho ho... {{5:0}}If you're willing to interrupt an\nold man looking over his grandchild,\nyou must be in need of something.",
+      "tr": "{{3:1:0600}}Ho ho...{{5:0}} Torununa göz kulak olan\nyaşlı bir adamı böldüğüne göre, bir\nşeye ihtiyacın olmalı."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B00}}You aren't from around here, are ya?\n\n\n{{3:1:0109}}Hwa ha ha!{{5:0}} When you get to my age,\nyou can tell just by lookin' at people's \nfaces.\n{{3:1:0001}}This here {{0:3:0200}}Woodland Stable {{0:3:FFFF}}{{5:0}}borders the\n{{0:3:0200}}Eldin region {{0:3:FFFF}}and {{0:3:0200}}Hyrule Field{{0:3:FFFF}}. It's a\ncentral fixture for travelers.\nAlso the {{0:3:0200}}Great Hyrule Forest{{0:3:FFFF}},{{5:0}} which is\nwhere the stable got its name, is right\nover yonder.",
+      "tr": "{{3:1:0B00}}Buralardan değilsin, değil mi?\n\n\n{{3:1:0109}}Hva ha ha!{{5:0}} Benim yaşıma gelince\ninsanların yüzünden hemen anlıyorsun.\n\n{{3:1:0001}}Bu {{0:3:0200}}Ormanlık Ahır{{0:3:FFFF}},{{5:0}} {{0:3:0200}}Eldin bölgesi{{0:3:FFFF}} ile\n{{0:3:0200}}Hyrule Ovası{{0:3:FFFF}} sınırındadır. Yolcular\niçin merkezi bir duraktır.\nAyrıca ahıra adını veren {{0:3:0200}}Büyük Hyrule\nOrmanı{{0:3:FFFF}} da{{5:0}} hemen şuracıktadır."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}Do you want me to tell you about the\nsurrounding areas?{{1:6:02000300050004000003}}",
+      "tr": "{{3:1:0001}}Çevredeki bölgeleri anlatmamı ister\nmisin?{{1:6:02000300050004000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}I see...{{5:2}}\nWell, safe travels.",
+      "tr": "{{3:1:0004}}Anladım...{{5:2}}\nEh, yolun açık olsun."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}{{0:3:0200}}Eldin {{0:3:FFFF}}is northeast of here.{{5:0}} It's a\nmountainous region with {{0:3:0200}}Death Mountain{{0:3:FFFF}}\nat its center.\nYou can see {{0:3:0200}}Death Mountain {{0:3:FFFF}}from here,\nin fact,{{5:0}} but only the backside of it.\n\nI don't know why anyone would want to\nclimb it, but if you're so inclined, the\nbest approach is from {{0:3:0200}}Akkala {{0:3:FFFF}}to the east.\nIf you see {{0:3:0200}}{{5:0}}Foothill Stable{{0:3:FFFF}}, you're on the\nright path—the Maw of Death Mountain\nis near the stable.\n{{3:1:0510}}But {{0:3:0200}}Death Mountain {{0:3:FFFF}}is an active volcano.{{5:1}}\nIt's blazing hot up there. If you go\nunprepared, you're as good as dead.\n{{3:1:0001}}Although I'm sure there's someone at \n{{0:3:0200}}Foothill Stable {{0:3:FFFF}}who knows how to deal\nwith the heat.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Eldin{{0:3:FFFF}} buranın kuzeydoğusundadır.{{5:0}}\nMerkezinde {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} bulunan dağlık\nbir bölgedir.\nAslında {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} buradan da görünür{{5:0}}\nama sadece arka yüzü.\n\nİnsan neden tırmanmak ister bilmem\nama niyetliysen en iyi yol doğudaki\n{{0:3:0200}}Akkala'dan{{0:3:FFFF}} geçer.\n{{0:3:0200}}{{5:0}}Dağ Eteği Ahırı'nı{{0:3:FFFF}} görürsen doğru\nyoldasın; Ölüm Dağı'nın Ağzı ahırın\nyakınındadır.\n{{3:1:0510}}Ama {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} aktif bir yanardağdır.{{5:1}}\nOrası cayır cayır yanar. Hazırlıksız\ngidersen öldün bil.\n{{3:1:0001}}Yine de {{0:3:0200}}Dağ Eteği Ahırı'nda{{0:3:FFFF}} sıcakla\nnasıl başa çıkılacağını bilen biri\nvardır mutlaka."
+    },
+    {
+      "label": "talk07",
+      "en": "{{0:3:0200}}{{3:1:0004}}Hyrule Field {{0:3:FFFF}}is south of here. It's the\nhuge field past the {{0:3:0200}}Crenel Hills{{0:3:FFFF}}.\n\nThere's no shortage of nature in these\nparts. It's a beautiful place to live.\n\nAnd just north of the field, you'll find\nthe ruins of Hyrule Castle Town and\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.\nThey used to be the center of Hyrule's\nculture and commerce,{{5:1}} but now...\n\n{{3:1:082D}}I'm telling you...stay far away from the\ncastle!{{5:0}} The field isn't safe either.\n\n{{3:1:0001}}I'm sure you have family that cares about\nyou, so please don't dismiss this warning\nas an old man's rambling.\n{{3:1:030C}}I've seen too many young'uns head off\nto {{0:3:0200}}Hyrule Field{{0:3:FFFF}}...only to never come\nback.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Hyrule Ovası{{0:3:FFFF}} buranın güneyindedir.\n{{0:3:0200}}Crenel Tepeleri'nin{{0:3:FFFF}} ötesindeki o uçsuz\nbucaksız ovadır.\nOralarda doğa boldur. Yaşamak için\ngüzel bir yerdir.\n\nOvanın hemen kuzeyinde ise Hyrule\nKale Kasabası'nın harabeleri ve\n{{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} bulunur.\nEskiden Hyrule'un kültür ve ticaret\nmerkeziydi,{{5:1}} ama şimdi...\n\n{{3:1:082D}}Sana söylüyorum... kaleden uzak dur!{{5:0}}\nOva da güvenli değil.\n\n{{3:1:0001}}Seni merak eden bir ailen vardır\nmutlaka, o yüzden bu uyarıyı yaşlı bir\nadamın sayıklaması sanıp geçme.\n{{3:1:030C}}{{0:3:0200}}Hyrule Ovası'na{{0:3:FFFF}} gidip bir daha geri\ndönmeyen çok genç gördüm."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0002}}Yes, yes.\nGood morning.",
+      "tr": "{{3:1:0002}}Evet, evet.\nGünaydın."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0002}}Yes, yes. Hello.",
+      "tr": "{{3:1:0002}}Evet, evet. Merhaba."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Yes, yes. Good evening.",
+      "tr": "{{3:1:0000}}Evet, evet. İyi akşamlar."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0002}}Yes, yes.{{5:0}} Is there something I can help\nyou with?{{1:6:02000300050004000003}}",
+      "tr": "{{3:1:0002}}Evet, evet.{{5:0}} Sana nasıl yardımcı\nolabilirim?{{1:6:02000300050004000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Great Hyrule Forest {{0:3:FFFF}}is north of here.\nIt's the largest forest in Hyrule...{{5:1}}\n\n{{3:1:0B01}}In the heart of the forest sits a terrifying\ngroup of enchanted trees called the\n{{0:3:0200}}Lost Woods{{0:3:FFFF}}.\n{{3:1:0001}}I once got lost there while collecting \nfirewood when I was but a boy.\n\nAs I went deeper into the forest, the\n{{0:3:0000}}wind was blowing this way and that{{0:3:FFFF}}!{{5:1}}\nChilled me to the bone.{{5:1}}\nI got scared and ran as fast as I could,\ntrying to get away from the howling\nwind.\n{{3:1:050C}}Then all of a sudden, the fog lifted,\nand I was standing outside the forest...{{5:1}}\n\n{{3:1:0001}}There's something dangerous hiding in\nthose {{0:3:0200}}Lost Woods{{0:3:FFFF}}.{{5:1}} Don't go wandering\nin there.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Büyük Hyrule Ormanı{{0:3:FFFF}} buranın\nkuzeyindedir. Hyrule'daki en büyük\normandır...{{5:1}}\n{{3:1:0B01}}Ormanın kalbinde {{0:3:0200}}Kayıp Orman{{0:3:FFFF}} denen\nkorkutucu, büyülü ağaçlar bulunur.\n\n{{3:1:0001}}Çocukken odun toplarken bir keresinde\norada kaybolmuştum.\n\nOrmanın derinliklerine girdikçe\n{{0:3:0000}}rüzgar bir o yana bir bu yana esiyordu{{0:3:FFFF}}!{{5:1}}\nİliğime kadar ürperdim.{{5:1}}\nKorkup o uluyan rüzgardan kaçmak için\nvar gücümle koştum.\n\n{{3:1:050C}}Sonra birden sis dağıldı ve kendimi\normanın dışında buldum...{{5:1}}\n\n{{3:1:0001}}O {{0:3:0200}}Kayıp Orman'da{{0:3:FFFF}} tehlikeli bir şey\ngizleniyor.{{5:1}} Sakın oraya dalma."
+    }
+  ]
+}

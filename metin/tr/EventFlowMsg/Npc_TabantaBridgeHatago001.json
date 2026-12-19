@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaBridgeHatago001.msbt",
+  "entries": [
+    {
+      "label": "talk000",
+      "en": "{{3:1:0002}}Good morning! Welcome to\n{{0:3:0200}}Tabantha Bridge Stable{{0:3:FFFF}}, home of the\ncutest white goats in all of Hyrule.",
+      "tr": "{{3:1:0002}}Günaydın! Hyrule'un en sevimli beyaz\nkeçilerinin yuvası {{0:3:0200}}Tabantha Köprüsü\nAhırı'na{{0:3:FFFF}} hoş geldin."
+    },
+    {
+      "label": "talk001",
+      "en": "{{3:1:0000}}Hello! And welcome to\n{{0:3:0200}}Tabantha Bridge Stable{{0:3:FFFF}}, where I'm busy\ncataloging some very important cargo.",
+      "tr": "{{3:1:0000}}Merhaba! Çok önemli yüklerin listesini\nçıkarmakla meşgul olduğum {{0:3:0200}}Tabantha\nKöprüsü Ahırı'na{{0:3:FFFF}} hoş geldin."
+    },
+    {
+      "label": "talk002",
+      "en": "{{3:1:0002}}Yes, welcome to {{0:3:0200}}Tabantha Bridge Stable{{0:3:FFFF}},\nwhere caring for the horses is the most\npressing matter on my plate.",
+      "tr": "{{3:1:0002}}Evet, atlarla ilgilenmenin en öncelikli\nişim olduğu {{0:3:0200}}Tabantha Köprüsü Ahırı'na{{0:3:FFFF}}\nhoş geldin."
+    },
+    {
+      "label": "talk003",
+      "en": "{{3:1:0009}}Welcome to {{0:3:0200}}Tabantha Bridge Stable{{0:3:FFFF}},\nwhere looking at a child's sleeping face\nmakes me happy!",
+      "tr": "{{3:1:0009}}Çocuğun uyuyan yüzüne bakmanın beni\nmutlu ettiği {{0:3:0200}}Tabantha Köprüsü Ahırı'na{{0:3:FFFF}}\nhoş geldin!"
+    },
+    {
+      "label": "talk004",
+      "en": "{{3:1:0002}}Welcome to {{0:3:0200}}Tabantha Bridge Stable{{0:3:FFFF}},\nwhere it's raining nonstop.",
+      "tr": "{{3:1:0002}}Yağmurun hiç durmadığı {{0:3:0200}}Tabantha\nKöprüsü Ahırı'na{{0:3:FFFF}} hoş geldin."
+    },
+    {
+      "label": "talk005",
+      "en": "{{3:1:0000}}Welcome to {{0:3:0200}}Tabantha Bridge Stable{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Tabantha Köprüsü Ahırı'na{{0:3:FFFF}} hoş geldin!"
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0000}}If you need directions, just ask me.\nAny direction you want to know about?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Yol tarifi lazımsa bana sorabilirsin.\nBilmek istediğin bir yön var mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "About the east.",
+      "tr": "Doğu hakkında."
+    },
+    {
+      "label": "0001",
+      "en": "About the south.",
+      "tr": "Güney hakkında."
+    },
+    {
+      "label": "0002",
+      "en": "About the west.",
+      "tr": "Batı hakkında."
+    },
+    {
+      "label": "0003",
+      "en": "I'm fine.",
+      "tr": "İyiyim, sağ ol."
+    },
+    {
+      "label": "talk101",
+      "en": "{{3:1:0506}}The east, huh?\nThe east...\nYeah...\n{{3:1:0001}}My aunt always tells me I should travel\nall over while I'm still young...\n\nBut that {{0:3:0200}}Ludfo's Bog {{0:3:FFFF}}isn't a place\nanyone should travel to in my opinion.\n\n{{3:1:0500}}It's had a constant cover of black storm\nclouds since long before my aunt was\nborn.\nIf you ask me, it's a sign from Hylia\nherself telling us not to go there.\nAnd I don't want to make Hylia angry...",
+      "tr": "{{3:1:0506}}Doğu mu?\nDoğu...\nEvet...\n{{3:1:0001}}Teyzem gençken her yeri gezmem\ngerektiğini söyler hep...\n\nAma bence {{0:3:0200}}Ludfo Bataklığı{{0:3:FFFF}} kimsenin\ngitmemesi gereken bir yer.\n\n{{3:1:0500}}Teyzem doğmadan çok önce bile üstünde\nhep kara fırtına bulutları varmış.\n\nBana sorarsan bu, Hylia'nın oraya\ngitmememiz için verdiği bir işaret.\nBen de Hylia'yı kızdırmak istemem..."
+    },
+    {
+      "label": "talk102",
+      "en": "{{3:1:0006}}Well, to the east there's...{{0:3:0200}}Ludfo's Bog{{0:3:FFFF}}.\nFunny story, actually.\n\nThere used to be a constant cover of \ndark storm clouds that had been there\nlong before even my aunt was born.\n{{3:1:0700}}But then they suddenly all vanished!\nPraise Hylia!\n\n{{3:1:0001}}I'm even thinking of taking the horses\nthere on a field trip soon.",
+      "tr": "{{3:1:0006}}Doğuda... {{0:3:0200}}Ludfo Bataklığı{{0:3:FFFF}} var.\nTuhaf bir hikaye aslında.\n\nTeyzem doğmadan çok önce bile oranın\nüstünde hep kara fırtına bulutları\nvarmış.\n{{3:1:0700}}Ama sonra birdenbire hepsi yok oldu!\nHylia'ya şükürler olsun!\n\n{{3:1:0001}}Yakında atları oraya gezintiye\nçıkarmayı bile düşünüyorum."
+    },
+    {
+      "label": "talk111",
+      "en": "{{3:1:0506}}South, huh? My aunt used to tell us\nsome crazy stories about that area.\n\nAbout how past {{0:3:0200}}Tamio River{{0:3:FFFF}}, on\n{{0:3:0200}}Satori Mountain{{0:3:FFFF}}, there lived a {{0:3:0200}}lord{{0:3:FFFF}}\nwith dominion over all living things...\n{{3:1:0009}}It's an old legend that she tells the\nchildren before bedtime, even today.\n\nShe also tells them about \"the god who\nwatches over the stables.\"\nPfft...",
+      "tr": "{{3:1:0506}}Güney mi? Teyzem o bölgeyle ilgili\nbize çılgın hikayeler anlatırdı.\n\n{{0:3:0200}}Tamio Nehri'nin{{0:3:FFFF}} ötesinde, {{0:3:0200}}Satori\nDağı'nda{{0:3:FFFF}} tüm canlılara hükmeden bir\n{{0:3:0200}}efendi{{0:3:FFFF}} yaşarmış...\n{{3:1:0009}}Bugün bile çocuklara yatmadan önce\nanlattığı eski bir efsanedir.\n\nBir de \"ahırları gözeten tanrı\" diye\nbir şey anlatır.\nPeh..."
+    },
+    {
+      "label": "talk121",
+      "en": "{{3:1:0004}}Ah, the west...\n\n\nIf you head west, you'll spot the\nnamesake of our stable, the\n{{0:3:0200}}Tabantha Great Bridge{{0:3:FFFF}}.\nIf you cross the bridge and follow the\nroad, you'll eventually get to{{0:3:0200}} Rito Village{{0:3:FFFF}},\nwhere the Rito people live.\nIt's a REALLY long walk to Rito Village,\nthough, so you'll definitely want to bring\nsome snacks.",
+      "tr": "{{3:1:0004}}Ah, batı...\n\n\nBatıya gidersen ahırımıza adını veren\n{{0:3:0200}}Büyük Tabantha Köprüsü'nü{{0:3:FFFF}} göreceksin.\n\nKöprüyü geçip yolu takip edersen\nsonunda Rito halkının yaşadığı\n{{0:3:0200}}Rito Köyü'ne{{0:3:FFFF}} varırsın.\nYalnız Rito Köyü'ne yürümek GERÇEKTEN\nçok uzun sürer, yanına mutlaka biraz\nyolluk al."
+    },
+    {
+      "label": "talk122",
+      "en": "{{3:1:0B00}}But...have you seen that THING?\nThat...that {{0:3:0200}}creepy bird in the sky{{0:3:FFFF}}?\n\n{{3:1:0501}}It suddenly appeared above Rito Village\nand won't go away. \n\nIf you're going there, you should be\ncareful. Who knows what's going on\nthere.",
+      "tr": "{{3:1:0B00}}Ama... o ŞEYİ gördün mü?\nŞu... şu {{0:3:0200}}gökteki ürkütücü kuşu{{0:3:FFFF}}?\n\n{{3:1:0501}}Rito Köyü'nün üzerinde birden belirdi\nve gitmek bilmiyor.\n\nOraya gideceksen dikkatli ol.\nNeler döndüğünü kimse bilmiyor."
+    },
+    {
+      "label": "talk131",
+      "en": "Really? Well, be careful.{{1:4:040005000001}}",
+      "tr": "Öyle mi? Dikkatli ol o zaman.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "About the north...",
+      "tr": "Kuzey hakkında..."
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk132",
+      "en": "{{3:1:0413}}The north?{{5:1}} Oh, right...{{5:1}}\n\n\n{{3:1:0001}}On the other side of Mount Rhoam,\nthere's an odd lad named {{0:3:0200}}Konba{{0:3:FFFF}} who\nloves challenging strangers to a race.\nHe must be REALLY bored. It might be\nnice of you to pay him a visit.",
+      "tr": "{{3:1:0413}}Kuzey mi?{{5:1}} Ha, doğru ya...{{5:1}}\n\n\n{{3:1:0001}}Rhoam Dağı'nın öbür tarafında,\nyabancılara yarış için meydan okumaya\nbayılan {{0:3:0200}}Konba{{0:3:FFFF}} diye tuhaf bir delikanlı var.\nÇOK sıkılıyor olmalı. Uğrayıp gönlünü\nalsan güzel olur aslında."
+    },
+    {
+      "label": "talk141",
+      "en": "{{3:1:0000}}Anything else you want to know about?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Bilmek istediğin başka bir yer var mı?{{1:6:00000100020003000003}}"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_HyrulePlain006.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*snooooooore*",
+      "tr": "*horul horul*"
+    },
+    {
+      "label": "0000",
+      "en": "What's wrong?",
+      "tr": "Sorun ne?"
+    },
+    {
+      "label": "0001",
+      "en": "See you around.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0002",
+      "en": "Go for it.",
+      "tr": "Hadi yap şunu."
+    },
+    {
+      "label": "0003",
+      "en": "Take it easy...",
+      "tr": "Sakin ol biraz..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0510}}Ahhh!{{5:0}} I just don't know what to do!{{5:0}}{{1:4:000001000001}}",
+      "tr": "{{3:1:0510}}Aaah!{{5:0}} Ne yapacağımı hiç bilmiyorum!{{5:0}}{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0600}}Listen, if you wanna get anywhere in this\nlife, you gotta have cash and cachet.\n\nAnd the only way to do that in this day\nand age is to go to{{5:1}}—stay with me here—{{5:2}}\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.\n{{3:1:0709}}I know—it sounds crazy. But rumor has it\nthat it's full of abandoned treasure and\nweapons!\n{{3:1:0601}}They're just sitting in there, free for the\ntaking! {{5:2}}Well...if you can get past all of\nthe bloodthirsty monsters, of course.{{1:5:0200030001000002}}",
+      "tr": "{{3:1:0600}}Dinle, bu hayatta bir yere gelmek\nistiyorsan paran ve itibarın olmalı.\n\nBu devirde bunu yapmanın tek yolu da{{5:1}}\n—iyi dinle—{{5:2}} {{0:3:0200}}Hyrule Kalesi'ne{{0:3:FFFF}} gitmek.\n\n{{3:1:0709}}Biliyorum, çılgınca geliyor. Ama söylentiye\ngöre içerisi sahipsiz hazine ve silahlarla\ndoluymuş!\n{{3:1:0601}}Öylece duruyorlar, gidip almanı\nbekliyorlar! {{5:2}}Tabii o kana susamış\ncanavarları aşabilirsen.{{1:5:0200030001000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0322}}Who are you? {{5:0}}Who shows up at a time\nlike this?{{5:1}}",
+      "tr": "{{3:1:0322}}Sen kimsin? {{5:0}}Böyle bir zamanda kim\nçıkagelir ki?{{5:1}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Oh, hey, bud.{{5:0}} I'm just contemplating\nwhether or not I should risk my life to\ngo treasure hunting in the castle.{{1:5:0200030001000002}}",
+      "tr": "{{3:1:0004}}Ha, selam dostum.{{5:0}} Kalede hazine avına\nçıkıp hayatımı riske atsam mı diye\ndüşünüyordum.{{1:5:0200030001000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0709}}You're right!{{5:0}} I can't let a smoking-hot\nrumor like this go to waste!\nI just gotta act on it, bud!",
+      "tr": "{{3:1:0709}}Haklısın!{{5:0}} Böyle bomba gibi bir\nsöylentiyi heba edemem!\nHarekete geçmeliyim dostum!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0301}}Thanks for nothing, bud.",
+      "tr": "{{3:1:0301}}Hiç yardımcı olmadın dostum."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:030D}}Take it easy?{{5:0}} And let a rumor like this go\nto waste?{{5:1}} Nah, I gotta go big...{{5:1}}",
+      "tr": "{{3:1:030D}}Sakin mi olayım?{{5:0}} Böyle bir söylentiyi\nheba mı edeyim?{{5:1}} Yok, büyük oynamalıyım...{{5:1}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0601}}There's a docks on the north side of\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}}, see, and I hear you can\nget inside the castle from there.\nThere's also an ancient {{0:3:0200}}shrine{{0:3:FFFF}}\nsomewhere around there.{{5:0}} Smells\nlike treasure to me. Stinks like it, even!\n{{3:1:050D}}Of course, no one I know who's gone to\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}} has come back. {{5:2}}Probably\nbecause they're too busy being rich!\n{{3:1:0601}}I just need to come up with a solid plan.\nThen I'll be living the good life!",
+      "tr": "{{3:1:0601}}{{0:3:0200}}Hyrule Kalesi'nin{{0:3:FFFF}} kuzey tarafında bir\niskele varmış, oradan kalenin içine\ngirilebiliyormuş.\nOralarda bir yerde kadim bir {{0:3:0200}}tapınak{{0:3:FFFF}} da\nvarmış.{{5:0}} Burnuma hazine kokusu geliyor.\nHem de keskin bir koku!\n{{3:1:050D}}Tabii {{0:3:0200}}Hyrule Kalesi'ne{{0:3:FFFF}} giden tanıdıklarımın\nhiçbiri geri dönmedi. {{5:2}}Herhalde zenginliğin\ntadını çıkarmakla meşgullerdir!\n{{3:1:0601}}Sadece sağlam bir plan yapmam lazım.\nSonra keyfime diyecek yok!"
+    }
+  ]
+}

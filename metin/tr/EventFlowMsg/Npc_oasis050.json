@@ -1,0 +1,530 @@
+{
+  "file": "EventFlowMsg/Npc_oasis050.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Phew...",
+      "tr": "Of..."
+    },
+    {
+      "label": "near01",
+      "en": "Vasaaq!",
+      "tr": "Vasaaq!"
+    },
+    {
+      "label": "0000",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0001",
+      "en": "Gotta go!",
+      "tr": "Gitmem gerek!"
+    },
+    {
+      "label": "0003",
+      "en": "Uhh...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0004",
+      "en": "Search?",
+      "tr": "Arayış mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Sounds rough.",
+      "tr": "Zor olsa gerek."
+    },
+    {
+      "label": "0006",
+      "en": "Why the rush?",
+      "tr": "Bu acele niye?"
+    },
+    {
+      "label": "0007",
+      "en": "No male Gerudo...",
+      "tr": "Erkek Gerudo yok..."
+    },
+    {
+      "label": "0008",
+      "en": "Go to Tarrey Town!",
+      "tr": "Tarrey Kasabası'na git!"
+    },
+    {
+      "label": "0009",
+      "en": "I am. Why?",
+      "tr": "Evet. Neden?"
+    },
+    {
+      "label": "0011",
+      "en": "I came to sell.",
+      "tr": "Satmaya geldim."
+    },
+    {
+      "label": "0012",
+      "en": "Sav'aaq!",
+      "tr": "Sav'aaq!"
+    },
+    {
+      "label": "0013",
+      "en": "Unfortunately...",
+      "tr": "Maalesef..."
+    },
+    {
+      "label": "0015",
+      "en": "What?!",
+      "tr": "Ne?!"
+    },
+    {
+      "label": "0016",
+      "en": "Congratulations!",
+      "tr": "Tebrikler!"
+    },
+    {
+      "label": "0017",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0018",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0019",
+      "en": "No kidding!",
+      "tr": "Şaka yapıyorsun!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Who are you?{{1:4:030001000001}}",
+      "tr": "{{3:1:0000}}Sen kimsin?{{1:4:030001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Good-bye.",
+      "tr": "{{3:1:0000}}Hoşça kal."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0013}}You...{{5:0}}you're a {{0:3:0200}}voe{{0:3:FFFF}}, aren't you?{{1:4:090001000001}}",
+      "tr": "{{3:1:0013}}Sen...{{5:0}} bir {{0:3:0200}}voe'sun{{0:3:FFFF}}, değil mi?{{1:4:090001000001}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}What?{{1:4:030001000001}}",
+      "tr": "{{3:1:0000}}Ne?{{1:4:030001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Don't bother me if you have nothing to\nsay.",
+      "tr": "{{3:1:0000}}Söyleyecek bir şeyin yoksa beni\nrahatsız etme."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B00}}Hmm...{{5:0}} No. I bet Mama would have a\nproblem with a delicate {{0:3:0200}}voe{{0:3:FFFF}} like you.\n\n{{3:1:0600}}Oh, yes, I'm Rhondson.{{5:0}} I hail from\nGerudo Town.",
+      "tr": "{{3:1:0B00}}Hmm...{{5:0}} Yok. Bahse girerim annem senin\ngibi narin bir {{0:3:0200}}voe'ya{{0:3:FFFF}} burun kıvırır.\n\n{{3:1:0600}}Ah, evet, ben Rhondson.{{5:0}} Gerudo\nKasabası'ndan geliyorum."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Ugh... I don't know why I'm even saying\nthis—{{5:1}}it's no business of a {{0:3:0200}}Hylian{{0:3:FFFF}} like\nyou, but...\nI'm constantly being bothered by my\nmother over not having found the love\nof my life...{{1:4:060007000002}}",
+      "tr": "{{3:1:0000}}Of... Bunu niye söylüyorum ki...{{5:1}}\nSenin gibi bir {{0:3:0200}}Hylian'ı{{0:3:FFFF}} hiç ilgilendirmez\nama...\nAnnem hala hayatımın aşkını bulamadım\ndiye başımın etini yiyor...{{1:4:060007000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0006}}You don't know? Really?\n\n\nIt's incredibly rare for a male to be born\nto the Gerudo. For our own survival as a\npeople, we travel to find husbands...",
+      "tr": "{{3:1:0006}}Bilmiyor musun? Gerçekten mi?\n\n\nGerudolar arasında erkek doğması son\nderece nadirdir. Soyumuzun devamı için\nkoca bulmaya yolculuğa çıkarız..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:000C}}Exactly. {{5:1}}Since it's so rare for a voe to be\nborn to a Gerudo, we seek out husbands\nfrom the world beyond Gerudo Town.",
+      "tr": "{{3:1:000C}}Aynen öyle. {{5:1}}Gerudolarda voe doğması\nçok nadir olduğu için Gerudo Kasabası\ndışında kendimize eş ararız."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}I've proven myself to be a gifted tailor,\nbut none of the voe I've met seem to\nappreciate a well-hemmed garment.\n{{3:1:0301}}I was hoping my craft would help me find\na mate, but it doesn't seem like there's\nmuch work for a tailor around here.",
+      "tr": "{{3:1:0000}}Yetenekli bir terzi olduğumu kanıtladım\nama tanıştığım hiçbir voe düzgün dikilmiş\nbir dikişin kıymetini bilmiyor.\n{{3:1:0301}}Zanaatımın bana bir eş bulmama yardım\nedeceğini umuyordum ama buralarda bir\nterziye pek iş yok gibi."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B01}}I wonder if there really is someone out\nthere for me...",
+      "tr": "{{3:1:0B01}}Acaba gerçekten benim için yaratılmış\nbiri var mı..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0B01}}I wonder if there really is someone out\nthere for me...{{1:4:080001000001}}",
+      "tr": "{{3:1:0B01}}Acaba gerçekten benim için yaratılmış\nbiri var mı...{{1:4:080001000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0601}}{{5:1}}Hudson in {{0:3:0200}}Tarrey Town{{0:3:FFFF}} needs\na tailor? It's something, I suppose...\n\nThe {{0:3:0200}}Akkala region{{0:3:FFFF}} is kinda far away.\nBut maybe I need to travel. Getting far\naway from a village full of vai...\n{{3:1:0312}}But it's not like I'm accomplishing\nanything by staying here.{{5:0}} I can continue\nmy search in {{0:3:0200}}Tarrey Town{{0:3:FFFF}}...",
+      "tr": "{{3:1:0601}}{{5:1}}{{0:3:0200}}Tarrey Kasabası'ndaki{{0:3:FFFF}} Hudson'a terzi\nmi lazım? Hiç yoktan iyidir herhalde...\n\n{{0:3:0200}}Akkala bölgesi{{0:3:FFFF}} biraz uzak. Ama belki\nde yolculuğa ihtiyacım vardır.\nVai'lerle dolu bir köyden uzaklaşmak...\n{{3:1:0312}}Hem burada kalarak elime bir şey\ngeçmiyor.{{5:0}} Arayışıma {{0:3:0200}}Tarrey Kasabası'nda{{0:3:FFFF}}\ndevam edebilirim..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{4:1:19CD}}{{3:1:0001}}Sav'otta.",
+      "tr": "{{4:1:19CD}}{{3:1:0001}}Sav'otta."
+    },
+    {
+      "label": "talk14",
+      "en": "{{4:1:1ACD}}{{3:1:0001}}Sav'aaq.",
+      "tr": "{{4:1:1ACD}}{{3:1:0001}}Sav'aaq."
+    },
+    {
+      "label": "talk15",
+      "en": "{{4:1:1BCD}}{{3:1:0001}}Sav'saaba.",
+      "tr": "{{4:1:1BCD}}{{3:1:0001}}Sav'saaba."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:000C}}*sigh*",
+      "tr": "{{3:1:000C}}*of*"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}I'm still considering how to continue my\nsearch. I've mastered tailoring...{{5:0}} I have\ndozens of other skills...\nI just don't understand what voe are\nlooking for...",
+      "tr": "{{3:1:0000}}Arayışıma nasıl devam etsem diye hala\ndüşünüyorum. Terzilikte ustalaştım...{{5:0}}\nDaha onlarca becerim var...\nVoe'ların ne aradığını bir türlü\nanlamıyorum..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Yeah...",
+      "tr": "{{3:1:0000}}Evet..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0900}}This {{0:3:0200}}search for the love of my life{{0:3:FFFF}}...{{5:0}}\nI'm so exhausted by it.{{1:4:040005000002}}",
+      "tr": "{{3:1:0900}}Bu {{0:3:0200}}hayatımın aşkını bulma arayışı{{0:3:FFFF}}...{{5:0}}\nBeni çok yordu.{{1:4:040005000002}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{4:1:1CCD}}{{3:1:0001}}Vasaaq! {{5:0}}Did you need me for something?{{1:5:0B000C0001000002}}",
+      "tr": "{{4:1:1CCD}}{{3:1:0001}}Vasaaq! {{5:0}}Benden istediğin bir şey mi\nvar?{{1:5:0B000C0001000002}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}Oh? {{5:0}}Traditional Gerudo clothing...{{5:2}}\nHow nostalgic.",
+      "tr": "{{3:1:0000}}Oo? {{5:0}}Geleneksel Gerudo kıyafetleri...{{5:2}}\nNe nostaljik."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0601}}What would you like to sell?",
+      "tr": "{{3:1:0601}}Ne satmak istersin?"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Sav'orq. {{5:0}}Come back soon.",
+      "tr": "{{3:1:0000}}Sav'orq. {{5:0}}Yakında yine gel."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}Heehee... {{5:0}}Don't you remember me?{{5:2}}\nI'm Rhondson!",
+      "tr": "{{3:1:0000}}Hihi... {{5:0}}Beni hatırlamadın mı?{{5:2}}\nBen Rhondson!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}I've had to mend Hudson's work\nclothes{{5:0}} every single day. It's impressive\nhow quickly he wears them down...\n{{3:1:0900}}Besides the holes...{{5:0}} They reek so much\nof sweat, it's...{{5:1}}actually pretty rough to\nwork on them.\nI tried to bring it up to him, but he got\ndefensive almost immediately.\n\n{{3:1:0001}}You know, I came out here to continue\nmy search for a husband...{{5:0}} I wonder if\nhe's the only kind of voe I'll find...",
+      "tr": "{{3:1:0000}}Hudson'ın iş kıyafetlerini{{5:0}} her Allah'ın\ngünü yamamak zorunda kalıyorum.\nBu kadar çabuk yıpratması inanılmaz...\n{{3:1:0900}}Delikler bir yana...{{5:0}} Öyle ağır ter\nkokuyorlar ki...{{5:1}} üstlerinde çalışmak\ngerçekten zor.\nOna bunu açmaya çalıştım ama anında\nsavunmaya geçti.\n\n{{3:1:0001}}Biliyorsun, buraya koca arayışıma devam\netmek için geldim...{{5:0}} Acaba bulacağım\ntek voe tipi bu mu..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Oh! {{5:0}}You bought everything!{{5:2}}\nSarqso.",
+      "tr": "{{3:1:0000}}Ah! {{5:0}}Her şeyi almışsın!{{5:2}}\nSarqso."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Please take your time looking.{{5:2}} This\narmor was all handmade, by the way.",
+      "tr": "{{3:1:0000}}Acele etmeden bak.{{5:2}} Bu zırhların hepsi\nel yapımıdır bu arada."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0009}}You should say \"sav'otta\" now!{{5:0}}\nHeehee...",
+      "tr": "{{3:1:0009}}Şimdi \"sav'otta\" demen gerekirdi!{{5:0}}\nHihi..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0009}}Yes, \"sav'aaq\"! That is correct!{{5:0}}\nHeehee...",
+      "tr": "{{3:1:0009}}Evet, \"sav'aaq\"! İşte doğru söyledin!{{5:0}}\nHihi..."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0009}}You should say \"sav'saaba\" now!{{5:0}}\nHeehee...",
+      "tr": "{{3:1:0009}}Şimdi \"sav'saaba\" demen gerekirdi!{{5:0}}\nHihi..."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}I've had to mend Hudson's work\nclothes{{5:0}} every single day. It's impressive\nhow quickly he wears them down...\n{{3:1:0109}}Speaking of which, Hudson{{5:0}} gave me\na {{0:3:0200}}gem{{0:3:FFFF}} he found after breaking a rock.\n\nHe may actually be a good person...\nThough he is quite direct.",
+      "tr": "{{3:1:0001}}Hudson'ın iş kıyafetlerini{{5:0}} her gün\nyamamak zorunda kalıyorum. Bu kadar\nçabuk yıpratması inanılmaz...\n{{3:1:0109}}Sırası gelmişken, Hudson{{5:0}} bir kayayı\nkırdıktan sonra bulduğu {{0:3:0200}}mücevheri{{0:3:FFFF}}\nbana verdi.\nAslında iyi bir insan olabilir...\nGerçi biraz fazla dobra."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0000}}Oh, maybe you've already heard, but...\nHudson and I are engaged!{{1:4:0F0010000002}}",
+      "tr": "{{3:1:0000}}Ah, belki duymuşsundur ama...\nHudson ile nişanlandık!{{1:4:0F0010000002}}"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0001}}Thank you so much for coming! And\nthank you for helping me honor\nGerudo tradition...\nI hope you'll continue to support both\nof us!",
+      "tr": "{{3:1:0001}}Geldiğin için çok teşekkürler! Ve\nGerudo geleneğini yaşatmama yardım\nettiğin için de...\nUmarım ikimizi de desteklemeye devam\nedersin!"
+    },
+    {
+      "label": "talk36",
+      "en": "Since the wedding, Hudson and I\nhave been getting along pretty well.{{5:0}}\nCome back and visit us anytime!",
+      "tr": "Düğünden beri Hudson ile gayet iyi\ngeçiniyoruz.{{5:0}} İstediğin zaman gelip\nbizi ziyaret et!"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0000}}Thanks for all the information.{{5:2}} I'm gonna\ngo home and pack a huge bag. It'll be a\nlong journey all the way there...\nI'll no doubt see you again in\n{{0:3:0200}}Tarrey Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Bilgi için sağ ol.{{5:2}} Eve gidip kocaman\nbir çanta hazırlayacağım. Oraya kadar\nuzun bir yolculuk olacak...\nEminim {{0:3:0200}}Tarrey Kasabası'nda{{0:3:FFFF}} tekrar\ngörüşürüz."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0109}}Heehee... {{5:0}}Were you surprised?",
+      "tr": "{{3:1:0109}}Hihi... {{5:0}}Şaşırdın mı?"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0709}}Heehee... {{5:0}}Sarqso.",
+      "tr": "{{3:1:0709}}Hihi... {{5:0}}Sarqso."
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0000}}Hudson isn't all that great at things\nbesides his chosen profession, but...{{5:0}}\nI guess that isn't a huge deal, is it?\nYou should talk to him if you want\nto know more.",
+      "tr": "{{3:1:0000}}Hudson kendi mesleği dışındaki işlerde\npek becerikli değil ama...{{5:0}} Sanırım\nbu büyük bir sorun değil, değil mi?\nDaha fazlasını öğrenmek istersen onunla\nkonuş."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0604}}We're holding a ceremony...{{5:0}}\nI was wondering if you'd like to attend?{{1:4:00000D000002}}",
+      "tr": "{{3:1:0604}}Bir tören düzenliyoruz...{{5:0}}\nKatılmak ister misin diye soracaktım?{{1:4:00000D000002}}"
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0100}}Sarqso.{{5:2}} We're actually actively looking\nfor a priest right now.\n\n{{3:1:0601}}Getting the proper clothes to wear isn't\na problem at all, but...\n\n{{3:1:0300}}It's not like we can ask Greyson or\nFyson to preside for us.",
+      "tr": "{{3:1:0100}}Sarqso.{{5:2}} Şu an harıl harıl nikahı\nkıyacak bir rahip arıyoruz.\n\n{{3:1:0601}}Uygun kıyafet bulmak hiç sorun değil\nama...\n\n{{3:1:0300}}Greyson veya Fyson'dan nikahımızı\nkıymasını isteyemeyiz sonuçta."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}Oh, I see...",
+      "tr": "{{3:1:0000}}Ah, anladım..."
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0012}}For now, I'm glad we decided to have\nKapson{{5:0}} preside over the ceremony.\n\nWe're in the middle of preparing,\nactually. Both Hudson and I are\npretty busy.\n{{3:1:0900}}We've got to invite Hudson's boss,\ntoo...",
+      "tr": "{{3:1:0012}}Şimdilik töreni Kapson'ın{{5:0}} yönetmesine\nkarar verdiğimize seviniyorum.\n\nHazırlıkların ortasındayız aslında.\nHem Hudson hem ben epey yoğunuz.\n\n{{3:1:0900}}Hudson'ın patronunu da davet etmemiz\nlazım..."
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0001}}You went and called on Hudson's\nboss and coworker for us?",
+      "tr": "{{3:1:0001}}Bizim için gidip Hudson'ın patronunu\nve iş arkadaşını çağırdın mı?"
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0001}}But right now those two are probably\ntaking a break...\n\nI'd like the ceremony to start when it's\nbright outside,{{5:0}} so when the time comes,\ncan you talk to Hudson for me?",
+      "tr": "{{3:1:0001}}Ama şu an o ikisi mola veriyordur\nherhalde...\n\nTörenin hava aydınlıkken başlamasını\nistiyorum,{{5:0}} vakti gelince benim yerime\nHudson ile konuşur musun?"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0000}}Today's the ideal day to start the\nceremony.\n\nTalk to Hudson, and let's get it started!",
+      "tr": "{{3:1:0000}}Bugün töreni başlatmak için kusursuz\nbir gün.\n\nHudson ile konuş da başlayalım!"
+    },
+    {
+      "label": "talk49",
+      "en": "{{0:2:5000}}{{3:1:0021}}{{5:0}}*snoooooze*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}{{5:0}}*horrrr*{{0:2:6400}}"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0001}}What a cute vai.{{5:2}}\nAre you out seeking the love of your\nlife, as well?{{1:4:110012000001}}",
+      "tr": "{{3:1:0001}}Ne tatlı bir vai.{{5:2}}\nSen de mi hayatının aşkını aramaya\nçıktın?{{1:4:110012000001}}"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0001}}Well, good luck to both of us!",
+      "tr": "{{3:1:0001}}İkimize de bol şans o zaman!"
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0001}}Oh, I see...",
+      "tr": "{{3:1:0001}}Ah, anladım..."
+    },
+    {
+      "label": "talk53",
+      "en": "{{0:3:0300}}{{0:2:5000}}{{3:1:0006}}Huh... {{5:0}}Not the answer I expected...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0300}}{{0:2:5000}}{{3:1:0006}}Hı... {{5:0}}Beklediğim cevap değildi...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0001}}Vai...{{5:2}}\nAre you seeking out the love of your\nlife, as well?{{1:4:110012000001}}",
+      "tr": "{{3:1:0001}}Vai...{{5:2}}\nSen de mi hayatının aşkını aramaya\nçıktın?{{1:4:110012000001}}"
+    },
+    {
+      "label": "talk55",
+      "en": "{{0:3:0300}}{{0:2:5000}}{{3:1:020C}}This poor girl... {{5:0}}I wonder if she even has a plan\nfor a life beyond our home...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0300}}{{0:2:5000}}{{3:1:020C}}Zavallı kız... {{5:0}}Yuvamızın ötesinde bir hayat\niçin planı bile var mı acaba...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0400}}Eh? {{5:0}}What is it? {{5:2}}So abrupt, too...{{5:2}}\nLet me hear the details.",
+      "tr": "{{3:1:0400}}Ha? {{5:0}}Ne oldu? {{5:2}}Ne kadar ani...{{5:2}}\nAyrıntıları anlat bakalım."
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0610}}Hey, can you please get down?{{5:2}}\nYou aren't a child anymore, you know.",
+      "tr": "{{3:1:0610}}Hey, aşağı iner misin lütfen?{{5:2}}\nArtık çocuk değilsin, biliyorsun."
+    },
+    {
+      "label": "talk58",
+      "en": "{{3:1:060E}}You should really quit climbing on tables\nlike that.{{5:2}} It doesn't reflect well on your\nupbringing at all...",
+      "tr": "{{3:1:060E}}Masalara tırmanmayı gerçekten bırakmalısın.{{5:2}}\nTerbiyene hiç yakışmıyor..."
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:060C}}I can't believe you climbed up there...{{5:1}}\nYou know there are certain things you\njust shouldn't do, right?",
+      "tr": "{{3:1:060C}}Oraya tırmandığına inanamıyorum...{{5:1}}\nYapılmaması gereken bazı şeyler\nolduğunu biliyorsun, değil mi?"
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0610}}Don't climb up on tables.{{5:1}} Didn't anyone\never teach you how rude that is?",
+      "tr": "{{3:1:0610}}Masaların üstüne çıkma.{{5:1}} Bunun ne kadar\nkaba olduğunu sana kimse öğretmedi mi?"
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0600}}The wedding ceremony...{{5:0}}wasn't what I\nexpected, but it was special all the same.\n\nDid you like the dress? {{5:0}}I made it myself.{{1:10:130001CD}}\n\n\n{{3:1:0301}}Although Hudson wanted me to weave\nthe gems he mined into it, so every step\ndown the aisle was a struggle.\n{{3:1:0601}}Well, that's life for you, with all its twists\nand turns.{{5:0}} I hope you'll stick with us\nthrough them.",
+      "tr": "{{3:1:0600}}Düğün töreni...{{5:0}} beklediğim gibi\ndeğildi ama yine de çok özeldi.\n\nElbiseyi beğendin mi? {{5:0}}Kendim diktim.{{1:10:130001CD}}\n\n\n{{3:1:0301}}Gerçi Hudson çıkardığı mücevherleri\niçine işlememi istedi, o yüzden her adım\natışım epey zorlu oldu.\n{{3:1:0601}}Hayat böyledir işte, inişli çıkışlı.{{5:0}}\nUmarım her zaman yanımızda olursun."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "Take your time.",
+      "tr": "Acele etme."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{4:1:02CD}}I'd say...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nIs that enough for you?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:02CD}}Bence... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.\nYeterli mi?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Sarqso.{{5:2}} Need anything else?",
+      "tr": "{{4:1:09CD}}Sarqso.{{5:2}} Başka bir şey lazım mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}OK, I'll go ahead and take that off your\nhands.{{5:2}} Anything else?",
+      "tr": "{{4:1:09CD}}Tamam, onu alıyorum.{{5:2}} Başka bir şey?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Got it.{{5:2}} Is there anything else you'd like\nto sell?",
+      "tr": "{{4:1:09CD}}Anlaşıldı.{{5:2}} Satmak istediğin başka\nbir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}OK!{{5:2}} It's a special occasion, so I'll buy\nanything that you don't need anymore.",
+      "tr": "{{4:1:09CD}}Tamam!{{5:2}} Özel bir gün, artık işine\nyaramayan her şeyi alırım."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "Got it.",
+      "tr": "Anlaşıldı."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll be happy to buy anything from you.",
+      "tr": "Senden her şeyi memnuniyetle alırım."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Take your time making your choice.",
+      "tr": "Acele etmeden seç."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "All right, what would you like to sell?",
+      "tr": "Pekala, ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{4:1:02CD}}Which would you like to sell?",
+      "tr": "{{4:1:02CD}}Hangisini satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:09CD}}Sarqso. Glad to be of service.",
+      "tr": "{{4:1:09CD}}Sarqso. Yardımcı olabildiysem ne mutlu."
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Sarqso! {{5:2}}It suits you.",
+      "tr": "{{4:1:09CD}}Sarqso! {{5:2}}Sana çok yakıştı."
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}Sarqso. {{5:0}}I'm sure it'll look good on you.",
+      "tr": "{{4:1:09CD}}Sarqso. {{5:0}}Üstünde harika duracaktır."
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Sarqso. {{5:0}}I'm glad you like it.",
+      "tr": "{{4:1:09CD}}Sarqso. {{5:0}}Beğenmene sevindim."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{4:1:02CD}}That's what you're selling?{{5:2}}\nHow many?{{1:5:7C1584157F150002}}",
+      "tr": "{{4:1:02CD}}Bunu mu satıyorsun?{{5:2}}\nKaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{4:1:02CD}}So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them? It'll\nbe {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, OK?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:02CD}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "Oh, I can't buy that from you.",
+      "tr": "Ah, onu senden alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "You're trying to sell me the clothes off\nyour back! If you want to sell it, at least\ntake it off first.",
+      "tr": "Sırtındaki kıyafeti bana satmaya\nçalışıyorsun! Satacaksan bari önce\nçıkar."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{4:1:02CD}}Just one, right?{{5:0}} In that case,\nlet's say {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, OK?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:02CD}}Sadece bir tane, değil mi?{{5:0}} O halde\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} diyelim, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "{{4:1:02CD}}All {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them?{{5:2}} I'd say...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupees{{0:3:FFFF}} would be a fair price. OK?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:02CD}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesinin hepsi mi?{{5:2}}\nBence {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} adil bir fiyat. Tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_60",
+      "en": "{{4:1:02CD}}That'll be {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{4:1:02CD}}{{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_61",
+      "en": "{{4:1:0ACD}}Too bad...{{5:2}}\nCan I interest you in anything else?",
+      "tr": "{{4:1:0ACD}}Yazık oldu...{{5:2}}\nBaşka bir şey ilgini çeker mi?"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsi."
+    }
+  ]
+}

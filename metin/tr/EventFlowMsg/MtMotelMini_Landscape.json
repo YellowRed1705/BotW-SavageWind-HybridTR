@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/MtMotelMini_Landscape.msbt",
+  "entries": [
+    {
+      "label": "Ready_Npc_DeathMt001_Talk_00",
+      "en": "{{3:1:0B17}}I wish I had this kind of artistic skill...",
+      "tr": "{{3:1:0B17}}Keşke bende de böyle bir sanat yeteneği\nolsaydı..."
+    },
+    {
+      "label": "Ready_Npc_DeathMt001_Talk_01",
+      "en": "{{3:1:0002}}Have you come to look at this picture\ntoo?{{5:0}} It's so beautiful... I could spend\nhours just looking at it.",
+      "tr": "{{3:1:0002}}Sen de mi bu tabloya bakmaya geldin?{{5:0}}\nO kadar güzel ki... Saatlerce karşısında\ndurup izleyebilirim."
+    },
+    {
+      "label": "Ready_Npc_DeathMt001_Talk_02",
+      "en": "{{3:1:0001}}This painting was made by Ozunda, the\nowner of this stable, or so I hear.\n\n{{4:1:16CD}}That volcano in the background...\nIt's so majestic. And the stable is subtle\nin the scenery.",
+      "tr": "{{3:1:0001}}Duyduğuma göre bu tabloyu ahırın sahibi\nOzunda yapmış.\n\n{{4:1:16CD}}Arka plandaki şu yanardağ...\nÖyle görkemli ki. Ahır da manzaranın\niçine zarifçe yedirilmiş."
+    },
+    {
+      "label": "Ready_Npc_DeathMt001_Talk_03",
+      "en": "{{3:1:0B00}}I think the {{0:3:0000}}stable was painted from a\nsouthern direction{{0:3:FFFF}}... The composition is\njust so impressive...",
+      "tr": "{{3:1:0B00}}Sanırım {{0:3:0000}}ahır güney yönünden bakılarak\nresmedilmiş{{0:3:FFFF}}... Kompozisyonu tek kelimeyle\netkileyici..."
+    },
+    {
+      "label": "Ready_Npc_DeathMt001_Talk_04",
+      "en": "{{3:1:0B01}}Oh... There's a shrine on the left-hand\nside of the picture...\n\nI never noticed that shrine before.{{5:0}}\nI've looked at this painting so much,{{5:0}}\nand I never noticed it...\nMust be because that's an odd place for\na shrine to be located. {{5:1}}Who would go to\na shrine there, anyway?",
+      "tr": "{{3:1:0B01}}Aa... Resmin sol tarafında bir tapınak\nvar...\n\nO tapınağı daha önce hiç fark etmemiştim.{{5:0}}\nBu tabloya o kadar çok baktım{{5:0}} ama onu\nhiç görmemişim...\nTapınak için tuhaf bir yer olduğundan\nherhalde. {{5:1}}Hem kim oradaki bir tapınağa\ngider ki?"
+    },
+    {
+      "label": "Ready_Npc_DeathMt001_Talk_05",
+      "en": "{{3:1:0A14}}Wait, what? You went there?{{5:1}} I guess\nfor some people, there's nothing to\nstop them from traveling the world.",
+      "tr": "{{3:1:0A14}}Dur, ne? Oraya gittin mi?{{5:1}} Demek bazı\ninsanları dünyayı gezmekten hiçbir şey\nalıkoyamıyor."
+    },
+    {
+      "label": "Ready_Npc_DeathMt001_Near",
+      "en": "...",
+      "tr": "..."
+    }
+  ]
+}

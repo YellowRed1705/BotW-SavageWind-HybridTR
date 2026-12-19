@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_Kokiri007.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri007_FirstTalk000",
+      "en": "{{3:1:0A00}}It's...{{5:0}}it's...{{5:0}}it's...{{5:2}}\nIT'S MR. HERO!\n\n{{3:1:0701}}YAAAAAAAAY! Mr. Hero came to visit us\nin the forest! {{5:2}}What took you so long?!",
+      "tr": "{{3:1:0A00}}Bu...{{5:0}} bu...{{5:0}} bu...{{5:2}}\nBU BAY KAHRAMAN!\n\n{{3:1:0701}}YAŞASIIIIN! Bay Kahraman bizi ormanda\nziyarete geldi! {{5:2}}Neden bu kadar geç kaldın?!"
+    },
+    {
+      "label": "Npc_Kokiri007_FirstTalk001",
+      "en": "{{3:1:0000}}Your {{0:3:0000}}sword {{0:3:FFFF}}is right over there, Mr. Hero.\nGo on, now!",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Kılıcın{{0:3:FFFF}} hemen şurada, Bay Kahraman.\nHaydi git!"
+    },
+    {
+      "label": "Npc_Kokiri007_Before_Talk000",
+      "en": "{{3:1:0700}}How are you, Mr. Hero?\nI'm doing great!\n\nHey, I might yell for you if I see any\nmonsters around, OK?",
+      "tr": "{{3:1:0700}}Nasılsın, Bay Kahraman?\nBen harikayım!\n\nBak, etrafta canavar görürsem sana\nbağırabilirim, tamam mı?"
+    },
+    {
+      "label": "Npc_Kokiri007_Before_Talk001",
+      "en": "{{3:1:0B00}}Hmm... Hestu hasn't come home yet.\n\n\n{{3:1:0A01}}Have you met Hestu yet, Mr. Hero?\n\n\nHe left to go look for Korok seeds, but\nthat was a long time ago.\n\nI think he said he was going to\nKakariko Village first.\n\n{{3:1:0B00}}Hestu gets lost easily,{{5:1}} so he could be\nanywhere.\n\n{{3:1:0601}}If you run into him, please tell him to\ncome back home soon!",
+      "tr": "{{3:1:0B00}}Hımm... Hestu hala eve dönmedi.\n\n\n{{3:1:0A01}}Hestu'yla tanıştın mı, Bay Kahraman?\n\n\nKorok tohumları aramaya gitmişti ama\nüstünden çok uzun zaman geçti.\n\nSanırım ilk olarak Kakariko Köyü'ne\ngideceğini söylemişti.\n\n{{3:1:0B00}}Hestu çok kolay kaybolur,{{5:1}} yani her yerde\nolabilir.\n\n{{3:1:0601}}Ona rastlarsan lütfen bir an önce eve\ndönmesini söyle!"
+    },
+    {
+      "label": "Npc_Kokiri007_Before_Talk100",
+      "en": "{{3:1:0000}}If any monsters show up, I'm counting on\nyou to save me, Mr. Hero! ",
+      "tr": "{{3:1:0000}}Canavarlar çıkarsa beni kurtarman için\nsana güveniyorum, Bay Kahraman!"
+    },
+    {
+      "label": "Npc_Kokiri007_Before_Talk003",
+      "en": "{{3:1:0000}}Mr. Hero! If you run into Hestu, please\nask him to come home soon!\n\nHe said he was going to Kakariko Village,\nbut he's very good at getting lost.",
+      "tr": "{{3:1:0000}}Bay Kahraman! Hestu'ya rastlarsan lütfen\nbir an önce eve dönmesini söyle!\n\nKakariko Köyü'ne gideceğini söylemişti\nama kaybolmakta üstüne yoktur."
+    },
+    {
+      "label": "Npc_Kokiri007_Before_Talk002",
+      "en": "{{3:1:0000}}If any monsters show up, I'm counting on\nyou to save me, Mr. Hero! ",
+      "tr": "{{3:1:0000}}Canavarlar çıkarsa beni kurtarman için\nsana güveniyorum, Bay Kahraman!"
+    },
+    {
+      "label": "Npc_Kokiri007_Before_Talk004",
+      "en": "{{3:1:0000}}Hey, Mr. Hero! Have you seen my friend\n{{0:3:0000}}Hestu{{0:3:FFFF}} anywhere?\n\nHe left to look for Korok seeds, but he's\nbeen gone for a while now.\n\nI think he said that he was going to a\nplace called Kakariko Village first...\n\n{{3:1:0B00}}But Hestu is really good at getting lost,\nso he could be anywhere.\n\n{{3:1:0001}}If you find him, please ask him to come\nhome soon!",
+      "tr": "{{3:1:0000}}Hey, Bay Kahraman! Arkadaşım\n{{0:3:0000}}Hestu'yu{{0:3:FFFF}} bir yerlerde gördün mü?\n\nKorok tohumları aramaya gitti ama epey\nzamandır ortalıkta yok.\n\nSanırım önce Kakariko Köyü denen yere\ngideceğini söylemişti...\n\n{{3:1:0B00}}Ama Hestu kaybolmakta çok ustadır,\nyani her yerde olabilir.\n\n{{3:1:0001}}Onu bulursan lütfen bir an önce eve\ndönmesini söyle!"
+    },
+    {
+      "label": "Npc_Kokiri007_Talk000",
+      "en": "{{3:1:0600}}I wonder if {{0:3:0200}}Blupees{{0:3:FFFF}} sparkle because\nthey're too full of rupees...\n\n{{3:1:0B01}}Where did they get all of those rupees\nanyway? Do they make all the rupees in\nthe world?",
+      "tr": "{{3:1:0600}}Acaba {{0:3:0200}}Blupeeler{{0:3:FFFF}} içleri rupi dolu olduğu\niçin mi öyle parıldıyor...\n\n{{3:1:0B01}}Peki bunca rupiyi nereden buluyorlar?\nDünyadaki bütün rupileri onlar mı yapıyor?"
+    },
+    {
+      "label": "LookPicture",
+      "en": "{{4:1:13CD}}W-{{5:0}}w-{{5:0}}wait a minute!{{5:0}}{{0:4}}Is that a real {{0:3:0000}}Blupee{{0:3:FFFF}}?!",
+      "tr": "{{4:1:13CD}}B-{{5:0}}b-{{5:0}}bir dakika!{{5:0}}{{0:4}}Bu gerçek bir {{0:3:0000}}Blupee{{0:3:FFFF}} mi?!"
+    }
+  ]
+}

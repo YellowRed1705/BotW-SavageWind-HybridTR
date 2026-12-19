@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_HatenoMini_WhiteDragon.msbt",
+  "entries": [
+    {
+      "label": "QL_HatenoMini_WhiteDragon_Name",
+      "en": "The Spring of Wisdom",
+      "tr": "Bilgelik Pınarı"
+    },
+    {
+      "label": "QL_HatenoMini_WhiteDragon_Desc",
+      "en": "Medda, a resident of Hateno Village, told you\nthat there is a {{0:3:0000}}Spring of Wisdom{{0:3:FFFF}} somewhere on\nMount Lanayru, which towers to the north\nof the village. The story goes that long ago,\na princess used that spring for a purification\nceremony. \n\nMoreover, there are rumors of a fantastic\ntreasure hidden in the {{0:3:0000}}spring{{0:3:FFFF}}.",
+      "tr": "Hateno Köyü sakinlerinden Medda, köyün\nkuzeyinde yükselen Lanayru Dağı'nda bir yerde\n{{0:3:0000}}Bilgelik Pınarı{{0:3:FFFF}} olduğunu anlattı. Söylenene\ngöre uzun zaman önce bir prenses arınma töreni\niçin bu pınarı kullanmış.\n\nÜstelik {{0:3:0000}}pınarda{{0:3:FFFF}} olağanüstü bir hazine\ngizlendiğine dair söylentiler var."
+    },
+    {
+      "label": "QL_HatenoMini_WhiteDragon_Step1",
+      "en": "You found no treasure but instead discovered\n{{0:3:0000}}Naydra{{0:3:FFFF}}, the Spring of Wisdom's guardian spirit,\nwho has been overtaken by darkness.\n\nBreak through the evil force possessing {{0:3:0000}}Naydra{{0:3:FFFF}}\nto set this great spirit free!",
+      "tr": "Hazine bulamadın; ama onun yerine Bilgelik\nPınarı'nın karanlığa yenik düşmüş koruyucu\nruhu {{0:3:0000}}Naydra{{0:3:FFFF}} ile karşılaştın.\n\nBu yüce ruhu özgür bırakmak için {{0:3:0000}}Naydra'yı{{0:3:FFFF}}\nele geçiren kötücül gücü parçala!"
+    },
+    {
+      "label": "QL_HatenoMini_WhiteDragon_Play",
+      "en": "You freed {{0:3:0000}}Naydra{{0:3:FFFF}}, the guardian dragon of the\nMount Lanayru spring, from the darkness that\nhad overcome it.\n\nWhen {{0:3:0000}}Naydra {{0:3:FFFF}}soared away into the heavens,\nit left behind {{0:3:0000}}Naydra's scale{{0:3:FFFF}}.",
+      "tr": "Lanayru Dağı pınarının koruyucu ejderhası\n{{0:3:0000}}Naydra'yı{{0:3:FFFF}} onu ele geçiren karanlıktan\nkurtardın.\n\n{{0:3:0000}}Naydra{{0:3:FFFF}} göklere doğru süzülüp uzaklaşırken\ngeride {{0:3:0000}}Naydra'nın pulunu{{0:3:FFFF}} bıraktı."
+    },
+    {
+      "label": "QL_HatenoMini_WhiteDragon_Finish",
+      "en": "When you tossed {{0:3:0000}}Naydra's scale{{0:3:FFFF}} into the\nSpring of Wisdom, an ancient shrine appeared.\n\nFreed of the shackles of evil, Naydra flew\naway in peace.",
+      "tr": "{{0:3:0000}}Naydra'nın pulunu{{0:3:FFFF}} Bilgelik Pınarı'na\nattığında kadim bir tapınak ortaya çıktı.\n\nKötülüğün prangalarından kurtulan Naydra,\nhuzur içinde uçup gitti."
+    }
+  ]
+}

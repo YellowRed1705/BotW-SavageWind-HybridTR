@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Relief_Landing.msbt",
+  "entries": [
+    {
+      "label": "Npc_Musician_015_Near",
+      "en": "Tempestuous wind...",
+      "tr": "Hırçın rüzgar..."
+    },
+    {
+      "label": "Npc_Musician_015_R_004",
+      "en": "{{1:3:B4000000}}{{1:1:CDCCCC3E}}He breaks the rocks that serve to bind,{{5:1}} \nAbove the tempestuous bay.{{5:1}}",
+      "tr": "{{1:3:B4000000}}{{1:1:CDCCCC3E}} Hırçın koyun üstünde esen rüzgarı bağlayan,{{5:1}}\nKayaları kırıp parçalar kahraman.{{5:1}}"
+    },
+    {
+      "label": "Npc_Musician_015_R_008",
+      "en": "{{1:3:1D010000}}{{1:1:CDCCCC3E}}On wings of cloth and wood entwined,{{5:1}}\nHe lands on the altar to open the way.",
+      "tr": "{{1:3:1D010000}}{{1:1:CDCCCC3E}} Kumaşla ahşabın ördüğü kanatlarla süzülür,{{5:1}}\nSunağa konduğunda gizli yol görünür."
+    },
+    {
+      "label": "Npc_Musician_015_R_006",
+      "en": "{{3:1:0501}}The \"tempestuous bay\" from the song\ncould be this very bay.{{5:1}} But what sort of\nwings are made of cloth and wood?\n{{3:1:0510}}It's a juicy riddle, but one I may never\npuzzle out.\n\n{{3:1:0001}}Take care, and may the light\nilluminate your path.",
+      "tr": "{{3:1:0501}}Şarkıdaki \"hırçın koy\" tam da bu koy\nolmalı.{{5:1}} İyi de ne tür bir kanat kumaş\nve ahşaptan yapılır ki?\n{{3:1:0510}}İştah kabartan bir bilmece, lakin tek\nbaşıma asla çözemeyebilirim.\n\n{{3:1:0001}}Kendine dikkat et, ışık yolunu\naydınlatsın."
+    },
+    {
+      "label": "Npc_Musician_015_003",
+      "en": "{{3:1:0510}}Ah, so the \"{{0:3:0000}}wings of cloth and wood{{0:3:FFFF}}\"\nreferred to a paraglider. Of course.\n\n{{3:1:0100}}The way you soared on the wind made it\nlook as though you truly had wings.{{0:4}}{{3:1:0109}}I feel the stirrings of a new song about\nyour deeds here...\n\n{{3:1:0001}}Take care, and may the light illuminate\nyour path.",
+      "tr": "{{3:1:0510}}Aa, demek \"{{0:3:0000}}kumaşla ahşabın ördüğü\nkanatlar{{0:3:FFFF}}\" planör demekmiş. Elbette ya.\n\n{{3:1:0100}}Rüzgarda süzülüşün, gerçekten kanatların\nvarmış gibi görünüyordu.{{0:4}}{{3:1:0109}}Buradaki kahramanlığını anlatan yeni\nbir şarkının içimde filizlendiğini\nhissediyorum...\n{{3:1:0001}}Kendine dikkat et, ışık yolunu\naydınlatsın."
+    },
+    {
+      "label": "Npc_Musician_015_004",
+      "en": "{{3:1:0413}}Oh! {{5:0}}I was sure that I would be alone\nin so remote a place. {{5:0}}Pardon me for\nnot greeting you sooner.",
+      "tr": "{{3:1:0413}}Aa! {{5:0}}Böylesine ücra bir yerde tek başıma\nolacağımdan emindim. {{5:0}}Seni daha erken\nselamlamadığım için kusura bakma."
+    }
+  ]
+}

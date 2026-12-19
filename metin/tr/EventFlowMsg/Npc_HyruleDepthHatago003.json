@@ -1,0 +1,255 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleDepthHatago003.msbt",
+  "entries": [
+    {
+      "label": "FirstTalk00",
+      "en": "{{3:1:030D}}Heyyyyyy...\nWe-welcome...{{1:4:E803E9030001}}",
+      "tr": "{{3:1:030D}}Meeerhaba...\nHoş ge-geldin...{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "1000",
+      "en": "You sound tired.",
+      "tr": "Yorgun görünüyorsun."
+    },
+    {
+      "label": "1001",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "FirstTalk01",
+      "en": "{{4:1:0ACD}}Is it that obvious...\n\n\nI'm...into horses...\nSo I got a job with the stable association,\nwhich is great and all, but...\nThey dispatched me here in\nthe middle of nowhere, which I can\nhandle...\n{{4:1:0FCD}}But they have me working around the\nclock. I feel so hazy all the time...{{1:4:EA03E9030001}}",
+      "tr": "{{4:1:0ACD}}O kadar belli oluyor mu...\n\n\nAtlara... meraklıyım...\nO yüzden ahır birliğinde işe girdim,\ngüzel iş tabii ama...\nBeni böyle kuş uçmaz kervan geçmez\nbir yere gönderdiler, ona da razıyım...\n\n{{4:1:0FCD}}Ama gece gündüz çalıştırıyorlar.\nKafam hep dumanlı gibi...{{1:4:EA03E9030001}}"
+    },
+    {
+      "label": "1002",
+      "en": "Sounds rough.",
+      "tr": "Zor olmalı."
+    },
+    {
+      "label": "FirstTalk02",
+      "en": "If only I could eat some meat for energy.\nBut the stable meals are vegetarian for\nthe most part.\n{{4:1:0ACD}}Ah, what I wouldn't do for some\nfresh-caught raw gourmet meat...",
+      "tr": "Keşke biraz et yiyip enerji toplasam.\nAma ahır yemekleri neredeyse hep\nsebze.\n{{4:1:0ACD}}Ah, taze avlanmış çiğ gurme et için\nneler vermezdim..."
+    },
+    {
+      "label": "FirstTalk03",
+      "en": "{{4:1:0ACD}}Ah, come on... You have time for this,\ndon't you?\n\nThings have been pretty rough out here.",
+      "tr": "{{4:1:0ACD}}Ah, hadi ama... Bunun için vaktin\nvardır herhalde?\n\nBuralarda işler bayağı zorlu geçiyor."
+    },
+    {
+      "label": "FirstGoodBye00",
+      "en": "{{4:1:0ACD}}Thanks...for coming by...",
+      "tr": "{{4:1:0ACD}}Uğradığın... için sağ ol..."
+    },
+    {
+      "label": "Challenge00",
+      "en": "{{3:1:030D}}Heyyyyyyyy...\nWe-welcome...\n\nAhh...what I wouldn't do for some\nfresh-caught raw gourmet meat...",
+      "tr": "{{3:1:030D}}Meeeerhaba...\nHoş ge-geldin...\n\nAhh... Taze avlanmış çiğ gurme et için\nneler vermezdim..."
+    },
+    {
+      "label": "Challenge01",
+      "en": "{{3:1:030D}}Ahh...what I wouldn't do for some\nfresh-caught raw gourmet meat...",
+      "tr": "{{3:1:030D}}Ahh... Taze avlanmış çiğ gurme et için\nneler vermezdim..."
+    },
+    {
+      "label": "Challenge02",
+      "en": "{{3:1:0B13}}Oh! That meaty aroma!\n\n\nYou don't happen to have any\nraw gourmet meat on you, do you?\n\n{{3:1:0300}}I'm no freeloader, of course. I'll pay you\nwell if you split it with me.{{1:4:D007D1070001}}",
+      "tr": "{{3:1:0B13}}Ah! Bu et kokusu!\n\n\nYanında hiç çiğ gurme et var mı?\n\n\n{{3:1:0300}}Beleşçi değilim tabii. Benimle\npaylaşırsan parasını fazlasıyla\nveririm.{{1:4:D007D1070001}}"
+    },
+    {
+      "label": "Challenge03",
+      "en": "{{3:1:0B13}}Oh... That aroma...\n\n\nIt has that tinge of raw gourmet meat,\nbut...cooked?\n\n{{3:1:0300}}Aww, man. I like my raw gourmet meat\nrare and juicy!",
+      "tr": "{{3:1:0B13}}Ah... Bu koku...\n\n\nÇiğ gurme et kokusu var ama...\npişmiş mi?\n\n{{3:1:0300}}Ah be. Ben çiğ gurme etimi sulu ve\nçiğ severim!"
+    },
+    {
+      "label": "Challenge04",
+      "en": "{{3:1:0B13}}Oh... That aroma...\n\n\n{{3:1:0300}}You definitely have meat on you, but I'm\nreally craving raw gourmet meat,\nnot regular or even prime meat.\nAnd it's gotta be raw! I'm kind of a weird\nmeat snob like that...",
+      "tr": "{{3:1:0B13}}Ah... Bu koku...\n\n\n{{3:1:0300}}Yanında kesinlikle et var ama benim\ncanım sıradan ya da seçkin et değil,\nçiğ gurme et çekiyor.\nHem de çiğ olacak! Et konusunda biraz\ntuhaf bir gurmelik var bende..."
+    },
+    {
+      "label": "2000",
+      "en": "Sure thing.",
+      "tr": "Olur tabii."
+    },
+    {
+      "label": "2001",
+      "en": "No meat here.",
+      "tr": "Bende et yok."
+    },
+    {
+      "label": "Challenge05",
+      "en": "{{3:1:0A00}}For real?!\n\n\n{{3:1:0001}}Well, you don't have to tell me twice!\nI'll take one! Does {{0:3:0000}}100 rupees{{0:3:FFFF}} work for\nyou?",
+      "tr": "{{3:1:0A00}}Ciddi misin?!\n\n\n{{3:1:0001}}İki kere söyletmene gerek yok!\nBir tane alayım! {{0:3:0000}}100 rupi{{0:3:FFFF}} uyar mı?"
+    },
+    {
+      "label": "Challenge06",
+      "en": "{{3:1:090C}}Ahh... I want to eat meat so bad I'm\nstarting to hallucinate smells...",
+      "tr": "{{3:1:090C}}Ahh... Canım o kadar çok et istiyor\nki olmayan kokuları duymaya başladım..."
+    },
+    {
+      "label": "Challenge07",
+      "en": "{{3:1:070B}}Thanks to you, I'm starting to feel better\nabout this job. I'm going to really work\nmy hardest.\nIf you get ahold of any more\nraw gourmet meat, hook me up!",
+      "tr": "{{3:1:070B}}Sayende bu iş gözüme daha iyi görünmeye\nbaşladı. Elimden gelenin en iyisini\nyapacağım.\nEline başka çiğ gurme et geçerse\nmutlaka bana getir!"
+    },
+    {
+      "label": "ChallengeAsk00",
+      "en": "{{4:1:0ACD}}Um, can I help you?{{1:6:D207D307D407E9030003}}",
+      "tr": "{{4:1:0ACD}}Şey, yardımcı olabilir miyim?{{1:6:D207D307D407E9030003}}"
+    },
+    {
+      "label": "ChallengeAsk01",
+      "en": "Anything...else?{{1:6:D207D307D407E9030003}}",
+      "tr": "Başka... bir şey?{{1:6:D207D307D407E9030003}}"
+    },
+    {
+      "label": "2002",
+      "en": "You are?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "2003",
+      "en": "This place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "2004",
+      "en": "Raw gourmet meat?",
+      "tr": "Çiğ gurme et mi?"
+    },
+    {
+      "label": "ChallengeAnswer00",
+      "en": "{{4:1:0BCD}}I'm the stable apprentice here...\n\n\nI want my own stable one day, but I'm\nnot sure I can handle working here\nuntil then...",
+      "tr": "{{4:1:0BCD}}Buradaki ahır çırağıyım...\n\n\nBir gün kendi ahırımı açmak istiyorum\nama o zamana kadar buradaki işe\ndayanabilir miyim bilmiyorum..."
+    },
+    {
+      "label": "ChallengeAnswer01",
+      "en": "{{4:1:0BCD}}This is the {{0:3:0200}}Outskirt Stable{{0:3:FFFF}}. As you can\nsee, we're out in the boonies...\n\n{{0:3:0200}}Hyrule Ridge{{0:3:FFFF}} is north of here. That's the\nquickest way to get to Rito Village.\n\n{{0:3:0200}}Gerudo Desert {{0:3:FFFF}}is southwest of here, but\nthere are some really nasty monsters on\nthe way...",
+      "tr": "{{4:1:0BCD}}Burası {{0:3:0200}}Kenar Ahır{{0:3:FFFF}}. Gördüğün gibi\ndünyanın bir ucundayız...\n\nBuranın kuzeyinde {{0:3:0200}}Hyrule Sırtı{{0:3:FFFF}} var.\nRito Köyü'ne giden en kısa yol orası.\n\n{{0:3:0200}}Gerudo Çölü{{0:3:FFFF}} ise güneybatıda ama yolda\nçok belalı canavarlar var..."
+    },
+    {
+      "label": "ChallengeAnswer02",
+      "en": "{{3:1:0709}}Are you into it too? The stuff next to the\nbone is the BEST!\n\nIf only I could take a break and go to\nthe {{0:3:0200}}Satori Mountain {{0:3:FFFF}}area just in front of\nHyrule Ridge to go hunting...\n{{3:1:0301}}Usually there aren't a lot of animals out\nthere, but every so often a migration hits\nand it's {{0:3:0000}}teeming with animal life{{0:3:FFFF}}.\nBut I'm never off the clock, so I can't\ngo myself...",
+      "tr": "{{3:1:0709}}Sen de mi seviyorsun? Kemiğin hemen\nyanındaki kısım EN İYİSİDİR!\n\nKeşke biraz izin alıp Hyrule Sırtı'nın\nhemen önündeki {{0:3:0200}}Satori Dağı{{0:3:FFFF}} civarına\navlanmaya gidebilsem...\n{{3:1:0301}}Normalde orada pek hayvan olmaz ama\narada bir göç vurur ve etraf\n{{0:3:0000}}hayvanlarla kaynar{{0:3:FFFF}}.\nAma mesaim hiç bitmiyor ki, kendim\ngidemiyorum..."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0709}}Thanks to you, I'm feeling better. \nIf you get ahold of some\nraw gourmet meat, come see me.",
+      "tr": "{{3:1:0709}}Sayende kendimi daha iyi hissediyorum.\nEline çiğ gurme et geçerse yine bana\ngel."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0012}}...I'm just on a little break here.\nDon't tell my boss.",
+      "tr": "{{3:1:0012}}...Şurada ufak bir mola verdim.\nPatronuma sakın söyleme."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0002}}You'll get soaked outside. C'mon inside\nthe stable.",
+      "tr": "{{3:1:0002}}Dışarıda sırılsıklam olursun. Gel,\nahırın içine gir."
+    },
+    {
+      "label": "Ask00",
+      "en": "{{3:1:0000}}Um... Can I help you?{{1:6:000001000200E9030003}}",
+      "tr": "{{3:1:0000}}Şey... Yardımcı olabilir miyim?{{1:6:000001000200E9030003}}"
+    },
+    {
+      "label": "Ask01",
+      "en": "{{3:1:0000}}Anything...else?{{1:6:000001000200E9030003}}",
+      "tr": "{{3:1:0000}}Başka... bir şey?{{1:6:000001000200E9030003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Have some meat!",
+      "tr": "Al, biraz et!"
+    },
+    {
+      "label": "0001",
+      "en": "This place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0002",
+      "en": "Hunting area?",
+      "tr": "Avlanma bölgesi mi?"
+    },
+    {
+      "label": "Answer00",
+      "en": "{{3:1:0709}}Thanks!{{5:1}} Hey, wait a tick... You don't have\nany raw gourmet meat!\n\n{{3:1:0300}}You got my hopes up for nothing...\nNot cool, man. Talk to me when you\nactually have some raw gourmet meat.",
+      "tr": "{{3:1:0709}}Sağ ol!{{5:1}} Hey, bir saniye... Sende hiç\nçiğ gurme et yok ki!\n\n{{3:1:0300}}Boşuna heveslendirdin beni...\nAyıp ettin dostum. Gerçekten çiğ gurme\netin olunca konuş benimle."
+    },
+    {
+      "label": "Answer01",
+      "en": "{{3:1:0709}}Thanks!{{5:1}} ...But you went and cooked your\nraw gourmet meat!\n\n{{3:1:0300}}That's criminal, man. The only way to\neat raw gourmet meat...{{5:0}}is raw!\n\nGet that cooked stuff out of my face.",
+      "tr": "{{3:1:0709}}Sağ ol!{{5:1}} ...Ama gidip çiğ gurme etini\npişirmişsin!\n\n{{3:1:0300}}Bu suç sayılır dostum. Çiğ gurme etin\ntek yeme şekli...{{5:0}} çiğdir!\n\nŞu pişmiş şeyi gözümün önünden çek."
+    },
+    {
+      "label": "Answer02",
+      "en": "{{3:1:0709}}Thanks!\nIs {{0:3:0000}}100 rupees{{0:3:FFFF}} still good?{{1:4:030004000001}}",
+      "tr": "{{3:1:0709}}Sağ ol!\n{{0:3:0000}}100 rupi{{0:3:FFFF}} hala uygun mu?{{1:4:030004000001}}"
+    },
+    {
+      "label": "0003",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "0004",
+      "en": "Eh, never mind.",
+      "tr": "Yok, vazgeçtim."
+    },
+    {
+      "label": "Answer03",
+      "en": "{{4:1:09CD}}Thanks to you, I'm feeling better.\nIf you get ahold of more\nraw gourmet meat, come see me.",
+      "tr": "{{4:1:09CD}}Sayende kendimi daha iyi hissediyorum.\nEline başka çiğ gurme et geçerse yine\nbana gel."
+    },
+    {
+      "label": "Answer04",
+      "en": "{{3:1:0104}}This is more than enough for today.\n\n\nIf you get ahold of more\nraw gourmet meat, come see\nme tomorrow.",
+      "tr": "{{3:1:0104}}Bugünlük bu bana fazlaca yeter.\n\n\nEline başka çiğ gurme et geçerse\nyarın yine uğra."
+    },
+    {
+      "label": "Answer05",
+      "en": "{{3:1:090C}}No... Really?",
+      "tr": "{{3:1:090C}}Yok ya... Ciddi misin?"
+    },
+    {
+      "label": "Answer06",
+      "en": "{{4:1:17CD}}This is the {{0:3:0200}}Outskirt Stable{{0:3:FFFF}}. As you can\nsee, we're way out in the boonies.\n\nNorth of here is {{0:3:0200}}Hyrule Ridge{{0:3:FFFF}}. That's\nthe best way to get to Rito Village.\n\n{{0:3:0200}}Gerudo Desert{{0:3:FFFF}} is to the southwest, but\nthere are a bunch of monsters out there,\nso be careful.",
+      "tr": "{{4:1:17CD}}Burası {{0:3:0200}}Kenar Ahır{{0:3:FFFF}}. Gördüğün gibi\ndünyanın bir ucundayız.\n\nBuranın kuzeyinde {{0:3:0200}}Hyrule Sırtı{{0:3:FFFF}} var.\nRito Köyü'ne giden en iyi yol orası.\n\n{{0:3:0200}}Gerudo Çölü{{0:3:FFFF}} güneybatıda ama orada\nbir sürü canavar var, dikkatli ol."
+    },
+    {
+      "label": "Answer07",
+      "en": "{{3:1:0B00}}There's this area just in front of\nHyrule Ridge near {{0:3:0200}}Satori Mountain{{0:3:FFFF}} that's\n{{0:3:0000}}teeming with animal life{{0:3:FFFF}} every so often.\nI hear the Lord of the Mountain makes\nits home around there.{{5:1}} I wonder what its\nmeat tastes like...",
+      "tr": "{{3:1:0B00}}Hyrule Sırtı'nın hemen önünde,\n{{0:3:0200}}Satori Dağı{{0:3:FFFF}} yakınında arada bir\n{{0:3:0000}}hayvanlarla kaynayan{{0:3:FFFF}} bir yer var.\nDağın Efendisi'nin de oralarda\nyaşadığı söyleniyor.{{5:1}} Acaba onun eti\nnasıl olurdu..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0109}}Thanks!",
+      "tr": "{{3:1:0109}}Sağ olasın!"
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{4:1:00CD}}{{3:1:0109}}Thanks!\nDon't tell anyone I'm taking a break, OK?",
+      "tr": "{{4:1:00CD}}{{3:1:0109}}Sağ olasın!\nMola verdiğimi kimseye söyleme, tamam mı?"
+    },
+    {
+      "label": "NearChallenge00",
+      "en": "{{4:1:0BCD}}Hah...",
+      "tr": "{{4:1:0BCD}}Hah..."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:01CD}}Welcome!",
+      "tr": "{{4:1:01CD}}Hoş geldin!"
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh be..."
+    },
+    {
+      "label": "RunRain00",
+      "en": "Rain...",
+      "tr": "Yağmur..."
+    }
+  ]
+}

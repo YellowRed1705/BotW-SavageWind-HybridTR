@@ -1,0 +1,395 @@
+{
+  "file": "EventFlowMsg/BalladOfHeroGerudo.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis032_SD_000",
+      "en": "{{3:1:0000}}Frelly asked me to go recruit some\nwild {{0:3:0000}}sand seals{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Frelly benden birkaç vahşi\n{{0:3:0000}}kum foku{{0:3:FFFF}} yakalamamı istedi."
+    },
+    {
+      "label": "Npc_oasis032_SD_Talk_01",
+      "en": "{{3:1:0004}}The desert's wild {{0:3:0000}}sand seals{{0:3:FFFF}} haven't\nbeen trained, which means they'll run\naway the moment you dismount.\nBut the ones Frelly trained will wait\npatiently for their master.\n\nAll of the {{0:3:0000}}sand seals{{0:3:FFFF}} used in the {{0:3:0200}}sand-\nseal races{{0:3:FFFF}} were trained by Frelly, too.{{1:4:000001000001}}",
+      "tr": "{{3:1:0004}}Çöldeki vahşi {{0:3:0000}}kum fokları{{0:3:FFFF}} eğitilmemiştir,\nyani indiğiniz anda kaçıp giderler.\nAma Frelly'nin eğittikleri sahiplerini\nsabırla bekler.\n\n{{0:3:0200}}Kum foku yarışlarında{{0:3:FFFF}} kullanılan tüm\n{{0:3:0000}}kum foklarını{{0:3:FFFF}} da Frelly eğitti.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_oasis032_SD_Talk_04",
+      "en": "{{3:1:0004}}The {{0:3:0000}}sand seals{{0:3:FFFF}} in town were all trained\nby Frelly. They're faster, and they'll wait\nfor you to return to them.\nBy comparison, the ones outside who\nhaven't been trained will just run off\nthe moment you dismount.\nIt's definitely worth renting a\ntrained one! Frelly puts her\nheart into training them!{{5:2}}\nFrelly trained the {{0:3:0000}}sand seals{{0:3:FFFF}} used in the\n{{0:3:0200}}sand-seal races{{0:3:FFFF}} too, of course.{{1:4:000001000001}}",
+      "tr": "{{3:1:0004}}Kasabadaki tüm {{0:3:0000}}kum foklarını{{0:3:FFFF}} Frelly\neğitti. Hem daha hızlılar hem de geri\ndönmenizi beklerler.\nDışarıdaki eğitimsiz olanlar ise indiğiniz\nanda kaçıp gider.\n\nEğitimli bir tane kiralamaya kesinlikle\ndeğer! Frelly bu işe yüreğini koyuyor!{{5:2}}\nElbette {{0:3:0200}}kum foku yarışlarındaki{{0:3:FFFF}} tüm\n{{0:3:0000}}kum foklarını{{0:3:FFFF}} da Frelly eğitti.{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "{{3:1:0000}}Sand-seal races?",
+      "tr": "{{3:1:0000}}Kum foku yarışları mı?"
+    },
+    {
+      "label": "0001",
+      "en": "{{3:1:0000}}Bye.",
+      "tr": "{{3:1:0000}}Hoşça kal."
+    },
+    {
+      "label": "Npc_oasis032_SD_Talk_06",
+      "en": "{{3:1:0004}}The {{0:3:0200}}sand-seal races {{0:3:FFFF}}are a\nGerudo tradition...\n\nIt's pretty simple—you use a {{0:3:0000}}sand seal{{0:3:FFFF}} \nto race around a course to see who's\nthe fastest.\nJust go out the {{0:3:0200}}southeast gate{{0:3:FFFF}} {{0:3:0200}}of the\ntown{{0:3:FFFF}} and head to the right. You'll see\nthe starting line immediately!\nNo harm in taking a peek, right?",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kum foku yarışları{{0:3:FFFF}} bir Gerudo\ngeleneğidir...\n\nÇok basit: Bir {{0:3:0000}}kum fokuyla{{0:3:FFFF}} parkurda\nyarışıp kimin en hızlı olduğunu\ngörüyorsunuz.\n{{0:3:0200}}Kasabanın{{0:3:FFFF}} {{0:3:0200}}güneydoğu kapısından{{0:3:FFFF}} çıkıp\nsağa dönün. Başlangıç çizgisini hemen\ngöreceksiniz!\nBir göz atmaktan zarar gelmez, değil mi?"
+    },
+    {
+      "label": "Animal_Sunazarashi_D_DLC2nd_SD_Npc_oasis032_000",
+      "en": "{{3:1:0004}}That's MY {{0:3:0000}}sand seal{{0:3:FFFF}}, so you'd better\nstay back. {{4:1:07CD}}I won't be held responsible\nif Frelly gets upset.",
+      "tr": "{{3:1:0004}}O BENİM {{0:3:0000}}kum fokum{{0:3:FFFF}}, geri durun.\n{{4:1:07CD}}Frelly sinirlenirse sorumluluk kabul\netmem."
+    },
+    {
+      "label": "Npc_oasis025_SD_000",
+      "en": "{{3:1:0000}}By the way...",
+      "tr": "{{3:1:0000}}Bu arada..."
+    },
+    {
+      "label": "Npc_oasis025_SD_010",
+      "en": "{{3:1:0000}}I hear a strange type of {{0:3:0000}}Molduga {{0:3:FFFF}}was\nspotted near {{0:3:0200}}{{0:3:0000}}East Barrens{{0:3:0200}} {{0:3:FFFF}}recently. \n\nA Hylian named {{0:3:0200}}Traysi{{0:3:FFFF}} went there\nlooking for...how did she put it...\n\"a hot scoop.\"\n{{3:1:0B00}}I hope she didn't bite off more than\nshe can chew.",
+      "tr": "{{3:1:0000}}Duyduğuma göre geçenlerde {{0:3:0200}}{{0:3:0000}}Doğu Çorakları{{0:3:0200}}{{0:3:FFFF}}\nyakınlarında tuhaf bir {{0:3:0000}}Molduga{{0:3:FFFF}} görülmüş.\n\n{{0:3:0200}}Traysi{{0:3:FFFF}} adında bir Hylian da kendi\ndeyimiyle \"bomba bir haber\" bulmak için\noraya gitti.\n{{3:1:0B00}}Umarım boyundan büyük bir işe\nkalkışmamıştır."
+    },
+    {
+      "label": "Npc_oasis025_SD_500",
+      "en": "{{3:1:0000}}By the way...\n\n\nDid you happen to catch sight of that\nstrange {{0:3:0200}}Molduga{{0:3:FFFF}}? And did you run into\nthat intrepid Hylian called Traysi?\n{{3:1:0112}}In any case, I'm glad she was able to\nreturn unharmed.",
+      "tr": "{{3:1:0000}}Bu arada...\n\n\nO tuhaf {{0:3:0200}}Molduga'yı{{0:3:FFFF}} gördünüz mü?\nPeki ya o gözü pek Hylian Traysi'ye\nrastladınız mı?\n{{3:1:0112}}Her neyse, sağ salim dönebildiğine\nsevindim."
+    },
+    {
+      "label": "Npc_oasis025_SD_Near000",
+      "en": "Molduga...",
+      "tr": "Molduga..."
+    },
+    {
+      "label": "Npc_oasis037_SD_203",
+      "en": "{{3:1:0006}}...Ahem. As you can see, I'm busy\ngathering information!{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0006}}...Öhöm. Gördüğün gibi bilgi toplamakla\nmeşgulüm!{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "0010",
+      "en": "Information?",
+      "tr": "Bilgi mi?"
+    },
+    {
+      "label": "Npc_oasis037_SD_204",
+      "en": "{{3:1:0006}}Please, let's not play games. Don't try to\ntell me you don't know who I am!",
+      "tr": "{{3:1:0006}}Lütfen oyun oynamayalım. Kim olduğumu\nbilmediğini söylemeye kalkma bana!"
+    },
+    {
+      "label": "Npc_oasis037_SD_000",
+      "en": "{{3:1:0408}}{{0:2:7D00}}Hm?{{5:2}} What is THIS?!{{0:2:6400}}\n\n\n{{3:1:0500}}Could it be...{{5:1}} Are you that pretty gal\nI saw in {{0:3:0200}}Gerudo Town{{0:3:FFFF}}?\n\nI'm right, aren't I? Don't try to hide it!\n\n\n{{3:1:0123}}It doesn't matter WHAT you wear.\nThese eyes see ALL. {{5:1}}Traysi wasn't\nborn yesterday, after all!",
+      "tr": "{{3:1:0408}}{{0:2:7D00}}Hım?{{5:2}} Bu da NE?!{{0:2:6400}}\n\n\n{{3:1:0500}}Yoksa...{{5:1}} {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}} gördüğüm\no güzel kız sen misin?\n\nHaklıyım, değil mi? Saklamaya çalışma!\n\n\n{{3:1:0123}}NE giyersen giy fark etmez.\nBu gözlerden hiçbir şey kaçmaz. {{5:1}}Traysi\ndünkü çocuk değil sonuçta!"
+    },
+    {
+      "label": "Npc_oasis037_SD_001",
+      "en": "{{3:1:0506}}Huh? Aren't you...{{5:2}}that pretty gal\nI saw in {{0:3:0200}}Gerudo Town{{0:3:FFFF}}?{{5:1}}\n\n{{3:1:0B10}}Hmm...{{5:0}} My scoop radar is going crazy\nright now...\n\n{{3:1:0408}}Unless I've gone mad, you seem to be a\nyoung man dressed in some fabulous\nGerudo clothes.",
+      "tr": "{{3:1:0506}}Ha? Sen...{{5:2}} {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}}\ngördüğüm o güzel kız değil misin?{{5:1}}\n\n{{3:1:0B10}}Hım...{{5:0}} Haber radarım şu an çıldırmak\nüzere...\n\n{{3:1:0408}}Aklımı kaçırmadıysam, şahane Gerudo\nkıyafetleri giymiş genç bir erkeksin sen."
+    },
+    {
+      "label": "Npc_oasis037_SD_010",
+      "en": "{{3:1:0504}}Ooooh, I see, I see.{{5:1}} It's because only\nwomen can enter Gerudo Town.\nClever boy.\n{{3:1:0000}}That's quite the scoop, but...{{5:1}}I'm sure you\nhad your reasons. I'll keep that gossip\nto myself. That's called \"integrity.\"",
+      "tr": "{{3:1:0504}}Ooo, anladım, anladım.{{5:1}} Gerudo\nKasabası'na sadece kadınlar girebiliyor\ndiye. Zeki çocuk.\n{{3:1:0000}}Bomba bir haber olurdu ama...{{5:1}} Eminim\nkendince sebeplerin vardır. Bu sırrı\nkendime saklayacağım. Buna \"ilkeli\ngazetecilik\" denir."
+    },
+    {
+      "label": "Npc_oasis037_SD_200",
+      "en": "{{3:1:0000}}You probably guessed as much, but...\nI'm tracking down some juicy gossip.\n\nSince you're here, I'll do you a favor and\nlet you in on a rumor I haven't even\npublished yet.",
+      "tr": "{{3:1:0000}}Tahmin etmişsindir ama...\nSulu bir dedikodunun peşindeyim.\n\nHazır buradasın, sana bir iyilik yapıp\nhenüz yayınlamadığım bir söylentiyi\nanlatayım."
+    },
+    {
+      "label": "Npc_oasis037_SD_210",
+      "en": "{{3:1:0000}}Just when you thought you could relax...\nwhen the {{0:3:0200}}Divine Beast {{0:3:FFFF}}had settled and\nthe {{0:3:0000}}lightning{{0:3:FFFF}} had stopped...\n{{3:1:0708}}Boom! A mysterious {{0:3:0000}}Molduga{{0:3:FFFF}} shows up!\nHow's that for a scoop?!\n\n{{3:1:0000}}Apparently the Gerudo soldiers tried\nfighting it, but normal swords didn't\neven make a dent.\n{{3:1:0B00}}I wonder what weapon would work\nagainst something like that...",
+      "tr": "{{3:1:0000}}Tam rahat bir nefes aldık derken...\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşmiş, {{0:3:0000}}yıldırımlar{{0:3:FFFF}}\ndinmişken...\n{{3:1:0708}}Güm! Gizemli bir {{0:3:0000}}Molduga{{0:3:FFFF}} ortaya çıktı!\nNasıl haber ama?!\n\n{{3:1:0000}}Duyduğuma göre Gerudo askerleri onunla\nsavaşmayı denemiş ama sıradan kılıçlar\nçizik bile atamamış.\n{{3:1:0B00}}Acaba öyle bir şeye hangi silah işler..."
+    },
+    {
+      "label": "Npc_oasis037_SD_211",
+      "en": "{{3:1:0400}}Just when the {{0:3:0200}}Divine Beast {{0:3:FFFF}}has settled\nand the {{0:3:0000}}lightning{{0:3:FFFF}} has stopped... Boom!\nA mysterious {{0:3:0000}}Molduga{{0:3:FFFF}} shows up!\n{{3:1:0000}}Apparently the Gerudo soldiers tried\nfighting it, but normal swords didn't\neven make a dent.\n{{3:1:0B00}}I wonder what weapon would work\nagainst something like that...",
+      "tr": "{{3:1:0400}}Tam {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşmiş ve\n{{0:3:0000}}yıldırımlar{{0:3:FFFF}} dinmişken... Güm!\nGizemli bir {{0:3:0000}}Molduga{{0:3:FFFF}} ortaya çıktı!\n{{3:1:0000}}Duyduğuma göre Gerudo askerleri onunla\nsavaşmayı denemiş ama sıradan kılıçlar\nçizik bile atamamış.\n{{3:1:0B00}}Acaba öyle bir şeye hangi silah işler..."
+    },
+    {
+      "label": "Npc_oasis037_SD_300",
+      "en": "{{3:1:0708}}Hey, you! I saw everything! I can't\nbelieve you were able to defeat\nthat weird {{0:3:0200}}Molduga{{0:3:FFFF}}...\nI'm speechless! ME! {{5:1}}OK, not really.\nBut this has SCOOP written all over it!\nMind if I...write a tell-all about you?!",
+      "tr": "{{3:1:0708}}Hey, sen! Her şeyi gördüm! O tuhaf\n{{0:3:0200}}Molduga'yı{{0:3:FFFF}} yenebildiğine inanamıyorum...\n\nDilim tutuldu! BENİM! {{5:1}}Tamam, pek değil.\nAma bu tam bir MANŞET!\nSenin hakkında... özel bir haber\nyazsam olur mu?!"
+    },
+    {
+      "label": "Npc_oasis037_SD_303",
+      "en": "{{3:1:0000}}You there...\n\n\n{{3:1:0708}}I saw everything! I can't believe\nyou were able to defeat that\nweird {{0:3:0200}}Molduga{{0:3:FFFF}}...\nI'm speechless! ME! {{5:1}}OK, not really.\nBut this has SCOOP written all over it!\nMind if I...write a tell-all about you?!",
+      "tr": "{{3:1:0000}}Hey sen...\n\n\n{{3:1:0708}}Her şeyi gördüm! O tuhaf {{0:3:0200}}Molduga'yı{{0:3:FFFF}}\nyenebildiğine inanamıyorum...\n\nDilim tutuldu! BENİM! {{5:1}}Tamam, pek değil.\nAma bu tam bir MANŞET!\nSenin hakkında... özel bir haber\nyazsam olur mu?!"
+    },
+    {
+      "label": "Npc_oasis037_SD_301",
+      "en": "{{3:1:0510}}I see.{{5:1}} How unfortunate.\n\n\nYou would have been swimming in female\nattention and adoring fans, ya know.\nI mean it. You're that impressive!\n{{3:1:0000}}Welp, that's your decision. {{5:1}}To mess up.{{5:0}}\nI'll just have to dig around {{0:3:0200}}Gerudo Town{{0:3:FFFF}}\nfor way more interesting scoops.",
+      "tr": "{{3:1:0510}}Anlıyorum.{{5:1}} Ne yazık.\n\n\nOysa kadınların ilgisinden ve hayran\nkalabalığından başını alamazdın.\nCiddiyim. O kadar etkileyicisin!\n{{3:1:0000}}Eh, senin kararın. {{5:1}}Kendi bilirsin.{{5:0}}\nBen de {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}} çok daha\nilginç haberler eşelerim."
+    },
+    {
+      "label": "Npc_oasis037_SD_302",
+      "en": "{{3:1:0510}}You would have been swimming in female\nattention and adoring fans, ya know.\nI mean it. You're that impressive!\n{{3:1:0000}}Welp, that's your decision. {{5:1}}To mess up.{{5:0}}\nI'll just have to dig around {{0:3:0200}}Gerudo Town{{0:3:FFFF}}\nfor way more interesting scoops.",
+      "tr": "{{3:1:0510}}Oysa kadınların ilgisinden ve hayran\nkalabalığından başını alamazdın.\nCiddiyim. O kadar etkileyicisin!\n{{3:1:0000}}Eh, senin kararın. {{5:1}}Kendi bilirsin.{{5:0}}\nBen de {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}} çok daha\nilginç haberler eşelerim."
+    },
+    {
+      "label": "Npc_oasis037_SD_400",
+      "en": "{{3:1:0500}}Are you that guy I met at {{0:3:0200}}East Barrens{{0:3:FFFF}}?\n\n\nI see. {{5:1}}As you know, this town only\npermits women to enter...\n\n{{3:1:0000}}That devilish outfit trick is something of\na scoop, ya know... But since you're\npretty heroic and all, I'll keep it a secret.",
+      "tr": "{{3:1:0500}}{{0:3:0200}}Doğu Çorakları'nda{{0:3:FFFF}} tanıştığım çocuk\nsen misin?\n\nAnladım. {{5:1}}Bildiğin gibi bu kasabaya\nsadece kadınlar girebiliyor...\n\n{{3:1:0000}}Bu kurnaz kılık değiştirme numarası\naslında bomba bir haber ama...\nKahramanlıkların hatırına sır olarak\nsaklayacağım."
+    },
+    {
+      "label": "Npc_oasis037_SD_401",
+      "en": "{{3:1:0414}}No way... I don't believe it. You've really\nnever heard of Rumor Mill?!{{1:4:240025000001}}",
+      "tr": "{{3:1:0414}}Olamaz... İnanmıyorum. Dedikodu\nDeğirmeni'ni gerçekten hiç duymadın mı?!{{1:4:240025000001}}"
+    },
+    {
+      "label": "Npc_oasis037_SD_402",
+      "en": "{{3:1:0512}}Phew, thank goodness!\n\n\n{{3:1:0000}}If you'd told me you'd never heard of\nHyrule's most popular news publication,\nRumor Mill...\nWell, I don't even know how I'd have\ntaken that news! It woulda hurt,\nthat's for sure!\nI'm Traysi herself, you know!",
+      "tr": "{{3:1:0512}}Oh, çok şükür!\n\n\n{{3:1:0000}}Hyrule'un en popüler haber yayını\nDedikodu Değirmeni'ni hiç duymadığını\nsöyleseydin...\nBunu nasıl kaldırırdım bilmiyorum!\nÇok kırılırdım, orası kesin!\n\nKarşındaki bizzat Traysi, haberin olsun!"
+    },
+    {
+      "label": "Npc_oasis037_SD_403",
+      "en": "{{3:1:0800}}ARE YOU KIDDING ME?!\n\n\nFor you to say you've never heard of\nRumor Mill, Hyrule's most popular news\npublication...{{5:2}}\n{{3:1:0200}}You... You must be lying.{{5:1}}\nActually, I know you are!\n\nI {{5:0}}AM{{5:0}} an award-winning\ninvestigative journalist, after all!\n\n{{3:1:0000}}Truth is, you can't hide anything from\nTraysi!",
+      "tr": "{{3:1:0800}}DALGA MI GEÇİYORSUN?!\n\n\nHyrule'un en popüler haber yayını\nDedikodu Değirmeni'ni hiç duymadığını\nsöylemek ha...{{5:2}}\n{{3:1:0200}}Sen... Yalan söylüyorsun.{{5:1}}\nHatta bundan eminim!\n\nNe de olsa ödüllü bir araştırmacı\ngazeteciyim {{5:0}}BEN{{5:0}}!\n\n{{3:1:0000}}Gerçek şu ki Traysi'den hiçbir şey\nsaklayamazsın!"
+    },
+    {
+      "label": "Npc_oasis037_SD_404",
+      "en": "{{3:1:0800}}Hey now! Get that wishy-washy garbage\nout of here!{{5:2}} Once more, with conviction!",
+      "tr": "{{3:1:0800}}Hey! O mıy mıy zırvaları bırak!{{5:2}}\nBir daha, bu kez daha inandırıcı!"
+    },
+    {
+      "label": "Npc_oasis037_SD_405",
+      "en": "{{3:1:0004}}Truth is...I'm Traysi herself! From\nRumor Mill!",
+      "tr": "{{3:1:0004}}Aslına bakarsan... Dedikodu Değirmeni'nden\nbizzat Traysi'yim ben!"
+    },
+    {
+      "label": "Npc_oasis037_SD_406",
+      "en": "{{3:1:0000}}I suppose that works...{{5:2}} Anyway, I hope\nyou enjoy reading Rumor Mill! I take\npride in my work!",
+      "tr": "{{3:1:0000}}Bu kadarı yeter sanırım...{{5:2}} Her neyse,\numarım Dedikodu Değirmeni'ni keyifle\nokuyorsundur! İşimle gurur duyarım!"
+    },
+    {
+      "label": "0036",
+      "en": "I've heard of it.",
+      "tr": "Duydum tabii."
+    },
+    {
+      "label": "0037",
+      "en": "Never heard of it.",
+      "tr": "Hiç duymadım."
+    },
+    {
+      "label": "Npc_oasis037_SD_500",
+      "en": "{{3:1:0004}}Oh, it's you!{{5:1}} I assume you're keeping up\nwith my wildly popular and informative\npublication, Rumor Mill. By the way...",
+      "tr": "{{3:1:0004}}Aa, sen!{{5:1}} Çılgınca popüler ve aydınlatıcı\nyayınım Dedikodu Değirmeni'ni takip\nediyorsundur herhalde. Bu arada..."
+    },
+    {
+      "label": "Npc_Attacked_006_DLC2nd_SD_001",
+      "en": "{{3:1:0300}}I hear the Yiga Clan were taken out by\na traveling swordsman. And yet...\n\n{{3:1:0414}}There are still an awful lot of 'em around!\nThey seem to be hoarding bananas too.\nMaybe they're still up to no good?!",
+      "tr": "{{3:1:0300}}Duyduğuma göre Yiga Klanı'nı gezgin bir\nkılıç ustası alt etmiş. Ama yine de...\n\n{{3:1:0414}}Etrafta hala bir sürü adamları var!\nÜstelik muz da istifliyorlar.\nYoksa yine kötü bir işler mi çeviriyorlar?!"
+    },
+    {
+      "label": "Npc_Attacked_006_DLC2nd_SD_000",
+      "en": "{{3:1:0000}}I know one thing for sure... The {{0:3:0000}}orb they\nstole from the Gerudo tribe {{0:3:FFFF}}is in their\nsecond floor storage area.\n{{3:1:030C}}But getting there is too dangerous.\nStaying alive is essential to being a\ngreat treasure hunter!",
+      "tr": "{{3:1:0000}}Bir şeyden kesinlikle eminim...\n{{0:3:0000}}Gerudo kabilesinden çaldıkları küre{{0:3:FFFF}}\nikinci kattaki depoda duruyor.\n{{3:1:030C}}Ama oraya gitmek çok tehlikeli.\nİyi bir hazine avcısı olmanın ilk kuralı\nhayatta kalmaktır!"
+    },
+    {
+      "label": "Npc_Attacked_006_DLC2nd_SD_100",
+      "en": "{{3:1:0400}}Did you really go in there...\n\n\nand nab {{0:3:0000}}that orb{{0:3:FFFF}}?\n\n\nYou stole it, yeah?\n\n\nYou really did?!\n\n\n{{3:1:0300}}Yikes. If they find out, they'll surely\nchase you down until the end of time!",
+      "tr": "{{3:1:0400}}Gerçekten içeri girip...\n\n\n{{0:3:0000}}o küreyi{{0:3:FFFF}} arakladın mı?\n\n\nÇaldın yani, öyle mi?\n\n\nCidden yaptın mı?!\n\n\n{{3:1:0300}}Eyvah. Öğrenirlerse seni dünyanın öbür\nucuna kadar kovalarlar!"
+    },
+    {
+      "label": "Npc_Attacked_006_DLC2nd_SD_200",
+      "en": "{{3:1:0A01}}{{4:2:1400540072006F00750062006C0065005F0030003000}}Oooh... You threw the precious treasure\ndown below...\n\n{{3:1:0301}}{{4:2:0E0053006900670068005F0030003100}}What were you thinking?!",
+      "tr": "{{3:1:0A01}}{{4:2:1400540072006F00750062006C0065005F0030003000}}Oooh... O değerli hazineyi aşağı\nattın...\n\n{{3:1:0301}}{{4:2:0E0053006900670068005F0030003100}}Aklından ne geçiyordu?!"
+    },
+    {
+      "label": "Npc_Attacked_011_DLC2nd_SD_000",
+      "en": "{{3:1:0006}}Hm? Are you looking for treasure too?\n\n\nThe {{0:3:0000}}Yiga Clan{{0:3:FFFF}}... They took one of the\nGerudo Tribe's treasures in there,\na {{0:3:0000}}sacred{{0:3:FFFF}} {{0:3:0000}}orb {{0:3:FFFF}}or something.\nIt looked like it could sell for a\nhigh price, so I followed them.\nBut... Well...\n{{3:1:0301}}Now I'm thinking I should probably\nback away while I still can.\n\n{{3:1:0401}}{{4:2:18005300750072007000720069007300650053005F0030003100}}Wait. You don't think...\n\n\nThey're not planning to throw the\n{{0:3:0000}}sacred orb{{0:3:FFFF}} into that big, gaping hole\nlike that old legend says...right?",
+      "tr": "{{3:1:0006}}Hım? Sen de mi hazine arıyorsun?\n\n\n{{0:3:0000}}Yiga Klanı{{0:3:FFFF}}... Gerudo Kabilesi'nin\nhazinelerinden biri olan {{0:3:0000}}kutsal{{0:3:FFFF}} bir\n{{0:3:0000}}küreyi{{0:3:FFFF}} içeri götürdü.\nİyi para eder gibi göründüğü için\npeşlerine takıldım. Ama... Şey...\n\n{{3:1:0301}}Şimdi vakit varken geri çekilsem iyi\nolacak diye düşünüyorum.\n\n{{3:1:0401}}{{4:2:18005300750072007000720069007300650053005F0030003100}}Dur bir dakika. Yoksa...\n\n\nEski efsanedeki gibi o {{0:3:0000}}kutsal küreyi{{0:3:FFFF}}\nkoca dipsiz çukura atmayı\nplanlamıyorlardır... değil mi?"
+    },
+    {
+      "label": "Npc_Attacked_011_DLC2nd_SD_001",
+      "en": "{{3:1:0000}}The Yiga Clan stole {{0:3:0000}}the Gerudo's\ntreasured orb{{0:3:FFFF}}. It's in there.\nI'm sure of it!\n{{3:1:0301}}...But now I'm thinking this was\na bad idea.\n\n{{3:1:0501}}Hmm... They're not planning to throw\nthe {{0:3:0000}}sacred orb{{0:3:FFFF}} into that big, gaping hole\nlike that old legend says...right?",
+      "tr": "{{3:1:0000}}Yiga Klanı {{0:3:0000}}Gerudoların değerli\nküresini{{0:3:FFFF}} çaldı. İçeride.\nBundan eminim!\n{{3:1:0301}}...Ama şimdi bunun kötü bir fikir\nolduğunu düşünmeye başladım.\n\n{{3:1:0501}}Hım... Eski efsanedeki gibi o {{0:3:0000}}kutsal\nküreyi{{0:3:FFFF}} koca dipsiz çukura atmayı\nplanlamıyorlardır... değil mi?"
+    },
+    {
+      "label": "Npc_Attacked_011_DLC2nd_SD_100",
+      "en": "{{3:1:0A14}}That orb... Could it be? Is that the\n{{0:3:0000}}treasure of the Gerudo{{0:3:FFFF}}?!\n\n{{3:1:0800}}That is SO not fair! We found it first!",
+      "tr": "{{3:1:0A14}}O küre... Yoksa... {{0:3:0000}}Gerudoların hazinesi{{0:3:FFFF}}\nmi o?!\n\n{{3:1:0800}}Bu HİÇ adil değil! İlk biz bulmuştuk!"
+    },
+    {
+      "label": "Npc_Attacked_011_DLC2nd_SD_200",
+      "en": "{{3:1:0800}}You're throwing away treasure?! You do\nrealize how wasteful that is, right?\n\n{{3:1:030D}}If you didn't want it, I would have been\nhappy to take it off your hands.",
+      "tr": "{{3:1:0800}}Hazineyi çöpe mi atıyorsun?! Bunun ne\nbüyük bir israf olduğunun farkında mısın?\n\n{{3:1:030D}}İstemiyorsan seve seve ben alırdım\nelinden."
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_000",
+      "en": "{{3:1:0006}}Yes?{{5:1}} Do you need something?{{1:5:1E0022001F000002}}",
+      "tr": "{{3:1:0006}}Evet?{{5:1}} Bir şey mi lazım?{{1:5:1E0022001F000002}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_000r",
+      "en": "{{3:1:0006}}Hm? Do you need something?{{1:5:1E0022001F000002}}",
+      "tr": "{{3:1:0006}}Hım? Bir şey mi lazım?{{1:5:1E0022001F000002}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_001",
+      "en": "{{3:1:0006}}Hm?{{5:2}} Speak up. You look like you wish\nto ask me something.{{1:5:1E0022001F000002}}",
+      "tr": "{{3:1:0006}}Hım?{{5:2}} Çekinme. Bana bir şey sormak\nistiyor gibisin.{{1:5:1E0022001F000002}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_002",
+      "en": "{{3:1:0006}}What is it?{{5:1}} What do you need?{{1:5:1E0022001F000002}}",
+      "tr": "{{3:1:0006}}Nedir?{{5:1}} Neye ihtiyacın var?{{1:5:1E0022001F000002}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_001-002r",
+      "en": "{{3:1:0501}}Link.{{5:0}} Is there anything else you wish\nto ask me?{{1:5:1E0022001F000002}}",
+      "tr": "{{3:1:0501}}Link.{{5:0}} Bana sormak istediğin başka\nbir şey var mı?{{1:5:1E0022001F000002}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_003",
+      "en": "{{3:1:0006}}Yes?{{5:1}} Do you need something?{{1:4:1E001F000001}}",
+      "tr": "{{3:1:0006}}Evet?{{5:1}} Bir şey mi lazım?{{1:4:1E001F000001}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_004",
+      "en": "{{3:1:0006}}Hm?{{5:2}} Speak up. You look like you wish\nto ask me something.{{1:4:1E001F000001}}",
+      "tr": "{{3:1:0006}}Hım?{{5:2}} Çekinme. Bana bir şey sormak\nistiyor gibisin.{{1:4:1E001F000001}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_005",
+      "en": "{{3:1:0006}}What is it?{{5:1}} What do you need?{{1:4:1E001F000001}}",
+      "tr": "{{3:1:0006}}Nedir?{{5:1}} Neye ihtiyacın var?{{1:4:1E001F000001}}"
+    },
+    {
+      "label": "0030",
+      "en": "Tell me about Urbosa.",
+      "tr": "Bana Urbosa'yı anlat."
+    },
+    {
+      "label": "0031",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_010",
+      "en": "{{3:1:0004}}You wish to speak of {{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Urbosa{{0:3:FFFF}}?\nHm, what an interesting request.  \n\nAfter {{0:3:0200}}Naboris{{0:3:FFFF}} was tamed, we located\n{{0:3:0200}}Lady Urbosa's diary{{0:3:FFFF}}. Since you're here,\nI shall tell you something from it.\n{{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Urbosa{{0:3:FFFF}} had a beloved friend\nwhom she thought the world of...\n{{0:3:0200}}the queen of Hyrule{{0:3:FFFF}}.\nSuch a big heart... Our {{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Urbosa{{0:3:FFFF}} was\nadmirable in every aspect of her life.{{1:10:230001CD}}",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Leydi{{0:3:FFFF}} {{0:3:0200}}Urbosa'dan{{0:3:FFFF}} konuşmak mı istiyorsun?\nHım, ne ilginç bir istek.\n\n{{0:3:0200}}Naboris{{0:3:FFFF}} dizginlendikten sonra\n{{0:3:0200}}Leydi Urbosa'nın günlüğünü{{0:3:FFFF}} bulduk. Hazır\nburadasın, içinden bir şey anlatayım.\n{{0:3:0200}}Leydi{{0:3:FFFF}} {{0:3:0200}}Urbosa'nın{{0:3:FFFF}} dünyalara değişmediği\nçok sevdiği bir dostu varmış...\n{{0:3:0200}}Hyrule kraliçesi{{0:3:FFFF}}.\nNe büyük bir yürek... Bizim {{0:3:0200}}Leydi{{0:3:FFFF}}\n{{0:3:0200}}Urbosa'mız{{0:3:FFFF}} hayatının her alanında\nhayranlık uyandırıcıymış.{{1:10:230001CD}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_012",
+      "en": "{{3:1:0000}}{{0:3:0200}}Lady Urbosa's diary{{0:3:FFFF}} is in {{0:3:0200}}my room{{0:3:FFFF}}.\nSince she trusted you, I'm certain she\nwouldn't mind you reading it.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Leydi Urbosa'nın günlüğü{{0:3:FFFF}} {{0:3:0200}}odamda{{0:3:FFFF}}.\nSana güvendiği için onu okumanı\ndert etmeyeceğinden eminim."
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_015",
+      "en": "{{3:1:0000}}{{0:3:0200}}Lady Urbosa's diary{{0:3:FFFF}} is on the sofa.\nSince she trusted you, I'm certain she\nwouldn't mind you reading it.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Leydi Urbosa'nın günlüğü{{0:3:FFFF}} koltukta.\nSana güvendiği için onu okumanı\ndert etmeyeceğinden eminim."
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_013",
+      "en": "{{3:1:0506}}Are you referring to the treasure of the\nGerudo?{{5:1}} The {{0:3:0000}}sacred orb{{0:3:FFFF}} kept safe by\nmy people for generations?\n{{3:1:0400}}Link... Answer truly. Are you challenging\nthe same trial that {{0:3:0200}}Lady Urbosa {{0:3:FFFF}}overcame\nall those years ago?\n{{3:1:0001}}In that case, I shall not keep this a secret\nfrom you. Our {{0:3:0000}}treasured orb {{0:3:FFFF}}was stolen.\n\n{{3:1:0B11}}Yet another massive failure...{{5:1}}as though\nthe incident with the {{0:3:0200}}Thunder Helm{{0:3:FFFF}}\nwasn't humiliating enough.\nTo top it all off, the ones who stole\nthe treasure were none other than\nour sworn enemies, the {{0:3:0000}}Yiga Clan{{0:3:FFFF}}.\nLuckily, the first to notice its absence\nwas {{0:3:0200}}Buliara{{0:3:FFFF}}. As of now, she and I are the\nonly members of our tribe who know.\n{{3:1:0610}}Link...{{5:1}} Would you be willing to help us\nrecover a sacred treasure from those\nfiends once more?\nIn return, you may use the {{0:3:0000}}treasured orb{{0:3:FFFF}}\nhowever you please to complete the trial.\n\n{{3:1:0501}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003100}}Perhaps it is fate, as that {{0:3:0000}}orb{{0:3:FFFF}} was made\nto be used for the very trial you are\nchallenging. {{5:1}}I wish you luck in finding it.\nI'm sorry to burden you with my\ntroubles again, but...{{5:1}}I'm counting\non you.",
+      "tr": "{{3:1:0506}}Gerudoların hazinesinden mi söz\nediyorsun?{{5:1}} Halkımın nesillerdir koruduğu\no {{0:3:0000}}kutsal küreden{{0:3:FFFF}} mi?\n{{3:1:0400}}Link... Doğruyu söyle. Yıllar önce\n{{0:3:0200}}Leydi Urbosa'nın{{0:3:FFFF}} aştığı sınava mı\ngiriyorsun?\n{{3:1:0001}}Öyleyse senden saklamayacağım.\n{{0:3:0000}}Değerli küremiz{{0:3:FFFF}} çalındı.\n\n{{3:1:0B11}}Bir başka büyük başarısızlık...{{5:1}}\n{{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}} olayı yeterince\nutanç verici değilmiş gibi.\nÜstelik hazineyi çalanlar, yeminli\ndüşmanlarımız {{0:3:0000}}Yiga Klanı'ndan{{0:3:FFFF}}\nbaşkası değil.\nNeyse ki yokluğunu ilk fark eden\n{{0:3:0200}}Buliara{{0:3:FFFF}} oldu. Şu an kabilemizde bunu\nbilen sadece o ve benim.\n{{3:1:0610}}Link...{{5:1}} O alçaklardan kutsal bir\nhazinemi daha geri almamıza yardım\neder misin?\nKarşılığında, sınavı tamamlamak için\n{{0:3:0000}}değerli küreyi{{0:3:FFFF}} dilediğin gibi\nkullanabilirsin.\n{{3:1:0501}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003100}}Belki de kaderdir; o {{0:3:0000}}küre{{0:3:FFFF}} tam da\nseninkine benzer bir sınav için\nyapılmıştı. {{5:1}}Bol şans.\nDertlerimi yine sırtına yüklediğim için\nüzgünüm ama...{{5:1}} Sana güveniyorum."
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_014",
+      "en": "{{3:1:0B11}}Yet another massive failure...{{5:1}}as though\nthe incident with the {{0:3:0200}}Thunder Helm{{0:3:FFFF}}\nwasn't humiliating enough.\nTo top it all off, the ones who stole\nthe treasure were none other than\nour sworn enemies, the {{0:3:0000}}Yiga Clan{{0:3:FFFF}}.\n{{3:1:0610}}Link...{{5:1}} Would you be willing to help us\nrecover a sacred treasure from those\nfiends once more?\nIn return, you may use the {{0:3:0000}}treasured orb{{0:3:FFFF}}\nhowever you please to complete the trial.\n\n{{3:1:0501}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003100}}Perhaps it is fate, as that {{0:3:0000}}orb{{0:3:FFFF}} was made\nto be used for the very trial you are\nchallenging. {{5:1}}I wish you luck in finding it.\nI'm sorry to burden you with my\ntroubles again, but...{{5:1}}I'm counting\non you.",
+      "tr": "{{3:1:0B11}}Bir başka büyük başarısızlık...{{5:1}}\n{{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}} olayı yeterince\nutanç verici değilmiş gibi.\nÜstelik hazineyi çalanlar, yeminli\ndüşmanlarımız {{0:3:0000}}Yiga Klanı'ndan{{0:3:FFFF}}\nbaşkası değil.\n{{3:1:0610}}Link...{{5:1}} O alçaklardan kutsal bir\nhazinemi daha geri almamıza yardım\neder misin?\nKarşılığında, sınavı tamamlamak için\n{{0:3:0000}}değerli küreyi{{0:3:FFFF}} dilediğin gibi\nkullanabilirsin.\n{{3:1:0501}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003100}}Belki de kaderdir; o {{0:3:0000}}küre{{0:3:FFFF}} tam da\nseninkine benzer bir sınav için\nyapılmıştı. {{5:1}}Bol şans.\nDertlerimi yine sırtına yüklediğim için\nüzgünüm ama...{{5:1}} Sana güveniyorum."
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_Talk05",
+      "en": "{{3:1:0000}}When I wore the {{0:3:0200}}Thunder Helm {{0:3:FFFF}}and\nfought at your side, I thought I heard\na name called out on the wind.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... I hadn't been called by that name\nin a while. {{3:1:0000}}That strong, warm voice...\nIt must have belonged to Urbosa...{{1:5:20001E001F000002}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} takıp seninle yan\nyana savaştığımda, rüzgarda bir ismin\nseslenildiğini duyar gibi oldum.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... Uzun zamandır bana sadece adımla\nhitap eden olmamıştı. {{3:1:0000}}O güçlü, sıcak\nses... Urbosa'ya ait olmalı...{{1:5:20001E001F000002}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_Talk07",
+      "en": "{{3:1:0000}}When I wore the {{0:3:0200}}Thunder Helm {{0:3:FFFF}}and\nfought at your side, I thought I heard\na name called out on the wind.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... I hadn't been called by that name\nin a while. {{3:1:0000}}That strong, warm voice...\nIt must have belonged to Urbosa...{{1:6:20001E0022001F000003}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} takıp seninle yan\nyana savaştığımda, rüzgarda bir ismin\nseslenildiğini duyar gibi oldum.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... Uzun zamandır bana sadece adımla\nhitap eden olmamıştı. {{3:1:0000}}O güçlü, sıcak\nses... Urbosa'ya ait olmalı...{{1:6:20001E0022001F000003}}"
+    },
+    {
+      "label": "Npc_oasis003_DLC2nd_SD_Talk06",
+      "en": "{{3:1:0000}}When I wore the {{0:3:0200}}Thunder Helm {{0:3:FFFF}}and\nfought at your side, I thought I heard\na name called out on the wind.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... I hadn't been called by that name\nin a while. {{3:1:0000}}That strong, warm voice...\nIt must have belonged to Urbosa...{{1:6:20001E0022001F000003}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} takıp seninle yan\nyana savaştığımda, rüzgarda bir ismin\nseslenildiğini duyar gibi oldum.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... Uzun zamandır bana sadece adımla\nhitap eden olmamıştı. {{3:1:0000}}O güçlü, sıcak\nses... Urbosa'ya ait olmalı...{{1:6:20001E0022001F000003}}"
+    },
+    {
+      "label": "0032",
+      "en": "Riju...",
+      "tr": "Riju..."
+    },
+    {
+      "label": "0035",
+      "en": "Urbosa's diary?",
+      "tr": "Urbosa'nın günlüğü mü?"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_000",
+      "en": "{{3:1:0000}}If you need something, speak now.{{1:8:22004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E00300033002100000007000000FFFF00000002}}",
+      "tr": "{{3:1:0000}}Bir ihtiyacın varsa hemen söyle.{{1:8:22004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E00300033002100000007000000FFFF00000002}}"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_010",
+      "en": "{{3:1:0816}}What?{{5:1}} How do you know about that?!{{0:4}}{{3:1:030D}}My apologies...{{5:1}} There's no point in\nlosing my temper with you.\n\nThe {{0:3:0000}}treasure of my people{{0:3:FFFF}}...{{5:1}}\n\n\nThe {{0:3:0000}}sacred orb{{0:3:FFFF}} that we have guarded for\ngenerations is gone. Another precious\nitem stolen by the {{0:3:0000}}Yiga Clan{{0:3:FFFF}}.\n{{3:1:0200}}Those fiends! I thought they had been\nwiped out, though I had heard rumors\nof them regrouping at their base.\n{{3:1:0000}}Only {{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Riju{{0:3:FFFF}} and myself know the orb\nhas been stolen. Do not speak of this\nto anyone.",
+      "tr": "{{3:1:0816}}Ne?{{5:1}} Bunu nereden biliyorsun?!{{0:4}}{{3:1:030D}}Özür dilerim...{{5:1}} Öfkemi senden\nçıkarmanın bir anlamı yok.\n\n{{0:3:0000}}Halkımın hazinesi{{0:3:FFFF}}...{{5:1}}\n\n\nNesillerdir koruduğumuz {{0:3:0000}}kutsal küre{{0:3:FFFF}}\nyok oldu. {{0:3:0000}}Yiga Klanı{{0:3:FFFF}} tarafından çalınan\nbir başka değerli emanet.\n{{3:1:0200}}O alçaklar! Kökleri kazındı sanıyordum,\nama üslerinde yeniden toplandıklarına\ndair söylentiler duymuştum.\n{{3:1:0000}}Kürenin çalındığını yalnızca {{0:3:0200}}Leydi{{0:3:FFFF}}\n{{0:3:0200}}Riju{{0:3:FFFF}} ve ben biliyoruz. Bundan kimseye\nsöz etme."
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_011",
+      "en": "{{3:1:0300}}The {{0:3:0000}}treasure of my people{{0:3:FFFF}}...{{5:1}}\n\n\nThe {{0:3:0000}}sacred orb{{0:3:FFFF}} that we have guarded for\ngenerations is gone. Another precious\nitem stolen by the {{0:3:0000}}Yiga Clan{{0:3:FFFF}}.\n{{3:1:0200}}Those fiends! I thought they had been\nwiped out, though I had heard rumors\nof them regrouping at their base.\n{{3:1:0000}}Only {{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Riju{{0:3:FFFF}} and myself know the orb\nhas been stolen. Do not speak of this\nto anyone.",
+      "tr": "{{3:1:0300}}{{0:3:0000}}Halkımın hazinesi{{0:3:FFFF}}...{{5:1}}\n\n\nNesillerdir koruduğumuz {{0:3:0000}}kutsal küre{{0:3:FFFF}}\nyok oldu. {{0:3:0000}}Yiga Klanı{{0:3:FFFF}} tarafından çalınan\nbir başka değerli emanet.\n{{3:1:0200}}O alçaklar! Kökleri kazındı sanıyordum,\nama üslerinde yeniden toplandıklarına\ndair söylentiler duymuştum.\n{{3:1:0000}}Kürenin çalındığını yalnızca {{0:3:0200}}Leydi{{0:3:FFFF}}\n{{0:3:0200}}Riju{{0:3:FFFF}} ve ben biliyoruz. Bundan kimseye\nsöz etme."
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_Talk_44",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Champion's arms{{0:3:FFFF}} are treasures of\nthe Gerudo, much like the Thunder Helm.\n\nYou are perhaps the only Hylian ever\nto wield them.\n\nIf anything happens to them, you must\nlet me know immediately.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şampiyon silahları{{0:3:FFFF}} da tıpkı Yıldırım\nMiğferi gibi Gerudoların hazinesidir.\n\nOnları kuşanabilen belki de ilk ve tek\nHylian sensin.\n\nBaşlarına bir şey gelirse bana derhal\nhaber vermelisin.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_Talk_01",
+      "en": "{{3:1:0000}}A lot happened, but... We are truly\nindebted to you.\n\nThe {{0:3:0200}}Champion's arms{{0:3:FFFF}} are treasures of\nthe Gerudo, much like the Thunder Helm.\n\nIf anything happens to them, you must\nlet me know immediately.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}",
+      "tr": "{{3:1:0000}}Çok şey yaşandı ama... Sana gerçekten\nminnettarız.\n\n{{0:3:0200}}Şampiyon silahları{{0:3:FFFF}} da tıpkı Yıldırım\nMiğferi gibi Gerudoların hazinesidir.\n\nBaşlarına bir şey gelirse bana derhal\nhaber vermelisin.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}"
+    },
+    {
+      "label": "0006",
+      "en": "About that...",
+      "tr": "O konuda..."
+    },
+    {
+      "label": "0007",
+      "en": "I'll be back!",
+      "tr": "Yine gelirim!"
+    },
+    {
+      "label": "0033",
+      "en": "Where's the chief?",
+      "tr": "Şef nerede?"
+    },
+    {
+      "label": "0034",
+      "en": "The treasured orb?",
+      "tr": "Değerli küre mi?"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_100",
+      "en": "{{3:1:0200}}The chief is enjoying a moment of respite\nin her {{0:3:0200}}bedroom{{0:3:FFFF}}. You had better treat her\nwith respect. {{5:1}}Or else.",
+      "tr": "{{3:1:0200}}Şef {{0:3:0200}}yatak odasında{{0:3:FFFF}} biraz dinleniyor.\nOna saygılı davranırsan iyi edersin.\n{{5:1}}Yoksa..."
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_200",
+      "en": "{{3:1:0000}}The chief is on her way. I advise you to\nbe on your best behavior.",
+      "tr": "{{3:1:0000}}Şef gelmek üzere. Hal ve hareketlerine\ndikkat etmeni öneririm."
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_250",
+      "en": "{{3:1:0500}}...The chief is sitting right there. Are you\nso in awe you cannot even see her?",
+      "tr": "{{3:1:0500}}...Şef tam orada oturuyor. Heyecandan\nönünü göremez hale mi geldin?"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_300",
+      "en": "{{3:1:0000}}The chief is probably with{{0:3:0200}} Patricia{{0:3:FFFF}}.\n\n\n{{3:1:0800}}This is a rare moment of leisure for her,\none she dearly values. Don't even think\nof disturbing her.",
+      "tr": "{{3:1:0000}}Şef muhtemelen {{0:3:0200}}Patricia'nın{{0:3:FFFF}} yanındadır.\n\n\n{{3:1:0800}}Bu onun çok değer verdiği nadir bir\ndinlenme anı. Onu rahatsız etmeyi\naklından bile geçirme."
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_400",
+      "en": "{{3:1:0000}}If you need something, speak now.{{1:5:2200210007000002}}",
+      "tr": "{{3:1:0000}}Bir ihtiyacın varsa hemen söyle.{{1:5:2200210007000002}}"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_450",
+      "en": "{{3:1:0000}}Enough about that. If anything happens\nto the {{0:3:0200}}Champion's arms{{0:3:FFFF}}, you must let\nme know immediately.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}",
+      "tr": "{{3:1:0000}}Bu kadar yeter. {{0:3:0200}}Şampiyon silahlarının{{0:3:FFFF}}\nbaşına bir şey gelirse bana derhal\nhaber vermelisin.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}"
+    },
+    {
+      "label": "Npc_oasis007_DLC2nd_SD_452",
+      "en": "{{3:1:0000}}As I've said before, if anything happens\nto the {{0:3:0200}}Champion's arms{{0:3:FFFF}}, you must let me\nknow immediately.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}",
+      "tr": "{{3:1:0000}}Daha önce de dediğim gibi, {{0:3:0200}}Şampiyon\nsilahlarının{{0:3:FFFF}} başına bir şey gelirse bana\nderhal haber vermelisin.{{1:8:0600000022004400420061006C006C00610064004F0066004800650072006F00470065007200750064006F005F00410070007000650061007200440075006E00670065006F006E003000330021000000070000000003}}"
+    }
+  ]
+}

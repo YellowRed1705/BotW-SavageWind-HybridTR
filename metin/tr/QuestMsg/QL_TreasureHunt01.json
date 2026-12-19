@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt01.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt01_Name",
+      "en": "EX Strange Mask Rumors",
+      "tr": "EX Tuhaf Maske Söylentileri"
+    },
+    {
+      "label": "QL_TreasureHunt01_Desc",
+      "en": "Rumor has it there's an item called the\nKorok Mask that has the power to alert its\nwearer when a Korok is hiding nearby.\n\nApparently the {{0:3:0000}}Woodland Stable{{0:3:FFFF}} has a copy of\nSuper Rumor Mill EX, which details some rumors\nabout this rare mask.",
+      "tr": "Söylentilere göre yakında gizlenen bir Korok\nolduğunda takan kişiyi uyarabilen, Korok\nMaskesi adında bir eşya varmış.\n\nGörünüşe göre {{0:3:0000}}Orman Ahırı'nda{{0:3:FFFF}}, bu nadir\nmaskeyle ilgili söylentileri anlatan Süper\nSöylenti Dergisi EX'in bir kopyası var."
+    },
+    {
+      "label": "QL_TreasureHunt01_Step01",
+      "en": "You read Super Rumor Mill EX: Volume 1!\nAccording to this special issue, there are\nrumors of an item called the Korok Mask\nthat has been inhabited by a friendly spirit.\n\nThe treasure chest containing the Korok Mask\nis hidden {{0:3:0000}}in the hollow of a terrifying tree in a\nforest that causes those who enter to lose their\nway{{0:3:FFFF}}. Find that forest and locate the treasure\nchest! It also seems there's a convenient way\nto search for it...",
+      "tr": "Süper Söylenti Dergisi EX: 1. Sayı'yı okudun!\nBu özel sayıya göre, içinde dost canlısı bir\nruhun yaşadığı Korok Maskesi adında bir eşya\nhakkında söylentiler dolaşıyor.\n\nKorok Maskesi'ni barındıran hazine sandığı,\n{{0:3:0000}}içine girenlerin yolunu kaybetmesine neden\nolan bir ormandaki ürkütücü bir ağacın\nkovuğunda{{0:3:FFFF}} gizliymiş. O ormanı bul ve hazine\nsandığını ara! Ayrıca onu aramanın pratik bir\nyolu da varmış gibi görünüyor..."
+    },
+    {
+      "label": "QL_TreasureHunt01_Finish",
+      "en": "You found the {{0:3:0000}}Korok Mask{{0:3:FFFF}} in the spooky tree's\nhollow within the Lost Woods!\n\nThe Korok Mask will inform you when a Korok\nis hiding nearby.",
+      "tr": "Kayıp Orman'daki ürkütücü ağacın kovuğunda\n{{0:3:0000}}Korok Maskesi'ni{{0:3:FFFF}} buldun!\n\nKorok Maskesi, yakında bir Korok gizleniyorsa\nsana haber verecektir."
+    }
+  ]
+}

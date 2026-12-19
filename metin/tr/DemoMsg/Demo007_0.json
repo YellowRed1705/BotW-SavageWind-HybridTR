@@ -1,0 +1,30 @@
+{
+  "file": "DemoMsg/Demo007_0.msbt",
+  "entries": [
+    {
+      "label": "Demo007_0_Text000",
+      "en": "Sleep until...{{1:6:00000100020003000003}}",
+      "tr": "Ne zamana kadar uyuyacaksın?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0001",
+      "en": "Noon.",
+      "tr": "Öğleye kadar."
+    },
+    {
+      "label": "0002",
+      "en": "Night.",
+      "tr": "Geceye kadar."
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Vazgeç."
+    }
+  ]
+}

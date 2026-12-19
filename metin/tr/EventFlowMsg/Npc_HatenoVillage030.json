@@ -1,0 +1,290 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage030.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Graah!",
+      "tr": "Graah!"
+    },
+    {
+      "label": "near01",
+      "en": "Hraah...",
+      "tr": "Hraah..."
+    },
+    {
+      "label": "near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0001",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "Hard work, huh?",
+      "tr": "Zor iş, değil mi?"
+    },
+    {
+      "label": "0004",
+      "en": "I'd buy this place!",
+      "tr": "Burayı satın alırım!"
+    },
+    {
+      "label": "0005",
+      "en": "That's great.",
+      "tr": "Ne güzel."
+    },
+    {
+      "label": "0006",
+      "en": "Yep, buyin' it!",
+      "tr": "Evet, alıyorum!"
+    },
+    {
+      "label": "0007",
+      "en": "Nah, I'm not.",
+      "tr": "Yok, almıyorum."
+    },
+    {
+      "label": "0008",
+      "en": "...Son?",
+      "tr": "...Son mu?"
+    },
+    {
+      "label": "0009",
+      "en": "Where?",
+      "tr": "Nereye?"
+    },
+    {
+      "label": "0010",
+      "en": "That's right.",
+      "tr": "Doğru."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Mornin' there!",
+      "tr": "{{3:1:0000}}Günaydın bakalım!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Hullo there!",
+      "tr": "{{3:1:0000}}Selam bakalım!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Evenin' there!",
+      "tr": "{{3:1:0000}}İyi akşamlar bakalım!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Rain...{{5:1}}yup.",
+      "tr": "{{3:1:0000}}Yağmur... {{5:1}}evet ya."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Sorry, but I'm done for the day.",
+      "tr": "{{3:1:0000}}Kusura bakma ama bugünlük paydos ettim."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hello!",
+      "tr": "{{3:1:0000}}Merhaba!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0922}}So sleepy...",
+      "tr": "{{3:1:0922}}Çok uykum var..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Next time!",
+      "tr": "{{3:1:0000}}Başka sefere!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Lookin' mighty free there, eh?",
+      "tr": "{{3:1:0000}}Bayağı boş vaktin var galiba, ha?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0006}}I just started at Bolson Construction.{{5:0}}\nName is Karson!\n\n{{3:1:0101}}My trial period is done, and they finally{{5:0}}\nhired me as an official member\nof the Bolson family!\n{{3:1:0000}}I'm so glad my name happens to end in\n\"son,\" y'know?{{1:4:080005000001}}",
+      "tr": "{{3:1:0006}}Bolson İnşaat'ta işe yeni başladım.{{5:0}}\nAdım Karson!\n\n{{3:1:0101}}Deneme sürem bitti ve nihayet beni{{5:0}}\nBolson ailesinin resmi bir üyesi olarak\nişe aldılar!\n{{3:1:0000}}Şansıma adımın sonu \"son\" ile bitiyor diye\no kadar mutluyum ki!{{1:4:080005000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Workin', as you can see!\n\n\n{{3:1:0000}}This old house here has been\nabandoned.{{5:0}} Everyone in Hateno Village\nagreed we should demolish it.\nThe old owner apparently went off to \n{{0:3:0200}}the castle {{0:3:FFFF}}to report for service.{{5:0}} Never\ncame back, never wrote, so away it goes!{{1:5:0300040002000002}}",
+      "tr": "{{3:1:0000}}Gördüğün gibi çalışıyorum!\n\n\n{{3:1:0000}}Buradaki bu eski ev terk edilmiş.{{5:0}}\nHateno Köyü'ndeki herkes yıkılması\nkonusunda hemfikir oldu.\nEski sahibi vaktiyle göreve gitmek için\n{{0:3:0200}}kaleye{{0:3:FFFF}} yollanmış galiba.{{5:0}} Ne dönmüş\nne de bir mektup yazmış, o yüzden yıkıyoruz!{{1:5:0300040002000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:070A}}Yep!{{5:0}} And I wouldn't want it any other\nway, to be honest with ya.",
+      "tr": "{{3:1:070A}}Aynen öyle!{{5:0}} Açık konuşmak gerekirse\nbaşka türlüsünü de istemezdim zaten."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0414}}Well, I'm not into real estate, so I can't\nreally help you out there.\n\n{{3:1:0601}}If you're really interested in this place, {{5:0}}\nyou're gonna need to talk to the {{0:3:0200}}boss{{0:3:FFFF}}.",
+      "tr": "{{3:1:0414}}Valla emlak işlerinden pek anlamam, o yüzden\no konuda sana yardımcı olamam.\n\n{{3:1:0601}}Burayla gerçekten ilgileniyorsan{{5:0}}\ngidip {{0:3:0200}}patron{{0:3:FFFF}}la konuşman lazım."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}I got the order to stop from the boss,{{5:2}}\nso demolition is on hold for now...{{1:5:0500010002000002}}",
+      "tr": "{{3:1:0001}}Patrondan durma emri geldi,{{5:2}}\no yüzden yıkım şimdilik askıya alındı...{{1:5:0500010002000002}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0301}}Another day, another rupee!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0301}}Yeni bir gün, yeni bir rupi!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0312}}Phew...{{5:2}} This house isn't looking any\nless demolished despite all this effort...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0312}}Oh be...{{5:2}} Bunca emeğe rağmen bu ev\nhala pek de yenilenmiş görünmüyor...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0700}}Oh, yeah, thanks for the big purchase!\n\n\n{{3:1:0401}}Seriously, though. Well done!{{5:0}} Where'd a\nkid like you get that kind of dough?\n\n{{3:1:0001}}Thanks to you, I'm getting a plum bonus!\n\n\nMe and my girlfriend are gonna grab a\ntasty meal!",
+      "tr": "{{3:1:0700}}Aa evet, bu büyük alışveriş için sağ ol!\n\n\n{{3:1:0401}}Ama cidden helal olsun!{{5:0}} Senin yaşta biri\nbu kadar parayı nereden buldu yahu?\n\n{{3:1:0001}}Sayende kallavi bir ikramiye alacağım!\n\n\nKız arkadaşımla gidip güzel bir ziyafet\nçekeceğiz!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:000C}}I finally got some time off...{{1:5:0500010002000002}}",
+      "tr": "{{3:1:000C}}Sonunda biraz izin yapabildim...{{1:5:0500010002000002}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:030C}}Hoo...{{5:0}}it sure is.{{5:2}} Demolition is seriously\nhard work.\n\n{{3:1:0001}}But there are folks like Hudson who\ncould bust through a house in one day...{{5:0}}\nThe guy's my hero.\nSo... I overheard you talking to the boss.\n\n\n{{3:1:0B01}}Are you {{5:0}}really gonna buy the house?{{1:4:060007000002}}",
+      "tr": "{{3:1:030C}}Uf... {{5:0}}kesinlikle öyle.{{5:2}} Yıkım işi cidden\nçok ağır iş.\n\n{{3:1:0001}}Ama Hudson gibi koca evi tek günde yerle bir\nedebilen ustalar da var...{{5:0}}\nO adam benim kahramanım.\nŞey... Patronla konuşmanıza kulak misafiri oldum.\n\n\n{{3:1:0B01}}Gerçekten {{5:0}}bu evi satın mı alacaksın?{{1:4:060007000002}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Time for me to hit the hay.{{5:0}} See ya\ntomorrow, then.",
+      "tr": "{{3:1:0000}}Kafayı vurup yatma vakti geldi.{{5:0}} Yarın\ngörüşürüz öyleyse."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}Whoa! No way!{{0:2:6400}}",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}Vay be! İnanmam!{{0:2:6400}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0009}}...But you were considering it?\n\n\nHow many houses would I have to\ndemolish to get that kind of dough?!",
+      "tr": "{{3:1:0009}}...Ama almayı düşünüyordun, değil mi?\n\n\nO kadar parayı biriktirmek için acaba\nkaç tane ev yıkmam gerekir?!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:070A}}Not that it matters. We all have our own\nplace to build.{{5:1}} I'll just keep workin'\nhard the best way I know how!",
+      "tr": "{{3:1:070A}}Neyse, ne önemi var ki. Herkesin kendi\nkuracağı bir düzen var.{{5:1}} Ben en iyi bildiğim\nşekilde sıkı çalışmaya devam edeceğim!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Yep, you heard me right!",
+      "tr": "{{3:1:0000}}Evet, doğru duydun!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}So great.",
+      "tr": "{{3:1:0000}}Çok güzel hem de."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}Apparently, {{0:3:0000}}your name{{0:3:FFFF}} has to end in\n\"{{0:3:0000}}son{{0:3:FFFF}}\" to work at Bolson Construction.\n\n{{3:1:0013}}The boss there was saying he's really\nlooking into expanding the business.\n\nBut I'm wondering—just how many folks\nare out there with {{0:3:0000}}names ending in{{0:3:FFFF}}\n\"{{0:3:0000}}son{{0:3:FFFF}}\"?{{5:0}} Maybe lots?",
+      "tr": "{{3:1:0000}}Görünüşe göre Bolson İnşaat'ta çalışmak için\n{{0:3:0000}}adının{{0:3:FFFF}} sonu \"{{0:3:0000}}son{{0:3:FFFF}}\" ile bitmek zorundaymış.\n\n{{3:1:0013}}Patron işi büyütmeyi ciddi ciddi\ndüşündüğünü söylüyordu.\n\nAma merak ediyorum, acaba dışarıda\n{{0:3:0000}}adı{{0:3:FFFF}} \"{{0:3:0000}}son{{0:3:FFFF}}\" ile biten kaç kişi vardır ki?{{5:0}}\nBelki de bir sürü vardır?"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0900}}Mr. Hudson just left not too long ago.{{1:5:09000A0002000002}}",
+      "tr": "{{3:1:0900}}Bay Hudson daha çok kısa süre önce ayrıldı.{{1:5:09000A0002000002}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}He went to a place north of here in the\n{{0:3:0200}}Akkala region{{0:3:FFFF}} called {{0:3:0200}}Lake Akkala{{0:3:FFFF}}.\n\nLooking for new and creative ways to\nexpand the business, {{5:0}}he said.\n\nI wanna help him out, but I'm still green.{{5:0}}\nPart of getting better in life is realizing\nhow much you have to learn!",
+      "tr": "{{3:1:0000}}Buradan kuzeyde, {{0:3:0200}}Akkala bölgesi'ndeki{{0:3:FFFF}}\n{{0:3:0200}}Akkala Gölü{{0:3:FFFF}} denen bir yere gitti.\n\nİşi büyütmek için yeni ve yaratıcı yollar\narayacağını {{5:0}}söyledi.\n\nOna yardım etmek isterdim ama daha çok toyum.{{5:0}}\nHayatta ustalaşmanın bir parçası da daha\nöğrenecek ne çok şeyin olduğunu fark etmektir!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0900}}There was tons more that I was still\nhopin' to learn from him.{{5:1}} Hope I get to\nsee him again soon...",
+      "tr": "{{3:1:0900}}Ondan öğrenmeyi umduğum daha tonla\nşey vardı.{{5:1}} Umarım yakında kendisini tekrar\ngörebilirim..."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0B00}}Are you going north, by any chance?\n\n\n{{3:1:0000}}If you happen to run into Hudson\nout in the {{0:3:0200}}Akkala region{{0:3:FFFF}}, let him know\nthat Karson says hi!",
+      "tr": "{{3:1:0B00}}Şans eseri kuzeye doğru mu gidiyorsun?\n\n\n{{3:1:0000}}Olur da {{0:3:0200}}Akkala bölgesi'nde{{0:3:FFFF}} Hudson'a\nrastlarsan Karson'ın selamı var deyiver!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}Zzz...",
+      "tr": "{{3:1:0000}}Zzz..."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}Zzz...",
+      "tr": "{{3:1:0000}}Zzz..."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}I wonder what it is that {{0:3:0200}}Rhondson {{0:3:FFFF}}likes\nabout Hudson...",
+      "tr": "{{3:1:0000}}Acaba {{0:3:0200}}Rhondson{{0:3:FFFF}}, Hudson'ın nesinden\nhoşlanıyor dersin..."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0109}}Is it his astoundingly silky hair?",
+      "tr": "{{3:1:0109}}İnanılmaz derecede ipeksi saçlarından mı?"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0109}}Is it his chiseled physique?",
+      "tr": "{{3:1:0109}}Yoksa heykel gibi kaslı vücudundan mı?"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0000}}Hudson is gonna get a promotion to\nhelp expand the business.\n\nAnd he's going off to some place called\n{{0:3:0200}}Lake Akkala {{0:3:FFFF}}in the {{0:3:0200}}Akkala region{{0:3:FFFF}}.\n\nHey, I think you should go give Hudson\na big congratulations!",
+      "tr": "{{3:1:0000}}Hudson işi büyütmeye yardımcı olmak için\nterfi alacak.\n\nVe {{0:3:0200}}Akkala bölgesi'ndeki{{0:3:FFFF}} {{0:3:0200}}Akkala Gölü{{0:3:FFFF}}\ndenen bir yere gidecek.\n\nHey, bence gidip Hudson'ı güzelce bir\ntebrik etmelisin!"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0000}}So I overheard your conversation with\n{{0:3:0200}}the boss{{5:1}}{{0:3:FFFF}}... Is Hudson really getting\nmarried, then?{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Patron{{5:1}}{{0:3:FFFF}}la konuşmanıza kulak misafiri oldum da...\nHudson gerçekten evleniyor mu yani?{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0401}}That's incredible. And you even look\nyounger than me...",
+      "tr": "{{3:1:0401}}İnanılmaz bir şey. Üstelik benden bile\ngenç görünüyorsun..."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0101}}Good for you, Hudson! {{3:1:010A}}I hope I get to\nmeet his wife someday!",
+      "tr": "{{3:1:0101}}Helal sana Hudson! {{3:1:010A}}Umarım bir gün\neşiyle tanışma fırsatım olur!"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0001}}I hear that Hudson{{5:0}} is working hard\nover at the new job site!\n\nAnd he even got married, too! How does\nhe find the time?",
+      "tr": "{{3:1:0001}}Duyduğuma göre Hudson{{5:0}} yeni şantiyede\ncanla başla çalışıyormuş!\n\nÜstelik bir de evlenmiş! Bu kadar şeye\nnasıl vakit buluyor yahu?"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0000}}We just got back to Hateno Village.\n\n\nHudson's wedding{{5:2}} was so nice!{{5:0}} And\nhis wife, Rhondson, is just lovely!\n\n{{3:1:0201}}{{4:2:12004C0061007500670068004C005F0030003000}}Those two really make settlin' down\nlook...{{5:0}}not so bad!",
+      "tr": "{{3:1:0000}}Hateno Köyü'ne daha yeni döndük.\n\n\nHudson'ın düğünü{{5:2}} o kadar güzeldi ki!{{5:0}}\nEşi Rhondson da dünya tatlısı biri!\n\n{{3:1:0201}}{{4:2:12004C0061007500670068004C005F0030003000}}Bu ikisine bakınca yuva kurmak...{{5:0}}\nhiç de fena görünmüyor hani!"
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0013}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} That's for the \n{{0:3:0200}}research lab{{0:3:FFFF}}, isn't it?",
+      "tr": "{{3:1:0013}}O {{0:3:0200}}mavi alev{{0:3:FFFF}}...{{5:0}} {{0:3:0200}}Araştırma laboratuvarı{{0:3:FFFF}}\niçin, değil mi?"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0010}}Hey there, are you taking that {{0:3:0200}}blue flame\n{{5:0}}{{0:3:FFFF}}somewhere to light something special?",
+      "tr": "{{3:1:0010}}Hey, o {{0:3:0200}}mavi alevi{{5:0}}{{0:3:FFFF}} özel bir şeyi yakmak\niçin bir yere mi götürüyorsun?"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "file": "EventFlowMsg/OperationGuide.msbt",
+  "entries": [
+    {
+      "label": "Guide_Squat",
+      "en": "Crouch",
+      "tr": "Çömel"
+    },
+    {
+      "label": "Guide_Squat_Msg",
+      "en": "Allows you to move quietly.",
+      "tr": "Sessizce hareket etmeni sağlar."
+    },
+    {
+      "label": "Guide_Squat_Sub00",
+      "en": "Press",
+      "tr": "Bas"
+    },
+    {
+      "label": "Guide_Surfing",
+      "en": "Shield Surf",
+      "tr": "Kalkan Sörfü"
+    },
+    {
+      "label": "Guide_Surfing_Msg",
+      "en": "Hop on your shield and slide down hills.",
+      "tr": "Kalkanının üstüne atlayıp yokuşlardan kay."
+    },
+    {
+      "label": "Guide_Surfing_Sub00",
+      "en": "Guard",
+      "tr": "Savun"
+    },
+    {
+      "label": "Guide_Surfing_Sub01",
+      "en": "Jump",
+      "tr": "Zıpla"
+    },
+    {
+      "label": "Guide_Surfing_Sub02",
+      "en": "Ride",
+      "tr": "Kay"
+    },
+    {
+      "label": "Guide_Attack",
+      "en": "Use Weapon",
+      "tr": "Silah Kullan"
+    },
+    {
+      "label": "Guide_Attack_Msg",
+      "en": "Attack with your equipped weapon.",
+      "tr": "Kuşandığın silahla saldır."
+    },
+    {
+      "label": "Guide_SpinAtack",
+      "en": "Charged Attacks",
+      "tr": "Güçlü Saldırı"
+    },
+    {
+      "label": "Guide_SpinAtack_Msg",
+      "en": "Prepare and unleash a powerful attack.",
+      "tr": "Güç toplayıp yıkıcı bir saldırı gerçekleştir."
+    },
+    {
+      "label": "Guide_SpinAtack_Sub00",
+      "en": "Build power",
+      "tr": "Güç topla"
+    },
+    {
+      "label": "Guide_SpinAtack_Sub01",
+      "en": "Release",
+      "tr": "Bırak"
+    },
+    {
+      "label": "Guide_Pause",
+      "en": "Open Inventory",
+      "tr": "Envanteri Aç"
+    },
+    {
+      "label": "Guide_Pause_Msg",
+      "en": "Equip weapons, armor, and other gear here.",
+      "tr": "Silah, zırh ve diğer teçhizatları buradan kuşan."
+    },
+    {
+      "label": "Guide_Attention",
+      "en": "Lock on",
+      "tr": "Kilitlen"
+    },
+    {
+      "label": "Guide_Attention_Msg",
+      "en": "Effective for targeting.",
+      "tr": "Hedef almak için etkilidir."
+    },
+    {
+      "label": "Guide_Attention_Sub00",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_Bow",
+      "en": "Attack with Bow",
+      "tr": "Yayla Saldır"
+    },
+    {
+      "label": "Guide_Bow_Msg",
+      "en": "Equip a bow to attack enemies from afar.",
+      "tr": "Düşmanlara uzaktan saldırmak için yay kuşan."
+    },
+    {
+      "label": "Guide_Bow_Sub00",
+      "en": "Draw bow",
+      "tr": "Yayı ger"
+    },
+    {
+      "label": "Guide_Bow_Sub01",
+      "en": "Release to fire",
+      "tr": "Atmak için bırak"
+    },
+    {
+      "label": "Guide_Quest",
+      "en": "Open Adventure Log",
+      "tr": "Macera Günlüğünü Aç"
+    },
+    {
+      "label": "Guide_Quest_Msg",
+      "en": "Your adventures will be detailed here.",
+      "tr": "Maceralarının ayrıntıları burada yer alır."
+    },
+    {
+      "label": "Guide_Shield",
+      "en": "Raise Your Shield",
+      "tr": "Kalkanını Kaldır"
+    },
+    {
+      "label": "Guide_Shield_Msg",
+      "en": "Block when using a one-handed weapon.",
+      "tr": "Tek elli silah kullanırken saldırıları engelle."
+    },
+    {
+      "label": "Guide_Shield_Sub00",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_Scope",
+      "en": "The Scope and Pins",
+      "tr": "Dürbün ve İşaretler"
+    },
+    {
+      "label": "Guide_Scope_Msg",
+      "en": "View distant things and mark them with pins.",
+      "tr": "Uzakları incele ve işaret iğneleriyle belirle."
+    },
+    {
+      "label": "Guide_Scope_Sub00",
+      "en": "Press",
+      "tr": "Bas"
+    },
+    {
+      "label": "Guide_Scope_Sub01",
+      "en": "Place a pin",
+      "tr": "İşaret koy"
+    },
+    {
+      "label": "Guide_GurdJust",
+      "en": "Perfect Guard",
+      "tr": "Kusursuz Savunma"
+    },
+    {
+      "label": "Guide_GurdJust_Msg",
+      "en": "Parry at the right time to knock an enemy back.",
+      "tr": "Doğru anda savuşturarak düşmanı geri savur."
+    },
+    {
+      "label": "Guide_GurdJust_Sub00",
+      "en": "Ready shield",
+      "tr": "Kalkan tut"
+    },
+    {
+      "label": "Guide_GurdJust_Sub01",
+      "en": "Parry",
+      "tr": "Savuştur"
+    },
+    {
+      "label": "Guide_BackStep",
+      "en": "Backflip",
+      "tr": "Geri Takla"
+    },
+    {
+      "label": "Guide_BackStep_Msg",
+      "en": "Dodge enemy attacks by flipping backward.",
+      "tr": "Geriye takla atarak düşman saldırılarından sıyrıl."
+    },
+    {
+      "label": "Guide_BackStep_Sub00",
+      "en": "Target enemy",
+      "tr": "Hedef al"
+    },
+    {
+      "label": "Guide_BackStep_Sub01",
+      "en": "Backpedal",
+      "tr": "Geri çekil"
+    },
+    {
+      "label": "Guide_BackStep_Sub02",
+      "en": "Jump",
+      "tr": "Zıpla"
+    },
+    {
+      "label": "Guide_SideStep",
+      "en": "Side Hop",
+      "tr": "Yana Sıçrama"
+    },
+    {
+      "label": "Guide_SideStep_Msg",
+      "en": "Dodge enemy attacks by hopping sideways.",
+      "tr": "Yana sıçrayarak düşman saldırılarından sıyrıl."
+    },
+    {
+      "label": "Guide_SideStep_Sub00",
+      "en": "Target enemy",
+      "tr": "Hedef al"
+    },
+    {
+      "label": "Guide_SideStep_Sub01",
+      "en": "Strafe",
+      "tr": "Yana yürü"
+    },
+    {
+      "label": "Guide_SideStep_Sub02",
+      "en": "Jump",
+      "tr": "Zıpla"
+    },
+    {
+      "label": "Guide_JumpAtack",
+      "en": "Jump Slash",
+      "tr": "Zıplayarak Kesiş"
+    },
+    {
+      "label": "Guide_JumpAtack_Msg",
+      "en": "Attack from above and do splash damage.",
+      "tr": "Yukarıdan saldırıp çevreye alan hasarı ver."
+    },
+    {
+      "label": "Guide_JumpAtack_Sub00",
+      "en": "In midair",
+      "tr": "Havadayken"
+    },
+    {
+      "label": "Guide_SandSeal",
+      "en": "Sand-Seal Surfing",
+      "tr": "Kum Foku Sörfü"
+    },
+    {
+      "label": "Guide_SandSeal_Msg",
+      "en": "You will need to equip a shield before riding.",
+      "tr": "Binmeden önce bir kalkan kuşanman gerekir."
+    },
+    {
+      "label": "Guide_SandSeal_Sub00",
+      "en": "Steer",
+      "tr": "Yön ver"
+    },
+    {
+      "label": "Guide_SandSeal_Sub01",
+      "en": "Let go",
+      "tr": "Bırak"
+    },
+    {
+      "label": "Guide_SandSeal_Sub02",
+      "en": "Dash",
+      "tr": "Atıl"
+    },
+    {
+      "label": "Guide_PadMenu",
+      "en": "Check Sheikah Slate",
+      "tr": "Sheikah Tableti'ne Bak"
+    },
+    {
+      "label": "Guide_PadMenu_Msg",
+      "en": "Access your Sheikah Slate.",
+      "tr": "Sheikah Tableti'ne eriş."
+    },
+    {
+      "label": "Guide_amiibo",
+      "en": "Use amiibo",
+      "tr": "amiibo Kullan"
+    },
+    {
+      "label": "Guide_amiibo_Msg",
+      "en": "Touch an amiibo to the NFC touchpoint.",
+      "tr": "NFC temas noktasına bir amiibo dokundur."
+    },
+    {
+      "label": "Guide_Whistle",
+      "en": "Whistle",
+      "tr": "Islık Çal"
+    },
+    {
+      "label": "Guide_Whistle_Msg",
+      "en": "Call your horse or other companion to you.",
+      "tr": "Atını veya diğer yoldaşını yanına çağır."
+    },
+    {
+      "label": "Guide_SystemMenu",
+      "en": "Open System Menu",
+      "tr": "Sistem Menüsünü Aç"
+    },
+    {
+      "label": "Guide_SystemMenu_Msg",
+      "en": "Check controls, save, or adjust game options.",
+      "tr": "Kontrolleri gör, kaydet veya ayarları düzenle."
+    },
+    {
+      "label": "Guide_ItemUse",
+      "en": "Use Rune",
+      "tr": "Rün Kullan"
+    },
+    {
+      "label": "Guide_ItemUse_Msg",
+      "en": "Use selected rune from your Sheikah Slate.",
+      "tr": "Sheikah Tableti'nden seçili rünü kullan."
+    },
+    {
+      "label": "Guide_ShortCutSword",
+      "en": "Change Weapon",
+      "tr": "Silah Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutSword_Msg",
+      "en": "You can switch weapons quickly.",
+      "tr": "Silahları hızlıca değiştirebilirsin."
+    },
+    {
+      "label": "Guide_ShortCutSword_Sub00",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_ShortCutSword_Sub01",
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutShield",
+      "en": "Change Shield",
+      "tr": "Kalkan Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutShield_Msg",
+      "en": "You can switch shields quickly.",
+      "tr": "Kalkanları hızlıca değiştirebilirsin."
+    },
+    {
+      "label": "Guide_ShortCutShield_Sub00",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_ShortCutShield_Sub01",
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutBow",
+      "en": "Change Bow",
+      "tr": "Yay Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutBow_Msg",
+      "en": "You can switch bows quickly.",
+      "tr": "Yayları hızlıca değiştirebilirsin."
+    },
+    {
+      "label": "Guide_ShortCutBow_Sub00",
+      "en": "Draw bow",
+      "tr": "Yayı ger"
+    },
+    {
+      "label": "Guide_ShortCutBow_Sub01",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_ShortCutBow_Sub02",
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutArrow",
+      "en": "Change Arrows",
+      "tr": "Ok Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutArrow_Msg",
+      "en": "You can switch arrows quickly.",
+      "tr": "Okları hızlıca değiştirebilirsin."
+    },
+    {
+      "label": "Guide_ShortCutArrow_Sub00",
+      "en": "Draw bow",
+      "tr": "Yayı ger"
+    },
+    {
+      "label": "Guide_ShortCutArrow_Sub01",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_ShortCutArrow_Sub02",
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutItem",
+      "en": "Change Runes",
+      "tr": "Rün Değiştir"
+    },
+    {
+      "label": "Guide_ShortCutItem_Msg",
+      "en": "You can switch runes quickly.",
+      "tr": "Rünleri hızlıca değiştirebilirsin."
+    },
+    {
+      "label": "Guide_ShortCutItem_Sub00",
+      "en": "Press and hold",
+      "tr": "Basılı tut"
+    },
+    {
+      "label": "Guide_ShortCutItem_Sub01",
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    {
+      "label": "Guide_Throw",
+      "en": "Throw Weapon",
+      "tr": "Silah Fırlat"
+    },
+    {
+      "label": "Guide_Throw_Msg",
+      "en": "You can throw the weapon in your hand.",
+      "tr": "Elindeki silahı fırlatabilirsin."
+    },
+    {
+      "label": "Guide_Throw_Sub00",
+      "en": "Aim (Hold)",
+      "tr": "Nişan al (Tut)"
+    },
+    {
+      "label": "Guide_Throw_Sub01",
+      "en": "Throw (Release)",
+      "tr": "Fırlat (Bırak)"
+    }
+  ]
+}

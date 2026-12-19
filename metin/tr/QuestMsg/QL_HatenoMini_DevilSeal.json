@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_HatenoMini_DevilSeal.msbt",
+  "entries": [
+    {
+      "label": "QL_HatenoMini_DevilSeal_Name",
+      "en": "The Statue's Bargain",
+      "tr": "Heykelin Pazarlığı"
+    },
+    {
+      "label": "QL_HatenoMini_DevilSeal_Desc",
+      "en": "The horned statue in Hateno Village told you\nto increase either your {{0:3:0000}}Heart Containers{{0:3:FFFF}} or\nyour {{0:3:0000}}Stamina Vessel {{0:3:FFFF}}by one and come back.",
+      "tr": "Hateno Köyü'ndeki boynuzlu heykel, ya {{0:3:0000}}Kalp\nKaplarını{{0:3:FFFF}} ya da {{0:3:0000}}Dayanıklılık Kabını{{0:3:FFFF}} bir adet\nartırıp geri gelmeni söyledi."
+    },
+    {
+      "label": "QL_HatenoMini_DevilSeal_GiveUtsuwa",
+      "en": "The horned statue in Hateno Village took one\nof your containers!\n\nThe only thing to do is {{0:3:0000}}talk{{0:3:FFFF}} to him and try to\nconvince him to give it back.",
+      "tr": "Hateno Köyü'ndeki boynuzlu heykel kaplarından\nbirini aldı!\n\nYapabileceğin tek şey onunla {{0:3:0000}}konuşup{{0:3:FFFF}} geri\nvermesi için ikna etmeye çalışmak."
+    },
+    {
+      "label": "QL_HatenoMini_DevilSeal_Finish",
+      "en": "You persuaded the horned statue to return your\ncontainer. Now you can exchange containers\nfor a small cost.\n\nThe horned statue will buy a Heart Container or\nStamina Vessel for 100 rupees and sell your\nchoice afterward for 120 rupees.",
+      "tr": "Boynuzlu heykeli kabını geri vermeye ikna\nettin. Artık küçük bir ücret karşılığında\nkaplarını takas edebilirsin.\n\nBoynuzlu heykel, bir Kalp Kabı ya da\nDayanıklılık Kabı için 100 rupi ödüyor ve\nardından seçtiğin kabı 120 rupiye satıyor."
+    }
+  ]
+}

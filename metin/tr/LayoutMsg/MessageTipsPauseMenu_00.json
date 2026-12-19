@@ -1,0 +1,155 @@
+{
+  "file": "LayoutMsg/MessageTipsPauseMenu_00.msbt",
+  "entries": [
+    {
+      "label": "0001",
+      "en": "Press {{1:7:0ACD}} on an active\nquest to display its\n{{0:3:0000}}waypoints {{0:3:FFFF}}on the map.",
+      "tr": "Etkin bir görevde {{1:7:0ACD}} düğmesine\nbasarak {{0:3:0000}}hedef işaretlerini{{0:3:FFFF}}\nharitada gösterebilirsin."
+    },
+    {
+      "label": "0002",
+      "en": "{{0:3:0000}}Hero's Path mode{{0:3:FFFF}} unlocked.\nPress {{1:7:26CD}} on the map screen to\nsee your journey's path thus far.",
+      "tr": "{{0:3:0000}}Kahramanın Yolu modu{{0:3:FFFF}} açıldı.\nHarita ekranında {{1:7:26CD}} düğmesine\nbasarak şimdiye kadarki yolunu gör."
+    },
+    {
+      "label": "0003",
+      "en": "Finished sending to\n{{1:7:27CD}} ZELDA NOTES.",
+      "tr": "{{1:7:27CD}} ZELDA NOTES'a\ngönderim tamamlandı."
+    },
+    {
+      "label": "0004",
+      "en": "{{1:7:27CD}} Health restored, \ntemporarily increasing\nmaximum hearts.",
+      "tr": "{{1:7:27CD}} Can yenilendi ve\nmaksimum kalp sayısı\ngeçici olarak arttı."
+    },
+    {
+      "label": "0005",
+      "en": "{{1:7:27CD}} Stamina restored,\ntemporarily increasing\nmaximum stamina.",
+      "tr": "{{1:7:27CD}} Dayanıklılık yenilendi ve\nmaksimum dayanıklılık\ngeçici olarak arttı."
+    },
+    {
+      "label": "0006",
+      "en": "{{1:7:27CD}} Restored the durability\nof all of your weapons.",
+      "tr": "{{1:7:27CD}} Tüm silahlarının\ndayanıklılığı yenilendi."
+    },
+    {
+      "label": "0007",
+      "en": "{{1:7:27CD}} Restored the durability\nof all of your bows.",
+      "tr": "{{1:7:27CD}} Tüm yaylarının\ndayanıklılığı yenilendi."
+    },
+    {
+      "label": "0008",
+      "en": "{{1:7:27CD}} Restored the durability\nof all of your shields.",
+      "tr": "{{1:7:27CD}} Tüm kalkanlarının\ndayanıklılığı yenilendi."
+    },
+    {
+      "label": "0009",
+      "en": "{{1:7:27CD}} Hearty meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Doyurucu yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0010",
+      "en": "{{1:7:27CD}} Energizing food\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Canlandırıcı yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0011",
+      "en": "{{1:7:27CD}} Enduring meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Zinde yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0012",
+      "en": "{{1:7:27CD}} Fireproof elixir\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Yanmaz iksir\netkisi devreye girdi."
+    },
+    {
+      "label": "0013",
+      "en": "{{1:7:27CD}} Chilly meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Serinletici yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0014",
+      "en": "{{1:7:27CD}} Spicy meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Baharatlı yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0015",
+      "en": "{{1:7:27CD}} Electro meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Elektrikli yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0016",
+      "en": "{{1:7:27CD}} Mighty meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Güçlü yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0017",
+      "en": "{{1:7:27CD}} Tough meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Sağlam yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0018",
+      "en": "{{1:7:27CD}} Hasty meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Hızlı yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0019",
+      "en": "{{1:7:27CD}} Sneaky meal\nhas taken effect.",
+      "tr": "{{1:7:27CD}} Sessiz yemek\netkisi devreye girdi."
+    },
+    {
+      "label": "0020",
+      "en": "{{1:7:27CD}} Restored the durability\nof all of your equipment.",
+      "tr": "{{1:7:27CD}} Tüm ekipmanlarının\ndayanıklılığı yenilendi."
+    },
+    {
+      "label": "0021",
+      "en": "{{1:7:27CD}} Unable to withdraw\nbecause your pouch is full.",
+      "tr": "{{1:7:27CD}} Çantan dolu olduğu için\neşya alınamadı."
+    },
+    {
+      "label": "0022",
+      "en": "{{1:7:27CD}} There were no items\nto withdraw.",
+      "tr": "{{1:7:27CD}} Alınacak eşya\nbulunamadı."
+    },
+    {
+      "label": "0023",
+      "en": "{{1:7:27CD}} Withdrawal complete.",
+      "tr": "{{1:7:27CD}} Eşya alma tamamlandı."
+    },
+    {
+      "label": "0024",
+      "en": "{{1:7:27CD}} Unable to deposit items\nbecause your item box is full.",
+      "tr": "{{1:7:27CD}} Eşya kutun dolu olduğu için\neşya bırakılamadı."
+    },
+    {
+      "label": "0025",
+      "en": "Pictures in your album can be\nsent to {{1:7:27CD}} ZELDA NOTES.",
+      "tr": "Albümündeki fotoğraflar\n{{1:7:27CD}} ZELDA NOTES'a gönderilebilir."
+    },
+    {
+      "label": "0026",
+      "en": "You can use the Daily Bonus\nand Item Sharing features\nfrom {{1:7:27CD}} ZELDA NOTES.",
+      "tr": "{{1:7:27CD}} ZELDA NOTES üzerinden\nGünlük Bonus ve Eşya Paylaşımı\nözelliklerini kullanabilirsin."
+    },
+    {
+      "label": "0027",
+      "en": "You can change the setting for\n{{1:7:27CD}} ZELDA NOTES in Options.",
+      "tr": "{{1:7:27CD}} ZELDA NOTES ayarını\nSeçenekler'den değiştirebilirsin."
+    },
+    {
+      "label": "0028",
+      "en": "{{1:7:27CD}} You can only deposit\n10 items per day.",
+      "tr": "{{1:7:27CD}} Günde en fazla\n10 eşya bırakabilirsin."
+    },
+    {
+      "label": "0029",
+      "en": "Unable to complete deposit.\nPlease open {{1:7:27CD}} ZELDA NOTES.",
+      "tr": "Eşya bırakma tamamlanamadı.\nLütfen {{1:7:27CD}} ZELDA NOTES'u aç."
+    },
+    {
+      "label": "0030",
+      "en": "{{1:7:27CD}} Rupees withdrawn.",
+      "tr": "{{1:7:27CD}} Rupiler alındı."
+    }
+  ]
+}

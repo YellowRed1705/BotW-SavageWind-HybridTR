@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_006.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B00}}Hrm...{{5:0}} What's that word? It's on the\ntip of my tongue, but I just can't think\nof it...\nIt starts with L...{{5:1}}ends in K...{{5:1}}\nWhat is it, though...{{1:8:000030004E00700063005F0041007300730061007300730069006E005F003000300036005F00430068006F006900630065003000010030004E00700063005F0041007300730061007300730069006E005F003000300036005F00430068006F006900630065003100020030004E00700063005F0041007300730061007300730069006E005F003000300036005F00430068006F006900630065003200030000000004}}",
+      "tr": "{{3:1:0B00}}Hım...{{5:0}} Neydi o kelime? Dilimin\nucunda ama bir türlü çıkaramıyorum...\n\nL ile başlıyor...{{5:1}} K ile bitiyor...{{5:1}}\nNeydi acaba...{{1:8:000030004E00700063005F0041007300730061007300730069006E005F003000300036005F00430068006F006900630065003000010030004E00700063005F0041007300730061007300730069006E005F003000300036005F00430068006F006900630065003100020030004E00700063005F0041007300730061007300730069006E005F003000300036005F00430068006F006900630065003200030000000004}}"
+    },
+    {
+      "label": "0000",
+      "en": "Lurk?",
+      "tr": "Layık?"
+    },
+    {
+      "label": "0001",
+      "en": "Lick?",
+      "tr": "Lastik?"
+    },
+    {
+      "label": "0002",
+      "en": "Leek?",
+      "tr": "Leylek?"
+    },
+    {
+      "label": "0003",
+      "en": "Link?",
+      "tr": "Link?"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0019}}Isn't that when you kinda sneak around\nand listen in on others? I think it is...{{5:0}}\nThe word sounds like that too...\nNot the word I was thinking of, though.",
+      "tr": "{{3:1:0019}}Bir şeye değer olmak, hak etmek\nanlamında değil mi o? Sanırım öyle...{{5:0}}\nSesi de benziyor gerçi...\nAma aklımdaki kelime bu değil."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0019}}Oh, that word... That's when you use\nyour tongue to taste something, right?{{5:1}}\nYeah... \"Lick.\" Hrm.\nNot the word I wanted, though.",
+      "tr": "{{3:1:0019}}Ha, o kelime... Hani çekince uzayan\nesnek şey, değil mi?{{5:1}}\nEvet... 'Lastik.' Hım.\nAradığım kelime bu değil ama."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:080E}}Ooh, the long vegetable! Wait... Is it a\nvegetable? I actually don't know.\n\n{{3:1:0001}}Regardless, not the word I was\nlooking for.",
+      "tr": "{{3:1:080E}}Oo, şu uzun bacaklı kuş! Dur... Göçmen\nkuş muydu o? Aslında pek bilmiyorum.\n\n{{3:1:0001}}Her neyse, aradığım kelime bu\ndeğil."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0108}}Oh, right...{{5:0}} The Hylian Champion, or\nso I've heard...somewhere...\n\nThat's you, right? {{5:0}}You're Link.",
+      "tr": "{{3:1:0108}}Ha, doğru...{{5:0}} Hylian Şampiyonu, ya da\nbir yerlerden öyle duymuştum...\n\nO sensin, değil mi? {{5:0}}Sen Link'sin."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:010A}}Yes... We meet again, Link.",
+      "tr": "{{3:1:010A}}Evet... Yine karşılaştık, Link."
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Lay down your life!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Canını teslim et!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Begone, enemy of my master!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Yok ol, ustamın düşmanı!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0ECD}}What was it...",
+      "tr": "{{4:1:0ECD}}Neydi acaba..."
+    }
+  ]
+}

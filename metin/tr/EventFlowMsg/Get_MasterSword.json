@@ -1,0 +1,75 @@
+{
+  "file": "EventFlowMsg/Get_MasterSword.msbt",
+  "entries": [
+    {
+      "label": "Deku_Talk00",
+      "en": "{{4:1:07CD}}If you hope to pull the sword from its\nresting place, you must use your true\nstrength.\nLet us see whether or not you currently\npossess said power.",
+      "tr": "{{4:1:07CD}}Kılıcı uyuduğu yerden çekip çıkarmak\nistiyorsan gerçek gücünü kullanmalısın.\n\nBakalım bu güce şu an sahip misin,\ngörelim."
+    },
+    {
+      "label": "Deku_Talk01",
+      "en": "{{4:1:0ACD}}The sword cares not for your physical\nmight. It is moved by what lies within.\n\nIt cuts through bravado and superficial\nenhancements. Only true strength can\ndraw it from its resting place.\nThe only way to know if you have what\nit takes...{{5:1}}is to try.",
+      "tr": "{{4:1:0ACD}}Kılıç, bedensel kuvvetine aldırış etmez.\nOnu harekete geçiren, içindeki güçtür.\n\nGösterişi ve yapay takviyeleri kesip atar.\nOnu yatağından yalnızca gerçek güç\nçıkarabilir.\nBuna layık olup olmadığını anlamanın tek\nyolu...{{5:1}}denemektir."
+    },
+    {
+      "label": "Deku_Cancel00",
+      "en": "{{4:1:0ACD}}A hundred years ago, you would have\nbeen able to pull out the sword easily.\nYou have grown weak.\nYou must find a way to become stronger.{{5:1}}\n{{4:1:08CD}}Ho ho ho...",
+      "tr": "{{4:1:0ACD}}Yüz yıl önce olsaydı kılıcı kolayca\nçekip çıkarabilirdin.\nZayıf düşmüşsün.\nGüçlenmenin bir yolunu bulmalısın.{{5:1}}\n{{4:1:08CD}}Ho ho ho..."
+    },
+    {
+      "label": "Deku_Cancel01",
+      "en": "{{4:1:0ACD}}It would seem you still lack the\nnecessary strength for this task. \nYou must recommit to your training.",
+      "tr": "{{4:1:0ACD}}Görünüşe göre bu iş için gereken güce\nhala sahip değilsin.\nTalimlerine yeniden sarılmalısın."
+    },
+    {
+      "label": "Deku_Cancel01_2",
+      "en": "...However, you were quite close this\ntime.{{5:1}} {{4:1:08CD}}Ho ho ho...",
+      "tr": "...Ancak bu sefer epey yaklaşmıştın.{{5:1}}\n{{4:1:08CD}}Ho ho ho..."
+    },
+    {
+      "label": "Deku_Cancel02",
+      "en": "{{4:1:07CD}}Ho ho ho...{{5:1}} Why so fearful?\n\n\nYour strength is greater now than it was\na century ago. All you need now is the\ndetermination to succeed.",
+      "tr": "{{4:1:07CD}}Ho ho ho...{{5:1}} Neden bu kadar çekindin?\n\n\nGücün artık yüz yıl öncesinden bile fazla.\nTek ihtiyacın olan, başarma kararlılığı."
+    },
+    {
+      "label": "Deku_Cancel03",
+      "en": "{{4:1:0ECD}}You still lack the necessary strength.{{5:1}}\nBut it doesn't look like you lack for\ntraining. No...\nPerhaps you imagine...{{5:1}}that the\ncontainers given to you by the statues\nof the Goddess cannot be changed?\nVisit Hateno Village in the southeast of\nHyrule. There you will find one who\ntrades in such containers.\nThough...he is a bit wicked...{{5:1}}\n{{4:1:08CD}}Ho ho ho...",
+      "tr": "{{4:1:0ECD}}Gereken güce hala sahip değilsin.{{5:1}}\nAma talim eksiğin var gibi de görünmüyor.\nHayır...\nYoksa Tanrıça heykellerinin sana verdiği\nkapların değiştirilemeyeceğini mi...{{5:1}}\nsanıyorsun?\nHyrule'un güneydoğusundaki Hateno Köyü'ne\nuğra. Orada bu kapların takasını yapan\nbirini bulacaksın.\nGerçi... biraz uğursuz biridir...{{5:1}}\n{{4:1:08CD}}Ho ho ho..."
+    },
+    {
+      "label": "Deku_Cancel04",
+      "en": "{{4:1:09CD}}You still lack the necessary strength.{{5:1}}\nBut it doesn't look like you lack for\ntraining. No...\nOffer a statue of the Goddess your\nSpirit Orbs, and try increasing the hearts\nthat make up your true strength.",
+      "tr": "{{4:1:09CD}}Gereken güce hala sahip değilsin.{{5:1}}\nAma talim eksiğin var gibi de görünmüyor.\nHayır...\nRuh Kürelerini bir Tanrıça heykeline sun\nve gerçek gücünü oluşturan kalplerini\nartırmayı dene."
+    },
+    {
+      "label": "Deku_Cancel05",
+      "en": "{{4:1:03CD}}You think you can pull out the sword\nwhile suffering such injuries?! Heal your\nwounds first, or you stand no chance.",
+      "tr": "{{4:1:03CD}}Böyle yaralarla kılıcı çekip\nçıkarabileceğini mi sanıyorsun?!\nÖnce yaralarını sar, yoksa hiç şansın yok."
+    },
+    {
+      "label": "Deku_Cancel06",
+      "en": "{{4:1:08CD}}Ho ho...\n\n\nWhy so fearful?{{5:1}} Come back and try again\nonce you've found your determination.",
+      "tr": "{{4:1:08CD}}Ho ho...\n\n\nNeden bu kadar çekindin?{{5:1}} Kararlılığını\ntopladığında geri gel ve yeniden dene."
+    },
+    {
+      "label": "Deku_FirstFailure01",
+      "en": "{{4:1:0ECD}}You would have lost your life if you\nhadn't released your grip on the sword...",
+      "tr": "{{4:1:0ECD}}Kılıcı bırakmasaydın canından olacaktın..."
+    },
+    {
+      "label": "Deku_FirstFailure02",
+      "en": "Prepare before you try again...for I will\nnot stay your hand partway through\nthe next time.",
+      "tr": "Yeniden denemeden önce iyice hazırlan...\nÇünkü bir dahaki sefere elini yarı yolda\ndurdurmayacağım."
+    },
+    {
+      "label": "Deku_Finish01",
+      "en": "{{4:1:0ECD}}That blade has a name... {{5:1}}\nIt is the {{0:3:0200}}Master Sword{{0:3:FFFF}}.\n\nWhen used against {{0:3:0000}}Calamity Ganon{{0:3:FFFF}} or\nthose tainted by his Malice, it{{0:3:0200}} {{0:3:FFFF}}will \nbecome suffused with holy light...\nAt such times, the true power of the\nsword will manifest...{{4:1:09CD}}but be warned.\nDo not rely too much on its power.\nIf you wield it without need, its power\nwill be exhausted and it will no longer\nbe of use to you.\n...Should this happen, you must wait for\nthe sword to recover.\n\nIt would be rash to rely on this sword\nalone to defeat Ganon...{{5:1}} I suggest you\nfree the Divine Beasts before facing him.",
+      "tr": "{{4:1:0ECD}}O kılıcın bir adı vardır... {{5:1}}\nO, {{0:3:0200}}Usta Kılıç'tır{{0:3:FFFF}}.\n\n{{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} veya onun Kötülüğüyle\nkirlenmiş olanlara karşı kullanıldığında\n{{0:3:0200}}kutsal bir ışıkla{{0:3:FFFF}} dolar...\nİşte o an kılıcın gerçek gücü ortaya\nçıkar...{{4:1:09CD}}ama dikkatli ol.\nGücüne aşırı bel bağlama.\nGereksiz yere savurursan gücü tükenir ve\nartık işine yaramaz hale gelir.\n\n...Böyle bir şey olursa kılıcın kendini\ntoplamasını beklemelisin.\n\nGanon'u yenmek için tek başına bu kılıca\ngüvenmek akılsızlık olur...{{5:1}} Karşısına\nçıkmadan İlahi Canavarları özgür bırak."
+    },
+    {
+      "label": "Deku_Finish02",
+      "en": "{{4:1:0ECD}}That blade has a name... {{5:1}}\nIt is the {{0:3:0200}}Master Sword{{0:3:FFFF}}.\n\nWhen used against {{0:3:0000}}Calamity Ganon{{0:3:FFFF}} or\nthose tainted by his Malice, it{{0:3:0200}} {{0:3:FFFF}}will \nbecome suffused with holy light...\nAt such times, the true power of the\nsword will manifest...{{4:1:09CD}}but be warned.\nDo not rely too much on its power.\nIf you wield it without need, its power\nwill be exhausted and it will no longer\nbe of use to you.\n...Should this happen, you must wait for\nthe sword to recover.\n\n{{4:1:07CD}}It was your partner a century ago...\nUse it with care... And wield it bravely\nfor the one who waits for you...",
+      "tr": "{{4:1:0ECD}}O kılıcın bir adı vardır... {{5:1}}\nO, {{0:3:0200}}Usta Kılıç'tır{{0:3:FFFF}}.\n\n{{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} veya onun Kötülüğüyle\nkirlenmiş olanlara karşı kullanıldığında\n{{0:3:0200}}kutsal bir ışıkla{{0:3:FFFF}} dolar...\nİşte o an kılıcın gerçek gücü ortaya\nçıkar...{{4:1:09CD}}ama dikkatli ol.\nGücüne aşırı bel bağlama.\nGereksiz yere savurursan gücü tükenir ve\nartık işine yaramaz hale gelir.\n\n...Böyle bir şey olursa kılıcın kendini\ntoplamasını beklemelisin.\n\n{{4:1:07CD}}Yüz yıl önce senin yoldaşındı...\nOnu özenle kullan... Ve seni bekleyen\no kişi için cesurca savur..."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_gerudovalley001.msbt",
+  "entries": [
+    {
+      "label": "Talk_0001",
+      "en": "{{3:1:0000}}I knew you'd be back.{{5:2}} Run a stable as\nlong as I have and you can tell which\nfolks will be repeat customers.\nSo did you bring me the stuff?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Döneceğini biliyordum.{{5:2}} Benim kadar uzun\nsüre ahır işletirsen kimin yeniden\ngeleceğini şıp diye anlarsın.\nEe, malı getirdin mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Here you go.",
+      "tr": "Buyur."
+    },
+    {
+      "label": "0001",
+      "en": "I don't have enough.",
+      "tr": "Yeterince yok."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0000}}Hey...",
+      "tr": "{{3:1:0000}}Hey..."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{0:2:5000}}{{4:1:1FCD}}Zzzz... Zzzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:1FCD}}Zzzz... Zzzz...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0109}}Heh, I knew you'd be good for it. {{5:0}}Is this\nall you brought, though?{{0:4}}You're not...{{5:1}}holding out on me, are you?{{1:4:080009000001}}",
+      "tr": "{{3:1:0109}}Heh, sözünün eri olduğunu biliyordum.\n{{5:0}}Hepsi bu kadar mı ama?{{0:4}}Benden bir şey...{{5:1}} saklamıyorsun,\ndeğil mi?{{1:4:080009000001}}"
+    },
+    {
+      "label": "0008",
+      "en": "I have more.",
+      "tr": "Daha var."
+    },
+    {
+      "label": "0009",
+      "en": "That's all I have.",
+      "tr": "Hepsi bu kadar."
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0109}}Heh heh.{{5:0}} If there's one thing I've learned\nafter running this stable all these years,\nit's how to read people.\nThere's no point in trying to keep\nanything from me.{{5:0}} Go ahead and show\nme what you've got.",
+      "tr": "{{3:1:0109}}Heh heh.{{5:0}} Bunca yıl bu ahırı işletirken\nbir şey öğrendiysem o da insanları\nokumaktır.\nBenden bir şey saklamanın alemi yok.{{5:0}}\nHadi göster bakalım elindekileri."
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0004}}I will only take them in bulk, in units\nof {{0:3:0000}}55{{0:3:FFFF}} each. That's a good number, eh?\n\nTake your time getting some. {{5:0}}\nI'll be waiting here, heh heh.",
+      "tr": "{{3:1:0004}}Sadece toptan, {{0:3:0000}}55'er{{0:3:FFFF}} tane alırım.\nGüzel sayı, değil mi?\n\nAcelen yok, topla gel. {{5:0}}\nBurada bekliyorum, heh heh."
+    }
+  ]
+}

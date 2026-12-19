@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_023.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:070B}}An adventurer!{{5:0}} And you've saved me!\nHow very appropriate!",
+      "tr": "{{3:1:070B}}Bir maceracı!{{5:0}} Ve beni kurtardın!\nNe kadar da yerinde oldu!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:070B}}Thank you!{{5:0}} It's so nice to see an\nadventurer on an actual adventure!",
+      "tr": "{{3:1:070B}}Teşekkürler!{{5:0}} Gerçek bir macerada olan\nbir maceracı görmek ne güzel!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0700}}That was a narrow escape!",
+      "tr": "{{3:1:0700}}Kıl payı kurtulduk!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0112}}They say a little bit of danger's all part of\nthe travel experience,{{5:0}} but that was really\nscary just now!",
+      "tr": "{{3:1:0112}}Azıcık tehlike yolculuğun tuzu biberidir\nderler{{5:0}} ama az önceki gerçekten çok\nkorkutucuydu!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0112}}My legs froze with fear when I saw\nthe danger I was in!",
+      "tr": "{{3:1:0112}}İçinde bulunduğum tehlikeyi görünce\nbacaklarım korkudan kilitlendi!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0520}}Now that things are a little bit safer\naround here, I should get on my way.",
+      "tr": "{{3:1:0520}}Etraf biraz daha güvenli olduğuna göre\nartık yoluma devam etsem iyi olur."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:032C}}Urgh...{{5:0}} I'm not cut out for battle...",
+      "tr": "{{3:1:032C}}Ögh...{{5:0}} Ben dövüşe göre değilim..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:032C}}Oh, my aching bones...{{5:0}} I feel like\nI've been trampled.",
+      "tr": "{{3:1:032C}}Ah, sızlayan kemiklerim...{{5:0}} Sanki\nüstümde tepinmişler gibi."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0012}}Phew...{{5:0}} I don't need another close call\nlike THAT in my life.",
+      "tr": "{{3:1:0012}}Oh...{{5:0}} Hayatımda BÖYLE bir tehlike\ndaha atlatmak istemiyorum."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:0520}}Shhh...{{5:0}} I don't think we're out of\nthe woods yet, and I don't want any\nmonsters hearing us...",
+      "tr": "{{3:1:0520}}Şşş...{{5:0}} Tehlike daha geçmedi galiba,\ncanavarların bizi duymasını istemem..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0520}}Careful now—there are {{0:3:0200}}Guardians {{0:3:FFFF}}on\nthe prowl!{{5:0}} We'll be in serious trouble\nif we don't get moving!",
+      "tr": "{{3:1:0520}}Dikkatli ol, etrafta {{0:3:0200}}Muhafızlar{{0:3:FFFF}} kol\ngeziyor!{{5:0}} Hemen hareket etmezsek\nbaşımız büyük derde girer!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0100}}Thank you, O brave adventurer!",
+      "tr": "{{3:1:0100}}Teşekkürler, ey cesur maceracı!"
+    },
+    {
+      "label": "Near00",
+      "en": "Lovely day!",
+      "tr": "Ne güzel bir gün!"
+    },
+    {
+      "label": "Near01",
+      "en": "Whoa there...",
+      "tr": "Çüş bakalım..."
+    },
+    {
+      "label": "Near02",
+      "en": "Now, now...",
+      "tr": "Sakin, sakin..."
+    },
+    {
+      "label": "Near03",
+      "en": "Shush...",
+      "tr": "Şşş..."
+    },
+    {
+      "label": "Near04",
+      "en": "Hush now. It's all right.",
+      "tr": "Sakin ol. Her şey yolunda."
+    },
+    {
+      "label": "MSG_Rane_00",
+      "en": "{{3:1:0100}}Hey there, adventurer!{{5:0}} You look like you\ncould use an adventure! If you head\nnortheast from here, you'll find Akkala.\n{{3:1:0000}}Do you have Akkala on your map? Look\nfor a lake in the shape of a skull.{{5:0}} If it's\nadventure you're after, look no further.",
+      "tr": "{{3:1:0100}}Hey, maceracı!{{5:0}} Macera arıyor gibi bir\nhalin var! Buradan kuzeydoğuya gidersen\nAkkala'ya varırsın.\n{{3:1:0000}}Haritanda Akkala var mı? Kafatası\nşeklinde bir göl ara.{{5:0}} Aradığın\nmaceraysa başka yere bakma."
+    },
+    {
+      "label": "MSG_Rane_00_1",
+      "en": "{{3:1:0000}}There's a region to the northeast of here\ncalled Akkala.{{5:0}} If you have a map, look for\na lake shaped like a skull. It's distinctive.",
+      "tr": "{{3:1:0000}}Buradan kuzeydoğuda Akkala diye bir\nbölge var.{{5:0}} Haritan varsa kafatası\nşeklinde bir göl ara. Çok belirgindir."
+    },
+    {
+      "label": "MSG_Rane_01",
+      "en": "{{3:1:0100}}Hey there, adventurer!{{5:0}} Were you\nconsidering a trip to Skull Lake?\n\n{{3:1:0000}}If you go, promise me you'll check out\nFang and Bone.{{5:0}} As shops go, it's\ndefinitely...interesting.",
+      "tr": "{{3:1:0100}}Hey, maceracı!{{5:0}} Kafatası Gölü'ne\ngitmeyi düşünüyor muydun?\n\n{{3:1:0000}}Gidersen Diş ve Kemik'e mutlaka uğra,\nsöz ver.{{5:0}} Dükkan dediğin... kesinlikle\nilginç bir yer."
+    },
+    {
+      "label": "MSG_Rane_01_1",
+      "en": "{{3:1:0000}}Were you considering a trip out to\nSkull Lake?{{5:0}}\n\nIf you go, promise me you'll check out\nFang and Bone. As shops go, it's\ndefinitely...interesting.",
+      "tr": "{{3:1:0000}}Kafatası Gölü'ne gitmeyi düşünüyor\nmuydun?{{5:0}}\n\nGidersen Diş ve Kemik'e mutlaka uğra,\nsöz ver. Dükkan olarak kesinlikle...\nilginç bir yer."
+    },
+    {
+      "label": "MSG_Rane_02",
+      "en": "{{3:1:0100}}Hey there, adventurer!{{5:1}} I'm on my way\nto Riverside Stable, a bit southwest\nfrom here.\n{{3:1:0000}}Southeast about the same distance from\nhere is Kakariko Village!{{5:1}} Check your map\nand you should find it easy enough.",
+      "tr": "{{3:1:0100}}Hey, maceracı!{{5:1}} Buradan biraz\ngüneybatıdaki Nehir Kenarı Ahırı'na\ngidiyorum.\n{{3:1:0000}}Aynı mesafede güneydoğuda ise Kakariko\nKöyü var!{{5:1}} Haritana bakarsan kolayca\nbulursun."
+    },
+    {
+      "label": "MSG_Rane_02_1",
+      "en": "{{3:1:0000}}I'm on my way to Riverside Stable, a bit\nsouthwest from here.{{5:1}}\n\nSoutheast about the same distance from\nhere is Kakariko Village! Check your map\nand you should find it easy enough.",
+      "tr": "{{3:1:0000}}Buradan biraz güneybatıdaki Nehir Kenarı\nAhırı'na gidiyorum.{{5:1}}\n\nAynı mesafede güneydoğuda ise Kakariko\nKöyü var! Haritana bakarsan kolayca\nbulursun."
+    },
+    {
+      "label": "MSG_Rane_03",
+      "en": "{{3:1:0100}}Hey there, adventurer! {{5:1}}It's quite a\njourney to the Riverside Stable from\nhere.\n{{3:1:0000}}You could walk there if you HAD to, but{{5:0}}\nif you want to be prepared, bring a\ndetailed map and a horse, at least.",
+      "tr": "{{3:1:0100}}Hey, maceracı! {{5:1}}Buradan Nehir Kenarı\nAhırı'na gitmek epey uzun yoldur.\n\n{{3:1:0000}}İlla gerekirse yürüyebilirsin ama{{5:0}}\nhazırlıklı olmak istiyorsan en azından\nayrıntılı bir harita ve bir at al."
+    },
+    {
+      "label": "MSG_Rane_03_1",
+      "en": "{{3:1:0000}}It's quite a journey to the\nRiverside Stable from here...\n\nYou could walk there if you HAD to, but{{5:0}}\nif you want to be prepared, bring a\ndetailed map and a horse, at least.",
+      "tr": "{{3:1:0000}}Buradan Nehir Kenarı Ahırı'na gitmek\nepey uzun yoldur...\n\nİlla gerekirse yürüyebilirsin ama{{5:0}}\nhazırlıklı olmak istiyorsan en azından\nayrıntılı bir harita ve bir at al."
+    },
+    {
+      "label": "MSG_Rane_04",
+      "en": "{{3:1:0000}}Hey there, adventurer! {{5:1}}You can probably\nget a pretty good price for any ore you\nsell.\nIf you've got some spare lying around,\nit's probably worth your while to sell\nit off{{5:0}} and pocket the rupees!",
+      "tr": "{{3:1:0000}}Hey, maceracı! {{5:1}}Elindeki cevherleri\nsatarsan epey iyi para eder.\n\nFazladan biriktirdiğin varsa satıp{{5:0}}\nrupileri cebe indirmeye değer!"
+    },
+    {
+      "label": "MSG_Rane_04_1",
+      "en": "{{3:1:0000}}You can probably get a pretty good price\nfor any ore you sell.\n\nIf you've got some spare lying around,\nit's probably worth your while to sell\nit off{{5:0}} and pocket the rupees!",
+      "tr": "{{3:1:0000}}Elindeki cevherleri satarsan epey iyi\npara eder.\n\nFazladan biriktirdiğin varsa satıp{{5:0}}\nrupileri cebe indirmeye değer!"
+    },
+    {
+      "label": "RetMSG_Rane_00",
+      "en": "{{3:1:0100}}Hey there, adventurer! A little word of\nadvice for you...\n\n{{3:1:0000}}If you're headed to Akkala,{{5:0}} you're gonna\nneed some basic equipment!\n\nDeath Mountain is just to the north of\nhere.{{5:0}} I'd recommend you head for its\nbase first and see about stocking up.",
+      "tr": "{{3:1:0100}}Hey, maceracı! Sana ufak bir tavsiye...\n\n\n{{3:1:0000}}Akkala'ya gidiyorsan{{5:0}} temel teçhizata\nihtiyacın olacak!\n\nÖlüm Dağı buranın hemen kuzeyinde.{{5:0}}\nÖnce eteklerine uğrayıp malzeme\ndepolamanı öneririm."
+    },
+    {
+      "label": "RetMSG_Rane_00_1",
+      "en": "{{3:1:0000}}If you're headed to Akkala,{{5:0}} you're gonna\nneed some basic equipment!\n\nDeath Mountain is just to the north of\nhere.{{5:0}} I'd recommend you head for its\nbase first and see about stocking up.",
+      "tr": "{{3:1:0000}}Akkala'ya gidiyorsan{{5:0}} temel teçhizata\nihtiyacın olacak!\n\nÖlüm Dağı buranın hemen kuzeyinde.{{5:0}}\nÖnce eteklerine uğrayıp malzeme\ndepolamanı öneririm."
+    },
+    {
+      "label": "RetMSG_Rane_01",
+      "en": "{{3:1:0100}}Hey there, adventurer! A word of\nwarning for you...\n\n{{3:1:0500}}You might get it into your head to go\ncheck out Hyrule Castle,{{5:0}} but I've never\nencountered a more dangerous place...\nIf you head there hoping to find treasure,{{5:0}}\nbe careful that you don't lose your life!",
+      "tr": "{{3:1:0100}}Hey, maceracı! Sana bir uyarı...\n\n\n{{3:1:0500}}Aklına Hyrule Kalesi'ne bakmak\ngelebilir{{5:0}} ama hayatımda bundan daha\ntehlikeli bir yer görmedim...\nHazine umuduyla oraya gidersen{{5:0}}\ncanından olmamaya dikkat et!"
+    },
+    {
+      "label": "RetMSG_Rane_01_1",
+      "en": "{{3:1:0510}}You might get it into your head to go\ncheck out Hyrule Castle,{{5:0}} but I've never\nencountered a more dangerous place...\nIf you head there hoping to find treasure,{{5:0}}\nbe careful that you don't lose your life!",
+      "tr": "{{3:1:0510}}Aklına Hyrule Kalesi'ne bakmak\ngelebilir{{5:0}} ama hayatımda bundan daha\ntehlikeli bir yer görmedim...\nHazine umuduyla oraya gidersen{{5:0}}\ncanından olmamaya dikkat et!"
+    },
+    {
+      "label": "RetMSG_Rane_02",
+      "en": "{{3:1:0100}}Hey there, adventurer! A little treasure\ntip for you...\n\n{{3:1:0000}}I've heard tell of a secret cave{{5:0}} on the\nwest side of Hyrule Castle!\n\nThere are many who've tried to get in\nthrough the cave to hunt for treasure,{{5:0}}\nbut there are none who have returned!",
+      "tr": "{{3:1:0100}}Hey, maceracı! Sana küçük bir hazine\ntüyosu...\n\n{{3:1:0000}}Hyrule Kalesi'nin batı tarafında{{5:0}}\ngizli bir mağara olduğunu duydum!\n\nHazine aramak için o mağaradan içeri\ngirmeyi deneyen çok olmuş{{5:0}} ama geri\ndönen hiç olmamış!"
+    },
+    {
+      "label": "RetMSG_Rane_02_1",
+      "en": "{{3:1:0000}}I've heard tell of a secret cave{{5:0}} on the\nwest side of Hyrule Castle!\n\nThere are many who've tried to get in\nthrough the cave to hunt for treasure,{{5:0}}\nbut there are none who have returned!",
+      "tr": "{{3:1:0000}}Hyrule Kalesi'nin batı tarafında{{5:0}}\ngizli bir mağara olduğunu duydum!\n\nHazine aramak için o mağaradan içeri\ngirmeyi deneyen çok olmuş{{5:0}} ama geri\ndönen hiç olmamış!"
+    },
+    {
+      "label": "RetMSG_Rane_03",
+      "en": "{{3:1:0100}}Hey there, adventurer! I've got a little\ninformation to share with you.\n\n{{3:1:0000}}I've heard of a secret way into Hyrule\nCastle.{{5:0}} You can find your way in through\nthe inlet behind the castle town.\nIt's just a rumor, mind you.{{5:1}} For all I\nknow, it's a story spread to catch out\nthieves trying to break in.",
+      "tr": "{{3:1:0100}}Hey, maceracı! Seninle paylaşacak\nufak bir bilgim var.\n\n{{3:1:0000}}Hyrule Kalesi'ne giren gizli bir yol\nduydum.{{5:0}} Kale kasabasının arkasındaki\nkoydan içeri girilebiliyormuş.\nSadece bir söylenti tabii.{{5:1}} Kim bilir,\nbelki de içeri sızmaya çalışan hırsızları\nyakalamak için çıkarılmış bir hikayedir."
+    },
+    {
+      "label": "RetMSG_Rane_03_1",
+      "en": "{{3:1:0000}}I've heard of a secret way into Hyrule\nCastle.{{5:0}} You can find your way in through\nthe inlet behind the castle town.\nIt's just a rumor, mind you.{{5:1}} For all I\nknow, it's a story spread to catch out\nthieves trying to break in.",
+      "tr": "{{3:1:0000}}Hyrule Kalesi'ne giren gizli bir yol\nduydum.{{5:0}} Kale kasabasının arkasındaki\nkoydan içeri girilebiliyormuş.\nSadece bir söylenti tabii.{{5:1}} Kim bilir,\nbelki de içeri sızmaya çalışan hırsızları\nyakalamak için çıkarılmış bir hikayedir."
+    },
+    {
+      "label": "RetMSG_Rane_04",
+      "en": "{{3:1:0000}}Listen up, adventurer!{{5:1}} On your travels,\nyou may stumble across various kinds\nof ore. I recommend you collect it!\nOre will fetch a good price if you sell it,{{5:0}}\nwhich makes it a nice way to afford some\nof the pricier gear you'll find.",
+      "tr": "{{3:1:0000}}Dinle, maceracı!{{5:1}} Yolculuklarında türlü\ncevherlere rastlayabilirsin. Onları\ntoplamanı öneririm!\nCevherler satınca iyi para eder,{{5:0}} pahalı\nteçhizatları almak için harika bir yol."
+    },
+    {
+      "label": "RetMSG_Rane_04_1",
+      "en": "{{3:1:0000}}On your travels, you may stumble across\nvarious kinds of ore. I recommend you\ncollect it!\nOre will fetch a good price if you sell it,{{5:0}}\nwhich makes it a nice way to afford some\nof the pricier gear you'll find.",
+      "tr": "{{3:1:0000}}Yolculuklarında türlü cevherlere\nrastlayabilirsin. Onları toplamanı\nöneririm!\nCevherler satınca iyi para eder,{{5:0}} pahalı\nteçhizatları almak için harika bir yol."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0013}}People are trying to rest here, but I've\ngot stuff to share,{{5:0}} so I'd better do it\nnice and quiet. You ready, adventurer?{{5:0}}\nIf you find a shop called Fang and Bone,{{5:0}}\nkeep an eye out for the special wares\nyou can buy only at night...",
+      "tr": "{{3:1:0013}}Burada insanlar dinleniyor ama\npaylaşacak bir şeyim var,{{5:0}} o yüzden\nsessizce anlatayım. Hazır mısın, maceracı?{{5:0}}\nDiş ve Kemik diye bir dükkan bulursan{{5:0}}\nsadece geceleri alınabilen özel mallara\ndikkat et..."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}I got nothing to say, adventurer.{{5:0}}\nSometimes, you just don't feel like\ntalking. Sometimes, you feel like a nap.",
+      "tr": "{{3:1:0510}}Söyleyecek bir şeyim yok, maceracı.{{5:0}}\nBazen insanın konuşası gelmez. Bazen\nsadece kestirmek ister."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0000}}Seeing as how you're an adventurer and\nall,{{5:0}} I bet you're already familiar with the\nfact that cliffs are slippery in the rain.",
+      "tr": "{{3:1:0000}}Maceracı olduğuna göre{{5:0}} yağmurda\nkayalıkların kayganlaştığını zaten\nbiliyorsundur."
+    }
+  ]
+}

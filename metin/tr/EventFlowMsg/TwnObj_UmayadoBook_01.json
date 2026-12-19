@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/TwnObj_UmayadoBook_01.msbt",
+  "entries": [
+    {
+      "label": "BookFirst",
+      "en": "{{1:2}}Rumor Mill: Volume 2{{1:4:000001000001}}",
+      "tr": "{{1:2}}Söylenti Dergisi: 2. Sayı{{1:4:000001000001}}"
+    },
+    {
+      "label": "Book00",
+      "en": "{{1:2}}Greetings from Traysi—your source for\nthe best gossip and news!\n\nHave you been hearing any good stories\non your travels? I've got a great one for\nyou today!\n{{0:2:7D00}}The Sword that Seals the\nDarkness{{0:2:6400}}\n\nThe only one who can wield this sword\ncarries the blood of the hero in their\nveins.\nThat's what they say about this special\nblade! Rumor has it the blade has been\nhidden away in a forest somewhere...\nI have to admit that this rumor really has\nme interested, but sometimes you have\nto face reality.\nMy reality is... There isn't any hero in my\nbloodline, so this sword would just be a\nbig paperweight to me...\nTraysi's Recommendation: ★☆☆☆☆",
+      "tr": "{{1:2}}En iyi dedikodu ve haberlerin kaynağı\nTraysi'den selamlar!\n\nYolculuklarınızda güzel hikayeler\nduydunuz mu? Bugün size harika bir\ntane getirdim!\n{{0:2:7D00}}Karanlığı Mühürleyen Kılıç{{0:2:6400}}\n\n\nBu kılıcı yalnızca damarlarında kahraman\nkanı taşıyan kişi kullanabilirmiş.\n\nBu özel kılıç hakkında böyle konuşuluyor!\nSöylentiye göre kılıç bir ormanın derinlerine\nsaklanmış...\nİtiraf etmeliyim, bu söylenti ilgimi epey\nçekti ama bazen gerçeklerle yüzleşmek\ngerek.\nBenim gerçeğim de şu: Soyumda kahraman\nfalan yok, yani bu kılıç benim için koca\nbir kağıt ağırlığından öteye gitmez...\nTraysi'nin Tavsiyesi: ★☆☆☆☆"
+    },
+    {
+      "label": "0000",
+      "en": "Read.",
+      "tr": "Oku."
+    },
+    {
+      "label": "0001",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    }
+  ]
+}

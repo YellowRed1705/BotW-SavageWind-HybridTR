@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_004.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B00}}I've been all over the world, but this\nplace is truly the hottest of them all.\nI'd die here without a {{0:3:0200}}fireproof elixir{{0:3:FFFF}}.\nYeah, I'm not sure I'll be able to draw\nanything here... So I'll just burn this\nscenery into my memory.",
+      "tr": "{{3:1:0B00}}Dünyanın dört bir yanını gezdim ama\ngerçekten en sıcağı burası. {{0:3:0200}}Yanmaz\niksir{{0:3:FFFF}} olmasa burada ölürdüm.\nEvet, burada bir şey çizebileceğimi pek\nsanmıyorum... Bu yüzden manzarayı\nhafızama kazımakla yetineceğim."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Hmm...{{5:1}} I can see {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}and the\n{{0:3:0200}}Great Hyrule Forest{{0:3:FFFF}}, which neighbors\nit to the north.\n{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}Looking down on the {{0:3:0200}}Great Hyrule Forest{{0:3:FFFF}}\nfrom the southeast, you can see scenery\nlike this.",
+      "tr": "{{3:1:0B04}}Hım...{{5:1}} {{0:3:0200}}Hyrule Kalesi'ni{{0:3:FFFF}} ve hemen\nkuzeyinde uzanan {{0:3:0200}}Büyük Hyrule\nOrmanı'nı{{0:3:FFFF}} görebiliyorum.\n{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}{{0:3:0200}}Büyük Hyrule Ormanı'na{{0:3:FFFF}} güneydoğudan\nbaktığında böyle bir manzara görürsün."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0001}}That reminds me... If you travel south\nof here, you'll find a stable called\nthe {{0:3:0200}}Woodland Stable{{0:3:FFFF}}.\n{{0:3:0000}}{{3:1:0B01}}{{0:3:FFFF}}I hear there's some high ground\n{{0:3:0000}}north of the Woodland Stable{{0:3:FFFF}}\nwith an incredible view.\n{{5:1}}{{3:1:0B10}}Sorry...{{5:0}} That's all I know.",
+      "tr": "{{3:1:0001}}Aklıma gelmişken... Buradan güneye\ngidersen {{0:3:0200}}Orman Ahırı{{0:3:FFFF}} adında bir ahır\nbulacaksın.\n{{0:3:0000}}{{3:1:0B01}}{{0:3:FFFF}}Duyduğuma göre {{0:3:0000}}Orman Ahırı'nın\nkuzeyinde{{0:3:FFFF}} inanılmaz manzaralı yüksek\nbir yer varmış.\n{{5:1}}{{3:1:0B10}}Kusura bakma...{{5:0}} Bildiğim bu kadar."
+    }
+  ]
+}

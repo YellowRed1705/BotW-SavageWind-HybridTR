@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain033.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0B00}}Who are you?{{5:1}} Some kind of traveler?\n\n\nDid you come to make that big bird up in\nthe sky stop bothering us?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}Sen kimsin?{{5:1}} Gezgin falan mısın?\n\n\nYukarıdaki o koca kuşun bizi rahatsız\netmesini durdurmaya mı geldin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sure did!",
+      "tr": "Aynen öyle!"
+    },
+    {
+      "label": "0001",
+      "en": "Just passing through.",
+      "tr": "Sadece geçiyordum."
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Nooo!{{0:2:6400}}\n\n\nIf everything goes back to normal, Kheel\nwill make me go to singing practice.\n\n{{3:1:0900}}{{0:2:5000}}I mean...I feel bad that Molli's dad, Mr. Harth, got\nhurt, but...{{0:2:6400}}\n\n{{3:1:0800}}But I definitely know I don't want\nto practice singing!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}Hayııır!{{0:2:6400}}\n\n\nHer şey normale dönerse Kheel beni şarkı\nprovasına götürür.\n\n{{3:1:0900}}{{0:2:5000}}Yani... Molli'nin babası Bay Harth yaralandı diye\nüzülüyorum ama...{{0:2:6400}}\n\n{{3:1:0800}}Şarkı provasına gitmek istemediğimi\nkesinlikle biliyorum!"
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0012}}Well...you don't look as strong as Teba.\n\n\nIf you try to fight that {{0:3:0200}}bird monster{{0:3:FFFF}},\nyou'll probably lose!\n\n{{3:1:0A01}}Oh! Maybe if everyone in the village\nplays dead, the {{0:3:0200}}monster {{0:3:FFFF}}will leave.\n\n{{3:1:0900}}{{0:2:5000}}But then I'll have to go to singing practice.{{5:1}} Ugh...{{0:2:6400}}",
+      "tr": "{{3:1:0012}}Şey... Teba kadar güçlü görünmüyorsun.\n\n\nO {{0:3:0200}}kuş canavarla{{0:3:FFFF}} savaşmaya kalkarsan\nbüyük ihtimalle yenilirsin!\n\n{{3:1:0A01}}Aa! Belki köydeki herkes ölü taklidi yaparsa\n{{0:3:0200}}canavar{{0:3:FFFF}} çekip gider.\n\n{{3:1:0900}}{{0:2:5000}}Ama o zaman da şarkı provasına gitmem gerekir.{{5:1}} Öf...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0900}}{{0:2:5000}}That bird monster isn't ALL bad. At least I don't\nhave to go to singing practice.{{0:2:6400}}\n\n{{0:2:5000}}{{3:1:0A01}}{{0:2:6400}}Don't tell Mom I said that!",
+      "tr": "{{3:1:0900}}{{0:2:5000}}O kuş canavar o kadar da kötü değil. En azından\nşarkı provasına gitmek zorunda kalmıyorum.{{0:2:6400}}\n\n{{0:2:5000}}{{3:1:0A01}}{{0:2:6400}}Bunu dediğimi anneme söyleme sakın!"
+    },
+    {
+      "label": "Talk_030",
+      "en": "{{4:1:1FCD}}Zzz...",
+      "tr": "{{4:1:1FCD}}Zzz..."
+    },
+    {
+      "label": "Talk_100",
+      "en": "{{3:1:0702}}Hey, check it out. I'm practicing my\nsinging! \n\n{{3:1:0300}}You know, if you didn't go to Kheel,\nI never would have realized how much I\nactually like to sing.\n{{3:1:0709}}But thanks to you, I'm having a blast!",
+      "tr": "{{3:1:0702}}Hey, baksana. Şarkı provası yapıyorum!\n\n\n{{3:1:0300}}Biliyor musun, Kheel'in yanına gitmeseydin\nşarkı söylemeyi aslında ne kadar sevdiğimi\nhiç fark edemeyecektim.\n{{3:1:0709}}Ama senin sayende çok eğleniyorum!"
+    },
+    {
+      "label": "Talk_101",
+      "en": "{{3:1:0600}}I love singing here! Only the mountains\nare listening!",
+      "tr": "{{3:1:0600}}Burada şarkı söylemeye bayılıyorum!\nSadece dağlar dinliyor!"
+    },
+    {
+      "label": "Talk_110",
+      "en": "{{3:1:0102}}I'm going to go sing at the village shrine!",
+      "tr": "{{3:1:0102}}Köy tapınağında şarkı söylemeye gidiyorum!"
+    },
+    {
+      "label": "Talk_111",
+      "en": "{{3:1:0709}}The elder said he likes the way I sing!\n\n\nI'm gonna go eat some {{0:3:0200}}salmon meunière{{0:3:FFFF}}\nand practice some more tomorrow!",
+      "tr": "{{3:1:0709}}Bilge şarkı söyleyişimi beğendiğini söyledi!\n\n\nGidip biraz {{0:3:0200}}somon meuniere{{0:3:FFFF}} yiyeceğim,\nyarın biraz daha çalışırım!"
+    },
+    {
+      "label": "Talk_200",
+      "en": "{{3:1:0702}}Oh, hey! I've been practicing with my\ndad!\n\nWhen I told him about the {{0:3:0000}}Warbler's Nest{{0:3:FFFF}}\nshrine, he told me about the history of\nthe ancient shrines!\nI wonder how many shrines there are in\nthe world. Do you think you can find\nthem all?\nHow about this? {{4:1:07CD}}If you find all of them,\nI'll give you something special!",
+      "tr": "{{3:1:0702}}Aa, selam! Babamla birlikte prova\nyapıyordum!\n\nOna {{0:3:0000}}Ötleğen Yuvası{{0:3:FFFF}} tapınağını anlatınca\nbana kadim tapınakların tarihini anlattı!\n\nDünyada kaç tane tapınak var acaba.\nHepsini bulabileceğini düşünüyor musun?\n\nŞöyle yapalım mı? {{4:1:07CD}}Hepsini bulursan sana\nözel bir şey vereceğim!"
+    },
+    {
+      "label": "Talk_201",
+      "en": "{{3:1:0704}}So I guess there are lots of shrines out\nthere! If you find all of them, I'll\ncongratulate you!",
+      "tr": "{{3:1:0704}}Demek dışarıda bir sürü tapınak var!\nHepsini bulursan seni tebrik edeceğim!"
+    },
+    {
+      "label": "Talk_210",
+      "en": "{{3:1:0600}}On my way to go practice at the village\nshrine!",
+      "tr": "{{3:1:0600}}Köy tapınağında prova yapmaya gidiyorum!"
+    },
+    {
+      "label": "Talk_220",
+      "en": "{{3:1:0600}}The elder said he likes the way I sing!\n\n\nI'm gonna go eat some {{0:3:0200}}salmon meunière{{0:3:FFFF}}.\nI can practice more tomorrow!",
+      "tr": "{{3:1:0600}}Bilge şarkı söyleyişimi beğendiğini söyledi!\n\n\nGidip biraz {{0:3:0200}}somon meuniere{{0:3:FFFF}} yiyeceğim.\nYarın daha çok çalışırım!"
+    },
+    {
+      "label": "Talk_300",
+      "en": "{{3:1:0B13}}Wow...you look different somehow...\nCooler...\n\n{{3:1:0A01}}WHOA! You found all of the shrines!\n\n\n{{3:1:0704}}CONGRATULATIONS! GOOD BOY!\n\n\n{{3:1:0000}}OK. Hope you liked the congratulations!",
+      "tr": "{{3:1:0B13}}Vay... Bir farklı görünüyorsun...\nDaha havalı...\n\n{{3:1:0A01}}VAY CANINA! Bütün tapınakları bulmuşsun!\n\n\n{{3:1:0704}}TEBRİKLER! AFERİN SANA!\n\n\n{{3:1:0000}}Tamamdır. Umarım tebriğimi beğenmişsindir!"
+    },
+    {
+      "label": "Talk_301",
+      "en": "{{3:1:0B00}}What's wrong? You kind of look like\nyou're hungry?",
+      "tr": "{{3:1:0B00}}Ne oldu? Biraz acıkmış gibi görünüyorsun?"
+    }
+  ]
+}

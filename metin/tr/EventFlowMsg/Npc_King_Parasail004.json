@@ -1,0 +1,265 @@
+{
+  "file": "EventFlowMsg/Npc_King_Parasail004.msbt",
+  "entries": [
+    {
+      "label": "Appear01",
+      "en": "{{3:1:0001}}It seems you managed to get your hands\non a {{0:3:0200}}Spirit Orb{{0:3:FFFF}}. {{5:1}}Well done!{{1:4:000001000002}}",
+      "tr": "{{3:1:0001}}Görünüşe göre bir {{0:3:0200}}Ruh Küresi{{0:3:FFFF}} elde\netmeyi başarmışsın.{{5:1}} Aferin!{{1:4:000001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "How did you know?!",
+      "tr": "Nereden bildin?!"
+    },
+    {
+      "label": "0001",
+      "en": "Paraglider, please?",
+      "tr": "Planörü alabilir miyim?"
+    },
+    {
+      "label": "Appear02",
+      "en": "{{3:1:0009}}{{0:2:7D00}}Clairvoyance! {{0:2:6400}}{{5:1}}Oho, or perhaps just\nsomething similar.",
+      "tr": "{{3:1:0009}}{{0:2:7D00}}Öngörü! {{0:2:6400}}{{5:1}}Ho ho, ya da ona benzer\nbir şey diyelim."
+    },
+    {
+      "label": "Appear03",
+      "en": "As one gets older, it can become more\ndifficult to see what is right before\none's own eyes...\nHowever, that which was once hidden\nfrom view can often be crystal clear.",
+      "tr": "İnsan yaşlandıkça burnunun ucundakini\ngörmekte zorlanabilir...\n\nAma bir zamanlar gözden saklı olan\nşeyler çoğu zaman berraklaşır."
+    },
+    {
+      "label": "Appear04",
+      "en": "{{3:1:0701}}{{4:1:08CD}}But perhaps that is not true for\neveryone!{{5:1}} Oho ho!",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Tabii belki herkes için geçerli\ndeğildir bu!{{5:1}} Ho ho ho!"
+    },
+    {
+      "label": "Appear05",
+      "en": "{{3:1:0009}}I encourage you to slow down for\na moment, my courageous friend.",
+      "tr": "{{3:1:0009}}Bir anlığına yavaşla bakalım, cesur\ndostum."
+    },
+    {
+      "label": "Appear06",
+      "en": "{{3:1:0001}}The appearance of those towers and\nthe awakening of this shrine...",
+      "tr": "{{3:1:0001}}O kulelerin yükselmesi ve bu tapınağın\nuyanması..."
+    },
+    {
+      "label": "Appear07",
+      "en": "{{4:1:0ECD}}It is all connected to that {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}\nyou carry on your hip there.{{1:4:020001000002}}",
+      "tr": "{{4:1:0ECD}}Hepsi belinde taşıdığın o {{0:3:0200}}Sheikah\nTableti'yle{{0:3:FFFF}} bağlantılı.{{1:4:020001000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "What do you mean?",
+      "tr": "Ne demek istiyorsun?"
+    },
+    {
+      "label": "Appear08",
+      "en": "{{3:1:0004}}It has been quite some time since I have\nseen that {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}...",
+      "tr": "{{3:1:0004}}O {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}} görmeyeli epey\nuzun zaman olmuştu..."
+    },
+    {
+      "label": "Appear09",
+      "en": "{{3:1:000E}}I have yet to finish speaking!",
+      "tr": "{{3:1:000E}}Henüz sözümü bitirmedim!"
+    },
+    {
+      "label": "Appear10",
+      "en": "{{3:1:0001}}Long ago, a highly advanced tribe known\nas the Sheikah inhabited these lands.\n\nThe great power of their wisdom saved\nthis kingdom time and time again.",
+      "tr": "{{3:1:0001}}Uzun zaman önce bu topraklarda Sheikah\nadında son derece gelişmiş bir kabile\nyaşardı.\nBilgeliklerinin büyük gücü, bu krallığı\ndefalarca kurtarmıştır."
+    },
+    {
+      "label": "Appear11",
+      "en": "But their ancient technology disappeared\nlong ago...{{5:0}} Or so it is said.\n\nIt is interesting, however, to think...{{5:1}}\nhow something like that survived all\nthis time, hidden away in a shrine.",
+      "tr": "Ama kadim teknolojileri çok eskiden\nyok oldu...{{5:0}} En azından öyle söylenir.\n\nYine de böyle bir şeyin bunca zaman\nbir tapınakta saklanıp günümüze\nulaşması ne ilginç...{{5:1}}"
+    },
+    {
+      "label": "Appear12",
+      "en": "{{4:1:00CD}}These shrines are tucked away in\nnumerous places all across this land.",
+      "tr": "{{4:1:00CD}}Bu tapınaklar bu diyarın dört bir\nyanında gizlenmiştir."
+    },
+    {
+      "label": "Appear13",
+      "en": "{{3:1:0500}}On this plateau alone, I believe there are\nstill {{0:3:0000}}three{{0:3:FFFF}} more.\n\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Bring me the treasure from each of\nthose shrines...{{5:1}}and I will give you\nmy {{0:3:0200}}paraglider{{0:3:FFFF}}.{{1:4:030004000002}}",
+      "tr": "{{3:1:0500}}Sadece bu platoda bile {{0:3:0000}}üç{{0:3:FFFF}} tane daha\nolduğunu sanıyorum.\n\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}O tapınakların her birinden hazineyi\ngetir...{{5:1}} ben de sana {{0:3:0200}}planörümü{{0:3:FFFF}}\nvereyim.{{1:4:030004000002}}"
+    },
+    {
+      "label": "0003",
+      "en": "That wasn't the deal!",
+      "tr": "Anlaşmamız bu değildi!"
+    },
+    {
+      "label": "0004",
+      "en": "So I need more now?",
+      "tr": "Şimdi daha fazlası mı lazım?"
+    },
+    {
+      "label": "Appear14",
+      "en": "{{3:1:0004}}Oh? Well, I suppose I changed my mind.{{5:1}}\nI'm sure that won't be a problem for a\nyoung go-getter like you!",
+      "tr": "{{3:1:0004}}Öyle mi? Eh, fikrimi değiştirdim\ndiyelim.{{5:1}} Senin gibi azimli bir genç\niçin sorun olmaz, eminim!"
+    },
+    {
+      "label": "Appear15",
+      "en": "{{3:1:0006}}I said \"treasure,\" but I never said there\nwould only be one treasure.\n\nWhether it's one treasure or four,\nwhat's the difference for a young\ngo-getter like yourself?",
+      "tr": "{{3:1:0006}}\"Hazine\" dedim ama tek bir hazine\nolacak demedim.\n\nBir hazine ya da dört, senin gibi\nazimli bir genç için ne fark eder ki?"
+    },
+    {
+      "label": "Appear16",
+      "en": "Since I'm feeling generous, I will also\nteach you a trick for finding shrines.\n\nIt's always best to survey the area by\n{{0:3:0000}}looking around from a high point{{0:3:FFFF}}.\n{{4:1:0ECD}}Let's see here...",
+      "tr": "Cömertliğim üstümdeyken sana tapınak\nbulmak için bir de ipucu vereyim.\n\nÇevreyi {{0:3:0000}}yüksek bir noktadan\ngözetlemek{{0:3:FFFF}} her zaman en iyisidir.\n{{4:1:0ECD}}Bakalım..."
+    },
+    {
+      "label": "Appear17",
+      "en": "How about you make your way to the top\nof that tower again?{{1:4:050006000002}}",
+      "tr": "Şu kulenin tepesine tekrar çıkmaya\nne dersin?{{1:4:050006000002}}"
+    },
+    {
+      "label": "0005",
+      "en": "Are you joking?",
+      "tr": "Şaka mı yapıyorsun?"
+    },
+    {
+      "label": "0006",
+      "en": "Got it!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "label": "Appear18",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!\n\n\n{{3:1:0001}}I am afraid not. But do not worry!\nI have another little trick to share\nwith you for your effort.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!\n\n\n{{3:1:0001}}Korkarım hayır. Ama merak etme!\nEmeğinin karşılığı olarak sana küçük\nbir numara daha göstereceğim."
+    },
+    {
+      "label": "Appear19",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}I admire your eagerness! {{5:1}}But allow me to\nteach you something else before you go.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Hevesine hayran kaldım!{{5:1}} Ama gitmeden\nönce sana bir şey daha öğreteyim."
+    },
+    {
+      "label": "Appear20",
+      "en": "{{3:1:0001}}Take a look at the {{0:3:0200}}map{{0:3:FFFF}} on your\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Sheikah Tableti'ndeki{{0:3:FFFF}} {{0:3:0200}}haritaya{{0:3:FFFF}}\nbir bak."
+    },
+    {
+      "label": "Appear21",
+      "en": "{{4:1:02CD}}See those{{0:3:0200}} blue icons{{0:3:FFFF}}? You should\nrecognize the cave where you woke,\nthe shrine you came from, and the tower.",
+      "tr": "{{4:1:02CD}}Şu {{0:3:0200}}mavi simgeleri{{0:3:FFFF}} görüyor musun?\nUyandığın mağarayı, çıktığın tapınağı\nve kuleyi tanımışsındır."
+    },
+    {
+      "label": "Appear22",
+      "en": "You can travel instantly to any of those\nplaces with the {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.",
+      "tr": "{{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} ile bu yerlerin\nherhangi birine anında gidebilirsin."
+    },
+    {
+      "label": "Appear23",
+      "en": "{{3:1:000D}}Or so I heard quite some time ago...{{5:1}}\nI do not know if it actually works\nas such.",
+      "tr": "{{3:1:000D}}En azından çok eskiden öyle\nduymuştum...{{5:1}} Gerçekten öyle çalışıyor\nmu bilmem."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0004}}Try traveling to the top of the tower.{{5:1}}\nFrom there, you should be able to scout\nthe location of another shrine.{{1:4:E803E9030001}}",
+      "tr": "{{3:1:0004}}Kulenin tepesine gitmeyi dene.{{5:1}}\nOradan başka bir tapınağın yerini\nkeşfedebilirsin.{{1:4:E803E9030001}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0002}}Go on! Get to the top of that tower,\nand find those remaining shrines!{{1:4:EA03E9030001}}",
+      "tr": "{{3:1:0002}}Hadi! O kulenin tepesine çık ve kalan\ntapınakları bul!{{1:4:EA03E9030001}}"
+    },
+    {
+      "label": "1000",
+      "en": "You sure know a lot...",
+      "tr": "Çok şey biliyorsun..."
+    },
+    {
+      "label": "1001",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "1002",
+      "en": "What do I do?",
+      "tr": "Ne yapmam lazım?"
+    },
+    {
+      "label": "Kotsu00",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{5:1}} When you have been around\nas long as I have, you pick up a thing\nor two. {{3:1:0001}}Go on, why not try it out?",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!{{5:1}} Benim kadar uzun yaşayınca\nbir iki şey öğreniyorsun. {{3:1:0001}}Hadi,\ndenemeye ne dersin?"
+    },
+    {
+      "label": "Kotsu01",
+      "en": "Open the {{0:3:0200}}map{{0:3:FFFF}} on your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}},\nand select the blue tower icon.\n\n{{4:1:07CD}}You'll be able to travel there instantly\nthat way.",
+      "tr": "{{0:3:0200}}Sheikah Tableti'ndeki{{0:3:FFFF}} {{0:3:0200}}haritayı{{0:3:FFFF}} aç ve\nmavi kule simgesini seç.\n\n{{4:1:07CD}}Böylece oraya anında gidebilirsin."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "Go on. Time is of the essence!",
+      "tr": "Hadi. Vakit nakittir!"
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ho ho ho!{{5:1}} Hala {{0:3:0200}}planörü{{0:3:FFFF}} istiyorsan\nbiraz çaba göstermelisin. Onu öylece\nveremem, anlarsın ya."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir bu?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "A Guardian!",
+      "tr": "Bir Muhafız!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcakmış..."
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hmm..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "That was close...",
+      "tr": "Ucuz atlattık..."
+    }
+  ]
+}

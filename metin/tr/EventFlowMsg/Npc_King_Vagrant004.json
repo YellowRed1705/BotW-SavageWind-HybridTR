@@ -1,0 +1,450 @@
+{
+  "file": "EventFlowMsg/Npc_King_Vagrant004.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0002}}Hm? What is it?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0002}}Hı? Ne var?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho! Fancy that!{{5:1}} So we meet again.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho! Şu işe bak!{{5:1}} Yine karşılaştık.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:000C}}So...are you making a statement?{{5:1}} Or are\nyou always in such a state of undress?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Yani... bir mesaj mı vermeye çalışıyorsun?\n{{5:1}}Yoksa hep böyle yarı çıplak mı gezersin?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0002}}Pardon me, please.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0002}}Müsaadenle.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0004}}I worked quite hard today.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0004}}Bugün epey çalıştım.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0006}}Are you just going to stand by and watch\nan old man chop down a tree by himself?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Öylece durup yaşlı bir adamın tek\nbaşına ağaç kesmesini mi izleyeceksin?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Thank you for your help with the tree.\nNow my work for the day is complete.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ağaç için yardımına teşekkürler.\nBugünlük işim tamamlandı.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:000D}}I don't mean to sound rude, but...{{5:1}}\nhow long do you intend to follow me?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000D}}Kabalaşmak istemem ama...{{5:1}}\nbeni daha ne kadar takip edeceksin?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:000C}}What is it?!{{5:1}} Just when I was finally able\nto fall asleep...{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Ne var?!{{5:1}} Tam da uykuya dalmayı\nbaşarmışken...{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:000C}}Yes?{{5:1}} I'm a bit busy right now, as I'm\nsure you can see.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Evet?{{5:1}} Gördüğün gibi şu an biraz\nmeşgulüm.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0001}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{5:1}} There are few things as\ndelightful as a roaring fire!{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0001}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{5:1}} Harlı bir ateş kadar keyifli\nçok az şey vardır!{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0004}}All manner of beasts come out after\nthe sun sets.{{5:1}} You may rest here\nuntil daybreak if you'd like.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0004}}Güneş batınca her türlü canavar ortaya\nçıkar.{{5:1}} İstersen gün ağarana kadar\nburada dinlenebilirsin.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0006}}Still haven't gotten a treasure from\na shrine, eh?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Hala bir tapınaktan hazine almadın, ha?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0006}}How is your shrine exploration going?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Tapınak keşfin nasıl gidiyor?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Tree_Cut_Talk00",
+      "en": "{{3:1:070A}}Oho! I see you did my work for me.\n{{5:1}}Wonderful!",
+      "tr": "{{3:1:070A}}Oho! Benim işimi halletmişsin.\n{{5:1}}Harika!"
+    },
+    {
+      "label": "Tree_Cut_Talk01",
+      "en": "{{3:1:0001}}Go ahead and take some of that wood\nfor yourself. Don't be shy, now.",
+      "tr": "{{3:1:0001}}Hadi o odunlardan biraz kendine al.\nÇekinme."
+    },
+    {
+      "label": "1002",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "1003",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "TalkBokangi00",
+      "en": "{{3:1:000C}}Oh...it's you. {{5:0}}Well, what was so important\nthat you had to separate an old man from\nhis sleep?{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:000C}}Ah... sensin. {{5:0}}Yaşlı bir adamı uykusundan\nedecek kadar önemli olan nedir?{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "TalkBokangi01",
+      "en": "{{3:1:000D}}If you'll excuse me, I'm quite tired.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:000D}}Müsaadenle, epey yorgunum.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "Hadaka00",
+      "en": "{{3:1:0001}}Isn't it obvious?!",
+      "tr": "{{3:1:0001}}Belli değil mi?!"
+    },
+    {
+      "label": "Bed00",
+      "en": "{{3:1:0004}}You may use my {{0:3:0000}}bed{{0:3:FFFF}} if you need to\nrest a bit.",
+      "tr": "{{3:1:0004}}Biraz dinlenmen gerekiyorsa {{0:3:0000}}yatağımı{{0:3:FFFF}}\nkullanabilirsin."
+    },
+    {
+      "label": "Bed02",
+      "en": "{{3:1:0009}}Are you tired? {{5:1}}You may use my {{0:3:0000}}bed{{0:3:FFFF}}\nif you need to rest a bit.",
+      "tr": "{{3:1:0009}}Yorgun musun? {{5:1}}Biraz dinlenmek için\n{{0:3:0000}}yatağımı{{0:3:FFFF}} kullanabilirsin."
+    },
+    {
+      "label": "Bed03",
+      "en": "{{3:1:0010}}Hmm...{{5:1}} If you need to take a rest,\ngo ahead and use my {{0:3:0000}}bed{{0:3:FFFF}}.",
+      "tr": "{{3:1:0010}}Hım...{{5:1}} Dinlenmeye ihtiyacın varsa\n{{0:3:0000}}yatağıma{{0:3:FFFF}} uzanabilirsin."
+    },
+    {
+      "label": "Bed04",
+      "en": "{{3:1:000C}}Overworking yourself is no good...{{5:1}}\nGo ahead and take a rest in my {{0:3:0000}}bed{{0:3:FFFF}}\nif you need to.",
+      "tr": "{{3:1:000C}}Kendini fazla yormak iyi değildir...{{5:1}}\nİhtiyacın varsa {{0:3:0000}}yatağımda{{0:3:FFFF}} biraz\ndinlen."
+    },
+    {
+      "label": "Bed05",
+      "en": "Unlike a fireside nap, sleeping in a\nproper bed should really rejuvenate you.",
+      "tr": "Ateş başındaki şekerlemeye benzemez;\ndüzgün bir yatakta uyumak seni\ngerçekten yeniler."
+    },
+    {
+      "label": "Kikori00",
+      "en": "{{3:1:0001}}I thought this tree here might make for\nsome good firewood.",
+      "tr": "{{3:1:0001}}Şuradaki ağaçtan iyi yakacak odun\nçıkar diye düşündüm."
+    },
+    {
+      "label": "Kikori01",
+      "en": "{{4:1:0BCD}}However...{{5:1}}getting a tree to fall exactly\nwhere you want it to is quite an art.\n\nThe trick is to turn your hips so that they\nface where you want the tree to land.",
+      "tr": "{{4:1:0BCD}}Ancak...{{5:1}} bir ağacı tam istediğin yöne\ndevirmek başlı başına bir sanattır.\n\nİşin sırrı, ağacın düşmesini istediğin\nyöne doğru kalçanı çevirmektir."
+    },
+    {
+      "label": "Kikori02",
+      "en": "{{4:1:0ACD}}Phew...{{5:1}} Speaking of hips, mine are\nstarting to ache.",
+      "tr": "{{4:1:0ACD}}Oh...{{5:1}} Kalça demişken, benimki\nağrımaya başladı."
+    },
+    {
+      "label": "Kikori03",
+      "en": "{{3:1:0013}}So...{{5:1}} I see you found my axe. Why not\nhelp me out and give it a few swings?",
+      "tr": "{{3:1:0013}}Eee...{{5:1}} Baltamı bulmuşsun. Bir el atıp\nbirkaç darbe de sen vurmaz mısın?"
+    },
+    {
+      "label": "Kikori04",
+      "en": "{{3:1:0001}}I'm working up quite a sweat here...{{5:0}}\nbut these bones could use a break.",
+      "tr": "{{3:1:0001}}Epey ter döktüm...{{5:0}} bu kemiklerin\nbir molaya ihtiyacı var."
+    },
+    {
+      "label": "Kikori05",
+      "en": "{{4:1:02CD}}It's best to use an axe when felling trees.{{5:1}}\nA sword works in a pinch, but you'll end\nup ruining the blade.",
+      "tr": "{{4:1:02CD}}Ağaç keserken balta kullanmak en\niyisidir.{{5:1}} Kılıç da iş görür ama\nağzını köreltirsin."
+    },
+    {
+      "label": "Kikori06",
+      "en": "{{3:1:070A}}Maybe I'll just sit by the fire for a bit...",
+      "tr": "{{3:1:070A}}Belki de ateşin başında biraz\notururum..."
+    },
+    {
+      "label": "Takibi00",
+      "en": "{{3:1:0001}}This body of mine isn't what it used\nto be.{{5:1}} Recovering from a bout of\nhard work takes a while...",
+      "tr": "{{3:1:0001}}Bu beden eskisi gibi değil artık.{{5:1}}\nAğır bir işten sonra toparlanmak\nzaman alıyor..."
+    },
+    {
+      "label": "Takibi01",
+      "en": "{{3:1:0001}}If you're hungry, I have an empty pot\nyou can use to cook yourself a meal.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:0001}}Karnın açsa yemek pişirmek için\nkullanabileceğin boş bir tencerem var.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "Takibi02",
+      "en": "{{3:1:0004}}If you're moved by any wild culinary\ninspirations, feel free to cook yourself\na meal using my pot over there.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}",
+      "tr": "{{3:1:0004}}İçinde çılgın bir aşçılık ilhamı\nuyanırsan şuradaki tenceremi kullanıp\nkendine bir yemek pişirebilirsin.{{1:8:FFFF000001003A004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300034005F0048006100760065005F00440069007300680002000000030000000003}}"
+    },
+    {
+      "label": "Takibi03",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}My cooking pot is at your disposal.{{5:1}}\nFeel free to make yourself something\ntasty whenever you feel the need.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Tencerem emrine amade.{{5:1}}\nNe zaman istersen kendine lezzetli\nbir şeyler yapabilirsin."
+    },
+    {
+      "label": "0001",
+      "en": "I cooked something.",
+      "tr": "Bir şeyler pişirdim."
+    },
+    {
+      "label": "0002",
+      "en": "Got any tips?",
+      "tr": "İpucun var mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "Cook00",
+      "en": "{{3:1:0015}}Wait... Is that...\n\n\nThat looks just like my signature perfect\ndish, {{0:3:0200}}spicy meat and seafood fry{{0:3:FFFF}}!\n\n{{4:1:03CD}}But how did you—?!\n\n\nWell, I suppose that is not important.\nCan I trouble you to share the recipe?",
+      "tr": "{{3:1:0015}}Dur... Bu yoksa...\n\n\nBu tıpkı benim eşsiz yemeğim olan\n{{0:3:0200}}baharatlı et ve deniz mahsulü kızartması{{0:3:FFFF}}!\n\n{{4:1:03CD}}Ama bunu nasıl—?!\n\n\nNeyse, bunun önemi yok.\nTarifi benimle paylaşma lütfunda\nbulunur musun?"
+    },
+    {
+      "label": "Cook01",
+      "en": "{{3:1:0014}}Ah, of course! Hyrule bass! How could I\nhave forgotten?\n\n{{4:1:09CD}}Well done! Now, please allow me to\nreward your culinary efforts with\nthis warm doublet.",
+      "tr": "{{3:1:0014}}Ah, elbette! Hyrule levreği! Bunu nasıl\nunutmuşum?\n\n{{4:1:09CD}}Aferin! Şimdi izin ver de aşçılık\nhünerini bu sıcak yelekle ödüllendireyim."
+    },
+    {
+      "label": "Cook03",
+      "en": "{{3:1:0001}}Hm?\n\n\nOh, that's right. I already gave you one,\ndidn't I?{{5:1}} I had forgotten.\n\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho, my mistake!",
+      "tr": "{{3:1:0001}}Hı?\n\n\nAh, doğru ya. Sana bir tane vermiştim,\ndeğil mi?{{5:1}} Unutmuşum.\n\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho, kusura bakma!"
+    },
+    {
+      "label": "Cook04",
+      "en": "{{3:1:0001}}Simply open your inventory, grab hold of\nyour ingredients, and toss them in!",
+      "tr": "{{3:1:0001}}Envanterini aç, malzemelerini eline al\nve tencereye at!"
+    },
+    {
+      "label": "Cook04_Kotsu00",
+      "en": "{{3:1:0009}}Has the art of cooking captured your\ninterest? I'm certain you have potential...{{5:1}}\nAllow me to give you some pointers.{{1:6:04000500060003000003}}",
+      "tr": "{{3:1:0009}}Yemek pişirme sanatı ilgini mi çekti?\nSende potansiyel olduğuna eminim...{{5:1}}\nİzin ver birkaç ipucu vereyim.{{1:6:04000500060003000003}}"
+    },
+    {
+      "label": "Cook04_Kotsu01",
+      "en": "{{3:1:0001}}Now then...{{5:1}}{{4:1:04CD}} Is there anything else I can\nhelp you with?{{1:6:04000500060003000003}}",
+      "tr": "{{3:1:0001}}Pekala...{{5:1}}{{4:1:04CD}} Yardımcı olabileceğim\nbaşka bir konu var mı?{{1:6:04000500060003000003}}"
+    },
+    {
+      "label": "0004",
+      "en": "Ingredients?",
+      "tr": "Malzemeler?"
+    },
+    {
+      "label": "0005",
+      "en": "Combinations?",
+      "tr": "Karışımlar?"
+    },
+    {
+      "label": "0006",
+      "en": "Effects?",
+      "tr": "Etkiler?"
+    },
+    {
+      "label": "Cook04_Kotsu02",
+      "en": "You can toss in anything edible.\nThankfully, there are plenty of\noptions in this area.\nJust remember that the more ingredients\nyou use in a dish, the more health it will\nreplenish when you eat it.",
+      "tr": "Yenilebilir her şeyi içine atabilirsin.\nNeyse ki bu bölgede seçenek bol.\n\nUnutma, bir yemekte ne kadar çok\nmalzeme kullanırsan yediğinde o kadar\nçok can yeniler."
+    },
+    {
+      "label": "Cook04_Kotsu03",
+      "en": "The idea is to mix heartier ingredients,\nlike fish and meat, with things like grains\nand vegetables.\nSpices and herbs help too, naturally.\nHowever...{{5:1}} Do not accidentally add in\nthings like bugs and lizards.\nLet's just say...they are not compatible.\nIn fact, they are quite foul.",
+      "tr": "İşin özü, balık ve et gibi doyurucu\nmalzemeleri tahıl ve sebzelerle\nkarıştırmaktır.\nBaharat ve otlar da işe yarar tabii.\nAncak...{{5:1}} Sakın yanlışlıkla böcek ya da\nkertenkele gibi şeyler atma.\nUyumlu değiller diyelim. Hatta epey\niğrenç oluyorlar."
+    },
+    {
+      "label": "Cook04_Kotsu04",
+      "en": "Certain ingredients have special effects,\nsuch as temporarily warming you up or\nincreasing your stamina.\nIf you use them when cooking, even a\nnormal dish will be elevated to one with\na special effect.\n{{4:1:02CD}}Do note that combining bugs or lizards\nwith monster parts may yield some\nunexpected results.\nIn fact, {{5:1}}that's how you make elixirs!",
+      "tr": "Bazı malzemelerin seni geçici olarak\nısıtmak ya da dayanıklılığını artırmak\ngibi özel etkileri vardır.\nYemek yaparken bunları kullanırsan\nsıradan bir yemek bile özel etkili bir\nyemeğe dönüşür.\n{{4:1:02CD}}Böcek veya kertenkeleleri canavar\nparçalarıyla karıştırmanın beklenmedik\nsonuçlar doğurabileceğini de unutma.\nHatta {{5:1}}iksir yapmak tam olarak böyledir!"
+    },
+    {
+      "label": "Cook05",
+      "en": "{{3:1:0001}}Well, I recommend you consider how the\ningredients will complement each other.\n\nBut don't let convention limit your\nculinary creativity!{{5:1}} {{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{3:1:0001}}Malzemelerin birbirini nasıl\ntamamlayacağını düşünmeni öneririm.\n\nAma geleneklerin yaratıcılığını\nkısıtlamasına izin verme!{{5:1}} {{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "Cook05_Vagrant004",
+      "en": "{{3:1:0001}}Try to consider how the ingredients will\ncomplement one another. You can even\nmake a dish that increases your stamina!\nIt's all about being creative\nand trying different things.{{5:1}}\n{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{3:1:0001}}Malzemelerin birbirini nasıl\ntamamlayacağını düşün. Dayanıklılığını\nartıran bir yemek bile yapabilirsin!\nHer şey yaratıcı olmakta ve farklı\nşeyler denemekte.{{5:1}}\n{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "Cook05_Vagrant005",
+      "en": "{{3:1:0001}}Try to consider how the ingredients will\ncomplement one another.\n\nIf you play your cards right, you may\neven end up with a dish that can help\nprotect you from extreme cold.\nIt's all about being creative and trying\ndifferent things.{{5:1}} {{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{3:1:0001}}Malzemelerin birbirini nasıl\ntamamlayacağını düşün.\n\nDoğru oynarsan seni aşırı soğuktan\nkoruyacak bir yemek bile\nyapabilirsin.\nHer şey yaratıcı olmakta ve farklı\nşeyler denemekte.{{5:1}} {{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "Cook06",
+      "en": "{{3:1:0001}}Hmm...{{5:1}} Let's take a look at what you\ncooked up there, shall we?",
+      "tr": "{{3:1:0001}}Hım...{{5:1}} Bakalım orada ne pişirmişsin?"
+    },
+    {
+      "label": "Cook07",
+      "en": "{{4:1:07CD}}Not bad. {{5:0}}Certainly not good...\n{{5:0}}but not bad either.",
+      "tr": "{{4:1:07CD}}Fena değil. {{5:0}}Kesinlikle iyi değil...\n{{5:0}}ama fena da değil."
+    },
+    {
+      "label": "Cook08",
+      "en": "{{4:1:0ACD}}They say failure is a stepping-stone to\nsuccess, right? Perhaps they were\nreferring to your culinary shortcomings...",
+      "tr": "{{4:1:0ACD}}Başarısızlık başarının basamağıdır\nderler, değil mi? Belki de senin aşçılık\nkazalarından bahsediyorlardır..."
+    },
+    {
+      "label": "Cook09",
+      "en": "I encourage you to experiment with some\ndifferent ingredient combinations.\n\nThe variety of food one can make out\nhere in the wild is quite remarkable.\n{{5:1}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "Farklı malzeme karışımları denemeni\ntavsiye ederim.\n\nDoğada yapılabilecek yemek çeşitliliği\ngerçekten şaşırtıcıdır.\n{{5:1}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "Cook10",
+      "en": "In case you were wondering, I know you\nwere poking around in my diary.\n\n{{4:1:02CD}}That said, if you do end up figuring out\nhow to create that dish I wrote about,\nmy warm doublet is all yours.",
+      "tr": "Merak ediyorsan söyleyeyim, günlüğümü\nkarıştırdığını biliyorum.\n\n{{4:1:02CD}}Yine de yazdığım o yemeği nasıl\nyapacağını çözersen, sıcak yeleğim\nsenin olur."
+    },
+    {
+      "label": "Cook11",
+      "en": "If it's {{0:3:0200}}raw meat {{0:3:FFFF}}you're after, try hunting\nin the {{0:3:0200}}Forest of Spirits{{0:3:FFFF}}. You'll find it in\nthe northern part of the plateau.",
+      "tr": "Aradığın {{0:3:0200}}çiğ etse{{0:3:FFFF}}, {{0:3:0200}}Ruhlar Ormanı'nda{{0:3:FFFF}}\navlanmayı dene. Platonun kuzey\nkısmında bulabilirsin."
+    },
+    {
+      "label": "Cook12",
+      "en": "If it's {{0:3:0200}}raw meat{{0:3:FFFF}} you're after, try your\nhand at hunting some game here.",
+      "tr": "Aradığın {{0:3:0200}}çiğ etse{{0:3:FFFF}}, burada biraz\navlanmayı dene."
+    },
+    {
+      "label": "Cook13",
+      "en": "If you're looking for {{0:3:0200}}spicy peppers{{0:3:FFFF}},\ntry foraging near the {{0:3:0200}}Temple of Time{{0:3:FFFF}}.",
+      "tr": "{{0:3:0200}}Acı biber{{0:3:FFFF}} arıyorsan {{0:3:0200}}Zaman Tapınağı{{0:3:FFFF}}\nyakınlarında toplamayı dene."
+    },
+    {
+      "label": "Cook14",
+      "en": "I simply cannot remember what the last\ningredient is. Though I do recall that I\nfound it near the tower...",
+      "tr": "Son malzemenin ne olduğunu bir türlü\nhatırlayamıyorum. Ama onu kulenin\nyakınlarında bulduğumu hatırlıyorum..."
+    },
+    {
+      "label": "Idou00",
+      "en": "{{3:1:0004}}I was just about to go cut down a few\ntrees over there. We'll have to talk later.",
+      "tr": "{{3:1:0004}}Tam da şurada birkaç ağaç kesmeye\ngidiyordum. Sonra konuşuruz."
+    },
+    {
+      "label": "Idou01",
+      "en": "{{3:1:0001}}I'm heading home for the day.{{5:1}}\nHow about you? All done here?",
+      "tr": "{{3:1:0001}}Bugünlük eve dönüyorum.{{5:1}}\nYa sen? Buradaki işin bitti mi?"
+    },
+    {
+      "label": "Idou02",
+      "en": "{{3:1:0001}}I'm heading home.{{5:1}} I can't offer you\nmuch, other than a solid roof and good\ncompany, but you're free to join me.",
+      "tr": "{{3:1:0001}}Eve dönüyorum.{{5:1}} Sağlam bir çatı ve\nhoş sohbet dışında pek bir şey\nsunamam ama istersen gelebilirsin."
+    },
+    {
+      "label": "Sleep00",
+      "en": "{{3:1:000C}}After a day like this, I'm exhausted.{{5:1}}\n*ahem* I'm afraid I'll be needing\nmy bed.",
+      "tr": "{{3:1:000C}}Böyle bir günün ardından bittim.{{5:1}}\n*öhöm* Korkarım yatağıma ihtiyacım\nolacak."
+    },
+    {
+      "label": "Sleep01",
+      "en": "You can use my bed if you ever need to\nrest for a bit. Well, assuming I'm not\nalready in it, of course!",
+      "tr": "Dinlenmen gerekirse yatağımı\nkullanabilirsin. Tabii içinde ben\nyoksam!"
+    },
+    {
+      "label": "Sleep02",
+      "en": "There's a fire outside if you're looking to\npass the time.",
+      "tr": "Vakit geçirmek istersen dışarıda ateş\nvar."
+    },
+    {
+      "label": "Sleep03",
+      "en": "{{3:1:000D}}Bah! Can't you tell when an old man is\nsound asleep?{{5:1}} Let's talk in the morning.",
+      "tr": "{{3:1:000D}}Peh! Yaşlı bir adamın mışıl mışıl\nuyuduğunu anlamıyor musun?{{5:1}}\nSabah konuşalım."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}I look forward to seeing what type of\ntreasure you secure out there.",
+      "tr": "{{3:1:0001}}Orada ne tür bir hazine bulacağını\nmerakla bekliyorum."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} {{0:3:0200}}Planörü{{0:3:FFFF}} hala istiyorsan\nçaba göstermen gerek. Onu öylece\nvermeyeceğim, bilesin."
+    },
+    {
+      "label": "GoodBye02",
+      "en": "{{3:1:0005}}*grumble*{{5:1}} Please do not wake me up for\nno reason.",
+      "tr": "{{3:1:0005}}*homurdanır*{{5:1}} Lütfen beni sebepsiz\nyere uyandırma."
+    },
+    {
+      "label": "GoodBye03",
+      "en": "{{3:1:0009}}I'm counting on you.",
+      "tr": "{{3:1:0009}}Sana güveniyorum."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "Near01",
+      "en": "Hya! Hya!",
+      "tr": "Hya! Hya!"
+    },
+    {
+      "label": "Near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near03",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir o?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcacık..."
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hım..."
+    }
+  ]
+}

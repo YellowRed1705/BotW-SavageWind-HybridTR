@@ -1,0 +1,220 @@
+{
+  "file": "EventFlowMsg/Npc_Road_Firone002.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0109}}Oh, what a beautiful horse!{{5:0}} Where are\nyou two headed?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0109}}Ah, ne güzel bir at!{{5:0}} İkiniz nereye\ngidiyorsunuz?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}It's unusual to see someone out here\ntraveling alone.{{5:0}} Where are you headed?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Buralarda tek başına gezen birini\ngörmek pek alışıldık değil.{{5:0}} Nereye\ngidiyorsun?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0101}}Oh, that's the same as me!{{5:0}} So you're\ngoing to the {{0:3:0200}}Faron Grasslands{{0:3:FFFF}}, huh?",
+      "tr": "{{3:1:0101}}Ah, benimle aynı yön!{{5:0}} Demek {{0:3:0200}}Faron\nÇayırları'na{{0:3:FFFF}} gidiyorsun?"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0001}}Headed east, huh?{{5:0}} Going to {{0:3:0200}}Floria Falls{{0:3:FFFF}}\nby any chance?\n\nI've heard some strange stories about\nthat place... Stories about {{0:3:0000}}a creature\nthat looks like a huge snake{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Doğuya mı?{{5:0}} Yoksa {{0:3:0200}}Floria Şelalesi'ne{{0:3:FFFF}}\nmi gidiyorsun?\n\nOrası hakkında tuhaf hikayeler duydum...\n{{0:3:0000}}Dev bir yılana benzeyen bir yaratık{{0:3:FFFF}}\nhakkında hikayeler."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0101}}Wow. You, uh... You really say what's\non your mind, don't you?",
+      "tr": "{{3:1:0101}}Vay. Sen... aklından geçeni pat diye\nsöylüyorsun, değil mi?"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0006}}You want to hear my story?{{5:1}} Sure, I'll\ntell you.\n\nIt was a while back...{{5:0}} I'd lost my\nbest friend, a horse I'd been traveling\nwith for years and years, and then...\nI heard this tale of a{{0:3:0000}} fountain{{0:3:FFFF}} in the\n{{0:3:0200}}Faron Grasslands{{0:3:FFFF}}... A magical fountain\nthat can{{0:3:0000}} revive lost horses{{0:3:FFFF}}.",
+      "tr": "{{3:1:0006}}Hikayemi mi duymak istiyorsun?{{5:1}} Tabii,\nanlatayım.\n\nBir süre önce...{{5:0}} yıllarca birlikte\nyolculuk ettiğim en iyi dostumu, atımı\nkaybettim ve sonra...\n{{0:3:0200}}Faron Çayırları'ndaki{{0:3:FFFF}} bir{{0:3:0000}} pınar{{0:3:FFFF}}\nhikayesini duydum...{{0:3:0000}} Kaybedilen atları\ndiriltebilen{{0:3:FFFF}} büyülü bir pınar."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0000}}You take care of that horse, now.",
+      "tr": "{{3:1:0000}}O ata iyi bak."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}I'm headed toward{{5:0}} the {{0:3:0200}}Faron Grasslands{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Çayırları'na{{0:3:FFFF}} doğru{{5:0}} gidiyorum."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0006}}This might sound strange, but{{5:0}} do you\nbelieve it's possible to bring a dead\nhorse back to life?{{1:4:030004000001}}",
+      "tr": "{{3:1:0006}}Tuhaf gelebilir ama{{5:0}} ölmüş bir atı\nhayata döndürmenin mümkün olduğuna\ninanıyor musun?{{1:4:030004000001}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0109}}I believe it too.{{5:0}} I have to believe, in my\nheart, that I'll see my friend again.",
+      "tr": "{{3:1:0109}}Ben de inanıyorum.{{5:0}} Dostumu tekrar\ngöreceğime kalben inanmak zorundayım."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:030C}}How could you be so cruel...{{5:0}} I have to\nhold out hope, even if you don't.",
+      "tr": "{{3:1:030C}}Nasıl bu kadar acımasız olabilirsin...{{5:0}}\nSen inanmasan da ben umudumu korumak\nzorundayım."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0109}}That's a beautiful horse.{{5:0}} What brings\nyou here?{{1:4:070008000002}}",
+      "tr": "{{3:1:0109}}Çok güzel bir at.{{5:0}} Seni buraya ne\ngetirdi?{{1:4:070008000002}}"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0109}}That's a beautiful horse.{{5:0}}\nWhat brings you here?{{1:4:07000B000002}}",
+      "tr": "{{3:1:0109}}Çok güzel bir at.{{5:0}}\nSeni buraya ne getirdi?{{1:4:07000B000002}}"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0000}}I see you've been out on the road too.{{5:0}}\nWhat brings you here?{{1:4:070008000002}}",
+      "tr": "{{3:1:0000}}Sen de yollardaymışsın.{{5:0}}\nSeni buraya ne getirdi?{{1:4:070008000002}}"
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0000}}I see you're traveling too.{{5:0}}\nWhat brings you here?{{1:4:07000B000002}}",
+      "tr": "{{3:1:0000}}Sen de geziyormuşsun.{{5:0}}\nSeni buraya ne getirdi?{{1:4:07000B000002}}"
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0000}}Ah, I see. Well, I love it here. There are\nso many horses around. It's just so\ndelightful.\nYou know, I heard a rumor{{5:0}} that there's a\n{{0:3:0000}}fountain near here where you can revive\nlost horses{{0:3:FFFF}}.\n{{3:1:0500}}That's why I traveled all the way here. I...\nI want to be reunited with a dear friend,\na horse I lost a long time ago...",
+      "tr": "{{3:1:0000}}Anladım. Ben burayı çok seviyorum.\nEtrafta çok fazla at var. Çok hoş.\n\nBiliyor musun,{{5:0}} buralarda {{0:3:0000}}kaybedilen\natları diriltebileceğin bir pınar{{0:3:FFFF}} olduğu\nsöylentisini duydum.\n{{3:1:0500}}Ta buralara bu yüzden geldim. Ben...\nuzun zaman önce kaybettiğim sevgili\ndostuma, atıma kavuşmak istiyorum..."
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:010B}}You too?{{5:1}} I'm so sorry to hear that...\n\n\nI'm here for the same reason. I heard the\nrumor that there's a {{0:3:0000}}fountain where you\ncan revive lost horses{{0:3:FFFF}}. I hope I find it...",
+      "tr": "{{3:1:010B}}Sen de mi?{{5:1}} Bunu duyduğuma çok\nüzüldüm...\n\nBen de aynı sebeple buradayım. {{0:3:0000}}Kaybedilen\natları diriltebilen bir pınar{{0:3:FFFF}} söylentisini\nduydum. Umarım bulurum..."
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0000}}That {{0:3:0000}}fountain that revives horses{{0:3:FFFF}} is\nsupposed to be somewhere near here.",
+      "tr": "{{3:1:0000}}O {{0:3:0000}}atları dirilten pınar{{0:3:FFFF}} buralarda bir\nyerdeymiş."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}Oh, so we meet again.{{5:0}} I can't remember,\ndid I already tell you about...{{1:4:050006000002}}",
+      "tr": "{{3:1:0000}}Ah, yine karşılaştık.{{5:0}} Hatırlamıyorum,\nsana daha önce anlatmış mıydım...{{1:4:050006000002}}"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0709}}I knew it was real! I knew it!",
+      "tr": "{{3:1:0709}}Gerçek olduğunu biliyordum! Biliyordum!"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0709}}You know, the rumor...{{5:0}} About the\n{{0:3:0000}}fountain with the power to revive lost\nhorses{{0:3:FFFF}}.{{5:0}}\n{{3:1:0001}}I heard it from Perosa over there, but she\nwasn't sure about the exact location.",
+      "tr": "{{3:1:0709}}Hani o söylenti...{{5:0}} {{0:3:0000}}Kaybedilen atları\ndiriltme gücüne sahip pınar{{0:3:FFFF}}.{{5:0}}\n\n{{3:1:0001}}Şuradaki Perosa'dan duydum ama tam\nyerinden emin değildi."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0510}}It won't be easy to find...{{5:1}}\n\n\nMaybe it's just a tall tale. I mean,\n\"{{0:3:0000}}fountain nearby where you can revive\nlost horses{{0:3:FFFF}}\"? It sounds so ridiculous...\nOh, excuse me...{{5:0}} Were you\neavesdropping on me?{{1:4:090004000002}}",
+      "tr": "{{3:1:0510}}Bulmak kolay olmayacak...{{5:1}}\n\n\nBelki de sadece bir masaldır. Yani,\n\"{{0:3:0000}}yakınlarda kaybedilen atları diriltebilen\nbir pınar{{0:3:FFFF}}\"? Çok saçma geliyor...\nAh, kusura bakma...{{5:0}} Beni mi\ndinliyordun?{{1:4:090004000002}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0510}}It won't be easy to find...{{5:1}}\n\n\nMaybe it's just a tall tale. I mean,\n\"{{0:3:0000}}fountain nearby where you can revive\nlost horses{{0:3:FFFF}}\"? It sounds so ridiculous...{{1:4:09000A000002}}",
+      "tr": "{{3:1:0510}}Bulmak kolay olmayacak...{{5:1}}\n\n\nBelki de sadece bir masaldır. Yani,\n\"{{0:3:0000}}yakınlarda kaybedilen atları diriltebilen\nbir pınar{{0:3:FFFF}}\"? Çok saçma geliyor...{{1:4:09000A000002}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0100}}So the horse fountain is real... {{5:1}}That's\nwonderful news!{{5:0}} I'm going to go and\ncheck it out right away!",
+      "tr": "{{3:1:0100}}Demek at pınarı gerçekmiş... {{5:1}}Harika\nhaber!{{5:0}} Hemen gidip bakacağım!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:010B}}Really?{{5:0}} You have to tell me more!\nWhere is it? What happened?\n\nAh, it's at {{0:3:0200}}Malanya Spring{{0:3:FFFF}}?{{5:0}} And you met\na...god of horses?\n\nThat's wonderful news!{{5:0}} I'm going to\ngo check it out right away!",
+      "tr": "{{3:1:010B}}Gerçekten mi?{{5:0}} Daha fazlasını anlat!\nNerede? Ne oldu?\n\nAh, {{0:3:0200}}Malanya Pınarı'nda{{0:3:FFFF}} mı?{{5:0}} Ve bir...\nat tanrısıyla mı tanıştın?\n\nHarika haber!{{5:0}} Hemen gidip bakacağım!"
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0000}}Well,{{5:0}} I'm not going to give up...",
+      "tr": "{{3:1:0000}}Neyse,{{5:0}} pes etmeyeceğim..."
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0000}}Hmmm...{{5:1}} I wonder...",
+      "tr": "{{3:1:0000}}Hımmm...{{5:1}} Acaba..."
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0000}}I suppose you're right...",
+      "tr": "{{3:1:0000}}Haklısın galiba..."
+    },
+    {
+      "label": "Near00",
+      "en": "*snore*",
+      "tr": "*horlama*"
+    },
+    {
+      "label": "Near01",
+      "en": "Oh, I hate this.",
+      "tr": "Ah, bundan nefret ediyorum."
+    },
+    {
+      "label": "Near02",
+      "en": "Gotta go to bed...",
+      "tr": "Yatmam lazım..."
+    },
+    {
+      "label": "0000",
+      "en": "To the south.",
+      "tr": "Güneye."
+    },
+    {
+      "label": "0001",
+      "en": "To the east.",
+      "tr": "Doğuya."
+    },
+    {
+      "label": "0002",
+      "en": "I'm not sure...",
+      "tr": "Emin değilim..."
+    },
+    {
+      "label": "0003",
+      "en": "I'm a believer.",
+      "tr": "İnanıyorum."
+    },
+    {
+      "label": "0004",
+      "en": "That is ridiculous.",
+      "tr": "Çok saçma."
+    },
+    {
+      "label": "0005",
+      "en": "You did.",
+      "tr": "Anlattın."
+    },
+    {
+      "label": "0006",
+      "en": "About what?",
+      "tr": "Ne hakkında?"
+    },
+    {
+      "label": "0007",
+      "en": "Just passing through.",
+      "tr": "Sadece geçiyordum."
+    },
+    {
+      "label": "0008",
+      "en": "Reviving my horse...",
+      "tr": "Atımı diriltmek için..."
+    },
+    {
+      "label": "0009",
+      "en": "I found it.",
+      "tr": "Onu buldum."
+    },
+    {
+      "label": "0010",
+      "en": "You might be right.",
+      "tr": "Haklı olabilirsin."
+    },
+    {
+      "label": "0011",
+      "en": "Came to catch a horse.",
+      "tr": "At yakalamaya geldim."
+    }
+  ]
+}

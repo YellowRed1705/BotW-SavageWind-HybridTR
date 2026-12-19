@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Kakariko_Cha_001.msbt",
+  "entries": [
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0000}}Today's dinner is {{0:3:0200}}veggie cream soup{{0:3:FFFF}}!\n\n\n{{3:1:0B00}}It's super nourishing and fortifying!\n\n\n{{3:1:0000}}Well, that's what they say, anyhow.\nIt must be true!\n\nAll you do is toss a {{0:3:0200}}swift carrot{{0:3:FFFF}},\n{{0:3:0200}}rock salt{{0:3:FFFF}}, and {{0:3:0200}}fresh milk {{0:3:FFFF}}in a pot\nand stew it up. {{5:2}}Then, voilà! {{5:0}}So yummy!",
+      "tr": "{{3:1:0000}}Bugün akşam yemeğinde\n{{0:3:0200}}kremalı sebze çorbası{{0:3:FFFF}} var!\n\n{{3:1:0B00}}Hem çok besleyici hem de güç veriyor!\n\n\n{{3:1:0000}}Yani öyle diyorlar en azından.\nDoğru olmalı!\n\nTek yapman gereken tencereye {{0:3:0200}}hızlı havuç{{0:3:FFFF}},\n{{0:3:0200}}kaya tuzu{{0:3:FFFF}} ve {{0:3:0200}}taze süt{{0:3:FFFF}} atıp güzelce\nkaynatmak. {{5:2}}İşte hazır! {{5:0}}Nefis mi nefis!"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0A1F}}{{0:2:7D00}}...OH, NO!{{0:2:6400}}",
+      "tr": "{{3:1:0A1F}}{{0:2:7D00}}...EYVAH!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0A01}}Koko is all out of {{0:3:0200}}swift carrots{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A01}}Koko'nun hiç {{0:3:0200}}hızlı havucu{{0:3:FFFF}} kalmamış!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0900}}But...Koko promised to make Cottla\nsome {{0:3:0200}}hasty veggie cream soup{{0:3:FFFF}}...{{1:4:000004000002}}",
+      "tr": "{{3:1:0900}}Ama... Koko kardeşine söz vermişti...\nCottla'ya {{0:3:0200}}hızlı kremalı sebze çorbası{{0:3:FFFF}}\nyapacaktı...{{1:4:000004000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll bring you some.",
+      "tr": "Ben sana getiririm."
+    },
+    {
+      "label": "0004",
+      "en": "You'll live.",
+      "tr": "Ölmezsin ya."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0700}}Thank you! So much!\n\n\nOK, Koko just needs one {{0:3:0200}}swift carrot{{0:3:FFFF}}!\nJust one and Koko can get cookin'!\nKoko will be waiting for you here!\n{{3:1:0000}}{{0:2:5000}}Though, once it gets dark out, Koko will have to\nhead home...{{0:2:6400}}",
+      "tr": "{{3:1:0700}}Teşekkürler! Çok ama çok teşekkürler!\n\n\nTamam, Koko'ya tek bir {{0:3:0200}}hızlı havuç{{0:3:FFFF}} yeter!\nBir tanecik olsun, Koko hemen pişirmeye\nbaşlar! Koko seni burada bekleyecek!\n{{3:1:0000}}{{0:2:5000}}Gerçi hava kararınca Koko'nun eve dönmesi\ngerekecek...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0900}}Oooh, that's cold...",
+      "tr": "{{3:1:0900}}Üüüf, ne kadar acımasızsın..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0900}}Koko promised to make Cottla some\n{{0:3:0200}}hasty veggie cream soup{{0:3:FFFF}}... {{5:2}}But silly\nKoko forgot the {{0:3:0200}}swift carrots{{0:3:FFFF}}!\nKoko is supposed to take Mother's place\nfor Cottla...{{5:2}} Koko is a bad big sister...",
+      "tr": "{{3:1:0900}}Koko, Cottla'ya söz vermişti, ona\n{{0:3:0200}}hızlı kremalı sebze çorbası{{0:3:FFFF}} yapacaktı... {{5:2}}\nAma şapşal Koko {{0:3:0200}}hızlı havucu{{0:3:FFFF}} unutmuş!\nKoko güya Cottla'ya annelik edecekti...{{5:2}}\nKoko çok kötü bir abla..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0900}}Koko promised to make Cottla some\n{{0:3:0200}}hasty veggie cream soup{{0:3:FFFF}}... But Koko\nhas no swift carrots!\nKoko is supposed to be like a mother\nfor Cottla...{{5:2}} Koko is a bad big sister...",
+      "tr": "{{3:1:0900}}Koko, Cottla'ya söz vermişti, ona\n{{0:3:0200}}hızlı kremalı sebze çorbası{{0:3:FFFF}} yapacaktı...\nAma Koko'nun hiç hızlı havucu yok!\nKoko güya Cottla'ya anne gibi olacaktı...{{5:2}}\nKoko çok kötü bir abla..."
+    },
+    {
+      "label": "Talk04_2",
+      "en": "{{3:1:0413}}...Huh?\n\n\n{{3:1:0700}}{{0:2:7D00}}HUH?!{{0:2:6400}}\n\n\nKoko smells {{0:3:0200}}swift carrots{{0:3:FFFF}}...{{1:4:020003000001}}",
+      "tr": "{{3:1:0413}}...Hı?\n\n\n{{3:1:0700}}{{0:2:7D00}}HI?!{{0:2:6400}}\n\n\nKoko'nun burnuna {{0:3:0200}}hızlı havuç{{0:3:FFFF}} kokusu\ngeliyor...{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "This is for you.",
+      "tr": "Bu senin için."
+    },
+    {
+      "label": "0003",
+      "en": "You're nuts.",
+      "tr": "Sana öyle gelmiş."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Is that...{{5:2}}a {{0:3:0200}}swift carrot{{0:3:FFFF}}?!{{0:2:6400}}\n\n\nThank you so much!{{5:2}} So very much!\nNow Koko can make dinner for Cottla...{{5:0}}\nYeah! Time to get cookin'!",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}O elindeki...{{5:2}} {{0:3:0200}}hızlı havuç{{0:3:FFFF}} mu?!{{0:2:6400}}\n\n\nÇok teşekkürler!{{5:2}} Çok ama çok sağ ol!\nArtık Koko, Cottla'ya yemek yapabilir...{{5:0}}\nYaşasın! Pişirme vakti!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0700}}Ooooh, it came out perfect!{{5:2}}\n\n\nHere, please have some!\nKoko's treat!",
+      "tr": "{{3:1:0700}}Ooooh, tam kıvamında oldu!{{5:2}}\n\n\nAl bakalım, lütfen biraz iç!\nKoko'nun ikramı!"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{0:3:0200}}{{3:1:0700}}{{0:3:FFFF}}Koko wants to try cooking different\nthings so Koko can be a great chef,\njust like Mother!",
+      "tr": "{{0:3:0200}}{{3:1:0700}}{{0:3:FFFF}}Koko tıpkı annesi gibi harika bir aşçı\nolmak için çeşit çeşit yemekler\npişirmeyi denemek istiyor!"
+    },
+    {
+      "label": "Near00",
+      "en": "Hrmmm...",
+      "tr": "Hımmm..."
+    }
+  ]
+}

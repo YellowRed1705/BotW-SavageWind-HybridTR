@@ -1,0 +1,225 @@
+{
+  "file": "EventFlowMsg/Npc_AncientAssistant004.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "♪Hm...hmm...♪",
+      "tr": "♪Hım... hımm...♪"
+    },
+    {
+      "label": "0000",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "Not at all.",
+      "tr": "Hiç de bile."
+    },
+    {
+      "label": "0002",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0004",
+      "en": "About Robbie...",
+      "tr": "Robbie hakkında..."
+    },
+    {
+      "label": "0005",
+      "en": "Gotta go!",
+      "tr": "Gitmem gerek!"
+    },
+    {
+      "label": "0006",
+      "en": "You're married?",
+      "tr": "Evli misin?"
+    },
+    {
+      "label": "0007",
+      "en": "Your son...",
+      "tr": "Oğlun..."
+    },
+    {
+      "label": "0008",
+      "en": "I saw him!",
+      "tr": "Onu gördüm!"
+    },
+    {
+      "label": "0009",
+      "en": "I haven't seen him.",
+      "tr": "Onu görmedim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Heya! {{5:0}}♪I'm Jerrin!♪",
+      "tr": "{{3:1:0000}}Selam! {{5:0}}♪Ben Jerrin!♪"
+    },
+    {
+      "label": "talk01",
+      "en": "...{{5:2}}How was that? I figured I'd give an\nimpression of {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}'s\n{{0:3:0200}}director{{0:3:FFFF}}, Purah, a shot.\nMaybe it was a bit much for the first time\nmeeting you, though?{{1:4:000001000002}}",
+      "tr": "...{{5:2}}Nasıldı ama? {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'nın{{0:3:FFFF}} {{0:3:0200}}müdürü{{0:3:FFFF}} Purah'yı bir\ntaklit edeyim dedim.\nGerçi ilk tanışma için biraz fazla mı\nkaçtı acaba?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:000A}}Link, don't worry about it! {{5:2}}It's all OK!",
+      "tr": "{{3:1:000A}}Link, hiç dert etme! {{5:2}}Sorun değil!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:000B}}Aww, Link, {{5:0}}I'm really glad you're such\na friendly guy!",
+      "tr": "{{3:1:000B}}Ayy Link, {{5:0}}böyle cana yakın biri olmana\nçok sevindim!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}So {{5:0}}what do you need from me?{{1:8:07002C0041006E006300690065006E0074004C00610062006F005F004E00500043003000300032005F0053006F006E000200000004000000050000000003}}",
+      "tr": "{{3:1:0000}}Ee, {{5:0}}benden ne istemiştin?{{1:8:07002C0041006E006300690065006E0074004C00610062006F005F004E00500043003000300032005F0053006F006E000200000004000000050000000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Oh, Robbie...{{5:0}} We're a half-century \napart, agewise, but we never let that get\nin the way. {{5:0}}He and I are married!{{1:10:060001CD}}",
+      "tr": "{{3:1:0000}}Ah, Robbie mi...{{5:0}} Aramızda yarım asırlık\nyaş farkı var ama bunun engel olmasına\nhiç izin vermedik. {{5:0}}İkimiz evliyiz!{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Aaaaand...",
+      "tr": "{{3:1:0000}}Veeee..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Robbie is one of the researchers of\nancient civilizations.\n\nHe was studying {{0:3:0200}}Guardians{{0:3:FFFF}} at\n{{0:3:0200}}Hyrule Castle {{0:3:FFFF}}100 years ago.",
+      "tr": "{{3:1:0000}}Robbie, kadim uygarlıkları inceleyen\naraştırmacılardan biridir.\n\n100 yıl önce {{0:3:0200}}Hyrule Kalesi'nde{{0:3:FFFF}}\n{{0:3:0200}}Muhafızlar{{0:3:FFFF}} üzerine çalışıyordu."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Have you got any other questions?{{1:8:07002C0041006E006300690065006E0074004C00610062006F005F004E00500043003000300032005F0053006F006E000200000004000000050000000003}}",
+      "tr": "{{3:1:0000}}Başka bir sorun var mı?{{1:8:07002C0041006E006300690065006E0074004C00610062006F005F004E00500043003000300032005F0053006F006E000200000004000000050000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}See you later!",
+      "tr": "{{3:1:0000}}Sonra görüşürüz!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0009}}Yes, indeed!{{5:1}} Together, we run the\n{{0:3:0200}}Akkala Ancient Tech Lab{{0:3:FFFF}}. I've got a son,\nas well!",
+      "tr": "{{3:1:0009}}Evet, aynen öyle!{{5:1}} {{0:3:0200}}Akkala Kadim Teknoloji\nLaboratuvarı'nı{{0:3:FFFF}} birlikte işletiyoruz.\nBir de oğlum var!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}That's right, I've got one son.{{5:2}} His name\nis Granté.\n\n{{3:1:0606}}Have you seen him in your travels?{{1:4:080009000002}}",
+      "tr": "{{3:1:0000}}Doğru ya, bir oğlum var.{{5:2}} Adı Granté.\n\n{{3:1:0606}}Yolculuklarında ona hiç rastladın mı?{{1:4:080009000002}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Robbie is a premier researcher of\n{{0:3:0200}}Guardians{{0:3:FFFF}},{{5:0}} and he's also my husband.\n\nHe was engaged in research with\nDirector Purah at {{0:3:0200}}Hyrule Castle{{0:3:FFFF}},{{5:0}} but that\nwas 100 years ago.",
+      "tr": "{{3:1:0000}}Robbie, {{0:3:0200}}Muhafızlar{{0:3:FFFF}} konusunda önde gelen{{5:0}}\nbir araştırmacıdır; aynı zamanda eşimdir.\n\nMüdür Purah ile birlikte {{0:3:0200}}Hyrule Kalesi'nde{{0:3:FFFF}}{{5:0}}\naraştırma yapıyordu ama bu 100 yıl\nönceydi."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}{{0:2:5000}}{{0:3:0300}}You said, \"I saw him,\" earlier, though...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:5000}}{{0:3:0300}}Ama daha önce \"Onu gördüm!\" demiştin...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}{{0:2:5000}}{{0:3:0300}}You said, \"I haven't seen him,\" earlier, though...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:5000}}{{0:3:0300}}Ama daha önce \"Onu görmedim.\" demiştin...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0003}}Check it out!",
+      "tr": "{{3:1:0003}}Şuna bir bak!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Heya! {{5:2}}It's me!",
+      "tr": "{{3:1:0000}}Selam! {{5:2}}Benim!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0700}}You look good!",
+      "tr": "{{3:1:0700}}İyi görünüyorsun!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}I'm an amateur scholar of ancient history.\nTo be honest...I've been focusing a lot of\nmy research{{5:0}} on {{0:3:0200}}shrines{{0:3:FFFF}}.\n{{3:1:0A13}}...Oh, that reminds me! {{5:2}}Link, {{5:0}}there's\nsomewhere you need to go. Umm...\nThe {{0:3:0000}}left eye of Skull Lake{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Ben amatör bir kadim tarih araştırmacısıyım.\nDoğrusu... araştırmalarımın büyük kısmını{{5:0}}\n{{0:3:0200}}tapınaklar{{0:3:FFFF}} üzerine yoğunlaştırdım.\n{{3:1:0A13}}...Aa, bak aklıma geldi! {{5:2}}Link, {{5:0}}gitmen\ngereken bir yer var. Şey...\n{{0:3:0000}}Kafatası Gölü'nün sol gözü{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}I'm not going to sleep yet.{{5:0}}\nI'm powering through.",
+      "tr": "{{3:1:0000}}Henüz uyumayacağım.{{5:0}}\nDişimi sıkıp çalışmaya devam ediyorum."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}I was just about to drift off into\na peaceful slumber.",
+      "tr": "{{3:1:0000}}Tam da huzurlu bir uykuya dalmak\nüzereydim."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:032A}}You saw me before I had a chance to\nput my face on...{{5:0}}\nUgh, how embarrassing...",
+      "tr": "{{3:1:032A}}Daha yüzüme makyaj bile yapamadan\nbeni böyle gördün...{{5:0}}\nOf, ne kadar utanç verici..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:030C}}Do not disturb...{{5:2}}\nUgh, what a drag...",
+      "tr": "{{3:1:030C}}Rahatsız etmeyin...{{5:2}}\nOf, ne can sıkıcı..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}Morning!",
+      "tr": "{{3:1:0000}}Günaydın!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}G'day!",
+      "tr": "{{3:1:0000}}İyi günler!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Evening!",
+      "tr": "{{3:1:0000}}İyi akşamlar!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{0:3:0200}}{{3:1:0600}}{{0:3:FFFF}}So you went to the left eye\nof {{0:3:0200}}Skull Lake{{0:3:FFFF}}?\n\n...\n\n\nOh, you don't have to tell me anything.{{5:1}}\nMy magical Sheikah nose implant gives\nme a supernatural sense of smell.\nJust one sniff tells me everything you did\nyesterday and what you ate for dinner\nlast night.\n...\n\n\n{{3:1:0709}}Just kidding.\n\n\n{{3:1:0000}}But judging by your dormant sense of\nhumor, I'm guessing things didn't go as\nsmoothly as you had hoped.\nIn any case, thanks for the report. I wish\nI could give you a reward, but we're\nshort on funding as it is.\nThat's life in Hyrule for ya!",
+      "tr": "{{0:3:0200}}{{3:1:0600}}{{0:3:FFFF}}Demek {{0:3:0200}}Kafatası Gölü'nün{{0:3:FFFF}} sol gözüne\ngittin, ha?\n\n...\n\n\nAh, bana hiçbir şey anlatmana gerek yok.{{5:1}}\nSihirli Sheikah burun implantım bana\ndoğaüstü bir koku alma duyusu veriyor.\nTek bir koklamayla dün ne yaptığını ve\ndün akşam yemekte ne yediğini şıp diye\nanlarım.\n...\n\n\n{{3:1:0709}}Şaka yapıyorum.\n\n\n{{3:1:0000}}Ama derin uykudaki mizah anlayışına\nbakılırsa işler umduğun kadar yolunda\ngitmemiş anlaşılan.\nHer neyse, haber verdiğin için sağ ol.\nKeşke sana bir ödül verebilseydim ama\nbütçemiz zaten ucu ucuna yetiyor.\nHyrule'da hayat böyle işte!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}Link, {{5:2}}check out the {{0:3:0000}}left eye of Skull Lake{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Link, {{5:2}}{{0:3:0000}}Kafatası Gölü'nün sol gözüne{{0:3:FFFF}} bir bak."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}I know there's a {{0:3:0200}}shrine{{0:3:FFFF}} there, {{5:0}}but\nit's a challenge to get to it...\n\nThe {{0:3:0000}}left eye {{0:3:FFFF}}of {{0:3:0000}}Skull Lake {{0:3:FFFF}}is higher up.{{5:2}}\nThe right one is lower down. If you run\ninto {{0:3:0000}}Kilton{{0:3:FFFF}}, you're on the wrong eye!",
+      "tr": "{{3:1:0000}}Orada bir {{0:3:0200}}tapınak{{0:3:FFFF}} olduğunu biliyorum{{5:0}}\nama oraya ulaşmak epey zorlu bir iş...\n\n{{0:3:0000}}Kafatası Gölü'nün{{0:3:FFFF}} {{0:3:0000}}sol gözü{{0:3:FFFF}} daha yukarıda.{{5:2}}\nSağdaki ise daha aşağıda. {{0:3:0000}}Kilton'a{{0:3:FFFF}} denk\ngelirsen yanlış gözdesin demektir!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}Link, {{5:2}}thanks for investigating the left eye\nof {{0:3:0200}}Skull Lake{{0:3:FFFF}}.\n\nI'm afraid I have no reward for you...{{5:2}}\nThe laboratory is woefully underfunded,\nso I can't afford to pay you. Sorry.",
+      "tr": "{{3:1:0000}}Link, {{5:2}}{{0:3:0200}}Kafatası Gölü'nün{{0:3:FFFF}} sol gözünü\naraştırdığın için teşekkürler.\n\nKorkarım sana verecek ödülüm yok...{{5:2}}\nLaboratuvarın bütçesi çok kısıtlı,\nsana ödeme yapamam. Kusura bakma."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}Really...{{5:1}} Well, if you see him, be nice to\nhim, OK?",
+      "tr": "{{3:1:0000}}Öyle mi...{{5:1}} Eh, eğer onu görürsen\nona iyi davran, olur mu?"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:000B}}Ooh! {{5:2}}Well that's good to hear!\n\n\nGranté is still a...work in progress.\n\n\nOnce he's done studying armor, I'm\nhoping to convince him to take over\nmy research.",
+      "tr": "{{3:1:000B}}Ooo! {{5:2}}Bunu duyduğuma çok sevindim!\n\n\nGranté'nin daha... pişmesi gerekiyor.\n\n\nZırh araştırmalarını bitirdiğinde kendi\naraştırmamı devralması için onu ikna\netmeyi umuyorum."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0B06}}Who are you?!\n\n\nUnless you're an acquaintance of\nRobbie's, I can't talk to you.{{5:0}}\nTrade secrets, ya know.",
+      "tr": "{{3:1:0B06}}Sen de kimsin?!\n\n\nRobbie'nin bir tanıdığı değilsen\nseninle konuşamam.{{5:0}}\nMeslek sırrı, anlarsın ya."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0B00}}Hmm, you're pretty suspicious...\n\n\nIf you ARE an acquaintance of Robbie's,{{5:0}}\nyou'll have to prove it to him.",
+      "tr": "{{3:1:0B00}}Hım, epey şüpheli görünüyorsun...\n\n\nEğer GERÇEKTEN Robbie'nin tanıdığıysan{{5:0}}\nbunu ona kanıtlaman gerekecek."
+    }
+  ]
+}

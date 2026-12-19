@@ -1,0 +1,95 @@
+{
+  "file": "LayoutMsg/SystemWindow_01.msbt",
+  "entries": [
+    {
+      "label": "Pa_BtnL_01-T_Btn_00",
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    {
+      "label": "0000",
+      "en": "Select save file.",
+      "tr": "Kayıt dosyasını seç."
+    },
+    {
+      "label": "0001",
+      "en": "Create new save data?",
+      "tr": "Yeni kayıt verisi oluşturulsun mu?"
+    },
+    {
+      "label": "0002",
+      "en": "Overwrite this save data?",
+      "tr": "Bu kayıt verisinin üzerine yazılsın mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Load",
+      "tr": "Yükle"
+    },
+    {
+      "label": "0004",
+      "en": "Select save data to load.",
+      "tr": "Yüklenecek kayıt verisini seç."
+    },
+    {
+      "label": "0005",
+      "en": "Load save data?\nUnsaved progress will be lost.",
+      "tr": "Kayıt verisi yüklensin mi?\nKaydedilmemiş ilerlemen kaybolacaktır."
+    },
+    {
+      "label": "0006",
+      "en": "Load save data?",
+      "tr": "Kayıt verisi yüklensin mi?"
+    },
+    {
+      "label": "0007",
+      "en": "Start",
+      "tr": "Başla"
+    },
+    {
+      "label": "0008",
+      "en": "Save progress?",
+      "tr": "İlerleme kaydedilsin mi?"
+    },
+    {
+      "label": "0009",
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    {
+      "label": "T_AutoSave_00",
+      "en": "Autosave",
+      "tr": "Otomatik Kayıt"
+    },
+    {
+      "label": "TextBox_01",
+      "en": "Saving",
+      "tr": "Kaydediliyor"
+    },
+    {
+      "label": "Pa_GuideB_00-T_Guide_00",
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    {
+      "label": "Pa_File_00-T_AutoSave_00",
+      "en": "Autosave",
+      "tr": "Otomatik Kayıt"
+    },
+    {
+      "label": "T_SaveFinish_00",
+      "en": "Progress saved.",
+      "tr": "İlerleme kaydedildi."
+    },
+    {
+      "label": "T_DummyText_00",
+      "en": "Master Mode",
+      "tr": "Usta Modu"
+    },
+    {
+      "label": "T_Text_02",
+      "en": "In Master Mode, you have two files of save data,\nincluding one autosave.",
+      "tr": "Usta Modunda biri otomatik kayıt olmak üzere\niki kayıt dosyası hakkın vardır."
+    }
+  ]
+}

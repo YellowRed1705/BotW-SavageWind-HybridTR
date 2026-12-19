@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_Bottle_Mes001.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:0119}}I went there earlier...",
+      "tr": "{{3:1:0119}}Daha önce gitmiştim..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Good morning.",
+      "tr": "{{3:1:0002}}Günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}Hello.",
+      "tr": "{{3:1:0002}}Merhaba."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0002}}Good evening.",
+      "tr": "{{3:1:0002}}İyi akşamlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0002}}Hey.",
+      "tr": "{{3:1:0002}}Selam."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0322}}I think I'm gonna call it a night.{{5:0}}\nGood night...",
+      "tr": "{{3:1:0322}}Sanırım bugünlük bu kadar yeter.{{5:0}}\nİyi geceler..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0322}}I'm going to bed.{{5:1}}\nSee you later.",
+      "tr": "{{3:1:0322}}Ben yatmaya gidiyorum.{{5:1}}\nSonra görüşürüz."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0021}}Zzz...{{5:1}} *snore*",
+      "tr": "{{3:1:0021}}Zzz...{{5:1}} *horlar*"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}I'm on my way to speak with Finley at\nour usual place.\n\nWould you like to come with me?",
+      "tr": "{{3:1:0004}}Her zamanki yerimizde Finley ile\nkonuşmaya gidiyorum.\n\nBenimle gelmek ister misin?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0510}}Never mind that. Where is Finley?",
+      "tr": "{{3:1:0510}}Boş ver şimdi onu. Finley nerede?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0004}}Oh. {{5:0}}It's you.\n\n\nI somehow made it to {{0:3:0200}}Zora's Domain{{0:3:FFFF}}.\n\n\nAbout Finley...{{5:0}} It seems she's taken\nquite a liking to me.\n\n{{3:1:0510}}As I somewhat expected, she's a young\nwoman of a Zora who is waaaay older\nthan me. And wiser. How confusing.\n{{3:1:010B}}But her writing is so splendid...{{5:0}} I don't\ncare about her being so much older\nthan I am.\nIn fact, I'm sure she'll only become more\nlovely with every passing year!",
+      "tr": "{{3:1:0004}}Aa. {{5:0}}Sensin.\n\n\nNasıl olduysa {{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} ulaşmayı\nbaşardım.\n\nFinley'ye gelince...{{5:0}} Görünüşe göre benden\nepey hoşlanmış.\n\n{{3:1:0510}}Tahmin ettiğim gibi, kendisi benden çooook\ndaha yaşlı ve bilge bir genç Zora hanımı.\nNe kadar kafa karıştırıcı.\n{{3:1:010B}}Ama kalemi o kadar muhteşem ki...{{5:0}}\nBenden bu kadar büyük olması hiç\numurumda değil.\nHatta geçen her yılla birlikte daha da\ngüzelleşeceğine eminim!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:010B}}{{0:3:0200}}Zora's Domain{{0:3:FFFF}} is a peaceful place,\nisn't it?{{5:2}} I think I can get used to\nit here. I must...for Finley's sake.",
+      "tr": "{{3:1:010B}}{{0:3:0200}}Zora Diyarı{{0:3:FFFF}} ne huzurlu bir yer,\ndeğil mi?{{5:2}} Sanırım buraya alışabilirim.\nAlışmalıyım... Finley'nin hatırına."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:010B}}When I'm chatting with Finley,{{5:0}} I almost\nforget all about my work.\n\nI need to get back to studying, though.\nI wanna learn everything about the trade\nand be a real asset to the general store!",
+      "tr": "{{3:1:010B}}Finley ile sohbet ederken{{5:0}} işimi gücümü\nneredeyse tamamen unutuyorum.\n\nYine de ders çalışmaya dönmem lazım.\nTicaretin tüm inceliklerini öğrenip\ndükkana gerçekten faydalı olmak istiyorum!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}I'm on my way to the general store now.\n\n\nI've got to study up and learn everything\nabout my trade... {{5:1}}Otherwise I'm just a\ncommon peddler!",
+      "tr": "{{3:1:0004}}Şimdi dükkana gidiyorum.\n\n\nSıkı çalışıp mesleğimin her inceliğini\nöğrenmeliyim... {{5:1}}Yoksa sıradan bir seyyar\nsatıcı olarak kalırım!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:000B}}The fish in {{0:3:0200}}Zora's Domain{{0:3:FFFF}} are\nreally fresh, aren't they?\n\nI wonder what my mentor, Douma,\nwill have in stock today...",
+      "tr": "{{3:1:000B}}{{0:3:0200}}Zora Diyarı'ndaki{{0:3:FFFF}} balıklar gerçekten\nçok taze, değil mi?\n\nAcaba ustam Douma bugün tezgaha\nneler getirecek..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B10}}I do need some {{0:3:0200}}rock salt{{0:3:FFFF}}... {{5:2}}\nWhile I'm at it, I should pick up\nsome {{0:3:0200}}Hylian rice{{0:3:FFFF}} too.",
+      "tr": "{{3:1:0B10}}Biraz {{0:3:0200}}kaya tuzu{{0:3:FFFF}} almam lazım... {{5:2}}\nHazır gitmişken biraz da {{0:3:0200}}Hylia pirinci{{0:3:FFFF}}\nalsam iyi olur."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0109}}The residents of {{0:3:0200}}Rito Village{{0:3:FFFF}}{{5:0}}\nhave really fluffy feathers!",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Rito Köyü{{0:3:FFFF}} sakinlerinin{{5:0}} tüyleri gerçekten\nyumuşacık ve kabarık!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:000E}}{{0:3:0200}}Goron City{{0:3:FFFF}}{{5:0}} is a really hot place!",
+      "tr": "{{3:1:000E}}{{0:3:0200}}Goron Şehri{{0:3:FFFF}}{{5:0}} gerçekten çok sıcak bir yer!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0109}}{{0:3:0200}}Gerudo Town{{0:3:FFFF}}{{5:0}} is full of women!",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}}{{5:0}} kadınlarla dolu!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:010B}}On {{0:3:0200}}Satori Mountain{{0:3:FFFF}},{{5:0}} there are a bunch\nof animals!",
+      "tr": "{{3:1:010B}}{{0:3:0200}}Satori Dağı'nda{{0:3:FFFF}}{{5:0}} bir sürü hayvan var!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:010B}}Sasan, you're so dreamy!{{5:2}}\nPlease, tell me more stories from\nyour travel adventures!",
+      "tr": "{{3:1:010B}}Sasan, çok etkileyicisin!{{5:2}}\nLütfen bana seyahat maceralarından\ndaha fazla hikaye anlat!"
+    }
+  ]
+}

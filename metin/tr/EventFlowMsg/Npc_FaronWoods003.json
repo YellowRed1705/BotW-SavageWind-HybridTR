@@ -1,0 +1,45 @@
+{
+  "file": "EventFlowMsg/Npc_FaronWoods003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Rain, rain, too much rain...",
+      "tr": "Yağmur, yağmur, hep yağmur..."
+    },
+    {
+      "label": "near01",
+      "en": "Scary, isn't it?",
+      "tr": "Korkunç, değil mi?"
+    },
+    {
+      "label": "0000",
+      "en": "I have one.",
+      "tr": "Var."
+    },
+    {
+      "label": "0001",
+      "en": "I don't have one.",
+      "tr": "Yok."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}Hey, buddy! {{5:0}}Got a {{0:3:0200}}map{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}Hey, dostum! {{5:0}}{{0:3:0200}}Haritan{{0:3:FFFF}} var mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}HUH? What special brand of loony\ndoes it take to go traveling without\na map?!",
+      "tr": "{{3:1:0000}}NE? Haritasız yolculuğa çıkmak için\nnasıl bir deli olmak gerekir acaba?!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}So on this map of yours, {{5:0}}do you see\n{{0:3:0200}}Dueling Peaks {{0:3:FFFF}}to the north of here?\n\nWell, apparently that used to be just one\nmountain a really long time ago.\n\nThe legends say a dragon god split the\nmountain in half to forge a way through,{{5:0}}\nand that's how it went from one to two.\nRecently, some are even saying they've\nseen the shadow of a large creature on\nthe surface of {{0:3:0200}}Lake Floria{{0:3:FFFF}}!\nI wonder if any of that is true...",
+      "tr": "{{3:1:0000}}Şu haritanda, {{5:0}}buranın kuzeyindeki\n{{0:3:0200}}Düello Zirveleri'ni{{0:3:FFFF}} görüyor musun?\n\nGörünüşe göre çok uzun zaman önce\norası tek bir dağmış.\n\nEfsanelere göre bir ejderha tanrısı\nkendine yol açmak için dağı ortadan\nikiye bölmüş,{{5:0}} o yüzden ikiye ayrılmış.\nSon zamanlarda {{0:3:0200}}Floria Gölü{{0:3:FFFF}} yüzeyinde\nbüyük bir yaratığın gölgesini gördüğünü\nsöyleyenler bile var!\nAcaba bunların aslı var mıdır..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B00}}Thunder sure is scary, isn't it?{{5:1}}\n\n\nSpeaking of! Have you heard the story,\nbuddy?{{5:0}} Some say that rumbling sound\nis the angry ranting of a dragon god!\nBut who knows if that's even true.{{5:0}}\nI've certainly never seen any proof!",
+      "tr": "{{3:1:0B00}}Gök gürültüsü çok korkutucu, değil mi?{{5:1}}\n\n\nSırası gelmişken! O hikayeyi duydun mu\ndostum?{{5:0}} Bazıları o gürlemenin öfkeli\nbir ejderha tanrısının kükremesi olduğunu söyler!\nAma doğru mudur kim bilir.{{5:0}}\nBen şahsen hiç kanıtını görmedim!"
+    }
+  ]
+}

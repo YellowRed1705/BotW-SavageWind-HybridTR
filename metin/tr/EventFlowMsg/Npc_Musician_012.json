@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_012.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0501}}Ah! {{5:1}}So \"{{0:3:0000}}nothing between you and the\nnight air{{0:3:FFFF}}\" meant naked!\n\n{{3:1:070B}}Boldly standing naked on the pedestal...\nThat's definitely reminiscent of the\nhero of legend.\n{{3:1:0101}}Take care, and may the light illuminate\nyour path.",
+      "tr": "{{3:1:0501}}Ah! {{5:1}}Demek \"{{0:3:0000}}gece havasıyla aranda\nhiçbir şey olmadan{{0:3:FFFF}}\" sözü çıplak olmak\nanlamına geliyormuş!\n{{3:1:070B}}Kaidenin üstünde korkusuzca çırılçıplak\ndikilmek... Efsanelerdeki kahramanı\nandırıyor doğrusu.\n{{3:1:0101}}Kendine iyi bak, ışık yolunu aydınlatsın."
+    },
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:0700}}Ah!{{5:1}} You've done well climbing all the way\nup here!\n",
+      "tr": "{{3:1:0700}}Ah!{{5:1}} Ta buralara kadar tırmanıp\ngelmekle iyi iş çıkardın!\n"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    }
+  ]
+}

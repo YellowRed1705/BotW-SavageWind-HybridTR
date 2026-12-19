@@ -1,0 +1,105 @@
+{
+  "file": "EventFlowMsg/Npc_OasisStudent_C.msbt",
+  "entries": [
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}What do you think of my lipstick? I think\nit'll bring me good luck!\n\nYou know that the color is especially\nimportant in bringing good luck, right?{{1:4:000001000002}}",
+      "tr": "{{3:1:0000}}Rujum hakkında ne düşünüyorsun?\nBence bana iyi şans getirecek!\n\nŞans getirmede rengin özellikle önemli\nolduğunu biliyorsun, değil mi?{{1:4:000001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "The color? How?",
+      "tr": "Renk mi? Nasıl?"
+    },
+    {
+      "label": "0001",
+      "en": "It looks good on you.",
+      "tr": "Sana çok yakışmış."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0806}}Umm... {{5:1}}I-I'm planning on learning about\nthat next...",
+      "tr": "{{3:1:0806}}Şey... {{5:1}}O-onu da bir sonraki derste\nöğrenmeyi planlıyorum..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0709}}I know, right?!\nOooh, I can feel it working already!",
+      "tr": "{{3:1:0709}}Değil mi ama?!\nOoo, şimdiden işe yaradığını\nhissedebiliyorum!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}The cooking class is about to start.\nI really need to pay attention this time...\n\nHow about you try taking it along\nwith us?",
+      "tr": "{{3:1:0000}}Yemek dersi başlamak üzere.\nBu sefer gerçekten dikkatimi vermeliyim...\n\nSen de bizimle birlikte katılmaya ne\ndersin?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}This class is absolutely critical for me!\nI've tried to cook up some great meals,\nbut I only ever make {{0:3:0200}}dubious food{{0:3:FFFF}}...{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Bu ders benim için hayati önem taşıyor!\nHarika yemekler pişirmeye çalıştım ama\nhep {{0:3:0200}}şüpheli yemek{{0:3:FFFF}} çıkıyor...{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Dubious food?",
+      "tr": "Şüpheli yemek mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}When you're cooking, if you add {{0:3:0200}}insects{{0:3:FFFF}}\nor {{0:3:0200}}monster materials{{0:3:FFFF}}, you'll end up\nwith {{0:3:0200}}dubious food{{0:3:FFFF}}.{{5:2}}\n{{3:1:0B00}}Though if you ask me, there's nothing\ndubious about how absolutely inedible\nit is...",
+      "tr": "{{3:1:0004}}Yemek pişirirken içine {{0:3:0200}}böcek{{0:3:FFFF}} ya da\n{{0:3:0200}}canavar malzemesi{{0:3:FFFF}} katarsan ortaya\n{{0:3:0200}}şüpheli yemek{{0:3:FFFF}} çıkar.{{5:2}}\n{{3:1:0B00}}Gerçi bana sorarsan yenmeyecek kadar\nkötü olduğu konusunda hiçbir şüphe yok..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}The quickest way to someone's heart is\nthrough their stomach!\n\nAt least, that's what the teacher says...",
+      "tr": "{{3:1:0004}}Birinin kalbine giden en kısa yol\nmidesinden geçer!\n\nEn azından öğretmen öyle diyor..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B00}}It's about time for Ms. Ashai's class\nto begin.\n\nTo be honest...I think learning all this\nis a real pain in the neck. But don't\ntell anyone I said that!",
+      "tr": "{{3:1:0B00}}Bayan Ashai'nin dersi başlamak üzere.\n\n\nDoğrusu... bütün bunları öğrenmek bana\nepey sıkıcı geliyor. Ama bunu dediğimi\nkimseye söyleme!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Wha—?!",
+      "tr": "Ne...?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Take cover!",
+      "tr": "Siper alın!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Hey!",
+      "tr": "Hey!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Wh-what?!",
+      "tr": "N-ne?!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Get that away from me!",
+      "tr": "Uzak tut şunu benden!"
+    }
+  ]
+}

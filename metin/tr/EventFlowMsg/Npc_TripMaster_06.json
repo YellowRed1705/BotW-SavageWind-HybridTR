@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_TripMaster_06.msbt",
+  "entries": [
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0714}}Oooooooooh! We meet again!{{0:4}}{{3:1:0101}}We must have been married in our past\nlives!",
+      "tr": "{{3:1:0714}}Oooooooooh! Yine karşılaştık!{{0:4}}{{3:1:0101}}Önceki hayatımızda kesin evliydik!"
+    },
+    {
+      "label": "Near",
+      "en": "{{4:1:18CD}}Good goods here!",
+      "tr": "{{4:1:18CD}}Kaliteli mallar burada!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Owww!",
+      "tr": "Ahhh!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please stop!",
+      "tr": "Lütfen dur!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "WHOA NOW!",
+      "tr": "HOP DUR!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Haaaaeeeeee!",
+      "tr": "Haaaaaiiiii!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "AHHH!",
+      "tr": "AHHH!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Eeeeeeeeek!",
+      "tr": "İiiiiiiik!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "Hyeeeeeeehh!",
+      "tr": "Hiyeeeeeehh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Ohhh!",
+      "tr": "Ohhh!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I don't like fire!",
+      "tr": "Ateşi sevmem!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "NOT BEES! AHHHH!",
+      "tr": "ARILAR OLMAZ! AHHHH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Get back!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "{{4:1:10CD}}That was scary...",
+      "tr": "{{4:1:10CD}}Çok korkunçtu..."
+    }
+  ]
+}

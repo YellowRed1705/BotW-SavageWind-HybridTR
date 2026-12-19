@@ -1,0 +1,45 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleWestHatago003.msbt",
+  "entries": [
+    {
+      "label": "talk-Negyui01",
+      "en": "{{3:1:0004}}Thanks to your {{0:3:0000}}picture{{0:3:FFFF}}, I am confident in\nmy theory that the {{0:3:0000}}leviathans{{0:3:FFFF}} went\nextinct due to a harsh ice age! ",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Resmin{{0:3:FFFF}} sayesinde, {{0:3:0000}}leviathanların{{0:3:FFFF}}\nçetin bir buzul çağı yüzünden yok\nolduğu teorime artık eminim!"
+    },
+    {
+      "label": "talk-Negyui02",
+      "en": "{{3:1:0021}}Zzz...{{5:1}}\nBrr...{{5:1}}\nZzz...",
+      "tr": "{{3:1:0021}}Zzz...{{5:1}}\nBrr...{{5:1}}\nZzz..."
+    },
+    {
+      "label": "talk-Negyui03",
+      "en": "{{3:1:0000}}On days like this, I find joy in debating\nthe cause of the {{0:3:0000}}leviathans{{0:3:FFFF}}' extinction.\n{{0:2:5000}}\n{{3:1:0723}}{{0:3:0300}}Still, I wonder when Akrah plans to leave...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Böyle günlerde {{0:3:0000}}leviathanların{{0:3:FFFF}} yok\nolma sebebini tartışmaktan keyif\nalıyorum.{{0:2:5000}}\n{{3:1:0723}}{{0:3:0300}}Yine de Akrah ne zaman gidecek merak\nediyorum...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk-Negyui04",
+      "en": "{{3:1:0310}}This weather...",
+      "tr": "{{3:1:0310}}Bu hava da..."
+    },
+    {
+      "label": "LookPicture",
+      "en": "{{3:1:010B}}Amazing!{{5:1}} It's as if I'm seeing the real\nthing!\n\n{{3:1:0001}}This is precisely the evidence I needed\nto prove that the {{0:3:0000}}leviathans{{0:3:FFFF}} went \nextinct due to a harsh ice age!",
+      "tr": "{{3:1:010B}}İnanılmaz!{{5:1}} Sanki gerçeğini\ngörüyormuşum gibi!\n\n{{3:1:0001}}{{0:3:0000}}Leviathanların{{0:3:FFFF}} çetin bir buzul çağı\nyüzünden yok olduğunu kanıtlamak için\ntam da bu delile ihtiyacım vardı!"
+    },
+    {
+      "label": "talk-Negyui06",
+      "en": "{{3:1:0000}}We are in search of skeletons that will\nreveal the cause of {{0:3:0000}}leviathan {{0:3:FFFF}}extinction.{{5:1}}\n\n{{3:1:0301}}But we've had no luck thus far.{{5:1}}\nWe are resting here and planning our \nstrategy.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Leviathanların{{0:3:FFFF}} yok olma sebebini\nortaya çıkaracak iskeletler arıyoruz.{{5:1}}\n\n{{3:1:0301}}Ama şimdiye dek bir sonuç alamadık.{{5:1}}\nBurada dinlenip strateji yapıyoruz."
+    },
+    {
+      "label": "talk-Negyui07",
+      "en": "{{3:1:0021}}Zzz...{{5:1}}zzz...",
+      "tr": "{{3:1:0021}}Zzz...{{5:1}} zzz..."
+    },
+    {
+      "label": "talk-Negyui08",
+      "en": "{{3:1:0004}}There is no point in acting before we\nhave a plan in place.",
+      "tr": "{{3:1:0004}}Ortada bir plan olmadan harekete\ngeçmenin hiçbir anlamı yok."
+    }
+  ]
+}

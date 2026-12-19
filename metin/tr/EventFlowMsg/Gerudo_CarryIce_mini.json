@@ -1,0 +1,155 @@
+{
+  "file": "EventFlowMsg/Gerudo_CarryIce_mini.msbt",
+  "entries": [
+    {
+      "label": "NewText_00",
+      "en": "{{3:1:0000}}Oh? You're helping out Anche now?\n\n\nWell, as long as someone brings me ice, \nI'm good. So... {{5:1}}Any ice for me yet?",
+      "tr": "{{3:1:0000}}Oo? Şimdi de Anche'ye mi yardım\nediyorsun?\n\nBana buz gelsin de kim getirirse getirsin.\nEe... {{5:1}}Buzun yanında mı?"
+    },
+    {
+      "label": "NewText_01",
+      "en": "{{3:1:0000}}Sorry to ask so many times...\n\n\nCould you bring the ice here?",
+      "tr": "{{3:1:0000}}Tekrar tekrar sorduğum için kusura bakma...\n\n\nBuzu buraya getirebilir misin?"
+    },
+    {
+      "label": "NewText_09",
+      "en": "{{3:1:0001}}{{4:2:16004700720065006500740069006E0067005F0030003100}}Oh! Talk about great timing! \nCan you go deliver ice to Furosa again?\n\n{{3:1:0500}}Usually I'm the one who's supposed to\ndeliver it, but...\n\nLately there've been more and more\nmonsters skulking around here, so I\ncan't be away from the icehouse.\n{{3:1:0000}}{{4:2:16004700720065006500740069006E0067005F0030003000}}Of course, before you carry the ice,\nI'll have to ask you to pay the {{0:3:0000}}50 rupees{{0:3:FFFF}}\nfor it in advance.\nOnce you've delivered it, Furosa should\nbe able to reimburse you for the cost of\nthe ice.\nAnd if you deliver it quickly, Furosa will\nprobably reward you for the effort, too.{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}{{4:2:16004700720065006500740069006E0067005F0030003100}}Ah! Tam zamanında geldin!\nFurosa'ya tekrar buz götürebilir misin?\n\n{{3:1:0500}}Normalde teslimatı benim yapmam gerekir\nama...\n\nSon zamanlarda etrafta daha fazla canavar\nkol geziyor, bu yüzden buzhaneden\nayrılamıyorum.\n{{3:1:0000}}{{4:2:16004700720065006500740069006E0067005F0030003000}}Tabii buzu taşımadan önce peşin olarak\n{{0:3:0000}}50 rupi{{0:3:FFFF}} ödemeni istemem gerekecek.\n\nTeslimatı yaptığında Furosa buzun\nparasını sana geri ödeyecektir.\n\nHızlı götürürsen emeğin için ekstra\nödül de verir herhalde.{{1:4:000001000001}}"
+    },
+    {
+      "label": "NewText_10",
+      "en": "{{3:1:0001}}{{4:2:16004700720065006500740069006E0067005F0030003100}}Oh, you'll deliver the ice to Furosa for\nme?\n\nI'll have to ask you to pay the {{0:3:0000}}50 rupees{{0:3:FFFF}}\nfor the ice in advance, though...{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}{{4:2:16004700720065006500740069006E0067005F0030003100}}Oo, benim yerime Furosa'ya buz mu\ngötüreceksin?\n\nYalnız buz için {{0:3:0000}}50 rupiyi{{0:3:FFFF}} peşin\nvermen gerekecek...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "You've got it!",
+      "tr": "Tamamdır!"
+    },
+    {
+      "label": "0001",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "NewText_26",
+      "en": "{{0:3:0000}}{{3:1:0000}}{{0:3:FFFF}}You did it in {{0:3:0000}}{{2:19:2C00470065007200750064006F005F00430061007200720079004900630065005F006D0069006E007500740065000000}}:{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F0073000000}}.{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F006D000000}}{{0:3:FFFF}}? \nYou're like a professional ice deliverer.\n\nIncluding the price of the ice...\nI'm assuming this reward feels ample\nfor services rendered, right?\nSounds like Anche is happy managing\nthe icehouse. Seems to suit her.",
+      "tr": "{{0:3:0000}}{{3:1:0000}}{{0:3:FFFF}}Sadece {{0:3:0000}}{{2:19:2C00470065007200750064006F005F00430061007200720079004900630065005F006D0069006E007500740065000000}}:{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F0073000000}}.{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F006D000000}}{{0:3:FFFF}} sürede mi getirdin?\nProfesyonel buz taşıyıcısı gibisin.\n\nBuzun parası da dahil...\nBu ödül emeğinin karşılığını fazlasıyla\nverir herhalde, değil mi?\nAnche buzhaneyi idare etmekten memnun\ngörünüyor. Bu iş ona yakıştı."
+    },
+    {
+      "label": "NewText_40",
+      "en": "{{3:1:0A00}}You've got to be kidding me.\nIce delivered in {{0:3:0000}}{{2:19:2C00470065007200750064006F005F00430061007200720079004900630065005F006D0069006E007500740065000000}}:{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F0073000000}}.{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F006D000000}}{{0:3:FFFF}}?\n\n{{3:1:0000}}That is WAY beyond my expectations!\nYou're like a savant at ice running.\n\nLet me reimburse you for the price of\nthe ice...{{5:0}}and I'd better dig deep for \nsomething extra to reward a run like that!\nAnche must be happy...because the ice\nsure seems happy!",
+      "tr": "{{3:1:0A00}}Şaka yapıyor olmalısın.\nBuzu {{0:3:0000}}{{2:19:2C00470065007200750064006F005F00430061007200720079004900630065005F006D0069006E007500740065000000}}:{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F0073000000}}.{{2:19:2200470065007200750064006F005F00430061007200720079004900630065005F006D000000}}{{0:3:FFFF}} sürede mi getirdin?\n\n{{3:1:0000}}Bu beklentimin ÇOK ötesinde!\nBuz taşımada tam bir dahisin.\n\nBuzun parasını iade edeyim...{{5:0}} Böyle bir\nkoşuya kesenin ağzını açıp ekstra bir\nödül daha vermem şart!\nAnche çok mutlu olmalı... çünkü buz bile\nmutlu görünüyor!"
+    },
+    {
+      "label": "NewText_41",
+      "en": "{{3:1:0000}}Standing around in the desert is a great\nidea if you want to let ALL THE ICE MELT.{{1:5:02000E000F000003}}",
+      "tr": "{{3:1:0000}}BÜTÜN BUZUN ERİMESİNİ istiyorsan çölde\ndurup oyalanmak harika bir fikir.{{1:5:02000E000F000003}}"
+    },
+    {
+      "label": "0002",
+      "en": "I'm on my way!",
+      "tr": "Yola çıktım bile!"
+    },
+    {
+      "label": "0014",
+      "en": "I want to start over.",
+      "tr": "Baştan başlamak istiyorum."
+    },
+    {
+      "label": "0015",
+      "en": "I give up.",
+      "tr": "Pes ediyorum."
+    },
+    {
+      "label": "NewText_02",
+      "en": "{{3:1:0006}}Of course that's fine, but new ice will be\nan additional {{0:3:0000}}50 rupees{{0:3:FFFF}}. Is that OK?{{1:5:0D00120011000002}}",
+      "tr": "{{3:1:0006}}Elbette olur ama yeni buz için fazladan\n{{0:3:0000}}50 rupi{{0:3:FFFF}} gerekir. Uygun mu?{{1:5:0D00120011000002}}"
+    },
+    {
+      "label": "0013",
+      "en": "Agreed.",
+      "tr": "Anlaştık."
+    },
+    {
+      "label": "0018",
+      "en": "No way.",
+      "tr": "Olmaz."
+    },
+    {
+      "label": "NewText_43",
+      "en": "The ice melted.{{1:3:96000000}}",
+      "tr": "Buz eridi.{{1:3:96000000}}"
+    },
+    {
+      "label": "NewText_44",
+      "en": "{{3:1:0004}}Yes! {{5:0}}That's the spirit!\nSo you're heading to the same place\nas before...\nThere's a group of ruins on the way to \n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}—you know those? Furosa\nshould be at the exit nearest to town.",
+      "tr": "{{3:1:0004}}İşte bu! {{5:0}}Ruh budur!\nYine aynı yere gidiyorsun...\n\n{{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}} yolundaki harabeleri\nbiliyorsun, değil mi? Furosa kasabaya en\nyakın çıkışta bekliyor olacak."
+    },
+    {
+      "label": "NewText_45",
+      "en": "{{3:1:0001}}{{4:2:0E0045006100730065005F0030003100}}Hey, look, I'm not going to force you to\ndo it—nobody needs a surly ice runner.\n\nBut we're always understaffed, so \nanytime you feel like helping, come by.",
+      "tr": "{{3:1:0001}}{{4:2:0E0045006100730065005F0030003100}}Bak, seni zorlamayacağım; surat asan\nbir buz taşıyıcısına kimsenin ihtiyacı yok.\n\nAma eleman eksiğimiz hiç bitmiyor,\nyardım etmek istersen her zaman uğra."
+    },
+    {
+      "label": "NewText_46",
+      "en": "{{3:1:0000}}You don't have {{0:3:0000}}50 rupees{{0:3:FFFF}}?\nWell, then I can't ask you to do this.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}50 rupin{{0:3:FFFF}} yok mu?\nO halde senden bunu isteyemem."
+    },
+    {
+      "label": "NewText_47",
+      "en": "{{3:1:0006}}You don't have enough rupees. \nMaybe just give up on this for now?{{1:4:100011000001}}",
+      "tr": "{{3:1:0006}}Yeterli rupin yok.\nŞimdilik bundan vazgeçsen mi acaba?{{1:4:100011000001}}"
+    },
+    {
+      "label": "0016",
+      "en": "I give up.",
+      "tr": "Pes ediyorum."
+    },
+    {
+      "label": "0017",
+      "en": "I'll keep going!",
+      "tr": "Devam edeceğim!"
+    },
+    {
+      "label": "NewText_48",
+      "en": "{{3:1:0012}}I'll be counting on you next time!",
+      "tr": "{{3:1:0012}}Bir dahaki sefere sana güveniyorum!"
+    },
+    {
+      "label": "NewText_49",
+      "en": "Hey! You're getting pretty far off the\npath! Come back here for a minute!",
+      "tr": "Hey! Yoldan epey saptın!\nBir dakika buraya gel!"
+    },
+    {
+      "label": "NewText_50",
+      "en": "{{3:1:0206}}Taking a detour after accepting work?{{0:4}}Good grief...{{5:1}} Thank goodness I got\npayment for that ice in advance.",
+      "tr": "{{3:1:0206}}İşi kabul edip başka yere mi sapıyorsun?{{0:4}}Pes doğrusu...{{5:1}} İyi ki buzun parasını\npeşin almışım."
+    },
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0502}}If you could, I would love it if you'd\nmake another run... Think you could\nfind it in your heart to go again?\n{{3:1:0001}}You need lots of ice to serve good \ncocktails, you know?\n\nWhen you get the ice from Anche, make\nsure you pay {{0:3:0000}}50 rupees{{0:3:FFFF}} for it.{{1:4:030001000001}}",
+      "tr": "{{3:1:0502}}Mümkünse bir sefer daha yapmanı çok\nisterim... Bir kez daha gidebilir misin?\n\n{{3:1:0001}}Güzel kokteyller sunmak için bolca buz\nlazım, biliyorsun.\n\nAnche'den buzu alırken {{0:3:0000}}50 rupi{{0:3:FFFF}}\nödemeyi unutma.{{1:4:030001000001}}"
+    },
+    {
+      "label": "0003",
+      "en": "Make another run.",
+      "tr": "Bir sefer daha yapayım."
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0004}}Thank you... I'll be waiting here, so \nplease bring me that ice!",
+      "tr": "{{3:1:0004}}Teşekkürler... Burada bekliyorum,\nlütfen o buzu bana getir!"
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0010}}I see... Ah, well. If you feel like helping\nout, then talk to Anche...",
+      "tr": "{{3:1:0010}}Anladım... Pekala. Yardım etmek\nistersen Anche ile konuş..."
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0502}}I want to ask you to make another run,\nbut Anche will be sound asleep now...{{5:0}}\nCome by later, why don't you?",
+      "tr": "{{3:1:0502}}Senden bir sefer daha rica edecektim\nama Anche şimdi mışıl mışıl uyuyordur...{{5:0}}\nDaha sonra uğrasana?"
+    }
+  ]
+}

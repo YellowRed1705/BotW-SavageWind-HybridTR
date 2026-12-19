@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_RitoMini_Cook.msbt",
+  "entries": [
+    {
+      "label": "QL_RitoMini_Cook_Name",
+      "en": "The Apple of My Eye",
+      "tr": "Gözbebeğimin Elması"
+    },
+    {
+      "label": "QL_RitoMini_Cook_Desc",
+      "en": "Juney, currently in Rito Village on her\nhoneymoon, is about to blow her stack\nif she can't find what she's looking for.\n\nDistracting her from her troubles with\na {{0:3:0000}}baked apple{{0:3:FFFF}}, her favorite snack,\nis one way to lighten the mood.\n\nBring Juney a {{0:3:0000}}baked apple{{0:3:FFFF}} and save\nher marriage!",
+      "tr": "Balayı için Rito Köyü'nde bulunan Juney,\naradığını bulamazsa patlamak üzere.\n\nEn sevdiği atıştırmalık olan {{0:3:0000}}közlenmiş elma{{0:3:FFFF}}\nile dikkatini dertlerinden uzaklaştırmak\nortamı yumuşatmanın bir yolu olabilir.\n\nJuney'ye bir {{0:3:0000}}közlenmiş elma{{0:3:FFFF}} götür ve\nevliliğini kurtar!"
+    },
+    {
+      "label": "QL_RitoMini_Cook_Finish",
+      "en": "You gave Juney, currently honeymooning in\nRito Village, a baked apple. She was so\ngrateful that she paid you a few rupees for\nthe service.\n\nJuney told you that she'll never turn down\na {{0:3:0000}}baked apple{{0:3:FFFF}}. If you gather any more,\nbring them directly to her!",
+      "tr": "Rito Köyü'nde balayında olan Juney'ye bir\nközlenmiş elma verdin. O kadar minnettar\nkaldı ki bunun karşılığında sana birkaç rupi\nödedi.\n\nJuney bir {{0:3:0000}}közlenmiş elmayı{{0:3:FFFF}} asla geri\nçevirmeyeceğini söyledi. Daha fazla toplarsan\ndoğrudan ona götür!"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_045.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:070B}}Oh, I'm saved!",
+      "tr": "{{3:1:070B}}Oh, kurtuldum!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0512}}I don't even want to think about what\nwould've happened if you hadn't come\nalong to help.",
+      "tr": "{{3:1:0512}}Sen yardıma gelmesen neler olurdu\ndüşünmek bile istemiyorum."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:070B}}You saved my life!{{5:1}} I'm glad we were able\nto meet like this.\n{{5:2}}Is this our destined encounter?",
+      "tr": "{{3:1:070B}}Hayatımı kurtardın!{{5:1}} Böyle tanıştığımıza\nsevindim.\n{{5:2}}Kaderimizdeki karşılaşma bu mu?"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:070B}}Oh, thank you!{{5:1}} I'm lucky you were here\nto save me.",
+      "tr": "{{3:1:070B}}Ah, teşekkürler!{{5:1}} Beni kurtarmak için\nburada olman büyük şans."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0512}}And to think, I was just one day from\nthis journey being over.",
+      "tr": "{{3:1:0512}}Düşünsene, bu yolculuğun bitmesine\nsadece bir gün kalmıştı."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0512}}Traveling would be so much easier if it\nweren't for all these monsters.{{5:1}} But at\nleast you were here to help.",
+      "tr": "{{3:1:0512}}Bütün bu canavarlar olmasa yolculuk çok\ndaha kolay olurdu.{{5:1}} Ama en azından sen\nyardım ettin."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}To think, I nearly died before getting\nmarried.{{5:0}} That's not a proper order of\noperations!",
+      "tr": "{{3:1:030C}}Düşünsene, evlenmeden az kalsın\nölüyordum.{{5:0}} Sıralama hiç doğru değil!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}These monsters would attack a lady\nbefore she's wed?{{5:1}} How so very...{{5:2}}\nmonstrous!",
+      "tr": "{{3:1:030C}}Bu canavarlar daha evlenmemiş bir hanıma\nmı saldırıyor?{{5:1}} Ne kadar da...{{5:2}}\ncanavarca!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}*pant...{{5:0}}pant*{{5:1}}\nJust...{{5:1}}let me catch my breath...",
+      "tr": "{{3:1:032A}}*hoh...{{5:0}} hoh*{{5:1}}\nBir...{{5:1}} nefesimi toplayayım..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}I may love monsters, but this is a bit\nmuch even for me.{{5:1}} Maybe I'll get lucky\nand lightning will strike them.",
+      "tr": "{{3:1:032A}}Canavarları severim ama bu benim için\nbile biraz fazla.{{5:1}} Belki şansım yaver\ngider de onlara yıldırım çarpar."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}Sweet Bokoblin!{{0:3:0200}}{{5:0}} {{0:3:FFFF}}It's a {{0:3:0200}}Guardian{{0:3:FFFF}}!{{5:0}}\nI'm out of here!",
+      "tr": "{{3:1:041F}}Amanın Bokoblin!{{0:3:0200}}{{5:0}} {{0:3:FFFF}}Bir {{0:3:0200}}Muhafız{{0:3:FFFF}}!{{5:0}}\nBen kaçtım!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Please, take this.\nAs a thank-you!",
+      "tr": "{{3:1:010B}}Lütfen bunu al.\nTeşekkür olarak!"
+    },
+    {
+      "label": "Near00",
+      "en": "I just love the morning.",
+      "tr": "Sabahları çok severim."
+    },
+    {
+      "label": "Near01",
+      "en": "I need to find a date.",
+      "tr": "Bir randevu bulmalıyım."
+    },
+    {
+      "label": "Near02",
+      "en": "Where to meet someone...",
+      "tr": "Biriyle nerede tanışsam..."
+    },
+    {
+      "label": "Near03",
+      "en": "Monsters prowl in the dark.",
+      "tr": "Canavarlar karanlıkta avlanır."
+    },
+    {
+      "label": "Near04",
+      "en": "What lousy weather!",
+      "tr": "Ne berbat hava!"
+    },
+    {
+      "label": "MSG_Ichika_00",
+      "en": "{{3:1:0006}}Oh, you mistook me for a Gerudo? No\nworries, for some reason it happens all\nthe time.{{5:1}} No idea why!\nMaybe because I'm traveling in search of\ntrue love. I'm single and ready to mingle,\nbut my love of monsters scares people...\n{{3:1:0019}}But I heard there's a {{0:3:0000}}Great Fairy {{0:3:FFFF}}in this\nregion.{{5:0}} They say if you find her, you'll be\nblessed with happiness.{{5:0}} I hope it's true!",
+      "tr": "{{3:1:0006}}Ah, beni Gerudo mu sandın? Sorun değil,\nnedense hep oluyor.{{5:1}} Nedenini hiç\nbilmiyorum!\nBelki de gerçek aşkı aramak için\ngezdiğimdendir. Bekarım, tanışmaya\nhazırım ama canavar sevgim insanları\nkorkutuyor...\n{{3:1:0019}}Ama bu bölgede bir {{0:3:0000}}Büyük Peri{{0:3:FFFF}} varmış.{{5:0}}\nOnu bulursan mutlulukla kutsanırmışsın.{{5:0}}\nUmarım doğrudur!"
+    },
+    {
+      "label": "MSG_Ichika_00_1",
+      "en": "{{3:1:0019}}I heard there's a {{0:3:0000}}Great Fairy {{0:3:FFFF}}in this\nregion.{{5:0}} They say if you find her, you'll be\nblessed with happiness.{{5:0}} I hope it's true!",
+      "tr": "{{3:1:0019}}Bu bölgede bir {{0:3:0000}}Büyük Peri{{0:3:FFFF}} varmış.{{5:0}}\nOnu bulursan mutlulukla kutsanırmışsın.{{5:0}}\nUmarım doğrudur!"
+    },
+    {
+      "label": "MSG_Ichika_01",
+      "en": "{{3:1:0006}}Oh, you mistook me for a Gerudo? No\nworries, for some reason it happens all\nthe time.{{5:1}} No idea why!\nMaybe because I'm traveling in search of\ntrue love. I'm single and ready to mingle,\nbut my love of monsters scares people...\n{{3:1:0004}}Stalnoxes are pretty big and creepy, but\nthe way they throw their own bones at\nyou...{{5:1}}is just so cool!\nMaybe I'll find someone who likes\nmonsters as much as I do.{{5:0}} Then we can\nstay up all night talking about Stalnoxes!",
+      "tr": "{{3:1:0006}}Ah, beni Gerudo mu sandın? Sorun değil,\nnedense hep oluyor.{{5:1}} Nedenini hiç\nbilmiyorum!\nBelki de gerçek aşkı aramak için\ngezdiğimdendir. Bekarım, tanışmaya\nhazırım ama canavar sevgim insanları\nkorkutuyor...\n{{3:1:0004}}Stalnoxlar epey iri ve ürkütücü ama\nkendi kemiklerini sana fırlatmaları...{{5:1}}\nçok havalı!\nBelki canavarları benim kadar seven\nbirini bulurum.{{5:0}} O zaman bütün gece\nStalnoxlardan konuşuruz!"
+    },
+    {
+      "label": "MSG_Ichika_01_1",
+      "en": "{{3:1:0004}}Stalnoxes are pretty big and creepy, but\nthe way they throw their own bones at\nyou...{{5:1}}is just so cool!\nMaybe I'll find someone who likes\nmonsters as much as I do.{{5:0}} Then we can\nstay up all night talking about Stalnoxes!",
+      "tr": "{{3:1:0004}}Stalnoxlar epey iri ve ürkütücü ama\nkendi kemiklerini sana fırlatmaları...{{5:1}}\nçok havalı!\nBelki canavarları benim kadar seven\nbirini bulurum.{{5:0}} O zaman bütün gece\nStalnoxlardan konuşuruz!"
+    },
+    {
+      "label": "MSG_Ichika_02",
+      "en": "{{3:1:0006}}Oh, you mistook me for a Gerudo? No\nworries, for some reason it happens all\nthe time.{{5:1}} No idea why!\nMaybe because I'm traveling in search of\ntrue love. I'm single and ready to mingle,\nbut my love of monsters scares people...\n{{3:1:0004}}If you go north from here, you'll find the\n{{0:3:0200}}East Akkala Stables{{0:3:FFFF}}.{{5:0}} I heard there are\nsome strong monsters along the way.\nJust thinking about such strong monsters\ngives me goosebumps!",
+      "tr": "{{3:1:0006}}Ah, beni Gerudo mu sandın? Sorun değil,\nnedense hep oluyor.{{5:1}} Nedenini hiç\nbilmiyorum!\nBelki de gerçek aşkı aramak için\ngezdiğimdendir. Bekarım, tanışmaya\nhazırım ama canavar sevgim insanları\nkorkutuyor...\n{{3:1:0004}}Buradan kuzeye gidersen {{0:3:0200}}Doğu Akkala\nAhırı'na{{0:3:FFFF}} varırsın.{{5:0}} Yolda çok güçlü\ncanavarlar varmış.\nÖyle güçlü canavarları düşünmek bile\ntüylerimi diken diken ediyor!"
+    },
+    {
+      "label": "MSG_Ichika_02_1",
+      "en": "{{3:1:0004}}If you go north from here, you'll find the\n{{0:3:0200}}East Akkala Stables{{0:3:FFFF}}. I heard there are\nsome strong monsters along the way.\nJust thinking about such strong monsters\ngives me goosebumps!",
+      "tr": "{{3:1:0004}}Buradan kuzeye gidersen {{0:3:0200}}Doğu Akkala\nAhırı'na{{0:3:FFFF}} varırsın. Yolda çok güçlü\ncanavarlar varmış.\nÖyle güçlü canavarları düşünmek bile\ntüylerimi diken diken ediyor!"
+    },
+    {
+      "label": "MSG_Ichika_03",
+      "en": "{{3:1:0006}}Oh, you mistook me for a Gerudo? No\nworries, for some reason it happens all\nthe time.{{5:1}} No idea why!\nMaybe because I'm traveling in search of\ntrue love. I'm single, ready to mingle, but\nmy love of monsters scares people away.\n{{3:1:0004}}I heard there's a really big monster\nsomewhere in this region.{{5:0}}\nLike...{{5:2}}REALLY big.\nSadly, that's all the info I've got on it.\nIt's not enough to track it down, but I\nwould love to see such a big monster.",
+      "tr": "{{3:1:0006}}Ah, beni Gerudo mu sandın? Sorun değil,\nnedense hep oluyor.{{5:1}} Nedenini hiç\nbilmiyorum!\nBelki de gerçek aşkı aramak için\ngezdiğimdendir. Bekarım, tanışmaya\nhazırım ama canavar sevgim insanları\nkaçırıyor.\n{{3:1:0004}}Bu bölgede bir yerde çok büyük bir\ncanavar varmış.{{5:0}} Yani...{{5:2}} ÇOK büyük.\n\nNe yazık ki bildiğim tek şey bu. İzini\nsürmeye yetmez ama öyle büyük bir\ncanavarı görmeyi çok isterdim."
+    },
+    {
+      "label": "MSG_Ichika_03_1",
+      "en": "{{3:1:0004}}I heard there's a really big monster\nsomewhere in this region.{{5:0}}\nLike...{{5:2}}REALLY big.\nSadly, that's all the info I've got on it.\nIt's not enough to track it down, but I\nwould love to see such a big monster.",
+      "tr": "{{3:1:0004}}Bu bölgede bir yerde çok büyük bir\ncanavar varmış.{{5:0}} Yani...{{5:2}} ÇOK büyük.\n\nNe yazık ki bildiğim tek şey bu. İzini\nsürmeye yetmez ama öyle büyük bir\ncanavarı görmeyi çok isterdim."
+    },
+    {
+      "label": "MSG_Ichika_04",
+      "en": "{{3:1:0006}}Oh, were you hoping to buy something\nfrom me? Normally people mistake me for\na Gerudo, but never for a merchant!\n{{3:1:0109}}I hear there's a wedding in {{0:3:0200}}Tarrey Town{{0:3:FFFF}}.{{5:2}}\nWeddings are great for meeting people,\nso I'm hoping to meet someone myself.",
+      "tr": "{{3:1:0006}}Aa, benden bir şey almayı mı umuyordun?\nNormalde beni Gerudo sanırlar ama\ntüccar sanan hiç olmamıştı!\n{{3:1:0109}}{{0:3:0200}}Tarrey Kasabası'nda{{0:3:FFFF}} düğün varmış.{{5:2}}\nDüğünler yeni insanlarla tanışmak için\nharikadır, ben de biriyle tanışmayı\numuyorum."
+    },
+    {
+      "label": "MSG_Ichika_04_1",
+      "en": "{{3:1:0109}}I hear there's a wedding in {{0:3:0200}}Tarrey Town{{0:3:FFFF}}.{{5:2}}\nWeddings are great for meeting people,\nso I'm hoping to meet someone myself.",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Tarrey Kasabası'nda{{0:3:FFFF}} düğün varmış.{{5:2}}\nDüğünler yeni insanlarla tanışmak için\nharikadır, ben de biriyle tanışmayı\numuyorum."
+    },
+    {
+      "label": "RetMSG_Ichika_00",
+      "en": "{{3:1:0415}}Oh! You startled me.{{5:1}} Were you hoping to\nbuy something from me?{{3:1:0001}} Sorry, but I'm\nnot a merchant.\nI'm out here traveling in search of true\nlove. I'm single and ready to mingle, but\nmy love of monsters scares people away.\n{{3:1:0004}}Speaking of... Did you know Octoroks\ncan drown even though they're octopi?\nOnly Water Octoroks survive the plunge!",
+      "tr": "{{3:1:0415}}Ay! Beni korkuttun.{{5:1}} Benden bir şey\nalmayı mı umuyordun?{{3:1:0001}} Kusura bakma,\ntüccar değilim.\nGerçek aşkı aramak için geziyorum.\nBekarım, tanışmaya hazırım ama canavar\nsevgim insanları kaçırıyor.\n{{3:1:0004}}Lafı açılmışken... Ahtapot olmalarına\nrağmen Octorokların boğulabildiğini\nbiliyor muydun? Sadece Su Octorokları\nsuya dayanır!"
+    },
+    {
+      "label": "RetMSG_Ichika_00_1",
+      "en": "{{3:1:0004}}Did you know Octoroks can drown even\nthough they're octopi?\nOnly Water Octoroks survive the plunge!",
+      "tr": "{{3:1:0004}}Ahtapot olmalarına rağmen Octorokların\nboğulabildiğini biliyor muydun?\nSadece Su Octorokları suya dayanır!"
+    },
+    {
+      "label": "RetMSG_Ichika_01",
+      "en": "{{3:1:0006}}You're talking to me?{{5:1}} I'm just a plain ol'\nHylian traveler is all, nothing quite as\ninteresting as a Gerudo or a monster.\nI'm out here traveling in search of true\nlove. I'm single and ready to mingle, but\nmy love of monsters scares people away.\nSeeing Hyrule Castle can make for a\nnice view if you can get it, but all the\n{{3:1:0004}}monsters around make it even nicer.\n{{3:1:0109}}I hear there's a lot of treasure left in the\ncastle, but I get more excited thinking of\nall the monsters that must be in there!",
+      "tr": "{{3:1:0006}}Benimle mi konuşuyorsun?{{5:1}} Sıradan bir\nHylian gezginim sadece, Gerudo ya da\ncanavar kadar ilginç değilim.\nGerçek aşkı aramak için geziyorum.\nBekarım, tanışmaya hazırım ama canavar\nsevgim insanları kaçırıyor.\nHyrule Kalesi'ni görmek güzel manzara\nama etrafındaki {{3:1:0004}}canavarlar onu daha\nda güzelleştiriyor.\n{{3:1:0109}}Kalede çok hazine kalmış diyorlar ama\niçerideki canavarları düşündükçe daha\nçok heyecanlanıyorum!"
+    },
+    {
+      "label": "RetMSG_Ichika_01_1",
+      "en": "{{3:1:0004}}I hear there's a lot of treasure left in the\ncastle, but I get more excited thinking of\nall the monsters that must be in there!",
+      "tr": "{{3:1:0004}}Kalede çok hazine kalmış diyorlar ama\niçerideki canavarları düşündükçe daha\nçok heyecanlanıyorum!"
+    },
+    {
+      "label": "RetMSG_Ichika_02",
+      "en": "{{3:1:0004}}Oh, hello!{{5:1}} I'm a bit surprised you decided\nto talk to me. My love of monsters often\nscares people away.{{5:0}} No idea why!\nI heard there's a great big monster along\nthe way to {{0:3:0200}}East Akkala Stable{{0:3:FFFF}}, and I've\nbeen shaking ever since.\n{{3:1:0109}}Shaking with excitement, that is!",
+      "tr": "{{3:1:0004}}Aa, merhaba!{{5:1}} Benimle konuşmana\nbiraz şaşırdım. Canavar sevgim genelde\ninsanları kaçırır.{{5:0}} Neden bilmem!\n{{0:3:0200}}Doğu Akkala Ahırı{{0:3:FFFF}} yolunda kocaman bir\ncanavar varmış, duyduğumdan beri\ntitriyorum.\n{{3:1:0109}}Heyecandan titriyorum yani!"
+    },
+    {
+      "label": "RetMSG_Ichika_02_1",
+      "en": "{{3:1:0004}}Even just hearing about a giant monster\nalong the way to {{0:3:0200}}East Akkala Stable{{0:3:FFFF}}...{{5:1}}{{3:1:0109}} It\ngot me so excited—I'm still shaking!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Doğu Akkala Ahırı{{0:3:FFFF}} yolunda dev bir\ncanavar olduğunu duymak bile...{{5:1}}{{3:1:0109}} Beni\no kadar heyecanlandırdı ki hala titriyorum!"
+    },
+    {
+      "label": "RetMSG_Ichika_03",
+      "en": "{{3:1:0006}}You're talking to me?{{5:1}} I'm just a plain ol'\nHylian traveler is all, nothing quite as\ninteresting as a Gerudo or a monster.\nI'm out here traveling in search of true\nlove. I'm single and ready to mingle, but\nmy love of monsters scares people away.\n{{3:1:0004}}Right now, I'm interested in rumors\nabout the {{0:3:0000}}Great Fairy{{0:3:FFFF}}.{{5:1}} They say just a\nsingle glance will bring you happiness...\nAnd that she can make your clothes\nmore luxurious!",
+      "tr": "{{3:1:0006}}Benimle mi konuşuyorsun?{{5:1}} Sıradan bir\nHylian gezginim sadece, Gerudo ya da\ncanavar kadar ilginç değilim.\nGerçek aşkı aramak için geziyorum.\nBekarım, tanışmaya hazırım ama canavar\nsevgim insanları kaçırıyor.\n{{3:1:0004}}Şu sıralar {{0:3:0000}}Büyük Peri{{0:3:FFFF}} söylentileri\nilgimi çekiyor.{{5:1}} Bir kez görmek bile\nmutluluk getirirmiş...\nÜstelik kıyafetlerini daha gösterişli\nyapabiliyormuş!"
+    },
+    {
+      "label": "RetMSG_Ichika_03_1",
+      "en": "{{3:1:0004}}Right now, I'm interested in rumors\nabout the {{0:3:0000}}Great Fairy{{0:3:FFFF}}.{{5:1}} They say just a\nsingle glance will bring you happiness...\nAnd that she can make your clothes\nmore luxurious!",
+      "tr": "{{3:1:0004}}Şu sıralar {{0:3:0000}}Büyük Peri{{0:3:FFFF}} söylentileri\nilgimi çekiyor.{{5:1}} Bir kez görmek bile\nmutluluk getirirmiş...\nÜstelik kıyafetlerini daha gösterişli\nyapabiliyormuş!"
+    },
+    {
+      "label": "RetMSG_Ichika_04",
+      "en": "{{3:1:0006}}You're talking to me?{{5:1}} I'm just a plain ol'\nHylian traveler is all, nothing quite as\ninteresting as a Gerudo or a monster.\nI'm out here traveling in search of true\nlove. I'm single and ready to mingle, but\nmy love of monsters scares people away.\nWhat do I do for fun?{{5:0}} The normal things.{{5:0}}\nI list my favorite things about monsters...\nI imagine where the monsters live...\n{{3:1:0109}}I'm looking forward to the wedding at\n{{0:3:0200}}Tarrey Town{{0:3:FFFF}}. I'm bound to meet someone\nwho likes monsters as much as me there!",
+      "tr": "{{3:1:0006}}Benimle mi konuşuyorsun?{{5:1}} Sıradan bir\nHylian gezginim sadece, Gerudo ya da\ncanavar kadar ilginç değilim.\nGerçek aşkı aramak için geziyorum.\nBekarım, tanışmaya hazırım ama canavar\nsevgim insanları kaçırıyor.\nEğlenmek için ne mi yaparım?{{5:0}} Normal\nşeyler.{{5:0}} Canavarların en sevdiğim\nyönlerini sıralarım... Nerede yaşadıklarını\nhayal ederim...\n{{3:1:0109}}{{0:3:0200}}Tarrey Kasabası'ndaki{{0:3:FFFF}} düğünü iple\nçekiyorum. Orada canavarları benim\nkadar seven birini kesin bulurum!"
+    },
+    {
+      "label": "RetMSG_Ichika_04_1",
+      "en": "{{3:1:0006}}Speaking of, do you know when the\nwedding at {{0:3:0200}}Tarrey Town {{0:3:FFFF}}starts?{{5:0}} I can't\nbe late to meeting my perfect someone!",
+      "tr": "{{3:1:0006}}Sahi, {{0:3:0200}}Tarrey Kasabası'ndaki{{0:3:FFFF}} düğün ne\nzaman başlıyor biliyor musun?{{5:0}} Ruh\neşime geç kalamam!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0004}}What do I do for fun?{{5:0}} The normal things.{{5:0}}\nI list my favorite things about monsters...\nI imagine where the monsters live...",
+      "tr": "{{3:1:0004}}Eğlenmek için ne mi yaparım?{{5:0}} Normal\nşeyler.{{5:0}} Canavarların en sevdiğim\nyönlerini sıralarım... Nerede yaşadıklarını\nhayal ederim..."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0109}}I don't hate the rain.{{5:1}} People tend to\ngather indoors when it's pouring out,\nso you never know who you'll meet.",
+      "tr": "{{3:1:0109}}Yağmurdan nefret etmem.{{5:1}} Sağanak\nyağarken insanlar içeri toplanır, kiminle\ntanışacağın hiç belli olmaz."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0109}}I don't mind taking shelter from the rain.{{5:1}}\nIt raises my chances of meeting my\nspecial someone in a romantic setting!",
+      "tr": "{{3:1:0109}}Yağmurdan sığınmak hiç sorun değil.{{5:1}}\nRomantik bir ortamda o özel kişiyle\ntanışma şansımı artırıyor!"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "file": "QuestMsg/QL_Bottle_Mes.msbt",
+  "entries": [
+    {
+      "label": "QL_Bottle_Mes_Name",
+      "en": "Special Delivery",
+      "tr": "Özel Teslimat"
+    },
+    {
+      "label": "QL_Bottle_Mes_Desc",
+      "en": "Follow the {{0:3:0000}}letter {{0:3:FFFF}}down the river without losing\nsight of it, and find out who receives it. The\nletter's casing is fragile, so take care when\npursuing it downstream.\n\nIf you lose sight of the letter, return to Finley\nto try again.",
+      "tr": "{{0:3:0000}}Mektubu{{0:3:FFFF}} gözden kaybetmeden nehir boyunca\ntakip et ve kimin eline geçtiğini öğren.\nMektubun kabı kırılgan, bu yüzden akıntı\nboyunca izlerken dikkatli ol.\n\nMektubu gözden kaybedersen yeniden\ndenemek için Finley'nin yanına dön."
+    },
+    {
+      "label": "QL_Bottle_Mes_Step10",
+      "en": "The {{0:3:0000}}letter{{0:3:FFFF}}'s casing is fragile, so keep a close\neye on it.\n\nIf you lose sight of the letter, return to Finley\nto try again.",
+      "tr": "{{0:3:0000}}Mektubun{{0:3:FFFF}} kabı oldukça kırılgan, gözünü\nüzerinden ayırma.\n\nMektubu gözden kaybedersen yeniden\ndenemek için Finley'nin yanına dön."
+    },
+    {
+      "label": "QL_Bottle_Mes_Step20",
+      "en": ""
+    },
+    {
+      "label": "QL_Bottle_Mes_Step30",
+      "en": "It turns out that Sasan picked up the message.\nHe's heading to Zora's Domain to meet\nFinley now.\n\nIf you want to see what happens, you should\nget to {{0:3:0000}}Zora's Domain{{0:3:FFFF}} too...",
+      "tr": "Mektubu alan kişinin Sasan olduğu ortaya\nçıktı. Şimdi Finley ile buluşmak üzere\nZora Diyarı'na doğru yola çıkıyor.\n\nNeler olacağını görmek istiyorsan sen de\n{{0:3:0000}}Zora Diyarı'na{{0:3:FFFF}} gitmelisin..."
+    },
+    {
+      "label": "QL_Bottle_Mes_Finish",
+      "en": "Sasan arrived safely at Zora's Domain and met\nwith Finley. Your part in the matter is concluded,\nthough it remains to be seen whether Sasan\ncan put on the muscle Finley hopes for.",
+      "tr": "Sasan sağ salim Zora Diyarı'na ulaştı ve\nFinley ile buluştu. Bu işte senin payına\ndüşen bitti; gerçi Sasan'ın Finley'nin umduğu\nkadar kas yapıp yapamayacağı hala meçhul."
+    }
+  ]
+}

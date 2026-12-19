@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage015.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...Whuh!",
+      "tr": "...Hıh!"
+    },
+    {
+      "label": "near01",
+      "en": "*yawn...*",
+      "tr": "*esner...*"
+    },
+    {
+      "label": "near02",
+      "en": "Whatcha want?",
+      "tr": "Ne istiyorsun?"
+    },
+    {
+      "label": "0000",
+      "en": "I'm a traveler.",
+      "tr": "Gezginim."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Where am I?",
+      "tr": "Neredeyim ben?"
+    },
+    {
+      "label": "0003",
+      "en": "Show me around!",
+      "tr": "Bana etrafı gezdir!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:020E}}Who are you?!{{5:0}} Be on your way, you...\nsuspicious man!{{1:4:000001000002}}",
+      "tr": "{{3:1:020E}}Kimsin sen?!{{5:0}} Yürü git yoluna, seni...\nşüpheli adam!{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0613}}Huh? {{5:0}}I've seen that {{0:3:0200}}blue flame{{0:3:FFFF}} before.\n\n\nI'd see that old woman Purah{{5:0}} carrying it\nup to her place all the time...",
+      "tr": "{{3:1:0613}}Ha? {{5:0}}Şu {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} daha önce de görmüştüm.\n\n\nO yaşlı kadın Purah'yı{{5:0}} bunu evine çıkarırken\nhep görürdüm..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}That {{0:3:0200}}blue flame{{0:3:FFFF}} {{0:3:0200}}{{5:0}}{{0:3:FFFF}}is for Purah, right?{{5:2}}\nThen stop wasting time chatting with me\nand deliver it! Quickly.",
+      "tr": "{{3:1:0004}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}} {{0:3:0200}}{{5:0}}{{0:3:FFFF}}Purah için, değil mi?{{5:2}}\nÖyleyse benimle çene çalıp vakit harcama\nda götürüp teslim et! Çabuk."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0613}}Huh? {{5:0}}I've seen that {{0:3:0200}}blue flame{{0:3:FFFF}} before.\n\n\n{{3:1:0000}}I used to see the {{0:3:0200}}director of the \nresearch facility{{0:3:FFFF}}{{5:0}} carrying it up the hill\nall the time.",
+      "tr": "{{3:1:0613}}Ha? {{5:0}}Şu {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} daha önce de görmüştüm.\n\n\n{{3:1:0000}}Eskiden {{0:3:0200}}araştırma tesisinin müdürünü{{0:3:FFFF}}{{5:0}} bunu\nsürekli tepeye çıkarırken görürdüm."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}That {{0:3:0200}}blue flame{{0:3:FFFF}} {{0:3:0200}}{{5:0}}{{0:3:FFFF}}is for the {{0:3:0200}}director{{0:3:FFFF}}, right?{{5:2}}\nThen stop yapping with me and deliver it\nquickly!",
+      "tr": "{{3:1:0004}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}} {{0:3:0200}}{{5:0}}{{0:3:FFFF}}{{0:3:0200}}müdür{{0:3:FFFF}} için, değil mi?{{5:2}}\nÖyleyse benimle gevezelik etmeyi kes de\nçabucak götür!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}You're free to go.{{5:0}} We're just a waypoint\non your winding road, huh? \n\nAh, the life of a traveler. Well, you can\nget most things you need at the {{0:3:0200}}general\nstore{{0:3:FFFF}},{{5:0}} and the{{0:3:0200}} inn{{0:3:FFFF}} is just back there.",
+      "tr": "{{3:1:0000}}Geçebilirsin.{{5:0}} Uzun ve kıvrımlı yolunun\nüzerindeki küçük bir mola yeriyiz demek, ha?\n\nAh, gezginlik hayatı işte. İhtiyacın olan\nçoğu şeyi {{0:3:0200}}bakkaliyeden{{0:3:FFFF}} bulabilirsin;{{5:0}}\n{{0:3:0200}}han{{0:3:FFFF}} da hemen arka tarafta kalıyor."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0022}}Phwaaa... {{5:0}}So sleepy.",
+      "tr": "{{3:1:0022}}Huuaaa... {{5:0}}Gözümden uyku akıyor."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}You still need something?{{1:5:0200030001000002}}",
+      "tr": "{{3:1:0000}}Hala bir isteğin mi var?{{1:5:0200030001000002}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0013}}Wha? {{5:0}}Oh, it's you...{{1:5:0200030001000002}}",
+      "tr": "{{3:1:0013}}Ne? {{5:0}}Ha, sen miydin...{{1:5:0200030001000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0004}}Go on, then.",
+      "tr": "{{3:1:0004}}Hadi bakalım, yoluna."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:020E}}Not likely!{{5:0}} I'm on guard duty, Buster!\nSerious business! No time for tours!{{5:1}}\n\n{{3:1:0001}}Grumble...{{5:0}}\n\n\n{{3:1:030C}}Sorry for the yelling...and the grumbling.\n\n\n{{3:1:0001}}This village is pretty peaceful, so it's not\nlike guard duty is all that harrowing.\n\nBut you're GRAVELY mistaken if you \nthink people with free time are itching to\ngive village tours.{{5:0}}\nTry looking for a burly old guy called\nSeldon.{{5:0}} He'll probably fall all over\nhimself to show you around.",
+      "tr": "{{3:1:020E}}Hiç sanmıyorum!{{5:0}} Nöbetteyim ben ahbap!\nCiddi bir iş bu! Tura ayıracak vaktim yok!{{5:1}}\n\n{{3:1:0001}}Homur homur...{{5:0}}\n\n\n{{3:1:030C}}Bağırdığım için kusura bakma... homurdandığım\niçin de.\n\n{{3:1:0001}}Köyümüz oldukça huzurludur, yani nöbet\ntutmak öyle çok da yıpratıcı sayılmaz.\n\nAma boş vakti olan herkesin köy turu\nyaptırmaya can attığını sanıyorsan ÇOK\nyanılıyorsun.{{5:0}}\nSeldon adında iriyarı yaşlı bir adam var,\nonu ara.{{5:0}} Sana etrafı gezdirmek için takla\natacaktır muhtemelen."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}This is the town of greenery and dyes, \nHateno Village.\n\n{{0:3:0300}}{{0:2:5000}}Can a place be a village AND a town?{{5:1}} Anyway...{{0:2:6400}}{{0:3:FFFF}}\n\n\nThe vegetables taste good. The air smells\ngood...{{5:0}} What else... All kinds of points\nof interest I'm forgetting...\nTravelers tend to spend their money\nhere,{{5:0}} so that's good! Yeah! The village\nfolk welcome THAT with open arms!\n{{0:2:7D00}}But...{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Burası yeşilliğin ve boyaların diyarı,\nHateno Köyü.\n\n{{0:3:0300}}{{0:2:5000}}Bir yer hem köy hem kasaba sayılır mı ki?{{5:1}} Neyse...{{0:2:6400}}{{0:3:FFFF}}\n\n\nSebzeleri lezzetlidir. Havası mis gibi kokar...{{5:0}}\nBaşka ne vardı... Aklıma gelmeyen bir\nsürü görülecek yeri vardır işte...\nGezginler burada bolca para harcar,{{5:0}} bu da\nharika bir şey! Evet! Köy halkı BUNA\nkollarını sonuna kadar açar!\n{{0:2:7D00}}Fakat...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:020E}}Who... Who are you?! I demand answers!{{5:0}}\nIf you're up this late, you're probably\nup to no good!{{1:4:000001000002}}",
+      "tr": "{{3:1:020E}}Kim... Kimsin sen?! Hemen cevap ver!{{5:0}}\nBu saatte ayaktaysan kesin hayırsız bir iş\npeşindesindir!{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0A01}}Wait, wait, wait!",
+      "tr": "{{3:1:0A01}}Dur, dur, bekle!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0506}}Hrm? \n\n\nYou certainly do appear to be a {{0:3:0200}}Hylian{{0:3:FFFF}}\nlike the rest of us...",
+      "tr": "{{3:1:0506}}Hım?\n\n\nGörünüşe bakılırsa sen de hepimiz gibi bir\n{{0:3:0200}}Hylian'sın{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}{{0:3:0200}}Hylians{{0:3:FFFF}} are generally good folk, so...{{5:1}}\nSorry for getting all worked up...",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Hylianlar{{0:3:FFFF}} genelde iyi insanlardır, o yüzden...{{5:1}}\nBoş yere parladığım için kusura bakma..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0010}}A little advice? Don't go near the {{0:3:0000}}place\nup the hill in the rear of the village{{0:3:FFFF}}.{{5:1}}\nThere's a yappy {{0:3:0000}}old woman{{0:3:FFFF}} there.",
+      "tr": "{{3:1:0010}}Küçük bir tavsiye ister misin? {{0:3:0000}}Köyün arka\ntarafındaki tepede duran yere{{0:3:FFFF}} pek yaklaşma.{{5:1}}\nOrada çenesi düşük {{0:3:0000}}yaşlı bir kadın{{0:3:FFFF}} var."
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "file": "EventFlowMsg/Npc_MamonoShop.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Exchange for mon.",
+      "tr": "Mon'a çevir."
+    },
+    {
+      "label": "0002",
+      "en": "Spend some mon!",
+      "tr": "Biraz Mon harcayayım!"
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0005",
+      "en": "Actually, I like them.",
+      "tr": "Aslında seviyorum."
+    },
+    {
+      "label": "0006",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "0007",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0008",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0009",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0010",
+      "en": "I like them.",
+      "tr": "Seviyorum."
+    },
+    {
+      "label": "0011",
+      "en": "I hate them.",
+      "tr": "Nefret ederim."
+    },
+    {
+      "label": "0012",
+      "en": "I ADORE monsters!",
+      "tr": "Canavarlara BAYILIRIM!"
+    },
+    {
+      "label": "0013",
+      "en": "A whole lot!",
+      "tr": "Hem de çok!"
+    },
+    {
+      "label": "0014",
+      "en": "Quite a bit.",
+      "tr": "Epeyce."
+    },
+    {
+      "label": "0015",
+      "en": "Just a little.",
+      "tr": "Azıcık."
+    },
+    {
+      "label": "0016",
+      "en": "Exchange for mon.",
+      "tr": "Mon'a çevir."
+    },
+    {
+      "label": "0018",
+      "en": "About monsters...",
+      "tr": "Canavarlar hakkında..."
+    },
+    {
+      "label": "0019",
+      "en": "The stone colossus.",
+      "tr": "Taş dev."
+    },
+    {
+      "label": "0020",
+      "en": "The forest giant.",
+      "tr": "Orman devi."
+    },
+    {
+      "label": "0021",
+      "en": "The giant sand beast.",
+      "tr": "Dev kum canavarı."
+    },
+    {
+      "label": "0023",
+      "en": "What is mon?",
+      "tr": "Mon nedir?"
+    },
+    {
+      "label": "0024",
+      "en": "Monster parts?",
+      "tr": "Canavar parçaları mı?"
+    },
+    {
+      "label": "0025",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0026",
+      "en": "Monster shop?",
+      "tr": "Canavar dükkanı mı?"
+    },
+    {
+      "label": "0027",
+      "en": "All of them!",
+      "tr": "Hepsini!"
+    },
+    {
+      "label": "0028",
+      "en": "I'll buy them all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}So let's exchange the {{0:3:0200}}monster parts{{0:3:FFFF}}\nyou have for {{0:3:0000}}mon{{0:3:FFFF}}!{{1:6:10001700180019000103}}",
+      "tr": "{{3:1:0000}}Hadi elindeki {{0:3:0200}}canavar parçalarını{{0:3:FFFF}}\n{{0:3:0000}}Mon'a{{0:3:FFFF}} çevirelim!{{1:6:10001700180019000103}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Good evening.{{5:0}} And welcome to\n{{0:3:0200}}Fang and Bone{{0:3:FFFF}}.",
+      "tr": "{{3:1:0102}}İyi akşamlar.{{5:0}} {{0:3:0200}}Diş ve Kemik'e{{0:3:FFFF}}\nhoş geldin."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}If you come across some\n{{0:3:0200}}monster parts{{0:3:FFFF}},{{5:0}} come on back!",
+      "tr": "{{3:1:0000}}Elinde {{0:3:0200}}canavar parçaları{{0:3:FFFF}} olursa{{5:0}}\nyine gel!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0600}}I imagine you have some {{0:3:0200}}monster parts{{0:3:FFFF}}\non your person.",
+      "tr": "{{3:1:0600}}Üstünde birkaç {{0:3:0200}}canavar parçası{{0:3:FFFF}}\nvardır herhalde."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}So now...",
+      "tr": "{{3:1:0000}}Eee, şimdi..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0700}}Oh, {{5:0}}thank you very much!",
+      "tr": "{{3:1:0700}}Ah, {{5:0}}çok teşekkür ederim!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Yes, {{5:0}}yes.{{5:0}}\nI'm happy to explain as many times as\nyou need.",
+      "tr": "{{3:1:0000}}Evet, {{5:0}}evet.{{5:0}}\nNe kadar istersen o kadar memnuniyetle\naçıklarım."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}{{0:3:0000}}Mon {{0:3:FFFF}}is a {{0:3:0000}}currency{{0:3:FFFF}} I invented to\ndestabilize the market and fight the\nestablishment!{{5:1}}\nJust kidding, there is no establishment in\nHyrule! I just love monsters so much that\nI turned them into money!\nHere's the deal: if you bring me\n{{0:3:0200}}monster parts{{0:3:FFFF}}{{5:0}}, I'll exchange them for\n{{0:3:0000}}mon{{0:3:FFFF}}.\nI'm the{{0:3:0200}} only business{{0:3:FFFF}} in Hyrule that\naccepts {{0:3:0000}}mon {{0:3:FFFF}}as payment!{{5:1}}\nPretty exclusive, eh?\nAnyway,{{5:0}} you can spend your {{0:3:0000}}mon{{0:3:FFFF}} on\nvarious types of {{0:3:0200}}monster gear {{0:3:FFFF}}that I've\ncreated based on my research.",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Mon{{0:3:FFFF}}, piyasayı altüst edip düzene baş\nkaldırmak için icat ettiğim bir\n{{0:3:0000}}para birimidir{{0:3:FFFF}}!{{5:1}}\nŞaka şaka, Hyrule'da düzen falan kalmadı\nzaten! Canavarları o kadar seviyorum ki\nonları paraya çevirdim!\nOlay şu: Bana {{0:3:0200}}canavar parçaları{{0:3:FFFF}}{{5:0}}\ngetirirsen onları {{0:3:0000}}Mon'a{{0:3:FFFF}} çeviririm.\n\nHyrule'da ödeme olarak {{0:3:0000}}Mon{{0:3:FFFF}} kabul eden\n{{0:3:0200}}tek dükkan{{0:3:FFFF}} benimki!{{5:1}} Epey ayrıcalıklı,\ndeğil mi?\nNeyse,{{5:0}} {{0:3:0000}}Mon'larını{{0:3:FFFF}} araştırmalarım\nsonucunda ürettiğim çeşit çeşit {{0:3:0200}}canavar\nekipmanına{{0:3:FFFF}} harcayabilirsin."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0900}}I see... {{5:0}}That's a shame.",
+      "tr": "{{3:1:0900}}Anlıyorum... {{5:0}}Yazık oldu."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B00}}This smells like {{0:3:0200}}Bokoblin {{0:3:FFFF}}or maybe...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu {{0:3:0200}}Bokoblin{{0:3:FFFF}} kokuyor, ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}I hope to see you again another\nmonstrous {{0:3:0000}}night{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Başka bir canavarımsı {{0:3:0000}}gecede{{0:3:FFFF}}\ntekrar görüşmek dileğiyle..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}What would you like to buy with your {{5:0}}\n{{0:3:0000}}mon{{0:3:FFFF}}?{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}{{5:0}}{{0:3:0000}}Mon'larınla{{0:3:FFFF}} ne almak istersin?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}{{0:3:0200}}Monster parts {{0:3:FFFF}}are the things that\nmonsters drop when they expire.\n\nYou know—horns, fangs, eyes...{{5:0}}\nThe color and size may differ a bit,{{5:0}}\nbut they're all monster parts.\nThe more rare they are, {{5:0}}the more {{0:3:0000}}mon{{0:3:FFFF}}\nthey're worth!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Canavar parçaları{{0:3:FFFF}}, canavarlar can\nverdiğinde yere düşürdükleri şeylerdir.\n\nBilirsin işte; boynuzlar, dişler, gözler...{{5:0}}\nRenkleri ve boyutları değişse de{{5:0}}\nhepsi canavar parçasıdır.\nNe kadar nadir olurlarsa {{5:0}}o kadar çok\n{{0:3:0000}}Mon{{0:3:FFFF}} ederler!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B00}}Hmm...{{5:0}} Do you not have any\n{{0:3:0200}}monster parts{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Hım...{{5:0}} Hiç {{0:3:0200}}canavar parçan{{0:3:FFFF}} yok mu?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}Hmm?{{5:2}} Seems like you don't have any\n{{0:3:0200}}monster parts{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Hım?{{5:2}} Görünüşe göre hiç {{0:3:0200}}canavar parçan{{0:3:FFFF}}\nyok."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0102}}Good evening...{{5:2}}\nHow may I help you?{{1:6:02000000120009000003}}",
+      "tr": "{{3:1:0102}}İyi akşamlar...{{5:2}}\nNasıl yardımcı olabilirim?{{1:6:02000000120009000003}}"
+    },
+    {
+      "label": "talk17B",
+      "en": "{{3:1:0102}}Good evening...{{5:2}}\nCan I help you with anything?{{1:5:0200000009000002}}",
+      "tr": "{{3:1:0102}}İyi akşamlar...{{5:2}}\nBir şeye ihtiyacın var mı?{{1:5:0200000009000002}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}The things that monsters drop when\nthey die.{{5:0}} Come back at {{0:3:0000}}night{{0:3:FFFF}} once\nyou get some.",
+      "tr": "{{3:1:0000}}Canavarlar ölünce düşürdükleri şeyler.{{5:0}}\nBiraz bulunca {{0:3:0000}}gece{{0:3:FFFF}} yine gel."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}What will you exchange for {{0:3:0000}}mon{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Neyi {{0:3:0000}}Mon'a{{0:3:FFFF}} çevirmek istersin?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0B00}}Can I help you with anything else?{{1:6:02000000120009000003}}",
+      "tr": "{{3:1:0B00}}Yardımcı olabileceğim başka bir şey\nvar mı?{{1:6:02000000120009000003}}"
+    },
+    {
+      "label": "talk20B",
+      "en": "{{3:1:0B00}}Did you need anything else?{{1:5:0200000009000002}}",
+      "tr": "{{3:1:0B00}}Başka bir şeye ihtiyacın var mı?{{1:5:0200000009000002}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}Your current balance is {{0:3:0000}}{{2:18:1600430075007200720065006E0074004D0061006D006F000000}} mon{{0:3:FFFF}}.{{5:2}}\nWhat {{0:3:0200}}monster gear {{0:3:FFFF}}would you like\nto buy?",
+      "tr": "{{3:1:0000}}Şu anki bakiyen {{0:3:0000}}{{2:18:1600430075007200720065006E0074004D0061006D006F000000}} Mon{{0:3:FFFF}}.{{5:2}}\nHangi {{0:3:0200}}canavar ekipmanını{{0:3:FFFF}} almak\nistersin?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}This doesn't smell like a monster.{{5:2}}\nI only deal in {{0:3:0200}}monster parts{{0:3:FFFF}} here.",
+      "tr": "{{3:1:0000}}Bu canavar gibi kokmuyor.{{5:2}}\nBurada yalnızca {{0:3:0200}}canavar parçalarıyla{{0:3:FFFF}}\niş yaparım."
+    },
+    {
+      "label": "talk23",
+      "en": "{{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}?{{5:2}}\nHow many are you willing to give me?{{1:5:00001B0003000002}}",
+      "tr": "{{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}} mı?{{5:2}}\nBana kaç tane vermeye razısın?{{1:5:00001B0003000002}}"
+    },
+    {
+      "label": "talk24",
+      "en": "You want to exchange {{0:3:0000}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} {{0:3:FFFF}}of them?\nHow about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} mon{{0:3:FFFF}}?{{1:4:060003000001}}",
+      "tr": "Bundan {{0:3:0000}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane{{0:3:FFFF}} mi bozduracaksın?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} Mon{{0:3:FFFF}} nasıl?{{1:4:060003000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:000C}}Do what you must...",
+      "tr": "{{3:1:000C}}Nasıl istersen..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:070B}}Thank you much!{{5:2}} I'll add your new {{0:3:0000}}mon{{0:3:FFFF}}\nto your balance.",
+      "tr": "{{3:1:070B}}Çok teşekkürler!{{5:2}} Yeni {{0:3:0000}}Mon'larını{{0:3:FFFF}}\nbakiyene ekliyorum."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Understood...",
+      "tr": "{{3:1:0000}}Anlaşıldı..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Sorry, I'm sold out right now.{{5:2}}\nI'll make more soon...",
+      "tr": "{{3:1:0000}}Üzgünüm, şu an elimde kalmadı.{{5:2}}\nYakında yenisini yaparım..."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}Sorry, you don't have enough\n{{0:3:0000}}mon{{0:3:FFFF}} for that.",
+      "tr": "{{3:1:0000}}Üzgünüm, bunun için yeterli {{0:3:0000}}Mon'un{{0:3:FFFF}}\nyok."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}Huh... {{0:3:0200}}{{5:0}}{{0:3:FFFF}}Your {{0:3:0200}}inventory{{0:3:FFFF}} is full.{{5:2}}\nPlease come again once you're all sorted\nout.",
+      "tr": "{{3:1:0000}}Hım... {{0:3:0200}}{{5:0}}{{0:3:FFFF}}{{0:3:0200}}Çantan{{0:3:FFFF}} dolu.{{5:2}}\nYer açınca yine gel lütfen."
+    },
+    {
+      "label": "talk31",
+      "en": "The {{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}?{{5:2}}\nThat will be {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} mon{{0:3:FFFF}}.{{1:4:060007000001}}",
+      "tr": "{{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}} mı?{{5:2}}\nFiyatı {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} Mon{{0:3:FFFF}}.{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}I see. So the {{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}? {{5:2}}\nI'll give it to you for a special price of\n{{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} mon{{0:3:FFFF}}.{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Anladım. Demek {{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}? {{5:2}}\nSana özel {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} Mon{{0:3:FFFF}} olsun.{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}Ah, a classic.\nThe {{0:3:0200}}{{5:0}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}} {{0:3:FFFF}}will cost\nyou {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} mon{{0:3:FFFF}}. {{5:2}}Is that OK?{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Ah, gerçek bir klasik.\n{{0:3:0200}}{{5:0}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}} sana\n{{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} Mon'a{{0:3:FFFF}} mal olur. {{5:2}}Uygun mu?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}The {{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}?\nYou have a good eye!{{5:2}}\nThat'll run you {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} mon{{0:3:FFFF}}. Deal?{{1:4:060007000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0200}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}} mı?\nGözün keskinmiş!{{5:2}}\nFiyatı {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} Mon{{0:3:FFFF}}. Anlaştık mı?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:000B}}Thank you much!{{5:2}}\nWould you like anything else?",
+      "tr": "{{3:1:000B}}Çok teşekkürler!{{5:2}}\nBaşka bir şey ister misin?"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}Dya... {{5:0}}DYAAAAAAAH!{{0:2:6400}}\n\n\n{{3:1:0700}}You want to know about monsters?{{5:2}}\nI just LOOOOOVE talking about monsters!\n\n{{3:1:0000}}Ooh. OOOOOOOH!{{5:0}}\nLet's talk about the {{0:3:0000}}huge ones{{0:3:FFFF}}!\n\nThe {{0:3:0200}}stone colossus{{0:3:FFFF}}? The {{0:3:0200}}forest giant{{0:3:FFFF}}? {{5:0}}\nThe {{0:3:0200}}giant sand beast{{0:3:FFFF}}?!{{5:0}} Which monster\ndo you want to hear about?{{1:6:13001400150003000003}}",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}Dya... {{5:0}}DYAAAAAAAH!{{0:2:6400}}\n\n\n{{3:1:0700}}Canavarları mı merak ediyorsun?{{5:2}}\nCanavarlardan konuşmaya BAYILIRIM!\n\n{{3:1:0000}}Ooh. OOOOOOOH!{{5:0}}\nHadi şu {{0:3:0000}}devasa olanlardan{{0:3:FFFF}} konuşalım!\n\n{{0:3:0200}}Taş dev{{0:3:FFFF}} mi? {{0:3:0200}}Orman devi{{0:3:FFFF}} mi? {{5:0}}\n{{0:3:0200}}Dev kum canavarı{{0:3:FFFF}} mı?!{{5:0}} Hangisini\ndinlemek istersin?{{1:6:13001400150003000003}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0000}}Oh, yeeeeah!{{5:2}}\nWhich monster do you want to talk\nabout?{{1:6:13001400150003000003}}",
+      "tr": "{{3:1:0000}}Ah, eveeeet!{{5:2}}\nHangi canavardan konuşmak istersin?{{1:6:13001400150003000003}}"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0000}}I just love the field of monster research\nso much that I decided to open a shop\nall about monsters!\nI call it...{{0:3:0200}}Fang and Bone{{0:3:FFFF}}!\n\n\nI travel all around Hyrule in search of\nrare and exciting monster parts. But I'm\nnot sure which village I should visit next.\n{{3:1:0B00}}{{0:3:0200}}Kakariko Village{{5:0}} {{0:3:FFFF}}or {{0:3:0200}}Hateno Village{{0:3:FFFF}}?{{5:2}}\nThough {{0:3:0200}}Rito Village {{0:3:FFFF}}and {{0:3:0200}}Zora's Domain{{0:3:FFFF}}\nare also good options.{{5:1}} Hmm...\nI suppose I could go all the way to\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}} or {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.{{5:2}}\nBut {{0:3:0200}}Lake Akkala{{0:3:FFFF}} is much closer.\n{{3:1:0700}}RAWWWWWRGH!{{5:2}} I'm so excited I can\nhardly contain myself!\n\n{{3:1:0600}}I can't just sit around while there are\nmonsters to be studied!{{5:1}} I'm off!\n\nI'm sure we'll meet again in some {{0:3:0000}}village{{0:3:FFFF}}\n{{5:0}}during the {{0:3:0000}}night{{0:3:FFFF}}.{{5:1}} Fare thee well!",
+      "tr": "{{3:1:0000}}Canavar araştırmalarını o kadar çok\nseviyorum ki tamamen canavarlara özel\nbir dükkan açmaya karar verdim!\nAdı da... {{0:3:0200}}Diş ve Kemik{{0:3:FFFF}}!\n\n\nNadir ve heyecan verici canavar parçaları\npeşinde Hyrule'u dolaşıyorum. Ama sırada\nhangi köye gitsem bilemiyorum.\n{{3:1:0B00}}{{0:3:0200}}Kakariko Köyü{{5:0}}{{0:3:FFFF}} mü, {{0:3:0200}}Hateno Köyü{{0:3:FFFF}} mü?{{5:2}}\nGerçi {{0:3:0200}}Rito Köyü{{0:3:FFFF}} ve {{0:3:0200}}Zora Diyarı{{0:3:FFFF}}\nda iyi seçenekler.{{5:1}} Hım...\nTa {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} ya da {{0:3:0200}}Lurelin\nKöyü'ne{{0:3:FFFF}} de gidebilirim.{{5:2}}\nAma {{0:3:0200}}Akkala Gölü{{0:3:FFFF}} çok daha yakın.\n{{3:1:0700}}RAVVVVVVRGH!{{5:2}} O kadar heyecanlıyım ki\nyerimde duramıyorum!\n\n{{3:1:0600}}İncelenecek bunca canavar varken\nboş boş oturmam!{{5:1}} Ben kaçar!\n\nEminim bir {{0:3:0000}}köyde{{0:3:FFFF}} {{5:0}}bir {{0:3:0000}}gece{{0:3:FFFF}} vakti\nyine karşılaşırız.{{5:1}} Esen kal!"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}HOOOOOOOYAG!{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}HUUUUUUUYAG!{{0:2:6400}}"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0000}}Yes. I'm opening a monster shop called\n{{0:3:0200}}Fang and Bone{{0:3:FFFF}}. But I'm still preparing\nfor my grand opening.",
+      "tr": "{{3:1:0000}}Evet. {{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} adında bir canavar\ndükkanı açıyorum. Ama henüz büyük açılış\nhazırlıklarındayım."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0B00}}So... {{5:0}}You're really not into monsters?{{1:4:05000B000002}}",
+      "tr": "{{3:1:0B00}}Yani... {{5:0}}Canavarlarla hiç ilgin yok mu?{{1:4:05000B000002}}"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0B00}}Anyway...{{5:0}} Do you,{{5:0}} uh...{{5:1}}\nAre you into monsters?{{1:4:0A000B000002}}",
+      "tr": "{{3:1:0B00}}Neyse...{{5:0}} Şey, {{5:0}}acaba...{{5:1}}\nCanavarları sever misin?{{1:4:0A000B000002}}"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0000}}Although, it saddens me to know I truly\nam all alone in this world.",
+      "tr": "{{3:1:0000}}Gerçi bu dünyada sahiden yapayalnız\nolduğumu bilmek beni üzüyor."
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0100}}How, uh...\nHow much do you like them?{{1:6:0C000D000E000F000004}}",
+      "tr": "{{3:1:0100}}Ne kadar, şey...\nNe kadar seviyorsun?{{1:6:0C000D000E000F000004}}"
+    },
+    {
+      "label": "talk47",
+      "en": "{{0:2:7D00}}{{3:1:0800}}I LOVE MONSTERS MORE THAN\nYOU DO!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}BEN CANAVARLARI SENDEN\nDAHA ÇOK SEVİYORUM!{{0:2:6400}}"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0000}}...\n\n\n{{3:1:0900}}I...{{5:1}}uh...{{5:1}} Sorry!{{5:2}}\nI did it again.",
+      "tr": "{{3:1:0000}}...\n\n\n{{3:1:0900}}Ben...{{5:1}} şey...{{5:1}} Özür dilerim!{{5:2}}\nYine kendimi kaptırdım."
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0004}}Here's my business card...",
+      "tr": "{{3:1:0004}}İşte kartvizitim..."
+    },
+    {
+      "label": "talk50",
+      "en": "- Fang and Bone -\nCome see ol' Kilton for the most\n{{0:3:0200}}monstrous{{0:3:FFFF}} deals in all of Hyrule! ",
+      "tr": "- Diş ve Kemik -\nHyrule'un en {{0:3:0200}}canavarımsı{{0:3:FFFF}} fırsatları\niçin ihtiyar Kilton'a uğrayın!"
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0B06}}...\n\n\nHmm?\n\n\n{{3:1:0900}}Oh.{{5:2}} It's just a {{0:3:0200}}Hylian{{0:3:FFFF}}.{{1:10:080001CD}}",
+      "tr": "{{3:1:0B06}}...\n\n\nHım?\n\n\n{{3:1:0900}}Ah.{{5:2}} Sadece bir {{0:3:0200}}Hylian'mış{{0:3:FFFF}}.{{1:10:080001CD}}"
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0000}}I suppose you're here because you\nheard I was opening a monster shop,\nand you wanted to see it for yourself.{{1:10:1A0001CD}}",
+      "tr": "{{3:1:0000}}Canavar dükkanı açacağımı duyup kendi\ngözlerinle görmeye geldin herhalde.{{1:10:1A0001CD}}"
+    },
+    {
+      "label": "talk95",
+      "en": "{{3:1:0712}}Ahhh...it's just you.{{5:2}}\nYou startled me.",
+      "tr": "{{3:1:0712}}Ahhh... Senmişsin.{{5:2}}\nÖdümü kopardın."
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0000}}I'm...{{5:1}}going to need that card back.{{5:2}}\nIt's the only one I have.",
+      "tr": "{{3:1:0000}}O kartı...{{5:1}} geri almam gerekecek.{{5:2}}\nElimdeki tek kart o."
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0000}}Ack!{{5:0}} Is it that time already?\nI need to get this show on the road!\n\nMay we meet again on another\nmonstrous {{0:3:0000}}night{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Eyvah!{{5:0}} Saat o kadar oldu mu?\nYola koyulmam gerek!\n\nBaşka bir canavarımsı {{0:3:0000}}gecede{{0:3:FFFF}}\ntekrar görüşmek üzere..."
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0000}}I'm currently after them myself, but\nthey're just so big!{{5:2}} I can't even get near\nthem...\nSo could I ask you to find them and,\nuh, harvest their materials? I'm talking\n{{0:3:0000}}all {{0:3:FFFF}}of them.\nThat way, I'll be able to analyze the scent\nof their fluids that will inevitably stick\nto your body during battle.\nThat will allow me to determine their\nhabits, behaviors, and overall qualities.\n\nI'm counting on you...",
+      "tr": "{{3:1:0000}}Şu sıralar peşlerine ben de düştüm ama\nçok büyükler!{{5:2}} Yanlarına bile\nyaklaşamıyorum...\nOnları bulup, şey, malzemelerini\ntoplamanı rica edebilir miyim? {{0:3:0000}}Hepsinden{{0:3:FFFF}}\nbahsediyorum.\nBöylece dövüş sırasında kaçınılmaz olarak\nüstüne sinen sıvılarının kokusunu analiz\nedebilirim.\nBu sayede alışkanlıklarını, davranışlarını\nve genel özelliklerini çözebilirim.\n\nSana güveniyorum..."
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0B00}}*sniff sniff*{{5:0}}\nAh, that scent...{{5:2}}\nMost interesting.",
+      "tr": "{{3:1:0B00}}*koklar koklar*{{5:0}}\nAh, şu koku...{{5:2}}\nÇok ilginç."
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0000}}Good luck on your hunt.{{5:0}}\nI'm counting on you.",
+      "tr": "{{3:1:0000}}Avında bol şans.{{5:0}}\nSana güveniyorum."
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:0B00}}*sniff sniff*{{5:0}}\nThis scent...\n\n{{3:1:0000}}This!\n{{5:0}}This is!",
+      "tr": "{{3:1:0B00}}*koklar koklar*{{5:0}}\nBu koku...\n\n{{3:1:0000}}Bu!\n{{5:0}}İşte bu!"
+    },
+    {
+      "label": "talk64",
+      "en": "{{3:1:0000}}Tha-thank you so much!\n\n\nOh, yes! {{5:0}}Here, let me give you this.",
+      "tr": "{{3:1:0000}}Te-teşekkür ederim!\n\n\nAh, evet! {{5:0}}Al, bunu sana vereyim."
+    },
+    {
+      "label": "talk65",
+      "en": "{{3:1:0000}}As long as you have this...\n\n\n{{0:2:7D00}}{{3:1:0700}}I'll always be with you!{{0:2:6400}}\n\n\n{{3:1:0000}}You don't have to suffer in silence \nanymore. I know how much it hurts you\nevery time you kill a monster.\nDestroying monsters for their materials\nis soul-crushing work, but it must be\ndone.",
+      "tr": "{{3:1:0000}}Bu yanında olduğu sürece...\n\n\n{{0:2:7D00}}{{3:1:0700}}Her zaman yanında olacağım!{{0:2:6400}}\n\n\n{{3:1:0000}}Artık sessizce acı çekmene gerek yok.\nHer canavar öldürdüğünde içinin ne kadar\nyandığını biliyorum.\nMalzemeleri için canavarları yok etmek\nyürek burkan bir iş ama yapılması gerek."
+    },
+    {
+      "label": "talk66",
+      "en": "{{3:1:0000}}But I share your pain...",
+      "tr": "{{3:1:0000}}Ama acını paylaşıyorum..."
+    },
+    {
+      "label": "talk67",
+      "en": "{{3:1:0000}}Thanks to you, I now know their\nmusculoskeletal structure{{5:0}}...as well as\ntheir general diet.\n{{3:1:0700}}Thank you so much for your help.",
+      "tr": "{{3:1:0000}}Sayende artık kas ve iskelet yapılarını{{5:0}}\nve genel beslenme düzenlerini biliyorum.\n\n{{3:1:0700}}Yardımın için çok teşekkür ederim."
+    },
+    {
+      "label": "talk107",
+      "en": "{{3:1:0000}}I knew there were four types of\n{{0:3:0200}}Hinoxes{{0:3:FFFF}}, but I just recently learned that\neach type has different food preferences.\n{{3:1:0700}}Not me, though. I'll eat anything!",
+      "tr": "{{3:1:0000}}Dört tür {{0:3:0200}}Hinox{{0:3:FFFF}} olduğunu biliyordum ama\nher türün farklı yiyecek zevki olduğunu\ndaha yeni öğrendim.\n{{3:1:0700}}Ben öyle değilim gerçi. Ne bulsam yerim!"
+    },
+    {
+      "label": "talk106",
+      "en": "{{3:1:0000}}I wonder how big that thing will get...{{5:0}}\nThings just keep getting more and more\ninteresting.{{5:0}}\n{{3:1:0700}}Thank you very much!",
+      "tr": "{{3:1:0000}}Acaba o şey daha ne kadar büyür...{{5:0}}\nİşler gittikçe daha da ilginçleşiyor.{{5:0}}\n\n{{3:1:0700}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "talk68",
+      "en": "How many would you like?{{1:5:06001C0003000002}}",
+      "tr": "Kaç tane istersin?{{1:5:06001C0003000002}}"
+    },
+    {
+      "label": "talk69",
+      "en": "You want {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them?\nThat'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} mon{{0:3:FFFF}}, please.{{1:4:060003000001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi istiyorsun?\nToplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} Mon{{0:3:FFFF}} eder.{{1:4:060003000001}}"
+    },
+    {
+      "label": "talk70",
+      "en": "That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} mon{{0:3:FFFF}}. Sound good?{{1:4:060007000001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} Mon{{0:3:FFFF}} eder. Uygun mu?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk71",
+      "en": "That comes out to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} mon{{0:3:FFFF}}. Deal?{{1:4:000003000001}}",
+      "tr": "Hepsi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} Mon{{0:3:FFFF}} tutuyor. Anlaştık mı?{{1:4:000003000001}}"
+    },
+    {
+      "label": "talk72",
+      "en": "You've only got {{0:3:0000}}{{2:18:1600430075007200720065006E0074004D0061006D006F000000}} mon{{0:3:FFFF}}, which won't\ndo much for you, but feel free to take a\nlook.",
+      "tr": "Sadece {{0:3:0000}}{{2:18:1600430075007200720065006E0074004D0061006D006F000000}} Mon'un{{0:3:FFFF}} var, bununla pek bir\nşey alamazsın ama çekinmeden göz at."
+    },
+    {
+      "label": "talk73",
+      "en": "{{3:1:0000}}Me?\n\n\nMy name is {{0:3:0000}}Kilton{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Ben mi?\n\n\nAdım {{0:3:0000}}Kilton{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk74",
+      "en": "{{3:1:0312}}I see...{{5:2}} That's unfortunate, but not\nentirely unexpected.",
+      "tr": "{{3:1:0312}}Anlıyorum...{{5:2}} Üzücü ama pek de\nbeklenmedik değil."
+    },
+    {
+      "label": "talk75",
+      "en": "{{3:1:0312}}I see...{{5:2}} That's unfortunate, but not\nunexpected.",
+      "tr": "{{3:1:0312}}Anlıyorum...{{5:2}} Üzücü ama beklenmedik\ndeğil."
+    },
+    {
+      "label": "talk76",
+      "en": "{{3:1:0600}}Ah... {{5:0}}Another thing.\n\n\nI'm always developing new {{0:3:0200}}monster gear{{0:3:FFFF}},{{5:0}}\nso remember to check back in between\nyour {{0:3:0000}}adventures{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Ah... {{5:0}}Bir şey daha.\n\n\nDurmadan yeni {{0:3:0200}}canavar ekipmanları{{0:3:FFFF}}\ngeliştiriyorum,{{5:0}} bu yüzden {{0:3:0000}}maceralarının{{0:3:FFFF}}\narasında uğrayıp bakmayı unutma."
+    },
+    {
+      "label": "talk77",
+      "en": "{{3:1:0600}}I've developed a new piece of\n{{0:3:0200}}monster gear{{0:3:FFFF}}!{{5:2}} I call it the...\n\n{{0:2:7D00}}{{0:3:0200}}Spring-loaded hammer{{0:3:FFFF}}!{{0:2:6400}}\n\n\nWhack a small monster with this thing,\nand...{{5:2}}BOING!{{5:2}} It'll launch the monster\ninto the distance!\nIt's really useful for getting rid of pesky\nmonsters that you don't feel like fighting.\nPlus, it's just fun to use!",
+      "tr": "{{3:1:0600}}Yeni bir {{0:3:0200}}canavar ekipmanı{{0:3:FFFF}} geliştirdim!{{5:2}}\nAdı...\n\n{{0:2:7D00}}{{0:3:0200}}Yaylı Çekiç{{0:3:FFFF}}!{{0:2:6400}}\n\n\nBununla küçük bir canavara bir vur...\n{{5:2}}BOING!{{5:2}} Canavarı taa uzaklara fırlatır!\n\nDövüşmek istemediğin sinir bozucu\ncanavarlardan kurtulmak için birebir.\nÜstelik kullanması da çok eğlenceli!"
+    },
+    {
+      "label": "talk78",
+      "en": "{{3:1:0600}}It's been a while, but I've developed a\nnew piece of {{0:3:0200}}monster gear{{0:3:FFFF}}!{{5:2}} I call it the...\n\n{{0:2:7D00}}{{0:3:0200}}Lizalfos mask{{0:3:FFFF}}!{{0:2:6400}}\n\n\nThose Lizalfos{{5:0}} can really be a pain to\ndeal with when you're injured.\n\nJust when you think they're sleeping,{{5:0}}\nthey attack you without a moment's\nnotice!\nSome of those scaled sneaks can even\nuse camouflage to blend in to their\nsurroundings!\nBut if you wear this Lizalfos mask{{5:0}}, they\nwill think you're one of them{{5:0}} and they'll\nignore you!",
+      "tr": "{{3:1:0600}}Bir süredir sesim çıkmıyordu ama yeni\nbir {{0:3:0200}}canavar ekipmanı{{0:3:FFFF}} geliştirdim!{{5:2}}\nAdı...\n{{0:2:7D00}}{{0:3:0200}}Lizalfos Maskesi{{0:3:FFFF}}!{{0:2:6400}}\n\n\nYaralıyken o Lizalfoslarla{{5:0}} uğraşmak\ngerçekten baş belasıdır.\n\nTam uyuyorlar sanırsın,{{5:0}} bir anda\nüstüne atılıverirler!\n\nO pullu sinsilerin bazıları çevrelerine\nuyum sağlayıp gizlenebiliyor bile!\n\nAma bu Lizalfos Maskesi'ni takarsan{{5:0}}\nseni kendilerinden sanıp{{5:0}} hiç bulaşmazlar!"
+    },
+    {
+      "label": "talk79",
+      "en": "{{3:1:0600}}I've developed a KILLER piece of\n{{0:3:0200}}monster gear{{0:3:FFFF}}! I call it the...\n\n{{0:2:7D00}}{{0:3:0200}}Lynel mask{{0:3:FFFF}}!{{0:2:6400}}\n\n\nLynels are monsters that are half man,\nhalf horse.{{5:2}} They are absolutely vicious.\n\nThey wield a multitude of weapons with\nincredible strength and grace.\n\nIf I was a monster, I'd want to be a Lynel\nfor sure!\n\n{{0:2:5000}}Actually, I was{{5:0}} almost killed by a Lynel{{5:0}} while\ndesigning this mask.{{5:2}} It was one of the best\nmoments of my life{{5:0}}.{{5:0}}.{{5:0}}.{{0:2:6400}}\nAnyhow...{{5:1}} This incredible mask can \nfool Lynels into thinking you're one of\nthem!\nTry it for yourself! It's quite a rush.",
+      "tr": "{{3:1:0600}}ÖLDÜRÜCÜ bir {{0:3:0200}}canavar ekipmanı{{0:3:FFFF}}\ngeliştirdim! Adı...\n\n{{0:2:7D00}}{{0:3:0200}}Lynel Maskesi{{0:3:FFFF}}!{{0:2:6400}}\n\n\nLyneller yarı insan, yarı at canavarlardır.{{5:2}}\nİnanılmaz derecede vahşidirler.\n\nAkıl almaz bir güç ve zarafetle çeşit\nçeşit silah kullanırlar.\n\nCanavar olsaydım kesinlikle bir Lynel\nolmak isterdim!\n\n{{0:2:5000}}Aslında bu maskeyi tasarlarken{{5:0}} bir Lynel\ntarafından{{5:0}} az kalsın öldürülüyordum.{{5:2}}\nHayatımın en güzel anlarından biriydi{{5:0}}.{{5:0}}.{{5:0}}.{{0:2:6400}}\nNeyse...{{5:1}} Bu inanılmaz maske Lynelleri\nsenin de onlardan biri olduğuna\ninandırabilir!\nKendin dene! Müthiş bir heyecan."
+    },
+    {
+      "label": "talk80",
+      "en": "{{3:1:0600}}I'VE DONE IT!{{5:2}} I've developed an\nunprecedented piece of {{0:3:0200}}monster gear{{0:3:FFFF}}!\n\nI can't believe I was able to pull this off!{{5:1}}\nI'm actually a bit terrified of myself right\nnow... \n*ahem* {{5:1}}\nI present to you the ultimate in monster\ncamouflage! I call it...\nthe {{0:2:7D00}}{{0:3:0200}}dark series{{0:3:FFFF}}!{{0:2:6400}}\n\n\nWear this, and you will become a\nmonster yourself!{{5:2}} I hope you like being\nhunted for your organs!\n...\n\n\nOr you could just,{{5:1}} you know,{{5:2}} think of it\nas a costume.\n\nOh, yes. {{5:0}}And when night falls, you might\njust be able to move a little bit faster.\n\n{{0:2:5000}}Not sure how it turned out that way, but I'm not\ncomplaining...{{0:2:6400}}",
+      "tr": "{{3:1:0600}}BAŞARDIM!{{5:2}} Eşi benzeri görülmemiş bir\n{{0:3:0200}}canavar ekipmanı{{0:3:FFFF}} geliştirdim!\n\nBunu becerebildiğime inanamıyorum!{{5:1}}\nŞu an kendimden bile biraz korkuyorum...\n\n*öhö* {{5:1}}\nHuzurlarınızda canavar kamuflajının\nzirvesi! Karşınızda...\n{{0:2:7D00}}{{0:3:0200}}Karanlık Seri{{0:3:FFFF}}!{{0:2:6400}}\n\n\nBunu giydiğinde sen de bir canavara\ndönüşürsün!{{5:2}} Umarım organların için\navlanmaktan hoşlanıyorsundur!\n...\n\n\nYa da,{{5:1}} şey işte,{{5:2}} sadece bir kostüm\ngibi de düşünebilirsin.\n\nHa, evet. {{5:0}}Gece çöktüğünde biraz daha\nhızlı hareket edebilirsin belki.\n\n{{0:2:5000}}Nasıl böyle oldu bilmiyorum ama şikayetçi\ndeğilim...{{0:2:6400}}"
+    },
+    {
+      "label": "talk81",
+      "en": "{{3:1:0600}}Thank you for converting your monster\nparts into {{0:3:0000}}mon{{0:3:FFFF}}.\n\nNow then, how else can {{0:3:0200}}Fang and Bone{{0:3:FFFF}}\nserve you today?{{1:6:02000000120009000003}}",
+      "tr": "{{3:1:0600}}Canavar parçalarını {{0:3:0000}}Mon'a{{0:3:FFFF}} çevirdiğin\niçin teşekkürler.\n\nPeki, {{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} bugün sana başka\nnasıl hizmet edebilir?{{1:6:02000000120009000003}}"
+    },
+    {
+      "label": "talk81B",
+      "en": "{{3:1:0600}}Thank you for converting your monster\nparts into {{0:3:0000}}mon{{0:3:FFFF}}.\n\nNow then, how can {{0:3:0200}}Fang and Bone{{0:3:FFFF}}\nmeet your monstrous needs today?{{1:5:0200000009000002}}",
+      "tr": "{{3:1:0600}}Canavar parçalarını {{0:3:0000}}Mon'a{{0:3:FFFF}} çevirdiğin\niçin teşekkürler.\n\nPeki, {{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} bugün canavarımsı\nihtiyaçlarını nasıl karşılayabilir?{{1:5:0200000009000002}}"
+    },
+    {
+      "label": "talk82",
+      "en": "{{3:1:0600}}My {{0:3:0000}}monster shop{{0:3:FFFF}} is now open for\nbusiness!\n\nSeeing as how you're a first-time\ncustomer here at {{0:3:0200}}Fang and Bone{{0:3:FFFF}}...\n\nour first order of business will be\nconverting your {{0:3:0200}}monster parts {{0:3:FFFF}}to {{0:3:0000}}mon{{0:3:FFFF}}.{{1:5:1700180019000002}}",
+      "tr": "{{3:1:0600}}{{0:3:0000}}Canavar dükkanım{{0:3:FFFF}} artık hizmete açıldı!\n\n\n{{0:3:0200}}Diş ve Kemik'in{{0:3:FFFF}} ilk kez gelen bir\nmüşterisi olduğuna göre...\n\nilk işimiz elindeki {{0:3:0200}}canavar parçalarını{{0:3:FFFF}}\n{{0:3:0000}}Mon'a{{0:3:FFFF}} çevirmek olacak.{{1:5:1700180019000002}}"
+    },
+    {
+      "label": "talk83",
+      "en": "{{3:1:0700}}Da da...DAAAAAAAA!",
+      "tr": "{{3:1:0700}}Da da... DAAAAAAAA!"
+    },
+    {
+      "label": "talk84",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Lynel? Or perhaps...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nLynel mi? Ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk85",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Lizalfos? Or perhaps...{{5:2}}\n",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nLizalfos mu? Ya da belki...{{5:2}}\n"
+    },
+    {
+      "label": "talk86",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Chuchu? Or perhaps...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nChuchu mu? Ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk87",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Moblin? Or perhaps...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nMoblin mi? Ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk88",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Hinox? Or perhaps...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nHinox mu? Ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk89",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Molduga? Or perhaps...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nMolduga mı? Ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk90",
+      "en": "{{3:1:0B00}}This smell...{{5:1}} *sniff sniff*\nIs it a Stone Talus? Or perhaps...{{5:2}}",
+      "tr": "{{3:1:0B00}}Bu koku...{{5:1}} *koklar koklar*\nTaş Talusu mu? Ya da belki...{{5:2}}"
+    },
+    {
+      "label": "talk96",
+      "en": "{{3:1:0615}}AHHHH! {{5:2}}Oh, it's just you.",
+      "tr": "{{3:1:0615}}AHHHH! {{5:2}}Ah, senmişsin."
+    },
+    {
+      "label": "talk91",
+      "en": "{{3:1:0004}}All of them?{{5:2}} So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them will be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} mon{{0:3:FFFF}}!{{1:4:060003000001}}",
+      "tr": "{{3:1:0004}}Hepsi mi?{{5:2}} Öyleyse {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} Mon{{0:3:FFFF}} eder!{{1:4:060003000001}}"
+    },
+    {
+      "label": "talk92",
+      "en": "{{3:1:0406}}All of them?{{5:2}} You have {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, so you'll\nget {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} mon{{0:3:FFFF}}.{{1:4:060003000001}}",
+      "tr": "{{3:1:0406}}Hepsi mi?{{5:2}} Sende {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane var,\nyani {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} Mon{{0:3:FFFF}} alacaksın.{{1:4:060003000001}}"
+    },
+    {
+      "label": "talk93",
+      "en": "{{3:1:0604}}I can't make any more trades right now,{{5:2}}\nbut thanks for being such a great\ncustomer.",
+      "tr": "{{3:1:0604}}Şu an daha fazla takas yapamam{{5:2}} ama\nböyle harika bir müşteri olduğun için\nteşekkürler."
+    },
+    {
+      "label": "talk94",
+      "en": "{{3:1:0600}}You bought out my entire stock!{{5:2}} But I\ncan still show you the type of stuff I\ncarry, if you'd like.{{1:4:060007000001}}",
+      "tr": "{{3:1:0600}}Bütün stoğumu süpürdün!{{5:2}} Ama istersen\nneler sattığımı yine de gösterebilirim.{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk97",
+      "en": "{{3:1:002A}}I feel like I'm being watched...{{5:1}}by a pair\nof tremendously evil eyes.{{5:2}}",
+      "tr": "{{3:1:002A}}İzleniyormuşum gibi hissediyorum...{{5:1}}\nhem de korkunç kötülük dolu bir çift\ngöz tarafından.{{5:2}}"
+    },
+    {
+      "label": "talk98",
+      "en": "That's a pretty terrifying outfit, if I do say\nso myself.{{5:1}} It could make even the bravest\nmerchant cry for his mummy.",
+      "tr": "Kendim yaptım diye söylemiyorum, epey\nürkütücü bir kıyafet.{{5:1}} En cesur tüccarı\nbile annesini çağırtıp ağlatır."
+    },
+    {
+      "label": "talk99",
+      "en": "{{3:1:0100}}Ahhh! {{5:1}}That heavenly smell...\n\n\nCould it be that you've been mingling\nwith monsters?\n\nI must admit I'm a bit jealous.\n",
+      "tr": "{{3:1:0100}}Ahhh! {{5:1}}O cennet gibi koku...\n\n\nYoksa canavarlarla mı haşır neşir\noluyorsun?\n\nİtiraf etmeliyim, biraz kıskandım.\n"
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0004}}The stone colossus...{{5:0}} More commonly\nknown as the {{0:3:0200}}Stone Talus{{0:3:FFFF}}.\n\nThey masquerade as normal rocks,\nburying themselves in the ground.{{5:0}}\nStubborn is an understatement...\nAccording to the most recent count,\nthere are {{0:3:0000}}40{{0:3:FFFF}} of them in Hyrule.",
+      "tr": "{{3:1:0004}}Taş dev...{{5:0}} Daha çok {{0:3:0200}}Taş Talusu{{0:3:FFFF}}\nolarak bilinir.\n\nKendilerini toprağa gömüp sıradan kaya\nkılığına girerler.{{5:0}} İnatçı demek az kalır...\n\nSon sayıma göre Hyrule'da bunlardan\n{{0:3:0000}}40{{0:3:FFFF}} tane var."
+    },
+    {
+      "label": "talk101",
+      "en": "{{3:1:0000}}Let's see how many {{0:3:0200}}Stone Taluses{{0:3:FFFF}}\nyou've harvested so far...\nLooks like {{2:15:20004400650066006500610074006500640047006F006C0065006D004E0075006D000000}} out of 40.",
+      "tr": "{{3:1:0000}}Bakalım şimdiye dek kaç {{0:3:0200}}Taş Talusu{{0:3:FFFF}}\navlamışsın... 40 taneden {{2:15:20004400650066006500610074006500640047006F006C0065006D004E0075006D000000}} tane\ngibi görünüyor."
+    },
+    {
+      "label": "talk102",
+      "en": "{{3:1:0B04}}*sniff sniff*\n\n\n{{3:1:0000}}You...{{5:0}}you haven't killed any\n{{0:3:0200}}Stone Taluses {{0:3:FFFF}}yet?! Whew... You have\nyour work cut out for you.\nLet me give you a hint: these guys are\nliterally made of stone, so you can't just\nswing blindly and hope to take them out.\nBut one part of their body is a\n{{0:3:0000}}different color{{0:3:FFFF}}.{{5:2}} If you hit them there,\nyour fortune may improve.",
+      "tr": "{{3:1:0B04}}*koklar koklar*\n\n\n{{3:1:0000}}Sen...{{5:0}} henüz hiç {{0:3:0200}}Taş Talusu{{0:3:FFFF}} öldürmedin\nmi?! Of... İşin epey zor.\n\nSana bir ipucu vereyim: Bunlar harbiden\ntaştan yapılmış, o yüzden rastgele kılıç\nsallayıp indiremezsin.\nAma bedenlerinin bir yeri {{0:3:0000}}farklı\nrenktedir{{0:3:FFFF}}.{{5:2}} Oraya vurursan şansın\ndönebilir."
+    },
+    {
+      "label": "talk103",
+      "en": "{{3:1:0700}}You—! {{5:2}}You've defeated every last\n{{0:3:0200}}Stone Talus{{0:3:FFFF}}!\n\nOh, you are FRAGRANT, my friend.{{0:3:0200}}{{5:2}}{{0:3:FFFF}}\nIt smells like there's a {{0:3:0200}}Stone Talus{{0:3:FFFF}}\nstanding right in front of me!",
+      "tr": "{{3:1:0700}}Sen...! {{5:2}}Tek bir {{0:3:0200}}Taş Talusu{{0:3:FFFF}} bile\nbırakmadan hepsini alt etmişsin!\n\nAh, MİS gibi kokuyorsun dostum.{{0:3:0200}}{{5:2}}{{0:3:FFFF}}\nSanki tam karşımda bir {{0:3:0200}}Taş Talusu{{0:3:FFFF}}\ndikiliyormuş gibi!"
+    },
+    {
+      "label": "talk104",
+      "en": "{{3:1:0000}}This is proof you have defeated every\n{{0:3:0200}}Stone Talus{{0:3:FFFF}} in the land.",
+      "tr": "{{3:1:0000}}Bu, diyardaki bütün {{0:3:0200}}Taş Taluslarını{{0:3:FFFF}}\nalt ettiğinin kanıtıdır."
+    },
+    {
+      "label": "talk105",
+      "en": "{{0:2:7D00}}{{3:1:0700}}You're a real rock crusher!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0700}}Gerçek bir kaya kırıcısın!{{0:2:6400}}"
+    },
+    {
+      "label": "talk200",
+      "en": "{{3:1:0004}}The forest giant... {{5:0}}Also known as the\n{{0:3:0200}}Hinox{{0:3:FFFF}}.\n\nThese sleepy, one-eyed giants spend\ntheir days in forests around the world.\n\nAccording to the latest count,\nthere are {{0:3:0000}}40{{0:3:FFFF}} of them in Hyrule.",
+      "tr": "{{3:1:0004}}Orman devi... {{5:0}}Diğer adıyla {{0:3:0200}}Hinox{{0:3:FFFF}}.\n\n\nBu uykucu, tek gözlü devler günlerini\ndünyanın dört bir yanındaki ormanlarda\ngeçirir.\nSon sayıma göre Hyrule'da bunlardan\n{{0:3:0000}}40{{0:3:FFFF}} tane var."
+    },
+    {
+      "label": "talk201",
+      "en": "{{3:1:0000}}So far you've defeated {{0:3:0000}}{{2:15:2C004400650066006500610074006500640046006F0072006500730074004700690061006E0074004E0075006D000000}}{{0:3:FFFF}} of the 40\n{{0:3:0200}}Hinoxes{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Şimdiye kadar 40 {{0:3:0200}}Hinox'tan{{0:3:FFFF}}\n{{0:3:0000}}{{2:15:2C004400650066006500610074006500640046006F0072006500730074004700690061006E0074004E0075006D000000}}{{0:3:FFFF}} tanesini alt etmişsin!"
+    },
+    {
+      "label": "talk202",
+      "en": "{{3:1:0B04}}*sniff sniff*\n\n\n{{3:1:0000}}You...{{5:0}}you haven't killed a single {{0:3:0200}}Hinox{{0:3:FFFF}}\nyet? Goodness.\n\nHere, let me give you a hint: Hinoxes\nwear {{0:3:0000}}necklaces{{0:3:FFFF}} strung with {{0:3:0000}}weapons{{0:3:FFFF}}\nthey've picked up.\nIf your arsenal is running low, try to\nsnatch some of their weapons during\nthe fight!",
+      "tr": "{{3:1:0B04}}*koklar koklar*\n\n\n{{3:1:0000}}Sen...{{5:0}} henüz tek bir {{0:3:0200}}Hinox{{0:3:FFFF}} bile\nöldürmedin mi? Aman Allahım.\n\nDur sana bir ipucu vereyim: Hinoxlar\ntopladıkları {{0:3:0000}}silahları{{0:3:FFFF}} dizdikleri\n{{0:3:0000}}kolyeler{{0:3:FFFF}} takarlar.\nSilahların azaldıysa dövüş sırasında\nonların silahlarından kapmayı dene!"
+    },
+    {
+      "label": "talk203",
+      "en": "{{3:1:0700}}You've done it! {{5:2}}You've defeated all the\n{{0:3:0200}}Hinoxes{{0:3:FFFF}}!\n\n{{3:1:0700}}Oh...you are FRAGRANT. {{0:3:0200}}{{5:2}}{{0:3:FFFF}}It's as if there{{5:0}}\nwas a {{0:3:0200}}Hinox{{0:3:FFFF}} standing right in front of me.",
+      "tr": "{{3:1:0700}}Başarmışsın! {{5:2}}Bütün {{0:3:0200}}Hinoxları{{0:3:FFFF}} alt\netmişsin!\n\n{{3:1:0700}}Ah... MİS gibi kokuyorsun. {{0:3:0200}}{{5:2}}{{0:3:FFFF}}Sanki{{5:0}}\ntam karşımda bir {{0:3:0200}}Hinox{{0:3:FFFF}} dikiliyormuş\ngibi."
+    },
+    {
+      "label": "talk204",
+      "en": "{{3:1:0000}}This is proof you've defeated every last\n{{0:3:0200}}Hinox{{0:3:FFFF}}. ",
+      "tr": "{{3:1:0000}}Bu, son {{0:3:0200}}Hinox'a{{0:3:FFFF}} kadar hepsini alt\nettiğinin kanıtıdır."
+    },
+    {
+      "label": "talk205",
+      "en": "{{0:2:7D00}}{{3:1:0700}}You're a forest-giant slayer!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0700}}Tam bir orman devi avcısısın!{{0:2:6400}}"
+    },
+    {
+      "label": "talk300",
+      "en": "{{3:1:0004}}The giant sand beast... {{5:0}}More commonly\nknown as the {{0:3:0200}}Molduga{{0:3:FFFF}}.\n\nThey're giant monsters that live in the\nsands of the desert.\n\nAccording to my sources, there are only\n{{0:3:0000}}four{{0:3:FFFF}} of them in Hyrule.",
+      "tr": "{{3:1:0004}}Dev kum canavarı... {{5:0}}Daha çok {{0:3:0200}}Molduga{{0:3:FFFF}}\nolarak bilinir.\n\nÇölün kumları altında yaşayan devasa\ncanavarlardır.\n\nKaynaklarıma göre Hyrule'da bunlardan\nsadece {{0:3:0000}}dört{{0:3:FFFF}} tane var."
+    },
+    {
+      "label": "talk301",
+      "en": "{{3:1:0000}}Let's see how many {{0:3:0200}}Moldugas{{0:3:FFFF}} \nyou've defeated...{{5:2}} Looks like you've\ntaken out {{0:3:0000}}{{2:15:260044006500660065006100740065006400530061006E00640077006F0072006D004E0075006D000000}} {{0:3:FFFF}}so far out of four.",
+      "tr": "{{3:1:0000}}Bakalım kaç {{0:3:0200}}Molduga{{0:3:FFFF}} alt etmişsin...{{5:2}}\nGörünüşe göre dördünden {{0:3:0000}}{{2:15:260044006500660065006100740065006400530061006E00640077006F0072006D004E0075006D000000}}{{0:3:FFFF}}\ntanesini indirmişsin."
+    },
+    {
+      "label": "talk302",
+      "en": "{{3:1:0B04}}*sniff sniff*\n\n\n{{3:1:0000}}You...{{5:0}}you haven't killed any {{0:3:0200}}Moldugas{{0:3:FFFF}}\nyet? Here, let me give you a hint.\n\nI've noticed that they're {{0:3:0000}}very sensitive to\nsound{{0:3:FFFF}}.\n\nIf you scare them from a distance with\na big noise,{{5:0}} maybe you can stun\nthem long enough to take them out.",
+      "tr": "{{3:1:0B04}}*koklar koklar*\n\n\n{{3:1:0000}}Sen...{{5:0}} henüz hiç {{0:3:0200}}Molduga{{0:3:FFFF}} öldürmedin\nmi? Dur sana bir ipucu vereyim.\n\n{{0:3:0000}}Sese karşı çok hassas{{0:3:FFFF}} olduklarını\nfark ettim.\n\nUzaktan büyük bir gürültüyle ürkütürsen{{5:0}}\nonları alt edecek kadar sersemletebilirsin\nbelki."
+    },
+    {
+      "label": "talk303",
+      "en": "{{3:1:0700}}You've done it! {{5:2}}You've defeated all the{{5:0}}\n{{0:3:0200}}Moldugas{{0:3:FFFF}}!\n\nOh, this scent! {{0:3:0200}}{{5:2}}{{0:3:FFFF}}It's as if a {{0:3:0200}}Molduga{{0:3:FFFF}}\nwas standing right in front of me!",
+      "tr": "{{3:1:0700}}Başarmışsın! {{5:2}}Bütün {{5:0}}{{0:3:0200}}Moldugaları{{0:3:FFFF}}\nalt etmişsin!\n\nAh, şu koku! {{0:3:0200}}{{5:2}}{{0:3:FFFF}}Sanki tam karşımda\nbir {{0:3:0200}}Molduga{{0:3:FFFF}} dikiliyormuş gibi!"
+    },
+    {
+      "label": "talk304",
+      "en": "{{3:1:0000}}This is proof you have defeated every\nlast {{0:3:0200}}Molduga{{0:3:FFFF}} in Hyrule.",
+      "tr": "{{3:1:0000}}Bu, Hyrule'daki son {{0:3:0200}}Molduga'ya{{0:3:FFFF}} kadar\nhepsini alt ettiğinin kanıtıdır."
+    },
+    {
+      "label": "talk305",
+      "en": "{{0:2:7D00}}{{3:1:0700}}You're a giant-sand-beast slayer!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0700}}Tam bir dev kum canavarı avcısısın!{{0:2:6400}}"
+    }
+  ]
+}

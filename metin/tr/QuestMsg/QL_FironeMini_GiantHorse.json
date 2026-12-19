@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_FironeMini_GiantHorse.msbt",
+  "entries": [
+    {
+      "label": "QL_FironeMini_GiantHorse_Name",
+      "en": "Hunt for the Giant Horse",
+      "tr": "Dev Atın İzinde"
+    },
+    {
+      "label": "QL_FironeMini_GiantHorse_Desc",
+      "en": "Out in the Faron Grasslands, you came upon\nStraia, who is conducting a study on animals of\nthe region. He said he's specifically looking for\nthe rumored {{0:3:0000}}giant horse {{0:3:FFFF}}that lives on the\nTaobab Grasslands.\n\nStraia asked you to help with his investigation\ninto the {{0:3:0000}}giant horse{{0:3:FFFF}}. After all, how giant could\nit really be?",
+      "tr": "Faron Çayırları'nda bölgedeki hayvanlar üzerine\naraştırma yapan Straia ile karşılaştın. Özellikle\nTaobab Çayırları'nda yaşadığı söylenen {{0:3:0000}}dev atın{{0:3:FFFF}}\npeşindeymiş.\n\nStraia, {{0:3:0000}}dev at{{0:3:FFFF}} araştırmasında ona yardım\netmeni istedi. Ne kadar dev olabilir ki?"
+    },
+    {
+      "label": "QL_FironeMini_GiantHorse_Finish",
+      "en": "You captured the giant horse in\nTaobab Grasslands.\n\nGiant was an accurate description, to be sure.\nThis beast could probably trample monsters\nwith ease.\n\nWhen you brought it back to Straia, he was\nvery surprised.",
+      "tr": "Taobab Çayırları'nda dev atı yakaladın.\n\n\"Dev\" sıfatı bu at için kesinlikle yerindeymiş.\nBu devasa hayvan canavarları bile kolayca\nezer geçer.\n\nOnu Straia'ya götürdüğünde gözlerine inanamadı."
+    }
+  ]
+}

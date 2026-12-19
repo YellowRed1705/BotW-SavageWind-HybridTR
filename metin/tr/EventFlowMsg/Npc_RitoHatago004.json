@@ -1,0 +1,550 @@
+{
+  "file": "EventFlowMsg/Npc_RitoHatago004.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0702}}Welcome!{{5:2}}\nWill you be staying with us?",
+      "tr": "{{3:1:0702}}Hoş geldiniz!{{5:2}}\nBizde kalacak mısınız?"
+    },
+    {
+      "label": "Talk01_01",
+      "en": "{{3:1:0602}}Welco—{{5:2}}\nAh...{{5:0}} Well, aren't you a confident one?\n\nThe weather can get pretty hairy out\nthere, but you'll learn that soon enough.\n\nWe have soft and warm beds, so think\nabout staying the night until you find\nsome clothes.",
+      "tr": "{{3:1:0602}}Hoş ge...{{5:2}}\nAh...{{5:0}} Pek de özgüvenliymişsiniz?\n\nDışarıda hava hayli sertleşebiliyor,\nbunu yakında kendiniz de görürsünüz.\n\nSıcacık ve yumuşak yataklarımız var,\ngiyecek bir şeyler bulana kadar geceyi\nburada geçirmeyi düşünebilirsiniz."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}Will you be staying with us?",
+      "tr": "{{3:1:0000}}Bizde kalacak mısınız?"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0101}}A regular bed will cost you {{0:3:0000}}20 rupees{{0:3:FFFF}}.\nA soft bed is {{0:3:0000}}40{{0:3:FFFF}}.{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0101}}Normal yatak {{0:3:0000}}20 rupi{{0:3:FFFF}}.\nYumuşak yatak {{0:3:0000}}40 rupi{{0:3:FFFF}}.{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Regular bed.",
+      "tr": "Normal yatak."
+    },
+    {
+      "label": "0001",
+      "en": "Soft bed.",
+      "tr": "Yumuşak yatak."
+    },
+    {
+      "label": "0002",
+      "en": "What's the soft bed?",
+      "tr": "Yumuşak yatak nedir?"
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0704}}The soft bed is a special bed we're\nproud to offer here at the stable.\n\nIt costs more than the regular bed, but\nyou'll wake up more energized.",
+      "tr": "{{3:1:0704}}Yumuşak yatak, bu ahırda sunmaktan\ngurur duyduğumuz özel bir yataktır.\n\nNormal yataktan biraz daha pahalıdır\nama uyandığınızda kendinizi çok daha\ndinç hissedersiniz."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0104}}Come see us again!",
+      "tr": "{{3:1:0104}}Yine bekleriz!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B00}}Sir, you don't have the necessary funds.{{5:2}}\nI'm afraid that you can't stay unless\nyou pay the full amount.",
+      "tr": "{{3:1:0B00}}Efendim, yeterli paranız yok.{{5:2}}\nKorkarım tam ücreti ödemeden\nkalamazsınız."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0101}}Sleep until...{{1:6:04000500060007000003}}",
+      "tr": "{{3:1:0101}}Ne zamana kadar uyuyacaksınız?{{1:6:04000500060007000003}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0101}}Sleep until...{{1:6:04000500060007000003}}",
+      "tr": "{{3:1:0101}}Ne zamana kadar uyuyacaksınız?{{1:6:04000500060007000003}}"
+    },
+    {
+      "label": "0004",
+      "en": "Morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0005",
+      "en": "Noon.",
+      "tr": "Öğlene kadar."
+    },
+    {
+      "label": "0006",
+      "en": "Night.",
+      "tr": "Geceye kadar."
+    },
+    {
+      "label": "0007",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:070B}}Sleep well!",
+      "tr": "{{3:1:070B}}İyi uykular!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:070B}}OK. Rest well!",
+      "tr": "{{3:1:070B}}Tamamdır. İyi dinlenin!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:070B}}Good morning.{{5:2}}\nI hope you enjoyed your stay!",
+      "tr": "{{3:1:070B}}Günaydın.{{5:2}}\nUmarım rahat etmişsinizdir!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:070B}}I hope you enjoyed your stay.{{5:2}}\nHave a good day!",
+      "tr": "{{3:1:070B}}Umarım rahat etmişsinizdir.{{5:2}}\nİyi günler!"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:070B}}I hope you enjoyed your stay.{{5:2}}\nHave a good evening!",
+      "tr": "{{3:1:070B}}Umarım rahat etmişsinizdir.{{5:2}}\nİyi akşamlar!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:070B}}Good morning.\nI hope you enjoyed your stay!",
+      "tr": "{{3:1:070B}}Günaydın.\nUmarım rahat etmişsinizdir!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:070B}}I hope you enjoyed your stay.{{5:2}}\nHave a great day!",
+      "tr": "{{3:1:070B}}Umarım rahat etmişsinizdir.{{5:2}}\nHarika bir gün dilerim!"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:070B}}I hope you enjoyed your stay.\nHave a great evening!",
+      "tr": "{{3:1:070B}}Umarım rahat etmişsinizdir.\nHarika bir akşam dilerim!"
+    },
+    {
+      "label": "TalkHatu_06",
+      "en": "{{3:1:0A00}}Well, you're looking peppy today,\nstranger!",
+      "tr": "{{3:1:0A00}}Vay, bugün pek zinde görünüyorsun\nyabancı!"
+    },
+    {
+      "label": "TalkHatu_01",
+      "en": "{{3:1:0702}}Welcome to my {{0:3:0200}}stable{{0:3:FFFF}}.\nWe deal in all things horse related.\nWe also double as an inn.\n{{4:3}}Huh...{{5:0}} I haven't seen your face before.{{5:2}}\nDo you know about the {{0:3:0200}}stable{{0:3:FFFF}} system?{{1:4:320033000001}}",
+      "tr": "{{3:1:0702}}{{0:3:0200}}Ahırıma{{0:3:FFFF}} hoş geldin.\nAtlarla ilgili her türlü işle biz\nilgileniriz. Han olarak da çalışırız.\n{{4:3}}Ha...{{5:0}} Seni daha önce buralarda\ngörmemiştim.{{5:2}} {{0:3:0200}}Ahır{{0:3:FFFF}} sistemini biliyor\nmusun?{{1:4:320033000001}}"
+    },
+    {
+      "label": "0050",
+      "en": "I don't.",
+      "tr": "Bilmiyorum."
+    },
+    {
+      "label": "0051",
+      "en": "Yes, I do.",
+      "tr": "Evet, biliyorum."
+    },
+    {
+      "label": "TalkHatu_02",
+      "en": "{{3:1:0104}}Then allow me to explain.\n\n\nYou can board your horse companions\nwith us{{5:0}} and then summon them as\nyou please from our network of stables.\nYou may have come across {{0:3:0000}}wild horses{{0:3:FFFF}}\nduring your travels...\n\nIf you catch one and ride it here to\nregister it,{{5:0}} it will become your horse\ncompanion.\nOne person can board up to five horses,\nand you're able to swap horses in and\nout as you please.\n{{4:3}}Do you...know how to catch a wild\nhorse?{{1:4:340035000001}}",
+      "tr": "{{3:1:0104}}O halde anlatayım.\n\n\nAt dostlarını bize emanet edebilir,{{5:0}}\nsonra da dilediğin zaman ahır ağımızdaki\nherhangi bir yerden çağırabilirsin.\nYolculuklarında {{0:3:0000}}yaban atlarına{{0:3:FFFF}}\nrastlamışsındır...\n\nBirini yakalayıp kayıt ettirmek için\nburaya sürersen,{{5:0}} artık senin at dostun\nolur.\nBir kişi en fazla beş at emanet\nedebilir ve istediğin zaman atlarını\ndeğiştirebilirsin.\n{{4:3}}Peki... yaban atı nasıl yakalanır\nbiliyor musun?{{1:4:340035000001}}"
+    },
+    {
+      "label": "0052",
+      "en": "Catching horses?",
+      "tr": "At yakalamak mı?"
+    },
+    {
+      "label": "0053",
+      "en": "I know how.",
+      "tr": "Biliyorum."
+    },
+    {
+      "label": "TalkHatu_03",
+      "en": "{{3:1:0104}}OK. To catch a wild horse, all you have to\ndo is approach it from behind—{{5:0}}slowly, so\nit doesn't notice you—and then hop on.\nBut these are wild animals we're talking\nabout, so if the horse you're riding starts\nto act up, try soothing it.\nIt will eventually settle down, and when\nthat happens, bring it to me.\n\n{{3:1:0B04}}It may take a while for wild horses to get\nused to being ridden.\n\nThey may change directions or slow\ndown on their own until you earn their\ntrust and respect.\nIf your horse disobeys your direction,\nyou'll want to gently redirect it and\nthen calm it.\n{{3:1:0101}}And if you continue interacting that way,\nyour horse will naturally begin to trust\nyou and become more obedient.",
+      "tr": "{{3:1:0104}}Tamam. Yaban atı yakalamak için\narkasından yavaşça,{{5:0}} seni fark etmeyeceği\nşekilde yaklaşıp sırtına atlaman gerek.\nAma bunlar yaban hayvanı, o yüzden\naltındaki at huysuzlanmaya başlarsa\nonu sakinleştirmeye çalış.\nSonunda durulacaktır, o zaman onu bana\ngetir.\n\n{{3:1:0B04}}Yaban atların binilmeye alışması biraz\nzaman alabilir.\n\nGüvenini ve saygısını kazanana kadar\nkendi başına yön değiştirebilir ya da\nyavaşlayabilir.\nAtın yönlendirmene uymazsa onu nazikçe\ndüzeltip sakinleştir.\n\n{{3:1:0101}}Onunla böyle ilgilenmeye devam edersen\nzamanla sana güvenir ve daha uysal\nhale gelir."
+    },
+    {
+      "label": "TalkHatu_04",
+      "en": "{{3:1:0500}}Oh, pardon me.\nLet me start over...",
+      "tr": "{{3:1:0500}}Ah, kusura bakma.\nBaştan alayım..."
+    },
+    {
+      "label": "TalkHatu_05",
+      "en": "{{3:1:0104}}That's all I can tell you about the\nsubject, stranger.",
+      "tr": "{{3:1:0104}}Bu konuda anlatabileceklerim bu kadar,\nyabancı."
+    },
+    {
+      "label": "KyoukaiTalk01",
+      "en": "{{3:1:0102}}Welcome to our {{0:3:0200}}stable{{0:3:FFFF}}.\n\n\nWe can register a wild horse you've\ncaught or retrieve or board your\nexisting horses.\nAnd if you want to stay for a {{0:3:0000}}rest{{0:3:FFFF}}, please\nhead to the counter inside.\n\nSo what'll it be?{{1:6:3E003F00400041000003}}",
+      "tr": "{{3:1:0102}}{{0:3:0200}}Ahırımıza{{0:3:FFFF}} hoş geldin.\n\n\nYakaladığın bir yaban atını kayıt\nettirebilir, mevcut atlarını alabilir\nya da emanet bırakabilirsin.\n{{0:3:0000}}Dinlenmek{{0:3:FFFF}} için kalmak istersen lütfen\niçerideki tezgaha geç.\n\nEe, ne istersin?{{1:6:3E003F00400041000003}}"
+    },
+    {
+      "label": "KyoukaiTalk06",
+      "en": "{{3:1:0102}}Welcome! Welcome to our fine {{0:3:0200}}stable{{0:3:FFFF}}!\nDo you want to register a horse?\nTake one out for a ride?\n{{4:3}}How can I help?{{1:6:3E003F00400041000003}}",
+      "tr": "{{3:1:0102}}Hoş geldin! Güzel {{0:3:0200}}ahırımıza{{0:3:FFFF}} hoş\ngeldin! At mı kayıt ettireceksin?\nYoksa birini gezintiye mi çıkaracaksın?\n{{4:3}}Nasıl yardımcı olabilirim?{{1:6:3E003F00400041000003}}"
+    },
+    {
+      "label": "KyoukaiTalk02",
+      "en": "{{3:1:0102}}Welcome to our {{0:3:0200}}stable{{0:3:FFFF}}.\n\n\nIf you've come with a wild horse,\nyou can register it with us here.\n\nOr if you want to stay for a {{0:3:0000}}rest{{0:3:FFFF}}, please\nhead to the counter inside.\n\nSo what'll it be?{{1:5:4000340041000002}}",
+      "tr": "{{3:1:0102}}{{0:3:0200}}Ahırımıza{{0:3:FFFF}} hoş geldin.\n\n\nYanında bir yaban atıyla geldiysen\nonu burada kayıt ettirebilirsin.\n\n{{0:3:0000}}Dinlenmek{{0:3:FFFF}} için kalmak istersen lütfen\niçerideki tezgaha geç.\n\nEe, ne istersin?{{1:5:4000340041000002}}"
+    },
+    {
+      "label": "KyoukaiTalk07",
+      "en": "{{3:1:0102}}Hi there! Welcome to our {{0:3:0200}}stable{{0:3:FFFF}}!\n\n\nIf you catch a wild horse and bring it\nhere, you can register it in our network\nof stables.\n{{4:3}}Now then, what can I do for you?{{1:5:4000340041000002}}",
+      "tr": "{{3:1:0102}}Merhaba! {{0:3:0200}}Ahırımıza{{0:3:FFFF}} hoş geldin!\n\n\nBir yaban atı yakalayıp buraya\ngetirirsen, onu ahır ağımıza kayıt\nettirebilirsin.\n{{4:3}}Ee, senin için ne yapabilirim?{{1:5:4000340041000002}}"
+    },
+    {
+      "label": "KyoukaiTalk03",
+      "en": "{{3:1:0101}}Anything else?{{1:6:3E003F00400041000003}}",
+      "tr": "{{3:1:0101}}Başka bir şey var mı?{{1:6:3E003F00400041000003}}"
+    },
+    {
+      "label": "0062",
+      "en": "Take horse.",
+      "tr": "At al."
+    },
+    {
+      "label": "0063",
+      "en": "Board horse.",
+      "tr": "At bırak."
+    },
+    {
+      "label": "0064",
+      "en": "Register horse.",
+      "tr": "At kaydet."
+    },
+    {
+      "label": "0065",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "KyoukaiTalk04",
+      "en": "{{3:1:0700}}Looks like you've caught yourself a new\nsteed! Do you want to register it?{{1:4:420043000001}}",
+      "tr": "{{3:1:0700}}Kendine yeni bir binek yakalamışsın!\nKayıt ettirmek ister misin?{{1:4:420043000001}}"
+    },
+    {
+      "label": "0066",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0067",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "KyoukaiTalk05",
+      "en": "{{3:1:0000}}Is that so! Pardon me...",
+      "tr": "{{3:1:0000}}Öyle mi! Kusura bakma..."
+    },
+    {
+      "label": "Receive05",
+      "en": "{{3:1:0101}}You want to board {{0:3:0000}}{{2:3}}{{0:3:FFFF}}?{{1:4:0A000B000001}}",
+      "tr": "{{3:1:0101}}{{0:3:0000}}{{2:3}}{{0:3:FFFF}} ahıra bırakılsın mı?{{1:4:0A000B000001}}"
+    },
+    {
+      "label": "Receive01",
+      "en": "{{3:1:0B00}}Sorry, you must register a horse\nbefore boarding it, buddy!",
+      "tr": "{{3:1:0B00}}Üzgünüm dostum, emanet bırakmadan\nönce atını kayıt ettirmelisin!"
+    },
+    {
+      "label": "0010",
+      "en": "Board horse.",
+      "tr": "Atı bırak."
+    },
+    {
+      "label": "0011",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Receive03",
+      "en": "{{3:1:0000}}So you're not... {{5:1}}Understood.",
+      "tr": "{{3:1:0000}}Demek bırakmıyorsun...{{5:1}} Anlaşıldı."
+    },
+    {
+      "label": "Receive04",
+      "en": "{{3:1:0104}}All right... We'll be here if you need us. ",
+      "tr": "{{3:1:0104}}Pekala... İhtiyacın olursa buradayız."
+    },
+    {
+      "label": "Receive02",
+      "en": "{{3:1:0704}}Your horse is in our care.",
+      "tr": "{{3:1:0704}}Atın bize emanet."
+    },
+    {
+      "label": "Deliver00",
+      "en": "{{3:1:0101}}Which horse do you want to take out?",
+      "tr": "{{3:1:0101}}Hangi atı çıkarmak istersin?"
+    },
+    {
+      "label": "Deliver06",
+      "en": "{{3:1:0101}}Would you like a different horse?",
+      "tr": "{{3:1:0101}}Başka bir at ister misin?"
+    },
+    {
+      "label": "Deliver01",
+      "en": "{{3:1:0B00}}You don't have any registered horses.\n\n\n{{3:1:0000}}You'll need to catch a wild horse and\nbring it here for registration. Once\nyou've registered it, it becomes yours.",
+      "tr": "{{3:1:0B00}}Kayıtlı hiç atın yok.\n\n\n{{3:1:0000}}Bir yaban atı yakalayıp kayıt için\nburaya getirmen gerek. Kayıt ettirdikten\nsonra senin olur."
+    },
+    {
+      "label": "Deliver02",
+      "en": "{{3:1:0106}}You wanted {{0:3:0000}}{{2:4}}{{0:3:FFFF}}, right?{{1:4:140015000001}}",
+      "tr": "{{3:1:0106}}{{0:3:0000}}{{2:4}}{{0:3:FFFF}} olsun istiyorsun, doğru mu?{{1:4:140015000001}}"
+    },
+    {
+      "label": "0020",
+      "en": "Take horse.",
+      "tr": "Atı al."
+    },
+    {
+      "label": "0021",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Deliver03",
+      "en": "{{3:1:0100}}All right, we'll take {{0:3:0000}}{{2:3}}{{0:3:FFFF}} into\nour care. Wait right here.",
+      "tr": "{{3:1:0100}}Tamam, {{0:3:0000}}{{2:3}}{{0:3:FFFF}} bize emanet.\nBurada bekle."
+    },
+    {
+      "label": "Deliver07",
+      "en": "{{3:1:0100}}All right, we'll get {{0:3:0000}}{{2:3}}{{0:3:FFFF}}\nready for you. Sit tight.",
+      "tr": "{{3:1:0100}}Tamam, {{0:3:0000}}{{2:3}}{{0:3:FFFF}} senin için\nhazırlanıyor. Az bekle."
+    },
+    {
+      "label": "Deliver05",
+      "en": "{{3:1:0100}}All right, let me handle the paperwork,\nand we'll get you settled.",
+      "tr": "{{3:1:0100}}Tamam, evrak işlerini halledeyim de\nişini bitirelim."
+    },
+    {
+      "label": "Deliver04",
+      "en": "{{3:1:0700}}And there you go! Thanks for choosing\nus for all your horsey needs.",
+      "tr": "{{3:1:0700}}Buyur bakalım! Tüm at işlerinde bizi\ntercih ettiğin için teşekkürler."
+    },
+    {
+      "label": "Register00",
+      "en": "{{3:1:0B00}}Oh...{{5:0}} I see we have a comedian in our\nmidst. {{5:1}}Quit horsing around, and get\naround to finding a horse!\nTo catch a wild horse, slowly approach it\nfrom behind and hop on—got it?",
+      "tr": "{{3:1:0B00}}Ah...{{5:0}} Aramızda bir şakacı varmış.\n{{5:1}}Şakayı bırak da git bir at bul!\n\nYaban atı yakalamak için arkasından\nyavaşça yaklaşıp sırtına atlayacaksın,\nanlaşıldı mı?"
+    },
+    {
+      "label": "Register00_1",
+      "en": "{{3:1:0A00}}What in Hylia's name?!\nThat's a monster, not a horse!\n\n{{3:1:0B00}}Sorry, but we can't board that...thing\nhere. It might eat the other horses.",
+      "tr": "{{3:1:0A00}}Hylia aşkına bu da ne?!\nBu bir canavar, at değil!\n\n{{3:1:0B00}}Üzgünüm ama o... şeyi burada\ntutamayız. Diğer atları yiyebilir."
+    },
+    {
+      "label": "Register00_2",
+      "en": "{{3:1:0000}}Understoo—{{1:0:0A000000}} Uh...\n\n\n{{3:1:0A11}}Wh-{{5:0}}what is that?{{5:0}}\nCan that...{{5:1}}THING you're riding be the\nfabled Lord of the Mountain?!\n{{4:1:28CD}}Why in Hylia's name would you bring\nsomething like that here? We'll all be\ncursed!",
+      "tr": "{{3:1:0000}}Anlaşıl...{{1:0:0A000000}} Şey...\n\n\n{{3:1:0A11}}Bu-{{5:0}}bu da ne?{{5:0}}\nSırtındaki o...{{5:1}} ŞEY efsanevi Dağın\nEfendisi olabilir mi?!\n{{4:1:28CD}}Hylia aşkına böyle bir şeyi neden\nburaya getirdin? Hepimiz lanetleneceğiz!"
+    },
+    {
+      "label": "Register00_3",
+      "en": "{{3:1:0100}}Not a problem. Let me just—\n\n\n{{3:1:0B00}}Oh, for the love of Hylia...\nThat's not a horse!\n\nWe only board horses here, stranger.\nNo exceptions.",
+      "tr": "{{3:1:0100}}Sorun değil. Hemen...\n\n\n{{3:1:0B00}}Ah, Hylia aşkına...\nBu at değil ki!\n\nBurada sadece atlara bakarız yabancı.\nİstisna yok."
+    },
+    {
+      "label": "Register01",
+      "en": "{{3:1:0100}}Understoo—\n\n\n{{3:1:0900}}I'm sorry, but it seems you've hit your\nregistration limit...\n\nYou would need to let one of your horses\ngo to free up space. What would you like\nto do?{{1:4:1E001F000001}}",
+      "tr": "{{3:1:0100}}Anlaşıl...\n\n\n{{3:1:0900}}Üzgünüm ama kayıt sınırına ulaşmışsın...\n\n\nYer açmak için atlarından birini\nsalman gerekecek. Ne yapmak istersin?{{1:4:1E001F000001}}"
+    },
+    {
+      "label": "0030",
+      "en": "Let one go.",
+      "tr": "Birini sal."
+    },
+    {
+      "label": "0031",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Register02",
+      "en": "{{3:1:0000}}Which horse do you want to release?",
+      "tr": "{{3:1:0000}}Hangi atı salmak istersin?"
+    },
+    {
+      "label": "Register03",
+      "en": "{{3:1:0301}}If you release this horse here, you may\nnot ever see it again.\nYou sure about this?{{1:4:200021000001}}",
+      "tr": "{{3:1:0301}}Bu atı burada salarsan onu bir daha\nhiç göremeyebilirsin.\nEmin misin?{{1:4:200021000001}}"
+    },
+    {
+      "label": "Register12",
+      "en": "{{3:1:0510}}Oh...{{5:0}} So you don't want to register this\nwild horse?\n\n{{3:1:0100}}Gotcha.{{5:2}} We'll be here for you if you\nchange your mind.",
+      "tr": "{{3:1:0510}}Ah...{{5:0}} Demek bu yaban atını kayıt\nettirmek istemiyorsun?\n\n{{3:1:0100}}Anlaşıldı.{{5:2}} Fikrini değiştirirsen\nburadayız."
+    },
+    {
+      "label": "0032",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0033",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Register04",
+      "en": "{{3:1:0100}}Now that that's settled, I can register\nthis new wild horse you've brought.",
+      "tr": "{{3:1:0100}}Bunu hallettiğimize göre getirdiğin\nyeni yaban atını kaydedebilirim."
+    },
+    {
+      "label": "Register05",
+      "en": "{{3:1:0100}}Gotcha.",
+      "tr": "{{3:1:0100}}Anlaşıldı."
+    },
+    {
+      "label": "Register23",
+      "en": "{{3:1:0106}}You sure this is the one?{{1:4:280029000001}}",
+      "tr": "{{3:1:0106}}Bunu seçtiğine emin misin?{{1:4:280029000001}}"
+    },
+    {
+      "label": "Register22",
+      "en": "{{3:1:0100}}Not a problem.\n\n\nWe charge a registration fee to help\nsupport our conservation efforts.\n\nThe fee also gets you a locally made\n{{0:3:0200}}saddle {{0:3:FFFF}}and {{0:3:0200}}bridle {{0:3:FFFF}}for your horse.\nThe fee is {{0:3:0000}}20 rupees{{0:3:FFFF}}. Is that OK?{{1:4:280029000001}}",
+      "tr": "{{3:1:0100}}Sorun değil.\n\n\nDoğayı koruma çalışmalarımıza destek\niçin bir kayıt ücreti alıyoruz.\n\nBu ücretle atın için yerli yapım bir\n{{0:3:0200}}eyer{{0:3:FFFF}} ve {{0:3:0200}}dizgin{{0:3:FFFF}} de veriyoruz.\nÜcret {{0:3:0000}}20 rupi{{0:3:FFFF}}. Uygun mu?{{1:4:280029000001}}"
+    },
+    {
+      "label": "0040",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0041",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Register14",
+      "en": "{{3:1:0700}}Thanks.",
+      "tr": "{{3:1:0700}}Teşekkürler."
+    },
+    {
+      "label": "Register17",
+      "en": "{{3:1:0100}}Please enter a name for your horse.",
+      "tr": "{{3:1:0100}}Lütfen atına bir isim ver."
+    },
+    {
+      "label": "Register20",
+      "en": "{{3:1:0100}}OK,{{5:0}} please enter a name for your hors—\n\n\n{{3:1:0A00}}...Wait a minute!\n\n\nIsn't this {{0:3:0000}}Epona{{0:3:FFFF}}, the horse of legend?\n\n\n{{3:1:0B00}}What are you thinking?!\nYou can't rename a horse of legend!\nPretty sure there's a law against that.\n{{3:1:0000}}So {{0:3:0000}}Epona{{0:3:FFFF}} it is?{{1:4:2A002B000001}}",
+      "tr": "{{3:1:0100}}Tamam,{{5:0}} lütfen atına bir isim...\n\n\n{{3:1:0A00}}...Bir dakika!\n\n\nBu efsanevi at {{0:3:0000}}Epona{{0:3:FFFF}} değil mi?\n\n\n{{3:1:0B00}}Aklından ne geçiyor?!\nEfsanevi bir atın adını değiştiremezsin!\nBuna karşı yasa bile vardır kesin.\n{{3:1:0000}}Yani adı {{0:3:0000}}Epona{{0:3:FFFF}} kalıyor, değil mi?{{1:4:2A002B000001}}"
+    },
+    {
+      "label": "0042",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "0043",
+      "en": "Change it.",
+      "tr": "Değiştir."
+    },
+    {
+      "label": "Register21",
+      "en": "{{3:1:0B00}}Look, I just told you.\nYou can't rename a legendary horse!\n\n{{3:1:0001}}Her name must be {{0:3:0000}}Epona{{0:3:FFFF}}.{{1:4:2A002B000001}}",
+      "tr": "{{3:1:0B00}}Bak, az önce söyledim.\nEfsanevi bir atın adını değiştiremezsin!\n\n{{3:1:0001}}Adı {{0:3:0000}}Epona{{0:3:FFFF}} olmak zorunda.{{1:4:2A002B000001}}"
+    },
+    {
+      "label": "Register16",
+      "en": "{{3:1:0900}}So you won't be registering, then.{{5:0}}\nThat's unfortunate.",
+      "tr": "{{3:1:0900}}Kayıt yaptırmıyorsun demek.{{5:0}}\nNe yazık."
+    },
+    {
+      "label": "Register15",
+      "en": "{{3:1:0B00}}Oh? I'm afraid that you don't\nhave {{0:3:0000}}20 rupees{{0:3:FFFF}}.\n\nIf you can't afford the registration fee,\nyou probably aren't cut out for horse\nownership. Sorry.",
+      "tr": "{{3:1:0B00}}Aa? Korkarım {{0:3:0000}}20 rupin{{0:3:FFFF}} yok.\n\n\nKayıt ücretini karşılayamıyorsan at\nsahibi olmaya pek hazır değilsin\ndemektir. Kusura bakma."
+    },
+    {
+      "label": "Register06",
+      "en": "{{3:1:0104}}Are you sure you want to name this\nhorse {{0:3:0000}}{{2:1:1A0048006F007200730065005F004E00650077004E0061006D0065000000}}{{0:3:FFFF}}?{{1:4:220023000001}}",
+      "tr": "{{3:1:0104}}Bu ata {{0:3:0000}}{{2:1:1A0048006F007200730065005F004E00650077004E0061006D0065000000}}{{0:3:FFFF}} adını vermek\nistediğine emin misin?{{1:4:220023000001}}"
+    },
+    {
+      "label": "0034",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0035",
+      "en": "On second thought...",
+      "tr": "Bir dakika..."
+    },
+    {
+      "label": "Register07",
+      "en": "{{3:1:0101}}Your registration is complete.{{5:2}} Would you\nlike to take your new horse with you?{{1:4:240025000001}}",
+      "tr": "{{3:1:0101}}Kaydın tamamlandı.{{5:2}} Yeni atını\nyanında götürmek ister misin?{{1:4:240025000001}}"
+    },
+    {
+      "label": "0036",
+      "en": "Take horse.",
+      "tr": "Atı al."
+    },
+    {
+      "label": "0037",
+      "en": "Board horse.",
+      "tr": "Atı bırak."
+    },
+    {
+      "label": "Register08",
+      "en": "{{3:1:070B}}All right, we'll take {{0:3:0000}}{{2:3}}{{0:3:FFFF}}\ninto our care.",
+      "tr": "{{3:1:070B}}Tamamdır, {{0:3:0000}}{{2:3}}{{0:3:FFFF}} bize\nemanet."
+    },
+    {
+      "label": "Register09",
+      "en": "{{3:1:070B}}Thank you.{{5:2}}\nWe'll see you next time.",
+      "tr": "{{3:1:070B}}Teşekkürler.{{5:2}}\nBir dahaki sefere görüşürüz."
+    },
+    {
+      "label": "Register11",
+      "en": "{{3:1:0900}}I see.\nParting is never easy...\n\n{{3:1:0100}}But please rest assured—{{5:2}}your horse will\nbe treated with great care at the stable.",
+      "tr": "{{3:1:0900}}Anladım.\nAyrılık hiç kolay değildir...\n\n{{3:1:0100}}Ama için rahat olsun,{{5:2}} atına ahırda\ngözümüz gibi bakacağız."
+    },
+    {
+      "label": "Register13",
+      "en": "{{3:1:0100}}Please give this little one a fitting name.",
+      "tr": "{{3:1:0100}}Lütfen bu ufaklığa yakışır bir isim ver."
+    },
+    {
+      "label": "Register18",
+      "en": "{{3:1:0B00}}Oh, and by the way...\n\n\n{{3:1:0100}}If you get separated from your horse,\nyou can whistle and it will come running!",
+      "tr": "{{3:1:0B00}}Ha, bu arada...\n\n\n{{3:1:0100}}Atından ayrı düşersen ıslık çal,\nhemen koşup gelir!"
+    },
+    {
+      "label": "Register19",
+      "en": "{{3:1:0000}}But your horse isn't magic. It can't hear\nyou if you're too far away, so do keep\nthat in mind!",
+      "tr": "{{3:1:0000}}Ama atın sihirli değil. Çok uzaktaysan\nseni duyamaz, bunu aklında tut!"
+    },
+    {
+      "label": "Advice01",
+      "en": "{{3:1:0102}}If you're riding on a road, your horse \nwill just naturally follow the path, as is\nits instinct.\nTravel by road if you want to leave the\nsteering up to your steed and just enjoy\nthe scenery!",
+      "tr": "{{3:1:0102}}Yolda giderken atın içgüdüsel olarak\npatikayı kendiliğinden takip eder.\n\nYönlendirmeyi atına bırakıp manzaranın\ntadını çıkarmak istiyorsan yoldan git!"
+    },
+    {
+      "label": "Advice02",
+      "en": "{{3:1:0117}}If a horse gets spooked or doesn't like \nwhere it's at, it might shut down and\nrefuse to move at all.\nIf that happens, you can {{0:3:0000}}target{{0:3:FFFF}} while\nmounted and then force the horse to\n{{0:3:0000}}move step by step{{0:3:FFFF}}.\nJust be sure you don't put your horse\nin a dangerous situation.",
+      "tr": "{{3:1:0117}}Atın ürkerse ya da bulunduğu yeri\nsevmezse kilitlenip hiç kıpırdamayabilir.\n\nÖyle olursa eyerdeyken {{0:3:0000}}odaklanıp{{0:3:FFFF}}\natını {{0:3:0000}}adım adım ilerlemeye{{0:3:FFFF}}\nzorlayabilirsin.\nYalnız atını tehlikeli bir duruma\nsokmamaya dikkat et."
+    },
+    {
+      "label": "Advice03",
+      "en": "{{3:1:0102}}To talk to someone while on horseback,\njust {{0:3:0000}}target{{0:3:FFFF}} them first. \n\nBut you won't be able to talk to anyone\nif you're riding too fast, so slow it down.",
+      "tr": "{{3:1:0102}}At sırtındayken biriyle konuşmak için\nönce ona {{0:3:0000}}odaklan{{0:3:FFFF}}.\n\nAma çok hızlı giderken kimseyle\nkonuşamazsın, o yüzden yavaşla."
+    },
+    {
+      "label": "Advice04",
+      "en": "{{3:1:0102}}If you get separated from your horse,\njust whistle and it'll come running.",
+      "tr": "{{3:1:0102}}Atından ayrı düşersen ıslık çalman\nyeterli, hemen koşup gelir."
+    },
+    {
+      "label": "Advice05",
+      "en": "{{3:1:0102}}Horses that have lots of {{0:3:0000}}stamina{{0:3:FFFF}} can\nrun at top speed for a long time.\n\nHowever, they can't turn well when\nthey're running at top speed.\n\nIf your horse can't turn sharply, you're\nmore likely to hit obstacles, so think\nbefore you ask your horse to sprint.",
+      "tr": "{{3:1:0102}}{{0:3:0000}}Dayanıklılığı{{0:3:FFFF}} yüksek atlar uzun süre\nson hızda koşabilir.\n\nAncak son hızda koşarken keskin\ndönüşler yapamazlar.\n\nAtın keskin dönemezse engellere çarpma\nihtimali artar, o yüzden dörtnala\nkaldırmadan önce iyi düşün."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "You must be chilly...",
+      "tr": "Üşüyor olmalısın..."
+    }
+  ]
+}

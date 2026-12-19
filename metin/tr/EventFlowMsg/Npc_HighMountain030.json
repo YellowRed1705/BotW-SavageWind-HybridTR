@@ -1,0 +1,295 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain030.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "Phew...",
+      "tr": "Oh..."
+    },
+    {
+      "label": "near02",
+      "en": "Pillar in the sky...",
+      "tr": "Gökteki sütun..."
+    },
+    {
+      "label": "near03",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near04",
+      "en": "Zzz...zzz...",
+      "tr": "Zzz... zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "0001",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0005",
+      "en": "What?",
+      "tr": "Ne?"
+    },
+    {
+      "label": "0006",
+      "en": "You're right.",
+      "tr": "Haklısın."
+    },
+    {
+      "label": "0010",
+      "en": "The joy of the Rito",
+      "tr": "Rito'nun neşesi"
+    },
+    {
+      "label": "0011",
+      "en": "The honor of the Rito",
+      "tr": "Rito'nun onuru"
+    },
+    {
+      "label": "0012",
+      "en": "The pride of the Rito",
+      "tr": "Rito'nun gururu"
+    },
+    {
+      "label": "0013",
+      "en": "The wings of the Rito",
+      "tr": "Rito'nun kanatları"
+    },
+    {
+      "label": "0020",
+      "en": "Village in the sky",
+      "tr": "Gökteki köy"
+    },
+    {
+      "label": "0021",
+      "en": "Bird in the sky",
+      "tr": "Gökteki kuş"
+    },
+    {
+      "label": "0022",
+      "en": "Mountain in the sky",
+      "tr": "Gökteki dağ"
+    },
+    {
+      "label": "0023",
+      "en": "Pillar in the sky",
+      "tr": "Gökteki sütun"
+    },
+    {
+      "label": "0030",
+      "en": "Its heart lights up",
+      "tr": "Yüreği ışıldar"
+    },
+    {
+      "label": "0031",
+      "en": "Its face lights up",
+      "tr": "Yüzü ışıldar"
+    },
+    {
+      "label": "0032",
+      "en": "Its shadow lights up",
+      "tr": "Gölgesi ışıldar"
+    },
+    {
+      "label": "0033",
+      "en": "Its wings light up",
+      "tr": "Kanatları ışıldar"
+    },
+    {
+      "label": "0040",
+      "en": "When the arrows fly",
+      "tr": "Oklar uçarken"
+    },
+    {
+      "label": "0041",
+      "en": "When the sun is high",
+      "tr": "Güneş tepedeyken"
+    },
+    {
+      "label": "0042",
+      "en": "When the time is nigh",
+      "tr": "Vakit yaklaşırken"
+    },
+    {
+      "label": "0043",
+      "en": "When the day is shy",
+      "tr": "Gün çekinirken"
+    },
+    {
+      "label": "0044",
+      "en": "I'll give it a shot.",
+      "tr": "Bir deneyeyim."
+    },
+    {
+      "label": "0045",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Morning.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Hello.",
+      "tr": "{{3:1:0000}}Merhaba."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Evening.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Hmm. OK.",
+      "tr": "{{3:1:0000}}Hımm. Peki."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0A16}}You...are basically naked.\n\n\nThat's close enough.{{5:0}} Don't make me call\nsomeone.",
+      "tr": "{{3:1:0A16}}Sen... neredeyse çıplaksın.\n\n\nO kadar yaklaştın yeter.{{5:0}} Bana birini\nçağırtma şimdi."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:000C}}I'm about to turn in for the night.{{5:2}}\nCome back tomorrow.",
+      "tr": "{{3:1:000C}}Gece için yatmaya hazırlanıyorum.{{5:2}}\nYarın gel."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}What are you doing here?{{5:0}}\nYou adventurers are crazy.{{1:4:050006000002}}",
+      "tr": "{{3:1:0001}}Burada ne işin var?{{5:0}}\nSiz maceracılar delisiniz.{{1:4:050006000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0406}}What do you mean, \"what\"?",
+      "tr": "{{3:1:0406}}Ne demek \"ne\"?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}Thanks to {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}, our\nvillage is under siege! It could bomb us\nall at any given moment!",
+      "tr": "{{3:1:0001}}{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} yüzünden köyümüz\nkuşatma altında! Her an hepimizi\nbombalayabilir!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B00}}If I were a properly trained soldier,\nI'd go straight at the beast and bring it\ndown...",
+      "tr": "{{3:1:0B00}}Düzgün eğitimli bir asker olsaydım dosdoğru\ncanavarın üzerine uçar, onu aşağı indirirdim..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0406}}\"You're right\"?\n{{5:0}}I was talking about you, you know.",
+      "tr": "{{3:1:0406}}\"Haklısın\" mı?\n{{5:0}}Senden bahsediyordum, haberin olsun."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0201}}You see {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}flying\naround up there?\n\n{{3:1:0001}}The village is in disarray thanks to that\nthing.",
+      "tr": "{{3:1:0201}}Yukarıda uçup duran {{0:3:0200}}İlahi Canavar Vah\nMedoh'yu{{0:3:FFFF}} görüyor musun?\n\n{{3:1:0001}}Onun yüzünden köy darmadağın oldu."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0021}}Zzz...zzz...",
+      "tr": "{{3:1:0021}}Zzz... zzz..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Hmph...",
+      "tr": "{{3:1:0004}}Hıh..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0414}}So Bedoli told you I would sing you the\nlast half of the ancient Rito song?\n\n{{3:1:0001}}Her memory really is the worst...\n\n\nI can help you...{{5:2}}but there is a catch!\n\n\n{{3:1:0009}}Recite the first half from memory, and I\nwill teach you the second half.{{1:4:2C002D000001}}",
+      "tr": "{{3:1:0414}}Demek Bedoli sana kadim Rito şarkısının\nikinci yarısını söyleyeceğimi mi dedi?\n\n{{3:1:0001}}Hafızası gerçekten berbat...\n\n\nSana yardım edebilirim...{{5:2}} ama bir şartla!\n\n\n{{3:1:0009}}İlk yarısını ezbere oku, ben de sana ikinci\nyarısını öğreteyim.{{1:4:2C002D000001}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}You want me to sing the second half\nof the song?\n\nOnly if you can recite the first half\nwithout messing it up.{{1:4:2C002D000001}}",
+      "tr": "{{3:1:0000}}Şarkının ikinci yarısını söylememi mi\nistiyorsun?\n\nAncak ilk yarısını şaşırmadan ezbere\nokuyabilirsen söylerim.{{1:4:2C002D000001}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:030C}}That is disappointing.",
+      "tr": "{{3:1:030C}}Hayal kırıklığı."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}Go ahead.{{1:6:0A000B000C000D000004}}",
+      "tr": "{{3:1:0001}}Buyur, başla.{{1:6:0A000B000C000D000004}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0101}}Now that {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}has\ncalmed down, the village is peaceful\nonce again.",
+      "tr": "{{3:1:0101}}{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} sakinleştiğine\ngöre köy yeniden huzura kavuştu."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:010B}}Seems like everyone in the village is\nthinking about going on vacation.",
+      "tr": "{{3:1:010B}}Görünüşe göre köydeki herkes tatile\nçıkmayı düşünüyor."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0009}}ENNNNNNGH! Wrong!{{5:2}}\nCome back once you can actually\nrecite the first half.",
+      "tr": "{{3:1:0009}}DIIIT! Yanlış!{{5:2}}\nİlk yarısını gerçekten ezbere okuyabildiğin\nzaman tekrar gel."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Correct,{{5:2}} and after that?{{1:6:14001500160017000004}}",
+      "tr": "{{3:1:0001}}Doğru,{{5:2}} peki sonrası?{{1:6:14001500160017000004}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}Ah...{{5:0}} Right again.{{5:2}}\nAnd then?{{1:6:1E001F00200021000004}}",
+      "tr": "{{3:1:0001}}Ah...{{5:0}} Yine doğru.{{5:2}}\nVe sonra?{{1:6:1E001F00200021000004}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}Well done.{{5:2}} Now for the final line...{{1:6:280029002A002B000004}}",
+      "tr": "{{3:1:0001}}Aferin.{{5:2}} Şimdi son dize...{{1:6:280029002A002B000004}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Aha!{{5:0}} You got every word right!\n\n\n{{3:1:0004}}Well, a promise is a promise.{{5:2}} I'll teach\nyou the last half of the song.",
+      "tr": "{{3:1:0000}}Aha!{{5:0}} Her kelimesini doğru bildin!\n\n\n{{3:1:0004}}Eh, söz sözdür.{{5:2}} Sana şarkının son\nyarısını öğreteceğim."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0001}}{{1:1:9A99993E}}The heart shines upon{{1:0:14000000}} a path not whole,{{1:0:14000000}}\nbut a warming flame{{1:0:14000000}} can stir its soul{{1:0:05000000}}.",
+      "tr": "{{3:1:0001}}{{1:1:9A99993E}}Yüreği aydınlatır{{1:0:14000000}} yarım kalmış bir yolu,{{1:0:14000000}}\nama sıcak bir alev{{1:0:14000000}} canlandırır ruhunu{{1:0:05000000}}."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0001}}That's the second half of the \nancient Rito song.{{5:1}}\n\nProfound, isn't it?",
+      "tr": "{{3:1:0001}}Kadim Rito şarkısının ikinci yarısı\nişte bu.{{5:1}}\n\nDerin anlamlı, değil mi?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0006}}...Don't tell me you came all the way\nhere just to hear an ancient Rito song.{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}...Bana kadim bir Rito şarkısı dinlemek için\nta buralara kadar geldiğini söyleme.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0013}}You want to hear the ancient Rito song?{{1:4:000001000001}}",
+      "tr": "{{3:1:0013}}Kadim Rito şarkısını mı dinlemek istiyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}Nothing makes me want to not do \nsomething more than being asked to do\nit on the spot...{{5:2}} But sure, why not.",
+      "tr": "{{3:1:0001}}Bir şeyi pat diye yapmam istendiğinde hiç\nyapasım gelmez...{{5:2}} Ama peki, neden olmasın."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}{{1:1:9A99993E}}The pride of the Rito, {{1:0:14000000}}pillar in the sky,{{1:0:14000000}}\nits heart lights up{{1:0:14000000}} when the sun is high.{{1:0:05000000}}",
+      "tr": "{{3:1:0001}}{{1:1:9A99993E}}Rito'nun gururu,{{1:0:14000000}} gökteki sütun,{{1:0:14000000}}\nyüreği ışıldar{{1:0:14000000}} güneş tepedeyken.{{1:0:05000000}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0001}}That's the whole song.{{5:1}}\nPretty deep, huh?\nMakes you think.",
+      "tr": "{{3:1:0001}}Şarkının tamamı bu.{{5:1}}\nEpey derin, değil mi?\nİnsanı düşündürüyor."
+    }
+  ]
+}

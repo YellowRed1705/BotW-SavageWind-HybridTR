@@ -1,0 +1,155 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage004.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "♪～～♪",
+      "tr": "♪~~♪"
+    },
+    {
+      "label": "near02",
+      "en": "*pant*",
+      "tr": "*nefes nefese*"
+    },
+    {
+      "label": "near03",
+      "en": "I'm not so young now...",
+      "tr": "Artık eskisi kadar genç değilim..."
+    },
+    {
+      "label": "near04",
+      "en": "Graaawww...",
+      "tr": "Hırrrğğğ..."
+    },
+    {
+      "label": "0000",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0002",
+      "en": "It's raining...",
+      "tr": "Yağmur yağıyor..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}You've got the look of a traveler!{{5:1}} Is this\nyour first time in Hateno Village?\n\nWell, you're in luck, because you have\na lifelong resident to show you around!{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Üstünde tam bir gezgin havası var!{{5:1}}\nHateno Köyü'ne ilk gelişin mi?\n\nŞanslısın doğrusu; doğma büyüme buralı\nbiri olarak köyü sana ben gezdireceğim!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{0:2:5000}}{{3:1:0900}}Well, fine then...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0900}}Eh, peki öyle olsun...{{0:2:6400}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}OK!{{5:2}} Let's get you a good ol' fashioned\ndose of Hateno hospitality!",
+      "tr": "{{3:1:0700}}Tamamdır!{{5:2}} Sana usulüne uygun, has bir\nHateno misafirperverliği gösterelim!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0109}}This is the {{0:3:0200}}general store, East Wind{{0:3:FFFF}}.{{5:0}}\nThey sell a lot of everyday goods...{{5:0}}\nand even some everyday greats!",
+      "tr": "{{3:1:0109}}Burası {{0:3:0200}}Doğu Rüzgarı bakkaliyesi{{0:3:FFFF}}.{{5:0}}\nBir sürü günlük ihtiyaç malzemesi satarlar...{{5:0}}\narasında harika parçalar da bulunur!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{0:2:5000}}{{3:1:0324}}*pant pant...*{{0:2:6400}}{{5:0}} {{3:1:0604}}This is the {{0:3:0200}}Kochi Dye Shop{{0:3:FFFF}},\nknown for their {{0:3:0200}}Hateno dyeing{{0:3:FFFF}}!{{5:2}} They'll\ndye your clothes whatever color you like!",
+      "tr": "{{0:2:5000}}{{3:1:0324}}*huff puff...*{{0:2:6400}}{{5:0}} {{3:1:0604}}Burası {{0:3:0200}}Hateno boyacılığıyla{{0:3:FFFF}} ünlü\n{{0:3:0200}}Kochi Boya Dükkanı{{0:3:FFFF}}!{{5:2}} Kıyafetlerini canın\nhangi rengi çekerse ona boyarlar!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{0:2:5000}}{{3:1:0324}}*pant pant...*{{0:2:6400}} {{3:1:0601}}This here is {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}!\n{{5:0}}{{3:1:0009}}If you need to sleep overnight, then this\nis the place!",
+      "tr": "{{0:2:5000}}{{3:1:0324}}*huff puff...*{{0:2:6400}} {{3:1:0601}}Burası da {{0:3:0200}}Ton Pu Hanı{{0:3:FFFF}}!\n{{5:0}}{{3:1:0009}}Geceyi geçirmek için yatacak yer arıyorsan\ndoğru adres burası!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}{{0:2:5000}}*pant pant...* {{5:0}}{{0:2:6400}}This is the {{0:3:0200}}clothing store,\nVentest Clothing{{0:3:FFFF}}!{{5:0}} They sell...well, I'm\nsure you can guess what they sell.\nTo be straight with you, this is actually\nmy store! So come hang out when you've\ngot some time.\nStock up here first before heading\nover to {{0:3:0200}}Kochi Dye Shop{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:2:5000}}*huff puff...* {{5:0}}{{0:2:6400}}Burası {{0:3:0200}}giyim mağazası,\nVentest Giyim{{0:3:FFFF}}!{{5:0}} Sattıkları şey... eh, ne\nsattıklarını tahmin edersin herhalde.\nAçık konuşmak gerekirse burası benim\ndükkanım! Vaktin olduğunda mutlaka uğra.\n\n{{0:3:0200}}Kochi Boya Dükkanı'na{{0:3:FFFF}} geçmeden önce\nburadan kıyafetlerini düzebilirsin."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0900}}Whew... {{5:0}}I'm pretty much beat!{{5:0}} Let's call\nthis the end of the tour, yah?\n\n{{0:3:0300}}{{0:2:5000}}Just don't have the pep for tour guiding like\nI used to...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0900}}Oh be... {{5:0}}Pilim bitti resmen!{{5:0}} Turu burada\nnoktalayalım, olur mu?\n\n{{0:3:0300}}{{0:2:5000}}Artık eskisi gibi rehberlik yapacak dermanım\nkalmamış...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0922}}I'm probably just gonna kick back for the\nrest of the day. {{5:1}}But if you want a guide\nagain, come find me.",
+      "tr": "{{3:1:0922}}Günün geri kalanında ayakları uzatıp\ndinleneceğim herhalde. {{5:1}}Ama yine rehber\nlazım olursa gelip beni bul."
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:2:5000}}{{3:1:0000}}*grind grind*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}*gıcır gıcır*{{0:2:6400}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}!{{5:0}} Is that from Purah?",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}!{{5:0}} Purah'dan mı aldın onu?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}... {{5:0}}Grandma Purah might\nbe interested in seein' that...",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}... {{5:0}}Purah Nine onu görmekten\nmemnun olabilir..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}And now, on with the tour!",
+      "tr": "{{3:1:0000}}Ve şimdi tura devam!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0300}}That's enough touristry for the day. {{5:0}}\nBut don't fret—this village ain't goin'\nanywhere. You can come back tomorrow!\n{{0:3:0300}}{{0:2:5000}}Maybe I'll be more awake then...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0300}}Bugünlük bu kadar turistlik yeter. {{5:0}}\nAma tasalanma, köy bir yere kaçmıyor ya.\nYarın yine gelirsin!\n{{0:3:0300}}{{0:2:5000}}Belki o zaman uykumu daha iyi almış olurum...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} Does that belong to\nthe {{0:3:0200}}research lab director{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}} {{0:3:0200}}Araştırma laboratuvarının\nmüdürüne{{0:3:FFFF}} mi ait?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}... {{5:0}}Why don't you go \ndeliver it to the{{0:3:0200}} research lab{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}... {{5:0}}Onu {{0:3:0200}}araştırma laboratuvarına{{0:3:FFFF}}\ngötürüp teslim etsene?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}The shop is in my daughter's capable\nhands these days, {{5:0}}so I've got a lot of\ntime on my hands.{{5:0}}\nI thought it might be nice to do a good\nturn for the village where I was born and\nraised, {{5:0}}so I volunteered as a tour guide.{{5:0}}\nStick with me, {{5:0}}and I'll show you around\nthe best parts of this place.\n\n{{3:1:070A}}In fact, in just a minute, {{5:0}}I'll show you\nsomething really special!",
+      "tr": "{{3:1:0000}}Dükkan bugünlerde kızımın hünerli ellerine\nemanet, {{5:0}}o yüzden bolca boş vaktim oluyor.{{5:0}}\n\nDoğup büyüdüğüm köye bir hayrım dokunsun\ndedim {{5:0}}ve gönüllü tur rehberi oldum.{{5:0}}\n\nPeşimden ayrılma, {{5:0}}sana buranın en güzel\nyerlerini gezdireceğim.\n\n{{3:1:070A}}Hatta bir dakika içinde {{5:0}}sana çok özel bir\nşey göstereceğim!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}My philosophy is, if it rains on you, then\nyou were meant to be wet.\n\nIf you share my outlook on life, then why\nnot let me show you around the village?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Benim hayat felsefem şudur: Üstüne yağmur\nyağıyorsa ıslanman gerekiyordur.\n\nHayata aynı pencereden bakıyorsak gel\nsana köyü gezdireyim, ne dersin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}You've got the look of a traveler!{{5:1}} Is this\nyour first time in Hateno Village?\n\nWell, you're in luck, because you have\na lifelong resident to show you around!{{1:8:FFFF00000000000002000000010000000003}}",
+      "tr": "{{3:1:0000}}Üstünde tam bir gezgin havası var!{{5:1}}\nHateno Köyü'ne ilk gelişin mi?\n\nŞanslısın doğrusu; doğma büyüme buralı\nbiri olarak köyü sana ben gezdireceğim!{{1:8:FFFF00000000000002000000010000000003}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0610}}{{0:2:5000}}*pant pant* {{5:0}}{{0:2:6400}}Almost there!{{5:2}} Keep it together,\nkeep it together...",
+      "tr": "{{3:1:0610}}{{0:2:5000}}*huff puff* {{5:0}}{{0:2:6400}}Az kaldı!{{5:2}} Dayan Seldon,\ndayan..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0006}}Can't talk while I'm on the move! Gotta\nkeep my heart rate up!",
+      "tr": "{{3:1:0006}}Koşarken konuşamam! Kalp ritmimi yüksek\ntutmam lazım!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0610}}Thanks for using Seldon's Village Tours.{{5:0}}\nOur next tour will begin...{{5:0}}whenever I get\nmy breath back...",
+      "tr": "{{3:1:0610}}Seldon Köy Turları'nı tercih ettiğin için\nteşekkürler.{{5:0}} Sıradaki turumuz... {{5:0}}ne zaman\nsoluğumu toplarsam o zaman başlayacak..."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0610}}Seldon's Village Tours is now closed.{{5:2}}\nPlease come again if you like...{{5:0}}\n\n{{0:3:0300}}{{0:2:5000}}But let me rest for a bit first...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0610}}Seldon Köy Turları şu an kapandı.{{5:2}}\nİstersen sonra yine bekleriz...{{5:0}}\n\n{{0:3:0300}}{{0:2:5000}}Ama önce biraz soluklanmama izin ver...{{0:2:6400}}{{0:3:FFFF}}"
+    }
+  ]
+}

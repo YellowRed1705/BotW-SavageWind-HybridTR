@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_FindDungeon.msbt",
+  "entries": [
+    {
+      "label": "QL_FindDungeon_Name",
+      "en": "The Isolated Plateau",
+      "tr": "Yalnız Plato"
+    },
+    {
+      "label": "QL_FindDungeon_Desc",
+      "en": "After your descent from the tower, the old man\ntold you that the kingdom of Hyrule was\ndestroyed 100 years ago by {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}.\n\nYou heard a voice coming from Hyrule Castle,\nbut you cannot reach it unless you leave the\nplateau using the paraglider.\n\nThe old man said that he will give you the\nparaglider in exchange for the treasure that lies\nwithin a hidden location somewhere...",
+      "tr": "Kuleden indikten sonra yaşlı adam sana Hyrule\nKrallığı'nın 100 yıl önce {{0:3:0000}}Felaket Ganon{{0:3:FFFF}}\ntarafından yıkıldığını anlattı.\n\nHyrule Kalesi'nden gelen bir ses duydun;\nancak Planörle platodan ayrılmadan oraya\nulaşman mümkün değil.\n\nYaşlı adam, gizli bir yerde saklı olan hazine\nkarşılığında sana Planörü vereceğini söyledi..."
+    },
+    {
+      "label": "QL_FindDungeon_1stClear",
+      "en": "The old man explained that there are a total of\nfour shrines on the plateau. He said that he will\ngive you the paraglider once you have acquired\nthe Spirit Orb from all of the shrines.\nHe told you to survey the plateau from the top\nof the tower to find the remaining shrines. He\nalso pointed out that you can use your\nSheikah Slate if you need to travel quickly.",
+      "tr": "Yaşlı adam, platoda toplam dört tapınak\nbulunduğunu açıkladı. Tüm tapınaklardan\nRuh Küresi aldığında sana Planörü vereceğini\nsöyledi.\nKalan tapınakları bulmak için kulenin\ntepesinden platoyu gözden geçirmeni, hızlıca\nyolculuk etmek istersen de Sheikah Tabletini\nkullanabileceğini belirtti."
+    },
+    {
+      "label": "QL_FindDungeon_AllClear",
+      "en": "After you acquired the Spirit Orbs from the\nshrines, the old man told you that he'll be\nwaiting in {{0:3:0000}}the place centered amid the four \nshrines{{0:3:FFFF}}, before mysteriously disappearing...",
+      "tr": "Tapınaklardan Ruh Kürelerini topladıktan sonra\nyaşlı adam, {{0:3:0000}}dört tapınağın tam ortasındaki\nyerde{{0:3:FFFF}} seni bekleyeceğini söyleyip gizemli bir\nşekilde ortadan kayboldu..."
+    },
+    {
+      "label": "QL_FindDungeon_Finish",
+      "en": "The old man you were talking to informed you\nthat he was King Rhoam. The voice you heard\ncoming from Hyrule Castle was Princess Zelda.\n\nThe princess is trapped inside the castle, which\nis shrouded in Malice, fighting against Ganon...\n\nThe king's ghost left you with one last\ndirective: rescue Princess Zelda and defeat\nGanon. He gave you the paraglider now that\nhis duty is done.",
+      "tr": "Konuştuğun yaşlı adam, aslında Kral Rhoam\nolduğunu açıkladı. Hyrule Kalesi'nden duyduğun\nses ise Prenses Zelda'ya aitti.\n\nPrenses, Kötülükle sarılmış kalenin içinde\nmahsur kalmış halde Ganon'la savaşıyor...\n\nKralın hayaleti sana son bir görev verdi:\nPrenses Zelda'yı kurtar ve Ganon'u alt et.\nVazifesini tamamlayan kral sana Planörü verdi."
+    }
+  ]
+}

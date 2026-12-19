@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/MouthofDragon.msbt",
+  "entries": [
+    {
+      "label": "Text004",
+      "en": "{{1:3:EF010000}}{{1:1:CDCCCC3E}}Where the forest {{0:3:0200}}dragon{{0:3:FFFF}} splays its jaws,{{1:0:AA000000}}\nA{{0:3:0000}} shrine{{0:3:FFFF}} sleeps with noble cause.",
+      "tr": "{{1:3:EF010000}}{{1:1:CDCCCC3E}}Orman {{0:3:0200}}ejderinin{{0:3:FFFF}} çenesini açtığı yerde,{{1:0:AA000000}}\nAsil bir gayeyle uyur {{0:3:0000}}tapınak{{0:3:FFFF}} derinde."
+    },
+    {
+      "label": "Text005",
+      "en": "{{3:1:0B00}}The forest dragon? I've never seen a\ndragon in a forest around these parts.\n\n{{3:1:0001}}Though I suppose the forest from the\nsong could be the {{0:3:0200}}Damel Forest{{0:3:FFFF}}, north of\nhere.\nThere's definitely a secret lying in wait—{{5:1}}\nit's just a matter of tracking it down.\n\nMay the light illuminate your path.",
+      "tr": "{{3:1:0B00}}Orman ejderi mi? Bu civardaki hiçbir\normanda ejderha görmedim.\n\n{{3:1:0001}}Gerçi şarkıdaki orman, buranın kuzeyinde\nuzanan {{0:3:0200}}Damel Ormanı{{0:3:FFFF}} olabilir.\n\nOrada keşfedilmeyi bekleyen bir sır\nolduğu kesin -{{5:1}} bütün mesele izini\nsürüp onu bulmakta.\nIşık yolunu aydınlatsın."
+    },
+    {
+      "label": "Text006",
+      "en": "{{3:1:0A08}}Ah, {{5:0}}you've already solved it, I see...{{0:4}}{{3:1:0501}}Though I am impressed,{{5:1}} an\nuncharacteristic fear hangs over me.\n\n{{3:1:030D}}I hope that your journey remains free\nof misfortune.",
+      "tr": "{{3:1:0A08}}Ah, {{5:0}}görünüşe göre sırrı çoktan çözmüşsün...{{0:4}}{{3:1:0501}}Etkilenmiş olsam da{{5:1}} üzerime alışılmadık\nbir korku çöktü.\n\n{{3:1:030D}}Umarım yolculuğun her türlü talihsizlikten\nuzak geçer."
+    },
+    {
+      "label": "Npc_Musician_002_R_Near0",
+      "en": "The forest dragon...",
+      "tr": "Orman ejderi..."
+    },
+    {
+      "label": "Npc_Musician_002_R_Near1",
+      "en": "Splays its jaws...",
+      "tr": "Çenesini açtığı yerde..."
+    },
+    {
+      "label": "Npc_Musician_002_R_Near2",
+      "en": "A shrine sleeps...",
+      "tr": "Uyur tapınak..."
+    },
+    {
+      "label": "Text007",
+      "en": "{{3:1:0B06}}A visitor? So deep in the forest?{{5:1}}",
+      "tr": "{{3:1:0B06}}Bir ziyaretçi mi? Ormanın bu kadar\nderininde ha?{{5:1}}"
+    }
+  ]
+}

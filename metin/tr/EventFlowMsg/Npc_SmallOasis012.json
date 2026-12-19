@@ -1,0 +1,105 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis012.msbt",
+  "entries": [
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0000}}That {{0:3:0200}}Divine Beast{{0:3:FFFF}}... It feels like it gets a\nlittle bit closer every day.\n\n{{3:1:090C}}I wonder how long it will be before I can\nget back to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Şu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}}... Sanki her gün\nbiraz daha yaklaşıyor gibi.\n\n{{3:1:090C}}{{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} ne zaman\ndönebileceğim acaba...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0900}}If only that {{0:3:0200}}Divine Beast{{0:3:FFFF}} wasn't around.\nI would already be back at \n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0900}}Keşke o {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} ortalıkta\nolmasaydı. Çoktan {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}}\ndönmüş olurdum...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Divine Beast?",
+      "tr": "İlahi Canavar mı?"
+    },
+    {
+      "label": "0001",
+      "en": "Gerudo Town?",
+      "tr": "Gerudo Kasabası mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_101",
+      "en": "{{3:1:0004}}When I say {{0:3:0200}}Divine Beast{{0:3:FFFF}}, I'm talking\nabout that giant thing roaming around\nthe desert...\nIt's been kicking up bad sandstorms, and\napparently it'll blast you with lightning if\nyou get too close!\n{{3:1:0900}}The thought of getting zapped is\nterrifying. I can't risk traveling to\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}...{{1:4:010002000001}}",
+      "tr": "{{3:1:0004}}{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} derken, çölde dolaşan\no devasa şeyden bahsediyorum...\n\nKorkunç kum fırtınaları çıkarıyor,\nüstelik fazla yaklaşırsan yıldırım\nçarpıyormuş!\n{{3:1:0900}}Çarpılma düşüncesi bile tüylerimi\nürpertiyor. {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} gitme\nriskini göze alamam...{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_108",
+      "en": "{{3:1:0004}}When I say {{0:3:0200}}Divine Beast{{0:3:FFFF}}, I'm talking\nabout that giant thing roaming around\nthe desert...\nIt's been kicking up bad sandstorms, and\napparently it'll blast you with lightning if\nyou get too close!\n{{3:1:0900}}The thought of getting zapped is\nterrifying. I can't risk traveling to\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}...",
+      "tr": "{{3:1:0004}}{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} derken, çölde dolaşan\no devasa şeyden bahsediyorum...\n\nKorkunç kum fırtınaları çıkarıyor,\nüstelik fazla yaklaşırsan yıldırım\nçarpıyormuş!\n{{3:1:0900}}Çarpılma düşüncesi bile tüylerimi\nürpertiyor. {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} gitme\nriskini göze alamam..."
+    },
+    {
+      "label": "Talk_102",
+      "en": "{{3:1:0004}}There's a town to the southwest, made\nup almost entirely of Gerudo.\n\nIt's the largest settlement in these parts.\nIt's got a lively market, and a canteen...\nThe town's active from morning to night!\n{{3:1:0B00}}But... {{5:1}}{{3:1:0000}}Well, they have a rule that'll affect\nyou—guys aren't allowed in.\n\"No voe may enter!\" they say...",
+      "tr": "{{3:1:0004}}Güneybatıda neredeyse tamamen\nGerudolardan oluşan bir kasaba var.\n\nBuralardaki en büyük yerleşimdir.\nCanlı bir pazarı, bir de kantini var...\nSabahtan akşama kadar hareketlidir!\n{{3:1:0B00}}Ama... {{5:1}}{{3:1:0000}}Şey, seni ilgilendiren bir\nkuralı var: Erkekler içeri alınmıyor.\n\"Voe giremez!\" diyorlar..."
+    },
+    {
+      "label": "Talk_107",
+      "en": "{{3:1:0004}}There's a town to the southwest, made\nup almost entirely of Gerudo.\n\nIt's the largest settlement in these parts.\nIt's got a lively market and a canteen...\nThe town's active from morning to night!\n{{3:1:0B00}}But... {{3:1:0000}}Well, they have a rule that'll affect\nyou—guys aren't allowed in.\n\"No voe may enter!\" they say...{{1:4:000002000001}}",
+      "tr": "{{3:1:0004}}Güneybatıda neredeyse tamamen\nGerudolardan oluşan bir kasaba var.\n\nBuralardaki en büyük yerleşimdir.\nCanlı bir pazarı, bir de kantini var...\nSabahtan akşama kadar hareketlidir!\n{{3:1:0B00}}Ama... {{3:1:0000}}Şey, seni ilgilendiren bir\nkuralı var: Erkekler içeri alınmıyor.\n\"Voe giremez!\" diyorlar...{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk_103",
+      "en": "{{3:1:0006}}Didn't you buy that outfit at \n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}?\n\nIt's the largest settlement in these parts.\nIt's got a lively market and a canteen...\nThe town's active at all hours!\nBut the {{0:3:0200}}Divine Beast{{0:3:FFFF}} has been stomping\naround and is generally being dangerous,\nso I can't go back right now...",
+      "tr": "{{3:1:0006}}O kıyafeti {{0:3:0200}}Gerudo Kasabası'ndan{{0:3:FFFF}}\nalmadın mı?\n\nBuralardaki en büyük yerleşimdir.\nCanlı bir pazarı, bir de kantini var...\nGünün her saati hareketlidir!\nAma {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} ortalıkta tepinip\ntehlike saçtığı için şu an geri\ndönemiyorum..."
+    },
+    {
+      "label": "Talk_106",
+      "en": "{{3:1:0006}}Didn't you buy that outfit at \n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}?\n\nIt's the largest settlement in these parts.\nIt's got a lively market and a canteen.\nThe town's active from morning to night!\nBut the {{0:3:0200}}Divine Beast{{0:3:FFFF}} has been stomping\naround and is generally being dangerous,\nso I can't go back right now...{{1:4:000002000001}}",
+      "tr": "{{3:1:0006}}O kıyafeti {{0:3:0200}}Gerudo Kasabası'ndan{{0:3:FFFF}}\nalmadın mı?\n\nBuralardaki en büyük yerleşimdir.\nCanlı bir pazarı, bir de kantini var.\nSabahtan akşama kadar hareketlidir!\nAma {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} ortalıkta tepinip\ntehlike saçtığı için şu an geri\ndönemiyorum...{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk_105",
+      "en": "{{3:1:0900}}I don't want to be stuck here, but I don't\nwant to be zapped by an angry\ncreature's lightning, either...\nIf only someone, perhaps a hero just\npassing through town, could take care of\nthe {{0:3:0200}}Divine Beast{{0:3:FFFF}}...",
+      "tr": "{{3:1:0900}}Burada tıkılıp kalmak istemiyorum ama\nöfkeli bir yaratığın yıldırımıyla\nçarpılmak da istemiyorum...\nKeşke birileri, mesela yoldan geçen bir\nkahraman şu {{0:3:0200}}İlahi Canavar'ın{{0:3:FFFF}} icabına\nbaksa..."
+    },
+    {
+      "label": "Talk_006",
+      "en": "{{3:1:0004}}Thanks to that {{0:3:0200}}Divine Beast{{0:3:FFFF}}, I'd been\nunable to get home for so long that\nI'd forgotten my actual address!",
+      "tr": "{{3:1:0004}}O {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} yüzünden evime o\nkadar uzun süre dönemedim ki kendi\nadresimi unuttum!"
+    },
+    {
+      "label": "Talk_007",
+      "en": "{{3:1:0813}}Hey! This isn't a joke!",
+      "tr": "{{3:1:0813}}Hey! Şaka yapmıyorum!"
+    },
+    {
+      "label": "Talk_008",
+      "en": "{{4:1:02CD}}Sav'otta...",
+      "tr": "{{4:1:02CD}}Sav'otta..."
+    },
+    {
+      "label": "Talk_009",
+      "en": "{{4:1:02CD}}Sav'aaq...",
+      "tr": "{{4:1:02CD}}Sav'aaq..."
+    },
+    {
+      "label": "Talk_010",
+      "en": "{{4:1:02CD}}Sav'saaba...",
+      "tr": "{{4:1:02CD}}Sav'saaba..."
+    },
+    {
+      "label": "Talk_011",
+      "en": "{{4:1:19CD}}Sav'otta.",
+      "tr": "{{4:1:19CD}}Sav'otta."
+    },
+    {
+      "label": "Talk_012",
+      "en": "{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "Talk_013",
+      "en": "{{4:1:1BCD}}Sav'saaba.",
+      "tr": "{{4:1:1BCD}}Sav'saaba."
+    }
+  ]
+}

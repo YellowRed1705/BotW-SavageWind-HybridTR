@@ -1,0 +1,34 @@
+{
+  "file": "QuestMsg/QL_NakedIsland.msbt",
+  "entries": [
+    {
+      "label": "QL_NakedIsland_Name",
+      "en": "Stranded on Eventide",
+      "tr": "Eventide'da Mahsur"
+    },
+    {
+      "label": "QL_NakedIsland_Desc",
+      "en": "Upon arriving on Eventide Island, a voice spoke\nof a challenge and then took all of your\nweapons and armor away.\n\nNot feeling up for the challenge yet, you\ndecided to give up and got all of your\nequipment back.\n\nHowever, the trial is still out here, weighing\non your mind...",
+      "tr": "Eventide Adası'na ayak bastığında bir ses bir\nsınavdan söz etti ve tüm silahlarınla zırhlarını\nelinden aldı.\n\nHenüz bu sınava hazır hissetmediğin için\nvazgeçtin ve tüm ekipmanını geri aldın.\n\nAncak sınav hala orada, aklını kurcalamaya\ndevam ediyor..."
+    },
+    {
+      "label": "QL_NakedIsland_OnceRetire",
+      "en": "Upon arriving on Eventide Island, a voice spoke\nof a challenge and then took all of your\nweapons and armor away.\n\nIf you offer {{0:3:0000}}precious orbs{{0:3:FFFF}} to each of the three\naltars on the island, the voice has promised to\nreturn your things.",
+      "tr": "Eventide Adası'na ayak bastığında bir ses bir\nsınavdan söz etti ve tüm silahlarınla zırhlarını\nelinden aldı.\n\nAdadaki üç sunağın her birine {{0:3:0000}}değerli küreler{{0:3:FFFF}}\nsunarsan, ses eşyalarını geri vereceğine söz\nverdi."
+    },
+    {
+      "label": "QL_NakedIsland_Naked",
+      "en": "Upon arriving on Eventide Island, a voice spoke\nof a challenge and then took all of your\nweapons and armor away.\n\nIf you offer {{0:3:0000}}precious orbs{{0:3:FFFF}} to each of the three\naltars on the island, the voice has promised to\nreturn your things.",
+      "tr": "Eventide Adası'na ayak bastığında bir ses bir\nsınavdan söz etti ve tüm silahlarınla zırhlarını\nelinden aldı.\n\nAdadaki üç sunağın her birine {{0:3:0000}}değerli küreler{{0:3:FFFF}}\nsunarsan, ses eşyalarını geri vereceğine söz\nverdi."
+    },
+    {
+      "label": "QL_NakedIsland_Warning",
+      "en": ""
+    },
+    {
+      "label": "QL_NakedIsland_Finish",
+      "en": "Once you offered precious orbs to each of the\nthree altars on the island, an ancient shrine\nappeared.\n\nAs it did, someone's voice spoke to you, and all\nof your equipment was returned.",
+      "tr": "Adadaki üç sunağın her birine değerli küreleri\nsunduğunda kadim bir tapınak ortaya çıktı.\n\nAynı anda birinin sesi sana seslendi ve tüm\nekipmanın iade edildi."
+    }
+  ]
+}

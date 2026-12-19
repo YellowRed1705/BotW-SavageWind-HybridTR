@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_UMiiVillage008.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Where's your family?",
+      "tr": "Ailen nerede?"
+    },
+    {
+      "label": "0003",
+      "en": "Your pets?",
+      "tr": "Evcil hayvanların mı?"
+    },
+    {
+      "label": "0004",
+      "en": "Your wife?",
+      "tr": "Eşin mi?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Good morning.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}It's gotten warm, hasn't it?",
+      "tr": "{{3:1:0000}}Havalar ısındı, değil mi?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}It's gotten cold, hasn't it?",
+      "tr": "{{3:1:0000}}Havalar soğudu, değil mi?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Yes, yes...",
+      "tr": "{{3:1:0000}}Evet, evet..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}*snore*... {{5:0}}*snore*...",
+      "tr": "{{3:1:0000}}*horlar*... {{5:0}}*horlar*..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0501}}Will you stay for a bit and chat with\nan old man?{{1:8:04002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0057006900660065000200000003000000010000000003}}",
+      "tr": "{{3:1:0501}}Biraz kalıp yaşlı bir adamla sohbet\neder misin?{{1:8:04002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0057006900660065000200000003000000010000000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Yes, good-bye.",
+      "tr": "{{3:1:0000}}Evet, güle güle."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Oh, what do we have here?{{5:0}}\nLooks like we have another young'n in\ntown.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Aa, kimler varmış burada?{{5:0}}\nGörünüşe göre kasabaya yeni bir delikanlı\ndaha gelmiş.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}I'm called Moggs.\n\n\nMy son is grown up and I'm retired, so\nwhen I heard a rumor about\n{{0:3:0200}}Tarrey Town{{0:3:FFFF}}...\n{{3:1:0109}}I just had to move here. And I'm glad I\ndid!{{5:0}} My pets seem much happier\nhere, too.\nAnyway, come back and chat with me\nagain sometime.",
+      "tr": "{{3:1:0000}}Bana Moggs derler.\n\n\nOğlum büyüdü, ben de emekli oldum;\nhal böyleyken {{0:3:0200}}Tarrey Kasabası{{0:3:FFFF}} hakkındaki\nsöylentileri duyunca...\n{{3:1:0109}}Buraya taşınmadan edemedim. İyi ki de\ntaşınmışım!{{5:0}} Hayvanlarım da burada çok\ndaha mutlu görünüyor.\nNeyse, arada bir uğra da yine sohbet edelim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}I think I'm going to head to bed soon.{{5:0}}\nCome back and chat with me again\ntomorrow.",
+      "tr": "{{3:1:0000}}Sanırım birazdan yatmaya gideceğim.{{5:0}}\nYarın tekrar uğra da sohbet edelim."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}I'm heading to bed... {{5:0}}Please excuse me.",
+      "tr": "{{3:1:0000}}Yatmaya gidiyorum... {{5:0}}Müsaadenle."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Oh, I'm talking about the animals that\nlive behind my house. My wife and I both\nlove animals.\n{{3:1:010A}}The air feels really clean out here, and\nthey seem to love it. {{5:0}}I'm glad we moved\nout here.",
+      "tr": "{{3:1:0000}}Aa, evimin arkasında yaşayan hayvanlardan\nbahsediyorum. Eşim de ben de hayvanları\nçok severiz.\n{{3:1:010A}}Buranın havası gerçekten tertemiz, onlar da\nbayıldı buraya. {{5:0}}İyi ki taşınmışız."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}My wife and I had a son who set out into\nthe world to find his own way.\n\nThe house feels a little empty without\nhim around, {{5:0}}but at least it's helped me\nand my wife get closer together.",
+      "tr": "{{3:1:0000}}Eşimle bir oğlumuz vardı, kendi yolunu\nçizmek için dünyayı gezmeye çıktı.\n\nO olmayınca ev biraz boş geliyor{{5:0}} ama en\nazından eşimle birbirimize daha da\nyakınlaşmamızı sağladı."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0101}}My wife? She's probably wandering\naround town right now, I'd imagine.\n\n{{3:1:0109}}She's a really gifted chef. {{5:0}}Her\nmushroom skewer is out of this world!\n\nIf you've got some time, you should\ndefinitely go and talk with her.",
+      "tr": "{{3:1:0101}}Eşim mi? Tahminimce şu sıralar kasabada\ndolaşıyordur.\n\n{{3:1:0109}}Gerçekten çok yetenekli bir aşçıdır. {{5:0}}Yaptığı\nmantar şişin tadına doyum olmaz!\n\nVaktin varsa kesinlikle gidip kendisiyle\nkonuşmalısın."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}Ask me anything.{{1:8:04002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0057006900660065000200000003000000010000000003}}",
+      "tr": "{{3:1:0001}}İstediğini sorabilirsin.{{1:8:04002E0055004D0069006900560069006C006C006100670065005F004E00500043003000300038005F0057006900660065000200000003000000010000000003}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}The people living across from us{{5:2}}\nfight {{0:3:0000}}night after night{{0:3:FFFF}}...\n\n{{3:1:0009}}I sometimes think about sneaking around\nback and listening, {{5:0}}but I also don't want\nto be so nosy...",
+      "tr": "{{3:1:0000}}Karşımızda oturanlar{{5:2}}\n{{0:3:0000}}her gece{{0:3:FFFF}} kavga ediyor...\n\n{{3:1:0009}}Bazen gizlice arka tarafa dolanıp dinlesem mi\ndiye düşünüyorum{{5:0}} ama o kadar da\nmeraklı görünmek istemem..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}I haven't heard the people across from\nus argue in quite some time...\n\n{{3:1:0009}}I believe that every time they tackle an\nobstacle together, their relationship\ngrows stronger.",
+      "tr": "{{3:1:0000}}Uzun zamandır karşımızdakilerin tartıştığını\nduymadım...\n\n{{3:1:0009}}Bence birlikte her engeli aştıklarında\naralarındaki bağ daha da güçleniyor."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku06.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku06_Name",
+      "en": "EX Treasure: Garb of Winds",
+      "tr": "EX Hazine: Rüzgar Giysisi"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku06_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. One of the items stolen\nwas the blue garb of the Hero of Winds.\n\nSomewhere in the {{0:3:0000}}Deya Village Ruins{{0:3:FFFF}}\nis a journal that places the location\nof this treasure...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında Rüzgar Kahramanı'nın mavi giysisi de\nvardı.\n\n{{0:3:0000}}Deya Köyü Harabeleri'nde{{0:3:FFFF}} bir yerlerde\nbu hazinenin yerini gösteren bir günlük\nvar..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku06_Step01",
+      "en": "\"The blue garb of the hero who controlled\nthe wind and traveled the ocean is {{0:3:0000}}where\nthe Menoat River was born{{0:3:FFFF}}.\"\n\nMisko's EX Journal 2 describes where the blue\ngarb of the Hero of Winds is hidden...but where\nwas {{0:3:0000}}the Menoat River born{{0:3:FFFF}}?",
+      "tr": "\"Rüzgarı yönlendirip okyanusları aşan\nkahramanın mavi giysisi, {{0:3:0000}}Menoat Nehri'nin\ndoğduğu yerde{{0:3:FFFF}}.\"\n\nMisko'nun EX Günlüğü 2, Rüzgar Kahramanı'nın\nmavi giysisinin nerede saklı olduğunu anlatıyor...\nama {{0:3:0000}}Menoat Nehri nerede doğuyor{{0:3:FFFF}}?"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku06_Finish",
+      "en": "\"The blue garb of the hero who controlled\nthe wind and traveled the ocean is where\nthe Menoat River was born.\"\n\nYou found the treasure that was hidden at Cora\nLake and obtained the {{0:3:0000}}Island Lobster Shirt{{0:3:FFFF}}!",
+      "tr": "\"Rüzgarı yönlendirip okyanusları aşan\nkahramanın mavi giysisi, Menoat Nehri'nin\ndoğduğu yerde.\"\n\nCora Gölü'nde saklı hazineyi buldun ve\n{{0:3:0000}}Ada Istakozu Gömleği'ni{{0:3:FFFF}} elde ettin!"
+    }
+  ]
+}

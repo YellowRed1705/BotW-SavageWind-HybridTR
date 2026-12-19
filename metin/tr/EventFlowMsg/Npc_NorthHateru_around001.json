@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_NorthHateru_around001.msbt",
+  "entries": [
+    {
+      "label": "NHateru_around_Near",
+      "en": "Hmm...",
+      "tr": "Hmm..."
+    },
+    {
+      "label": "NHateru_around_Talk001",
+      "en": "{{3:1:0414}}Huh? {{5:0}}It really is a rare thing to see\nanother person all the way up here.{{1:10:000001CD}}",
+      "tr": "{{3:1:0414}}Ha? {{5:0}}Buralara kadar çıkmış başka\nbirini görmek gerçekten nadir bir\ndurum.{{1:10:000001CD}}"
+    },
+    {
+      "label": "0000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "NHateru_around_Talk003",
+      "en": "{{3:1:0004}}Who am I?{{5:0}} As you can see, I am a\ntraveling adventurer, much like yourself.{{5:0}}\nI'm sure our kind are found all over.\n{{3:1:0501}}People rarely come to places like this, so\nthere are lots of monsters. {{5:0}}It's really\npretty dangerous...\n{{3:1:0109}}But it's all worthwhile when you stumble\nupon some treasure just lying around!\n\n{{3:1:0001}}That's why I try to climb up to great\nvantage points like this! {{5:0}}They're swell\nplaces for spotting anything suspicious.\nSee that rock over there? {{5:1}}You should\nstand on it and look around—{{5:0}}I bet you'll\nspot something suspicious.",
+      "tr": "{{3:1:0004}}Ben kim miyim?{{5:0}} Gördüğün gibi, tıpkı\nsenin gibi gezgin bir maceracıyım.{{5:0}}\nBizim gibiler her yerdedir eminim.\n{{3:1:0501}}İnsanlar böyle yerlere pek gelmez,\no yüzden çok canavar var. {{5:0}}Gerçekten\nepey tehlikeli...\n{{3:1:0109}}Ama ortada öylece duran bir hazineye\ndenk gelince her şeye değiyor!\n\n{{3:1:0001}}Bu yüzden böyle harika gözetleme\nnoktalarına tırmanıyorum! {{5:0}}Şüpheli bir\nşeyleri fark etmek için birebir.\nŞuradaki kayayı görüyor musun? {{5:1}}\nÜstüne çıkıp etrafa bir bak;{{5:0}} bahse\ngirerim şüpheli bir şey görürsün."
+    },
+    {
+      "label": "NHateru_around_Talk006",
+      "en": "{{3:1:010B}}Oh, I know!{{5:0}} To celebrate the good\nfortune of meeting someone else\nup here...\n{{3:1:0001}}I invite you to help yourself to any of the\ncooking ingredients around here!\nFeel free to use that cooking pot, too!",
+      "tr": "{{3:1:010B}}Aa, buldum!{{5:0}} Burada başka birine\nrastlamanın şerefine...\n\n{{3:1:0001}}Etraftaki yemek malzemelerinden\ndilediğin gibi alabilirsin! Şu\ntencereyi de kullanmaktan çekinme!"
+    },
+    {
+      "label": "NHateru_around_Talk007",
+      "en": "{{3:1:0000}}If you're trying to find something,\nlooking from somewhere high up is\nthe best!{{5:1}} Remember that!",
+      "tr": "{{3:1:0000}}Bir şey arıyorsan yüksek bir yerden\nbakmak en iyisidir!{{5:1}} Bunu unutma!"
+    }
+  ]
+}

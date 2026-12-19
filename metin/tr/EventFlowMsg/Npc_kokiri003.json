@@ -1,0 +1,260 @@
+{
+  "file": "EventFlowMsg/Npc_kokiri003.msbt",
+  "entries": [
+    {
+      "label": "Npc_kokiri003_Talk000",
+      "en": "{{3:1:0000}}Well, look who we have here! {{5:0}}Hello,\nMr. Hero, and welcome to the\n{{0:3:0200}}General Shoppe{{0:3:FFFF}}!\nI sell a lot of stuff here—things that I\ngather in the forest...{{5:0}}things\nthat I don't gather in the forest.\nPlease choose anything you want!\nOr...{{5:0}}have you come to sell?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Vay, kimler gelmiş! {{5:0}}Merhaba\nBay Kahraman, {{0:3:0200}}Genel Dükkan'a{{0:3:FFFF}}\nhoş geldin!\nBurada bir sürü şey satıyorum... Ormandan\ntopladığım şeyler...{{5:0}} ormandan\ntoplamadığım şeyler.\nNe istersen seç beğen!\nYoksa...{{5:0}} bir şeyler satmaya mı geldin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Npc_kokiri003_Talk010",
+      "en": "{{3:1:0000}}Welcome to the {{0:3:0200}}General Shoppe{{0:3:FFFF}}!{{5:1}}\nPlease browse to your heart's desire.\n\nOr... {{5:0}}Would you rather sell something?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Genel Dükkan'a{{0:3:FFFF}} hoş geldin!{{5:1}}\nGönlünce göz atabilirsin.\n\nYoksa... {{5:0}}Bir şeyler satmak mı istersin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Npc_kokiri003_Talk020",
+      "en": "{{3:1:0000}}Good evening,{{5:0}} Mr. Hero.\nWould you like to sell something?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}İyi akşamlar,{{5:0}} Bay Kahraman.\nBir şeyler satmak ister misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Npc_kokiri003_Talk030",
+      "en": "{{3:1:0900}}I'm sorry...{{5:0}} We're completely sold out at\nthe moment. But if you want to sell\nsomething, I'm all ears!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0900}}Üzgünüm...{{5:0}} Şu an her şey tükendi.\nAma bir şeyler satmak istersen hemen\nbakabilirim!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I want to sell.",
+      "tr": "Bir şeyler satacağım."
+    },
+    {
+      "label": "0001",
+      "en": "What do you sell?",
+      "tr": "Neler satıyorsun?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_kokiri003_Talk040",
+      "en": "{{3:1:0000}}If there's anything you don't need,\nplease let me see it.\n\nI love seeing things from outside the\nforest.",
+      "tr": "{{3:1:0000}}İhtiyacın olmayan bir şey varsa lütfen\nbana göster.\n\nOrmanın dışından gelen eşyaları görmeye\nbayılıyorum."
+    },
+    {
+      "label": "Npc_kokiri003_Talk050",
+      "en": "{{3:1:0712}}Mr. Hero!{{5:0}} Please be careful walking\nthrough the forest at night. Night tends\nto bring out the nastier monsters.",
+      "tr": "{{3:1:0712}}Bay Kahraman!{{5:0}} Gece ormanda yürürken\ndikkatli ol lütfen. Geceleri daha belalı\ncanavarlar ortaya çıkar."
+    },
+    {
+      "label": "Npc_kokiri003_Talk060",
+      "en": "{{3:1:0719}}Thank you kindly.{{5:1}}\nI'll need to restock my wares.",
+      "tr": "{{3:1:0719}}Çok teşekkürler.{{5:1}}\nMallarımı yeniden stoklamam gerekecek."
+    },
+    {
+      "label": "Npc_kokiri003_Talk070",
+      "en": "{{3:1:0709}}I've prepared some arrows and food{{5:0}} that\nI thought may prove useful to you,\nMr. Hero!\nIf you use a {{0:3:0200}}shock arrow{{0:3:FFFF}} when it's\nraining, it does extra damage.\nI highly recommend it.",
+      "tr": "{{3:1:0709}}İşine yarar diye düşünerek senin için\nbiraz ok ve yiyecek{{5:0}} hazırladım,\nBay Kahraman!\nYağmur yağarken {{0:3:0200}}elektrik oku{{0:3:FFFF}} kullanırsan\ndaha fazla hasar verir.\nKesinlikle tavsiye ederim."
+    },
+    {
+      "label": "Npc_kokiri003_Sell000",
+      "en": "{{3:1:0700}}I heard you'd be coming, Mr. Hero.\nThat's why I opened the\n{{0:3:0200}}General Shoppe{{0:3:FFFF}}!\nYou're my only customer, so if you want\nto buy or sell something, just let me\nknow!",
+      "tr": "{{3:1:0700}}Geleceğini duydum, Bay Kahraman.\n{{0:3:0200}}Genel Dükkan'ı{{0:3:FFFF}} bu yüzden açtım!\n\nTek müşterim sensin, o yüzden bir şey\nalmak ya da satmak istersen haber\nvermen yeter!"
+    },
+    {
+      "label": "Npc_kokiri003_Sell010",
+      "en": "{{3:1:0012}}Thank you!",
+      "tr": "{{3:1:0012}}Teşekkürler!"
+    },
+    {
+      "label": "Npc_kokiri003_Sell010b",
+      "en": "{{3:1:0019}}I'm so glad I prepared a variety of\nitems!",
+      "tr": "{{3:1:0019}}İyi ki çeşit çeşit eşya hazırlamışım!"
+    },
+    {
+      "label": "Npc_kokiri003_Sell010c",
+      "en": "{{3:1:0009}}Thanks!",
+      "tr": "{{3:1:0009}}Sağ ol!"
+    },
+    {
+      "label": "Npc_kokiri003_Sell010d",
+      "en": "{{3:1:0019}}I was able to help Mr. Hero!\nYesssssssss!",
+      "tr": "{{3:1:0019}}Bay Kahraman'a yardım edebildim!\nYaşasııııııın!"
+    },
+    {
+      "label": "Npc_kokiri003_Sell020",
+      "en": "{{3:1:0700}}Yaaaay! Thanks for letting me help\nyou save Hyrule!\n\nI heard you'd be coming, Mr. Hero.\nThat's why I opened the\n{{0:3:0200}}General Shoppe{{0:3:FFFF}}!\n{{3:1:0000}}You're my only customer, so if you want\nto buy or sell something, just let me\nknow!",
+      "tr": "{{3:1:0700}}Yaşasın! Hyrule'u kurtarmana yardım\netmeme izin verdiğin için sağ ol!\n\nGeleceğini duydum, Bay Kahraman.\n{{0:3:0200}}Genel Dükkan'ı{{0:3:FFFF}} bu yüzden açtım!\n\n{{3:1:0000}}Tek müşterim sensin, o yüzden bir şey\nalmak ya da satmak istersen haber\nvermen yeter!"
+    },
+    {
+      "label": "Npc_kokiri003_Sell030",
+      "en": "{{3:1:0700}}Thanks for letting me help you save\nHyrule, Mr. Hero!\n\n{{3:1:0000}}I'll make sure to prepare a variety of\nitems again for next time.",
+      "tr": "{{3:1:0700}}Hyrule'u kurtarmana yardım etmeme izin\nverdiğin için sağ ol, Bay Kahraman!\n\n{{3:1:0000}}Bir dahaki sefere yine çeşit çeşit eşya\nhazırlayacağım."
+    },
+    {
+      "label": "Npc_kokiri003_Near000",
+      "en": "Useful items here!",
+      "tr": "Faydalı eşyalar burada!"
+    },
+    {
+      "label": "Npc_kokiri003_Near020",
+      "en": "My shop is empty...",
+      "tr": "Dükkanım bomboş kaldı..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:04CD}}What do you want to sell?",
+      "tr": "{{4:1:04CD}}Ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}Does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:07CD}}Thank you very much!\nWould you like to sell anything else?",
+      "tr": "{{4:1:07CD}}Çok teşekkürler!\nBaşka bir şey satmak ister misin?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ACD}}Oh, you changed your mind? OK.",
+      "tr": "{{4:1:0ACD}}Ah, fikrini mi değiştirdin? Tamam."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{4:3}}If you're selling, I'm buying.",
+      "tr": "{{4:3}}Satıyorsan alırım."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}How many would you like to sell?{{1:5:7C1584157F150002}}",
+      "tr": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}Kaç tane satmak istersin?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{4:3}}If you want to sell {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}...\nHow does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}sound?{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane satacaksan...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl olur?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}Oh, I can't do anything with that at this\nshop.",
+      "tr": "{{4:1:0ECD}}Ah, bu dükkanda bununla yapabileceğim\nhiçbir şey yok."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:02CD}}I'll need you to take that off before\nselling it to me.",
+      "tr": "{{4:1:02CD}}Bana satmadan önce onu üzerinden\nçıkarman gerekiyor."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{4:3}}I can give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}Sana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "{{4:3}}OK.{{5:0}} I've got {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them, so that'll be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, please!{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}Tamam.{{5:0}} Elimde {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane var, hepsi\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "{{4:3}}You want to sell all of them?\nI'll buy {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them off you for\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{4:3}}Hepsini mi satmak istiyorsun?\n{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesini senden {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nkarşılığında alırım.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{0:3:0200}}{{3:1:0B06}}{{0:3:FFFF}}That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0B06}}{{0:3:FFFF}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_51",
+      "en": "{{0:3:0200}}{{3:1:0B06}}{{0:3:FFFF}}How many were you thinking?{{1:5:7E1583157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0B06}}{{0:3:FFFF}}Kaç tane düşünüyordun?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_52",
+      "en": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}?\nThat'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{4:3}}{{0:3:FFFF}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{3:1:0000}}Oh?{{5:0}} You changed your mind?\nOK.",
+      "tr": "{{3:1:0000}}Aa?{{5:0}} Fikrini mi değiştirdin?\nTamam."
+    },
+    {
+      "label": "Com_Talk_54",
+      "en": "{{3:1:0010}}It looks like you don't have enough\nrupees...",
+      "tr": "{{3:1:0010}}Görünüşe göre yeterli rupin yok..."
+    },
+    {
+      "label": "Com_Talk_55",
+      "en": "{{3:1:0010}}You're already carrying too much stuff.\nDon't hurt yourself!",
+      "tr": "{{3:1:0010}}Zaten çok fazla eşya taşıyorsun.\nKendini incitme!"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "{{4:3}}That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{4:3}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Will you sell me more things?",
+      "tr": "{{4:1:09CD}}Bana başka şeyler de satar mısın?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:000B}}I want more of Mr. Hero's things!",
+      "tr": "{{3:1:000B}}Bay Kahraman'ın eşyalarından daha fazla\nistiyorum!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:07CD}}I'm so happy I can buy things from \nMr. Hero!",
+      "tr": "{{4:1:07CD}}Bay Kahraman'dan bir şeyler alabildiğim\niçin çok mutluyum!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{4:3}}Do you have things from outside the \nforest?",
+      "tr": "{{4:3}}Ormanın dışından gelen eşyaların var mı?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{4:3}}What will you sell me?",
+      "tr": "{{4:3}}Bana ne satacaksın?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{4:3}}Aha! {{5:1}}So this is the inside of \nMr. Hero's stash!",
+      "tr": "{{4:3}}Aha! {{5:1}}Demek Bay Kahraman'ın çantasının\niçi böyleymiş!"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5502",
+      "en": "Buy.",
+      "tr": "Satın al."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

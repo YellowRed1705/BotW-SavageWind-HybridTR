@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_OasisHighMountain_001.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}Hrm...\n\n\nDo they really not have any poultry?{{5:2}}\n\n\n{{3:1:030C}}*sigh*{{5:2}}\nI wanted poultry...",
+      "tr": "{{3:1:0B00}}Hım...\n\n\nGerçekten hiç kümes eti yok mu?{{5:2}}\n\n\n{{3:1:030C}}*of*{{5:2}}\nKümes eti istemiştim..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}I haven't seen any other Rito around\nhere...{{5:1}} Could I be the only one that's\ntraveled to this town?",
+      "tr": "{{3:1:0004}}Buralarda başka hiç Rito görmedim...{{5:1}}\nBu kasabaya gelen tek kişi ben miyim\nacaba?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0900}}I may have spent too much time trying\nto decide what to get instead of poultry.\n\nLast time I was so choosy, they sold out\nof everything before I bought anything!",
+      "tr": "{{3:1:0900}}Kümes eti yerine ne alsam diye fazla\ndüşünmüş olabilirim.\n\nGeçen sefer o kadar seçici davrandım ki\nben bir şey alana kadar hepsi tükendi!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}Us Rito... We haven't got the best\nnight vision, to be honest...\n\nBut this town is always so lit up, I can\neven see the meat-juice stains on the\nfood stalls. It makes me a little emotional.\n{{3:1:0B00}}If Rito Village were brighter, we'd\nbe able to go out at night, too...",
+      "tr": "{{3:1:0004}}Biz Ritoların... doğrusu gece görüşü\npek iyi değildir...\n\nAma bu kasaba her zaman öyle aydınlık ki\nyemek tezgahlarındaki et suyu lekelerini\nbile görebiliyorum. Biraz duygulandım.\n{{3:1:0B00}}Rito Köyü daha aydınlık olsaydı biz de\ngeceleri dışarı çıkabilirdik..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Good morning!\n\n\n{{3:1:0000}}I really want to use the actual Gerudo\ngreeting.\n\n{{3:1:021B}}You know...Sav'otta!{{5:2}}\n\n\n{{3:1:0000}}But I'm worried I'd mess it up and\nembarrass myself...",
+      "tr": "{{3:1:0004}}Günaydın!\n\n\n{{3:1:0000}}Asıl Gerudo selamını kullanmayı çok\nistiyorum.\n\n{{3:1:021B}}Bilirsin... Sav'otta!{{5:2}}\n\n\n{{3:1:0000}}Ama yanlış söyleyip rezil olmaktan\nkorkuyorum..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0004}}Good day!\n\n\n{{3:1:0000}}I really want to use the actual Gerudo\ngreeting...\n\n{{3:1:021C}}You know...Sav'aaq!{{5:2}}\n\n\n{{3:1:0B00}}But I'm worried I'd mess it up and\nembarrass myself...",
+      "tr": "{{3:1:0004}}İyi günler!\n\n\n{{3:1:0000}}Asıl Gerudo selamını kullanmayı çok\nistiyorum...\n\n{{3:1:021C}}Bilirsin... Sav'aaq!{{5:2}}\n\n\n{{3:1:0B00}}Ama yanlış söyleyip rezil olmaktan\nkorkuyorum..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}Evening!\n\n\n{{3:1:0000}}I really want to use the actual Gerudo\ngreeting...\n\n{{3:1:021D}}You know... Sav'saaba...{{5:2}}\n\n\n{{3:1:0000}}But I'm worried I'd mess it up and\nembarrass myself...",
+      "tr": "{{3:1:0004}}İyi akşamlar!\n\n\n{{3:1:0000}}Asıl Gerudo selamını kullanmayı çok\nistiyorum...\n\n{{3:1:021D}}Bilirsin... Sav'saaba...{{5:2}}\n\n\n{{3:1:0000}}Ama yanlış söyleyip rezil olmaktan\nkorkuyorum..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0004}}The meat they offer here smells so good.\nI won't be able to limit myself to less\nthan...{{5:0}}three helpings at dinner!\n{{3:1:0B01}}Oh, but if it was poultry...{{5:1}}and cooked\nas well as this is...I don't know how\nI'd ever stop!",
+      "tr": "{{3:1:0004}}Buradaki etler o kadar güzel kokuyor ki.\nAkşam yemeğinde kendimi en az...{{5:0}} üç\nporsiyonla sınırlayamam!\n{{3:1:0B01}}Ah, bir de kümes eti olsaydı...{{5:1}} ve\nbunun kadar güzel pişseydi... nasıl\ndururdum bilmiyorum!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0900}}The meat is all gone, but the wonderful\nsmell remains...\n\nEven the smell makes me so hungry.\nI'm sure I'll want at least two servings\nwhen I eat next.\n{{3:1:0B01}}And if this smell was from poultry...\nIt'd be four servings, at least!",
+      "tr": "{{3:1:0900}}Etlerin hepsi bitmiş ama o harika koku\nhala duruyor...\n\nKokusu bile karnımı acıktırıyor.\nBir dahaki sefere en az iki porsiyon\nisterim kesin.\n{{3:1:0B01}}Bir de bu koku kümes etinden gelseydi...\nEn az dört porsiyon olurdu!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0006}}Are you eyeing the meat selection, too?\nIt just smells so good and looks so\ntasty... I could stare at it all night long.\nOh.{{5:0}} It's morning now?{{5:0}} I guess I did\nactually stare at it all night...\n\nBut if it was poultry sitting here, ready\nto be eaten...{{5:1}} I could stare at it all\nmy life!",
+      "tr": "{{3:1:0006}}Sen de mi etlere göz koyuyorsun?\nO kadar güzel kokup lezzetli görünüyor\nki... bütün gece bakabilirim.\nAh.{{5:0}} Sabah mı olmuş?{{5:0}} Gerçekten de\nbütün gece bakmışım demek...\n\nAma burada yenmeye hazır kümes eti\ndursaydı...{{5:1}} ömrüm boyunca bakabilirdim!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}The meat usually goes fast, but that's\nfine—I had my heart set on poultry!\nWhen they get poultry, I'll buy it all!",
+      "tr": "{{3:1:0004}}Etler genelde çabuk tükeniyor ama sorun\ndeğil, benim aklım kümes etinde!\nKümes eti gelince hepsini ben alacağım!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B00}}You know, like...\n\n\n\"Look at me! I can speak another\nlanguage!\"{{5:1}} It just feels like bragging.{{1:4:000001000002}}",
+      "tr": "{{3:1:0B00}}Yani, şöyle gibi...\n\n\n\"Bana bakın! Başka bir dil\nkonuşabiliyorum!\"{{5:1}} Böbürlenmek gibi\ngeliyor.{{1:4:000001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Don't overthink it.",
+      "tr": "Fazla düşünme."
+    },
+    {
+      "label": "0001",
+      "en": "I understand.",
+      "tr": "Anlıyorum."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}You really think I'm putting too much\nthought into it? Maybe you're right.\n\nGerudo Town is so different from home...\n\n\nI live in Rito Village. We don't get many\nvisitors there, so I'm not really familiar\nwith non-Rito...\n{{3:1:0000}}But now that I'm here, I should enjoy \nmyself! I wanted to start by trying out\nsome of the meat here, but...\n{{3:1:0900}}Well, they don't seem to have poultry.",
+      "tr": "{{3:1:0B00}}Gerçekten fazla mı düşünüyorum?\nBelki haklısındır.\n\nGerudo Kasabası memleketimden çok\nfarklı...\n\nRito Köyü'nde yaşıyorum. Oraya pek\nziyaretçi gelmez, o yüzden Rito\nolmayanlara pek alışkın değilim...\n{{3:1:0000}}Ama madem buradayım, tadını çıkarmalıyım!\nÖnce buradaki etlerden denemek istedim\nama...\n{{3:1:0900}}Görünüşe göre kümes eti yok."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0006}}Do you get many visitors where you're\nfrom? Gerudo Town is so different from\nmy home.\nI live in Rito Village. We don't get many\nvisitors there, so I'm not really familiar\nwith non-Rito...\nBut now that I'm here, I should enjoy \nmyself! I wanted to start by trying out\nsome of the meat here, but...\n{{3:1:0900}}Well, they don't seem to have poultry.",
+      "tr": "{{3:1:0006}}Senin memleketine çok ziyaretçi gelir\nmi? Gerudo Kasabası benim memleketimden\nçok farklı.\nRito Köyü'nde yaşıyorum. Oraya pek\nziyaretçi gelmez, o yüzden Rito\nolmayanlara pek alışkın değilim...\nAma madem buradayım, tadını çıkarmalıyım!\nÖnce buradaki etlerden denemek istedim\nama...\n{{3:1:0900}}Görünüşe göre kümes eti yok."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Us Rito... We haven't got the best\nnight vision, to be honest.\n\nBut this town is always so lit up, I can\neven see the marbling of the meat.\nIt makes me a little emotional.\n{{3:1:0B00}}If Rito Village were brighter, we'd\nbe able to go out at night, too...",
+      "tr": "{{3:1:0004}}Biz Ritoların... doğrusu gece görüşü\npek iyi değildir.\n\nAma bu kasaba her zaman öyle aydınlık ki\netlerin yağ dokusunu bile görebiliyorum.\nBiraz duygulandım.\n{{3:1:0B00}}Rito Köyü daha aydınlık olsaydı biz de\ngeceleri dışarı çıkabilirdik..."
+    }
+  ]
+}

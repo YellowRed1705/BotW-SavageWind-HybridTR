@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/TwnObj_UmayadoBook_07.msbt",
+  "entries": [
+    {
+      "label": "BookFirst",
+      "en": "{{1:2}}Super Rumor Mill EX: Volume 2{{1:4:000001000001}}",
+      "tr": "{{1:2}}Süper Söylenti Dergisi EX: 2. Sayı{{1:4:000001000001}}"
+    },
+    {
+      "label": "Book00",
+      "en": "{{1:2}}Traysi here! No matter where I go,\nmy love for rumors inevitably follows...\n\nDon't you make it a point to dig up\nrumors while traveling? In any case,\ntoday's topic of discussion is...\n{{0:2:7D00}}The Dream of Teleportation!{{0:2:6400}}\n\n\nApparently, there was once an ancient\nmedallion that could instantly teleport\nyou to wherever you placed it...\nWhat's more, this wondrous item\nmay still be somewhere out there,\njust waiting to be scooped up!\nI must say, it sounds like the perfect\nitem for travelers, adventurers,\nand rumor-lovers alike!\nI hear the treasure chest containing\nthis tool is located {{0:3:0000}}beneath a labyrinth\nin northeast Akkala{{0:3:FFFF}}.\nIs it true, or just a beautiful dream?\nI'll let you decide that for yourself,\ndear reader.\nTraysi's Recommendation: ★★★★★",
+      "tr": "{{1:2}}Ben Traysi! Nereye gidersem gideyim\nsöylenti tutkum peşimden gelir...\n\nSiz de gezerken mutlaka yeni dedikodular\nkurcalıyorsunuzdur, değil mi? Neyse,\nbugünkü konumuz...\n{{0:2:7D00}}Işınlanma Düşü!{{0:2:6400}}\n\n\nRivayete göre bir zamanlar, bıraktığınız\nyere sizi anında ışınlayabilen kadim bir\nmadalyon varmış...\nÜstelik bu harika eşya hala dışarıda\nbir yerlerde bulunmayı bekliyor olabilir!\n\nGezginler, maceracılar ve dedikodu\nmeraklıları için kusursuz bir eşya gibi\nduruyor, öyle değil mi?\nDuyduğuma göre bu aleti barındıran hazine\nsandığı {{0:3:0000}}kuzeydoğu Akkala'daki bir\nlabirentin altında{{0:3:FFFF}} bulunuyormuş.\nGerçek mi, yoksa tatlı bir düş mü?\nBuna kendiniz karar verin, sevgili\nokurlarım.\nTraysi'nin Tavsiyesi: ★★★★★"
+    },
+    {
+      "label": "0000",
+      "en": "Read.",
+      "tr": "Oku."
+    },
+    {
+      "label": "0001",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    }
+  ]
+}

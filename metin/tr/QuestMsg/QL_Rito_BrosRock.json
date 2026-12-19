@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_Rito_BrosRock.msbt",
+  "entries": [
+    {
+      "label": "QL_Rito_BrosRock_Name",
+      "en": "Recital at Warbler's Nest",
+      "tr": "Ötleğen Yuvası'nda Dinleti"
+    },
+    {
+      "label": "QL_Rito_BrosRock_Desc",
+      "en": "Kheel, youngest of the five sisters inhabiting\nRito Village, is furious that her sisters haven't\nshown up for singing practice.\n\nGo and find her eldest sister, Notts, second-\neldest sister, Kotts, third-eldest sister, Genli,\nand fourth-eldest sister, Cree,{{0:3:0200}} {{0:3:FFFF}}{{0:3:0000}}somewhere\nin Rito Village{{0:3:FFFF}}, and tell them to meet Kheel.",
+      "tr": "Rito Köyü'nde yaşayan beş kız kardeşin en\nküçüğü Kheel, ablaları şarkı provasına\ngelmediği için küplere binmiş durumda.\n\nEn büyük ablası Notts, ikinci ablası Kotts,\nüçüncü ablası Genli ve dördüncü ablası\nCree'yi{{0:3:0200}} {{0:3:FFFF}}{{0:3:0000}}Rito Köyü'nde bir yerlerde{{0:3:FFFF}} bul ve\nKheel ile buluşmalarını söyle."
+    },
+    {
+      "label": "QL_Rito_BrosRock_Rito_BrosRock_Step1",
+      "en": "You made salmon meunière for Genli,\nimproving her mood considerably.\n\nGo check on her sisters, who went to\n{{0:3:0000}}Warbler's Nest{{0:3:FFFF}}.",
+      "tr": "Genli için tereyağlı somon yaptın ve keyfini\nepey yerine getirdin.\n\n{{0:3:0000}}Ötleğen Yuvası'na{{0:3:FFFF}} giden kardeşlerine gidip\nbir göz at."
+    },
+    {
+      "label": "QL_Rito_BrosRock_Rito_BrosRock_Step2",
+      "en": "The five sisters sung an ancient song passed\ndown in the Rito Village that goes:\n\n\"When wind convinces the rocks to sing,\nopen the monk's door will swing.\"\n\nThere could be a secret hidden in the\nsong's lyrics.",
+      "tr": "Beş kız kardeş Rito Köyü'nde nesilden nesile\naktarılan kadim bir şarkı söyledi:\n\n\"Rüzgar kayalara şarkı söylettiğinde,\nKeşişin kapısı açılır kendiliğinden.\"\n\nŞarkı sözlerinde gizli bir sır olabilir."
+    },
+    {
+      "label": "QL_Rito_BrosRock_Finish",
+      "en": "You solved the mystery behind the Rito Village\nsong and Warbler's Nest, uncovering an\nancient shrine in the process!\n\nThe sisters, thrilled to practice their songs\nand find a secret, went back to Rito Village.",
+      "tr": "Rito Köyü şarkısının ve Ötleğen Yuvası'nın\ngizemini çözdün ve bu sırada kadim bir\ntapınağı ortaya çıkardın!\n\nHem şarkılarını prova ettikleri hem de bir\nsır keşfettikleri için çok mutlu olan kardeşler\nRito Köyü'ne döndü."
+    }
+  ]
+}

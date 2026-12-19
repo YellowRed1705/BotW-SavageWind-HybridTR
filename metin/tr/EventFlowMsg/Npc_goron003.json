@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/Npc_goron003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "A customer...",
+      "tr": "Bir müşteri..."
+    },
+    {
+      "label": "near01",
+      "en": "Over here...",
+      "tr": "Bu taraftan..."
+    },
+    {
+      "label": "near02",
+      "en": "Hmm...",
+      "tr": "Hımm..."
+    },
+    {
+      "label": "0000",
+      "en": "The Boss?",
+      "tr": "Patron mu?"
+    },
+    {
+      "label": "0001",
+      "en": "Death Mountain?",
+      "tr": "Ölüm Dağı mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Rudania?",
+      "tr": "Rudania mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Take care.",
+      "tr": "Kendine iyi bak."
+    },
+    {
+      "label": "0004",
+      "en": "Rudania?",
+      "tr": "Rudania mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}You're a traveler?\n\n\nIn that case, I'll take ya somewhere nice.{{5:0}}\nFollow me.",
+      "tr": "{{3:1:0002}}Gezgin misin?\n\n\nÖyleyse seni güzel bir yere götüreyim.{{5:0}}\nBeni takip et."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0600}}We're not there yet.{{5:2}} Just take it easy\nand follow me.",
+      "tr": "{{3:1:0600}}Henüz varmadık.{{5:2}} Acele etme de beni\ntakip et."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}This is it. {{5:0}}The{{0:3:0200}} armor shop{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}İşte geldik. {{5:0}}Burası{{0:3:0200}} zırh dükkanı{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0002}}Hmm? {{5:0}}Need somethin'?{{1:8:000022004E00500043005F0047006F0072006F006E003000300033005F0042006F00730073000100000002000000030000000003}}",
+      "tr": "{{3:1:0002}}Hımm? {{5:0}}Bir şey mi lazımdı?{{1:8:000022004E00500043005F0047006F0072006F006E003000300033005F0042006F00730073000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0002}}You still need somethin'?{{1:8:000022004E00500043005F0047006F0072006F006E003000300033005F0042006F00730073000100000002000000030000000003}}",
+      "tr": "{{3:1:0002}}Başka bir isteğin var mı?{{1:8:000022004E00500043005F0047006F0072006F006E003000300033005F0042006F00730073000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Anything else you wanna ask?{{1:8:000022004E00500043005F0047006F0072006F006E003000300033005F0042006F00730073000100000002000000030000000003}}",
+      "tr": "{{3:1:0000}}Sormak istediğin başka bir şey var mı?{{1:8:000022004E00500043005F0047006F0072006F006E003000300033005F0042006F00730073000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0600}}That's what we call that volcano\nover there.",
+      "tr": "{{3:1:0600}}Şuradaki yanardağa biz bu adı veririz."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0600}}That's the name of the {{0:3:0200}}gigantic lizard\nmonster {{0:3:FFFF}}that recently showed up on\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Son zamanlarda {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} peydah olan\n{{0:3:0200}}devasa kertenkele canavarın {{0:3:FFFF}}adıdır."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0600}}See ya later.",
+      "tr": "{{3:1:0600}}Sonra görüşürüz."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Recently, somethin' called the {{0:3:0200}}Divine\nBeast Vah Rudania{{0:3:FFFF}} showed up on\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}.\nSince then, it's gotten a lot hotter here.{{5:0}}\nThat's why we're sellin' {{0:3:0000}}fireproof armor{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Geçenlerde {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} {{0:3:0200}}İlahi Canavar\nVah Rudania{{0:3:FFFF}} diye bir şey ortaya çıktı.\n\nO zamandan beri buralar çok daha sıcak\noldu.{{5:0}} Biz de bu yüzden {{0:3:0000}}yanmaz zırh{{0:3:FFFF}}\nsatıyoruz."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Until recently, I had a job as a miner on\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}...\n\nBut ever since {{0:3:0200}}Divine Beast Vah Rudania{{0:3:FFFF}}\nshowed up, {{5:0}}we haven't been able to work\nthe sites on {{0:3:0200}}Death Mountain{{0:3:FFFF}}.\nThe company had to cut its workforce\nas a result, and I was let go...",
+      "tr": "{{3:1:0000}}Yakın zamana kadar {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} madenci\nolarak çalışıyordum...\n\nAma {{0:3:0200}}İlahi Canavar Vah Rudania{{0:3:FFFF}} ortaya\nçıktığından beri {{5:0}}{{0:3:0200}}Ölüm Dağı'ndaki{{0:3:FFFF}}\nocağımızda çalışamıyoruz.\nŞirket de bu yüzden işçi çıkarmak zorunda\nkaldı, benim de işime son verdiler..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0900}}What do you do, eh?\n{{5:0}}I miss the good ol' days...",
+      "tr": "{{3:1:0900}}Ne yaparsın işte, değil mi?\n{{5:0}}Eski güzel günleri özlüyorum..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Look what happened to mean ol'\n{{0:3:0200}}Divine Beast Vah Rudania{{0:3:FFFF}}...{{5:0}}\nHa! Not so tough now, are ya?!\n{{0:3:0200}}{{3:1:0100}}{{0:3:FFFF}}And that means {{0:3:0200}}Death Mountain Summit{{0:3:FFFF}}\nis accessible again.{{5:0}} Makes me wanna run\nup there and dig it clean outta ore!",
+      "tr": "{{3:1:0000}}Şu huysuz {{0:3:0200}}İlahi Canavar Vah Rudania'nın{{0:3:FFFF}}\nhaline bir bak...{{5:0}}\nHa! Artık pek de sert değilmişsin ha?!\n{{0:3:0200}}{{3:1:0100}}{{0:3:FFFF}}Bu da {{0:3:0200}}Ölüm Dağı Zirvesi'ne{{0:3:FFFF}} yeniden\nçıkılabileceği anlamına geliyor.{{5:0}} Koşup ne\nvar ne yok kazasım geliyor!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}With that monster there, we can't get\nanywhere near {{0:3:0200}}Death Mountain{{0:3:FFFF}}.\n\nEvery day the {{0:3:0200}}Boss {{0:3:FFFF}}uses our {{0:3:0000}}cannon{{0:3:FFFF}}\nto blast that thing back to the mouth\nof the crater...\nBut it just comes right back...and so the\ncycle continues.",
+      "tr": "{{3:1:0000}}O canavar oradayken {{0:3:0200}}Ölüm Dağı'nın{{0:3:FFFF}}\nyakınına bile yaklaşamıyoruz.\n\n{{0:3:0200}}Patron {{0:3:FFFF}}her gün {{0:3:0000}}topumuzu{{0:3:FFFF}} kullanarak o\nşeyi kraterin ağzına geri püskürtüyor...\n\nAma her seferinde geri geliyor... bu\ndöngü de böyle sürüp gidiyor."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0600}}{{0:3:0200}}Boss {{0:3:FFFF}}is...the boss. He's also the leader\nof Goron City. He's a big deal.\n\nSo big, in fact, that he lives in a house\nwith a humongous sign on top of it!{{5:0}}\nYou should go and introduce yourself.",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Patron{{0:3:FFFF}}... patrondur işte. Aynı zamanda\nGoron Şehri'nin lideridir. Çok mühim\nbiridir.\nÖyle mühimdir ki tepesinde devasa bir\ntabela olan bir evde yaşar!{{5:0}} Gidip kendinle\ntanıştırmalısın."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0600}}I was wanderin' by {{0:3:0200}}Death Mountain {{0:3:FFFF}}not\ntoo long ago, and it seems the Boss{{0:3:0200}} {{0:3:FFFF}}and\nYunobo showed that beast what's what.\n{{3:1:0100}}That thing cost me my job. Boy, it sure\nfeels good to taste sweet justice!",
+      "tr": "{{3:1:0600}}Çok geçmedi, {{0:3:0200}}Ölüm Dağı'nın{{0:3:FFFF}} oralarda\ndolaşıyordum; görünüşe göre Patron{{0:3:0200}} {{0:3:FFFF}}ve\nYunobo o canavara gününü göstermiş.\n{{3:1:0100}}O şey yüzünden işimden olmuştum. İlahi\nadaletin tadına varmak ne güzelmiş be!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0002}}Hey, {{0:3:0200}}Hylian{{0:3:FFFF}}!{{5:2}} You came at a good time.\n\n\nLately the {{0:3:0200}}magma bombs{{0:3:FFFF}} have stopped\nrainin' down...{{5:0}} That means it's safe to\nstart sightseeing again.\n{{0:3:0200}}Rudania {{0:3:FFFF}}has calmed down, so now\nit's finally possible to go up to\n{{0:3:0200}}Death Mountain Summit{{0:3:FFFF}}...\nIf you have the time to spare,\nyou should try goin' up there.",
+      "tr": "{{3:1:0002}}Hey, {{0:3:0200}}Hylialı{{0:3:FFFF}}!{{5:2}} Tam zamanında geldin.\n\n\nSon zamanlarda gökten {{0:3:0200}}magma bombaları{{0:3:FFFF}}\nyağması kesildi...{{5:0}} Yani artık etrafı\ngüvenle gezebilirsin.\n{{0:3:0200}}Rudania {{0:3:FFFF}}sakinleşti, bu sayede artık\n{{0:3:0200}}Ölüm Dağı Zirvesi'ne{{0:3:FFFF}} çıkmak nihayet\nmümkün...\nAyıracak vaktin varsa oraya çıkmayı\ndenemelisin."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0002}}Hey...{{5:0}} Do ya need me for somethin'?{{1:8:FFFF00000100000004000000030000000003}}",
+      "tr": "{{3:1:0002}}Hey...{{5:0}} Benden bir isteğin mi vardı?{{1:8:FFFF00000100000004000000030000000003}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Is there anything else you wanna\nask about?{{1:8:FFFF00000100000004000000030000000003}}",
+      "tr": "{{3:1:0000}}Sormak istediğin başka bir şey var mı?{{1:8:FFFF00000100000004000000030000000003}}"
+    }
+  ]
+}

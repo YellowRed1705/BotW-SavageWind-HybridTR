@@ -1,0 +1,220 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko005.msbt",
+  "entries": [
+    {
+      "label": "TerrorSword",
+      "en": "So terrifying...",
+      "tr": "Çok korkunç..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Your style...is bothersome.",
+      "tr": "Tarzın... biraz rahatsız edici."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0004}}Lady Impa is sleeping.{{5:0}}\nI suggest you wait until tomorrow\nto seek counsel with her.\nSimply sit in front of the tranquil {{0:3:0200}}fire{{0:3:FFFF}},{{5:0}}\nand time will pass by quickly...",
+      "tr": "{{3:1:0004}}Leydi Impa istirahatte.{{5:0}}\nHuzuruna çıkıp danışmak için yarını\nbeklemeni öneririm.\nSakin {{0:3:0200}}ateşin{{0:3:FFFF}} başına oturup dinlenirsen{{5:0}}\nzaman su gibi akıp geçecektir..."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0004}}Lady Impa is sleeping.{{5:0}}\nI suggest you wait until tomorrow\nto seek counsel with her.\nSimply sit in front of the tranquil {{0:3:0200}}fire{{0:3:FFFF}},{{5:0}}\nand time will pass by quickly...{{1:4:000001000001}}",
+      "tr": "{{3:1:0004}}Leydi Impa istirahatte.{{5:0}}\nHuzuruna çıkıp danışmak için yarını\nbeklemeni öneririm.\nSakin {{0:3:0200}}ateşin{{0:3:FFFF}} başına oturup dinlenirsen{{5:0}}\nzaman su gibi akıp geçecektir...{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0004}}Recently, the {{0:3:0200}}Yiga Clan {{0:3:FFFF}}has been acting\nsuspiciously...{{5:0}} It is our duty to protect\nLady Impa.{{1:4:020003000001}}",
+      "tr": "{{3:1:0004}}Son zamanlarda {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} şüpheli\nhareketler sergiliyor...{{5:0}} Leydi Impa'yı\nkorumak bizim görevimizdir.{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Yiga Clan?",
+      "tr": "Yiga Klanı mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0004}}We of the Sheikah tribe have long been\nheralded as a people of great wisdom.\n\nOur technology became the key to\nsealing {{0:3:0000}}Ganon {{0:3:FFFF}}away during the Great\nCalamity,{{5:0}} some ten thousand years ago.\nAt one point, our technology was praised\nas the power of the gods...{{5:0}}but eventually\nthe people turned on it. Turned on us.\n{{3:1:050C}}Our creations came to be viewed as a\nthreat to the kingdom. The Sheikah\nbecame outcasts, forced into exile.\n{{3:1:0000}}Some, like us, chose to cast off our\ntechnological advances and strove\nto live normal lives.\nOthers fostered a hatred toward the\nkingdom that shunned them.{{5:0}} These sad\nsouls swore their allegiance to {{0:3:0000}}Ganon{{0:3:FFFF}}.\nThey now call themselves the {{0:3:0200}}Yiga Clan{{0:3:FFFF}}.\n\n\nTheir sole mission is to eliminate all who\nstand against {{0:3:0000}}Ganon{{0:3:FFFF}}.{{5:0}} Please, dear hero...\nbe careful out there.",
+      "tr": "{{3:1:0004}}Biz Sheikah kabilesi mensupları, çağlar\nboyu engin bilgeliğimizle anıldık.\n\nYaklaşık on bin yıl önceki Büyük Felaket\nsırasında {{0:3:0000}}Ganon'u{{0:3:FFFF}} mühürlemenin\nanahtarı bizim teknolojimiz oldu.{{5:0}}\nBir dönem teknolojimiz tanrıların gücü\nolarak yüceltildi...{{5:0}} fakat zamanla halk\nbu güce de bize de sırt çevirdi.\n{{3:1:050C}}Eserlerimiz krallık için bir tehdit olarak\ngörülmeye başlandı. Sheikah halkı\ndışlanıp sürgüne mahkum edildi.\n{{3:1:0000}}Bizim gibi bazıları teknolojik birikimini\ngeride bırakıp sıradan ve huzurlu bir\nhayat sürmeyi seçti.\nBazıları ise kendilerini dışlayan krallığa\nkarşı kin besledi.{{5:0}} Bu zavallı ruhlar\n{{0:3:0000}}Ganon'a{{0:3:FFFF}} bağlılık yemini etti.\nŞimdi kendilerine {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} diyorlar.\n\n\nTek gayeleri {{0:3:0000}}Ganon'un{{0:3:FFFF}} karşısında duran\nherkesi ortadan kaldırmaktır.{{5:0}} Lütfen aziz\nkahraman... dışarıda dikkatli ol."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}To the {{0:3:0200}}Yiga Clan{{0:3:FFFF}}, anyone who so much as\nfeels bitterness toward {{0:3:0000}}Ganon {{0:3:FFFF}}is an\nenemy.{{5:0}} Do not underestimate them.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yiga Klanı{{0:3:FFFF}} için {{0:3:0000}}Ganon'a{{0:3:FFFF}} karşı en ufak\nbir hoşnutsuzluk besleyen herkes\ndüşmandır.{{5:0}} Onları sakın hafife alma."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0004}}Recently, the {{0:3:0200}}Yiga Clan {{0:3:FFFF}}has been acting\nsuspiciously...{{5:0}} It is our duty to protect\nLady Impa.{{1:5:0000020003000002}}",
+      "tr": "{{3:1:0004}}Son zamanlarda {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} şüpheli\nhareketler sergiliyor...{{5:0}} Leydi Impa'yı\nkorumak bizim görevimizdir.{{1:5:0000020003000002}}"
+    },
+    {
+      "label": "Talk31",
+      "en": "{{3:1:0004}}Recently the {{0:3:0200}}Yiga Clan {{0:3:FFFF}}has become active\nagain. It is because of your awakening,\nI'm afraid.\nHowever, rest assured that we have\nstrict orders from Lady Impa to\nprotect you with our lives.{{1:5:0000020003000002}}",
+      "tr": "{{3:1:0004}}Son günlerde {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} yeniden\nharekete geçti. Korkarım bunun sebebi\nsenin uyanmış olman.\nAncak için rahat olsun; Leydi Impa'dan\nseni canımız pahasına korumamız için\nkesin emir aldık.{{1:5:0000020003000002}}"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{3:1:0000}}The lightning is beautiful but dangerous.\nIt is drawn to metal.{{5:0}} Mind what you have\nequipped on rainy days...",
+      "tr": "{{3:1:0000}}Yıldırım güzel olduğu kadar tehlikelidir de.\nMetali kendine çeker.{{5:0}} Yağmurlu günlerde\nkuşandığın eşyalara dikkat et..."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0109}}It is of no concern.{{5:0}} These are traditional\nclothes that have been used by the\nSheikah for generations.\nThey are ideal for any situation{{5:0}}\nand allow us to accomplish any\nkind of work at any time.\nRain like this is no problem at all.",
+      "tr": "{{3:1:0109}}Hiç dert değil.{{5:0}} Bunlar Sheikah halkının\nnesillerdir giydiği geleneksel giysilerdir.\n\nHer türlü koşula uygundur{{5:0}} ve her an\nher türlü görevi yerine getirmemize\nolanak tanır.\nBöyle bir yağmur bana mısın demez."
+    },
+    {
+      "label": "0000",
+      "en": "You OK in the rain?",
+      "tr": "Yağmurda iyi misin?"
+    },
+    {
+      "label": "0001",
+      "en": "Got it.",
+      "tr": "Anladım."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Don't leave me...{{5:0}}\nLittle Cucco...{{5:2}}\n*sniffle*\nZzzz... *mumble*",
+      "tr": "{{3:1:0000}}Bırakma beni...{{5:0}}\nMinik Cucco...{{5:2}}\n*burnunu çeker*\nZzzz... *mırıldanır*"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0004}}I was watching those Cuccos,{{5:0}} and before\nI knew it, the day was gone...\n\nI have some work to do later tonight,{{5:0}}\nso I think I'd better rest now.",
+      "tr": "{{3:1:0004}}Şu Cuccoları izlerken{{5:0}} gün nasıl geçip\ngitmiş hiç anlamamışım...\n\nBu gece geç saatte nöbetim var,{{5:0}}\no yüzden şimdiden biraz dinlensem iyi olur."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0900}}I'll have to be away from them\nfor a little while...",
+      "tr": "{{3:1:0900}}Bir süreliğine onlardan ayrı kalmam\ngerekecek..."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0004}}I must be going soon.{{5:0}} They'll be waiting\nfor me, my little ones...",
+      "tr": "{{3:1:0004}}Yakında gitmeliyim.{{5:0}} Benim minik\nyavrularım yolumu gözler şimdi..."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0700}}Link!{{5:0}} This Cucco...{{5:1}}\n\n\n{{3:1:0000}}Oh, I'm sorry. I suppose I never told you\nthat I look after Cuccos.\n\nAren't they amazing?{{5:0}} They're beautiful\ncreatures who can fly you anywhere!{{1:4:040005000001}}",
+      "tr": "{{3:1:0700}}Link!{{5:0}} Şu Cucco'ya bak...{{5:1}}\n\n\n{{3:1:0000}}Ah, kusura bakma. Sanırım sana Cucco\nbeslediğimi daha önce hiç söylememiştim.\n\nHarika değiller mi?{{5:0}} Seni istediğin her\nyere uçurabilen muhteşem canlılar bunlar!{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Fly? Really?",
+      "tr": "Uçurmak mı? Cidden mi?"
+    },
+    {
+      "label": "0005",
+      "en": "Um...good-bye.",
+      "tr": "Şey... hoşça kal."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0709}}Of course! Didn't you know that?\nA Cucco that can't fly would be...{{5:0}}\njust a glorified chicken! How boring!\nAh, that moment when you take hold of\na precious Cucco{{5:0}} and leap off an edge...{{5:0}}\nOh, how your stomach flutters!\nIt's truly my greatest joy in life.",
+      "tr": "{{3:1:0709}}Elbette! Bilmiyor muydun yoksa?\nUçamayan bir Cucco...{{5:0}} süslü bir tavuktan\nfarksız olurdu! Ne kadar sıkıcı!\nAh, bir Cucco'yu eline alıp{{5:0}} yüksek bir\nyerden boşluğa atladığın o eşsiz an...{{5:0}}\nİnsanın içi nasıl da kıpır kıpır oluyor!\nHayattaki en büyük neşem bu benim."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0004}}Recently, the {{0:3:0200}}Yiga Clan {{0:3:FFFF}}has been acting\nsuspiciously...{{5:0}} It is our duty to protect\nLady Impa.\n...{{5:1}}\n\n\n{{0:2:5000}}But...{{5:0}}more importantly...{{5:0}} Link! I can hear the\nsound of a Cucco flapping its little wings.\nCould it be?{{0:2:6400}}{{1:4:060007000001}}",
+      "tr": "{{3:1:0004}}Son zamanlarda {{0:3:0200}}Yiga Klanı{{0:3:FFFF}} şüpheli\nhareketler sergiliyor...{{5:0}} Leydi Impa'yı\nkorumak bizim görevimizdir.\n...{{5:1}}\n\n\n{{0:2:5000}}Ama...{{5:0}} daha önemlisi...{{5:0}} Link! Kulağıma minik\nkanatlarını çırpan bir Cucco'nun sesi geliyor.\nYoksa?{{0:2:6400}}{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Yep, I found 'em!",
+      "tr": "Evet, hepsini buldum!"
+    },
+    {
+      "label": "0007",
+      "en": "Your imagination?",
+      "tr": "Sana öyle gelmiştir?"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0700}}I...{{5:0}}I knew it!!{{5:2}}",
+      "tr": "{{3:1:0700}}B...{{5:0}} Biliyordum!!{{5:2}}"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0701}}That faint yet lovely flapping of wings...{{5:0}}\nThat musical clucking...{{0:2:5000}}{{5:0}} {{0:2:6400}}Ah, truly the\nepitome of joy!!{{0:2:5000}}\nI'm so eager to get back home.\n\n\n{{3:1:0000}}{{0:2:6400}}Oh, Link! {{5:0}}I'm so happy everyone is safe.{{5:0}}\nThank you so much!{{5:0}} I'm afraid this isn't\nmuch, but please take it, with my thanks.",
+      "tr": "{{3:1:0701}}O hafif ama tatlı kanat çırpışları...{{5:0}}\nO nağmeli gıdaklayışlar...{{0:2:5000}}{{5:0}} {{0:2:6400}}Ah, mutluluğun\nta kendisi bu!!{{0:2:5000}}\nEve dönmek için sabırsızlanıyorum.\n\n\n{{3:1:0000}}{{0:2:6400}}Ah, Link! {{5:0}}Hepsi güvende diye öyle mutluyum ki.{{5:0}}\nÇok teşekkür ederim!{{5:0}} Pek bir şey değil ama\nlütfen minnetimin bir ifadesi olarak al bunu."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0700}}I'm ready to get out there again!\n\n\n{{3:1:0900}}{{0:2:5000}}Though I do wish my wife would come back to me,{{5:1}}\njust like my Cuccos did...{{0:2:6400}}",
+      "tr": "{{3:1:0700}}Yeniden görev başına geçmeye hazırım!\n\n\n{{3:1:0900}}{{0:2:5000}}Gerçi keşke karım da tıpkı Cuccolarım gibi{{5:1}}\nbana geri dönseydi...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0900}}I see...{{5:2}} Just a cruel misunderstanding...{{5:2}}\n\n\nFirst my wife, and now my Cuccos...\n\n\n{{3:1:0000}}NO! I can't go there. {{5:2}}I have work to do.{{5:1}}\nI can't let myself be distracted by\nother thoughts!\n{{3:1:0709}}I'm just fine! {{5:1}}Hahaha!\n\n\n{{3:1:0900}}{{0:2:5000}}*siiiigh*{{0:2:6400}}",
+      "tr": "{{3:1:0900}}Anlıyorum...{{5:2}} Acımasız bir yanılsamaymış...{{5:2}}\n\n\nÖnce karım, şimdi de Cuccolarım...\n\n\n{{3:1:0000}}HAYIR! Bunu düşünmemeliyim. {{5:2}}İşim var.{{5:1}}\nBaşka düşüncelerin dikkatimi dağıtmasına\nizin veremem!\n{{3:1:0709}}Gayet iyiyim ben! {{5:1}}Hahaha!\n\n\n{{3:1:0900}}{{0:2:5000}}*deriiin bir iç çeker*{{0:2:6400}}"
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0000}}When my wife asked me, \"What's more\nimportant to you:{{5:1}} me or your Cuccos?\"{{5:1}}\n...I couldn't answer her.\n{{3:1:0900}}That's when she left me.{{5:0}}\nAnd now, on top of all that,\nmy precious Cuccos...\n{{3:1:0000}}NO! I can't go there now...\nI need to concentrate on my work.\n\n{{3:1:0900}}But it's hard...when I keep imagining...{{5:0}}\nI can hear my Cuccos nearby... *sigh*{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Karım bana, \"Senin için hangisi daha\nönemli:{{5:1}} ben mi yoksa Cuccoların mı?\"{{5:1}}\ndiye sorduğunda... cevap veremedim.\n{{3:1:0900}}İşte o zaman beni terk etti.{{5:0}}\nŞimdi bir de üstüne kıymetli\nCuccolarım...\n{{3:1:0000}}HAYIR! Şimdi bunu düşünemem...\nGörevime odaklanmam gerekiyor.\n\n{{3:1:0900}}Ama çok zor... Yakınlardan Cuccolarımın\nsesi geliyormuş gibi...{{5:0}} hayal edip\ndururken... *iç çeker*{{1:4:060007000001}}"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0A08}}Link!!\n\n\nMy Cuccos...{{5:1}}\n\n\nMy sweet little baby Cuccos...",
+      "tr": "{{3:1:0A08}}Link!!\n\n\nCuccolarım...{{5:1}}\n\n\nBenim tatlı, minik yavru Cuccolarım..."
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0A0B}}They're all back!!",
+      "tr": "{{3:1:0A0B}}Hepsi geri dönmüş!!"
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0700}}Thank you so much!{{5:0}} Really, I could never\nthank you enough! {{5:0}}This isn't much,\nbut I insist you take it!",
+      "tr": "{{3:1:0700}}Çok teşekkür ederim!{{5:0}} Gerçekten ne kadar\nteşekkür etsem az! {{5:0}}Pek bir şey değil ama\nbunu alman konusunda ısrar ediyorum!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0900}}My wife never understood the appeal\nof these sweet little beauties...{{5:1}}\nWell...her loss.",
+      "tr": "{{3:1:0900}}Karım bu tatlı minik güzelliklerin\ncazibesini hiçbir zaman anlayamadı...{{5:1}}\nEh... kendi kaybı."
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0004}}As I was watching my Cuccos...{{5:0}}\nthe day just passed me by.\nNow it's late!\n{{3:1:0900}}Ever since what happened,{{5:0}}\nI'm afraid to leave them.\n\n{{3:1:0000}}But I have some work to do tonight,{{5:1}}\nso I'd better go get some rest.",
+      "tr": "{{3:1:0004}}Cuccolarımı izlerken...{{5:0}}\ngün göz açıp kapayıncaya dek geçmiş.\nSaat amma geç olmuş!\n{{3:1:0900}}Olanlardan beri{{5:0}} yanlarından ayrılmaya\nkorkar oldum.\n\n{{3:1:0000}}Ama bu gece nöbetim var,{{5:1}}\no yüzden gidip biraz dinlensem iyi olacak."
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0700}}Ah! Link!{{5:0}}\n\n\nBecause of you,{{5:0}} my Cuccos are out there\nplaying happily. {{5:0}}So, what do you think?{{5:0}}\nAren't they special?\nAnd to think, you can fly them anywhere!{{1:4:040005000001}}",
+      "tr": "{{3:1:0700}}Ah! Link!{{5:0}}\n\n\nSenin sayende{{5:0}} Cuccolarım dışarıda neşeyle\noynuyor. {{5:0}}Ee, sen ne diyorsun?{{5:0}}\nÇok özel değiller mi?\nÜstelik onlarla her yere uçabiliyorsun!{{1:4:040005000001}}"
+    },
+    {
+      "label": "Near00",
+      "en": "So cute...",
+      "tr": "Çok şirinler..."
+    },
+    {
+      "label": "Near02",
+      "en": "Time to work!",
+      "tr": "Görev vakti!"
+    },
+    {
+      "label": "Near03",
+      "en": "I should sleep soon...",
+      "tr": "Yakında uyusam iyi olur..."
+    },
+    {
+      "label": "Near04",
+      "en": "Achoo!",
+      "tr": "Hapşuu!"
+    },
+    {
+      "label": "Near05",
+      "en": "My little Cucco!",
+      "tr": "Minik Cucco'm benim!"
+    },
+    {
+      "label": "Suprise09",
+      "en": "{{3:1:0715}}Rola! You came back!!{{5:2}}\n\n\n...{{5:2}}Oh.{{5:0}} It's just you.\n\n\nFor a moment, I thought my wife\nhad returned...\n\n{{3:1:0900}}*SIGH*",
+      "tr": "{{3:1:0715}}Rola! Geri döndün!!{{5:2}}\n\n\n...{{5:2}}Ha.{{5:0}} Sadece senmişsin.\n\n\nBir an karım eve döndü sanmıştım...\n\n{{3:1:0900}}*DERİN BİR İÇ ÇEKER*"
+    }
+  ]
+}

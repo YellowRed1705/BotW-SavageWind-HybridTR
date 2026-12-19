@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/Npc_oasis010.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis010_001",
+      "en": "{{3:1:0813}}Wait a...{{5:1}} You're a {{0:3:0200}}voe{{0:3:FFFF}}!{{5:2}}\n{{0:3:0200}}Voe{{0:3:FFFF}} are forbidden here in {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.\nOnly {{0:3:0200}}vai{{0:3:FFFF}} are allowed inside!{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0813}}Dur bir...{{5:1}} Sen bir {{0:3:0200}}voe'sun{{0:3:FFFF}}!{{5:2}}\n{{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} {{0:3:0200}}voe{{0:3:FFFF}} girmesi yasaktır.\nİçeri sadece {{0:3:0200}}vai'ler{{0:3:FFFF}} girebilir!{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Npc_oasis010_002",
+      "en": "{{3:1:0800}}{{0:3:0200}}Voe{{0:3:FFFF}}! Are you still here?! I told you, only\n{{0:3:0200}}vai{{0:3:FFFF}} are allowed inside!{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0800}}{{0:3:0200}}Voe{{0:3:FFFF}}! Hala burada mısın?! Dedim ya,\niçeri sadece {{0:3:0200}}vai'ler{{0:3:FFFF}} girebilir!{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Voe?",
+      "tr": "Voe mu?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_oasis010_003",
+      "en": "{{3:1:0000}}We don't get a lot of Hylian {{0:3:0200}}vai{{0:3:FFFF}} around\nhere. Welcome to Gerudo Town.\n\nIt is an old tradition here that only {{0:3:0200}}vai{{0:3:FFFF}}\nare allowed within the walls. {{0:3:0200}}Voe{{0:3:FFFF}} are\nstrictly forbidden. Take your time here.{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0000}}Buralarda pek Hylian {{0:3:0200}}vai{{0:3:FFFF}} görmeyiz.\nGerudo Kasabası'na hoş geldin.\n\nSurlardan içeri sadece {{0:3:0200}}vai'lerin{{0:3:FFFF}}\ngirebilmesi eski bir geleneğimizdir.\n{{0:3:0200}}Voe'lar{{0:3:FFFF}} kesinlikle yasaktır. Keyfine bak.{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Npc_oasis010_004",
+      "en": "{{3:1:0002}}I will not let a single {{0:3:0200}}voe{{0:3:FFFF}} pass, even if\nit was a mere ant. But you are fine.\nPlease relax and enjoy your time here.{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0002}}Tek bir {{0:3:0200}}voe'yu{{0:3:FFFF}} bile içeri sokmam,\nkarınca kadar bile olsa. Ama sen geç.\nİçeride rahatça vakit geçir.{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Vai?",
+      "tr": "Vai mi?"
+    },
+    {
+      "label": "Npc_oasis010_009",
+      "en": "{{3:1:0213}}When I say \"{{0:3:0200}}voe{{0:3:FFFF}},\" I mean \"man,\"\nobviously!",
+      "tr": "{{3:1:0213}}\"{{0:3:0200}}Voe{{0:3:FFFF}}\" derken \"erkek\" demek istiyorum,\nherhalde yani!"
+    },
+    {
+      "label": "Npc_oasis010_010",
+      "en": "{{3:1:0213}}When I say \"{{0:3:0200}}vai{{0:3:FFFF}},\" I mean \"woman,\"\nobviously!",
+      "tr": "{{3:1:0213}}\"{{0:3:0200}}Vai{{0:3:FFFF}}\" derken \"kadın\" demek istiyorum,\nherhalde yani!"
+    },
+    {
+      "label": "Npc_oasis010_015",
+      "en": "{{3:1:050C}}You don't even know the difference\nbetween {{0:3:0200}}voe{{0:3:FFFF}} and {{0:3:0200}}vai{{0:3:FFFF}}, and you're trying\nto enter town?!{{1:5:0000020001000002}}",
+      "tr": "{{3:1:050C}}{{0:3:0200}}Voe{{0:3:FFFF}} ile {{0:3:0200}}vai{{0:3:FFFF}} arasındaki farkı bile\nbilmeden kasabaya mı girmeye\nçalışıyorsun?!{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Npc_oasis010_012",
+      "en": "{{3:1:0013}}{{0:3:0200}}Vai{{0:3:FFFF}} is a word in the Gerudo language\nthat means \"woman.\"",
+      "tr": "{{3:1:0013}}{{0:3:0200}}Vai{{0:3:FFFF}}, Gerudo dilinde \"kadın\" anlamına\ngelen bir sözcüktür."
+    },
+    {
+      "label": "Npc_oasis010_013",
+      "en": "{{3:1:0013}}{{0:3:0200}}Voe{{0:3:FFFF}} is a word in the Gerudo language\nthat means \"man.\"",
+      "tr": "{{3:1:0013}}{{0:3:0200}}Voe{{0:3:FFFF}}, Gerudo dilinde \"erkek\" anlamına\ngelen bir sözcüktür."
+    },
+    {
+      "label": "Npc_oasis010_016",
+      "en": "{{3:1:0000}}There are many other Gerudo words,{{5:0}}\nand it would help to learn them if you\nplan on entering Gerudo Town.\n{{3:1:0109}}But you should at least remember {{0:3:0200}}voe{{0:3:FFFF}}\nand {{0:3:0200}}vai{{0:3:FFFF}}.{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0000}}Başka birçok Gerudo sözcüğü de var,{{5:0}}\nGerudo Kasabası'na gireceksen onları\nöğrenmen işine yarar.\n{{3:1:0109}}Ama en azından {{0:3:0200}}voe{{0:3:FFFF}} ve {{0:3:0200}}vai{{0:3:FFFF}}\nsözcüklerini aklında tut.{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Npc_oasis010_014",
+      "en": "{{3:1:0200}}All {{0:3:0200}}voe{{0:3:FFFF}} must leave at once!",
+      "tr": "{{3:1:0200}}Tüm {{0:3:0200}}voe'lar{{0:3:FFFF}} derhal uzaklaşmalı!"
+    },
+    {
+      "label": "Npc_oasis010_011",
+      "en": "{{3:1:0004}}Here's a tip:{{5:0}} if you stop by the canteen,\ndo yourself a favor and order a\n{{0:3:0200}}Noble Pursuit{{0:3:FFFF}}.\nIt's hands down the best drink I've ever\nhad.",
+      "tr": "{{3:1:0004}}Sana bir ipucu: {{5:0}}Kantine uğrarsan\nkendine bir iyilik yapıp {{0:3:0200}}Asil Tutku{{0:3:FFFF}}\nsipariş et.\nHayatımda içtiğim en iyi içecektir."
+    },
+    {
+      "label": "Npc_oasis010_017",
+      "en": "{{3:1:0000}}{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{3:1:0000}}{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "Npc_oasis010_018",
+      "en": "{{3:1:0000}}{{4:1:19CD}}Sav'otta.",
+      "tr": "{{3:1:0000}}{{4:1:19CD}}Sav'otta."
+    },
+    {
+      "label": "Npc_oasis010_019",
+      "en": "{{3:1:0000}}{{4:1:1BCD}}Sav'saaba.",
+      "tr": "{{3:1:0000}}{{4:1:1BCD}}Sav'saaba."
+    },
+    {
+      "label": "Sinjyu_Normal_001",
+      "en": "{{3:1:0017}}At last, our chief has finally done it!\nThe desert is once again peaceful!\n\nEveryone can safely travel across the\ndesert without a worry in the world!\n\n{{3:1:0000}}Even you! Yes, you! Stop lingering\naround here—get out, traverse the\ndesert, and go home!",
+      "tr": "{{3:1:0017}}Sonunda şefimiz başardı! Çöl yeniden\nhuzura kavuştu!\n\nArtık herkes hiçbir endişe duymadan\nçölü güvenle geçebilir!\n\n{{3:1:0000}}Sen bile! Evet, sen! Buralarda oyalanmayı\nbırak, çölü geç ve evine dön!"
+    },
+    {
+      "label": "Sinjyu_Female_001",
+      "en": "{{3:1:0017}}Our chief has finally done it. It's been a\nlong time since I've seen the desert as\npeaceful as this...\nAnd now that I've refreshed myself, I\ncan really buckle down and get back to\nliving my life!",
+      "tr": "{{3:1:0017}}Şefimiz sonunda başardı. Çölü bu kadar\nhuzurlu görmeyeli çok uzun zaman olmuştu...\n\nBen de kendime geldiğime göre artık\nsıkı sarılıp hayatıma devam edebilirim!"
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "A replica of the helm?",
+      "tr": "Miğferin kopyası mı o?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "You got some nerve!",
+      "tr": "Amma cesaretin varmış!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Is it a fight you want?!",
+      "tr": "Kavga mı arıyorsun?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "I'll pay you back!",
+      "tr": "Bunun hesabını sorarım!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Nwahhh!",
+      "tr": "Nvaaah!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Stop!",
+      "tr": "Dur!"
+    }
+  ]
+}

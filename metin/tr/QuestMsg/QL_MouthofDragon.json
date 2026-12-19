@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_MouthofDragon.msbt",
+  "entries": [
+    {
+      "label": "QL_MouthofDragon_Name",
+      "en": "The Serpent's Jaws",
+      "tr": "Yılanın Çenesi"
+    },
+    {
+      "label": "QL_MouthofDragon_Desc",
+      "en": "The ancient song that Kass sang at\nPagos Woods is hinting at something...\n\n\"Where the forest {{0:3:0200}}dragon{{0:3:FFFF}} splays its jaws,\nA{{0:3:0000}} shrine{{0:3:FFFF}} sleeps with noble cause.\"\n\nYour task is to decipher its riddle.",
+      "tr": "Kass'ın Pagos Ormanı'nda söylediği kadim şarkı\nbir şeye işaret ediyor...\n\n\"Orman {{0:3:0200}}ejderi{{0:3:FFFF}} çenesini açtığında,\nSoylu bir {{0:3:0000}}tapınak{{0:3:FFFF}} uyur karşısında.\"\n\nGörevin bu bilmeceyi çözmek."
+    },
+    {
+      "label": "QL_MouthofDragon_Step1",
+      "en": "Kass recited the lyrics to an ancient song when\nyou met him in Pagos Woods. You figured out\nthe hidden meaning of the song and\ndiscovered the Spring of Courage as a result.\nIt was at that moment that the voice of the\nGoddess spoke to you.\n\n\"Offer {{0:3:0000}}Farosh's scale{{0:3:FFFF}} received from the\ngolden spirit to the Spring of Courage.\"\n\nWhat's a {{0:3:0000}}Farosh's scale{{0:3:FFFF}}?",
+      "tr": "Pagos Ormanı'nda karşılaştığında Kass sana\nkadim bir şarkının sözlerini okudu. Şarkının\ngizli anlamını çözdün ve böylece Cesaret\nPınarı'nı keşfettin.\nTam o anda Tanrıça'nın sesi sana seslendi.\n\n\"Altın ruhtan alınan {{0:3:0000}}Farosh'un pulunu{{0:3:FFFF}}\nCesaret Pınarı'na sun.\"\n\n{{0:3:0000}}Farosh'un pulu{{0:3:FFFF}} da ne ola ki?"
+    },
+    {
+      "label": "QL_MouthofDragon_Finish",
+      "en": "\"Offer {{0:3:0000}}Farosh's scale{{0:3:FFFF}} received from the\ngolden spirit to the Spring of Courage.\"\n\nJust as the Goddess instructed, you threw\n{{0:3:0000}}Farosh's scale{{0:3:FFFF}} into the Spring of Courage.\nA shrine appeared as a result!",
+      "tr": "\"Altın ruhtan alınan {{0:3:0000}}Farosh'un pulunu{{0:3:FFFF}}\nCesaret Pınarı'na sun.\"\n\nTıpkı Tanrıça'nın buyurduğu gibi {{0:3:0000}}Farosh'un\npulunu{{0:3:FFFF}} Cesaret Pınarı'na attın.\nBunun üzerine bir tapınak ortaya çıktı!"
+    }
+  ]
+}

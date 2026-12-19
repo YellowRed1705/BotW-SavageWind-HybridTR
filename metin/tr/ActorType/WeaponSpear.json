@@ -1,0 +1,575 @@
+{
+  "file": "ActorType/WeaponSpear.msbt",
+  "entries": [
+    {
+      "label": "Weapon_Spear_036_Name",
+      "en": "Wooden Mop",
+      "tr": "Ahşap Paspas"
+    },
+    {
+      "label": "Weapon_Spear_036_Desc",
+      "en": "Just a mop to the untrained eye, it excels at\ntidying up the place. But it owes its sturdy\nconstruction to a true craftsman, so it\nactually has some combat merit.",
+      "tr": "Acemi bir göz için sadece etrafı temizlemeye\nyarayan sıradan bir paspas. Ancak usta elinden\nçıkmış sağlam yapısı sayesinde savaşta da\nbiraz iş görür."
+    },
+    {
+      "label": "Weapon_Spear_036_PictureBook",
+      "en": "Just a mop to the untrained eye, it excels at\ntidying up the place. But it owes its sturdy\nconstruction to a true craftsman, so it\nactually has some combat merit.",
+      "tr": "Acemi bir göz için sadece etrafı temizlemeye\nyarayan sıradan bir paspas. Ancak usta elinden\nçıkmış sağlam yapısı sayesinde savaşta da\nbiraz iş görür."
+    },
+    {
+      "label": "Weapon_Spear_022_Name",
+      "en": "Farmer's Pitchfork",
+      "tr": "Çiftçi Yabası"
+    },
+    {
+      "label": "Weapon_Spear_022_Desc",
+      "en": "A farming tool used to collect hay efficiently.\nIt's light enough to be used by anyone.\nThe four prongs are very sharp.",
+      "tr": "Samanları verimli biçimde toplamak için\nkullanılan bir tarım aleti. Herkesin\nkullanabileceği kadar hafiftir. Dört dişi de\nson derece keskindir."
+    },
+    {
+      "label": "Weapon_Spear_022_PictureBook",
+      "en": "A farming tool used to collect hay efficiently.\nIt's light enough to be used by anyone.\nThe four prongs are very sharp.",
+      "tr": "Samanları verimli biçimde toplamak için\nkullanılan bir tarım aleti. Herkesin\nkullanabileceği kadar hafiftir. Dört dişi de\nson derece keskindir."
+    },
+    {
+      "label": "Weapon_Spear_038_Name",
+      "en": "Fishing Harpoon",
+      "tr": "Balıkçı Zıpkını"
+    },
+    {
+      "label": "Weapon_Spear_038_Desc",
+      "en": "A fisherman's tool that excels at catching\nlarge fish. Its particularly sharp spearhead\nmakes it valuable as a weapon as well.",
+      "tr": "Büyük balıkları avlamada çok başarılı bir\nbalıkçı aleti. Özellikle keskin olan ucu onu\nsilah olarak da değerli kılar."
+    },
+    {
+      "label": "Weapon_Spear_038_PictureBook",
+      "en": "A fisherman's tool that excels at catching\nlarge fish. Its particularly sharp spearhead\nmakes it valuable as a weapon as well.",
+      "tr": "Büyük balıkları avlamada çok başarılı bir\nbalıkçı aleti. Özellikle keskin olan ucu onu\nsilah olarak da değerli kılar."
+    },
+    {
+      "label": "Weapon_Spear_030_Name",
+      "en": "Throwing Spear",
+      "tr": "Fırlatma Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_030_Desc",
+      "en": "A specialized spear weighted to excel as a\nthrowing weapon. It's perfectly balanced\nto be thrown farther than your average spear,\nable to pierce targets from a great distance.",
+      "tr": "Fırlatma silahı olarak üstün performans için\nağırlığı ayarlanmış özel bir mızrak. Sıradan\nmızraklardan daha uzağa atılacak biçimde\ndengelenmiştir; uzak hedefleri delip geçer."
+    },
+    {
+      "label": "Weapon_Spear_030_PictureBook",
+      "en": "A specialized spear weighted to excel as a\nthrowing weapon. It's perfectly balanced\nto be thrown farther than your average spear,\nable to pierce targets from a great distance.",
+      "tr": "Fırlatma silahı olarak üstün performans için\nağırlığı ayarlanmış özel bir mızrak. Sıradan\nmızraklardan daha uzağa atılacak biçimde\ndengelenmiştir; uzak hedefleri delip geçer."
+    },
+    {
+      "label": "Weapon_Spear_001_Name",
+      "en": "Traveler's Spear",
+      "tr": "Gezgin Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_001_Desc",
+      "en": "A spear used mainly by travelers to fend off\nwolves and other beasts. It's easy to hold\nand simple to use.",
+      "tr": "Gezginlerin çoğunlukla kurtları ve diğer\nyabani hayvanları uzak tutmak için kullandığı\nbir mızrak. Tutması rahat, kullanımı kolaydır."
+    },
+    {
+      "label": "Weapon_Spear_001_PictureBook",
+      "en": "A spear used mainly by travelers to fend off\nwolves and other beasts. It's easy to hold\nand simple to use.",
+      "tr": "Gezginlerin çoğunlukla kurtları ve diğer\nyabani hayvanları uzak tutmak için kullandığı\nbir mızrak. Tutması rahat, kullanımı kolaydır."
+    },
+    {
+      "label": "Weapon_Spear_002_Name",
+      "en": "Soldier's Spear",
+      "tr": "Asker Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_002_Desc",
+      "en": "A long spear once used by the guards of\nHyrule Castle. Easy to use but difficult to\nmaster. The iron tip is very sturdy, and the\nshaft will not burn when exposed to flame.",
+      "tr": "Bir zamanlar Hyrule Kalesi muhafızlarının\nkullandığı uzun mızrak. Kullanması kolay,\nustalaşması zordur. Demir ucu çok sağlamdır\nve sapı ateşe maruz kalsa da yanmaz."
+    },
+    {
+      "label": "Weapon_Spear_002_PictureBook",
+      "en": "A long spear once used by the guards of\nHyrule Castle. Easy to use but difficult to\nmaster. The iron tip is very sturdy, and the\nshaft will not burn when exposed to flame.",
+      "tr": "Bir zamanlar Hyrule Kalesi muhafızlarının\nkullandığı uzun mızrak. Kullanması kolay,\nustalaşması zordur. Demir ucu çok sağlamdır\nve sapı ateşe maruz kalsa da yanmaz."
+    },
+    {
+      "label": "Weapon_Spear_003_Name",
+      "en": "Knight's Halberd",
+      "tr": "Şövalye Baltalı Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_003_Desc",
+      "en": "A spear used by knights adept in mounted\ncombat. The spearhead is modeled after\nan axe.",
+      "tr": "Atlı dövüşte usta şövalyelerin kullandığı\nbir mızrak. Temreni balta biçiminde\ntasarlanmıştır."
+    },
+    {
+      "label": "Weapon_Spear_003_PictureBook",
+      "en": "A spear used by knights adept in mounted\ncombat. The spearhead is modeled after\nan axe.",
+      "tr": "Atlı dövüşte usta şövalyelerin kullandığı\nbir mızrak. Temreni balta biçiminde\ntasarlanmıştır."
+    },
+    {
+      "label": "Weapon_Spear_024_Name",
+      "en": "Royal Halberd",
+      "tr": "Kraliyet Baltalı Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_024_Desc",
+      "en": "This spear was issued to the knights who\nguarded Hyrule Castle's throne room. Its\nornate design was applied by a craftsman\nin service to the royal family.",
+      "tr": "Hyrule Kalesi'nin taht odasını koruyan\nşövalyelere verilen bir mızrak. Gösterişli\nsüslemeleri kraliyet ailesinin hizmetindeki\nbir usta tarafından işlenmiştir."
+    },
+    {
+      "label": "Weapon_Spear_024_PictureBook",
+      "en": "This spear was issued to the knights who\nguarded Hyrule Castle's throne room. Its\nornate design was applied by a craftsman\nin service to the royal family.",
+      "tr": "Hyrule Kalesi'nin taht odasını koruyan\nşövalyelere verilen bir mızrak. Gösterişli\nsüslemeleri kraliyet ailesinin hizmetindeki\nbir usta tarafından işlenmiştir."
+    },
+    {
+      "label": "Weapon_Spear_025_Name",
+      "en": "Forest Dweller's Spear",
+      "tr": "Orman Sakini Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_025_Desc",
+      "en": "The Koroks made this spear for Hylians.\nThe shaft is made from a light, sturdy wood,\noffering ease of use. The spearhead is made\nfrom a much harder wood, offering strength.",
+      "tr": "Korokların Hylianlar için yaptığı bir mızrak.\nHafif ve sağlam ahşap sapı kullanım kolaylığı\nsağlar. Çok daha sert bir ağaçtan yapılan ucu\nise ona güç kazandırır."
+    },
+    {
+      "label": "Weapon_Spear_025_PictureBook",
+      "en": "The Koroks made this spear for Hylians.\nThe shaft is made from a light, sturdy wood,\noffering ease of use. The spearhead is made\nfrom a much harder wood, offering strength.",
+      "tr": "Korokların Hylianlar için yaptığı bir mızrak.\nHafif ve sağlam ahşap sapı kullanım kolaylığı\nsağlar. Çok daha sert bir ağaçtan yapılan ucu\nise ona güç kazandırır."
+    },
+    {
+      "label": "Weapon_Spear_027_Name",
+      "en": "Zora Spear",
+      "tr": "Zora Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_027_Desc",
+      "en": "This spear is a Zora's weapon of choice.\nIt's lighter than it looks due to being made\nfrom a special metal and is used by the Zora\nfor both fishing and protecting their domain.",
+      "tr": "Zoraların en çok tercih ettiği silah. Özel\nbir metalden yapıldığı için göründüğünden\nhafiftir; Zoralar onu hem balık avlamak hem\nde diyarlarını korumak için kullanır."
+    },
+    {
+      "label": "Weapon_Spear_027_PictureBook",
+      "en": "This spear is a Zora's weapon of choice.\nIt's lighter than it looks due to being made\nfrom a special metal and is used by the Zora\nfor both fishing and protecting their domain.",
+      "tr": "Zoraların en çok tercih ettiği silah. Özel\nbir metalden yapıldığı için göründüğünden\nhafiftir; Zoralar onu hem balık avlamak hem\nde diyarlarını korumak için kullanır."
+    },
+    {
+      "label": "Weapon_Spear_028_Name",
+      "en": "Silverscale Spear",
+      "tr": "Gümüş Pullu Mızrak"
+    },
+    {
+      "label": "Weapon_Spear_028_Desc",
+      "en": "The most skilled Zora fighters wield this\nspear. Its beautiful fish-tail design belies\nits impressive strength; the spearhead\ncan pierce even the toughest scales.",
+      "tr": "En yetenekli Zora savaşçılarının kullandığı\nmızrak. Zarif balık kuyruğu tasarımı etkileyici\ngücünü gizler; ucu en sert pulları bile\ndelip geçebilir."
+    },
+    {
+      "label": "Weapon_Spear_028_PictureBook",
+      "en": "The most skilled Zora fighters wield this\nspear. Its beautiful fish-tail design belies\nits impressive strength; the spearhead\ncan pierce even the toughest scales.",
+      "tr": "En yetenekli Zora savaşçılarının kullandığı\nmızrak. Zarif balık kuyruğu tasarımı etkileyici\ngücünü gizler; ucu en sert pulları bile\ndelip geçebilir."
+    },
+    {
+      "label": "Weapon_Spear_049_Name",
+      "en": "Ceremonial Trident",
+      "tr": "Tören Üç Dişli Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_049_Desc",
+      "en": "A spear modeled after the Lightscale Trident\nwielded by the Zora Champion Mipha. They\nmay be identical in appearance, but this\nspear's strength and durability are inferior.",
+      "tr": "Zora Şampiyonu Mipha'nın kullandığı Işık Pullu\nÜç Dişli Mızrak örnek alınarak yapılmıştır.\nGörünüşleri birebir aynı olsa da gücü ve\ndayanıklılığı ondan daha düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_049_PictureBook",
+      "en": "A spear modeled after the Lightscale Trident\nwielded by the Zora Champion Mipha. They\nmay be identical in appearance, but this\nspear's strength and durability are inferior.",
+      "tr": "Zora Şampiyonu Mipha'nın kullandığı Işık Pullu\nÜç Dişli Mızrak örnek alınarak yapılmıştır.\nGörünüşleri birebir aynı olsa da gücü ve\ndayanıklılığı ondan daha düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_050_Name",
+      "en": "Lightscale Trident",
+      "tr": "Işık Pullu Üç Dişli Mızrak"
+    },
+    {
+      "label": "Weapon_Spear_050_Desc",
+      "en": "A spear of peerless grace cherished by the\nZora Champion Mipha. Although Mipha\nspecialized in healing abilities, her\nspearmanship was in a class all its own.",
+      "tr": "Zora Şampiyonu Mipha'nın çok değer verdiği\neşsiz zarafette bir mızrak. Mipha iyileştirme\ngücüyle tanınsa da mızrak ustalığı başlı\nbaşına bir efsaneydi."
+    },
+    {
+      "label": "Weapon_Spear_050_PictureBook",
+      "en": "A spear of peerless grace cherished by the\nZora Champion Mipha. Although Mipha\nspecialized in healing abilities, her\nspearmanship was in a class all its own.",
+      "tr": "Zora Şampiyonu Mipha'nın çok değer verdiği\neşsiz zarafette bir mızrak. Mipha iyileştirme\ngücüyle tanınsa da mızrak ustalığı başlı\nbaşına bir efsaneydi."
+    },
+    {
+      "label": "Weapon_Spear_031_Name",
+      "en": "Drillshaft",
+      "tr": "Matkap Mızrak"
+    },
+    {
+      "label": "Weapon_Spear_031_Desc",
+      "en": "Goron artisans used recycled metal to forge\nthis weapon. The tip is made from an old\nexcavation bore, which affords it unmatched\npiercing capabilities.",
+      "tr": "Goron ustaları bu silahı geri dönüştürülmüş\nmetalden dövmüştür. Eski bir kazı burgusundan\nyapılan ucu ona benzersiz bir delme gücü\nkazandırır."
+    },
+    {
+      "label": "Weapon_Spear_031_PictureBook",
+      "en": "Goron artisans used recycled metal to forge\nthis weapon. The tip is made from an old\nexcavation bore, which affords it unmatched\npiercing capabilities.",
+      "tr": "Goron ustaları bu silahı geri dönüştürülmüş\nmetalden dövmüştür. Eski bir kazı burgusundan\nyapılan ucu ona benzersiz bir delme gücü\nkazandırır."
+    },
+    {
+      "label": "Weapon_Spear_032_Name",
+      "en": "Feathered Spear",
+      "tr": "Tüylü Mızrak"
+    },
+    {
+      "label": "Weapon_Spear_032_Desc",
+      "en": "Its lightweight design is a hallmark of\nRito craftsmanship. It's made from light\nand sturdy materials, which afford Rito\nwarriors ease of use during aerial combat.",
+      "tr": "Hafif tasarımı Rito zanaatkarlığının imzasıdır.\nHafif ve sağlam malzemelerden üretildiği için\nRito savaşçılarına hava muharebesinde büyük\nkullanım kolaylığı sağlar."
+    },
+    {
+      "label": "Weapon_Spear_032_PictureBook",
+      "en": "Its lightweight design is a hallmark of\nRito craftsmanship. It's made from light\nand sturdy materials, which afford Rito\nwarriors ease of use during aerial combat.",
+      "tr": "Hafif tasarımı Rito zanaatkarlığının imzasıdır.\nHafif ve sağlam malzemelerden üretildiği için\nRito savaşçılarına hava muharebesinde büyük\nkullanım kolaylığı sağlar."
+    },
+    {
+      "label": "Weapon_Spear_029_Name",
+      "en": "Gerudo Spear",
+      "tr": "Gerudo Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_029_Desc",
+      "en": "This spear's center of gravity is in its tip,\nmaking it a bit unwieldy for the average\nfighter. But in the hands of a skilled Gerudo\nwarrior, it's a weapon of reliable strength.",
+      "tr": "Ağırlık merkezi ucunda olduğundan sıradan\nbir savaşçı için kullanması biraz zordur.\nAncak usta bir Gerudo savaşçısının elinde\ngüvenilir ve güçlü bir silaha dönüşür."
+    },
+    {
+      "label": "Weapon_Spear_029_PictureBook",
+      "en": "This spear's center of gravity is in its tip,\nmaking it a bit unwieldy for the average\nfighter. But in the hands of a skilled Gerudo\nwarrior, it's a weapon of reliable strength.",
+      "tr": "Ağırlık merkezi ucunda olduğundan sıradan\nbir savaşçı için kullanması biraz zordur.\nAncak usta bir Gerudo savaşçısının elinde\ngüvenilir ve güçlü bir silaha dönüşür."
+    },
+    {
+      "label": "Weapon_Spear_037_Name",
+      "en": "Serpentine Spear",
+      "tr": "Yılan Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_037_Desc",
+      "en": "The spearhead of this weapon is uniquely\nSheikah in design. Spear masters of the\nSheikah tribe can use the crescent shape to\nsnag their opponents and deliver brutal cuts.",
+      "tr": "Bu silahın ucu tamamen Sheikahlara özgü bir\ntasarımdır. Sheikah mızrak ustaları hilal\nbiçimli ucunu kullanarak rakiplerini yakalayıp\nağır kesikler açabilir."
+    },
+    {
+      "label": "Weapon_Spear_037_PictureBook",
+      "en": "The spearhead of this weapon is uniquely\nSheikah in design. Spear masters of the\nSheikah tribe can use the crescent shape to\nsnag their opponents and deliver brutal cuts.",
+      "tr": "Bu silahın ucu tamamen Sheikahlara özgü bir\ntasarımdır. Sheikah mızrak ustaları hilal\nbiçimli ucunu kullanarak rakiplerini yakalayıp\nağır kesikler açabilir."
+    },
+    {
+      "label": "Weapon_Spear_023_Name",
+      "en": "Ancient Spear",
+      "tr": "Kadim Mızrak"
+    },
+    {
+      "label": "Weapon_Spear_023_Desc",
+      "en": "This spear is the result of countless hours\nof research into the ancient technology\nused by Guardians. The glowing spearhead\nhas high piercing potential.",
+      "tr": "Muhafızların kullandığı kadim teknoloji\nüzerinde saatlerce süren araştırmaların\nürünüdür. Parlayan mızrak ucu yüksek bir\ndelme gücüne sahiptir."
+    },
+    {
+      "label": "Weapon_Spear_023_PictureBook",
+      "en": "This spear is the result of countless hours\nof research into the ancient technology\nused by Guardians. The glowing spearhead\nhas high piercing potential.",
+      "tr": "Muhafızların kullandığı kadim teknoloji\nüzerinde saatlerce süren araştırmaların\nürünüdür. Parlayan mızrak ucu yüksek bir\ndelme gücüne sahiptir."
+    },
+    {
+      "label": "Weapon_Spear_021_Name",
+      "en": "Rusty Halberd",
+      "tr": "Paslı Baltalı Mızrak"
+    },
+    {
+      "label": "Weapon_Spear_021_Desc",
+      "en": "A rusty polearm likely used by knights from\nan age past. The spearhead is in bad shape\ndue to prolonged exposure to the elements,\nso its durability is low.",
+      "tr": "Muhtemelen geçmiş çağların şövalyelerinin\nkullandığı paslı bir gönderli silah. Doğa\nkoşullarına uzun süre maruz kalan ucu kötü\ndurumda olduğundan dayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_021_PictureBook",
+      "en": "A rusty polearm likely used by knights from\nan age past. The spearhead is in bad shape\ndue to prolonged exposure to the elements,\nso its durability is low.",
+      "tr": "Muhtemelen geçmiş çağların şövalyelerinin\nkullandığı paslı bir gönderli silah. Doğa\nkoşullarına uzun süre maruz kalan ucu kötü\ndurumda olduğundan dayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_047_Name",
+      "en": "Royal Guard's Spear",
+      "tr": "Kraliyet Muhafızı Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_047_Desc",
+      "en": "This Sheikah-made spear was created using\nancient technology to combat the Calamity.\nIts attack power is very high, but a critical\ndesign flaw left it with poor durability.",
+      "tr": "Felaket'e karşı koymak için kadim teknolojiyle\nüretilmiş Sheikah yapımı bir mızrak. Saldırı\ngücü çok yüksektir, ancak kritik bir tasarım\nhatası yüzünden dayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_047_PictureBook",
+      "en": "This Sheikah-made spear was created using\nancient technology to combat the Calamity.\nIts attack power is very high, but a critical\ndesign flaw left it with poor durability.",
+      "tr": "Felaket'e karşı koymak için kadim teknolojiyle\nüretilmiş Sheikah yapımı bir mızrak. Saldırı\ngücü çok yüksektir, ancak kritik bir tasarım\nhatası yüzünden dayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_033_Name",
+      "en": "Flamespear",
+      "tr": "Alev Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_033_Desc",
+      "en": "A magical spear forged in the magma of\nDeath Mountain. Attack when the blade\nglows to expel powerful flames.",
+      "tr": "Ölüm Dağı'nın magmasında dövülmüş büyülü\nbir mızrak. Güçlü alevler savurmak için\nucu parladığında saldır."
+    },
+    {
+      "label": "Weapon_Spear_033_PictureBook",
+      "en": "A magical spear forged in the magma of\nDeath Mountain. Attack when the blade\nglows to expel powerful flames.",
+      "tr": "Ölüm Dağı'nın magmasında dövülmüş büyülü\nbir mızrak. Güçlü alevler savurmak için\nucu parladığında saldır."
+    },
+    {
+      "label": "Weapon_Spear_034_Name",
+      "en": "Frostspear",
+      "tr": "Buz Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_034_Desc",
+      "en": "A magical spear forged from ancient ice\ntaken from the Hebra Mountains. Attack\nwhen the blade glows blue to chill the air\nand freeze your foe.",
+      "tr": "Hebra Dağları'ndan alınan kadim buzdan\ndövülmüş büyülü bir mızrak. Havayı dondurup\ndüşmanını buz kesmek için ucu mavi\nparladığında saldır."
+    },
+    {
+      "label": "Weapon_Spear_034_PictureBook",
+      "en": "A magical spear forged from ancient ice\ntaken from the Hebra Mountains. Attack\nwhen the blade glows blue to chill the air\nand freeze your foe.",
+      "tr": "Hebra Dağları'ndan alınan kadim buzdan\ndövülmüş büyülü bir mızrak. Havayı dondurup\ndüşmanını buz kesmek için ucu mavi\nparladığında saldır."
+    },
+    {
+      "label": "Weapon_Spear_035_Name",
+      "en": "Thunderspear",
+      "tr": "Yıldırım Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_035_Desc",
+      "en": "A magical spear that contains thunder from\nThundra Plateau in its tip. Attack when the\nblade glows with a golden light to unleash\nan electrical attack.",
+      "tr": "Ucunda Thundra Platosu'nun yıldırımlarını\nbarındıran büyülü bir mızrak. Elektrik\nsaldırısı yapmak için ucu altın ışıkla\nparladığında saldır."
+    },
+    {
+      "label": "Weapon_Spear_035_PictureBook",
+      "en": "A magical spear that contains thunder from\nThundra Plateau in its tip. Attack when the\nblade glows with a golden light to unleash\nan electrical attack.",
+      "tr": "Ucunda Thundra Platosu'nun yıldırımlarını\nbarındıran büyülü bir mızrak. Elektrik\nsaldırısı yapmak için ucu altın ışıkla\nparladığında saldır."
+    },
+    {
+      "label": "Weapon_Spear_004_Name",
+      "en": "Boko Spear",
+      "tr": "Boko Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_004_Desc",
+      "en": "A spear haphazardly carved from a large tree\nbranch. It looks like its original intent was for\nskewering meat and cooking it, but it does\nhave some combat merit as well.",
+      "tr": "Büyük bir ağaç dalından gelişigüzel yontulmuş\nbir mızrak. Görünüşe göre aslen et şişleyip\npişirmek için yapılmış ama savaşta da biraz\niş görür."
+    },
+    {
+      "label": "Weapon_Spear_004_PictureBook",
+      "en": "A spear haphazardly carved from a large tree\nbranch. It looks like its original intent was for\nskewering meat and cooking it, but it does\nhave some combat merit as well.",
+      "tr": "Büyük bir ağaç dalından gelişigüzel yontulmuş\nbir mızrak. Görünüşe göre aslen et şişleyip\npişirmek için yapılmış ama savaşta da biraz\niş görür."
+    },
+    {
+      "label": "Weapon_Spear_005_Name",
+      "en": "Spiked Boko Spear",
+      "tr": "Dikenli Boko Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_005_Desc",
+      "en": "A Boko spear enhanced with sharpened\nanimal bones. It's light, easy to use, and\ndeals a decent amount of damage.",
+      "tr": "Sivriltilmiş hayvan kemikleriyle geliştirilmiş\nbir Boko Mızrağı. Hafiftir, kullanımı kolaydır\nve hatırı sayılır ölçüde hasar verir."
+    },
+    {
+      "label": "Weapon_Spear_005_PictureBook",
+      "en": "A Boko spear enhanced with sharpened\nanimal bones. It's light, easy to use, and\ndeals a decent amount of damage.",
+      "tr": "Sivriltilmiş hayvan kemikleriyle geliştirilmiş\nbir Boko Mızrağı. Hafiftir, kullanımı kolaydır\nve hatırı sayılır ölçüde hasar verir."
+    },
+    {
+      "label": "Weapon_Spear_006_Name",
+      "en": "Dragonbone Boko Spear",
+      "tr": "Ejder Kemiği Boko Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_006_Desc",
+      "en": "This Boko spear has been strengthened with\nfossilized bones. The bones are positioned\noutward so the fangs bite at the opponent.\nBeware Bokoblins carrying this weapon.",
+      "tr": "Fosil kemiklerle güçlendirilmiş bir Boko\nMızrağı. Kemikler, dişleri rakibi ısıracak\nbiçimde dışa doğru yerleştirilmiştir. Bu\nsilahı taşıyan Bokoblinlere dikkat et."
+    },
+    {
+      "label": "Weapon_Spear_006_PictureBook",
+      "en": "This Boko spear has been strengthened with\nfossilized bones. The bones are positioned\noutward so the fangs bite at the opponent.\nBeware Bokoblins carrying this weapon.",
+      "tr": "Fosil kemiklerle güçlendirilmiş bir Boko\nMızrağı. Kemikler, dişleri rakibi ısıracak\nbiçimde dışa doğru yerleştirilmiştir. Bu\nsilahı taşıyan Bokoblinlere dikkat et."
+    },
+    {
+      "label": "Weapon_Spear_010_Name",
+      "en": "Moblin Spear",
+      "tr": "Moblin Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_010_Desc",
+      "en": "This wooden spear is most often used by\nMoblins. It's made from a hastily whittled\ntree, so its stabbing power and durability\nare both pretty low.",
+      "tr": "Çoğunlukla Moblinlerin kullandığı ahşap bir\nmızrak. Aceleyle yontulmuş bir ağaçtan\nyapıldığı için hem delme gücü hem de\ndayanıklılığı epey düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_010_PictureBook",
+      "en": "This wooden spear is most often used by\nMoblins. It's made from a hastily whittled\ntree, so its stabbing power and durability\nare both pretty low.",
+      "tr": "Çoğunlukla Moblinlerin kullandığı ahşap bir\nmızrak. Aceleyle yontulmuş bir ağaçtan\nyapıldığı için hem delme gücü hem de\ndayanıklılığı epey düşüktür."
+    },
+    {
+      "label": "Weapon_Spear_011_Name",
+      "en": "Spiked Moblin Spear",
+      "tr": "Dikenli Moblin Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_011_Desc",
+      "en": "This Moblin-made spear uses a horned\nanimal bone as the spearhead. Like many\nMoblin weapons it's sloppily made, but this\none packs some respectable piercing power.",
+      "tr": "Ucunda boynuzlu bir hayvan kemiği bulunan\nMoblin yapımı mızrak. Pek çok Moblin silahı\ngibi özensizdir ama hatırı sayılır bir delme\ngücüne sahiptir."
+    },
+    {
+      "label": "Weapon_Spear_011_PictureBook",
+      "en": "This Moblin-made spear uses a horned\nanimal bone as the spearhead. Like many\nMoblin weapons it's sloppily made, but this\none packs some respectable piercing power.",
+      "tr": "Ucunda boynuzlu bir hayvan kemiği bulunan\nMoblin yapımı mızrak. Pek çok Moblin silahı\ngibi özensizdir ama hatırı sayılır bir delme\ngücüne sahiptir."
+    },
+    {
+      "label": "Weapon_Spear_012_Name",
+      "en": "Dragonbone Moblin Spear",
+      "tr": "Ejder Kemiği Moblin Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_012_Desc",
+      "en": "This spear is a fan favorite among Moblins.\nThe spearhead is made from fossilized\nbones adorned with spikes, which greatly\nincreases its stabbing power.",
+      "tr": "Moblinler arasında çok sevilen bir mızrak.\nUcu, dikenlerle bezeli fosil kemiklerden\nyapıldığı için saplama gücü büyük ölçüde\nartmıştır."
+    },
+    {
+      "label": "Weapon_Spear_012_PictureBook",
+      "en": "This spear is a fan favorite among Moblins.\nThe spearhead is made from fossilized\nbones adorned with spikes, which greatly\nincreases its stabbing power.",
+      "tr": "Moblinler arasında çok sevilen bir mızrak.\nUcu, dikenlerle bezeli fosil kemiklerden\nyapıldığı için saplama gücü büyük ölçüde\nartmıştır."
+    },
+    {
+      "label": "Weapon_Spear_007_Name",
+      "en": "Lizal Spear",
+      "tr": "Lizal Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_007_Desc",
+      "en": "The brutal, ripping edge of this weapon's\nspearhead is a distinctly Lizalfos design.\nIts low durability doesn't lend itself to\nextended use.",
+      "tr": "Mızrak ucunun acımasız, yırtıcı ağzı tamamen\nLizalfoslara özgü bir tasarımdır. Düşük\ndayanıklılığı uzun süreli kullanıma elvermez."
+    },
+    {
+      "label": "Weapon_Spear_007_PictureBook",
+      "en": "The brutal, ripping edge of this weapon's\nspearhead is a distinctly Lizalfos design.\nIts low durability doesn't lend itself to\nextended use.",
+      "tr": "Mızrak ucunun acımasız, yırtıcı ağzı tamamen\nLizalfoslara özgü bir tasarımdır. Düşük\ndayanıklılığı uzun süreli kullanıma elvermez."
+    },
+    {
+      "label": "Weapon_Spear_008_Name",
+      "en": "Enhanced Lizal Spear",
+      "tr": "Güçlendirilmiş Lizal Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_008_Desc",
+      "en": "Judging by the harpoon-like spearhead of\nthis Lizalfos-made spear, the Lizalfos use\nit for fishing as well as combat. Try not to\nget caught on the wrong end of its barbs.",
+      "tr": "Zıpkını andıran ucuna bakılırsa Lizalfoslar\nbu mızrağı savaşın yanı sıra balık avında da\nkullanıyor. Çentikli ucuna yakalanmamaya\nçalış."
+    },
+    {
+      "label": "Weapon_Spear_008_PictureBook",
+      "en": "Judging by the harpoon-like spearhead of\nthis Lizalfos-made spear, the Lizalfos use\nit for fishing as well as combat. Try not to\nget caught on the wrong end of its barbs.",
+      "tr": "Zıpkını andıran ucuna bakılırsa Lizalfoslar\nbu mızrağı savaşın yanı sıra balık avında da\nkullanıyor. Çentikli ucuna yakalanmamaya\nçalış."
+    },
+    {
+      "label": "Weapon_Spear_009_Name",
+      "en": "Forked Lizal Spear",
+      "tr": "Çatallı Lizal Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_009_Desc",
+      "en": "Skilled Lizalfos warriors tend to favor this\nspear. What it lacks in piercing power, it\nmakes up for with the brutal wounds its\ndual ripping blades will inflict.",
+      "tr": "Usta Lizalfos savaşçılarının tercih ettiği\nbir mızrak. Delme gücündeki eksiğini, çift\nyırtıcı bıçağının açtığı ağır yaralarla\nfazlasıyla telafi eder."
+    },
+    {
+      "label": "Weapon_Spear_009_PictureBook",
+      "en": "Skilled Lizalfos warriors tend to favor this\nspear. What it lacks in piercing power, it\nmakes up for with the brutal wounds its\ndual ripping blades will inflict.",
+      "tr": "Usta Lizalfos savaşçılarının tercih ettiği\nbir mızrak. Delme gücündeki eksiğini, çift\nyırtıcı bıçağının açtığı ağır yaralarla\nfazlasıyla telafi eder."
+    },
+    {
+      "label": "Weapon_Spear_013_Name",
+      "en": "Guardian Spear",
+      "tr": "Muhafız Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_013_Desc",
+      "en": "Wielded by Guardian Scouts, this spear has\na high piercing power and is a testament to\nthe Sheikah's high level of technology. The\nspearhead appears only when brandished.",
+      "tr": "Keşif Muhafızlarının kullandığı, yüksek delme\ngücüne sahip bu mızrak Sheikah teknolojisinin\nkanıtıdır. Ucu yalnızca savrulduğunda belirir."
+    },
+    {
+      "label": "Weapon_Spear_013_PictureBook",
+      "en": "Wielded by Guardian Scouts, this spear has\na high piercing power and is a testament to\nthe Sheikah's high level of technology. The\nspearhead appears only when brandished.",
+      "tr": "Keşif Muhafızlarının kullandığı, yüksek delme\ngücüne sahip bu mızrak Sheikah teknolojisinin\nkanıtıdır. Ucu yalnızca savrulduğunda belirir."
+    },
+    {
+      "label": "Weapon_Spear_014_Name",
+      "en": "Guardian Spear+",
+      "tr": "Muhafız Mızrağı+"
+    },
+    {
+      "label": "Weapon_Spear_014_Desc",
+      "en": "The tip of this Guardian spear has been\nenlarged and strengthened. It's a bit shorter\nthan your average spear, perhaps to facilitate\nuse in tight spaces.",
+      "tr": "Ucu büyütülmüş ve güçlendirilmiş bir Muhafız\nMızrağı. Muhtemelen dar alanlarda kullanımı\nkolaylaştırmak için sıradan mızraklardan\nbiraz daha kısadır."
+    },
+    {
+      "label": "Weapon_Spear_014_PictureBook",
+      "en": "The tip of this Guardian spear has been\nenlarged and strengthened. It's a bit shorter\nthan your average spear, perhaps to facilitate\nuse in tight spaces.",
+      "tr": "Ucu büyütülmüş ve güçlendirilmiş bir Muhafız\nMızrağı. Muhtemelen dar alanlarda kullanımı\nkolaylaştırmak için sıradan mızraklardan\nbiraz daha kısadır."
+    },
+    {
+      "label": "Weapon_Spear_015_Name",
+      "en": "Guardian Spear++",
+      "tr": "Muhafız Mızrağı++"
+    },
+    {
+      "label": "Weapon_Spear_015_Desc",
+      "en": "This Guardian spear's output has been\nboosted to the maximum. The spearhead\nis designed for optimal stabbing, capable\nof easily piercing most armor.",
+      "tr": "Gücü en üst seviyeye çıkarılmış bir Muhafız\nMızrağı. Mükemmel saplama için tasarlanan\nucu, pek çok zırhı kolayca delip geçebilir."
+    },
+    {
+      "label": "Weapon_Spear_015_PictureBook",
+      "en": "This Guardian spear's output has been\nboosted to the maximum. The spearhead\nis designed for optimal stabbing, capable\nof easily piercing most armor.",
+      "tr": "Gücü en üst seviyeye çıkarılmış bir Muhafız\nMızrağı. Mükemmel saplama için tasarlanan\nucu, pek çok zırhı kolayca delip geçebilir."
+    },
+    {
+      "label": "Weapon_Spear_016_Name",
+      "en": "Lynel Spear",
+      "tr": "Lynel Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_016_Desc",
+      "en": "The crescent-shaped spearhead of this\nLynel-made weapon gives it poor balance,\nmaking it difficult to wield. Lynels, however,\ncan swing it effectively with a single hand.",
+      "tr": "Hilal biçimli ucu bu Lynel silahının dengesini\nbozar ve kullanımını zorlaştırır. Ancak\nLyneller onu tek elle bile ustalıkla\nsavurabilir."
+    },
+    {
+      "label": "Weapon_Spear_016_PictureBook",
+      "en": "The crescent-shaped spearhead of this\nLynel-made weapon gives it poor balance,\nmaking it difficult to wield. Lynels, however,\ncan swing it effectively with a single hand.",
+      "tr": "Hilal biçimli ucu bu Lynel silahının dengesini\nbozar ve kullanımını zorlaştırır. Ancak\nLyneller onu tek elle bile ustalıkla\nsavurabilir."
+    },
+    {
+      "label": "Weapon_Spear_017_Name",
+      "en": "Mighty Lynel Spear",
+      "tr": "Güçlü Lynel Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_017_Desc",
+      "en": "The weight and cutting edge of this Lynel-\nmade spear have both been enhanced. It's\nimmensely heavy for a Hylian, but a Lynel\ncan cleave through rock with a single swing.",
+      "tr": "Hem ağırlığı hem kesici ağzı artırılmış Lynel\nyapımı bir mızrak. Bir Hylian için son derece\nağırdır ama bir Lynel tek savuruşta kayayı\nbile ikiye yarabilir."
+    },
+    {
+      "label": "Weapon_Spear_017_PictureBook",
+      "en": "The weight and cutting edge of this Lynel-\nmade spear have both been enhanced. It's\nimmensely heavy for a Hylian, but a Lynel\ncan cleave through rock with a single swing.",
+      "tr": "Hem ağırlığı hem kesici ağzı artırılmış Lynel\nyapımı bir mızrak. Bir Hylian için son derece\nağırdır ama bir Lynel tek savuruşta kayayı\nbile ikiye yarabilir."
+    },
+    {
+      "label": "Weapon_Spear_018_Name",
+      "en": "Savage Lynel Spear",
+      "tr": "Vahşi Lynel Mızrağı"
+    },
+    {
+      "label": "Weapon_Spear_018_Desc",
+      "en": "White-haired Lynels favor this brutal spear.\nIts axe-like spearhead and exceptional \nweight give it absolute destructive power.",
+      "tr": "Ak yeleli Lynellerin gözdesi olan acımasız\nbir mızrak. Baltayı andıran ucu ve olağanüstü\nağırlığı ona mutlak bir yıkım gücü verir."
+    },
+    {
+      "label": "Weapon_Spear_018_PictureBook",
+      "en": "White-haired Lynels favor this brutal spear.\nIts axe-like spearhead and exceptional \nweight give it absolute destructive power.",
+      "tr": "Ak yeleli Lynellerin gözdesi olan acımasız\nbir mızrak. Baltayı andıran ucu ve olağanüstü\nağırlığı ona mutlak bir yıkım gücü verir."
+    }
+  ]
+}

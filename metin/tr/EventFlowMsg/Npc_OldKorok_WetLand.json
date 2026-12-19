@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Npc_OldKorok_WetLand.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Weapon stash.",
+      "tr": "Silah çantası."
+    },
+    {
+      "label": "0001",
+      "en": "Bow stash.",
+      "tr": "Yay çantası."
+    },
+    {
+      "label": "0002",
+      "en": "Shield stash.",
+      "tr": "Kalkan çantası."
+    },
+    {
+      "label": "0003",
+      "en": "Nothing right now.",
+      "tr": "Şimdilik kalsın."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Shalaka?!\n\n\n{{3:1:0001}}{{0:2:6400}}We meet again!\n\n\n{{3:1:0900}}I want to go home to Korok Forest,\nbut I've lost my way...",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}Şalaka?!\n\n\n{{3:1:0001}}{{0:2:6400}}Yine karşılaştık!\n\n\n{{3:1:0900}}Korok Ormanı'na dönmek istiyorum ama\nyolumu kaybettim..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B01}}According to the folks at the stable,{{5:0}}\nthis area is the {{0:3:0200}}Lanayru{{0:3:FFFF}} region.\n\n{{3:1:0900}}Sha-shaka!{{5:2}} That means Korok Forest\nis still {{0:3:0000}}north{{0:3:FFFF}} of here...\n\n{{3:1:0601}}Well, since I'm already here,{{5:0}} I may as\nwell stay awhile and relax.\n\n{{3:1:0613}}Oh, wait a minute...",
+      "tr": "{{3:1:0B01}}Ahırdakilerin dediğine göre{{5:0}}\nburası {{0:3:0200}}Lanayru{{0:3:FFFF}} bölgesiymiş.\n\n{{3:1:0900}}Şa-şaka!{{5:2}} Demek ki Korok Ormanı hala\nburadan {{0:3:0000}}kuzeyde{{0:3:FFFF}}...\n\n{{3:1:0601}}Eh, madem buraya kadar geldim,{{5:0}} biraz\nkalıp dinleneyim bari.\n\n{{3:1:0613}}Aa, bir dakika..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B13}}*sniff sniff*{{5:0}}\nI detect the scent of...{{5:2}}{{0:3:0200}}Korok seeds{{0:3:FFFF}}!\n\n{{3:1:0700}}You've{{5:2}} received{{5:0}} a {{0:3:0200}}Korok seed{{0:3:FFFF}} from the\nforest children, haven't you?!\n\nIf you give me {{0:3:0200}}Korok seeds{{0:3:FFFF}},{{5:0}} I'll make one\nof your {{0:3:0200}}stashes{{0:3:FFFF}} bigger! {{5:1}}Which one will it\nbeeeeeeeeeeee?!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B13}}*koklar*{{5:0}}\nBurnuma...{{5:2}} {{0:3:0200}}Korok Tohumu{{0:3:FFFF}} kokusu geliyor!\n\n{{3:1:0700}}Orman çocuklarından{{5:2}} {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}{{5:0}}\nalmışsın, değil mi?!\n\nBana {{0:3:0200}}Korok Tohumu{{0:3:FFFF}} verirsen{{5:0}} {{0:3:0200}}çantalarından{{0:3:FFFF}}\nbirini büyütürüm! {{5:1}}Hangisi olsuuuuuuuun?!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}*sniff sniff*{{5:0}}\n\n\n{{3:1:0900}}{{5:2}}Aww...{{5:0}} You didn't bring me any\n{{0:3:0200}}Korok seeds{{0:3:FFFF}}, did you?\n\n{{3:1:0001}}If you get any{{5:0}} {{0:3:0200}}Korok seeds{{0:3:FFFF}} from the\nforest children...\n\nI'll make one of your {{0:3:0200}}stashes{{0:3:FFFF}} bigger\njust like last time! Remember how fun\nthat was?!",
+      "tr": "{{3:1:0001}}*koklar*{{5:0}}\n\n\n{{3:1:0900}}{{5:2}}Öf...{{5:0}} Bana hiç {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}\ngetirmedin mi?\n\n{{3:1:0001}}Orman çocuklarından{{5:0}} {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}\nalırsan...\n\nGeçen seferki gibi {{0:3:0200}}çantalarından{{0:3:FFFF}} birini\nbüyütürüm! Ne kadar eğlenceliydi,\nhatırlıyorsun değil mi?!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Ohhh, I think I remember{{5:0}} the way back\nto Korok Forest!\n\n{{3:1:0700}}And it's all thanks to you!{{5:2}} I'll definitely\nmake it home to Korok Forest this time!\n\nI'll see you there. In Korok Forest!",
+      "tr": "{{3:1:0000}}Oooh, sanırım Korok Ormanı'na dönüş\nyolunu{{5:0}} hatırladım!\n\n{{3:1:0700}}Üstelik hepsi senin sayende!{{5:2}} Bu sefer\nkesinlikle Korok Ormanı'na varacağım!\n\nOrada görüşürüz. Korok Ormanı'nda!"
+    }
+  ]
+}

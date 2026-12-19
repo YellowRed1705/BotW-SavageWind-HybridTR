@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/ShieldofKolog_mini.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri011_R_001",
+      "en": "I hope you studied!",
+      "tr": "Umarım iyi çalışmışsındır!"
+    },
+    {
+      "label": "Talk_0000",
+      "en": "{{3:1:0706}}Hey, Mr. Swordsman!{{5:0}} Congrats on\ncompleting the {{0:3:0000}}Test of Wood{{0:3:FFFF}}!\nWasn't too hot for you, was it?\n{{3:1:0B13}}Well, if you thought that was fun, how\nabout taking a crack at a trial that'll\nreally turn up the heat?\n{{3:1:0601}}Don't worry, Mr. Hero, you'll be doing\nthe same thing as before! The only\ndifference is how long you have to do it.\nIf you can make it to the goal within\n{{0:3:0000}}five minutes{{0:3:FFFF}}, you'll get a prize!",
+      "tr": "{{3:1:0706}}Hey, Bay Kılıçlı!{{5:0}} {{0:3:0000}}Ahşap Sınavı'nı{{0:3:FFFF}}\ntamamladığın için tebrikler!\nPek de zorlamadı, değil mi?\n{{3:1:0B13}}Eğer eğlenceli bulduysan işi biraz daha\nkızıştıracak bir sınava ne dersin?\n\n{{3:1:0601}}Merak etme, Bay Kahraman, yine aynı şeyi\nyapacaksın! Tek fark, ne kadar süren\nolduğu.\nHedefe {{0:3:0000}}beş dakika{{0:3:FFFF}} içinde varırsan\nbir ödül kazanacaksın!"
+    },
+    {
+      "label": "Talk_0004",
+      "en": "{{3:1:0700}}Hi there, Mr. Hero!{{5:0}}\nWanna take the {{0:3:0000}}Test of Wood{{0:3:FFFF}}?{{0:4}}You just gotta make it to the goal within\n{{0:3:0000}}five minutes {{0:3:FFFF}}to win a prize!",
+      "tr": "{{3:1:0700}}Selam, Bay Kahraman!{{5:0}}\n{{0:3:0000}}Ahşap Sınavı'na{{0:3:FFFF}} girmek ister misin?{{0:4}}Ödül kazanmak için hedefe {{0:3:0000}}beş dakika{{0:3:FFFF}}\niçinde varman yeter!"
+    },
+    {
+      "label": "Talk_0005",
+      "en": "{{3:1:0700}}Hey-hey, Mr. Hero!{{5:0}}\nWelcome to the {{0:3:0000}}Test of Wood{{0:3:FFFF}}!{{0:4}}The current record is {{0:3:0000}}{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004C000000}}:{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004D000000}}.{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F0053000000}}{{0:3:FFFF}}.\nWanna try to shatter it?!",
+      "tr": "{{3:1:0700}}Hey-hey, Bay Kahraman!{{5:0}}\n{{0:3:0000}}Ahşap Sınavı'na{{0:3:FFFF}} hoş geldin!{{0:4}}Şu anki rekor {{0:3:0000}}{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004C000000}}:{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004D000000}}.{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F0053000000}}{{0:3:FFFF}}.\nOnu kırmaya var mısın?!"
+    },
+    {
+      "label": "0000",
+      "en": "Sounds good to me!",
+      "tr": "Kulağa hoş geliyor!"
+    },
+    {
+      "label": "0001",
+      "en": "Nah, I'm cool.",
+      "tr": "Yok, sağ ol."
+    },
+    {
+      "label": "Talk_0001",
+      "en": "{{3:1:0610}}Oh, OK.{{5:0}}\nJust come back again if you change\nyour mind!",
+      "tr": "{{3:1:0610}}Ha, tamam.{{5:0}}\nFikrini değiştirirsen yine gel!"
+    },
+    {
+      "label": "Talk_0002",
+      "en": "{{3:1:0600}}OK, cool!{{0:4}}The rules are the same as before.\nEquip the {{0:3:0000}}sword{{0:3:FFFF}}, {{0:3:0000}}bow{{0:3:FFFF}}, and {{0:3:0000}}shield{{0:3:FFFF}}, and\nmake it to the shrine in the back.",
+      "tr": "{{3:1:0600}}Tamam, harika!{{0:4}}Kurallar eskisiyle aynı.\n{{0:3:0000}}Kılıcı{{0:3:FFFF}}, {{0:3:0000}}yayı{{0:3:FFFF}} ve {{0:3:0000}}kalkanı{{0:3:FFFF}} kuşan ve\narkadaki tapınağa ulaş."
+    },
+    {
+      "label": "Talk_0002_1",
+      "en": "{{3:1:0602}}I'll get everything ready for you!",
+      "tr": "{{3:1:0602}}Senin için her şeyi hazırlıyorum!"
+    },
+    {
+      "label": "Talk_0002_2",
+      "en": "{{3:1:0600}}If you can reach the goal in under\n{{0:3:0000}}{{2:14:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004C000000}}:{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004D000000}}.{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F0053000000}}{{0:3:FFFF}}, there'll be a prize for you!",
+      "tr": "{{3:1:0600}}Hedefe {{0:3:0000}}{{2:14:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004C000000}}:{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F004D000000}}.{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F004200650073007400540069006D0065005F0053000000}}{{0:3:FFFF}} süresinin altında\nvarırsan sana bir ödül var!"
+    },
+    {
+      "label": "Talk_1000",
+      "en": "You made it in {{0:3:0000}}{{2:14:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F005400680069007300540069006D0065005F004C000000}}:{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F005400680069007300540069006D0065005F004D000000}}.{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F005400680069007300540069006D0065005F0053000000}}{{0:3:FFFF}}!",
+      "tr": "Hedefe {{0:3:0000}}{{2:14:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F005400680069007300540069006D0065005F004C000000}}:{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F005400680069007300540069006D0065005F004D000000}}.{{2:19:3A0053006800690065006C0064006F0066004B006F006C006F0067005F006D0069006E0069005F005400680069007300540069006D0065005F0053000000}}{{0:3:FFFF}} sürede ulaştın!"
+    },
+    {
+      "label": "Talk_1001",
+      "en": "{{3:1:070A}}Wow, a new record!{{5:1}} Congrats, Mr. Hero!\nI knew you'd be great at this!",
+      "tr": "{{3:1:070A}}Vay, yeni rekor!{{5:1}} Tebrikler, Bay Kahraman!\nBu işte harika olacağını biliyordum!"
+    },
+    {
+      "label": "Talk_1001_1",
+      "en": "{{3:1:0600}}All right!{{5:0}} You made it here {{0:3:0000}}within five\nminutes{{0:3:FFFF}}, so you get a prize!",
+      "tr": "{{3:1:0600}}Harika!{{5:0}} Buraya {{0:3:0000}}beş dakika içinde{{0:3:FFFF}}\nvardığın için ödül kazandın!"
+    },
+    {
+      "label": "Talk_1001_2",
+      "en": "{{3:1:0600}}All right!{{5:0}} You made it to the goal faster\nthan your previous time, so you get a\nprize!",
+      "tr": "{{3:1:0600}}Harika!{{5:0}} Hedefe önceki sürenden daha\nhızlı vardığın için ödül kazandın!"
+    },
+    {
+      "label": "Talk_1002",
+      "en": "{{3:1:0700}}Ta-daaa!{{5:1}} Congrats, Mr. Hero!\nHope you like it!",
+      "tr": "{{3:1:0700}}Ta-daaa!{{5:1}} Tebrikler, Bay Kahraman!\nUmarım beğenirsin!"
+    },
+    {
+      "label": "Talk_1003",
+      "en": "{{3:1:0000}}Let me know if you wanna try to break\nyour record!",
+      "tr": "{{3:1:0000}}Rekorunu kırmayı denemek istersen haber\nver!"
+    },
+    {
+      "label": "Talk_1008",
+      "en": "{{3:1:0600}}You didn't manage to beat your own\nrecord, but you did get a pretty good\ntime. Here's a consolation prize!",
+      "tr": "{{3:1:0600}}Kendi rekorunu kıramadın ama yine de\nepey iyi bir süre yaptın.\nİşte teselli ödülün!"
+    },
+    {
+      "label": "Talk_1009",
+      "en": "{{4:1:08CD}}{{0:2:7D00}}That's it!{{0:2:6400}}{{5:1}}\n\n\nSorry, Mr. Hero, but you didn't finish\nwithin five minutes, so you're done. {{5:0}}\nTry harder next time!",
+      "tr": "{{4:1:08CD}}{{0:2:7D00}}Süre doldu!{{0:2:6400}}{{5:1}}\n\n\nKusura bakma, Bay Kahraman, beş dakikada\nbitiremediğin için elendin. {{5:0}}\nBir dahaki sefere daha sıkı çalış!"
+    },
+    {
+      "label": "Talk_1010",
+      "en": "{{3:1:0900}}Gosh, that's too bad.{{5:1}} You didn't beat\nthe current record.{{0:4}}Well, I'll hold on to the prize for now.\nYou'll beat it next time!",
+      "tr": "{{3:1:0900}}Tüh, ne yazık.{{5:1}} Mevcut rekoru\nkıramadın.{{0:4}}Ödülü şimdilik ben saklayacağım.\nBir dahaki sefere kırarsın!"
+    },
+    {
+      "label": "Talk_1011",
+      "en": "{{3:1:0600}}I'll just need a security deposit of {{0:3:0000}}20\nrupees{{0:3:FFFF}} to cover the cost of the gear\nrental.{{5:1}} Sound fair?{{1:4:000001000001}}",
+      "tr": "{{3:1:0600}}Ekipman kiralama masrafı için {{0:3:0000}}20 rupi{{0:3:FFFF}}\ndepozito almam gerekiyor.{{5:1}} Uygun mu?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_1012",
+      "en": "{{3:1:0A00}}Oh, what do ya know! Looks like you're\nalready well equipped, Mr. Hero.{{0:4}}{{3:1:0601}}You don't need to borrow the entire\n{{0:3:0000}}Korok Trial weapon set{{0:3:FFFF}}, so I can cut\n50% off your entry fee.\nSo, that'll be just {{0:3:0000}}10 rupees{{0:3:FFFF}} to get in!",
+      "tr": "{{3:1:0A00}}Vay, şuna bak! Zaten donanımın gayet\nyerindeymiş, Bay Kahraman.{{0:4}}{{3:1:0601}}Tüm {{0:3:0000}}Korok Sınavı silah setini{{0:3:FFFF}} ödünç\nalmana gerek yok, o yüzden giriş ücretini\nyarı yarıya indiriyorum.\nYani giriş sadece {{0:3:0000}}10 rupi{{0:3:FFFF}} olacak!"
+    },
+    {
+      "label": "Talk_1013",
+      "en": "{{3:1:0600}}You can rent what you need from the\n{{0:3:0000}}Korok Trial weapon set{{0:3:FFFF}}. I'll take it back\nonce you're done.",
+      "tr": "{{3:1:0600}}{{0:3:0000}}Korok Sınavı silah setinden{{0:3:FFFF}} neye\nihtiyacın varsa kiralayabilirsin.\nİşin bitince geri alırım."
+    },
+    {
+      "label": "Talk_1014",
+      "en": "{{3:1:0A00}}Uh oh, Mr. Hero...{{5:1}}\nYou don't have enough rupees!",
+      "tr": "{{3:1:0A00}}Eyvah, Bay Kahraman...{{5:1}}\nYeterli rupin yok!"
+    },
+    {
+      "label": "Talk_1100",
+      "en": "{{3:1:0600}}Oops, I almost forgot! I need to collect\nthat gear you borrowed.\n\nI'll go ahead and take you back to the\nstart, too. Hold on tight!{{5:1}}\nYaaaa-hooooooeeeyyy!!!",
+      "tr": "{{3:1:0600}}Ups, neredeyse unutuyordum! Ödünç aldığın\nekipmanları geri almam lazım.\n\nSeni başlangıç noktasına da geri\ngötüreyim. Sıkı tutun!{{5:1}}\nYaaaa-huuuuuuuu!!!"
+    },
+    {
+      "label": "Talk_1101",
+      "en": "{{3:1:0600}}So, do you wanna give it another go?{{5:0}}\nI'll need {{0:3:0000}}20 rupees{{0:3:FFFF}} to cover the gear.{{1:4:020003000001}}",
+      "tr": "{{3:1:0600}}Ee, bir kez daha denemek ister misin?{{5:0}}\nEkipman için {{0:3:0000}}20 rupi{{0:3:FFFF}} gerekiyor.{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk_1102",
+      "en": "{{3:1:0600}}So, do you wanna give it another go?{{0:4}}With the weapon rental discount, that'll\nbe {{0:3:0000}}10 rupees{{0:3:FFFF}}.{{1:4:020003000001}}",
+      "tr": "{{3:1:0600}}Ee, bir kez daha denemek ister misin?{{0:4}}Silah kiralama indirimiyle sadece\n{{0:3:0000}}10 rupi{{0:3:FFFF}} tutacak.{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "I'm in!",
+      "tr": "Varım!"
+    },
+    {
+      "label": "0003",
+      "en": "I'll pass this time.",
+      "tr": "Bu sefer kalsın."
+    },
+    {
+      "label": "Talk_1103",
+      "en": "{{3:1:000B}}All right! {{5:0}}I'll just get us back to the start.{{0:4}}Aaaaand...{{5:1}}\nYaaaa-hooooooeeeyyy!!!",
+      "tr": "{{3:1:000B}}Harika! {{5:0}}Hemen başa dönelim.{{0:4}}Veeee...{{5:1}}\nYaaaa-huuuuuuuu!!!"
+    },
+    {
+      "label": "Talk_1104",
+      "en": "{{3:1:0000}}Oh, no problem.{{5:0}}\nSee you next time, Mr. Swordsman!",
+      "tr": "{{3:1:0000}}Aa, sorun değil.{{5:0}}\nBir dahaki sefere görüşürüz, Bay Kılıçlı!"
+    },
+    {
+      "label": "Talk_1105",
+      "en": "{{3:1:0000}}Aw, did you think I'd just leave you here?\nI'd never leave you hanging, Mr. Hero!\nLet's go back to the start!\nAaaaand...{{5:1}}\nYaaaa-hooooooeeeyyy!!!",
+      "tr": "{{3:1:0000}}Aa, seni burada bırakacağımı mı sandın?\nSeni asla yarı yolda bırakmam, Bay Kahraman!\nHaydi başlangıç noktasına dönelim!\nVeeee...{{5:1}}\nYaaaa-huuuuuuuu!!!"
+    },
+    {
+      "label": "Talk_1106",
+      "en": "{{3:1:0B0C}}Too bad, Mr. Hero.{{5:0}} We all fail from time\nto time.{{5:0}} Don't be too hard on yourself.",
+      "tr": "{{3:1:0B0C}}Tüh, Bay Kahraman.{{5:0}} Hepimiz ara sıra\nbaşarısız oluruz.{{5:0}} Canını sıkma."
+    },
+    {
+      "label": "Talk_1107",
+      "en": "{{3:1:0000}}If you wanna give it another shot, save\nup your rupees and come see me again!",
+      "tr": "{{3:1:0000}}Bir şans daha denemek istersen rupi\nbiriktirip yine gel!"
+    }
+  ]
+}

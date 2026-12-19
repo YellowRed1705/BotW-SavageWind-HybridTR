@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_HyrulePlainMini_Balloon.msbt",
+  "entries": [
+    {
+      "label": "QL_HyrulePlainMini_Balloon_Name",
+      "en": "Balloon Flight",
+      "tr": "Balon Uçuşu"
+    },
+    {
+      "label": "QL_HyrulePlainMini_Balloon_Desc",
+      "en": "You promised Shamae, the kid from the\nWoodland Stable, that you'd show her a\nsky filled with {{0:3:0000}}balloons{{0:3:FFFF}}.\n\nThe first step is to find things that serve\nas {{0:3:0000}}balloons{{0:3:FFFF}}, and then use them to lift\nthe barrels to delight Shamae.",
+      "tr": "Orman Ahırı'ndaki küçük Shamae'ye ona\n{{0:3:0000}}balonlarla{{0:3:FFFF}} dolu bir gökyüzü göstereceğine\nsöz verdin.\n\nİlk adım {{0:3:0000}}balon{{0:3:FFFF}} görevi görecek bir şeyler\nbulmak, sonra da Shamae'yi sevindirmek için\nfıçıları onlarla havalandırmak."
+    },
+    {
+      "label": "QL_HyrulePlainMini_Balloon_Finish",
+      "en": "With the ingenious use of {{0:3:0000}}Octo balloons{{0:3:FFFF}}, you\nkept your promise to Shamae.\n\nAs thanks, she gave you a star fragment.",
+      "tr": "{{0:3:0000}}Octo balonlarını{{0:3:FFFF}} akıllıca kullanarak\nShamae'ye verdiğin sözü tuttun.\n\nTeşekkür olarak sana bir yıldız parçası verdi."
+    }
+  ]
+}

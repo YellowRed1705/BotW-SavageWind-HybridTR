@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Hateno_SheikPad_PowerUp.msbt",
+  "entries": [
+    {
+      "label": "QL_Hateno_SheikPad_PowerUp_Name",
+      "en": "Slated for Upgrades",
+      "tr": "Tablet Güncellemesi"
+    },
+    {
+      "label": "QL_Hateno_SheikPad_PowerUp_Desc",
+      "en": "Purah has offered to help you out in exchange\nfor some {{0:3:0000}}ancient components{{0:3:FFFF}}.\n\nJust what are these ancient components?\nAnd who is {{0:3:0000}}Robbie{{0:3:FFFF}}? You'll have to ask Purah\nfor the answers.",
+      "tr": "Purah, bazı {{0:3:0000}}kadim parçalar{{0:3:FFFF}} karşılığında sana\nyardım etmeyi teklif etti.\n\nBu kadim parçalar da neyin nesi? Peki {{0:3:0000}}Robbie{{0:3:FFFF}}\nkim? Yanıtları Purah'ya sorman gerekecek."
+    },
+    {
+      "label": "QL_Hateno_SheikPad_PowerUp_Explain",
+      "en": "If you provide Purah with {{0:3:0000}}ancient components{{0:3:FFFF}},\nshe can use them to strengthen your runes.\n\nThe Sheikah Sensor takes {{0:3:0000}}three \nancient screws{{0:3:FFFF}}, Remote Bombs\nrequire {{0:3:0000}}three ancient shafts{{0:3:FFFF}}, and\nStasis needs {{0:3:0000}}three ancient cores{{0:3:FFFF}}.",
+      "tr": "Purah'ya {{0:3:0000}}kadim parçalar{{0:3:FFFF}} getirirsen bunları\nrünlerini güçlendirmek için kullanabilir.\n\nSheikah Sensörü için {{0:3:0000}}üç kadim vida{{0:3:FFFF}}, Kumandalı\nBombalar için {{0:3:0000}}üç kadim mil{{0:3:FFFF}}, Durağanlık içinse\n{{0:3:0000}}üç kadim çekirdek{{0:3:FFFF}} gerekiyor."
+    },
+    {
+      "label": "QL_Hateno_SheikPad_PowerUp_Finish",
+      "en": "Purah powered up your Sheikah Sensor,\nRemote Bombs, and Stasis!\n\nPurah claims that she's now pushed your\nrunes as far as they can go.",
+      "tr": "Purah; Sheikah Sensörünü, Kumandalı Bombaları\nve Durağanlığı güçlendirdi!\n\nPurah, rünlerini artık olabilecek en üst\ndüzeye çıkardığını söylüyor."
+    }
+  ]
+}

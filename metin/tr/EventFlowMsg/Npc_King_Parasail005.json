@@ -1,0 +1,30 @@
+{
+  "file": "EventFlowMsg/Npc_King_Parasail005.msbt",
+  "entries": [
+    {
+      "label": "Appear01",
+      "en": "{{3:1:0001}}With this, you have now acquired all of\nthe {{0:3:0200}}Spirit Orbs {{0:3:FFFF}}from the shrines on\nthis plateau.",
+      "tr": "{{3:1:0001}}Bununla birlikte bu platodaki\ntapınakların tüm {{0:3:0200}}Ruh Kürelerini{{0:3:FFFF}}\nelde etmiş oldun."
+    },
+    {
+      "label": "Appear02",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho! Extraordinary!",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho! Olağanüstü!"
+    },
+    {
+      "label": "Appear03",
+      "en": "{{3:1:0009}}That means...it is finally time.\n\n\nLink, it is finally time for me to\ntell you everything. {{5:2}}But first...",
+      "tr": "{{3:1:0009}}Bu demek oluyor ki... vakit nihayet geldi.\n\n\nLink, sana her şeyi anlatmamın vakti\ngeldi. {{5:2}}Ama önce..."
+    },
+    {
+      "label": "Appear04",
+      "en": "{{4:1:00CD}}Imagine an X on your map, with the four\nshrines as the end points. Find the spot\n{{0:3:0000}}where those lines intersect{{0:3:FFFF}}.{{5:1}}\nI shall wait for you there.",
+      "tr": "{{4:1:00CD}}Haritanda uç noktaları dört tapınak olan\nbir X hayal et. {{0:3:0000}}O çizgilerin kesiştiği\nnoktayı{{0:3:FFFF}} bul.{{5:1}}\nSeni orada bekliyor olacağım."
+    },
+    {
+      "label": "Appear05",
+      "en": "Do you understand?{{5:2}} Where two lines\nconnecting the shrines would cross...{{5:0}}\nThere...{{5:1}}I will...{{5:2}}be waiting...{{1:3:3C000000}}",
+      "tr": "Anladın mı?{{5:2}} Tapınakları birleştiren\niki çizginin kesiştiği yerde...{{5:0}}\nOrada...{{5:1}} seni...{{5:2}} bekliyor olacağım...{{1:3:3C000000}}"
+    }
+  ]
+}

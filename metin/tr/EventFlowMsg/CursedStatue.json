@@ -1,0 +1,15 @@
+{
+  "file": "EventFlowMsg/CursedStatue.msbt",
+  "entries": [
+    {
+      "label": "Talk08",
+      "en": "{{3:1:002A}}{{0:2:5000}}Stay away...{{5:2}}\nPlease... Do not come any closer...{{5:2}}{{0:2:6400}}",
+      "tr": "{{3:1:002A}}{{0:2:5000}}Uzak dur...{{5:2}}\nLütfen... Daha fazla yaklaşma...{{5:2}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0A15}}{{0:2:7D00}}Help me!{{5:0}} Heeeeelp meeeee!{{5:2}}\n\n\n{{3:1:0000}}{{4:1:11CD}}{{0:2:6400}}...Oh, you're not a monster. You're just\nyou.{{5:2}} I thought you were one of these\nimpertinent monsters for a moment...",
+      "tr": "{{3:1:0A15}}{{0:2:7D00}}İmdat!{{5:0}} İmdaaaat!{{5:2}}\n\n\n{{3:1:0000}}{{4:1:11CD}}{{0:2:6400}}...Ha, canavar değilmişsin. Sadece\nsenmişsin.{{5:2}} Bir an seni şu küstah\ncanavarlardan biri sandım..."
+    }
+  ]
+}

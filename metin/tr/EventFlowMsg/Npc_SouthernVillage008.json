@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage008.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Mommy, I'm hungry!{{5:1}}\nCan you cook some more food?",
+      "tr": "{{3:1:0000}}Anneciğim, karnım acıktı!{{5:1}}\nBiraz daha yemek pişirir misin?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0109}}I'm gonna go have dinner!{{5:1}}\nI wonder what it'll be tonight!",
+      "tr": "{{3:1:0109}}Akşam yemeği yemeye gidiyorum!{{5:1}}\nAcaba bu akşam ne var!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0709}}I'm gonna go have dinner!{{5:1}}\nTonight's dinner is {{0:3:0200}}seafood paella{{0:3:FFFF}}!",
+      "tr": "{{3:1:0709}}Akşam yemeği yemeye gidiyorum!{{5:1}}\nBu akşam yemekte {{0:3:0200}}deniz mahsullü paella{{0:3:FFFF}} var!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0700}}My mommy's food is the best!",
+      "tr": "{{3:1:0700}}Anneciğimin yemekleri dünyanın en güzeli!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0022}}I gotta go to sleep...{{5:1}}\nGood night.",
+      "tr": "{{3:1:0022}}Uyumaya gitmem lazım...{{5:1}}\nİyi geceler."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}I hope dinner is {{0:3:0200}}seafood paella{{0:3:FFFF}}!{{5:1}}\nIt's sooooo yummy!",
+      "tr": "{{3:1:0000}}Umarım akşam yemeğinde {{0:3:0200}}deniz mahsullü paella{{0:3:FFFF}}\nvardır!{{5:1}} O kadaaaar lezzetli ki!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0109}}I hope Mom cooks {{0:3:0200}}seafood paella{{0:3:FFFF}}\ntonight! {{5:1}}\n",
+      "tr": "{{3:1:0109}}Umarım annem bu akşam {{0:3:0200}}deniz mahsullü paella{{0:3:FFFF}}\npişirir!{{5:1}}\n"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0021}}Zzz... Zzz...",
+      "tr": "{{3:1:0021}}Zzz... Zzz..."
+    },
+    {
+      "label": "Near00",
+      "en": "Oookaaay...",
+      "tr": "Peeekii..."
+    },
+    {
+      "label": "Near01",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    }
+  ]
+}

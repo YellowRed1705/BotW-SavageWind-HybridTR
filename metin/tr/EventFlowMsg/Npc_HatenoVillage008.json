@@ -1,0 +1,365 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage008.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "The big wide world...",
+      "tr": "Uçsuz bucaksız dünya..."
+    },
+    {
+      "label": "near01",
+      "en": "Zzz... Clang... Zzz...",
+      "tr": "Zzz... Çınn... Zzz..."
+    },
+    {
+      "label": "near02",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "near03",
+      "en": "Oh!",
+      "tr": "Aa!"
+    },
+    {
+      "label": "near04",
+      "en": "Time to go home!",
+      "tr": "Eve gitme vakti!"
+    },
+    {
+      "label": "0000",
+      "en": "Let's play!",
+      "tr": "Hadi oynayalım!"
+    },
+    {
+      "label": "0001",
+      "en": "You look busy...",
+      "tr": "Meşgul görünüyorsun..."
+    },
+    {
+      "label": "0002",
+      "en": "Yeah...I am.",
+      "tr": "Evet... öyleyim."
+    },
+    {
+      "label": "0003",
+      "en": "No, not really.",
+      "tr": "Yok, pek sayılmaz."
+    },
+    {
+      "label": "0004",
+      "en": "Go ahead.",
+      "tr": "Buyur bak."
+    },
+    {
+      "label": "0005",
+      "en": "OK!",
+      "tr": "Tamam!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}What is it?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}Ne oldu?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A16}}Wow! {{5:0}}What is that? {{5:0}}Cool!",
+      "tr": "{{3:1:0A16}}Vay be! {{5:0}}O ne öyle? {{5:0}}Çok havalı!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0922}}I'm about to go to sleep.",
+      "tr": "{{3:1:0922}}Yatmak üzereyim."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0900}}But right now I have to look after my\nsister. Mom told me so...\n\n{{3:1:0601}}Mom said she had to talk with Amira{{5:0}}\nabout work, so she's too busy. She's\nalways over near the {{0:3:0200}}well{{0:3:FFFF}}...{{5:0}}\nMan, adults have it hard!",
+      "tr": "{{3:1:0900}}Ama şu an kardeşime göz kulak olmam\nlazım. Annem öyle tembihledi...\n\n{{3:1:0601}}Annem iş güç hakkında Amira'yla konuşması{{5:0}}\ngerektiğini, çok meşgul olduğunu söyledi.\nHep şu {{0:3:0200}}kuyunun{{0:3:FFFF}} orada duruyor...{{5:0}}\nVay be, yetişkinlerin işi de zor!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}That's right.{{5:0}} I'm in charge of looking\nafter my sister!",
+      "tr": "{{3:1:0000}}Aynen öyle.{{5:0}} Kardeşime bakma görevi\nbende!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0021}}Zzz... {{5:0}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz... {{5:0}}Zzz..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0021}}{{0:2:5000}}Huzzah...{{0:2:6400}} {{5:2}}{{0:2:5000}}I'll get you...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}Yaşasın...{{0:2:6400}} {{5:2}}{{0:2:5000}}Göstereceğim sana...{{0:2:6400}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0900}}Sorry! {{5:2}}Mom told me I have to play with\nmy sister while she's over at the {{0:3:0200}}well{{0:3:FFFF}}\nwith Amira talking about work stuff.",
+      "tr": "{{3:1:0900}}Kusura bakma! {{5:2}}Annem {{0:3:0200}}kuyunun{{0:3:FFFF}} başında\nAmira'yla iş güç konuşurken kardeşimi\noyalamamı tembihledi."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0922}}I'm going to sleep. {{5:0}}See ya tomorrow.",
+      "tr": "{{3:1:0922}}Uyumaya gidiyorum. {{5:0}}Yarın görüşürüz."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0A15}}Whoa! {{5:0}}What's that?\n",
+      "tr": "{{3:1:0A15}}Vay canına! {{5:0}}O ne öyle?\n"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0601}}Hey, mister. Did you come from the\nbig wide world?\n\nYou look like you're good with a bow and\nsword,{{5:1}} so you must be pretty strong.\nAre you strong or what?{{1:4:020003000002}}",
+      "tr": "{{3:1:0601}}Hey abi. O uçsuz bucaksız dünyadan mı\ngeldin?\n\nKılıç ve yay kullanmakta usta gibisin,{{5:1}} epey\ngüçlü olmalısın.\nGerçekten güçlü müsün?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{0:2:7D00}}{{3:1:0A15}}Hrm? {{5:2}}Oh?!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A15}}Hım? {{5:2}}Aa?!{{0:2:6400}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0701}}So cool! {{5:0}}Let me see!{{1:10:040001CD}}",
+      "tr": "{{3:1:0701}}Çok havalı! {{5:0}}Göster bana!{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0601}}Wow! I saw one just like that in a book!\n\n\n{{3:1:0000}}Thanks for lettin' me see! {{5:0}}Take this as a\nthank you!",
+      "tr": "{{3:1:0601}}Vay be! Bir kitapta tıpkı bunun gibisini\ngörmüştüm!\n\n{{3:1:0000}}Gösterdiğin için sağ ol! {{5:0}}Teşekkür olarak\nbunu al bakalım!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0601}}No worries!{{5:0}}\n\n\nMy gramps told me to \"give it to the\nperson that teaches you how to fight.\"{{5:0}}\nClose enough!",
+      "tr": "{{3:1:0601}}Lafı bile olmaz!{{5:0}}\n\n\nDedem bana, \"Bunu sana dövüşmeyi öğreten\nkişiye ver,\" demişti.{{5:0}}\nSayılır işte!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}The next one!\n\n\n{{3:1:0B00}}What should I...{{5:2}}\nHrm... {{5:2}}Ummm...\n\n{{0:2:7D00}}{{3:1:0701}}GOT IT!{{0:2:6400}}",
+      "tr": "{{3:1:0001}}Sıradaki gelsin!\n\n\n{{3:1:0B00}}Neyi istesem...{{5:2}}\nHım... {{5:2}}Şeeey...\n\n{{0:2:7D00}}{{3:1:0701}}BULDUM!{{0:2:6400}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}I've seen it in books, but never in real\nlife before! If you find it, please let me\nsee it!",
+      "tr": "{{3:1:0000}}Kitaplarda gördüm ama gerçeğini daha önce\nhiç görmedim! Eğer bulursan ne olur\nbana da göster!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0003}}Hey!",
+      "tr": "{{3:1:0003}}Hey!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}I bet you can use all sorts of different\nweapons, right?\n\nSooo...{{5:0}} Do you wanna help a kid's\ndream come true?\n\nMy gramps is dead now, but when he\nwas alive, he loved weapons. {{5:1}}Though he\nnever got to see all the ones he wanted.\nSo you bring me weapons and show\n'em to me, {{5:0}}and then I can tell gramps\nabout 'em when I meet him again!{{1:10:050001CD}}\n{{3:1:0700}}Yeahhh! {{5:0}}I knew you'd do it!\n\n\n{{3:1:0B01}}Hmm, where should we start?",
+      "tr": "{{3:1:0001}}Bahse girerim her türden silahı ustalıkla\nkullanabiliyorsundur, değil mi?\n\nŞeeey...{{5:0}} Bir çocuğun hayalini gerçekleştirmeye\nyardım etmek ister misin?\n\nDedem artık hayatta değil ama yaşarken\nsilahlara bayılırdı. {{5:1}}Gerçi görmek istediği\nsilahların hepsini göremedi.\nSen bana silahları getirip gösterirsin,{{5:0}}\nben de dedemle tekrar kavuştuğumda ona\nhepsini tek tek anlatırım!{{1:10:050001CD}}\n{{3:1:0700}}İşte buuu! {{5:0}}Kabul edeceğini biliyordum!\n\n\n{{3:1:0B01}}Hım, nereden başlasak acaba?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Hey! You here to show me that weapon?\n\n\n{{3:1:0B00}}I can't see anything from down here! {{5:0}}\nCan you get off the horse and show me?",
+      "tr": "{{3:1:0001}}Hey! O silahı bana göstermeye mi geldin?\n\n\n{{3:1:0B00}}Buradan aşağıdan hiçbir şey göremiyorum ki!{{5:0}}\nAttan inip öyle gösterir misin?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{0:2:7D00}}{{3:1:0716}}Wow!{{5:2}} It's exactly like the one \nin the books!{{0:2:6400}}\n",
+      "tr": "{{0:2:7D00}}{{3:1:0716}}Vay be!{{5:2}} Tıpkı kitaplardakinin\naynısı!{{0:2:6400}}\n"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0716}}{{0:2:7D00}}Wow! {{5:2}}It's the real thing!{{0:2:6400}}{{5:2}}\nI've GOTTA tell Gramps about this one!",
+      "tr": "{{3:1:0716}}{{0:2:7D00}}Vay be! {{5:2}}Hakikisi hem de!{{0:2:6400}}{{5:2}}\nBunu dedeme KESİN anlatmalıyım!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{0:2:7D00}}{{3:1:0700}}Wow! {{5:0}}So awesome! {{5:2}}So cool!{{0:2:6400}}\n\n\nGramps will flip when he hears\nI saw this!",
+      "tr": "{{0:2:7D00}}{{3:1:0700}}Vay canına! {{5:0}}Muhteşem! {{5:2}}Çok havalı!{{0:2:6400}}\n\n\nBunu gördüğümü duyunca dedem havalara\nuçacak!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:2:7D00}}{{3:1:070A}}Whoooa! {{5:2}}The real thing is really\nthe real deal!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:070A}}Vaaay! {{5:2}}Gerçeği hakikaten bambaşkaymış!{{0:2:6400}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{0:2:7D00}}{{3:1:0A16}}Wow! {{5:2}}It's even more amazing\nthan I ever imagined!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A16}}Vay be! {{5:2}}Hayal ettiğimden bile kat kat\nmuhteşem!{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{0:2:7D00}}{{3:1:070A}}Whoooa! {{5:0}}Looks strong!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:070A}}Vaaay! {{5:0}}Çok güçlü görünüyor!{{0:2:6400}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0601}}Thanks! Here's a token of my thanks!",
+      "tr": "{{3:1:0601}}Sağ ol! Bu da benden sana teşekkür hediyesi!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0601}}Thank you!{{5:0}} Take this as a token\nof my thanks!",
+      "tr": "{{3:1:0601}}Teşekkür ederim!{{5:0}} Teşekkürümün nişanesi\nolarak bunu kabul et!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0601}}Don't be so modest!{{5:0}}\n\n\nI got it from my grandpa,{{5:0}} so think of it\nas a thank-you from him!",
+      "tr": "{{3:1:0601}}Bu kadar alçakgönüllü olma!{{5:0}}\n\n\nBana dedemden kalmıştı,{{5:0}} onun teşekkür\nhediyesi gibi düşün!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0601}}That was from my grandpa. He always\nsaid,{{5:0}} \"Give it to the one who can show\nyou the real deal.\"{{5:0}}\nSo don't worry about it!",
+      "tr": "{{3:1:0601}}Dedemden yadigardı. Hep,{{5:0}} \"Bunu sana\ngerçeğini gösterebilen kişiye ver,\" derdi.{{5:0}}\nHiç dert etme yani!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}All right, the next weapon I wanna\nsee is...\n\n{{3:1:0B00}}What was it...{{5:2}} Um...\n\n\n{{3:1:0701}}Oh, yes! That one! {{5:2}}That one! ",
+      "tr": "{{3:1:0001}}Pekala, görmek istediğim sıradaki silah...\n\n\n{{3:1:0B00}}Neydi o...{{5:2}} Şey...\n\n\n{{3:1:0701}}Ha, evet! İşte o! {{5:2}}Tam olarak o!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}All right, next!\n\n\n{{3:1:0B00}}Grandpa said he wanted to see...{{5:0}}\nWhat was it again? {{5:1}}Um...\n\n{{3:1:0701}}Oh! {{5:0}}I remember now!{{5:2}} All right...",
+      "tr": "{{3:1:0001}}Pekala, sıradaki!\n\n\n{{3:1:0B00}}Dedemin görmek istediği...{{5:0}}\nNeydi adı? {{5:1}}Şey...\n\n{{3:1:0701}}Ha! {{5:0}}Şimdi hatırladım!{{5:2}} Pekala..."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}Grandpa said you can't find those{{5:0}}\naround here.\n\nIf you get ahold of one, let me see it!",
+      "tr": "{{3:1:0000}}Dedem bunlardan bu civarda{{5:0}}\nbulunmadığını söylemişti.\n\nEline bir tane geçerse bana göster!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0000}}So...{{5:0}}when my grandpa was young,{{5:0}}\nhe looked for it but couldn't find it.\nSo please!{{5:2}}\nIf you find it, please let me see it!",
+      "tr": "{{3:1:0000}}Şey... {{5:0}}dedem gençken{{5:0}} onu çok aramış\nama bir türlü bulamamış.\nO yüzden ne olur!{{5:2}}\nEğer bulursan lütfen bana göster!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0701}}Nice! Nice!{{5:2}} Let me see, let me see!{{1:10:040001CD}}",
+      "tr": "{{3:1:0701}}Süper! Süper!{{5:2}} Göster bakalım, göster!{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0701}}You remembered our promise!{{5:1}}\nThanks! Let me see! {{1:10:040001CD}}",
+      "tr": "{{3:1:0701}}Sözümüzü unutmamışsın!{{5:1}}\nSağ ol! Bakayım şuna! {{1:10:040001CD}}"
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0609}}Have you heard of the {{0:3:0200}}traveler's sword{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}{{0:3:0200}}Gezgin Kılıcı'nı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk103",
+      "en": "{{3:1:0609}}Have you heard of the {{0:3:0200}}fire rod{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}{{0:3:0200}}Ateş Asası'nı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk106",
+      "en": "{{3:1:0609}}Have you heard of the {{0:3:0200}}Moblin club{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}{{0:3:0200}}Moblin Sopası'nı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk107",
+      "en": "{{3:1:0609}}Have you heard of the {{0:3:0200}}duplex bow{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}{{0:3:0200}}Çift Atışlı Yay'ı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk113",
+      "en": "{{3:1:0609}}Have you heard of the {{0:3:0200}}windcleaver{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}{{0:3:0200}}Rüzgaryaran'ı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk116",
+      "en": "{{3:1:0609}}Have you ever heard of an\n{{0:3:0200}}ancient battle axe+{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}Hiç {{0:3:0200}}Kadim Savaş Baltası+{{0:3:FFFF}} diye bir şey\nduymuş muydun?"
+    },
+    {
+      "label": "talk117",
+      "en": "{{3:1:0609}}Have you heard of the {{0:3:0200}}frostspear{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}{{0:3:0200}}Buz Mızrağı'nı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk119",
+      "en": "{{3:1:0609}}So, have you heard of the\n{{0:3:0200}}ancient short sword{{0:3:FFFF}}?",
+      "tr": "{{3:1:0609}}Peki, {{0:3:0200}}Kadim Kısa Kılıç'ı{{0:3:FFFF}} duymuş muydun?"
+    },
+    {
+      "label": "talk121",
+      "en": "{{3:1:0001}}Thanks for showing me so many things!{{5:0}}\nI'm sure my grandpa is super happy...\nwherever he is! {{5:0}}Bye!",
+      "tr": "{{3:1:0001}}Bana bunca şeyi gösterdiğin için çok sağ ol!{{5:0}}\nDedem de her neredeyse mutluluktan\nhavalara uçuyordur eminim! {{5:0}}Güle güle!"
+    },
+    {
+      "label": "talk200",
+      "en": "{{3:1:0610}}Isn't that{{5:0}} the {{0:3:0200}}traveler's sword{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o{{5:0}} {{0:3:0200}}Gezgin Kılıcı{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk203",
+      "en": "{{3:1:0610}}Isn't that{{5:0}} the {{0:3:0200}}fire rod{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o{{5:0}} {{0:3:0200}}Ateş Asası{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk206",
+      "en": "{{3:1:0610}}Isn't that{{5:0}} the {{0:3:0200}}Moblin club{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o{{5:0}} {{0:3:0200}}Moblin Sopası{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk207",
+      "en": "{{3:1:0610}}Isn't that{{5:0}} the {{0:3:0200}}duplex bow{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o{{5:0}} {{0:3:0200}}Çift Atışlı Yay{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk213",
+      "en": "{{3:1:0610}}Isn't that{{5:0}} the {{0:3:0200}}windcleaver{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o{{5:0}} {{0:3:0200}}Rüzgaryaran{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk216",
+      "en": "{{3:1:0610}}Isn't that...{{5:0}}an {{0:3:0200}}ancient battle axe+{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o... {{5:0}}bir {{0:3:0200}}Kadim Savaş Baltası+{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk217",
+      "en": "{{3:1:0610}}Isn't that{{5:0}} the {{0:3:0200}}frostspear{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o{{5:0}} {{0:3:0200}}Buz Mızrağı{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk219",
+      "en": "{{3:1:0610}}Isn't that...the {{0:3:0200}}ancient short sword{{0:3:FFFF}}?",
+      "tr": "{{3:1:0610}}Yoksa o... {{0:3:0200}}Kadim Kısa Kılıç{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "talk300",
+      "en": "{{3:1:000B}}If you find a {{0:3:0200}}traveler's sword{{0:3:FFFF}}, please let\nme see it! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Gezgin Kılıcı{{0:3:FFFF}} bulursan ne olur bana\ngöster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk303",
+      "en": "{{3:1:000B}}If you find a {{0:3:0200}}fire rod{{0:3:FFFF}}, please let me see\nit! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Ateş Asası{{0:3:FFFF}} bulursan ne olur bana\ngöster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk306",
+      "en": "{{3:1:000B}}If you find a {{0:3:0200}}Moblin club{{0:3:FFFF}}, please let me\nsee it! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Moblin Sopası{{0:3:FFFF}} bulursan ne olur bana\ngöster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk307",
+      "en": "{{3:1:000B}}If you find a {{0:3:0200}}duplex bow{{0:3:FFFF}}, please let\nme see it! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Çift Atışlı Yay{{0:3:FFFF}} bulursan ne olur bana\ngöster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk313",
+      "en": "{{3:1:000B}}If you find a {{0:3:0200}}windcleaver{{0:3:FFFF}}, please let\nme see it! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Rüzgaryaran{{0:3:FFFF}} bulursan ne olur bana\ngöster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk316",
+      "en": "{{3:1:000B}}If you find an {{0:3:0200}}ancient battle axe+{{0:3:FFFF}}, please\nlet me see it! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Kadim Savaş Baltası+{{0:3:FFFF}} bulursan ne olur\nbana göster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk317",
+      "en": "{{3:1:000B}}If you find a {{0:3:0200}}frostspear{{0:3:FFFF}}, please let me\nsee it! That would be so cool!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Buz Mızrağı{{0:3:FFFF}} bulursan ne olur bana\ngöster! Çok havalı olurdu!"
+    },
+    {
+      "label": "talk319",
+      "en": "{{3:1:000B}}If you find an {{0:3:0200}}ancient short sword{{0:3:FFFF}},\nplease let me see it! Please, please!",
+      "tr": "{{3:1:000B}}Bir {{0:3:0200}}Kadim Kısa Kılıç{{0:3:FFFF}} bulursan ne olur\nbana göster! Ne olur, ne olur!"
+    }
+  ]
+}

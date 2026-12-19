@@ -1,0 +1,3005 @@
+{
+  "file": "ActorType/Item.msbt",
+  "entries": [
+    {
+      "label": "PutRupee_Name",
+      "en": "Green Rupee",
+      "tr": "Yeşil Rupi"
+    },
+    {
+      "label": "PutRupee_Desc",
+      "en": "A single rupee. Its soft green glow puts a\nsmile on your face.",
+      "tr": "Tek bir rupi. Yumuşak yeşil ışıltısı\nyüzünde bir gülümseme oluşturur."
+    },
+    {
+      "label": "PutRupee_Blue_Name",
+      "en": "Blue Rupee",
+      "tr": "Mavi Rupi"
+    },
+    {
+      "label": "PutRupee_Blue_Desc",
+      "en": "Five rupees. Its shiny blue facets make you\nweak in the knees.",
+      "tr": "Beş rupi. Parlak mavi yüzeyleri\ndizlerinin bağını çözer."
+    },
+    {
+      "label": "PutRupee_Red_Name",
+      "en": "Red Rupee",
+      "tr": "Kırmızı Rupi"
+    },
+    {
+      "label": "PutRupee_Red_Desc",
+      "en": "20 rupees. Its red luster tickles your\nheartstrings. ",
+      "tr": "20 rupi. Kırmızı parıltısı\nyüreğini kıpır kıpır eder."
+    },
+    {
+      "label": "PutRupee_Purple_Name",
+      "en": "Purple Rupee",
+      "tr": "Mor Rupi"
+    },
+    {
+      "label": "PutRupee_Purple_Desc",
+      "en": "50 rupees. Its violet glow fills your heart with\ngenerosity.",
+      "tr": "50 rupi. Menekşe ışıltısı kalbini\ncömertlikle doldurur."
+    },
+    {
+      "label": "PutRupee_Silver_Name",
+      "en": "Silver Rupee",
+      "tr": "Gümüş Rupi"
+    },
+    {
+      "label": "PutRupee_Silver_Desc",
+      "en": "100 rupees. Its dazzling silver light reflects\nyour beaming smile.",
+      "tr": "100 rupi. Göz kamaştıran gümüş ışığı\niçten gülümsemeni yansıtır."
+    },
+    {
+      "label": "PutRupee_Gold_Name",
+      "en": "Gold Rupee",
+      "tr": "Altın Rupi"
+    },
+    {
+      "label": "PutRupee_Gold_Desc",
+      "en": "300 rupees! Its radiant golden shine\nilluminates your soul.",
+      "tr": "300 rupi! Işıl ışıl altın parıltısı\nruhunu aydınlatır."
+    },
+    {
+      "label": "Obj_ArrowBundle_A_02_Name",
+      "en": "Arrow x10",
+      "tr": "Ok x10"
+    },
+    {
+      "label": "Obj_ArrowBundle_A_02_Desc",
+      "en": "A bundle of 10 common arrows.\nThe shafts of these arrows were carved from\nthe wood of a sturdy tree.",
+      "tr": "10 sıradan oktan oluşan bir demet.\nBu okların gövdeleri sağlam bir ağacın\nodunundan oyulmuştur."
+    },
+    {
+      "label": "Obj_ArrowBundle_A_02_PictureBook",
+      "en": "A bundle of 10 common arrows.\nThe shafts of these arrows were carved from\nthe wood of a sturdy tree.",
+      "tr": "10 sıradan oktan oluşan bir demet.\nBu okların gövdeleri sağlam bir ağacın\nodunundan oyulmuştur."
+    },
+    {
+      "label": "Obj_ArrowBundle_A_01_Name",
+      "en": "Arrow x5",
+      "tr": "Ok x5"
+    },
+    {
+      "label": "Obj_ArrowBundle_A_01_Desc",
+      "en": "A bundle of five common arrows.\nThe shafts of these arrows were carved from\nthe wood of a sturdy tree.",
+      "tr": "Beş sıradan oktan oluşan bir demet.\nBu okların gövdeleri sağlam bir ağacın\nodunundan oyulmuştur."
+    },
+    {
+      "label": "Obj_ArrowBundle_A_01_PictureBook",
+      "en": "A bundle of five common arrows.\nThe shafts of these arrows were carved from\nthe wood of a sturdy tree.",
+      "tr": "Beş sıradan oktan oluşan bir demet.\nBu okların gövdeleri sağlam bir ağacın\nodunundan oyulmuştur."
+    },
+    {
+      "label": "Obj_ArrowBundle_A_10_Name",
+      "en": "Arrow x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Ok x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Obj_ArrowBundle_A_10_Desc",
+      "en": "A common arrow. Its shaft was carved from\nthe wood of a sturdy tree.",
+      "tr": "Sıradan bir ok. Gövdesi sağlam bir\nağacın odunundan oyulmuştur."
+    },
+    {
+      "label": "Obj_ArrowBundle_A_10_PictureBook",
+      "en": "A common arrow. Its shaft was carved from\nthe wood of a sturdy tree.",
+      "tr": "Sıradan bir ok. Gövdesi sağlam bir\nağacın odunundan oyulmuştur."
+    },
+    {
+      "label": "Obj_FireArrow_A_03_Name",
+      "en": "Fire Arrow x5",
+      "tr": "Ateş Oku x5"
+    },
+    {
+      "label": "Obj_FireArrow_A_03_Desc",
+      "en": "A bundle of five fire arrows.\nFire arrows break apart on impact,\nigniting objects in the immediate area.\nIncredibly effective against cold things.",
+      "tr": "Beş ateş okundan oluşan bir demet.\nAteş okları çarpınca parçalanarak yakın\nçevredeki nesneleri tutuşturur.\nSoğuk hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_FireArrow_A_03_PictureBook",
+      "en": "A bundle of five fire arrows.\nFire arrows break apart on impact,\nigniting objects in the immediate area.\nIncredibly effective against cold things.",
+      "tr": "Beş ateş okundan oluşan bir demet.\nAteş okları çarpınca parçalanarak yakın\nçevredeki nesneleri tutuşturur.\nSoğuk hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_FireArrow_A_02_Name",
+      "en": "Fire Arrow x10",
+      "tr": "Ateş Oku x10"
+    },
+    {
+      "label": "Obj_FireArrow_A_02_Desc",
+      "en": "A bundle of 10 fire arrows.\nFire arrows break apart on impact,\nigniting objects in the immediate area.\nIncredibly effective against cold things.",
+      "tr": "10 ateş okundan oluşan bir demet.\nAteş okları çarpınca parçalanarak yakın\nçevredeki nesneleri tutuşturur.\nSoğuk hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_FireArrow_A_02_PictureBook",
+      "en": "A bundle of 10 fire arrows.\nFire arrows break apart on impact,\nigniting objects in the immediate area.\nIncredibly effective against cold things.",
+      "tr": "10 ateş okundan oluşan bir demet.\nAteş okları çarpınca parçalanarak yakın\nçevredeki nesneleri tutuşturur.\nSoğuk hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_IceArrow_A_03_Name",
+      "en": "Ice Arrow x5",
+      "tr": "Buz Oku x5"
+    },
+    {
+      "label": "Obj_IceArrow_A_03_Desc",
+      "en": "A bundle of five ice arrows.\nIce arrows break apart on impact,\nfreezing objects in the immediate area.\nIncredibly effective against hot things.",
+      "tr": "Beş buz okundan oluşan bir demet.\nBuz okları çarpınca parçalanarak yakın\nçevredeki nesneleri dondurur.\nSıcak hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_IceArrow_A_03_PictureBook",
+      "en": "A bundle of five ice arrows.\nIce arrows break apart on impact,\nfreezing objects in the immediate area.\nIncredibly effective against hot things.",
+      "tr": "Beş buz okundan oluşan bir demet.\nBuz okları çarpınca parçalanarak yakın\nçevredeki nesneleri dondurur.\nSıcak hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_IceArrow_A_02_Name",
+      "en": "Ice Arrow x10",
+      "tr": "Buz Oku x10"
+    },
+    {
+      "label": "Obj_IceArrow_A_02_Desc",
+      "en": "A bundle of 10 ice arrows.\nIce arrows break apart on impact,\nfreezing objects in the immediate area.\nIncredibly effective against hot things.",
+      "tr": "10 buz okundan oluşan bir demet.\nBuz okları çarpınca parçalanarak yakın\nçevredeki nesneleri dondurur.\nSıcak hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_IceArrow_A_02_PictureBook",
+      "en": "A bundle of 10 ice arrows.\nIce arrows break apart on impact,\nfreezing objects in the immediate area.\nIncredibly effective against hot things.",
+      "tr": "10 buz okundan oluşan bir demet.\nBuz okları çarpınca parçalanarak yakın\nçevredeki nesneleri dondurur.\nSıcak hedeflere karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_ElectricArrow_A_03_Name",
+      "en": "Shock Arrow x5",
+      "tr": "Elektrik Oku x5"
+    },
+    {
+      "label": "Obj_ElectricArrow_A_03_Desc",
+      "en": "A bundle of five shock arrows.\nShock arrows break apart on impact,\nchanneling electricity into nearby objects.\nVery effective against metals and moisture.",
+      "tr": "Beş elektrik okundan oluşan bir demet.\nElektrik okları çarpınca parçalanarak yakın\nnesnelere elektrik yayar.\nMetal ve neme karşı çok etkilidir."
+    },
+    {
+      "label": "Obj_ElectricArrow_A_03_PictureBook",
+      "en": "A bundle of five shock arrows.\nShock arrows break apart on impact,\nchanneling electricity into nearby objects.\nVery effective against metals and moisture.",
+      "tr": "Beş elektrik okundan oluşan bir demet.\nElektrik okları çarpınca parçalanarak yakın\nnesnelere elektrik yayar.\nMetal ve neme karşı çok etkilidir."
+    },
+    {
+      "label": "Obj_ElectricArrow_A_02_Name",
+      "en": "Shock Arrow x10",
+      "tr": "Elektrik Oku x10"
+    },
+    {
+      "label": "Obj_ElectricArrow_A_02_Desc",
+      "en": "A bundle of 10 shock arrows.\nShock arrows break apart on impact,\nchanneling electricity into nearby objects.\nVery effective against metals and moisture.",
+      "tr": "10 elektrik okundan oluşan bir demet.\nElektrik okları çarpınca parçalanarak yakın\nnesnelere elektrik yayar.\nMetal ve neme karşı çok etkilidir."
+    },
+    {
+      "label": "Obj_ElectricArrow_A_02_PictureBook",
+      "en": "A bundle of 10 shock arrows.\nShock arrows break apart on impact,\nchanneling electricity into nearby objects.\nVery effective against metals and moisture.",
+      "tr": "10 elektrik okundan oluşan bir demet.\nElektrik okları çarpınca parçalanarak yakın\nnesnelere elektrik yayar.\nMetal ve neme karşı çok etkilidir."
+    },
+    {
+      "label": "Obj_BombArrow_A_02_Name",
+      "en": "Bomb Arrow x5",
+      "tr": "Bomba Oku x5"
+    },
+    {
+      "label": "Obj_BombArrow_A_02_Desc",
+      "en": "A bundle of five bomb arrows.\nThe explosive powder packed into the tips\nof these arrows ignites on impact, dealing\nbig damage to anything caught in the blast.",
+      "tr": "Beş bomba okundan oluşan bir demet.\nUçlarına doldurulmuş patlayıcı barut\nçarpınca ateşlenir ve patlamaya yakalanan\nher şeye büyük hasar verir."
+    },
+    {
+      "label": "Obj_BombArrow_A_02_PictureBook",
+      "en": "A bundle of five bomb arrows.\nThe explosive powder packed into the tips\nof these arrows ignites on impact, dealing\nbig damage to anything caught in the blast.",
+      "tr": "Beş bomba okundan oluşan bir demet.\nUçlarına doldurulmuş patlayıcı barut\nçarpınca ateşlenir ve patlamaya yakalanan\nher şeye büyük hasar verir."
+    },
+    {
+      "label": "Obj_BombArrow_A_10_Name",
+      "en": "Bomb Arrow x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Bomba Oku x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Obj_BombArrow_A_10_Desc",
+      "en": "A powerful arrow designed to destroy\nmonsters. The explosive powder packed into\nthe tip ignites on impact, dealing massive\ndamage to anything caught in the blast.",
+      "tr": "Canavarları yok etmek için tasarlanmış\ngüçlü bir ok. Ucuna doldurulmuş patlayıcı\nbarut çarpınca ateşlenir ve patlamaya\nyakalanan her şeye muazzam hasar verir."
+    },
+    {
+      "label": "Obj_BombArrow_A_03_Name",
+      "en": "Bomb Arrow x10",
+      "tr": "Bomba Oku x10"
+    },
+    {
+      "label": "Obj_BombArrow_A_03_Desc",
+      "en": "A bundle of 10 bomb arrows.\nThe explosive powder packed into the tips\nof these arrows ignites on impact, dealing\nbig damage to anything caught in the blast.",
+      "tr": "10 bomba okundan oluşan bir demet.\nUçlarına doldurulmuş patlayıcı barut\nçarpınca ateşlenir ve patlamaya yakalanan\nher şeye büyük hasar verir."
+    },
+    {
+      "label": "Obj_BombArrow_A_03_PictureBook",
+      "en": "A bundle of 10 bomb arrows.\nThe explosive powder packed into the tips\nof these arrows ignites on impact, dealing\nbig damage to anything caught in the blast.",
+      "tr": "10 bomba okundan oluşan bir demet.\nUçlarına doldurulmuş patlayıcı barut\nçarpınca ateşlenir ve patlamaya yakalanan\nher şeye büyük hasar verir."
+    },
+    {
+      "label": "Obj_BombArrow_A_04_Name",
+      "en": "Bomb Arrow x20",
+      "tr": "Bomba Oku x20"
+    },
+    {
+      "label": "Obj_BombArrow_A_04_Desc",
+      "en": "A bundle of 20 bomb arrows.\nThe explosive powder packed into the tips\nof these arrows ignites on impact, dealing\nbig damage to anything caught in the blast.",
+      "tr": "20 bomba okundan oluşan bir demet.\nUçlarına doldurulmuş patlayıcı barut\nçarpınca ateşlenir ve patlamaya yakalanan\nher şeye büyük hasar verir."
+    },
+    {
+      "label": "Obj_BombArrow_A_04_PictureBook",
+      "en": "A bundle of 20 bomb arrows.\nThe explosive powder packed into the tips\nof these arrows ignites on impact, dealing\nbig damage to anything caught in the blast.",
+      "tr": "20 bomba okundan oluşan bir demet.\nUçlarına doldurulmuş patlayıcı barut\nçarpınca ateşlenir ve patlamaya yakalanan\nher şeye büyük hasar verir."
+    },
+    {
+      "label": "Obj_AncientArrow_C_01_Name",
+      "en": "Ancient Arrow x3",
+      "tr": "Kadim Ok x3"
+    },
+    {
+      "label": "Obj_AncientArrow_C_01_Desc",
+      "en": "A bundle of three ancient arrows.\nDaggers created using ancient technology\nhave been repurposed for use as arrows.\nExtremely effective against Guardians.",
+      "tr": "Üç kadim oktan oluşan bir demet.\nKadim teknolojiyle üretilen hançerler\nok olarak kullanılmak üzere uyarlanmıştır.\nMuhafızlara karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_AncientArrow_C_01_PictureBook",
+      "en": "A bundle of three ancient arrows.\nDaggers created using ancient technology\nhave been repurposed for use as arrows.\nExtremely effective against Guardians.",
+      "tr": "Üç kadim oktan oluşan bir demet.\nKadim teknolojiyle üretilen hançerler\nok olarak kullanılmak üzere uyarlanmıştır.\nMuhafızlara karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_AncientArrow_B_01_Name",
+      "en": "Ancient Arrow x5",
+      "tr": "Kadim Ok x5"
+    },
+    {
+      "label": "Obj_AncientArrow_B_01_Desc",
+      "en": "A bundle of five ancient arrows.\nDaggers created using ancient technology\nhave been repurposed for use as arrows.\nExtremely effective against Guardians.",
+      "tr": "Beş kadim oktan oluşan bir demet.\nKadim teknolojiyle üretilen hançerler\nok olarak kullanılmak üzere uyarlanmıştır.\nMuhafızlara karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_AncientArrow_B_01_PictureBook",
+      "en": "A bundle of five ancient arrows.\nDaggers created using ancient technology\nhave been repurposed for use as arrows.\nExtremely effective against Guardians.",
+      "tr": "Beş kadim oktan oluşan bir demet.\nKadim teknolojiyle üretilen hançerler\nok olarak kullanılmak üzere uyarlanmıştır.\nMuhafızlara karşı son derece etkilidir."
+    },
+    {
+      "label": "Obj_FireWoodBundle_Name",
+      "en": "Wood",
+      "tr": "Odun"
+    },
+    {
+      "label": "Obj_FireWoodBundle_Desc",
+      "en": "A portable bundle of wood. You can use this\nto make a campfire if you have something to\nlight it.",
+      "tr": "Taşınabilir bir demet odun. Tutuşturacak\nbir şeyin varsa bununla kamp ateşi\nyakabilirsin."
+    },
+    {
+      "label": "Obj_Photo_Other_Name",
+      "en": "Other Picture",
+      "tr": "Diğer Fotoğraf"
+    },
+    {
+      "label": "Obj_Photo_Other_Desc",
+      "en": "A picture of an exciting subject, such as a \ntreasure chest or ore.",
+      "tr": "Hazine sandığı ya da maden gibi ilgi\nçekici bir nesnenin fotoğrafı."
+    },
+    {
+      "label": "Obj_Photo_BossEnemy_Name",
+      "en": "Elite Enemy Picture",
+      "tr": "Seçkin Düşman Fotoğrafı"
+    },
+    {
+      "label": "Obj_Photo_BossEnemy_Desc",
+      "en": "A picture of a powerful monster that at one\ntime stood in your way.",
+      "tr": "Bir zamanlar yoluna çıkmış güçlü bir\ncanavarın fotoğrafı."
+    },
+    {
+      "label": "Obj_Photo_Animal_Name",
+      "en": "Fauna Picture",
+      "tr": "Canlı Fotoğrafı"
+    },
+    {
+      "label": "Obj_Photo_Animal_Desc",
+      "en": "A picture of an animal, bird, fish, or insect.",
+      "tr": "Bir hayvan, kuş, balık ya da böceğin\nfotoğrafı."
+    },
+    {
+      "label": "Obj_Photo_Material_Name",
+      "en": "Material Picture",
+      "tr": "Malzeme Fotoğrafı"
+    },
+    {
+      "label": "Obj_Photo_Material_Desc",
+      "en": "A picture of a cooking ingredient, such as an\napple or a mushroom.",
+      "tr": "Elma ya da mantar gibi bir yemek\nmalzemesinin fotoğrafı."
+    },
+    {
+      "label": "Obj_Photo_Weapon_Name",
+      "en": "Weapon Picture",
+      "tr": "Silah Fotoğrafı"
+    },
+    {
+      "label": "Obj_Photo_Weapon_Desc",
+      "en": "A picture of a battle-tested weapon, such as\na sword, spear, or bow.",
+      "tr": "Kılıç, mızrak ya da yay gibi savaşta\nsınanmış bir silahın fotoğrafı."
+    },
+    {
+      "label": "Obj_Photo_Enemy_Name",
+      "en": "Enemy Picture",
+      "tr": "Düşman Fotoğrafı"
+    },
+    {
+      "label": "Obj_Photo_Enemy_Desc",
+      "en": "A picture of one of the various monsters that\ncan be found throughout Hyrule.",
+      "tr": "Hyrule'un dört bir yanında rastlanan\nçeşitli canavarlardan birinin fotoğrafı."
+    },
+    {
+      "label": "Obj_HeroSoul_Zora_Name",
+      "en": "Mipha's Grace",
+      "tr": "Mipha'nın Lütfu"
+    },
+    {
+      "label": "Obj_HeroSoul_Zora_Desc",
+      "en": "A restorative power born from the spirit of the\nChampion Mipha. When your hearts run out,\nyou'll automatically be resurrected with full \nhealth plus temporary bonus hearts.",
+      "tr": "Şampiyon Mipha'nın ruhundan doğan şifalı\nbir güç. Kalplerin tükendiğinde tüm canın\ndolu ve geçici ek kalplerle otomatik\nolarak dirilirsin."
+    },
+    {
+      "label": "Obj_HeroSoul_Rito_Name",
+      "en": "Revali's Gale",
+      "tr": "Revali'nin Rüzgarı"
+    },
+    {
+      "label": "Obj_HeroSoul_Rito_Desc",
+      "en": "A blusterous power born from the spirit of the\nChampion Revali. Creates an upward draft\nthat carries you into the sky.\nActivate by charging jump with {{1:7:0CCD}}.",
+      "tr": "Şampiyon Revali'nin ruhundan doğan sert\nbir güç. Seni göğe taşıyan bir hava akımı\noluşturur. {{1:7:0CCD}} ile zıplama gücünü\ntoplayarak etkinleştir."
+    },
+    {
+      "label": "Obj_HeroSoul_Goron_Name",
+      "en": "Daruk's Protection",
+      "tr": "Daruk'un Koruması"
+    },
+    {
+      "label": "Obj_HeroSoul_Goron_Desc",
+      "en": "A protective power containing the perfect\ndefense of the Champion Daruk. It will\nautomatically protect you from all manner of\nattacks as long as you're holding {{1:7:0ECD}}.",
+      "tr": "Şampiyon Daruk'un kusursuz savunmasını\nbarındıran koruyucu bir güç. {{1:7:0ECD}} tuşunu\nbasılı tuttuğun sürece seni her türlü\nsaldırıdan otomatik olarak korur."
+    },
+    {
+      "label": "Obj_HeroSoul_Gerudo_Name",
+      "en": "Urbosa's Fury",
+      "tr": "Urbosa'nın Öfkesi"
+    },
+    {
+      "label": "Obj_HeroSoul_Gerudo_Desc",
+      "en": "A destructive power born from the unbridled\nanger of the Champion Urbosa. Summons\npowerful lightning to the surrounding area.\nTrigger with a charge attack by holding {{1:7:0DCD}}.",
+      "tr": "Şampiyon Urbosa'nın dizginlenemez\nöfkesinden doğan yıkıcı bir güç. Çevreye\ngüçlü yıldırımlar indirir. {{1:7:0DCD}} basılı\ntutup yüklü saldırıyla tetikle."
+    },
+    {
+      "label": "Obj_StaminaUtuwa_A_01_Name",
+      "en": "Stamina Vessel",
+      "tr": "Dayanıklılık Kabı"
+    },
+    {
+      "label": "Obj_StaminaUtuwa_A_01_Desc",
+      "en": "The size of your Stamina Wheel has been\nincreased, allowing you to perform more\nactions before getting tired.",
+      "tr": "Dayanıklılık Çarkı'nın kapasitesi arttı;\nartık yorulmadan önce daha fazla eylem\nyapabilirsin."
+    },
+    {
+      "label": "Obj_HeartUtuwa_A_01_Name",
+      "en": "Heart Container",
+      "tr": "Kalp Kabı"
+    },
+    {
+      "label": "Obj_HeartUtuwa_A_01_Desc",
+      "en": "Your life force has been strengthened,\nincreasing your maximum number of hearts\nby one.",
+      "tr": "Yaşam gücün pekişti ve azami kalp\nsayın bir arttı."
+    },
+    {
+      "label": "KeySmall_Name",
+      "en": "Small Key",
+      "tr": "Küçük Anahtar"
+    },
+    {
+      "label": "KeySmall_Desc",
+      "en": "A key that can unlock doors inside shrines.",
+      "tr": "Tapınakların içindeki kapıları açabilen\nbir anahtar."
+    },
+    {
+      "label": "Obj_DungeonClearSeal_Name",
+      "en": "Spirit Orb",
+      "tr": "Ruh Küresi"
+    },
+    {
+      "label": "Obj_DungeonClearSeal_Desc",
+      "en": "A symbol of courage given to those who\nhave overcome the challenges of a shrine.",
+      "tr": "Bir tapınağın zorluklarını aşanlara\nverilen cesaret simgesi."
+    },
+    {
+      "label": "Obj_KorokNuts_Name",
+      "en": "Korok Seed",
+      "tr": "Korok Tohumu"
+    },
+    {
+      "label": "Obj_KorokNuts_Desc",
+      "en": "This small seed was given to you by a Korok.\nIt has a distinct smell. If you gather a bunch\nof them, you never know what may happen...",
+      "tr": "Bir Korok'un sana verdiği küçük tohum.\nKendine özgü bir kokusu var. Bunlardan\nbolca toplarsan ne olacağı hiç belli olmaz..."
+    },
+    {
+      "label": "Obj_Maracas_Name",
+      "en": "Hestu's Maracas",
+      "tr": "Hestu'nun Marakasları"
+    },
+    {
+      "label": "Obj_Maracas_Desc",
+      "en": "Hestu's beloved maracas. He's been shaking\nthem since he was two years old.",
+      "tr": "Hestu'nun pek sevdiği marakasları.\nİki yaşından beri onları sallayıp duruyor."
+    },
+    {
+      "label": "Obj_Armor_115_Head_Name",
+      "en": "Thunder Helm",
+      "tr": "Yıldırım Miğferi"
+    },
+    {
+      "label": "Obj_Armor_115_Head_Desc",
+      "en": "A precious Gerudo heirloom reclaimed from\nthe Yiga. It has the power to withstand\nNaboris's lightning. Guard it with your\nlife until you can return it to Riju.",
+      "tr": "Yigalardan geri alınan değerli bir Gerudo\nyadigarı. Naboris'in yıldırımlarına karşı\nkoyma gücüne sahiptir. Riju'ya geri verene\ndek canın pahasına koru."
+    },
+    {
+      "label": "Obj_ProofBook_Name",
+      "en": "Classified Envelope",
+      "tr": "Gizli Zarf"
+    },
+    {
+      "label": "Obj_ProofBook_Desc",
+      "en": "Inside the envelope is a picture of a\nbeautiful young woman of the Sheikah tribe.",
+      "tr": "Zarfın içinde Sheikah kabilesinden güzel\nve genç bir kadının fotoğrafı var."
+    },
+    {
+      "label": "Obj_ProofKorok_Name",
+      "en": "Hestu's Gift",
+      "tr": "Hestu'nun Hediyesi"
+    },
+    {
+      "label": "Obj_ProofKorok_Desc",
+      "en": "A gift of friendship given to you by Hestu.\nIt smells pretty bad.",
+      "tr": "Hestu'nun sana verdiği dostluk armağanı.\nEpey kötü kokuyor."
+    },
+    {
+      "label": "Obj_ProofGolemKiller_Name",
+      "en": "Medal of Honor: Talus",
+      "tr": "Onur Madalyası: Talus"
+    },
+    {
+      "label": "Obj_ProofGolemKiller_Desc",
+      "en": "A medal presented by Kilton in somber honor\nof having defeated every Stone Talus. Taking\nthe life of a monster is a solemn act, but at\ntimes it must be done.",
+      "tr": "Tüm Taş Taluslarını yendiğin için Kilton'un\nağırbaşlı bir saygıyla sunduğu madalya.\nBir canavarın canını almak ağır bir iştir,\nama bazen yapılması gerekir."
+    },
+    {
+      "label": "Obj_ProofGiantKiller_Name",
+      "en": "Medal of Honor: Hinox",
+      "tr": "Onur Madalyası: Hinox"
+    },
+    {
+      "label": "Obj_ProofGiantKiller_Desc",
+      "en": "A medal presented by Kilton in somber honor\nof having defeated every Hinox. Ending a\nmonster's life is never an easy task, but at\ntimes it is a necessary one.",
+      "tr": "Tüm Hinoxları yendiğin için Kilton'un\nağırbaşlı bir saygıyla sunduğu madalya.\nBir canavarın hayatına son vermek asla\nkolay değildir, ama bazen zorunludur."
+    },
+    {
+      "label": "Obj_ProofSandwormKiller_Name",
+      "en": "Medal of Honor: Molduga",
+      "tr": "Onur Madalyası: Molduga"
+    },
+    {
+      "label": "Obj_ProofSandwormKiller_Desc",
+      "en": "A medal presented by Kilton in somber honor\nof having defeated every Molduga. Slaying a\nmonster is a heavy burden to bear. You must\nsteel yourself to carry that weight.",
+      "tr": "Tüm Moldugaları yendiğin için Kilton'un\nağırbaşlı bir saygıyla sunduğu madalya.\nBir canavarı öldürmek ağır bir yüktür.\nBu ağırlığı taşımak için yüreğini pekiştir."
+    },
+    {
+      "label": "Obj_WarpDLC_Name",
+      "en": "Travel Medallion",
+      "tr": "Yolculuk Madalyonu"
+    },
+    {
+      "label": "Obj_WarpDLC_Desc",
+      "en": "This mysterious tool was made using\nforgotten ancient technology. Place it\nby opening your pouch and registering\nyour current location as a travel gate.",
+      "tr": "Unutulmuş kadim teknolojiyle yapılmış\ngizemli bir araç. Çantanı açıp yerleştirerek\nbulunduğun konumu bir Yolculuk Kapısı\nolarak kaydedebilirsin."
+    },
+    {
+      "label": "Obj_DailyChallenge_Name",
+      "en": "Daily Bonus",
+      "tr": "Günlük Bonus"
+    },
+    {
+      "label": "Obj_DailyChallenge_Desc",
+      "en": "You can activate the results of a Daily Bonus,\nwhich you get from {{1:7:27CD}} ZELDA NOTES.",
+      "tr": "{{1:7:27CD}} ZELDA NOTES üzerinden aldığın\nGünlük Bonus etkilerini etkinleştirebilirsin."
+    },
+    {
+      "label": "Obj_ItemBox_Name",
+      "en": "Item Sharing",
+      "tr": "Eşya Paylaşımı"
+    },
+    {
+      "label": "Obj_ItemBox_Desc",
+      "en": "You can deposit and withdraw items\nusing {{1:7:27CD}} ZELDA NOTES.",
+      "tr": "{{1:7:27CD}} ZELDA NOTES kullanarak eşya\nbırakabilir ve alabilirsin."
+    },
+    {
+      "label": "dyecolor_01_Name",
+      "en": "Blue",
+      "tr": "Mavi"
+    },
+    {
+      "label": "dyecolor_01_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_02_Name",
+      "en": "Red",
+      "tr": "Kırmızı"
+    },
+    {
+      "label": "dyecolor_02_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_03_Name",
+      "en": "Yellow",
+      "tr": "Sarı"
+    },
+    {
+      "label": "dyecolor_03_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_04_Name",
+      "en": "White",
+      "tr": "Beyaz"
+    },
+    {
+      "label": "dyecolor_04_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_05_Name",
+      "en": "Black",
+      "tr": "Siyah"
+    },
+    {
+      "label": "dyecolor_05_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_06_Name",
+      "en": "Purple",
+      "tr": "Mor"
+    },
+    {
+      "label": "dyecolor_06_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_07_Name",
+      "en": "Green",
+      "tr": "Yeşil"
+    },
+    {
+      "label": "dyecolor_07_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_08_Name",
+      "en": "Light Blue",
+      "tr": "Açık Mavi"
+    },
+    {
+      "label": "dyecolor_08_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_09_Name",
+      "en": "Navy",
+      "tr": "Lacivert"
+    },
+    {
+      "label": "dyecolor_09_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_10_Name",
+      "en": "Orange",
+      "tr": "Turuncu"
+    },
+    {
+      "label": "dyecolor_10_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_11_Name",
+      "en": "Peach",
+      "tr": "Şeftali"
+    },
+    {
+      "label": "dyecolor_11_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_12_Name",
+      "en": "Crimson",
+      "tr": "Kızıl"
+    },
+    {
+      "label": "dyecolor_12_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_13_Name",
+      "en": "Light Yellow",
+      "tr": "Açık Sarı"
+    },
+    {
+      "label": "dyecolor_13_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_14_Name",
+      "en": "Brown",
+      "tr": "Kahverengi"
+    },
+    {
+      "label": "dyecolor_14_Desc",
+      "en": ""
+    },
+    {
+      "label": "dyecolor_15_Name",
+      "en": "Gray",
+      "tr": "Gri"
+    },
+    {
+      "label": "dyecolor_15_Desc",
+      "en": ""
+    },
+    {
+      "label": "Item_Mushroom_E_Name",
+      "en": "Hylian Shroom",
+      "tr": "Hylian Mantarı"
+    },
+    {
+      "label": "Item_Mushroom_E_Desc",
+      "en": "A common mushroom found near trees\naround Hyrule. Eat it to restore half a heart.",
+      "tr": "Hyrule'daki ağaçların yakınında sıkça\nbulunan bir mantar. Çiğ yersen yarım\nkalp yeniler."
+    },
+    {
+      "label": "Item_Mushroom_E_PictureBook",
+      "en": "A common mushroom found near trees\naround Hyrule. Eat it to restore half a heart.",
+      "tr": "Hyrule'daki ağaçların yakınında sıkça\nbulunan bir mantar. Çiğ yersen yarım\nkalp yeniler."
+    },
+    {
+      "label": "Item_Mushroom_O_Name",
+      "en": "Endura Shroom",
+      "tr": "Zinde Mantar"
+    },
+    {
+      "label": "Item_Mushroom_O_Desc",
+      "en": "A rare yellowish-orange mushroom. Cook it\nbefore eating to temporarily increase your\nstamina limit.",
+      "tr": "Sarımsı turuncu, nadir bir mantar.\nYemeden önce pişirirsen dayanıklılık\nsınırını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_O_PictureBook",
+      "en": "A rare yellowish-orange mushroom. Cook it\nbefore eating to temporarily increase your\nstamina limit.",
+      "tr": "Sarımsı turuncu, nadir bir mantar.\nYemeden önce pişirirsen dayanıklılık\nsınırını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_A_Name",
+      "en": "Stamella Shroom",
+      "tr": "Çevik Mantar"
+    },
+    {
+      "label": "Item_Mushroom_A_Desc",
+      "en": "A green mushroom that grows near trees in\nthe forest. It's chock-full of natural energy.\nCook it to release its stamina-restoration\nproperties.",
+      "tr": "Ormandaki ağaçların dibinde yetişen yeşil\nbir mantar. Doğal enerjiyle doludur.\nDayanıklılık yenileyen etkisini açığa\nçıkarmak için pişir."
+    },
+    {
+      "label": "Item_Mushroom_A_PictureBook",
+      "en": "A green mushroom that grows near trees in\nthe forest. It's chock-full of natural energy.\nCook it to release its stamina-restoration\nproperties.",
+      "tr": "Ormandaki ağaçların dibinde yetişen yeşil\nbir mantar. Doğal enerjiyle doludur.\nDayanıklılık yenileyen etkisini açığa\nçıkarmak için pişir."
+    },
+    {
+      "label": "Item_Mushroom_F_Name",
+      "en": "Hearty Truffle",
+      "tr": "Doyurucu Trüf"
+    },
+    {
+      "label": "Item_Mushroom_F_Desc",
+      "en": "This rare mushroom has a rich scent.\nCook it before eating to temporarily\nincrease your maximum hearts.",
+      "tr": "Zengin aromalı, nadir bir mantar.\nYemeden önce pişirirsen azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_F_PictureBook",
+      "en": "This rare mushroom has a rich scent.\nCook it before eating to temporarily\nincrease your maximum hearts.",
+      "tr": "Zengin aromalı, nadir bir mantar.\nYemeden önce pişirirsen azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_F_00_Name",
+      "en": "Hearty Truffle x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Doyurucu Trüf x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Mushroom_F_00_Desc",
+      "en": "This rare mushroom has a rich scent.\nCook it before eating to temporarily\nincrease your maximum hearts.",
+      "tr": "Zengin aromalı, nadir bir mantar.\nYemeden önce pişirirsen azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_N_Name",
+      "en": "Big Hearty Truffle",
+      "tr": "Büyük Doyurucu Trüf"
+    },
+    {
+      "label": "Item_Mushroom_N_Desc",
+      "en": "Years of going unpicked have allowed this\nhearty truffle to grow quite large. It's chock-\nfull of nutrients. When cooked into a dish, it\ntemporarily increases your maximum hearts.",
+      "tr": "Yıllarca toplanmadığı için iyice irileşmiş\nbir doyurucu trüf. Besin değeri yüksektir.\nYemeklerde pişirildiğinde azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_N_PictureBook",
+      "en": "Years of going unpicked have allowed this\nhearty truffle to grow quite large. It's chock-\nfull of nutrients. When cooked into a dish, it\ntemporarily increases your maximum hearts.",
+      "tr": "Yıllarca toplanmadığı için iyice irileşmiş\nbir doyurucu trüf. Besin değeri yüksektir.\nYemeklerde pişirildiğinde azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_N_00_Name",
+      "en": "Big Hearty Truffle x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Büyük Doyurucu Trüf x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Mushroom_N_00_Desc",
+      "en": "Years of going unpicked have allowed this\nhearty truffle to grow quite large. It's chock-\nfull of nutrients. When cooked into a dish, it\ntemporarily increases your maximum hearts.",
+      "tr": "Yıllarca toplanmadığı için iyice irileşmiş\nbir doyurucu trüf. Besin değeri yüksektir.\nYemeklerde pişirildiğinde azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Mushroom_B_Name",
+      "en": "Chillshroom",
+      "tr": "Serin Mantar"
+    },
+    {
+      "label": "Item_Mushroom_B_Desc",
+      "en": "Often found at the base of pine trees in cold\nclimates, these mushrooms are cool to the\ntouch and can be used to cook dishes that\nallow you to stay cool even in arid regions.",
+      "tr": "Soğuk iklimlerde çam ağaçlarının dibinde\nsıkça bulunur. Dokununca serinlik verir;\nkurak bölgelerde serin kalmanı sağlayan\nyemekler pişirmekte kullanılabilir."
+    },
+    {
+      "label": "Item_Mushroom_B_PictureBook",
+      "en": "Often found at the base of pine trees in cold\nclimates, these mushrooms are cool to the\ntouch and can be used to cook dishes that\nallow you to stay cool even in arid regions.",
+      "tr": "Soğuk iklimlerde çam ağaçlarının dibinde\nsıkça bulunur. Dokununca serinlik verir;\nkurak bölgelerde serin kalmanı sağlayan\nyemekler pişirmekte kullanılabilir."
+    },
+    {
+      "label": "Item_Mushroom_C_Name",
+      "en": "Sunshroom",
+      "tr": "Sıcak Mantar"
+    },
+    {
+      "label": "Item_Mushroom_C_Desc",
+      "en": "A bright red mushroom that grows in hot\nclimates. Imbued with the power of heat, \nthey can be used to cook dishes that will\nallow you endure the bitter cold.",
+      "tr": "Sıcak iklimlerde yetişen parlak kırmızı\nbir mantar. İçinde ısı barındırır; dondurucu\nsoğuğa dayanmanı sağlayan yemekler\npişirmekte kullanılabilir."
+    },
+    {
+      "label": "Item_Mushroom_C_PictureBook",
+      "en": "A bright red mushroom that grows in hot\nclimates. Imbued with the power of heat, \nthey can be used to cook dishes that will\nallow you endure the bitter cold.",
+      "tr": "Sıcak iklimlerde yetişen parlak kırmızı\nbir mantar. İçinde ısı barındırır; dondurucu\nsoğuğa dayanmanı sağlayan yemekler\npişirmekte kullanılabilir."
+    },
+    {
+      "label": "Item_Mushroom_H_Name",
+      "en": "Zapshroom",
+      "tr": "Elektrikli Mantar"
+    },
+    {
+      "label": "Item_Mushroom_H_Desc",
+      "en": "This mushroom grows wild in the Gerudo\nregion. The cap is naturally insulated, so\nwhen used in cooking, it will offer protection\nagainst electricity.",
+      "tr": "Gerudo bölgesinde yabani olarak yetişir.\nŞapkası doğal olarak yalıtkan olduğundan\nyemeklerde kullanıldığında elektriğe\nkarşı koruma sağlar."
+    },
+    {
+      "label": "Item_Mushroom_H_PictureBook",
+      "en": "This mushroom grows wild in the Gerudo\nregion. The cap is naturally insulated, so\nwhen used in cooking, it will offer protection\nagainst electricity.",
+      "tr": "Gerudo bölgesinde yabani olarak yetişir.\nŞapkası doğal olarak yalıtkan olduğundan\nyemeklerde kullanıldığında elektriğe\nkarşı koruma sağlar."
+    },
+    {
+      "label": "Item_Mushroom_L_Name",
+      "en": "Razorshroom",
+      "tr": "Keskin Mantar"
+    },
+    {
+      "label": "Item_Mushroom_L_Desc",
+      "en": "This mushroom is known for the natural slice\nin its cap. Eating it fosters your competitive\nspirit. Use it when cooking to prepare a dish\nthat will increase your strength.",
+      "tr": "Şapkasındaki doğal yarıkla tanınır.\nYendiğinde mücadele ruhunu körükler.\nGücünü artıran bir yemek hazırlamak için\npişirirken kullan."
+    },
+    {
+      "label": "Item_Mushroom_L_PictureBook",
+      "en": "This mushroom is known for the natural slice\nin its cap. Eating it fosters your competitive\nspirit. Use it when cooking to prepare a dish\nthat will increase your strength.",
+      "tr": "Şapkasındaki doğal yarıkla tanınır.\nYendiğinde mücadele ruhunu körükler.\nGücünü artıran bir yemek hazırlamak için\npişirirken kullan."
+    },
+    {
+      "label": "Item_Mushroom_M_Name",
+      "en": "Ironshroom",
+      "tr": "Demir Mantar"
+    },
+    {
+      "label": "Item_Mushroom_M_Desc",
+      "en": "The cap of this mushroom is very hard.\nUse it when cooking to prepare a dish\nthat increases your defense.",
+      "tr": "Bu mantarın şapkası oldukça serttir.\nSavunmanı artıran bir yemek hazırlamak\niçin pişirirken kullan."
+    },
+    {
+      "label": "Item_Mushroom_M_PictureBook",
+      "en": "The cap of this mushroom is very hard.\nUse it when cooking to prepare a dish\nthat increases your defense.",
+      "tr": "Bu mantarın şapkası oldukça serttir.\nSavunmanı artıran bir yemek hazırlamak\niçin pişirirken kullan."
+    },
+    {
+      "label": "Item_Mushroom_J_Name",
+      "en": "Silent Shroom",
+      "tr": "Sessiz Mantar"
+    },
+    {
+      "label": "Item_Mushroom_J_Desc",
+      "en": "A strange mushroom that glows softly in\nthe forest at night. Cooking it into a dish\nunlocks the nutrients in its cap, resulting in\na meal that will allow you to move stealthily.",
+      "tr": "Gece ormanda hafifçe parlayan tuhaf bir\nmantar. Yemeklere katıldığında şapkasındaki\nbesinler açığa çıkarak gizlice hareket\netmeni sağlayan bir öğün sunar."
+    },
+    {
+      "label": "Item_Mushroom_J_PictureBook",
+      "en": "A strange mushroom that glows softly in\nthe forest at night. Cooking it into a dish\nunlocks the nutrients in its cap, resulting in\na meal that will allow you to move stealthily.",
+      "tr": "Gece ormanda hafifçe parlayan tuhaf bir\nmantar. Yemeklere katıldığında şapkasındaki\nbesinler açığa çıkarak gizlice hareket\netmeni sağlayan bir öğün sunar."
+    },
+    {
+      "label": "Item_MushroomGet_D_Name",
+      "en": "Rushroom",
+      "tr": "Hız Mantarı"
+    },
+    {
+      "label": "Item_MushroomGet_D_Desc",
+      "en": "A mushroom that can grow almost anywhere\nbut prefers ceilings and sheer cliffs. Cook it\nbefore eating to temporarily increase your\nmovement speed.",
+      "tr": "Neredeyse her yerde yetişebilir ama tavan\nve dik kayalıkları tercih eder. Pişirip\nyersen hareket hızını geçici olarak artırır."
+    },
+    {
+      "label": "Item_MushroomGet_D_PictureBook",
+      "en": "A mushroom that can grow almost anywhere\nbut prefers ceilings and sheer cliffs. Cook it\nbefore eating to temporarily increase your\nmovement speed.",
+      "tr": "Neredeyse her yerde yetişebilir ama tavan\nve dik kayalıkları tercih eder. Pişirip\nyersen hareket hızını geçici olarak artırır."
+    },
+    {
+      "label": "Item_ChilledFish_01_Name",
+      "en": "Frozen Bass",
+      "tr": "Donmuş Levrek"
+    },
+    {
+      "label": "Item_ChilledFish_01_Desc",
+      "en": "That's one cold fish. Eating it won't restore\nmany hearts, but it will lower your body\ntemperature a bit.",
+      "tr": "Gerçekten buz gibi bir balık. Yemek çok\nfazla kalp yenilemez ama vücut ısını\nbiraz düşürür."
+    },
+    {
+      "label": "Item_ChilledFish_06_Name",
+      "en": "Frozen Hearty Bass",
+      "tr": "Donmuş Doyurucu Levrek"
+    },
+    {
+      "label": "Item_ChilledFish_06_Desc",
+      "en": "This hearty bass has been frozen by cold air.\nEating it will be a challenge because it's\nfrozen solid, but if you persevere, it will\ntemporarily increase your heat resistance.",
+      "tr": "Soğuk havada donmuş bir doyurucu levrek.\nKaskatı olduğundan yemesi zordur ama\ndişini sıkıp yersen sıcak direncini\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_ChilledFish_02_Name",
+      "en": "Frozen Hearty Salmon",
+      "tr": "Donmuş Doyurucu Somon"
+    },
+    {
+      "label": "Item_ChilledFish_02_Desc",
+      "en": "This salmon doesn't taste quite as fishy\nbecause the excess fat has been removed.\nIt's exceptionally cold, so eating it provides\na temporary boost to heat resistance.",
+      "tr": "Fazla yağı alındığı için balık tadı pek\nbaskın değildir. Olağanüstü soğuk olduğu\niçin yendiğinde sıcak direncini geçici\nolarak artırır."
+    },
+    {
+      "label": "Item_ChilledFish_03_Name",
+      "en": "Frozen Trout",
+      "tr": "Donmuş Alabalık"
+    },
+    {
+      "label": "Item_ChilledFish_03_Desc",
+      "en": "Being frozen has condensed the taste\nof fish inside this trout's body. Eating it\nwill provide a temporary boost to your\nheat resistance.",
+      "tr": "Donmasıyla birlikte bu alabalığın lezzeti\niçinde yoğunlaşmış. Yendiğinde sıcak\ndirencini geçici olarak artırır."
+    },
+    {
+      "label": "Item_ChilledFish_04_Name",
+      "en": "Frozen Carp",
+      "tr": "Donmuş Sazan"
+    },
+    {
+      "label": "Item_ChilledFish_04_Desc",
+      "en": "The crunchy, icy texture of this chilled\ncarp is quite the delicacy. Eating it will\ntemporarily increase your heat resistance.",
+      "tr": "Bu soğumuş sazanın çıtır ve buzlu dokusu\nadeta bir ziyafettir. Yendiğinde sıcak\ndirencini geçici olarak artırır."
+    },
+    {
+      "label": "Item_ChilledFish_05_Name",
+      "en": "Frozen Porgy",
+      "tr": "Donmuş Mercan"
+    },
+    {
+      "label": "Item_ChilledFish_05_Desc",
+      "en": "This frozen porgy is the ideal snack for hiking\nthrough hot climates like the Gerudo Desert.\nEating it provides a temporary boost to your\nheat resistance.",
+      "tr": "Bu donmuş mercan, Gerudo Çölü gibi sıcak\niklimlerde yürürken ideal atıştırmalıktır.\nYendiğinde sıcak direncini geçici olarak\nartırır."
+    },
+    {
+      "label": "Item_ChilledFish_07_Name",
+      "en": "Frozen Crab",
+      "tr": "Donmuş Yengeç"
+    },
+    {
+      "label": "Item_ChilledFish_07_Desc",
+      "en": "Doesn't provide as much companionship as\nan unfrozen crab, but it won't spoil during\nyour travels. Eat it to gain a temporary boost\nto your heat resistance.",
+      "tr": "Donmamış bir yengeç kadar iyi arkadaş\nolmasa da yolculukta bozulmaz. Yendiğinde\nsıcak direncini geçici olarak artırır."
+    },
+    {
+      "label": "Item_ChilledFish_08_Name",
+      "en": "Frozen River Snail",
+      "tr": "Donmuş Nehir Salyangozu"
+    },
+    {
+      "label": "Item_ChilledFish_08_Desc",
+      "en": "The distinct glow of this sneaky river snail\nhas diminished after it's been frozen, but\neating it like this will provide a temporary\nincrease to your heat resistance.",
+      "tr": "Bu sessiz nehir salyangozunun belirgin\nışıltısı donunca sönükleşmiş. Yine de\nböyle yersen sıcak direncini geçici olarak\nartırır."
+    },
+    {
+      "label": "Item_ChilledFish_09_Name",
+      "en": "Icy Hearty Blueshell Snail",
+      "tr": "Buzlu Doyurucu Mavi Kabuklu Salyangoz"
+    },
+    {
+      "label": "Item_ChilledFish_09_Desc",
+      "en": "It takes a skilled chef to get the meat out of\nthis frozen hearty blueshell snail. Eating this\nwill provide a temporary increase to your\nheat resistance.",
+      "tr": "Bu donmuş doyurucu mavi kabuklu salyangozun\netini çıkarmak ustalık ister. Yendiğinde\nsıcak direncini geçici olarak artırır."
+    },
+    {
+      "label": "Item_Chilled_01_Name",
+      "en": "Icy Meat",
+      "tr": "Buzlu Et"
+    },
+    {
+      "label": "Item_Chilled_01_Desc",
+      "en": "A frozen slab of animal meat. If you can\nmanage to chew it up and swallow it, you'll\nrestore some hearts and lower your body\ntemperature.",
+      "tr": "Donmuş bir parça hayvan eti. Çiğneyip\nyutmayı başarabilirsen biraz kalp yeniler\nve vücut ısını düşürür."
+    },
+    {
+      "label": "Item_Chilled_02_Name",
+      "en": "Icy Prime Meat",
+      "tr": "Buzlu Kaliteli Et"
+    },
+    {
+      "label": "Item_Chilled_02_Desc",
+      "en": "High-quality, frozen animal meat. Doesn't\nrestore many hearts, but it can lower your\nbody temperature.",
+      "tr": "Yüksek kaliteli, donmuş hayvan eti.\nÇok fazla kalp yenilemez ama vücut\nısını düşürebilir."
+    },
+    {
+      "label": "Item_Chilled_03_Name",
+      "en": "Icy Gourmet Meat",
+      "tr": "Buzlu Gurme Et"
+    },
+    {
+      "label": "Item_Chilled_03_Desc",
+      "en": "This raw gourmet meat has been frozen for\neasy traveling. It's kept its flavor through the\nfreezing process. Eating it as is will provide\na temporary boost to your heat resistance.",
+      "tr": "Yolculukta kolay taşınması için dondurulmuş\nçiğ gurme et. Dondurulsa da lezzetini\nkorumuştur. Böyle yersen sıcak direncini\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_Chilled_04_Name",
+      "en": "Frozen Bird Drumstick",
+      "tr": "Donmuş Kuş Bageti"
+    },
+    {
+      "label": "Item_Chilled_04_Desc",
+      "en": "It's as hard as a rock but is supposedly\nedible. It restores a small number of hearts\nand has a cooling effect.",
+      "tr": "Taş kadar sert olsa da yenebilir olduğu\nsöylenir. Az miktarda kalp yeniler ve\nserinletici etki sağlar."
+    },
+    {
+      "label": "Item_Chilled_05_Name",
+      "en": "Frozen Bird Thigh",
+      "tr": "Donmuş Kuş Budu"
+    },
+    {
+      "label": "Item_Chilled_05_Desc",
+      "en": "High-quality, frozen bird meat. It's so solid it\nlooks like it could be used as a weapon.\nEating it will restore some hearts and cool\nyou down, but don't break your teeth on it.",
+      "tr": "Yüksek kaliteli, donmuş kuş eti. O kadar\nsert ki silah gibi bile kullanılabilir.\nBiraz kalp yeniler ve serinletir ama\ndişini kırmamaya dikkat et."
+    },
+    {
+      "label": "Item_Chilled_06_Name",
+      "en": "Frozen Whole Bird",
+      "tr": "Donmuş Bütün Kuş"
+    },
+    {
+      "label": "Item_Chilled_06_Desc",
+      "en": "This raw whole bird may have been\nfrozen solid, but its flavor remains intact.\nEating it will provide a temporary boost\nto your heat resistance.",
+      "tr": "Bu çiğ bütün kuş kaskatı donmuş olsa da\nlezzetinden hiçbir şey kaybetmemiştir.\nYendiğinde sıcak direncini geçici olarak\nartırır."
+    },
+    {
+      "label": "Item_Roast_18_Name",
+      "en": "Roasted Radish",
+      "tr": "Közlenmiş Turp"
+    },
+    {
+      "label": "Item_Roast_18_Desc",
+      "en": "A roasted hearty radish. Fragrant and\nwarm, it has no special effect but will\nrestore hearts.",
+      "tr": "Közlenmiş bir doyurucu turp. Mis kokulu\nve sıcaktır; özel bir etkisi olmasa da\nkalp yeniler."
+    },
+    {
+      "label": "Item_Roast_19_Name",
+      "en": "Roasted Big Radish",
+      "tr": "Közlenmiş Büyük Turp"
+    },
+    {
+      "label": "Item_Roast_19_Desc",
+      "en": "A roasted big hearty radish.\nTo take such a precious vegetable\nand put it to the fire is decadent\nin a way.",
+      "tr": "Közlenmiş büyük bir doyurucu turp.\nBöylesine değerli bir sebzeyi doğrudan\nateşe atmak bir bakıma lükstür."
+    },
+    {
+      "label": "Item_Roast_24_Name",
+      "en": "Roasted Swift Carrot",
+      "tr": "Közlenmiş Çevik Havuç"
+    },
+    {
+      "label": "Item_Roast_24_Desc",
+      "en": "A fragrant swift carrot that's been\nlightly roasted. It doesn't have any\nspecial effects, but it will restore\nsome health.",
+      "tr": "Hafifçe közlenmiş, mis kokulu bir çevik\nhavuç. Özel bir etkisi yoktur ama bir\nmiktar can yeniler."
+    },
+    {
+      "label": "Item_Roast_50_Name",
+      "en": "Roasted Endura Carrot",
+      "tr": "Közlenmiş Zinde Havuç"
+    },
+    {
+      "label": "Item_Roast_50_Desc",
+      "en": "This flame-kissed endura carrot makes for a\ntruly extravagant single-item dish. The fire\nreally brought out its sweetness.",
+      "tr": "Alevle öpüşmüş bu zinde havuç, tek başına\nşatafatlı bir yemektir. Ateş, tatlı\naromasını iyice ortaya çıkarmış."
+    },
+    {
+      "label": "Item_Roast_15_Name",
+      "en": "Baked Fortified Pumpkin",
+      "tr": "Közlenmiş Zırhlı Balkabağı"
+    },
+    {
+      "label": "Item_Roast_15_Desc",
+      "en": "This fortified pumpkin has been roasted\nwhole. The hard rind serves as a container\nfor the steamed pumpkin flesh inside.",
+      "tr": "Bütün olarak közlenmiş bir zırhlı\nbalkabağı. Sert kabuğu, içindeki buharda\npişmiş balkabağı eti için kap görevi görür."
+    },
+    {
+      "label": "Item_Roast_27_Name",
+      "en": "Roasted Mighty Thistle",
+      "tr": "Közlenmiş Güçlü Devedikeni"
+    },
+    {
+      "label": "Item_Roast_27_Desc",
+      "en": "Lightly toasted mighty thistle. It has no\nspecial effects, but now that it's been grilled,\nthe pointy ends go down smooth.",
+      "tr": "Hafifçe közlenmiş güçlü devedikeni.\nÖzel bir etkisi yoktur ama ızgara\nedildiği için dikenli uçları artık kolayca\nyutulur."
+    },
+    {
+      "label": "Item_Roast_28_Name",
+      "en": "Roasted Armoranth",
+      "tr": "Közlenmiş Zırh Çiçeği"
+    },
+    {
+      "label": "Item_Roast_28_Desc",
+      "en": "Simple, roasted armoranth. The heat has\nfrayed the hard, chewy fiber just enough\nto make it easy to eat.",
+      "tr": "Sade biçimde közlenmiş zırh çiçeği.\nIsı, sert ve çiğnemesi zor liflerini\nkolayca yenebilecek kadar yumuşatmış."
+    },
+    {
+      "label": "Item_Roast_06_Name",
+      "en": "Toasty Hylian Shroom",
+      "tr": "Közlenmiş Hylian Mantarı"
+    },
+    {
+      "label": "Item_Roast_06_Desc",
+      "en": "A Hylian shroom toasted to perfection.\nThe taste and fragrance are amplified,\nrestoring more health to its consumer.",
+      "tr": "Kıvamında közlenmiş bir Hylian mantarı.\nTadı ve kokusu yoğunlaştığı için yiyene\ndaha fazla can kazandırır."
+    },
+    {
+      "label": "Item_Roast_53_Name",
+      "en": "Toasty Endura Shroom",
+      "tr": "Közlenmiş Zinde Mantar"
+    },
+    {
+      "label": "Item_Roast_53_Desc",
+      "en": "A toasted endura shroom. It doesn't grant\nany special effects, but boy is it tasty!",
+      "tr": "Közlenmiş bir zinde mantar. Özel bir\netki kazandırmaz ama tadı gerçekten\nnefistir!"
+    },
+    {
+      "label": "Item_Roast_04_Name",
+      "en": "Toasty Stamella Shroom",
+      "tr": "Közlenmiş Çevik Mantar"
+    },
+    {
+      "label": "Item_Roast_04_Desc",
+      "en": "This toasted stamella shroom doesn't grant\nany special effects, but it will restore\na bit of health.",
+      "tr": "Bu közlenmiş çevik mantar özel bir etki\nkazandırmaz ama bir miktar can yeniler."
+    },
+    {
+      "label": "Item_Roast_05_Name",
+      "en": "Toasted Hearty Truffle",
+      "tr": "Közlenmiş Doyurucu Trüf"
+    },
+    {
+      "label": "Item_Roast_05_Desc",
+      "en": "A hearty truffle with a toasted, crispy outside\nand a warm, gooey inside. ",
+      "tr": "Dışı çıtır çıtır kızarmış, içi sıcacık ve\nyumuşacık bir doyurucu trüf."
+    },
+    {
+      "label": "Item_Roast_49_Name",
+      "en": "Toasted Big Hearty Truffle",
+      "tr": "Közlenmiş Büyük Doyurucu Trüf"
+    },
+    {
+      "label": "Item_Roast_49_Desc",
+      "en": "This big hearty truffle has been roasted\nwhole. It gets full points for aroma and\nnutrition. Eat it to recover a lot of hearts.",
+      "tr": "Bütün olarak közlenmiş büyük doyurucu\ntrüf. Aroma ve besleyicilikte tam puan\nalır. Yendiğinde bolca kalp yeniler."
+    },
+    {
+      "label": "Item_Roast_31_Name",
+      "en": "Toasty Chillshroom",
+      "tr": "Közlenmiş Serin Mantar"
+    },
+    {
+      "label": "Item_Roast_31_Desc",
+      "en": "A fully roasted chillshroom. It's evenly\ntoasted and tastes a lot better than\nwhen eaten raw. Eating it will restore\na bit of health.",
+      "tr": "İyice közlenmiş bir serin mantar.\nHer yanı dengeli pişmiş ve çiğ halinden\nçok daha lezzetli. Yersen bir miktar\ncan yeniler."
+    },
+    {
+      "label": "Item_Roast_32_Name",
+      "en": "Toasty Sunshroom",
+      "tr": "Közlenmiş Sıcak Mantar"
+    },
+    {
+      "label": "Item_Roast_32_Desc",
+      "en": "It's always a good idea to keep a fully\nroasted sunshroom or two on hand just\nin case. Eat it to recover a bit of health.",
+      "tr": "Her ihtimale karşı yanında bir iki adet\niyice közlenmiş sıcak mantar bulundurmak\niyi fikirdir. Yersen biraz can yeniler."
+    },
+    {
+      "label": "Item_Roast_33_Name",
+      "en": "Toasty Zapshroom",
+      "tr": "Közlenmiş Elektrikli Mantar"
+    },
+    {
+      "label": "Item_Roast_33_Desc",
+      "en": "It's not very shocking that this fully roasted\nzapshroom is delicious. Eat it to recover\na bit of health.",
+      "tr": "İyice közlenmiş bu elektrikli mantarın\nlezzetli olması hiç de şok edici değil.\nYersen bir miktar can yeniler."
+    },
+    {
+      "label": "Item_Roast_36_Name",
+      "en": "Toasty Rushroom",
+      "tr": "Közlenmiş Hız Mantarı"
+    },
+    {
+      "label": "Item_Roast_36_Desc",
+      "en": "A rushroom that's been put to the torch.\nIt may have lost its speedy properties, but\nat least it tastes good now.",
+      "tr": "Ateşe tutulmuş bir hız mantarı.\nHız kazandıran özelliğini kaybetmiş olsa\nda en azından artık tadı güzel."
+    },
+    {
+      "label": "Item_Roast_37_Name",
+      "en": "Toasty Razorshroom",
+      "tr": "Közlenmiş Keskin Mantar"
+    },
+    {
+      "label": "Item_Roast_37_Desc",
+      "en": "A razorshroom that's been exposed to\ndirect heat. Its sharp exterior has softened\nconsiderably. Restores a bit of health.",
+      "tr": "Doğrudan ısıya maruz kalmış bir keskin\nmantar. Keskin dış yüzeyi epey yumuşamış.\nBir miktar can yeniler."
+    },
+    {
+      "label": "Item_Roast_38_Name",
+      "en": "Toasty Ironshroom",
+      "tr": "Közlenmiş Demir Mantar"
+    },
+    {
+      "label": "Item_Roast_38_Desc",
+      "en": "An ironshroom exposed to an open\nflame. Its once-tough exterior is now crunchy\nand tasty. Restores a bit of health.",
+      "tr": "Açık ateşte pişmiş bir demir mantar.\nEskiden sert olan dış kısmı artık çıtır\nve lezzetli. Bir miktar can yeniler."
+    },
+    {
+      "label": "Item_Roast_39_Name",
+      "en": "Toasty Silent Shroom",
+      "tr": "Közlenmiş Sessiz Mantar"
+    },
+    {
+      "label": "Item_Roast_39_Desc",
+      "en": "A whole, toasted silent shroom. High heat\nmay have destroyed its soft glow, but it's\nnow fragrant and tasty.",
+      "tr": "Bütün olarak közlenmiş sessiz mantar.\nYüksek ısı yumuşak parıltısını yok etmiş\nolsa da artık mis kokulu ve lezzetlidir."
+    },
+    {
+      "label": "Item_Roast_03_Name",
+      "en": "Baked Apple",
+      "tr": "Közlenmiş Elma"
+    },
+    {
+      "label": "Item_Roast_03_Desc",
+      "en": "Direct heat has softened and sweetened\nthis apple. Eat it to restore three quarters\nof a heart.",
+      "tr": "Doğrudan ısı bu elmayı yumuşatıp daha\ntatlı hale getirmiş. Yersen üç çeyrek\nkalp yeniler."
+    },
+    {
+      "label": "Item_Roast_10_Name",
+      "en": "Baked Palm Fruit",
+      "tr": "Közlenmiş Palmiye Meyvesi"
+    },
+    {
+      "label": "Item_Roast_10_Desc",
+      "en": "This palm fruit was broiled with direct heat,\nresulting in steamed flesh inside the rind.\nBest served at the moment the juices\nemerge while roasting.",
+      "tr": "Doğrudan ısıda közlendiği için içi\nkabuğunun altında buharda pişmiş.\nKözlenirken suları çıkmaya başladığı an\nyemek en iyisidir."
+    },
+    {
+      "label": "Item_Roast_07_Name",
+      "en": "Roasted Wildberry",
+      "tr": "Közlenmiş Yaban Mersini"
+    },
+    {
+      "label": "Item_Roast_07_Desc",
+      "en": "This wildberry was prepared over an open\nflame to alter its sweet taste. It recovers\nmore health than if eaten raw.",
+      "tr": "Tatlı aromasına yeni bir boyut katmak\niçin açık ateşte hazırlanmış. Çiğ\nhalinden daha fazla can yeniler."
+    },
+    {
+      "label": "Item_Roast_48_Name",
+      "en": "Roasted Acorn",
+      "tr": "Közlenmiş Meşe Palamudu"
+    },
+    {
+      "label": "Item_Roast_48_Desc",
+      "en": "An acorn cooked with direct heat.\nIts nutty aroma has been amplified.",
+      "tr": "Doğrudan ısıda pişirilmiş bir meşe\npalamudu. Kuruyemiş aroması iyice\nbelirginleşmiş."
+    },
+    {
+      "label": "Item_Roast_52_Name",
+      "en": "Roasted Tree Nut",
+      "tr": "Közlenmiş Ağaç Yemişi"
+    },
+    {
+      "label": "Item_Roast_52_Desc",
+      "en": "A tree seed roasted to amplify its fragrance.\nGives more hearts than the raw variety.",
+      "tr": "Kokusunu belirginleştirmek için kavrulmuş\nağaç tohumu. Çiğ haline göre daha fazla\nkalp yeniler."
+    },
+    {
+      "label": "Item_Roast_09_Name",
+      "en": "Roasted Hearty Durian",
+      "tr": "Közlenmiş Doyurucu Durian"
+    },
+    {
+      "label": "Item_Roast_09_Desc",
+      "en": "This hearty durian was roasted whole inside\nits hard shell. Unfortunately, roasting it did\nnothing to remove its distinct odor. Eat it to\nrecover a lot of hearts.",
+      "tr": "Sert kabuğunun içinde bütün olarak\nközlenmiş doyurucu durian. Ne yazık ki\nközlemek keskin kokusunu gidermemiş.\nYendiğinde bolca kalp yeniler."
+    },
+    {
+      "label": "Item_Roast_12_Name",
+      "en": "Roasted Hydromelon",
+      "tr": "Közlenmiş Su Kavunu"
+    },
+    {
+      "label": "Item_Roast_12_Desc",
+      "en": "This hydromelon was roasted whole for\na very soft and flaky inner flesh with a\nrather intriguing flavor. Now this is your\nmoney melon!",
+      "tr": "Bütün olarak közlenen bu su kavununun\niçi yumuşacık, tadıysa şaşırtıcı derecede\nhoştur. İşte ağzına layık kavun budur!"
+    },
+    {
+      "label": "Item_Roast_13_Name",
+      "en": "Charred Pepper",
+      "tr": "Közlenmiş Biber"
+    },
+    {
+      "label": "Item_Roast_13_Desc",
+      "en": "A pepper that's been gently caressed by an\nopen flame. It's much less spicy now.",
+      "tr": "Açık ateşin nazikçe kavurduğu bir biber.\nArtık eskisi kadar acı değil."
+    },
+    {
+      "label": "Item_Roast_08_Name",
+      "en": "Roasted Voltfruit",
+      "tr": "Közlenmiş Elektrik Meyvesi"
+    },
+    {
+      "label": "Item_Roast_08_Desc",
+      "en": "This voltfruit from the Gerudo Desert has\nbeen charred to really bring out its sweet\nand sour flavors.",
+      "tr": "Gerudo Çölü'nden gelen bu elektrik meyvesi,\ntatlı ve ekşi aromalarını ortaya çıkarmak\niçin közlenmiş."
+    },
+    {
+      "label": "Item_Roast_16_Name",
+      "en": "Roasted Lotus Seeds",
+      "tr": "Közlenmiş Nilüfer Tohumu"
+    },
+    {
+      "label": "Item_Roast_16_Desc",
+      "en": "Flame-roasted fleet-lotus seeds.\nPeel the skin back to get to the soft\nand flaky center.",
+      "tr": "Ateşte kavrulmuş çevik nilüfer tohumu.\nYumuşacık ve dağılan içine ulaşmak için\nkabuğunu soy."
+    },
+    {
+      "label": "Item_Roast_11_Name",
+      "en": "Roasted Mighty Bananas",
+      "tr": "Közlenmiş Güçlü Muz"
+    },
+    {
+      "label": "Item_Roast_11_Desc",
+      "en": "These mighty bananas have been roasted\nwhole. Cooking them through has turned the\nfruit inside into a sticky, rich, aromatic syrup.",
+      "tr": "Bütün olarak közlenmiş güçlü muzlar.\nİyice pişmesiyle içindeki meyve yoğun,\nyapışkan ve mis kokulu bir şuruba dönmüş."
+    },
+    {
+      "label": "Item_Roast_01_Name",
+      "en": "Seared Steak",
+      "tr": "Izgara Biftek"
+    },
+    {
+      "label": "Item_Roast_01_Desc",
+      "en": "Raw meat cooked over an open flame.\nCooking it has increased its flavor and the\nnumber of hearts it provides.",
+      "tr": "Açık ateşte pişirilmiş çiğ et.\nPişirilmesi lezzetini ve yenilediği\nkalp sayısını artırmış."
+    },
+    {
+      "label": "Item_Roast_40_Name",
+      "en": "Seared Prime Steak",
+      "tr": "Izgara Kaliteli Biftek"
+    },
+    {
+      "label": "Item_Roast_40_Desc",
+      "en": "Raw prime meat cooked over an open flame.\nThe outside is perfectly browned, while\nthe inside is mouthwateringly juicy.",
+      "tr": "Açık ateşte pişirilmiş çiğ kaliteli et.\nDışı kusursuz biçimde kızarmış, içi ise\nağız sulandıracak kadar sulu."
+    },
+    {
+      "label": "Item_Roast_45_Name",
+      "en": "Seared Gourmet Steak",
+      "tr": "Izgara Gurme Biftek"
+    },
+    {
+      "label": "Item_Roast_45_Desc",
+      "en": "The highest quality raw gourmet meat, just\nkissed by an open flame. No additional\nseasonings have been added, which lets\nthe natural flavor of the meat really shine.",
+      "tr": "Açık ateşin hafifçe dokunduğu en kaliteli\nçiğ gurme et. Hiç baharat eklenmediği için\netin kendi doğal lezzeti tüm ihtişamıyla\nöne çıkar."
+    },
+    {
+      "label": "Item_Roast_02_Name",
+      "en": "Roasted Bird Drumstick",
+      "tr": "Közlenmiş Kuş Bageti"
+    },
+    {
+      "label": "Item_Roast_02_Desc",
+      "en": "Raw bird drumstick that's been cooked to\na crisp, skin and all. It's devoid of seasoning,\nbut it has a simple, accessible taste.\nRestores more hearts than the raw variety.",
+      "tr": "Derisiyle birlikte çıtır çıtır pişmiş çiğ\nkuş bageti. Baharatsız olsa da sade ve\nhoş bir tadı vardır. Çiğ halinden daha\nfazla kalp yeniler."
+    },
+    {
+      "label": "Item_Roast_41_Name",
+      "en": "Roasted Bird Thigh",
+      "tr": "Közlenmiş Kuş Budu"
+    },
+    {
+      "label": "Item_Roast_41_Desc",
+      "en": "Prime meat that's been flame-seared to\nperfection. The outside is crispy, but the\ninside is juicy. Eat it to recover hearts.",
+      "tr": "Ateşte kusursuz biçimde mühürlenmiş\nkaliteli et. Dışı çıtır, içi suludur.\nYersen kalp yeniler."
+    },
+    {
+      "label": "Item_Roast_46_Name",
+      "en": "Roasted Whole Bird",
+      "tr": "Közlenmiş Bütün Kuş"
+    },
+    {
+      "label": "Item_Roast_46_Desc",
+      "en": "This raw whole bird has been tickled by\nan open flame to bring out its flavor. Less\nis more, as the lack of additional seasoning\nallows its natural taste to shine.",
+      "tr": "Lezzetini açığa çıkarmak için açık ateşte\nkızartılmış bütün kuş. Azı karar çoğu zarar;\nekstra baharat olmaması doğal tadının\nparlamasını sağlar."
+    },
+    {
+      "label": "Item_RoastFish_01_Name",
+      "en": "Roasted Bass",
+      "tr": "Közlenmiş Levrek"
+    },
+    {
+      "label": "Item_RoastFish_01_Desc",
+      "en": "A bass that's been cooked whole over an\nopen flame. It's flaky and savory smelling.\nOffers more hearts than the raw version.",
+      "tr": "Açık ateşte bütün olarak pişmiş levrek.\nAğızda dağılan dokusu ve iştah açıcı\nkokusuyla çiğ halinden fazla kalp yeniler."
+    },
+    {
+      "label": "Item_RoastFish_02_Name",
+      "en": "Roasted Hearty Bass",
+      "tr": "Közlenmiş Doyurucu Levrek"
+    },
+    {
+      "label": "Item_RoastFish_02_Desc",
+      "en": "An open flame has crisped the skin of this\nhearty bass to perfection. It's a sizable\nportion and contains just the right amount\nof fat to create an exceptionally tasty dish.",
+      "tr": "Açık ateş bu doyurucu levreğin derisini\nkusursuz biçimde çıtırlaştırmış. İri\nporsiyonu ve tam kararındaki yağıyla\nolağanüstü lezzetli bir yemektir."
+    },
+    {
+      "label": "Item_RoastFish_04_Name",
+      "en": "Roasted Hearty Salmon",
+      "tr": "Közlenmiş Doyurucu Somon"
+    },
+    {
+      "label": "Item_RoastFish_04_Desc",
+      "en": "A fresh hearty salmon roasted simply over\nan open flame without any additional\nflavoring. Not only is the skin edible, but\nit gives off a rather nice aroma as well.",
+      "tr": "Hiçbir çeşni eklenmeden açık ateşte sade\nbiçimde közlenmiş taze doyurucu somon.\nDerisi hem yenebilir hem de oldukça hoş\nbir koku yayar."
+    },
+    {
+      "label": "Item_RoastFish_03_Name",
+      "en": "Roasted Trout",
+      "tr": "Közlenmiş Alabalık"
+    },
+    {
+      "label": "Item_RoastFish_03_Desc",
+      "en": "This trout can be found all over Hyrule.\nServed river-to-table, it's simply cooked\nfor a soft and flaky flesh with a mild flavor.",
+      "tr": "Bu alabalık Hyrule'un her yerinde bulunur.\nNehirden doğrudan sofraya sade pişirilmiş;\nyumuşak, dağılan eti ve hafif bir tadı var."
+    },
+    {
+      "label": "Item_RoastFish_07_Name",
+      "en": "Roasted Carp",
+      "tr": "Közlenmiş Sazan"
+    },
+    {
+      "label": "Item_RoastFish_07_Desc",
+      "en": "Roasting this freshwater carp helped to\nsuppress some of its stench, making it\neasier to stomach. You can really sink\nyour teeth into the thick, meaty flesh.",
+      "tr": "Bu tatlı su sazanını közlemek ağır\nkokusunu azaltıp yenmesini kolaylaştırmış.\nKalın ve etli dokusunu doya doya\nçiğneyebilirsin."
+    },
+    {
+      "label": "Item_RoastFish_09_Name",
+      "en": "Roasted Porgy",
+      "tr": "Közlenmiş Mercan"
+    },
+    {
+      "label": "Item_RoastFish_09_Desc",
+      "en": "The soft and fluffy texture of this seafaring\nfish has been enhanced by roasting it over\nan open fire. The crisp, aromatic skin is\nparticularly delicious.",
+      "tr": "Bu deniz balığının yumuşacık ve dolgun\ndokusu açık ateşte közlenerek taçlanmış.\nÖzellikle çıtır ve aromatik derisi çok\nlezzetlidir."
+    },
+    {
+      "label": "Item_RoastFish_13_Name",
+      "en": "Sneaky River Escargot",
+      "tr": "Közlenmiş Sessiz Nehir Salyangozu"
+    },
+    {
+      "label": "Item_RoastFish_13_Desc",
+      "en": "Sneaky river snail roasted whole in its shell.\nThe meat is soft and a little chewy. Pulling all\nthe meat from the shell in one go fills you\nwith a sense of accomplishment.",
+      "tr": "Kabuğuyla bütün közlenmiş sessiz nehir\nsalyangozu. Eti yumuşak ve hafif diridir.\nTüm eti kabuktan tek seferde çıkarmak\ninsana ayrı bir keyif verir."
+    },
+    {
+      "label": "Item_RoastFish_11_Name",
+      "en": "Blueshell Escargot",
+      "tr": "Közlenmiş Mavi Kabuklu Salyangoz"
+    },
+    {
+      "label": "Item_RoastFish_11_Desc",
+      "en": "The shell of this hearty blueshell snail acted\nas a tiny slow cooker as it was roasted.\nSome people love the trademark bitterness\nof its tail meat.",
+      "tr": "Bu doyurucu mavi kabuklu salyangozun\nkabuğu közlenirken minik bir güveç gibi\nişlev görmüş. Bazıları kuyruk etindeki\nkendine özgü acılığı pek sever."
+    },
+    {
+      "label": "Item_RoastFish_15_Name",
+      "en": "Blackened Crab",
+      "tr": "Közlenmiş Yengeç"
+    },
+    {
+      "label": "Item_RoastFish_15_Desc",
+      "en": "A whole crab slow-roasted in its shell. The\nsoft, flaky flesh pairs nicely with the scent\nof the charred shell for a meal that assaults\nall five of your senses in all the best ways.",
+      "tr": "Kabuğunda ağır ağır közlenmiş bütün yengeç.\nYumuşak eti ile yanık kabuğun kokusu o\nkadar uyumludur ki beş duyunun hepsine\nbirden ziyafet çektirir."
+    },
+    {
+      "label": "Item_Roast_51_Name",
+      "en": "Campfire Egg",
+      "tr": "Közde Yumurta"
+    },
+    {
+      "label": "Item_Roast_51_Desc",
+      "en": "Roasting a bird egg whole in its shell like this\nhelps retain water, making the egg a bit\nchewier than usual.",
+      "tr": "Kuş yumurtasını kabuğuyla bütün közlemek\nsuyunu korumasını sağlayarak her\nzamankinden biraz daha tok bir kıvam verir."
+    },
+    {
+      "label": "Item_Boiled_01_Name",
+      "en": "Hard-Boiled Egg",
+      "tr": "Haşlanmış Yumurta"
+    },
+    {
+      "label": "Item_Boiled_01_Desc",
+      "en": "A bird egg boiled using water from naturally\noccurring hot springs. It's popular among\nchildren and is easy to make.",
+      "tr": "Doğal kaplıca suyunda haşlanmış bir kuş\nyumurtası. Çocuklar arasında çok sevilir\nve yapması da kolaydır."
+    },
+    {
+      "label": "Item_Fruit_A_Name",
+      "en": "Apple",
+      "tr": "Elma"
+    },
+    {
+      "label": "Item_Fruit_A_Desc",
+      "en": "A common fruit found on trees all around\nHyrule. Eat it fresh, or cook it to increase\nits effect.",
+      "tr": "Hyrule'un dört bir yanındaki ağaçlarda\nsıkça bulunan bir meyve. Taze yiyebilir ya\nda etkisini artırmak için pişirebilirsin."
+    },
+    {
+      "label": "Item_Fruit_A_PictureBook",
+      "en": "A common fruit found on trees all around\nHyrule. Eat it fresh, or cook it to increase\nits effect.",
+      "tr": "Hyrule'un dört bir yanındaki ağaçlarda\nsıkça bulunan bir meyve. Taze yiyebilir ya\nda etkisini artırmak için pişirebilirsin."
+    },
+    {
+      "label": "Item_Fruit_G_Name",
+      "en": "Palm Fruit",
+      "tr": "Palmiye Meyvesi"
+    },
+    {
+      "label": "Item_Fruit_G_Desc",
+      "en": "Fruit from palm trees that grow near the\nocean. It doesn't offer any special effects\nbut will increase your heart recovery\nwhen used as an ingredient.",
+      "tr": "Deniz kıyısında yetişen palmiye\nağaçlarının meyvesi. Özel bir etkisi\nyoktur ama malzeme olarak kullanıldığında\nkalp yenilemesini artırır."
+    },
+    {
+      "label": "Item_Fruit_G_PictureBook",
+      "en": "Fruit from palm trees that grow near the\nocean. It doesn't offer any special effects\nbut will increase your heart recovery\nwhen used as an ingredient.",
+      "tr": "Deniz kıyısında yetişen palmiye\nağaçlarının meyvesi. Özel bir etkisi\nyoktur ama malzeme olarak kullanıldığında\nkalp yenilemesini artırır."
+    },
+    {
+      "label": "Item_Fruit_B_Name",
+      "en": "Wildberry",
+      "tr": "Yaban Mersini"
+    },
+    {
+      "label": "Item_Fruit_B_Desc",
+      "en": "A fruit that grows in cold, snowy regions\nknown for its tangy, sweet flavor. It doesn't\noffer any special effects, but it's a popular\ncooking ingredient.",
+      "tr": "Soğuk ve karlı bölgelerde yetişen, mayhoş\nve tatlı aromasıyla bilinen bir meyve.\nÖzel bir etkisi yoktur ama gözde bir\nyemek malzemesidir."
+    },
+    {
+      "label": "Item_Fruit_B_PictureBook",
+      "en": "A fruit that grows in cold, snowy regions\nknown for its tangy, sweet flavor. It doesn't\noffer any special effects, but it's a popular\ncooking ingredient.",
+      "tr": "Soğuk ve karlı bölgelerde yetişen, mayhoş\nve tatlı aromasıyla bilinen bir meyve.\nÖzel bir etkisi yoktur ama gözde bir\nyemek malzemesidir."
+    },
+    {
+      "label": "Item_Fruit_K_Name",
+      "en": "Acorn",
+      "tr": "Meşe Palamudu"
+    },
+    {
+      "label": "Item_Fruit_K_Desc",
+      "en": "Often found on the ground near trees.\nSquirrels adore this nut, so you may have\ncompetition while foraging. Add one to a\nmeal for a nutty seasoning.",
+      "tr": "Ağaçların dibinde sıkça bulunur. Sincaplar\nbu yemişe bayıldığı için toplarken\nrakiplerin çıkabilir. Yemeğe fındıksı bir\ntat katmak için ekleyebilirsin."
+    },
+    {
+      "label": "Item_Fruit_L_Name",
+      "en": "Chickaloo Tree Nut",
+      "tr": "Chickaloo Ağaç Yemişi"
+    },
+    {
+      "label": "Item_Fruit_L_Desc",
+      "en": "Small birds love this nut. You can eat it raw\nfor a minor effect, but it can also be added\nas a spice to other recipes.",
+      "tr": "Küçük kuşlar bu yemişi çok sever.\nKüçük bir etki için çiğ yiyebilir ya da\ndiğer tariflere çeşni olarak katabilirsin."
+    },
+    {
+      "label": "Item_Fruit_D_Name",
+      "en": "Hearty Durian",
+      "tr": "Doyurucu Durian"
+    },
+    {
+      "label": "Item_Fruit_D_Desc",
+      "en": "This fruit's mighty odor has earned it the\nnickname \"king of fruits.\" It offers immense\nrestorative powers; dishes cooked with it will\ntemporarily increase your maximum hearts.",
+      "tr": "Keskin kokusu ona \"meyvelerin kralı\"\nlakabını kazandırmış. Muazzam iyileştirici\ngüce sahiptir; onunla pişen yemekler\nazami kalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Fruit_D_PictureBook",
+      "en": "This fruit's mighty odor has earned it the\nnickname \"king of fruits.\" It offers immense\nrestorative powers; dishes cooked with it will\ntemporarily increase your maximum hearts.",
+      "tr": "Keskin kokusu ona \"meyvelerin kralı\"\nlakabını kazandırmış. Muazzam iyileştirici\ngüce sahiptir; onunla pişen yemekler\nazami kalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_Fruit_F_Name",
+      "en": "Hydromelon",
+      "tr": "Su Kavunu"
+    },
+    {
+      "label": "Item_Fruit_F_Desc",
+      "en": "This resilient fruit can flourish even in the\nheat of the desert. The hydrating liquid\ninside provides a cooling effect that, when\ncooked, increases your heat resistance.",
+      "tr": "Bu dayanıklı meyve çöl sıcağında bile\nyetişebilir. İçindeki serinletici sıvı,\npişirildiğinde sıcak direncini artıran\nbir etki sağlar."
+    },
+    {
+      "label": "Item_Fruit_F_PictureBook",
+      "en": "This resilient fruit can flourish even in the\nheat of the desert. The hydrating liquid\ninside provides a cooling effect that, when\ncooked, increases your heat resistance.",
+      "tr": "Bu dayanıklı meyve çöl sıcağında bile\nyetişebilir. İçindeki serinletici sıvı,\npişirildiğinde sıcak direncini artıran\nbir etki sağlar."
+    },
+    {
+      "label": "Item_Fruit_I_Name",
+      "en": "Spicy Pepper",
+      "tr": "Acı Biber"
+    },
+    {
+      "label": "Item_Fruit_I_Desc",
+      "en": "This pepper is exploding with spice.\nCook with it to create dishes that\nwill raise your body temperature and\nhelp you withstand the cold.",
+      "tr": "Acısı adeta patlayan bir biber.\nYemeklere katıldığında vücut ısını\nyükselterek soğuğa dayanmanı sağlayan\nöğünler ortaya çıkar."
+    },
+    {
+      "label": "Item_Fruit_I_PictureBook",
+      "en": "This pepper is exploding with spice.\nCook with it to create dishes that\nwill raise your body temperature and\nhelp you withstand the cold.",
+      "tr": "Acısı adeta patlayan bir biber.\nYemeklere katıldığında vücut ısını\nyükselterek soğuğa dayanmanı sağlayan\nöğünler ortaya çıkar."
+    },
+    {
+      "label": "Item_Fruit_C_Name",
+      "en": "Voltfruit",
+      "tr": "Elektrik Meyvesi"
+    },
+    {
+      "label": "Item_Fruit_C_Desc",
+      "en": "Cacti found in the Gerudo Desert bear this\nsweet fruit. It's naturally insulated, so when\ncooked into a dish, it provides resistance\nagainst electricity.",
+      "tr": "Gerudo Çölü'ndeki kaktüslerde yetişen\ntatlı bir meyve. Doğal olarak yalıtkan\nolduğundan yemeklere katıldığında elektrik\ndirenci sağlar."
+    },
+    {
+      "label": "Item_Fruit_C_PictureBook",
+      "en": "Cacti found in the Gerudo Desert bear this\nsweet fruit. It's naturally insulated, so when\ncooked into a dish, it provides resistance\nagainst electricity.",
+      "tr": "Gerudo Çölü'ndeki kaktüslerde yetişen\ntatlı bir meyve. Doğal olarak yalıtkan\nolduğundan yemeklere katıldığında elektrik\ndirenci sağlar."
+    },
+    {
+      "label": "Item_Fruit_E_Name",
+      "en": "Fleet-Lotus Seeds",
+      "tr": "Çevik Nilüfer Tohumu"
+    },
+    {
+      "label": "Item_Fruit_E_Desc",
+      "en": "The plant that bears these seeds grows near\ndeep water. The roots draw nutrients from the\nwater, which boosts your movement speed\nwhen the seeds are cooked into a dish.",
+      "tr": "Bu tohumları veren bitki derin suların\nyakınında yetişir. Köklerinin sudan aldığı\nbesinler sayesinde yemeklerde piştiğinde\nhareket hızını artırır."
+    },
+    {
+      "label": "Item_Fruit_E_PictureBook",
+      "en": "The plant that bears these seeds grows near\ndeep water. The roots draw nutrients from the\nwater, which boosts your movement speed\nwhen the seeds are cooked into a dish.",
+      "tr": "Bu tohumları veren bitki derin suların\nyakınında yetişir. Köklerinin sudan aldığı\nbesinler sayesinde yemeklerde piştiğinde\nhareket hızını artırır."
+    },
+    {
+      "label": "Item_Fruit_E_00_Name",
+      "en": "Fleet-Lotus Seeds x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Çevik Nilüfer Tohumu x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Fruit_E_00_Desc",
+      "en": "The plant that bears these seeds grows near\ndeep water. The roots draw nutrients from the\nwater, which boosts your movement speed\nwhen the seeds are cooked into a dish.",
+      "tr": "Bu tohumları veren bitki derin suların\nyakınında yetişir. Köklerinin sudan aldığı\nbesinler sayesinde yemeklerde piştiğinde\nhareket hızını artırır."
+    },
+    {
+      "label": "Item_Fruit_H_Name",
+      "en": "Mighty Bananas",
+      "tr": "Güçlü Muz"
+    },
+    {
+      "label": "Item_Fruit_H_Desc",
+      "en": "This fruit grows mainly in tropical forests\nof the Faron region. When it's used as an\ningredient, the resulting dish will temporarily\nincrease your attack power.",
+      "tr": "Başlıca Faron bölgesinin tropikal\normanlarında yetişir. Yemek malzemesi\nolarak kullanıldığında saldırı gücünü\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_Fruit_H_PictureBook",
+      "en": "This fruit grows mainly in tropical forests\nof the Faron region. When it's used as an\ningredient, the resulting dish will temporarily\nincrease your attack power.",
+      "tr": "Başlıca Faron bölgesinin tropikal\normanlarında yetişir. Yemek malzemesi\nolarak kullanıldığında saldırı gücünü\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_A_Name",
+      "en": "Hyrule Bass",
+      "tr": "Hyrule Levreği"
+    },
+    {
+      "label": "Item_FishGet_A_Desc",
+      "en": "An ordinary fish that can be found all over\nHyrule. It can be eaten raw, but cooking\nit amplifies its healing benefits.",
+      "tr": "Hyrule'un dört bir yanında bulunabilen\nsıradan bir balık. Çiğ yenebilir ama\npişirmek iyileştirici etkisini artırır."
+    },
+    {
+      "label": "Item_FishGet_A_PictureBook",
+      "en": "An ordinary fish that can be found all over\nHyrule. It can be eaten raw, but cooking\nit amplifies its healing benefits.",
+      "tr": "Hyrule'un dört bir yanında bulunabilen\nsıradan bir balık. Çiğ yenebilir ama\npişirmek iyileştirici etkisini artırır."
+    },
+    {
+      "label": "Item_FishGet_B_Name",
+      "en": "Hearty Bass",
+      "tr": "Doyurucu Levrek"
+    },
+    {
+      "label": "Item_FishGet_B_Desc",
+      "en": "This large fish lives near the shoreline.\nIts sizable body can store a lot of nutrients.\nWhen cooked into a dish, it will temporarily\nincrease your maximum hearts.",
+      "tr": "Kıyıya yakın yaşayan iri bir balık.\nBüyük gövdesinde bolca besin depolar.\nYemeklerde pişirildiğinde azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_B_PictureBook",
+      "en": "This large fish lives near the shoreline.\nIts sizable body can store a lot of nutrients.\nWhen cooked into a dish, it will temporarily\nincrease your maximum hearts.",
+      "tr": "Kıyıya yakın yaşayan iri bir balık.\nBüyük gövdesinde bolca besin depolar.\nYemeklerde pişirildiğinde azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_L_Name",
+      "en": "Staminoka Bass",
+      "tr": "Çevik Levrek"
+    },
+    {
+      "label": "Item_FishGet_L_Desc",
+      "en": "This Hyrule bass got to be the biggest fish\nby never getting caught (until now). Its long\nlife results in a cooked dish that will restore\na lot of stamina.",
+      "tr": "Şimdiye dek hiç yakalanmayarak en iri\nboyuta ulaşmış bir Hyrule levreği. Uzun\nömrü sayesinde yemeklerde pişirildiğinde\nbolca dayanıklılık yeniler."
+    },
+    {
+      "label": "Item_FishGet_L_PictureBook",
+      "en": "This Hyrule bass got to be the biggest fish\nby never getting caught (until now). Its long\nlife results in a cooked dish that will restore\na lot of stamina.",
+      "tr": "Şimdiye dek hiç yakalanmayarak en iri\nboyuta ulaşmış bir Hyrule levreği. Uzun\nömrü sayesinde yemeklerde pişirildiğinde\nbolca dayanıklılık yeniler."
+    },
+    {
+      "label": "Item_FishGet_L_00_Name",
+      "en": "Staminoka Bass x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Çevik Levrek x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_FishGet_L_00_Desc",
+      "en": "This Hyrule bass got to be the biggest fish\nby never getting caught (until now). Its long\nlife results in a cooked dish that will restore\na lot of stamina.",
+      "tr": "Şimdiye dek hiç yakalanmayarak en iri\nboyuta ulaşmış bir Hyrule levreği. Uzun\nömrü sayesinde yemeklerde pişirildiğinde\nbolca dayanıklılık yeniler."
+    },
+    {
+      "label": "Item_FishGet_I_Name",
+      "en": "Hearty Salmon",
+      "tr": "Doyurucu Somon"
+    },
+    {
+      "label": "Item_FishGet_I_Desc",
+      "en": "This fish makes its home in cold water, giving\nit extra layers of fat. It temporarily increases\nyour maximum hearts when used in cooking.",
+      "tr": "Soğuk sularda yaşadığı için ekstra yağ\nkatmanları geliştirmiş bir balık. Yemek\npişirirken kullanıldığında azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_I_PictureBook",
+      "en": "This fish makes its home in cold water, giving\nit extra layers of fat. It temporarily increases\nyour maximum hearts when used in cooking.",
+      "tr": "Soğuk sularda yaşadığı için ekstra yağ\nkatmanları geliştirmiş bir balık. Yemek\npişirirken kullanıldığında azami kalp\nsayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_C_Name",
+      "en": "Chillfin Trout",
+      "tr": "Serin Alabalık"
+    },
+    {
+      "label": "Item_FishGet_C_Desc",
+      "en": "This blue trout prefers cold bodies of water.\nIts skin contains enzymes that keep its body\ncool, and when cooked into a dish, it will\ntemporarily boost your heat resistance.",
+      "tr": "Soğuk suları tercih eden mavi bir alabalık.\nDerisindeki enzimler vücudunu serin tutar;\nyemeklerde pişirildiğinde sıcak direncini\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_C_PictureBook",
+      "en": "This blue trout prefers cold bodies of water.\nIts skin contains enzymes that keep its body\ncool, and when cooked into a dish, it will\ntemporarily boost your heat resistance.",
+      "tr": "Soğuk suları tercih eden mavi bir alabalık.\nDerisindeki enzimler vücudunu serin tutar;\nyemeklerde pişirildiğinde sıcak direncini\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_J_Name",
+      "en": "Sizzlefin Trout",
+      "tr": "Sıcak Alabalık"
+    },
+    {
+      "label": "Item_FishGet_J_Desc",
+      "en": "This red trout prefers warm bodies of water.\nIt has a special organ specifically for storing\nheat. When cooked into a dish, it temporarily\nboosts your resistance to the cold.",
+      "tr": "Sıcak suları tercih eden kırmızı bir\nalabalık. Isı depolamaya yarayan özel bir\norganı vardır. Yemeklerde pişirildiğinde\nsoğuk direncini geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_J_PictureBook",
+      "en": "This red trout prefers warm bodies of water.\nIt has a special organ specifically for storing\nheat. When cooked into a dish, it temporarily\nboosts your resistance to the cold.",
+      "tr": "Sıcak suları tercih eden kırmızı bir\nalabalık. Isı depolamaya yarayan özel bir\norganı vardır. Yemeklerde pişirildiğinde\nsoğuk direncini geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_D_Name",
+      "en": "Voltfin Trout",
+      "tr": "Elektrikli Alabalık"
+    },
+    {
+      "label": "Item_FishGet_D_Desc",
+      "en": "This trout makes its home in the freshwater\nlakes. Its scales have an insulating\ncompound that, when cooked into a dish,\noffers resistance to electricity.",
+      "tr": "Tatlı su göllerinde yaşayan bir alabalık.\nPullarındaki yalıtkan bileşik sayesinde\nyemeklerde pişirildiğinde elektriğe karşı\ndirenç sağlar."
+    },
+    {
+      "label": "Item_FishGet_D_PictureBook",
+      "en": "This trout makes its home in the freshwater\nlakes. Its scales have an insulating\ncompound that, when cooked into a dish,\noffers resistance to electricity.",
+      "tr": "Tatlı su göllerinde yaşayan bir alabalık.\nPullarındaki yalıtkan bileşik sayesinde\nyemeklerde pişirildiğinde elektriğe karşı\ndirenç sağlar."
+    },
+    {
+      "label": "Item_FishGet_X_Name",
+      "en": "Stealthfin Trout",
+      "tr": "Sessiz Alabalık"
+    },
+    {
+      "label": "Item_FishGet_X_Desc",
+      "en": "Consuming the bioluminescent compound\nthat makes this fish glow in the dark will\nincrease concentration. Dishes cooked\nwith it will suppress noise when consumed.",
+      "tr": "Bu balığın karanlıkta parlamasını sağlayan\nbiyolüminesans bileşiğini tüketmek dikkati\nartırır. Onunla pişirilen yemekler\nhareket ederken sesini bastırır."
+    },
+    {
+      "label": "Item_FishGet_X_PictureBook",
+      "en": "Consuming the bioluminescent compound\nthat makes this fish glow in the dark will\nincrease concentration. Dishes cooked\nwith it will suppress noise when consumed.",
+      "tr": "Bu balığın karanlıkta parlamasını sağlayan\nbiyolüminesans bileşiğini tüketmek dikkati\nartırır. Onunla pişirilen yemekler\nhareket ederken sesini bastırır."
+    },
+    {
+      "label": "Item_FishGet_E_Name",
+      "en": "Mighty Carp",
+      "tr": "Güçlü Sazan"
+    },
+    {
+      "label": "Item_FishGet_E_Desc",
+      "en": "This freshwater fish lives alongside its less\nmighty carp ilk. A compound in its liver\npromotes muscle growth. Dishes cooked with\nit will temporarily increase your attack power.",
+      "tr": "Daha sıradan sazan türleriyle birlikte\nyaşayan bir tatlı su balığı. Ciğerindeki\nbileşik kas gelişimini destekler; yemekleri\nsaldırı gücünü geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_E_PictureBook",
+      "en": "This freshwater fish lives alongside its less\nmighty carp ilk. A compound in its liver\npromotes muscle growth. Dishes cooked with\nit will temporarily increase your attack power.",
+      "tr": "Daha sıradan sazan türleriyle birlikte\nyaşayan bir tatlı su balığı. Ciğerindeki\nbileşik kas gelişimini destekler; yemekleri\nsaldırı gücünü geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_H_Name",
+      "en": "Armored Carp",
+      "tr": "Zırhlı Sazan"
+    },
+    {
+      "label": "Item_FishGet_H_Desc",
+      "en": "Calcium deposits in the scales of this ancient\nfish make them as hard as armor. Cooking it\ninto a dish will fortify your bones, temporarily\nincreasing your defense.",
+      "tr": "Bu kadim balığın pullarındaki kalsiyum\nbirikintileri onları zırh kadar sert yapar.\nYemeklerde pişirildiğinde kemiklerini\ngüçlendirerek savunmanı geçici artırır."
+    },
+    {
+      "label": "Item_FishGet_H_PictureBook",
+      "en": "Calcium deposits in the scales of this ancient\nfish make them as hard as armor. Cooking it\ninto a dish will fortify your bones, temporarily\nincreasing your defense.",
+      "tr": "Bu kadim balığın pullarındaki kalsiyum\nbirikintileri onları zırh kadar sert yapar.\nYemeklerde pişirildiğinde kemiklerini\ngüçlendirerek savunmanı geçici artırır."
+    },
+    {
+      "label": "Item_FishGet_Z_Name",
+      "en": "Sanke Carp",
+      "tr": "Sanke Sazanı"
+    },
+    {
+      "label": "Item_FishGet_Z_Desc",
+      "en": "This wild armored carp has been bred into\na prizewinning fish. Its beautifully colored\nmarkings do not occur in nature. It offers\nno special effects when cooked.",
+      "tr": "Yabani zırhlı sazanın ödüllü bir tür\nolarak yetiştirilmiş halidir. Güzel renkli\ndesenleri doğada bulunmaz. Pişirildiğinde\nözel bir etki vermez."
+    },
+    {
+      "label": "Item_FishGet_Z_PictureBook",
+      "en": "This wild armored carp has been bred into\na prizewinning fish. Its beautifully colored\nmarkings do not occur in nature. It offers\nno special effects when cooked.",
+      "tr": "Yabani zırhlı sazanın ödüllü bir tür\nolarak yetiştirilmiş halidir. Güzel renkli\ndesenleri doğada bulunmaz. Pişirildiğinde\nözel bir etki vermez."
+    },
+    {
+      "label": "Item_FishGet_F_Name",
+      "en": "Mighty Porgy",
+      "tr": "Güçlü Mercan"
+    },
+    {
+      "label": "Item_FishGet_F_Desc",
+      "en": "This ocean-dwelling fish comes with one rude\nattitude. The compounds in its flesh elevate\nyour competitive spirit when it's cooked into\na dish, thus increasing your attack power.",
+      "tr": "Okyanusta yaşayan bu balığın epey kavgacı\nbir huyu vardır. Etindeki bileşikler yemek\nolarak piştiğinde mücadele ruhunu kabartır\nve saldırı gücünü artırır."
+    },
+    {
+      "label": "Item_FishGet_F_PictureBook",
+      "en": "This ocean-dwelling fish comes with one rude\nattitude. The compounds in its flesh elevate\nyour competitive spirit when it's cooked into\na dish, thus increasing your attack power.",
+      "tr": "Okyanusta yaşayan bu balığın epey kavgacı\nbir huyu vardır. Etindeki bileşikler yemek\nolarak piştiğinde mücadele ruhunu kabartır\nve saldırı gücünü artırır."
+    },
+    {
+      "label": "Item_FishGet_G_Name",
+      "en": "Armored Porgy",
+      "tr": "Zırhlı Mercan"
+    },
+    {
+      "label": "Item_FishGet_G_Desc",
+      "en": "This porgy's body is covered in armor-hard\nscales. The compounds in its scales, when\ncooked into a dish, fortify your bones and\ntemporarily boost your defense.",
+      "tr": "Bu mercanın gövdesi zırh kadar sert\npullarla kaplıdır. Pullarındaki bileşikler\nyemeklerde pişirildiğinde kemiklerini\ngüçlendirip savunmanı geçici artırır."
+    },
+    {
+      "label": "Item_FishGet_G_PictureBook",
+      "en": "This porgy's body is covered in armor-hard\nscales. The compounds in its scales, when\ncooked into a dish, fortify your bones and\ntemporarily boost your defense.",
+      "tr": "Bu mercanın gövdesi zırh kadar sert\npullarla kaplıdır. Pullarındaki bileşikler\nyemeklerde pişirildiğinde kemiklerini\ngüçlendirip savunmanı geçici artırır."
+    },
+    {
+      "label": "Item_FishGet_M_Name",
+      "en": "Sneaky River Snail",
+      "tr": "Sessiz Nehir Salyangozu"
+    },
+    {
+      "label": "Item_FishGet_M_Desc",
+      "en": "This large, glow-in-the-dark snail lives in\nfresh water. When cooked into a dish, it\nheightens your senses so you can move\nabout silently.",
+      "tr": "Tatlı sularda yaşayan, karanlıkta parlayan\nbüyük bir salyangoz. Yemeklerde piştiğinde\nduyularını keskinleştirerek sessizce\nhareket etmeni sağlar."
+    },
+    {
+      "label": "Item_FishGet_M_PictureBook",
+      "en": "This large, glow-in-the-dark snail lives in\nfresh water. When cooked into a dish, it\nheightens your senses so you can move\nabout silently.",
+      "tr": "Tatlı sularda yaşayan, karanlıkta parlayan\nbüyük bir salyangoz. Yemeklerde piştiğinde\nduyularını keskinleştirerek sessizce\nhareket etmeni sağlar."
+    },
+    {
+      "label": "Item_FishGet_K_Name",
+      "en": "Hearty Blueshell Snail",
+      "tr": "Doyurucu Mavi Kabuklu Salyangoz"
+    },
+    {
+      "label": "Item_FishGet_K_Desc",
+      "en": "This snail lives on sandy beaches in large\nnumbers. Its flesh contains a high amount of\nstimulants, so when cooked into a dish, it\ntemporarily increases your maximum hearts.",
+      "tr": "Kumsallarda kalabalık gruplar halinde\nyaşayan bir salyangoz. Etinde bolca uyarıcı\nbulunur; yemeklerde pişirildiğinde azami\nkalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_FishGet_K_PictureBook",
+      "en": "This snail lives on sandy beaches in large\nnumbers. Its flesh contains a high amount of\nstimulants, so when cooked into a dish, it\ntemporarily increases your maximum hearts.",
+      "tr": "Kumsallarda kalabalık gruplar halinde\nyaşayan bir salyangoz. Etinde bolca uyarıcı\nbulunur; yemeklerde pişirildiğinde azami\nkalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_InsectGet_K_Name",
+      "en": "Razorclaw Crab",
+      "tr": "Keskin Pençeli Yengeç"
+    },
+    {
+      "label": "Item_InsectGet_K_Desc",
+      "en": "This crab is well known for its exceptionally\nsharp pincers. When cooked, the strength\ncompound in its claws will increase your\nattack power.",
+      "tr": "Olağanüstü keskin kıskaçlarıyla tanınan\nbir yengeç. Pişirildiğinde kıskaçlarındaki\ngüç bileşiği saldırı gücünü artırır."
+    },
+    {
+      "label": "Item_InsectGet_K_PictureBook",
+      "en": "This crab is well known for its exceptionally\nsharp pincers. When cooked, the strength\ncompound in its claws will increase your\nattack power.",
+      "tr": "Olağanüstü keskin kıskaçlarıyla tanınan\nbir yengeç. Pişirildiğinde kıskaçlarındaki\ngüç bileşiği saldırı gücünü artırır."
+    },
+    {
+      "label": "Item_InsectGet_O_Name",
+      "en": "Ironshell Crab",
+      "tr": "Demir Kabuklu Yengeç"
+    },
+    {
+      "label": "Item_InsectGet_O_Desc",
+      "en": "This crab's shell is particularly hard. When\ncooked into a dish, its fat and meat bolster\nthe body to increase your defense.",
+      "tr": "Bu yengecin kabuğu son derece serttir.\nYemeklerde pişirildiğinde yağı ve eti\nvücudunu güçlendirerek savunmanı artırır."
+    },
+    {
+      "label": "Item_InsectGet_O_PictureBook",
+      "en": "This crab's shell is particularly hard. When\ncooked into a dish, its fat and meat bolster\nthe body to increase your defense.",
+      "tr": "Bu yengecin kabuğu son derece serttir.\nYemeklerde pişirildiğinde yağı ve eti\nvücudunu güçlendirerek savunmanı artırır."
+    },
+    {
+      "label": "Item_InsectGet_Z_Name",
+      "en": "Bright-Eyed Crab",
+      "tr": "Parlak Gözlü Yengeç"
+    },
+    {
+      "label": "Item_InsectGet_Z_Desc",
+      "en": "This crab appears in large numbers when it\nrains. One bite of its delectable meat, and\nyou'll forget all your exhaustion. Replenishes\nyour stamina when cooked into a dish.",
+      "tr": "Yağmur yağdığında sürüler halinde ortaya\nçıkar. Nefis etinden tek bir lokma bile\ntüm yorgunluğunu unutturur. Yemeklerde\npişirildiğinde dayanıklılığını yeniler."
+    },
+    {
+      "label": "Item_InsectGet_Z_PictureBook",
+      "en": "This crab appears in large numbers when it\nrains. One bite of its delectable meat, and\nyou'll forget all your exhaustion. Replenishes\nyour stamina when cooked into a dish.",
+      "tr": "Yağmur yağdığında sürüler halinde ortaya\nçıkar. Nefis etinden tek bir lokma bile\ntüm yorgunluğunu unutturur. Yemeklerde\npişirildiğinde dayanıklılığını yeniler."
+    },
+    {
+      "label": "Item_Ore_H_Name",
+      "en": "Rock Salt",
+      "tr": "Kaya Tuzu"
+    },
+    {
+      "label": "Item_Ore_H_Desc",
+      "en": "Crystallized salt from the ancient sea\ncommonly used to season meals. \nCannot be eaten in this form.",
+      "tr": "Yemekleri çeşnilendirmekte sıkça kullanılan,\nkadim denizlerden kalma kristalize tuz.\nBu halde doğrudan yenemez."
+    },
+    {
+      "label": "Item_Ore_I_Name",
+      "en": "Flint",
+      "tr": "Çakmaktaşı"
+    },
+    {
+      "label": "Item_Ore_I_Desc",
+      "en": "Strike it with a metallic weapon to generate\na spark. This portable fire starter breaks after\none use, but it can create a long-lasting\nflame if you use it near firewood.",
+      "tr": "Kıvılcım çıkarmak için metal bir silahla\nvur. Bu taşınabilir ateş başlatıcı tek\nkullanımda kırılır ama odunun yanında\nkullanılırsa uzun süren bir alev yakar."
+    },
+    {
+      "label": "Item_Ore_F_Name",
+      "en": "Amber",
+      "tr": "Kehribar"
+    },
+    {
+      "label": "Item_Ore_F_Desc",
+      "en": "A fossilized resin with a caramelesque sheen\nto it. It's been valued as a component in\ndecorations and crafting since ancient times.",
+      "tr": "Karamel rengi parıltılı, fosilleşmiş bir\nreçine. Kadim zamanlardan beri süsleme ve\nzanaat malzemesi olarak değer görür."
+    },
+    {
+      "label": "Item_Ore_E_Name",
+      "en": "Opal",
+      "tr": "Opal"
+    },
+    {
+      "label": "Item_Ore_E_Desc",
+      "en": "A valuable ore that gives off a mesmerizing\niridescence similar to the inside of a seashell.\nIt contains the power of water.",
+      "tr": "Deniz kabuğunun içini andıran büyüleyici\nbir yanardönerliğe sahip değerli cevher.\nSuyun gücünü barındırır."
+    },
+    {
+      "label": "Item_Ore_G_Name",
+      "en": "Luminous Stone",
+      "tr": "Işıldayan Taş"
+    },
+    {
+      "label": "Item_Ore_G_Desc",
+      "en": "This mysterious mineral gives off a pale blue\nglow in the dark, which some believe to be\nsouls of the dead. Apparently, this stone can\nbe used as a base to make special clothing.",
+      "tr": "Karanlıkta soluk mavi bir ışıltı yayan\ngizemli mineral. Bazıları bunu ölülerin\nruhu sanır. Söylenene göre özel giysiler\nyapmak için temel malzeme olabilir."
+    },
+    {
+      "label": "Item_Ore_D_Name",
+      "en": "Topaz",
+      "tr": "Topaz"
+    },
+    {
+      "label": "Item_Ore_D_Desc",
+      "en": "This precious yellow gem contains the power\nof electricity. It's been known to fetch a\nhigh price since ancient times.",
+      "tr": "Elektriğin gücünü barındıran değerli sarı\nbir taş. Kadim zamanlardan beri yüksek\nfiyatlara alıcı bulmasıyla bilinir."
+    },
+    {
+      "label": "Item_Ore_B_Name",
+      "en": "Ruby",
+      "tr": "Yakut"
+    },
+    {
+      "label": "Item_Ore_B_Desc",
+      "en": "A precious red gem mined from large ore\ndeposits found throughout Hyrule. Rubies\ncontain the power of fire and have fetched\na high price since ancient times.",
+      "tr": "Hyrule'daki büyük maden yataklarından\nçıkarılan değerli kırmızı bir taş. Ateşin\ngücünü taşır ve kadim zamanlardan beri\nyüksek fiyatlara satılır."
+    },
+    {
+      "label": "Item_Ore_C_Name",
+      "en": "Sapphire",
+      "tr": "Safir"
+    },
+    {
+      "label": "Item_Ore_C_Desc",
+      "en": "A precious blue gem mined from natural rock\nformations. Sapphires contain the very\nessence of ice. They've been known to\nfetch a high price since ancient times.",
+      "tr": "Doğal kaya oluşumlarından çıkarılan\ndeğerli mavi bir taş. Buzun ta özünü\nbarındırır. Kadim zamanlardan beri\nyüksek fiyatlara satılmasıyla bilinir."
+    },
+    {
+      "label": "Item_Ore_A_Name",
+      "en": "Diamond",
+      "tr": "Elmas"
+    },
+    {
+      "label": "Item_Ore_A_Desc",
+      "en": "The most precious gem one can find in\nHyrule, its signature sparkle has charmed\nHyruleans for generations. As such, it has\nsold for a very high price since ancient times.",
+      "tr": "Hyrule'da bulunan en değerli taş; eşsiz\nparıltısı nesiller boyu Hyrule halkını\nbüyülemiştir. Bu yüzden kadim çağlardan\nberi çok yüksek fiyata satılır."
+    },
+    {
+      "label": "Item_Ore_A_00_Name",
+      "en": "Diamond x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Elmas x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Ore_A_00_Desc",
+      "en": "The most precious gem one can find in\nHyrule, its signature sparkle has charmed\nHyruleans for generations. As such, it has\nsold for a very high price since ancient times.",
+      "tr": "Hyrule'da bulunan en değerli taş; eşsiz\nparıltısı nesiller boyu Hyrule halkını\nbüyülemiştir. Bu yüzden kadim çağlardan\nberi çok yüksek fiyata satılır."
+    },
+    {
+      "label": "Item_Ore_J_Name",
+      "en": "Star Fragment",
+      "tr": "Yıldız Parçası"
+    },
+    {
+      "label": "Item_Ore_J_Desc",
+      "en": "A mysterious stone fragment that fell from\nthe sky. It looks like it would fetch a good\nprice, but you may be able to use it in\ncertain recipes as well.",
+      "tr": "Gökyüzünden düşmüş gizemli bir taş\nparçası. İyi bir fiyata satılabilecek\ngibi görünse de belirli tariflerde de\nkullanılabilir."
+    },
+    {
+      "label": "Item_Fruit_J_Name",
+      "en": "Fortified Pumpkin",
+      "tr": "Zırhlı Balkabağı"
+    },
+    {
+      "label": "Item_Fruit_J_Desc",
+      "en": "An extremely tough pumpkin raised in village\nfields. When cooked, that toughness\nmanifests itself by considerably\nupping defense.",
+      "tr": "Köy tarlalarında yetiştirilen son derece\nsert bir balkabağı. Pişirildiğinde bu\nsertlik etkisini göstererek savunmanı\nönemli ölçüde artırır."
+    },
+    {
+      "label": "Item_Fruit_J_PictureBook",
+      "en": "An extremely tough pumpkin raised in village\nfields. When cooked, that toughness\nmanifests itself by considerably\nupping defense.",
+      "tr": "Köy tarlalarında yetiştirilen son derece\nsert bir balkabağı. Pişirildiğinde bu\nsertlik etkisini göstererek savunmanı\nönemli ölçüde artırır."
+    },
+    {
+      "label": "Item_PlantGet_A_Name",
+      "en": "Hyrule Herb",
+      "tr": "Hyrule Otu"
+    },
+    {
+      "label": "Item_PlantGet_A_Desc",
+      "en": "This healthy herb grows abundantly in the\nplains of Hyrule. Cook it before eating to\nincrease the number of hearts it restores.",
+      "tr": "Hyrule ovalarında bolca yetişen şifalı\nbir ot. Yemeden önce pişirirsen yenilediği\nkalp sayısı artar."
+    },
+    {
+      "label": "Item_PlantGet_A_PictureBook",
+      "en": "This healthy herb grows abundantly in the\nplains of Hyrule. Cook it before eating to\nincrease the number of hearts it restores.",
+      "tr": "Hyrule ovalarında bolca yetişen şifalı\nbir ot. Yemeden önce pişirirsen yenilediği\nkalp sayısı artar."
+    },
+    {
+      "label": "Item_PlantGet_B_Name",
+      "en": "Hearty Radish",
+      "tr": "Doyurucu Turp"
+    },
+    {
+      "label": "Item_PlantGet_B_Desc",
+      "en": "A rare radish that grows best in sunny plains.\nCook it before eating to temporarily increase\nyour maximum hearts.",
+      "tr": "Güneşli ovalarda en iyi gelişen nadir\nbir turp. Yemeden önce pişirirsen azami\nkalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_PlantGet_B_PictureBook",
+      "en": "A rare radish that grows best in sunny plains.\nCook it before eating to temporarily increase\nyour maximum hearts.",
+      "tr": "Güneşli ovalarda en iyi gelişen nadir\nbir turp. Yemeden önce pişirirsen azami\nkalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_PlantGet_C_Name",
+      "en": "Big Hearty Radish",
+      "tr": "Büyük Doyurucu Turp"
+    },
+    {
+      "label": "Item_PlantGet_C_Desc",
+      "en": "This hearty radish has grown much larger\nthan the average radish. It's rich in analeptic\ncompounds that, when cooked into a dish,\ntemporarily increase your maximum hearts.",
+      "tr": "Sıradan turplardan çok daha iri büyümüş\nbir doyurucu turp. Canlandırıcı bileşikler\nbakımından zengindir; yemeklerde piştiğinde\nazami kalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_PlantGet_C_PictureBook",
+      "en": "This hearty radish has grown much larger\nthan the average radish. It's rich in analeptic\ncompounds that, when cooked into a dish,\ntemporarily increase your maximum hearts.",
+      "tr": "Sıradan turplardan çok daha iri büyümüş\nbir doyurucu turp. Canlandırıcı bileşikler\nbakımından zengindir; yemeklerde piştiğinde\nazami kalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Item_PlantGet_E_Name",
+      "en": "Cool Safflina",
+      "tr": "Serin Safranotu"
+    },
+    {
+      "label": "Item_PlantGet_E_Desc",
+      "en": "This medicinal plant grows in high elevations,\nsuch as mountains in the Hebra or Gerudo\nregions. When cooked into a dish, it will\ntemporarily increase your heat resistance.",
+      "tr": "Hebra ya da Gerudo bölgelerindeki dağlar\ngibi yüksek yerlerde yetişen şifalı bitki.\nYemeklerde pişirildiğinde sıcak direncini\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_PlantGet_E_PictureBook",
+      "en": "This medicinal plant grows in high elevations,\nsuch as mountains in the Hebra or Gerudo\nregions. When cooked into a dish, it will\ntemporarily increase your heat resistance.",
+      "tr": "Hebra ya da Gerudo bölgelerindeki dağlar\ngibi yüksek yerlerde yetişen şifalı bitki.\nYemeklerde pişirildiğinde sıcak direncini\ngeçici olarak artırır."
+    },
+    {
+      "label": "Item_PlantGet_F_Name",
+      "en": "Warm Safflina",
+      "tr": "Sıcak Safranotu"
+    },
+    {
+      "label": "Item_PlantGet_F_Desc",
+      "en": "This medicinal plant grows in hot regions,\nsuch as the Gerudo Desert. It's warm to the\ntouch and increases your cold resistance\nwhen cooked into a dish.",
+      "tr": "Gerudo Çölü gibi sıcak bölgelerde yetişen\nşifalı bir bitki. Dokununca sıcak hissettirir\nve yemeklerde pişirildiğinde soğuk\ndirencini artırır."
+    },
+    {
+      "label": "Item_PlantGet_F_PictureBook",
+      "en": "This medicinal plant grows in hot regions,\nsuch as the Gerudo Desert. It's warm to the\ntouch and increases your cold resistance\nwhen cooked into a dish.",
+      "tr": "Gerudo Çölü gibi sıcak bölgelerde yetişen\nşifalı bir bitki. Dokununca sıcak hissettirir\nve yemeklerde pişirildiğinde soğuk\ndirencini artırır."
+    },
+    {
+      "label": "Item_PlantGet_L_Name",
+      "en": "Electric Safflina",
+      "tr": "Elektrikli Safranotu"
+    },
+    {
+      "label": "Item_PlantGet_L_Desc",
+      "en": "This medicinal plant grows abundantly in the\nGerudo Desert. Its peculiar fibers conduct\nelectricity, which will increase your electricity\nresistance when cooked into a dish.",
+      "tr": "Gerudo Çölü'nde bolca yetişen şifalı bir\nbitki. Tuhaf lifleri elektriği iletir;\nyemeklerde pişirildiğinde elektriğe karşı\ndirencini artırır."
+    },
+    {
+      "label": "Item_PlantGet_L_PictureBook",
+      "en": "This medicinal plant grows abundantly in the\nGerudo Desert. Its peculiar fibers conduct\nelectricity, which will increase your electricity\nresistance when cooked into a dish.",
+      "tr": "Gerudo Çölü'nde bolca yetişen şifalı bir\nbitki. Tuhaf lifleri elektriği iletir;\nyemeklerde pişirildiğinde elektriğe karşı\ndirencini artırır."
+    },
+    {
+      "label": "Item_PlantGet_M_Name",
+      "en": "Swift Carrot",
+      "tr": "Çevik Havuç"
+    },
+    {
+      "label": "Item_PlantGet_M_Desc",
+      "en": "This carrot is cultivated extensively in\nKakariko Village. It strengthens the legs\nand hips when cooked into a dish, which\nhelps increase your movement speed.",
+      "tr": "Kakariko Köyü'nde yaygın olarak yetiştirilen\nbir havuç. Yemeklerde pişirildiğinde bacak\nve kalçaları güçlendirerek hareket hızını\nartırmaya yardımcı olur."
+    },
+    {
+      "label": "Item_PlantGet_M_PictureBook",
+      "en": "This carrot is cultivated extensively in\nKakariko Village. It strengthens the legs\nand hips when cooked into a dish, which\nhelps increase your movement speed.",
+      "tr": "Kakariko Köyü'nde yaygın olarak yetiştirilen\nbir havuç. Yemeklerde pişirildiğinde bacak\nve kalçaları güçlendirerek hareket hızını\nartırmaya yardımcı olur."
+    },
+    {
+      "label": "Item_PlantGet_Q_Name",
+      "en": "Endura Carrot",
+      "tr": "Zinde Havuç"
+    },
+    {
+      "label": "Item_PlantGet_Q_Desc",
+      "en": "Highly valued as a medicinal plant, this\ncarrot contains large amounts of nourishing\nenergy. When cooked into a dish, it boosts\nyour stamina beyond its maximum limit.",
+      "tr": "Şifalı bir bitki olarak çok değer görür;\nbol miktarda besleyici enerji barındırır.\nYemeklerde pişirildiğinde dayanıklılığını\nazami sınırının ötesine çıkarır."
+    },
+    {
+      "label": "Item_PlantGet_Q_PictureBook",
+      "en": "Highly valued as a medicinal plant, this\ncarrot contains large amounts of nourishing\nenergy. When cooked into a dish, it boosts\nyour stamina beyond its maximum limit.",
+      "tr": "Şifalı bir bitki olarak çok değer görür;\nbol miktarda besleyici enerji barındırır.\nYemeklerde pişirildiğinde dayanıklılığını\nazami sınırının ötesine çıkarır."
+    },
+    {
+      "label": "Item_PlantGet_O_Name",
+      "en": "Swift Violet",
+      "tr": "Çevik Menekşe"
+    },
+    {
+      "label": "Item_PlantGet_O_Desc",
+      "en": "This vitality-rich flower blooms mainly on\ncliffsides. When cooked into a dish, the\nnourishing compounds increase your\nmovement speed.",
+      "tr": "Genellikle kayalık yamaçlarda açan, canlılık\ndolu bir çiçek. Yemeklerde pişirildiğinde\nbesleyici bileşikleri hareket hızını artırır."
+    },
+    {
+      "label": "Item_PlantGet_O_PictureBook",
+      "en": "This vitality-rich flower blooms mainly on\ncliffsides. When cooked into a dish, the\nnourishing compounds increase your\nmovement speed.",
+      "tr": "Genellikle kayalık yamaçlarda açan, canlılık\ndolu bir çiçek. Yemeklerde pişirildiğinde\nbesleyici bileşikleri hareket hızını artırır."
+    },
+    {
+      "label": "Item_PlantGet_G_Name",
+      "en": "Mighty Thistle",
+      "tr": "Güçlü Devedikeni"
+    },
+    {
+      "label": "Item_PlantGet_G_Desc",
+      "en": "This medicinal plant is known for its sharp\nthorns and for the fruit it bears. The fruit\ncontains a compound that increases attack\npower when cooked into a dish.",
+      "tr": "Keskin dikenleri ve verdiği meyveyle\ntanınan şifalı bitki. Meyvesindeki bileşik,\nyemeklerde pişirildiğinde saldırı gücünü\nartırır."
+    },
+    {
+      "label": "Item_PlantGet_G_PictureBook",
+      "en": "This medicinal plant is known for its sharp\nthorns and for the fruit it bears. The fruit\ncontains a compound that increases attack\npower when cooked into a dish.",
+      "tr": "Keskin dikenleri ve verdiği meyveyle\ntanınan şifalı bitki. Meyvesindeki bileşik,\nyemeklerde pişirildiğinde saldırı gücünü\nartırır."
+    },
+    {
+      "label": "Item_PlantGet_H_Name",
+      "en": "Armoranth",
+      "tr": "Zırh Çiçeği"
+    },
+    {
+      "label": "Item_PlantGet_H_Desc",
+      "en": "This tough medicinal plant cannot be\nbroken, but it can be cooked. Its\ndurable yet flexible fibers raise your\ndefense when cooked into a dish.",
+      "tr": "Bu sağlam şifalı bitki kolayca kırılmaz\nama pişirilebilir. Dayanıklı ve esnek\nlifleri, yemeklerde pişirildiğinde\nsavunmanı artırır."
+    },
+    {
+      "label": "Item_PlantGet_H_PictureBook",
+      "en": "This tough medicinal plant cannot be\nbroken, but it can be cooked. Its\ndurable yet flexible fibers raise your\ndefense when cooked into a dish.",
+      "tr": "Bu sağlam şifalı bitki kolayca kırılmaz\nama pişirilebilir. Dayanıklı ve esnek\nlifleri, yemeklerde pişirildiğinde\nsavunmanı artırır."
+    },
+    {
+      "label": "Item_PlantGet_I_Name",
+      "en": "Blue Nightshade",
+      "tr": "Mavi Gecegölgesi"
+    },
+    {
+      "label": "Item_PlantGet_I_Desc",
+      "en": "A plant that grows in quieter areas of Hyrule.\nAt night, it gives off a soft glow.\nCook with it to increase your stealth.",
+      "tr": "Hyrule'un daha sakin yerlerinde yetişen\nbir bitki. Geceleri hafif bir ışık yayar.\nGizliliğini artırmak için yemeklerde pişir."
+    },
+    {
+      "label": "Item_PlantGet_I_PictureBook",
+      "en": "A plant that grows in quieter areas of Hyrule.\nAt night, it gives off a soft glow.\nCook with it to increase your stealth.",
+      "tr": "Hyrule'un daha sakin yerlerinde yetişen\nbir bitki. Geceleri hafif bir ışık yayar.\nGizliliğini artırmak için yemeklerde pişir."
+    },
+    {
+      "label": "Item_PlantGet_J_Name",
+      "en": "Silent Princess",
+      "tr": "Sessiz Prenses"
+    },
+    {
+      "label": "Item_PlantGet_J_Desc",
+      "en": "This lovely flower was said to have been a\nfavorite of the princess of Hyrule. Once\nfeared to have gone extinct, it's recently\nbeen spotted growing in the wild.",
+      "tr": "Hyrule prensesinin en sevdiği çiçek olduğu\nsöylenir. Bir zamanlar soyunun tükendiği\ndüşünülüyordu ama son zamanlarda doğada\nyeniden yetiştiği görüldü."
+    },
+    {
+      "label": "Item_PlantGet_J_PictureBook",
+      "en": "This lovely flower was said to have been a\nfavorite of the princess of Hyrule. Once\nfeared to have gone extinct, it's recently\nbeen spotted growing in the wild.",
+      "tr": "Hyrule prensesinin en sevdiği çiçek olduğu\nsöylenir. Bir zamanlar soyunun tükendiği\ndüşünülüyordu ama son zamanlarda doğada\nyeniden yetiştiği görüldü."
+    },
+    {
+      "label": "Item_Enemy_00_Name",
+      "en": "Bokoblin Horn",
+      "tr": "Bokoblin Boynuzu"
+    },
+    {
+      "label": "Item_Enemy_00_Desc",
+      "en": "The severed horn of a Bokoblin, a creature\noften encountered on the plains of Hyrule.\nIt isn't edible, but it can be tossed into a\nstew with some critters to make an elixir.",
+      "tr": "Hyrule ovalarında sıkça rastlanan bir\nBokoblin'in kopmuş boynuzu. Yenmez ama\niksir yapmak için birkaç küçük canlıyla\ntencereye atılabilir."
+    },
+    {
+      "label": "Item_Enemy_01_Name",
+      "en": "Bokoblin Fang",
+      "tr": "Bokoblin Dişi"
+    },
+    {
+      "label": "Item_Enemy_01_Desc",
+      "en": "A tooth obtained from a Bokoblin. It's worn\ndown and not very sharp, but it's still pretty\nhard. Cook it alongside a critter to make\nan elixir.",
+      "tr": "Bir Bokoblin'den elde edilen diş. Aşınmış\nve pek keskin değil ama hala oldukça sert.\nİksir yapmak için küçük bir canlıyla\nbirlikte pişir."
+    },
+    {
+      "label": "Item_Enemy_02_Name",
+      "en": "Bokoblin Guts",
+      "tr": "Bokoblin İç Organı"
+    },
+    {
+      "label": "Item_Enemy_02_Desc",
+      "en": "A rare material obtained by defeating a\nBokoblin. It convulses on its own every now\nand then, which is really creepy, but perhaps\nit has a use.",
+      "tr": "Bir Bokoblin'i yenerek elde edilen nadir\nbir malzeme. Ara sıra kendi kendine\nseyirmesi epey ürkütücü ama belki bir\nişe yarar."
+    },
+    {
+      "label": "Item_Enemy_06_Name",
+      "en": "Moblin Horn",
+      "tr": "Moblin Boynuzu"
+    },
+    {
+      "label": "Item_Enemy_06_Desc",
+      "en": "This splendid horn once grew atop the head\nof a Moblin. It can't be used in normal food\nrecipes, but it does have some use as an\ningredient in making elixirs.",
+      "tr": "Bir zamanlar bir Moblin'in başında duran\ngösterişli boynuz. Normal yemek tariflerinde\nkullanılamaz ama iksir yapımında malzeme\nolarak işe yarar."
+    },
+    {
+      "label": "Item_Enemy_07_Name",
+      "en": "Moblin Fang",
+      "tr": "Moblin Dişi"
+    },
+    {
+      "label": "Item_Enemy_07_Desc",
+      "en": "A sharp fang obtained from a Moblin. It's too\nhard to be reshaped into a tool, but it can\nbe tossed into a stew with some critters to\ncreate elixirs.",
+      "tr": "Bir Moblin'den elde edilen keskin diş.\nAlete dönüştürülemeyecek kadar serttir\nama iksir yapmak için küçük canlılarla\nbirlikte kaynatılabilir."
+    },
+    {
+      "label": "Item_Enemy_08_Name",
+      "en": "Moblin Guts",
+      "tr": "Moblin İç Organı"
+    },
+    {
+      "label": "Item_Enemy_08_Desc",
+      "en": "This prized ingredient can be obtained from\nMoblins. Its odor is too pungent for normal\nfood preparation, but stew it with some\ncritters to make elixirs.",
+      "tr": "Moblinlerden elde edilen değerli bir\nmalzeme. Kokusu normal yemekler için fazla\nağırdır ama küçük canlılarla kaynatırsan\niksir yapabilirsin."
+    },
+    {
+      "label": "Item_Enemy_03_Name",
+      "en": "Lizalfos Horn",
+      "tr": "Lizalfos Boynuzu"
+    },
+    {
+      "label": "Item_Enemy_03_Desc",
+      "en": "This winding horn once grew atop the head\nof a Lizalfos. It's too hard to use for cooking,\nbut stores are willing to buy it from you. It\ncan also be used to make elixirs.",
+      "tr": "Bir zamanlar bir Lizalfos'un başında duran\nkıvrımlı boynuz. Yemek yapmak için fazla\nserttir ama dükkanlar satın alır. İksir\nyapımında da kullanılabilir."
+    },
+    {
+      "label": "Item_Enemy_04_Name",
+      "en": "Lizalfos Talon",
+      "tr": "Lizalfos Pençesi"
+    },
+    {
+      "label": "Item_Enemy_04_Desc",
+      "en": "This talon once grew from the elbow of a\nLizalfos. You can stew it with critters to\nmake elixirs, but it may have some\nother uses, as well.",
+      "tr": "Bir zamanlar bir Lizalfos'un dirseğinde\nbulunan pençe. Küçük canlılarla kaynatıp\niksir yapabilirsin ama başka kullanım\nalanları da olabilir."
+    },
+    {
+      "label": "Item_Enemy_05_Name",
+      "en": "Lizalfos Tail",
+      "tr": "Lizalfos Kuyruğu"
+    },
+    {
+      "label": "Item_Enemy_05_Desc",
+      "en": "The severed tail of a Lizalfos. It continues to\nwriggle even after being separated from its\nbody. That kind of vitality makes it highly\nvalued as an ingredient in elixirs.",
+      "tr": "Bir Lizalfos'un kopmuş kuyruğu. Gövdeden\nayrılsa da kıpırdamaya devam eder.\nBu canlılığı sayesinde iksir malzemesi\nolarak çok değerlidir."
+    },
+    {
+      "label": "Item_Enemy_42_Name",
+      "en": "Icy Lizalfos Tail",
+      "tr": "Buzlu Lizalfos Kuyruğu"
+    },
+    {
+      "label": "Item_Enemy_42_Desc",
+      "en": "The severed tail of an Ice-Breath Lizalfos. Its\nhard scales and flesh make it unsuitable for\ncooking, but it's perfect for making elixirs.",
+      "tr": "Bir Buz Nefesli Lizalfos'un kopmuş\nkuyruğu. Sert pulları ve eti yemek yapmaya\nuygun değildir ama iksir hazırlamak için\nbirebirdir."
+    },
+    {
+      "label": "Item_Enemy_41_Name",
+      "en": "Red Lizalfos Tail",
+      "tr": "Kırmızı Lizalfos Kuyruğu"
+    },
+    {
+      "label": "Item_Enemy_41_Desc",
+      "en": "The severed tail of a Fire-Breath Lizalfos.\nIts flavor makes the flesh inedible, but toss\nit into a stew with some critters, and you'll\nhave yourself a nice elixir.",
+      "tr": "Bir Ateş Nefesli Lizalfos'un kopmuş\nkuyruğu. Tadı yüzünden eti yenmez ama\nküçük canlılarla kaynatırsan ortaya güzel\nbir iksir çıkar."
+    },
+    {
+      "label": "Item_Enemy_43_Name",
+      "en": "Yellow Lizalfos Tail",
+      "tr": "Sarı Lizalfos Kuyruğu"
+    },
+    {
+      "label": "Item_Enemy_43_Desc",
+      "en": "The severed tail of an Electric Lizalfos.\nIts powerful stench makes it unappetizing\nand unfit for cooking, but it's highly valued\nas an ingredient for elixirs.",
+      "tr": "Bir Elektrik Lizalfos'un kopmuş kuyruğu.\nKeskin kokusu yüzünden yemek yapmaya\nuygun değildir ama iksir malzemesi olarak\nçok değerlidir."
+    },
+    {
+      "label": "Item_Enemy_12_Name",
+      "en": "Lynel Horn",
+      "tr": "Lynel Boynuzu"
+    },
+    {
+      "label": "Item_Enemy_12_Desc",
+      "en": "The Lynel this horn once grew upon surely\nmisses it. It's exceptionally hard—so hard\nthat most blades cannot scratch it. Throw\nit into a stew with critters to make elixirs.",
+      "tr": "Bir zamanlar bunu taşıyan Lynel onu kesin\nözlüyordur. Olağanüstü serttir; çoğu kılıç\nçizemez bile. İksir yapmak için küçük\ncanlılarla birlikte kaynat."
+    },
+    {
+      "label": "Item_Enemy_13_Name",
+      "en": "Lynel Hoof",
+      "tr": "Lynel Toynağı"
+    },
+    {
+      "label": "Item_Enemy_13_Desc",
+      "en": "This rare ingredient can be obtained only\nfrom a Lynel's foot. It's larger and heavier\nthan a horse's hoof. It's useful for making\nelixirs but may have uses beyond that.",
+      "tr": "Yalnızca bir Lynel'in ayağından elde\nedilen nadir malzeme. At toynağından büyük\nve ağırdır. İksir yapımında kullanılır ama\nbaşka amaçlara da yarayabilir."
+    },
+    {
+      "label": "Item_Enemy_14_Name",
+      "en": "Lynel Guts",
+      "tr": "Lynel İç Organı"
+    },
+    {
+      "label": "Item_Enemy_14_Desc",
+      "en": "This highly sought-after ingredient can only\nbe obtained from a Lynel. It pulses with the\nvitality of a Lynel, a strength that makes it\ninvaluable as an ingredient for elixirs.",
+      "tr": "Yalnızca bir Lynel'den elde edilen çok\naranan bir malzeme. Bir Lynel'in canlılığıyla\natar; bu güç onu iksirler için paha\nbiçilmez bir malzeme yapar."
+    },
+    {
+      "label": "Item_Enemy_40_Name",
+      "en": "Chuchu Jelly",
+      "tr": "Chuchu Jölesi"
+    },
+    {
+      "label": "Item_Enemy_40_Desc",
+      "en": "A gelatinous substance that came from a\nChuchu. It's unusable in this state, but\napplying a bit of elemental stimulation will\nchange its form.",
+      "tr": "Bir Chuchu'dan çıkan jelatinimsi madde.\nBu haliyle pek işe yaramaz ama biraz\nelemental etkiye maruz bırakılırsa biçim\ndeğiştirir."
+    },
+    {
+      "label": "Item_Enemy_17_Name",
+      "en": "White Chuchu Jelly",
+      "tr": "Beyaz Chuchu Jölesi"
+    },
+    {
+      "label": "Item_Enemy_17_Desc",
+      "en": "A jiggly substance that came from an\nIce Chuchu. It's cool to the touch, and\nsqueezing it seems to relieve stress.\nIf struck, it will explode in a cold mist.",
+      "tr": "Bir Buz Chuchu'dan çıkan titrek madde.\nDokununca serinlik verir; sıkmak stresi\nazaltıyor gibi görünür. Vurulursa soğuk\nbir sis saçarak patlar."
+    },
+    {
+      "label": "Item_Enemy_15_Name",
+      "en": "Red Chuchu Jelly",
+      "tr": "Kırmızı Chuchu Jölesi"
+    },
+    {
+      "label": "Item_Enemy_15_Desc",
+      "en": "A jiggly substance that normally comes from\na Fire Chuchu. It consistently gives off heat.\nIf struck, it will explode in a ball of flame.",
+      "tr": "Genellikle bir Ateş Chuchu'dan çıkan\ntitrek madde. Sürekli ısı yayar.\nVurulursa alev topu halinde patlar."
+    },
+    {
+      "label": "Item_Enemy_16_Name",
+      "en": "Yellow Chuchu Jelly",
+      "tr": "Sarı Chuchu Jölesi"
+    },
+    {
+      "label": "Item_Enemy_16_Desc",
+      "en": "A jiggly substance that came from an\nElectric Chuchu. Electricity pulses through\nits gelatinous mass. If struck, it will explode\nin a burst of electric current.",
+      "tr": "Bir Elektrik Chuchu'dan çıkan titrek\nmadde. Jelatinimsi kütlesinde elektrik\ndolaşır. Vurulursa elektrik akımı saçarak\npatlar."
+    },
+    {
+      "label": "Item_Enemy_18_Name",
+      "en": "Keese Wing",
+      "tr": "Keese Kanadı"
+    },
+    {
+      "label": "Item_Enemy_18_Desc",
+      "en": "The wing of a Keese. It's covered with very\nshort, sharp fur. It's not much use by itself,\nbut you can mix it with critters to make\nsomething useful.",
+      "tr": "Bir Keese'in kanadı. Çok kısa ve sert\ntüylerle kaplıdır. Tek başına pek işe\nyaramaz ama küçük canlılarla karıştırıp\nfaydalı bir şey yapabilirsin."
+    },
+    {
+      "label": "Item_Enemy_46_Name",
+      "en": "Ice Keese Wing",
+      "tr": "Buz Keese Kanadı"
+    },
+    {
+      "label": "Item_Enemy_46_Desc",
+      "en": "A rare Ice Keese wing. Its frozen surface\ngleams attractively, but its usefulness isn't\nreadily apparent.",
+      "tr": "Nadir bir Buz Keese kanadı. Donmuş yüzeyi\ngöz alıcı biçimde parlar ama ne işe\nyaradığı ilk bakışta anlaşılmaz."
+    },
+    {
+      "label": "Item_Enemy_44_Name",
+      "en": "Fire Keese Wing",
+      "tr": "Ateş Keese Kanadı"
+    },
+    {
+      "label": "Item_Enemy_44_Desc",
+      "en": "A rare Fire Keese wing. There isn't enough\nFire Keese attached to it to burn you, but\nit does have a slight warmth to it. It can\nbe used as an ingredient for elixirs.",
+      "tr": "Nadir bir Ateş Keese kanadı. Elini yakacak\nkadar sıcak olmasa da hafif bir ısısı\nvardır. İksir yapımında malzeme olarak\nkullanılabilir."
+    },
+    {
+      "label": "Item_Enemy_45_Name",
+      "en": "Electric Keese Wing",
+      "tr": "Elektrik Keese Kanadı"
+    },
+    {
+      "label": "Item_Enemy_45_Desc",
+      "en": "A rare Electric Keese wing. The part of the\nElectric Keese that produces electricity is not\nin its wings, so it won't shock you. Toss it in\nwith some critters to make elixirs.",
+      "tr": "Nadir bir Elektrik Keese kanadı. Elektrik\nüreten kısmı kanadında olmadığından seni\nçarpmaz. İksir yapmak için küçük canlılarla\nbirlikte tencereye at."
+    },
+    {
+      "label": "Item_Enemy_19_Name",
+      "en": "Keese Eyeball",
+      "tr": "Keese Gözü"
+    },
+    {
+      "label": "Item_Enemy_19_Desc",
+      "en": "A rare material dropped by a defeated\nKeese. It's fun to look at, but it doesn't\nseem to have much use at first glance.\nBut it must be good for something...",
+      "tr": "Yenilmiş bir Keese'in düşürdüğü nadir\nmalzeme. Bakması eğlenceli ama ilk bakışta\npek bir işe yaramıyor gibi görünür.\nYine de bir şeye yarıyor olmalı..."
+    },
+    {
+      "label": "Item_Enemy_20_Name",
+      "en": "Octorok Tentacle",
+      "tr": "Octorok Dokunacı"
+    },
+    {
+      "label": "Item_Enemy_20_Desc",
+      "en": "This can only be obtained from an Octorok-\ntype enemy. It's too acidic for cooking, but\nit's highly valued as an ingredient for elixirs.",
+      "tr": "Yalnızca Octorok türü bir düşmandan elde\nedilir. Yemek yapmak için fazla asidiktir\nama iksir malzemesi olarak çok değerlidir."
+    },
+    {
+      "label": "Item_Enemy_21_Name",
+      "en": "Octorok Eyeball",
+      "tr": "Octorok Gözü"
+    },
+    {
+      "label": "Item_Enemy_21_Desc",
+      "en": "This can only be obtained from an Octorok-\ntype enemy. You can sell it to a store, or you\ncan make elixirs with it, but it may have other\nuses, as well.",
+      "tr": "Yalnızca Octorok türü bir düşmandan elde\nedilir. Bir dükkana satabilir ya da onunla\niksir yapabilirsin ama başka kullanım\nalanları da olabilir."
+    },
+    {
+      "label": "Item_Enemy_57_Name",
+      "en": "Octo Balloon",
+      "tr": "Octo Balonu"
+    },
+    {
+      "label": "Item_Enemy_57_Desc",
+      "en": "This inflatable Octorok organ has a lot of lift,\nso attach it to items you want to see float.\nHold it in your hands, and then place it on\nan object to attach it.",
+      "tr": "Bu şişebilen Octorok organının kaldırma\ngücü yüksektir; uçurmak istediğin eşyalara\ntak. Eline al, sonra bir nesnenin yanına\nbırakarak ona yapıştır."
+    },
+    {
+      "label": "Item_Enemy_24_Name",
+      "en": "Molduga Fin",
+      "tr": "Molduga Yüzgeci"
+    },
+    {
+      "label": "Item_Enemy_24_Desc",
+      "en": "A sturdy fin obtained from a Molduga. It can\nbe used to make elixirs, but there may be\nsomeone willing to trade for it.",
+      "tr": "Bir Molduga'dan elde edilen sağlam yüzgeç.\nİksir yapımında kullanılabilir ama onunla\ntakas yapmak isteyen biri de çıkabilir."
+    },
+    {
+      "label": "Item_Enemy_25_Name",
+      "en": "Molduga Guts",
+      "tr": "Molduga İç Organı"
+    },
+    {
+      "label": "Item_Enemy_25_Desc",
+      "en": "A giant organ obtained from a Molduga. This\ninvaluable ingredient is hard to come by,\nand its use is shrouded in mystery.",
+      "tr": "Bir Molduga'dan elde edilen dev organ.\nBu paha biçilmez malzemeyi bulmak zordur\nve ne işe yaradığı gizemini korumaktadır."
+    },
+    {
+      "label": "Item_Enemy_32_Name",
+      "en": "Hinox Toenail",
+      "tr": "Hinox Ayak Tırnağı"
+    },
+    {
+      "label": "Item_Enemy_32_Desc",
+      "en": "A nail obtained from a Hinox. It's as thick\nas a plate of armor and can be stewed\nwith critters to make elixirs.",
+      "tr": "Bir Hinox'tan elde edilen tırnak. Zırh\nlevhası kadar kalındır; iksir yapmak için\nküçük canlılarla birlikte kaynatılabilir."
+    },
+    {
+      "label": "Item_Enemy_33_Name",
+      "en": "Hinox Tooth",
+      "tr": "Hinox Dişi"
+    },
+    {
+      "label": "Item_Enemy_33_Desc",
+      "en": "A tooth obtained from a Hinox. It's so\nlarge, it's hard to believe it's a real tooth.\nIt can be used to make elixirs.",
+      "tr": "Bir Hinox'tan elde edilen diş. O kadar\nbüyük ki gerçek bir diş olduğuna inanmak\nzor. İksir yapımında kullanılabilir."
+    },
+    {
+      "label": "Item_Enemy_34_Name",
+      "en": "Hinox Guts",
+      "tr": "Hinox İç Organı"
+    },
+    {
+      "label": "Item_Enemy_34_Desc",
+      "en": "A giant, smelly Hinox organ of unknown\nfunction. Upon close inspection, it appears to\nbe quivering. It can be used to make an\nelixir, but some say it has other uses, as well.",
+      "tr": "İşlevi bilinmeyen dev ve kötü kokulu bir\nHinox organı. Yakından bakınca titrediği\ngörülür. İksir yapılabilir ama başka işe\nde yaradığı söylenir."
+    },
+    {
+      "label": "Item_Enemy_27_Name",
+      "en": "Ancient Screw",
+      "tr": "Kadim Vida"
+    },
+    {
+      "label": "Item_Enemy_27_Desc",
+      "en": "A screw used in ancient machinery. It's made\nof an unknown material, and no matter how\nmany times it's turned, its threads never\nseem to show signs of wear.",
+      "tr": "Kadim makinelerde kullanılan bir vida.\nBilinmeyen bir maddeden yapılmıştır ve kaç\nkez çevrilirse çevrilsin yivleri asla\naşınma belirtisi göstermez."
+    },
+    {
+      "label": "Item_Enemy_28_Name",
+      "en": "Ancient Spring",
+      "tr": "Kadim Yay"
+    },
+    {
+      "label": "Item_Enemy_28_Desc",
+      "en": "A spring used in ancient machinery. It is light\nand buoyant enough to float on water, and\nno matter how many times it's compressed,\nit never loses tension.",
+      "tr": "Kadim makinelerde kullanılan bir yay.\nSuda yüzecek kadar hafif ve kaldırıcıdır;\nkaç kez sıkıştırılırsa sıkıştırılsın\ngerginliğini asla kaybetmez."
+    },
+    {
+      "label": "Item_Enemy_26_Name",
+      "en": "Ancient Gear",
+      "tr": "Kadim Dişli"
+    },
+    {
+      "label": "Item_Enemy_26_Desc",
+      "en": "A gear used in ancient machinery.\nDespite being incredibly old, its build quality\nis leaps and bounds above anything built\nusing current technology. ",
+      "tr": "Kadim makinelerde kullanılan bir dişli.\nİnanılmaz eski olmasına rağmen işçilik\nkalitesi günümüz teknolojisiyle yapılan\nher şeyin çok ötesindedir."
+    },
+    {
+      "label": "Item_Enemy_29_Name",
+      "en": "Ancient Shaft",
+      "tr": "Kadim Mil"
+    },
+    {
+      "label": "Item_Enemy_29_Desc",
+      "en": "A machine part used in ancient machinery.\nIt's incredibly sturdy, and it's not made of\nany recognizable material. It may come in\nhandy someday.",
+      "tr": "Kadim makinelerde kullanılan bir parça.\nİnanılmaz derecede sağlamdır ve bilinen\nhiçbir maddeden yapılmamıştır. Bir gün\nişine yarayabilir."
+    },
+    {
+      "label": "Item_Enemy_30_Name",
+      "en": "Ancient Core",
+      "tr": "Kadim Çekirdek"
+    },
+    {
+      "label": "Item_Enemy_30_Desc",
+      "en": "This crystal was made using lost technology.\nAt one time it was the power source for\nancient machines. This item is very valuable\nto researchers.",
+      "tr": "Kayıp teknolojiyle yapılmış bir kristal.\nBir zamanlar kadim makinelerin güç\nkaynağıydı. Bu eşya araştırmacılar için\nson derece değerlidir."
+    },
+    {
+      "label": "Item_Enemy_31_Name",
+      "en": "Giant Ancient Core",
+      "tr": "Dev Kadim Çekirdek"
+    },
+    {
+      "label": "Item_Enemy_31_Desc",
+      "en": "A giant energy crystal made using lost\nancient technology. Cores this large are an\nextremely rare find. A researcher would\nprobably know how to use this.",
+      "tr": "Kayıp kadim teknolojiyle yapılmış dev bir\nenerji kristali. Bu kadar büyük çekirdeklere\nçok nadir rastlanır. Bir araştırmacı bunu\nnasıl kullanacağını bilecektir."
+    },
+    {
+      "label": "Item_Enemy_38_Name",
+      "en": "Dinraal's Scale",
+      "tr": "Dinraal'ın Pulu"
+    },
+    {
+      "label": "Item_Enemy_38_Desc",
+      "en": "This precious scale fell from the red spirit\nDinraal. It emanates a great heat. You\ncan use it in cooking, but just eating it\nseems like a waste.",
+      "tr": "Kızıl ruh Dinraal'dan düşen değerli bir\npul. Büyük bir ısı yayar. Yemeklerde\nkullanılabilir ama sırf yemek için\nharcamak yazık olur gibi."
+    },
+    {
+      "label": "Item_Enemy_39_Name",
+      "en": "Dinraal's Claw",
+      "tr": "Dinraal'ın Pençesi"
+    },
+    {
+      "label": "Item_Enemy_39_Desc",
+      "en": "This valuable claw was plucked from the red\nspirit Dinraal. It was extremely hot before it\nwas removed. You could sell it to a store, but\nit must have some other use.",
+      "tr": "Kızıl ruh Dinraal'dan koparılan değerli\npençe. Koparılmadan önce aşırı sıcaktı.\nBir dükkana satabilirsin ama başka bir\nkullanımı daha olmalı."
+    },
+    {
+      "label": "Item_Enemy_47_Name",
+      "en": "Shard of Dinraal's Fang",
+      "tr": "Dinraal'ın Diş Parçası"
+    },
+    {
+      "label": "Item_Enemy_47_Desc",
+      "en": "This shard fell from the red spirit Dinraal's\nfang. It's exceptionally hard and therefore\nimpossible to process, but apparently it\ncan be used as a material for something.",
+      "tr": "Kızıl ruh Dinraal'ın dişinden düşen parça.\nOlağanüstü sert olduğundan işlenmesi\nimkansızdır ama görünüşe göre bir şey\niçin malzeme olarak kullanılabiliyor."
+    },
+    {
+      "label": "Item_Enemy_48_Name",
+      "en": "Shard of Dinraal's Horn",
+      "tr": "Dinraal'ın Boynuz Parçası"
+    },
+    {
+      "label": "Item_Enemy_48_Desc",
+      "en": "This shard chipped and fell off the red spirit\nDinraal. Its horn is said to be the crystallized\npower of fire itself. It sells for a high price,\nbut rumors say there's some other use for it.",
+      "tr": "Kızıl ruh Dinraal'dan kopup düşen parça.\nBoynuzunun ateşin kristalleşmiş gücü olduğu\nsöylenir. Yüksek fiyata satılır ama başka\nbir işe yaradığına dair söylentiler var."
+    },
+    {
+      "label": "Item_Enemy_49_Name",
+      "en": "Naydra's Scale",
+      "tr": "Naydra'nın Pulu"
+    },
+    {
+      "label": "Item_Enemy_49_Desc",
+      "en": "This precious scale fell from the blue spirit\nNaydra. It contains a bitter cold within.\nYou can use it in cooking, but just eating\nit seems like a waste.",
+      "tr": "Mavi ruh Naydra'dan düşen değerli bir pul.\nİçinde dondurucu bir soğuk barındırır.\nYemeklerde kullanılabilir ama sırf yemek\niçin harcamak yazık olur gibi."
+    },
+    {
+      "label": "Item_Enemy_50_Name",
+      "en": "Naydra's Claw",
+      "tr": "Naydra'nın Pençesi"
+    },
+    {
+      "label": "Item_Enemy_50_Desc",
+      "en": "This valuable claw was plucked from the blue\nspirit Naydra. It was freezing cold before it\nwas removed. You could sell it, but there\nmust be some other use for it.",
+      "tr": "Mavi ruh Naydra'dan koparılan değerli\npençe. Koparılmadan önce buz gibiydi.\nSatabilirsin ama başka bir kullanımı daha\nolmalı."
+    },
+    {
+      "label": "Item_Enemy_51_Name",
+      "en": "Shard of Naydra's Fang",
+      "tr": "Naydra'nın Diş Parçası"
+    },
+    {
+      "label": "Item_Enemy_51_Desc",
+      "en": "This shard fell from the blue spirit Naydra's\nfang. It's much harder than any metal, so it's\nimpossible to process. Yet rumors say it can\nbe used as a material for something.",
+      "tr": "Mavi ruh Naydra'nın dişinden düşen parça.\nHer metalden çok daha sert olduğu için\nişlenemez. Yine de bir şey için malzeme\nolarak kullanılabildiği söylenir."
+    },
+    {
+      "label": "Item_Enemy_52_Name",
+      "en": "Shard of Naydra's Horn",
+      "tr": "Naydra'nın Boynuz Parçası"
+    },
+    {
+      "label": "Item_Enemy_52_Desc",
+      "en": "This shard chipped and fell off the blue spirit\nNaydra. It's said the horn is the crystallized\npower of ice itself. It sells for quite a bit, but\nrumors say it has some other use.",
+      "tr": "Mavi ruh Naydra'dan kopup düşen parça.\nBoynuzunun buzun kristalleşmiş gücü olduğu\nsöylenir. Epey iyi fiyata satılır ama\nbaşka bir işe yaradığı söylenir."
+    },
+    {
+      "label": "Item_Enemy_53_Name",
+      "en": "Farosh's Scale",
+      "tr": "Farosh'un Pulu"
+    },
+    {
+      "label": "Item_Enemy_53_Desc",
+      "en": "This precious scale fell from the golden spirit\nFarosh. It contains powerful electricity within.\nYou can cook with it, but just eating it seems\nlike a waste.",
+      "tr": "Altın ruh Farosh'tan düşen değerli bir\npul. İçinde güçlü bir elektrik barındırır.\nYemeklerde kullanılabilir ama sırf yemek\niçin harcamak yazık olur gibi."
+    },
+    {
+      "label": "Item_Enemy_54_Name",
+      "en": "Farosh's Claw",
+      "tr": "Farosh'un Pençesi"
+    },
+    {
+      "label": "Item_Enemy_54_Desc",
+      "en": "This claw was plucked from the golden spirit\nFarosh. Its electricity was expelled before it\nwas removed, so it's safe to handle. A store\nwill buy it, but it must have some other use.",
+      "tr": "Altın ruh Farosh'tan koparılan pençe.\nElektriği kopmadan önce boşaldığı için\ntutması güvenlidir. Dükkanlar satın alır\nama başka bir kullanımı daha olmalı."
+    },
+    {
+      "label": "Item_Enemy_55_Name",
+      "en": "Shard of Farosh's Fang",
+      "tr": "Farosh'un Diş Parçası"
+    },
+    {
+      "label": "Item_Enemy_55_Desc",
+      "en": "This shard fell from the golden spirit Farosh's\nfang. It's so hard, hammers bounce right off\nit, so it's impossible to process. Yet rumors\nsay it does have some use as a material.",
+      "tr": "Altın ruh Farosh'un dişinden düşen parça.\nO kadar serttir ki çekiçler üzerinden\nseker, bu yüzden işlenemez. Yine de bir\nmalzeme olarak işe yaradığı söylenir."
+    },
+    {
+      "label": "Item_Enemy_56_Name",
+      "en": "Shard of Farosh's Horn",
+      "tr": "Farosh'un Boynuz Parçası"
+    },
+    {
+      "label": "Item_Enemy_56_Desc",
+      "en": "This shard fell off the golden spirit Farosh.\nIt's said the horn is the crystallized power\nof electricity itself. It sells for a lot, but there\nmust be some other use for it.",
+      "tr": "Altın ruh Farosh'tan kopup düşen parça.\nBoynuzunun elektriğin kristalleşmiş gücü\nolduğu söylenir. Çok iyi fiyata satılır\nama başka bir kullanımı daha olmalı."
+    },
+    {
+      "label": "Item_Meat_01_Name",
+      "en": "Raw Meat",
+      "tr": "Çiğ Et"
+    },
+    {
+      "label": "Item_Meat_01_Desc",
+      "en": "Meat obtained from animals in plains and\nforests. You can eat it raw, but cooking it will\nmake it more delicious and nutritious.",
+      "tr": "Ovalardaki ve ormanlardaki hayvanlardan\nelde edilen et. Çiğ yenebilir ama pişirmek\nonu daha lezzetli ve besleyici yapar."
+    },
+    {
+      "label": "Item_Meat_02_Name",
+      "en": "Raw Prime Meat",
+      "tr": "Çiğ Kaliteli Et"
+    },
+    {
+      "label": "Item_Meat_02_Desc",
+      "en": "A fresh, high-quality piece of animal meat.\nThis stuff isn't easy to come by, so savor it.\nCook it to recover more hearts.",
+      "tr": "Taze ve yüksek kaliteli bir parça hayvan\neti. Kolay bulunmadığı için tadını çıkar.\nDaha fazla kalp yenilemek için pişir."
+    },
+    {
+      "label": "Item_Meat_11_Name",
+      "en": "Raw Gourmet Meat",
+      "tr": "Çiğ Gurme Et"
+    },
+    {
+      "label": "Item_Meat_11_Desc",
+      "en": "This prized cut of meat is usually from a large\nanimal. Any connoisseur would rank this\ntender, juicy cut of meat \"gourmet.\" Expect\nan exquisite meal when cooking with this.",
+      "tr": "Genellikle iri bir hayvandan elde edilen\ndeğerli et parçası. Her gurme bu yumuşak\nve sulu ete \"gurme\" der. Bununla nefis\nbir ziyafet hazırlayabilirsin."
+    },
+    {
+      "label": "Item_Meat_06_Name",
+      "en": "Raw Bird Drumstick",
+      "tr": "Çiğ Kuş Bageti"
+    },
+    {
+      "label": "Item_Meat_06_Desc",
+      "en": "This meat is tougher and chewier than a\nstandard steak. Tastes better cooked.",
+      "tr": "Standart bir biftekten daha sert ve\nçiğnemesi zordur. Pişirilince tadı çok\ndaha güzel olur."
+    },
+    {
+      "label": "Item_Meat_07_Name",
+      "en": "Raw Bird Thigh",
+      "tr": "Çiğ Kuş Budu"
+    },
+    {
+      "label": "Item_Meat_07_Desc",
+      "en": "A high-quality piece of meat that's hard to\ncome by. You can eat it raw, but cooking it\nfirst will recover more hearts.",
+      "tr": "Kolay bulunmayan, yüksek kaliteli bir\nparça et. Çiğ yiyebilirsin ama önce\npişirirsen daha fazla kalp yeniler."
+    },
+    {
+      "label": "Item_Meat_12_Name",
+      "en": "Raw Whole Bird",
+      "tr": "Çiğ Bütün Kuş"
+    },
+    {
+      "label": "Item_Meat_12_Desc",
+      "en": "This prized meat can be obtained from\ncertain birds. It gets full points for flavor,\nnutrition, and volume. It pairs perfectly with\nother ingredients or can be enjoyed alone.",
+      "tr": "Belirli kuşlardan elde edilen değerli et.\nLezzet, besleyicilik ve doyuruculukta tam\npuan alır. Diğer malzemelerle harika gider\nya da tek başına tadı çıkarılabilir."
+    },
+    {
+      "label": "Item_Material_03_Name",
+      "en": "Hylian Rice",
+      "tr": "Hylian Pirinci"
+    },
+    {
+      "label": "Item_Material_03_Desc",
+      "en": "This grain is a favorite among residents of\nKakariko Village. It's grown in regions with a\nlot of water and is quite versatile. Used as an\ningredient in things like risotto and rice balls.",
+      "tr": "Kakariko Köyü sakinlerinin gözdesi olan\nbir tahıl. Suyu bol bölgelerde yetişir ve\nçok yönlüdür. Rizotto ve pirinç topları\ngibi yemeklerde kullanılır."
+    },
+    {
+      "label": "Item_Material_05_Name",
+      "en": "Fresh Milk",
+      "tr": "Taze Süt"
+    },
+    {
+      "label": "Item_Material_05_Desc",
+      "en": "This fresh milk comes from Hateno cows and\nwhite goats kept in the village. It's delicious\non its own but can also be used as an\ningredient in soups and stews.",
+      "tr": "Köyde beslenen Hateno ineklerinden ve\nbeyaz keçilerden elde edilen taze süt.\nTek başına da nefistir; çorba ve yahnilerde\nde malzeme olarak kullanılır."
+    },
+    {
+      "label": "Item_Material_05_00_Name",
+      "en": "Fresh Milk x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "Taze Süt x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Material_05_00_Desc",
+      "en": "This fresh milk comes from Hateno cows and\nwhite goats kept in the village. It's delicious\non its own but can also be used as an\ningredient in soups and stews.",
+      "tr": "Köyde beslenen Hateno ineklerinden ve\nbeyaz keçilerden elde edilen taze süt.\nTek başına da nefistir; çorba ve yahnilerde\nde malzeme olarak kullanılır."
+    },
+    {
+      "label": "Item_Material_04_Name",
+      "en": "Bird Egg",
+      "tr": "Kuş Yumurtası"
+    },
+    {
+      "label": "Item_Material_04_Desc",
+      "en": "A fresh bird egg necessary for making dishes\nsuch as omelets and crepes. You can snag\nthem from birds' nests if you're sneaky.\nNutritious and delicious, perfect for cooking.",
+      "tr": "Omlet ve krep gibi yemekler için gereken\ntaze kuş yumurtası. Sessiz olursan kuş\nyuvalarından alabilirsin. Besleyici ve\nlezzetlidir; pişirmek için birebir."
+    },
+    {
+      "label": "Item_Material_07_Name",
+      "en": "Tabantha Wheat",
+      "tr": "Tabantha Buğdayı"
+    },
+    {
+      "label": "Item_Material_07_Desc",
+      "en": "This grain is cultivated extensively on the\nTabantha Plains. It's ground finely with a\nmillstone to be used in cooking. Use it to\nmake things such as stews and breads.",
+      "tr": "Tabantha Ovası'nda yaygın olarak ekilen\nbir tahıl. Yemeklerde kullanılmak üzere\ndeğirmen taşında incecik öğütülür. Yahni\nve ekmek gibi yemekler yapmakta kullanılır."
+    },
+    {
+      "label": "Item_Material_01_Name",
+      "en": "Cane Sugar",
+      "tr": "Kamış Şekeri"
+    },
+    {
+      "label": "Item_Material_01_Desc",
+      "en": "When boiled with other ingredients, the cane\nbreaks down into a sweet juice necessary\nfor making cakes and other sweets. It's\ncommonly found in ingredients stores.",
+      "tr": "Diğer malzemelerle kaynatıldığında kek ve\ntatlılar için gereken tatlı bir şuruba\ndönüşür. Malzeme dükkanlarında sıkça\nbulunur."
+    },
+    {
+      "label": "Item_Material_06_Name",
+      "en": "Goat Butter",
+      "tr": "Keçi Tereyağı"
+    },
+    {
+      "label": "Item_Material_06_Desc",
+      "en": "Butter made from the milk of a domesticated\nwhite goat. In addition to being used in\ndishes like stews and meunière, it's often\nused when making cakes and other sweets.",
+      "tr": "Evcil bir beyaz keçinin sütünden yapılan\ntereyağı. Yahni ve tereyağlı kızartmaların\nyanı sıra kek ve diğer tatlıların\nyapımında da sıkça kullanılır."
+    },
+    {
+      "label": "Item_Material_02_Name",
+      "en": "Goron Spice",
+      "tr": "Goron Baharatı"
+    },
+    {
+      "label": "Item_Material_02_Desc",
+      "en": "Made from several types of spices, this\nsecret Goron seasoning has been handed\ndown for generations. An initial wave of\nspiciness paves the way for the sweetness.",
+      "tr": "Çeşitli baharatlarla yapılan bu gizli\nGoron çeşnisi nesilden nesile aktarılmıştır.\nBaşta gelen acılık dalgasının ardından\nhoş bir tatlılık bırakır."
+    },
+    {
+      "label": "Item_Material_08_Name",
+      "en": "Monster Extract",
+      "tr": "Canavar Özütü"
+    },
+    {
+      "label": "Item_Material_08_Desc",
+      "en": "A result of Kilton's research into monsters,\nthis suspicious spice can be used to punch\nup dishes while cooking. Apparently it can be\nused to make a number of monstrous meals.",
+      "tr": "Kilton'un canavar araştırmalarının ürünü\nolan bu şüpheli çeşni yemeklere farklı bir\ntat katar. Görünüşe göre pek çok canavar\nyemeği yapmakta kullanılabiliyor."
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Zora_Name",
+      "en": "Mipha's Grace +",
+      "tr": "Mipha'nın Lütfu +"
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Zora_Desc",
+      "en": "Champion Mipha's divine gift. If your hearts\nrun out, you'll automatically be resurrected\nwith full health plus temporary bonus hearts.\nIt now requires less time to recharge.",
+      "tr": "Şampiyon Mipha'nın ilahi armağanı.\nKalplerin tükendiğinde tüm canın dolu ve\ngeçici ek kalplerle otomatik dirilirsin.\nArtık daha kısa sürede yeniden dolar."
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Rito_Name",
+      "en": "Revali's Gale +",
+      "tr": "Revali'nin Rüzgarı +"
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Rito_Desc",
+      "en": "Champion Revali's divine gift. Creates an\nupward draft that carries you into the sky.\nActivate by charging your jump with {{1:7:0CCD}}.\nIt now requires less time to recharge.",
+      "tr": "Şampiyon Revali'nin ilahi armağanı.\nSeni göğe taşıyan bir hava akımı oluşturur.\n{{1:7:0CCD}} ile zıplamayı yükleyip etkinleştir.\nArtık daha kısa sürede yeniden dolar."
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Goron_Name",
+      "en": "Daruk's Protection +",
+      "tr": "Daruk'un Koruması +"
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Goron_Desc",
+      "en": "Champion Daruk's divine gift. So long as\nyou're holding {{1:7:0ECD}}, it will automatically\nprotect you from all manner of attacks.\nIt now requires less time to recharge.",
+      "tr": "Şampiyon Daruk'un ilahi armağanı.\n{{1:7:0ECD}} tuşunu basılı tuttuğun sürece seni\nher türlü saldırıdan otomatik korur.\nArtık daha kısa sürede yeniden dolar."
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Gerudo_Name",
+      "en": "Urbosa's Fury +",
+      "tr": "Urbosa'nın Öfkesi +"
+    },
+    {
+      "label": "Obj_DLC_HeroSoul_Gerudo_Desc",
+      "en": "Champion Urbosa's divine gift. Summons\npowerful lightning to the surrounding area.\nTrigger with a charge attack by holding {{1:7:0DCD}}.\nIt now requires less time to recharge.",
+      "tr": "Şampiyon Urbosa'nın ilahi armağanı.\nÇevreye güçlü yıldırımlar indirir. {{1:7:0DCD}}\nbasılı tutup yüklü saldırıyla tetikle.\nArtık daha kısa sürede yeniden dolar."
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Zora_Name",
+      "en": "Ruta's Emblem",
+      "tr": "Ruta'nın Amblemi"
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Zora_Desc",
+      "en": "The commemorative symbol of a water trial's\ncompletion by one who wishes to control a\nDivine Beast. Collecting three emblems\nwill lead to a new challenge.",
+      "tr": "Bir İlahi Canavar'ı yönetmek isteyenlerin\nsu sınavını tamamladığını gösteren anı\nsimgesi. Üç amblem toplamak yeni bir\nmeydan okumanın kapısını aralar."
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Rito_Name",
+      "en": "Medoh's Emblem",
+      "tr": "Medoh'un Amblemi"
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Rito_Desc",
+      "en": "The commemorative symbol of a wind trial's\ncompletion by one who wishes to control a\nDivine Beast. Collecting three emblems\nwill lead to a new challenge.",
+      "tr": "Bir İlahi Canavar'ı yönetmek isteyenlerin\nrüzgar sınavını tamamladığını gösteren anı\nsimgesi. Üç amblem toplamak yeni bir\nmeydan okumanın kapısını aralar."
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Goron_Name",
+      "en": "Rudania's Emblem",
+      "tr": "Rudania'nın Amblemi"
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Goron_Desc",
+      "en": "The commemorative symbol of a fire trial's\ncompletion by one who wishes to control a\nDivine Beast. Collecting three emblems\nwill lead to a new challenge.",
+      "tr": "Bir İlahi Canavar'ı yönetmek isteyenlerin\nateş sınavını tamamladığını gösteren anı\nsimgesi. Üç amblem toplamak yeni bir\nmeydan okumanın kapısını aralar."
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Gerudo_Name",
+      "en": "Naboris's Emblem",
+      "tr": "Naboris'in Amblemi"
+    },
+    {
+      "label": "Obj_DLC_HeroSeal_Gerudo_Desc",
+      "en": "The commemorative symbol of a lightning\ntrial's completion by one who wishes to\ncontrol a Divine Beast. Collecting three\nemblems will lead to a new challenge.",
+      "tr": "Bir İlahi Canavar'ı yönetmek isteyenlerin\nyıldırım sınavını tamamladığını gösteren\nanı simgesi. Üç amblem toplamak yeni bir\nmeydan okumanın kapısını aralar."
+    },
+    {
+      "label": "Get_TwnObj_DLC_MemorialPicture_A_01_Name",
+      "en": "Picture of the Champions",
+      "tr": "Şampiyonların Fotoğrafı"
+    },
+    {
+      "label": "Get_TwnObj_DLC_MemorialPicture_A_01_Desc",
+      "en": "A picture of Zelda and the five Champions,\ntaken after the inauguration ceremony at\nHyrule Castle. Kass gifted you this precious\nitem after completing The Champions' Ballad.",
+      "tr": "Hyrule Kalesi'ndeki göreve başlama töreni\nsonrası çekilmiş Zelda ve beş Şampiyon'un\nfotoğrafı. Şampiyonların Destanı bittikten\nsonra Kass bu değerli eşyayı sana hediye etti."
+    }
+  ]
+}

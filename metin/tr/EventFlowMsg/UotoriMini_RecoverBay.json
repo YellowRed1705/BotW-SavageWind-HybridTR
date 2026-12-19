@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/UotoriMini_RecoverBay.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}You a traveler?{{5:0}}\nI'm a fisherman of this village, but we're\nin a bit of a bind lately.\n{{0:3:0000}}Monsters {{0:3:FFFF}}have taken over the best\nfishing spots.\n\nYou used to be able to pull in a good\nhaul at {{0:3:0200}}Aris Beach{{0:3:FFFF}}, but these days you'd\nbe lucky to leave there with your life.",
+      "tr": "{{3:1:0B00}}Gezgin misin?{{5:0}}\nBu köyde balıkçıyım ama son zamanlarda\nbaşımız biraz dertte.\nEn iyi balık tutma noktalarını {{0:3:0000}}canavarlar{{0:3:FFFF}}\nele geçirdi.\n\nEskiden {{0:3:0200}}Aris Kumsalı'ndan{{0:3:FFFF}} bereketli avla\ndönerdik ama bugünlerde oradan canını\nkurtarabilirsen şanslısın."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}You look pretty tough.{{5:0}}\nThink you could go take care of them?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Bayağı güçlü kuvvetli görünüyorsun.{{5:0}}\nGidip icaplarına bakabilir misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}You look pretty tough.{{5:0}}\nThink you could go take care of them?{{1:10:020001CD}}",
+      "tr": "{{3:1:0000}}Bayağı güçlü kuvvetli görünüyorsun.{{5:0}}\nGidip icaplarına bakabilir misin?{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B00}}So{{5:0}} how about it?{{5:0}}\n\n\nYou going to deal with the {{0:3:0000}}monsters {{0:3:FFFF}}{{5:0}}{{0:3:0000}}{{0:3:FFFF}}\nthat took over {{0:3:0200}}Aris Beach{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}Ee,{{5:0}} ne diyorsun?{{5:0}}\n\n\n{{0:3:0200}}Aris Kumsalı'nı{{0:3:FFFF}} ele geçiren {{0:3:0000}}canavarların{{0:3:FFFF}}{{5:0}}{{0:3:0000}}{{0:3:FFFF}}\nicabına bakacak mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B00}}So...{{5:0}} How about it?{{5:0}}\n\n\nYou going to deal with the {{0:3:0000}}monsters{{0:3:FFFF}}{{5:0}}\nthat took over {{0:3:0200}}Aris Beach{{0:3:FFFF}}?{{1:10:020001CD}}",
+      "tr": "{{3:1:0B00}}Ee...{{5:0}} Ne diyorsun?{{5:0}}\n\n\n{{0:3:0200}}Aris Kumsalı'nı{{0:3:FFFF}} ele geçiren {{0:3:0000}}canavarların{{0:3:FFFF}}{{5:0}}\nicabına bakacak mısın?{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:070B}}Good stuff.{{5:0}}\n\n\nRemember, it's called {{0:3:0200}}Aris Beach{{0:3:FFFF}}.{{5:0}} The\n{{0:3:0000}}monsters {{0:3:FFFF}}have set up shop there.\n\nStay sharp.",
+      "tr": "{{3:1:070B}}Güzel haber.{{5:0}}\n\n\nUnutma, oranın adı {{0:3:0200}}Aris Kumsalı{{0:3:FFFF}}.{{5:0}}\n{{0:3:0000}}Canavarlar{{0:3:FFFF}} oraya kamp kurmuş durumda.\n\nGözünü dört aç."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}Believe me, I'd love to...but I have a\nfamily to look after. I can't be risking my\nlife.\nIf I had it my way, I'd be out there\nskewering those monsters with this\nharpoon.",
+      "tr": "{{3:1:0B00}}İnan bana çok isterdim... ama bakmam\ngereken bir ailem var. Canımı tehlikeye\natamam.\nElimde olsa şimdiye oraya gider, o canavarları\nbu zıpkınla şişe dizerdim."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}What are you waiting for?\nThe monsters are at {{0:3:0200}}Aris Beach{{0:3:FFFF}}.{{5:0}}\nTake back my fishing spot!",
+      "tr": "{{3:1:0000}}Daha ne bekliyorsun?\nCanavarlar {{0:3:0200}}Aris Kumsalı'nda{{0:3:FFFF}}.{{5:0}}\nBalık tutma yerimi geri al!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}What are you waiting for?\nGo take back {{0:3:0200}}Aris Beach{{0:3:FFFF}}!{{5:0}}\n\nMaybe the {{0:3:0000}}monsters {{0:3:FFFF}}will have their\nguard down in this rain.\n",
+      "tr": "{{3:1:0000}}Daha ne bekliyorsun?\nGit de {{0:3:0200}}Aris Kumsalı'nı{{0:3:FFFF}} geri al!{{5:0}}\n\nBelki {{0:3:0000}}canavarlar{{0:3:FFFF}} bu yağmurda gardlarını\ndüşürmüştür.\n"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0700}}Heyyyyy! You took care of the {{0:3:0000}}monsters{{0:3:FFFF}}\nat {{0:3:0200}}Aris Beach{{0:3:FFFF}}! {{5:0}}It's been too long since\nI've had a fish from those waters!\nThanks, mate. I suppose I should give\nyou this to show my appreciation.",
+      "tr": "{{3:1:0700}}Heeeeey! {{0:3:0200}}Aris Kumsalı'ndaki{{0:3:FFFF}} {{0:3:0000}}canavarların{{0:3:FFFF}}\nicabına bakmışsın! {{5:0}}O sulardan çıkan balığın\ntadına bakmayalı o kadar uzun zaman olmuştu ki!\nSağ olasın dostum. Teşekkürümün bir nişanesi\nolarak şunu sana vermeliyim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0700}}I can't believe it!{{5:0}} You took care of the\nmonsters at {{0:3:0200}}Aris Beach{{0:3:FFFF}}! {{5:0}}It's been so long\nsince I've had a fish from those waters!\nThanks, mate. I suppose I should give\nyou this to show my appreciation.",
+      "tr": "{{3:1:0700}}İnanamıyorum!{{5:0}} {{0:3:0200}}Aris Kumsalı'ndaki{{0:3:FFFF}} canavarların\nicabına bakmışsın! {{5:0}}O sulardan çıkan balığın\ntadına bakmayalı çok uzun zaman olmuştu!\nSağ olasın dostum. Teşekkürümün bir nişanesi\nolarak şunu sana vermeliyim."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0109}}Come back whenever you'd like!{{5:0}}\nI'll share the day's haul with you.",
+      "tr": "{{3:1:0109}}Canın ne zaman isterse uğra!{{5:0}}\nGünün avını seninle paylaşırım."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0021}}Mmmgh myah...",
+      "tr": "{{3:1:0021}}Mmmgh mıyh..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0022}}Well, we're going to bed.{{5:0}}\nCome back tomorrow.",
+      "tr": "{{3:1:0022}}Artık yatmaya gidiyoruz.{{5:0}}\nYarın tekrar gel."
+    },
+    {
+      "label": "Near00",
+      "en": "I'm going to sleep.",
+      "tr": "Uyumaya gidiyorum."
+    },
+    {
+      "label": "Near01",
+      "en": "Mmmm nuuuhhh...",
+      "tr": "Mmmm nıııhhh..."
+    },
+    {
+      "label": "Near02",
+      "en": "Phew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "Near03",
+      "en": "More rain...",
+      "tr": "Yine yağmur..."
+    },
+    {
+      "label": "0000",
+      "en": "Consider it done.",
+      "tr": "Olmuş bil."
+    },
+    {
+      "label": "0001",
+      "en": "Why don't you do it?",
+      "tr": "Neden sen yapmıyorsun?"
+    },
+    {
+      "label": "0002",
+      "en": "I've already done it.",
+      "tr": "Çoktan hallettim."
+    }
+  ]
+}

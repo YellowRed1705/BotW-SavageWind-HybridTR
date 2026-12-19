@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_RitoHatago001.msbt",
+  "entries": [
+    {
+      "label": "talk_00",
+      "en": "{{3:1:0602}}Hrm...{{5:0}} Well, well...{{5:2}}\nLooks like you're a trooper even\nin this mess.",
+      "tr": "{{3:1:0602}}Hrm...{{5:0}} Vay, vay...{{5:2}}\nBu kargaşada bile yılmayan birine\nbenziyorsun."
+    },
+    {
+      "label": "talk_05",
+      "en": "{{3:1:0702}}That {{0:3:0000}}{{0:3:0200}}curry rice{{0:3:0000}} {{0:3:FFFF}}I made from {{0:3:0200}}Goron spice{{0:3:FFFF}}\nand {{0:3:0200}}Hylian rice{{0:3:FFFF}} was really tasty.",
+      "tr": "{{3:1:0702}}{{0:3:0200}}Goron baharatı{{0:3:FFFF}} ve {{0:3:0200}}Hylian pirinciyle{{0:3:FFFF}}\nyaptığım o {{0:3:0000}}{{0:3:0200}}körili pilav{{0:3:0000}}{{0:3:FFFF}} gerçekten\nçok lezzetliydi."
+    },
+    {
+      "label": "talk_10",
+      "en": "{{3:1:0022}}So late at night...{{5:1}}\nYou must be looking for a place to stay?",
+      "tr": "{{3:1:0022}}Gecenin bu saatinde...{{5:1}}\nKalacak yer mi arıyorsun?"
+    },
+    {
+      "label": "talk_11",
+      "en": "{{3:1:0413}}Heeeey.{{5:1}} It's the {{0:3:0200}}Goron spice{{0:3:FFFF}} guy.\nGot any more for me?",
+      "tr": "{{3:1:0413}}Heeeey.{{5:1}} Bizim {{0:3:0200}}Goron baharatlı{{0:3:FFFF}}\ndelikanlı gelmiş. Yanında biraz daha\nvar mı?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}Will you trade me your {{0:3:0200}}Goron spice{{0:3:FFFF}}{{5:0}}\nfor some {{0:3:0200}}Hylian rice{{0:3:FFFF}}?{{1:4:020003000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Goron baharatını{{0:3:FFFF}}{{5:0}} biraz {{0:3:0200}}Hylian\npirinciyle{{0:3:FFFF}} takas eder misin?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "It's all yours!",
+      "tr": "Senin olsun!"
+    },
+    {
+      "label": "0003",
+      "en": "Sorry, I can't.",
+      "tr": "Kusura bakma, veremem."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:070B}}Thanks! I can use this {{0:3:0200}}Goron spice {{0:3:FFFF}}and\n{{0:3:0200}}Hylian rice {{0:3:FFFF}}to make some more\n{{0:3:0200}}curry rice{{0:3:FFFF}}!",
+      "tr": "{{3:1:070B}}Teşekkürler! Bu {{0:3:0200}}Goron baharatı{{0:3:FFFF}} ve\n{{0:3:0200}}Hylian pirinciyle{{0:3:FFFF}} biraz daha {{0:3:0200}}körili\npilav{{0:3:FFFF}} yapabilirim!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0701}}Here—{{5:0}}your {{0:3:0200}}Hylian rice{{0:3:FFFF}}!",
+      "tr": "{{3:1:0701}}Buyur,{{5:0}} {{0:3:0200}}Hylian pirincin{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:090D}}I won't force you to part with it.{{5:1}}\nYou look like you could use a good\nmeal, young man...",
+      "tr": "{{3:1:090D}}Seni zorlayacak değilim.{{5:1}} Zaten iyi\nbir yemeğe ihtiyacın var gibi duruyor\ndelikanlı..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0013}}By the by,{{5:1}} have you gotten your hands\non any more of that {{0:3:0200}}Goron spice{{0:3:FFFF}}?",
+      "tr": "{{3:1:0013}}Bu arada,{{5:1}} eline biraz daha şu\n{{0:3:0200}}Goron baharatından{{0:3:FFFF}} geçti mi?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0020}}Settle down, now.{{5:1}} We can talk once I've\nfound a seat.",
+      "tr": "{{3:1:0020}}Sakin ol bakalım.{{5:1}} Oturacak bir yer\nbulayım da öyle konuşuruz."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}Could you bring me some more of that\n{{0:3:0200}}Goron spice{{0:3:FFFF}}? I'm afraid I'm addicted.",
+      "tr": "{{3:1:0001}}Bana biraz daha şu {{0:3:0200}}Goron baharatından{{0:3:FFFF}}\ngetirebilir misin? Korkarım tiryakisi\noldum."
+    }
+  ]
+}

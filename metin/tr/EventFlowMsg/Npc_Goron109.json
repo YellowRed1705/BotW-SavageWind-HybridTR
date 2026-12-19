@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Goron109.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{4:1:18CD}}Dig, dig, dig! All's I wanna do is dig!\nYou hear dat, world? I won't stop 'til\nI find more! Make me filthy rich!",
+      "tr": "{{4:1:18CD}}Kaz, kaz, kaz! Tek istediğim kazmak!\nDuydun mu beni dünya? Daha fazlasını\nbulana dek durmayacağım! Zengin et beni!"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0701}}As you can see, things are goin' great!\n\n\n{{3:1:0000}}And it's not just the {{0:3:0000}}secret of the hero{{0:3:FFFF}},\nbut also the secret musings of the hero,\nand the secret moments of the hero too!\n{{4:1:07CD}}If it can be dug up, I'll dig it up!\nJust watch!",
+      "tr": "{{3:1:0701}}Gördüğün gibi işler tıkırında!\n\n\n{{3:1:0000}}Üstelik sadece {{0:3:0000}}kahramanın sırrı{{0:3:FFFF}} da değil;\nkahramanın gizli düşüncelerini, hatta\nkahramanın gizli anlarını bile bulacağım!\n{{4:1:07CD}}Kazılıp çıkarılabilecek ne varsa çıkaracağım!\nİzle ve gör!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}What's up? You want me to dig up\nyour secrets too?\n\n{{3:1:0900}}Impossible! Delicate things like that are\nbound to get broken!",
+      "tr": "{{3:1:0000}}Ne haber? Senin sırlarını da kazıp\nçıkarmamı ister misin?\n\n{{3:1:0900}}İmkansız! Öyle hassas şeyler kazarken\nkesin kırılır!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{4:1:1FCD}}I sure am tired from all this diggin'...",
+      "tr": "{{4:1:1FCD}}Bu kadar kazmaktan pestilim çıktı..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0000}}It's not just the {{0:3:0000}}secret of the hero{{0:3:FFFF}} either,\nbut also the secret musings of the hero,\nand the secret moments of the hero too!\n{{4:1:07CD}}If it can be dug up, I'll dig it up!\nJust watch!",
+      "tr": "{{3:1:0000}}Üstelik sadece {{0:3:0000}}kahramanın sırrı{{0:3:FFFF}} da değil;\nkahramanın gizli düşüncelerini, hatta\nkahramanın gizli anlarını bile bulacağım!\n{{4:1:07CD}}Kazılıp çıkarılabilecek ne varsa çıkaracağım!\nİzle ve gör!"
+    },
+    {
+      "label": "Near00",
+      "en": "Hrnggggghhh...",
+      "tr": "Hrnggggghhh..."
+    }
+  ]
+}

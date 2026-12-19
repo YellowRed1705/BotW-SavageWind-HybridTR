@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Kakariko_Ch_Cooking2.msbt",
+  "entries": [
+    {
+      "label": "QL_Kakariko_Ch_Cooking2_Name",
+      "en": "Cooking with Koko",
+      "tr": "Koko ile Yemek Pişirme"
+    },
+    {
+      "label": "QL_Kakariko_Ch_Cooking2_Desc",
+      "en": "Koko heated up the pot in an attempt to make\nhot buttered apples, but the lack of {{0:3:0000}}goat butter{{0:3:FFFF}}\nhad her stymied.",
+      "tr": "Koko tereyağlı sıcak elma yapmak için tencereyi\nısıttı ama {{0:3:0000}}keçi tereyağı{{0:3:FFFF}} kalmadığını görünce\neli kolu bağlandı."
+    },
+    {
+      "label": "QL_Kakariko_Ch_Cooking2_Finish",
+      "en": "Koko heated up the pot in an attempt to make\nhot buttered apples, but the lack of goat butter\nhad her stymied.\nYou provided some goat butter, and the dish\nwas saved.\n\n　　\t{{0:3:0000}}/////Koko's Recipe Corner/////{{0:3:FFFF}}\nOne bushel of hot buttered apples:\n\nCoat apples evenly in goat butter and apply\nheat so it forms a nice, thick glaze.",
+      "tr": "Koko tereyağlı sıcak elma yapmak için tencereyi\nısıttı ama keçi tereyağı kalmadığını görünce\neli kolu bağlandı.\nOna biraz keçi tereyağı getirerek yemeği\nkurtardın.\n\n {{0:3:0000}}/////Koko'nun Tarif Köşesi/////{{0:3:FFFF}}\nBir kase tereyağlı sıcak elma:\n\nElmaları her yanına keçi tereyağı gelecek\nşekilde bulayıp kıvamlı bir sos oluşana kadar\npişir."
+    }
+  ]
+}

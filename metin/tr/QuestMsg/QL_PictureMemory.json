@@ -1,0 +1,40 @@
+{
+  "file": "QuestMsg/QL_PictureMemory.msbt",
+  "entries": [
+    {
+      "label": "QL_PictureMemory_Name",
+      "en": "Captured Memories",
+      "tr": "Fotoğraflardaki Anılar"
+    },
+    {
+      "label": "QL_PictureMemory_Desc",
+      "en": "Princess Zelda left behind an album with twelve\npictures in it. Traveling to the places shown in\nthese pictures may help you to regain your\nmemories of the princess.\n\n{{0:3:0000}}Memories remaining{{0:3:FFFF}}: {{0:3:0000}}{{2:14:2C0050006900630074007500720065004D0065006D006F00720079005F00530070006F0074005F0049006E0074000000}}{{0:3:FFFF}}",
+      "tr": "Prenses Zelda geride on iki fotoğraf içeren bir\nalbüm bıraktı. Bu fotoğraflarda gösterilen\nyerlere gitmek prensesle olan anılarını geri\nkazanmana yardımcı olabilir.\n\n{{0:3:0000}}Kalan anı{{0:3:FFFF}}: {{0:3:0000}}{{2:14:2C0050006900630074007500720065004D0065006D006F00720079005F00530070006F0074005F0049006E0074000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_PictureMemory_First1",
+      "en": "Princess Zelda left behind an album with twelve\npictures in it. Traveling to the places shown in\nthese pictures may help you to regain your\nmemories of the princess.\n\n{{0:3:0000}}Memories remaining{{0:3:FFFF}}: {{0:3:0000}}{{2:14:2C0050006900630074007500720065004D0065006D006F00720079005F00530070006F0074005F0049006E0074000000}}{{0:3:FFFF}}\n\nYou decided to report your progress so far to\nImpa in Kakariko Village.",
+      "tr": "Prenses Zelda geride on iki fotoğraf içeren bir\nalbüm bıraktı. Bu fotoğraflarda gösterilen\nyerlere gitmek prensesle olan anılarını geri\nkazanmana yardımcı olabilir.\n\n{{0:3:0000}}Kalan anı{{0:3:FFFF}}: {{0:3:0000}}{{2:14:2C0050006900630074007500720065004D0065006D006F00720079005F00530070006F0074005F0049006E0074000000}}{{0:3:FFFF}}\n\nŞimdiye kadarki ilerlemeni Kakariko Köyü'ndeki\nImpa'ya bildirmeye karar verdin."
+    },
+    {
+      "label": "QL_PictureMemory_GetShirt",
+      "en": "Princess Zelda left behind an album with twelve\npictures in it. Traveling to the places shown in\nthese pictures may help you to regain your\nmemories of the princess.\n\n{{0:3:0000}}Memories remaining{{0:3:FFFF}}: {{0:3:0000}}{{2:14:2C0050006900630074007500720065004D0065006D006F00720079005F00530070006F0074005F0049006E0074000000}} {{0:3:FFFF}}",
+      "tr": "Prenses Zelda geride on iki fotoğraf içeren bir\nalbüm bıraktı. Bu fotoğraflarda gösterilen\nyerlere gitmek prensesle olan anılarını geri\nkazanmana yardımcı olabilir.\n\n{{0:3:0000}}Kalan anı{{0:3:FFFF}}: {{0:3:0000}}{{2:14:2C0050006900630074007500720065004D0065006D006F00720079005F00530070006F0074005F0049006E0074000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_PictureMemory_Find11",
+      "en": "You've found all of the locations in\nthe pictures!\n\nGo and report the news to Impa in\nKakariko Village.",
+      "tr": "Fotoğraflardaki yerlerin hepsini buldun!\n\nGit ve bu haberi Kakariko Köyü'ndeki\nImpa'ya bildir."
+    },
+    {
+      "label": "QL_PictureMemory_Last1",
+      "en": "The location of the final memory is hanging on\nthe wall of Impa's home.\n\nWhat memory of your past with Princess Zelda\nawaits you there?",
+      "tr": "Son anının yeri Impa'nın evinin duvarında\nasılı.\n\nPrenses Zelda ile geçmişine dair nasıl bir\nanı seni orada bekliyor?"
+    },
+    {
+      "label": "QL_PictureMemory_Finish",
+      "en": "You've visited all 13 of the locations shown in\nthe old pictures and recovered the associated\nmemories of your days with Princess Zelda.\n\nIn your memories, Princess Zelda always \nseemed burdened by her task...\n\nGo and save her as quickly as you can\nto finally ease that burden.",
+      "tr": "Eski fotoğraflarda gösterilen 13 yerin hepsini\nziyaret ettin ve Prenses Zelda ile geçirdiğin\ngünlere dair tüm anılarını geri kazandın.\n\nAnılarında Prenses Zelda hep üstlendiği görevin\nağırlığı altında ezilmiş görünüyordu...\n\nBu yükü nihayet hafifletmek için olabildiğince\nçabuk gidip onu kurtar."
+    }
+  ]
+}

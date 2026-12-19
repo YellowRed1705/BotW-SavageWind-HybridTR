@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Kakariko_Cha_003.msbt",
+  "entries": [
+    {
+      "label": "QL_Kakariko_Cha_003_Name",
+      "en": "Flown the Coop",
+      "tr": "Kümesten Kaçış"
+    },
+    {
+      "label": "QL_Kakariko_Cha_003_Desc",
+      "en": "Cado's beloved Cuccos made it over the fence\nand escaped.\n\nBefore the breakout, Cado had {{0:3:0000}}10 Cuccos{{0:3:FFFF}}\nin total. Find all of them, and return them to\ntheir enclosure.",
+      "tr": "Cado'nun çok sevdiği Cuccolar çitlerden atlayıp\nkaçtı.\n\nKaçıştan önce Cado'nun toplam {{0:3:0000}}10 Cuccosu{{0:3:FFFF}}\nvardı. Hepsini bul ve kümeslerine geri götür."
+    },
+    {
+      "label": "QL_Kakariko_Cha_003_10kokko",
+      "en": "Cado's beloved Cuccos made it over the fence\nand escaped. It took a thorough search of the\nvillage, but you found them all.\n\nHurry and let Cado know so he can breathe\neasier.",
+      "tr": "Cado'nun çok sevdiği Cuccolar çitlerden atlayıp\nkaçtı. Köyün altını üstüne getirdin ama\nhepsini bulmayı başardın.\n\nÇabuk Cado'ya haber ver de içi rahatlasın."
+    },
+    {
+      "label": "QL_Kakariko_Cha_003_Finish",
+      "en": "Cado's beloved Cuccos made it over the fence\nand escaped. It took a thorough search of the\nvillage, but you found them all.\n\nCado now has a better understanding of how\nmuch his Cuccos mean to him...as well as\nhis love for his wife.",
+      "tr": "Cado'nun çok sevdiği Cuccolar çitlerden atlayıp\nkaçtı. Köyün altını üstüne getirdin ama\nhepsini bulmayı başardın.\n\nCado artık Cuccolarının kendisi için ne kadar\ndeğerli olduğunu... ve eşine duyduğu sevgiyi\nçok daha iyi anlıyor."
+    }
+  ]
+}

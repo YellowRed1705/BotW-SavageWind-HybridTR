@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_AncientDoctor_Hateno.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0001",
+      "en": "What's a Guardian?",
+      "tr": "Muhafız nedir?"
+    },
+    {
+      "label": "0002",
+      "en": "Cherry?",
+      "tr": "Cherry mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Hm?",
+      "tr": "Hım?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "What?!",
+      "tr": "Ne?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What?!",
+      "tr": "Ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Remote Bombs...",
+      "tr": "Uzaktan Bomba..."
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Goodness gracious!",
+      "tr": "Aman Tanrım!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{0:3:0200}}{{3:1:0009}}Cherry {{0:3:FFFF}}is safely back to work. All that's\nleft is for you to destroy the {{0:3:0000}}Calamity{{0:3:FFFF}}.",
+      "tr": "{{0:3:0200}}{{3:1:0009}}Cherry{{0:3:FFFF}} sağ salim işinin başına döndü.\nGeriye tek kalan, {{0:3:0000}}Felaket'i{{0:3:FFFF}} yok etmen."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Bye-bye.",
+      "tr": "{{3:1:0000}}Güle güle."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Good morning.{{5:2}}\nThis morning really is quite good...",
+      "tr": "{{3:1:0000}}Günaydın.{{5:2}}\nBu sabah gerçekten de pek güzel..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Good day.{{5:2}}\nAnd a good day it is.",
+      "tr": "{{3:1:0000}}İyi günler.{{5:2}}\nGerçekten de iyi bir gün."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Good evening.{{5:2}}\nYes, yes, I would describe this evening\nas good.",
+      "tr": "{{3:1:0000}}İyi akşamlar.{{5:2}}\nEvet, evet, bu akşama kesinlikle\niyi derdim."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}But I think it's unwise{{5:0}} to try and make\nthe {{0:3:0200}}Guardians {{0:3:FFFF}}our allies now... {{5:0}}\nJust...too difficult...\nI think I'll offer you ancient equipment{{5:0}}\nin exchange for {{0:3:0200}}Guardian {{0:3:FFFF}}parts, instead.",
+      "tr": "{{3:1:0000}}Ama bence artık{{5:0}} {{0:3:0200}}Muhafızları{{0:3:FFFF}} kendi\nsafımıza çekmeye çalışmak akıllıca değil...{{5:0}}\nFazla... zor bir iş...\nOnun yerine sana kadim ekipmanlar{{5:0}}\nsunacağım; {{0:3:0200}}Muhafız{{0:3:FFFF}} parçaları karşılığında."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}What's up? {{5:0}}How are you doing?",
+      "tr": "{{3:1:0000}}Ne haber? {{5:0}}Nasıl gidiyor bakalım?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}By the way...{{5:0}}\nDid you need something from me?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Bu arada...{{5:0}}\nBenden bir isteğin mi vardı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Good afternoon.{{5:2}}\nOr is it good morning?",
+      "tr": "{{3:1:0000}}Tünaydın.{{5:2}}\nYoksa günaydın mı demeliydim?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Guardians{{0:3:FFFF}} are self-guided weapons\nbuilt to fight Calamity Ganon and\ndeveloped by our Sheikah ancestors.\nFor many years, the {{0:3:0200}}Guardians{{0:3:FFFF}} were kept\nbelow {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}. {{3:1:0900}}However, when the\nCalamity struck, they were stolen away.\n{{3:1:0601}}I've been researching ways to take\nthem back...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Muhafızlar{{0:3:FFFF}}, Sheikah atalarımızın Felaket\nGanon ile savaşmak için geliştirdiği\nkendi kendine hareket eden silahlardır.\n{{0:3:0200}}Muhafızlar{{0:3:FFFF}} uzun yıllar {{0:3:0200}}Hyrule Kalesi'nin{{0:3:FFFF}}\naltında tutuldu. {{3:1:0900}}Ancak Felaket koptuğunda\nelimizden alındılar.\n{{3:1:0601}}Ben de onları geri almanın yollarını\naraştırıyordum..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Have you got any other questions?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Başka bir sorun var mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}When one receives such scars on\ntheir body...{{5:0}} Well, they can leave\nlasting memories in their mind as well.",
+      "tr": "{{3:1:0000}}İnsanın bedeninde böyle yara izleri\nkalınca...{{5:0}} Eh, zihninde de silinmez\nanılar bırakabiliyor."
+    }
+  ]
+}

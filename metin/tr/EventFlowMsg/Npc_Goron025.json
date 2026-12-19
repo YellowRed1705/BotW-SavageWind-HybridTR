@@ -1,0 +1,405 @@
+{
+  "file": "EventFlowMsg/Npc_Goron025.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Woo!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "near01",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near03",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "label": "near06",
+      "en": "Ah!",
+      "tr": "Aa!"
+    },
+    {
+      "label": "0000",
+      "en": "What's up?",
+      "tr": "Ne haber?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "I don't know.",
+      "tr": "Bilmiyorum."
+    },
+    {
+      "label": "0005",
+      "en": "And you are?",
+      "tr": "Ya sen kimsin?"
+    },
+    {
+      "label": "0006",
+      "en": "Name ends in \"son.\"",
+      "tr": "Adın \"son\" ile bitiyor."
+    },
+    {
+      "label": "0007",
+      "en": "Are you strong?",
+      "tr": "Güçlü müsün?"
+    },
+    {
+      "label": "0009",
+      "en": "Let's talk!",
+      "tr": "Konuşalım!"
+    },
+    {
+      "label": "0010",
+      "en": "This place?",
+      "tr": "Burası mı?"
+    },
+    {
+      "label": "0011",
+      "en": "Tarrey Town?",
+      "tr": "Tarrey Kasabası mı?"
+    },
+    {
+      "label": "0012",
+      "en": "I came to sell.",
+      "tr": "Satışa geldim."
+    },
+    {
+      "label": "0013",
+      "en": "Where's Greyson?",
+      "tr": "Greyson nerede?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Hey there!{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Selam!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B00}}Why is my older brother, Greyson,\nalways complaining about stuff?{{1:4:020001000001}}",
+      "tr": "{{3:1:0B00}}Ağabeyim Greyson neden sürekli\nbir şeylerden yakınıp duruyor ki?{{1:4:020001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0800}}Have you ever wondered why grown-ups\nare always so secretive...?",
+      "tr": "{{3:1:0800}}Büyüklerin neden hep böyle gizemli\ndavrandığını hiç merak ettin mi...?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0006}}But why? {{5:0}}Why don't you know?\n\n\n{{3:1:0601}}If you're a grown-up,{{5:0}} you should always\nsay the truth!",
+      "tr": "{{3:1:0006}}Ama neden? {{5:0}}Neden bilmiyorsun?\n\n\n{{3:1:0601}}Büyüksen{{5:0}} her zaman doğruyu\nsöylemelisin!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Bye-bye!",
+      "tr": "{{3:1:0000}}Bay bay!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hm?{{1:4:060001000001}}",
+      "tr": "{{3:1:0000}}Hm?{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}Sure! That sounds fun!\nWhat do you wanna talk about?{{1:8:0A0000000B0000000D000000010000000003}}",
+      "tr": "{{3:1:0006}}Olur! Kulağa eğlenceli geliyor!\nNe hakkında konuşmak istersin?{{1:8:0A0000000B0000000D000000010000000003}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0B00}}Hm?{{0:3:0200}}{{5:2}} {{0:3:FFFF}}Is there somethin' on my face?{{1:4:050001000001}}",
+      "tr": "{{3:1:0B00}}Hm?{{0:3:0200}}{{5:2}} {{0:3:FFFF}}Yüzümde bir şey mi var?{{1:4:050001000001}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Me?{{5:0}} I'm Pelison!{{1:4:060001000001}}",
+      "tr": "{{3:1:0000}}Ben mi?{{5:0}} Ben Pelison!{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0709}}Yep!{{1:4:070001000001}}",
+      "tr": "{{3:1:0709}}Evet!{{1:4:070001000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0101}}You bet I'm strong!\n\n\n{{3:1:070A}}But my big bro, Greyson,{{5:0}}\nis even stronger!",
+      "tr": "{{3:1:0101}}Tabii ki güçlüyüm!\n\n\n{{3:1:070A}}Ama ağabeyim Greyson{{5:0}}\nbenden de güçlü!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}My brother should be somewhere\naround here.\n\nHe's so much happier than he was\nat the {{0:3:0200}}Southern Mine{{0:3:FFFF}}!\n\n{{3:1:0709}}He gets praised a ton for how fast\nhe can move rocks. I'm sure that\nmakes him extra happy!",
+      "tr": "{{3:1:0001}}Ağabeyim buralarda bir yerde olmalı.\n\n\n{{0:3:0200}}Güney Madeni'ndeki{{0:3:FFFF}} halinden\nçok daha mutlu!\n\n{{3:1:0709}}Kayaları ne kadar hızlı taşıdığı için\nbol bol övgü alıyor. Eminim bu onu\ndaha da mutlu ediyordur!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}My brother should be breakin' rocks\naround there. Either that or he's\nzonin' out, heh.\nHe's so much happier than when he\nwas workin' at the {{0:3:0200}}Southern Mine{{0:3:FFFF}}.\nWhen he's happy, I'm happy!",
+      "tr": "{{3:1:0000}}Ağabeyim şuralarda bir yerde kaya\nkırıyor olmalı. Ya da dalıp gitmiştir, heh.\n\n{{0:3:0200}}Güney Madeni'nde{{0:3:FFFF}} çalıştığı günlere\nkıyasla çok daha mutlu.\nO mutlu olunca ben de mutlu oluyorum!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0006}}Wanna talk about somethin' else?{{1:8:0A0000000B0000000D000000010000000003}}",
+      "tr": "{{3:1:0006}}Başka bir şey konuşmak ister misin?{{1:8:0A0000000B0000000D000000010000000003}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0700}}Hey! Big Bro Greyson's friend!",
+      "tr": "{{3:1:0700}}Hey! Greyson ağabeyimin arkadaşı!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}Once we started breakin' up the rock\nhere, we found that it's rich in {{0:3:0200}}ore{{0:3:FFFF}}.{{5:0}}\nSo I've decided to open up shop!\n{{3:1:0B00}}I'm not sure why we have so much\nore here, {{5:0}}but maybe it's because\nwe're close to {{0:3:0200}}Death Mountain{{0:3:FFFF}}.\n{{3:1:0709}}Anyway, these here are freshly mined.{{5:1}}\nBe sure to buy a whole bunch!",
+      "tr": "{{3:1:0000}}Buradaki kayaları kırmaya başlayınca\niçlerinin {{0:3:0200}}cevher{{0:3:FFFF}} dolu olduğunu gördük.{{5:0}}\nBen de dükkan açmaya karar verdim!\n{{3:1:0B00}}Burada neden bu kadar çok cevher var\nemim değilim {{5:0}}ama belki de {{0:3:0200}}Ölüm Dağı'na{{0:3:FFFF}}\nyakın olduğumuz içindir.\n{{3:1:0709}}Her neyse, bunların hepsi taze çıkarıldı.{{5:1}}\nBol bol almayı unutma!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}Need somethin'?{{1:5:0C00090001000002}}",
+      "tr": "{{3:1:0000}}Bir isteğin mi var?{{1:5:0C00090001000002}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Good day!",
+      "tr": "{{3:1:0000}}İyi günler!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}It's so cold here.\n\n\nOr maybe it's just that Goron City\nis too hot!",
+      "tr": "{{3:1:0000}}Burası çok soğuk.\n\n\nYa da belki Goron Şehri\nfazla sıcaktır!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}See ya next time!",
+      "tr": "{{3:1:0000}}Bir dahaki sefere görüşürüz!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}We started findin' {{0:3:0200}}ore{{0:3:FFFF}} in the rocks my\nbrother was breakin', {{5:0}}so I decided to\nopen up shop and sell 'em!\nBe sure to buy a whole bunch!",
+      "tr": "{{3:1:0000}}Ağabeyimin kırdığı kayalardan {{0:3:0200}}cevher{{0:3:FFFF}}\nçıkmaya başlayınca {{5:0}}ben de dükkan açıp\nsatmaya karar verdim!\nBol bol almayı unutma!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{4:1:09CD}}Thanks, brother! {{5:0}}I'll be sure to restock!",
+      "tr": "{{4:1:09CD}}Sağ ol kardeşim! {{5:0}}Yenilerini mutlaka getireceğim!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{4:1:09CD}}A sale! Wahoo! {{5:1}}Now I'm all sold out!",
+      "tr": "{{4:1:09CD}}Satış yaptım! Yaşasın! {{5:1}}Elimdeki her şey bitti!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{4:1:09CD}}I'm all sold out!{{5:1}} I'll have to ask my big\nbro to go and dig up some more!",
+      "tr": "{{4:1:09CD}}Elimdekilerin hepsi tükendi!{{5:1}} Ağabeyimden\nbiraz daha kazıp çıkarmasını istemeliyim!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{4:1:09CD}}Thanks, brother! {{5:0}}I'm all out now...\nI'll have to stock up again.",
+      "tr": "{{4:1:09CD}}Sağ ol kardeşim! {{5:0}}Elimde hiç kalmadı...\nYeniden stok yapmam gerekecek."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0200}}Hey, don't do that!{{5:2}} Get down from there!",
+      "tr": "{{3:1:0200}}Hey, yapma öyle!{{5:2}} İn şuradan aşağı!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0200}}Hurry up and get down!",
+      "tr": "{{3:1:0200}}Çabuk in aşağı!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0200}}Please stop climbin' on things!",
+      "tr": "{{3:1:0200}}Lütfen eşyaların üstüne tırmanmayı bırak!"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0200}}Get DOWN! {{5:0}}That's so rude!",
+      "tr": "{{3:1:0200}}İn AŞAĞI! {{5:0}}Çok ayıp ama!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}Sure thing! What do you wanna sell?",
+      "tr": "{{4:1:02CD}}Tabii ki! Ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{4:1:04CD}}You wanna sell that? I could give ya...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Sound OK?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:04CD}}Bunu mu satacaksın? Sana...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Thanks, brother!{{5:2}} Anything else ya\nwanna sell?",
+      "tr": "{{4:1:09CD}}Sağ ol kardeşim!{{5:2}} Satmak istediğin başka\nbir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Thanks, brother! {{5:2}}Wanna sell more?",
+      "tr": "{{4:1:09CD}}Sağ ol kardeşim! {{5:2}}Başka bir şey satacak mısın?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Thanks a bunch, brother! {{5:0}}\nGot more to sell?",
+      "tr": "{{4:1:09CD}}Çok sağ ol kardeşim! {{5:0}}\nSatacak başka şeyin var mı?"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}Great! Thanks, brother! {{5:2}}Anything else?",
+      "tr": "{{4:1:09CD}}Harika! Sağ ol kardeşim! {{5:2}}Başka bir şey?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "Got it!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Take your time!",
+      "tr": "Acele etme!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "I'll buy whatever!",
+      "tr": "Ne varsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "Go ahead and pick somethin' to sell.",
+      "tr": "Satmak istediğin bir şeyi seç bakalım."
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:09CD}}Come back soon!",
+      "tr": "{{4:1:09CD}}Yine beklerim!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Thanks for your business, brother!",
+      "tr": "{{4:1:09CD}}Alışveriş için sağ ol kardeşim!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}Great! Thanks, brother!",
+      "tr": "{{4:1:09CD}}Harika! Sağ ol kardeşim!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Thanks, brother!",
+      "tr": "{{4:1:09CD}}Sağ ol kardeşim!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "You wanna sell me that?\nHow many?{{1:5:7C1584157F150002}}",
+      "tr": "Bunu bana mı satacaksın?\nKaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "I can do {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nIs that OK?{{1:4:7C157D150001}}",
+      "tr": "Bunun için {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "I can't buy that... Sorry!",
+      "tr": "Bunu alamam... Kusura bakma!"
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0CCD}}If ya wanna sell me the clothes off your\nback, change into somethin' else first!\nIt's called common decency.",
+      "tr": "{{4:1:0CCD}}Sırtındaki kıyafeti satmak istiyorsan\nönce üstüne başka bir şey giy!\nAdabımuaşeret diye bir şey var."
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Great! How many?{{1:5:7E1583157F150002}}",
+      "tr": "Harika! Kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one?{{5:0}} Let's do {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}\nThat OK?",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} olsun!{{1:4:7C157D150001}}\nUygun mu?"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "All of 'em?!{{5:2}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi?!{{5:2}} Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "All of 'em?{{5:2}} I can offer you\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi?{{5:2}} Sana\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} teklif edebilirim!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "You wanna buy that? That'll be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. That OK?{{1:4:7C157D150001}}",
+      "tr": "Bunu mu almak istiyorsun? Fiyatı\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_51",
+      "en": "You want that?{{5:0}} How many?{{1:5:7E1583157F150002}}",
+      "tr": "Bundan mı istiyorsun?{{5:0}} Kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_52",
+      "en": "That'll be a total of {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nThat OK?{{1:4:7C157D150001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} yapıyor.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "No problem!",
+      "tr": "Sorun değil!"
+    },
+    {
+      "label": "Com_Talk_54",
+      "en": "{{4:1:04CD}}Hm? {{5:0}}You don't have enough rupees...",
+      "tr": "{{4:1:04CD}}Hm? {{5:0}}Yeterince rupin yok..."
+    },
+    {
+      "label": "Com_Talk_55",
+      "en": "{{4:1:04CD}}Hm? {{5:0}}Your pouch is full...{{5:2}}\nCome back after you've sorted\nthat all out.",
+      "tr": "{{4:1:04CD}}Hm? {{5:0}}Çantan tamamen dolmuş...{{5:2}}\nBiraz yer açtıktan sonra tekrar gel."
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "Just one? That'll be{{0:3:0200}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:0200}}{{0:3:FFFF}}!{{1:4:7E157F150001}}",
+      "tr": "Sadece bir tane mi? O zaman{{0:3:0200}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:0200}}{{0:3:FFFF}}!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5502",
+      "en": "Buy!",
+      "tr": "Satın al!"
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

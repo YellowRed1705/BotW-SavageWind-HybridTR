@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_isso_treasure_mini.msbt",
+  "entries": [
+    {
+      "label": "QL_isso_treasure_mini_Name",
+      "en": "Riverbed Reward",
+      "tr": "Nehir Dibindeki Ödül"
+    },
+    {
+      "label": "QL_isso_treasure_mini_Desc",
+      "en": "You noticed Izra at the Wetland Stable staring\nkeenly into Hylia River.\n\nHis attention was fixed on a {{0:3:0000}}treasure chest{{0:3:FFFF}} on\nthe bed of Hylia River, but he is at a loss as\nto how to bring it to the surface.",
+      "tr": "Sulak Alan Ahırı'ndaki Izra'nın dikkatle\nHylia Nehri'ne baktığını fark ettin.\n\nGözünü Hylia Nehri'nin dibindeki bir {{0:3:0000}}hazine\nsandığına{{0:3:FFFF}} dikmiş ama onu su yüzüne nasıl\nçıkaracağını bilemiyor."
+    },
+    {
+      "label": "QL_isso_treasure_mini_Step1",
+      "en": "You pulled the sunken treasure chest from the\nbed of Hylia River.\n\nOpen the chest so you can tell {{0:3:0000}}Izra {{0:3:FFFF}}what you\nfound inside.",
+      "tr": "Batık hazine sandığını Hylia Nehri'nin\ndibinden çıkardın.\n\nSandığı aç da içinden ne çıktığını {{0:3:0000}}Izra'ya{{0:3:FFFF}}\nanlat."
+    },
+    {
+      "label": "QL_isso_treasure_mini_Step2",
+      "en": "You pulled the sunken treasure chest from the\nbed of Hylia River.\n\nTell {{0:3:0000}}Izra {{0:3:FFFF}}what you found inside.",
+      "tr": "Batık hazine sandığını Hylia Nehri'nin\ndibinden çıkardın.\n\nİçinden ne çıktığını {{0:3:0000}}Izra'ya{{0:3:FFFF}} anlat."
+    },
+    {
+      "label": "QL_isso_treasure_mini_Finish",
+      "en": "You pulled the sunken treasure chest from the\nbed of Hylia River and reported its contents\nto Izra.\n\nIzra went home satisfied to the Wetland Stable.",
+      "tr": "Batık hazine sandığını Hylia Nehri'nin\ndibinden çıkarıp içindekileri Izra'ya anlattın.\n\nIzra gönül rahatlığıyla Sulak Alan Ahırı'na\ndöndü."
+    }
+  ]
+}

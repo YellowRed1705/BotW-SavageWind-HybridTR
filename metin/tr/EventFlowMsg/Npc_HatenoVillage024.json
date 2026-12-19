@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage024.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Another day's work!",
+      "tr": "Yeni bir iş günü daha!"
+    },
+    {
+      "label": "near01",
+      "en": "♪La la la, la la!♪",
+      "tr": "♪La la la, la la!♪"
+    },
+    {
+      "label": "near02",
+      "en": "Time to switch off again...",
+      "tr": "Yine vardiya değişim vakti..."
+    },
+    {
+      "label": "0000",
+      "en": "What is this thing?",
+      "tr": "Bu şey ne?"
+    },
+    {
+      "label": "0001",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0005",
+      "en": "What do you mean?",
+      "tr": "Ne demek istiyorsun?"
+    },
+    {
+      "label": "0006",
+      "en": "Lurelin Village?",
+      "tr": "Lurelin Köyü mü?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0610}}What a strangely colored {{0:3:0200}}fire{{0:3:FFFF}}...{{5:0}}\nIt's almost like an anglerfish's lure.",
+      "tr": "{{3:1:0610}}Ne tuhaf renkli bir {{0:3:0200}}ateş{{0:3:FFFF}}...{{5:0}}\nNeredeyse fener balığının ışığına benziyor."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0609}}That fire is mesmerizing.{{5:0}} I shouldn't stare\nany longer or I'll get sucked in.",
+      "tr": "{{3:1:0609}}Şu ateş insanı büyülüyor.{{5:0}} Daha fazla\nbakmasam iyi olacak, yoksa içine çekecek."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}It was nice talking with you.",
+      "tr": "{{3:1:0000}}Seninle sohbet etmek güzeldi."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0609}}Heehee...",
+      "tr": "{{3:1:0609}}Hihihi..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Good morning!",
+      "tr": "{{3:1:0000}}Günaydın!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hello!",
+      "tr": "{{3:1:0000}}Merhaba!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Good evening.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0612}}I know it's all the same, more or less,\nbut the rain feels different on your skin\nthe higher you go.{{1:10:050001CD}}",
+      "tr": "{{3:1:0612}}Aşağı yukarı aynı şey olduğunu biliyorum\nama yükseğe çıktıkça yağmur insanın\nteninde daha farklı hissediliyor.{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0612}}What a nice breeze... {{5:0}}It doesn't carry\nthat tang of salt on it, though.{{1:10:050001CD}}",
+      "tr": "{{3:1:0612}}Ne hoş bir esinti... {{5:0}}Gerçi içinde o keskin\ntuz kokusu yok.{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B06}}Oh, you've noticed these, have you?{{0:4}}It's apparently one of the {{0:3:0200}}lanterns{{0:3:FFFF}}\nthat the {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}'s\n{{0:3:0200}}director{{0:3:FFFF}} lights with the {{0:3:0200}}blue flame{{0:3:FFFF}}...\nBut if there's still a {{0:3:0200}}director{{0:3:FFFF}} there, I've\nnever seen her.{{5:0}} Not even once since\nmoving here after my marriage.",
+      "tr": "{{3:1:0B06}}Aa, bunları fark ettin demek?{{0:4}}Görünüşe göre {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı{{0:3:FFFF}} {{0:3:0200}}müdürünün{{0:3:FFFF}} {{0:3:0200}}Mavi Alev'le{{0:3:FFFF}}\nyaktığı {{0:3:0200}}fenerlerden{{0:3:FFFF}} biriymiş...\nAma orada hala bir {{0:3:0200}}müdür{{0:3:FFFF}} varsa bile\nben kendisini hiç görmedim.{{5:0}} Evlenip buraya\ntaşındığımdan beri bir kere bile rastlamadım."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}I take care of the windmills during the\nday in place of my husband.{{0:4}}{{3:1:0800}}The windmills have to turn at the right\nspeed, or we can't grind the flour!{{0:4}}{{3:1:0000}}My husband is very particular when it\ncomes to our work. {{5:0}}But I take a more\nfreewheeling attitude toward it.",
+      "tr": "{{3:1:0001}}Gündüzleri kocamın yerine yel\ndeğirmenleriyle ben ilgileniyorum.{{0:4}}{{3:1:0800}}Yel değirmenleri doğru hızda dönmeli,\nyoksa unu öğütemeyiz!{{0:4}}{{3:1:0000}}Kocam işimiz konusunda çok titizdir. {{5:0}}Ama\nben işleri biraz daha akışına bırakıyorum."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0610}}I'm getting ready for bed now. {{5:0}}Why don't\nwe talk tomorrow?",
+      "tr": "{{3:1:0610}}Şimdi yatmaya hazırlanıyorum. {{5:0}}Yarın\nkonuşsak olmaz mı?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0A13}}Oops! I forgot we just met.{{0:4}}{{3:1:0601}}I was reminiscing about my hometown\nof Lurelin Village by the sea.{{0:4}}The view and the air are different here\nin Hateno Village, but this is where my\nwonderful husband calls home.\nI count myself lucky to be able to live\nand work alongside such a wonderful,\nloving man.{{1:10:060001CD}}",
+      "tr": "{{3:1:0A13}}Ay! Daha yeni tanıştığımızı unutmuşum.{{0:4}}{{3:1:0601}}Deniz kıyısındaki memleketim Lurelin\nKöyü'nü yad ediyordum da.{{0:4}}Hateno Köyü'nün manzarası ve havası çok\nfarklı ama burası harika eşimin yuvası.\nBöylesine harika ve sevgi dolu bir adamın\nyanında yaşayıp çalışabildiğim için kendimi\nçok şanslı sayıyorum.{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}Can I help you with anything else?{{1:6:06000100000002000003}}",
+      "tr": "{{3:1:0001}}Yardımcı olabileceğim başka bir şey var mı?{{1:6:06000100000002000003}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0310}}I'm sorry, but I should go get ready\nfor bed now.",
+      "tr": "{{3:1:0310}}Kusura bakma ama artık gidip yatağa\nhazırlanmam gerekiyor."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}What is it?{{1:6:06000100000002000003}}",
+      "tr": "{{3:1:0001}}Ne vardı?{{1:6:06000100000002000003}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0609}}It'll be time for work soon. {{5:2}}I have a lovely\njob that lets me sit here, watch the\nwindmills, and feel the breeze in my hair.",
+      "tr": "{{3:1:0609}}Birazdan mesai vaktim gelecek. {{5:2}}Burada\noturup yel değirmenlerini izlediğim, saçlarımda\nesintiyi hissettiğim çok hoş bir işim var."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B09}}I'll be starting work soon. {{0:4}}{{3:1:0001}}Are you wondering what I do? {{5:0}}Heehee...\n{{5:0}}I'll tell you all about it once I can sit.",
+      "tr": "{{3:1:0B09}}Birazdan işbaşı yapacağım.{{0:4}}{{3:1:0001}}Ne iş yaptığımı mı merak ediyorsun? {{5:0}}Hihihi...\n{{5:0}}Yerime oturduğumda sana hepsini anlatırım."
+    },
+    {
+      "label": "talk18",
+      "en": "{{0:2:5000}}{{3:1:0021}}It's so late... {{5:0}}Husband's turn now... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Çok geç oldu... {{5:0}}Artık sıra kocamda... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{0:2:5000}}{{3:1:0021}}Mm...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Mm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0B00}}They say this {{0:3:0200}}lantern{{0:3:FFFF}} needs {{0:3:0200}}blue\nflame{{0:3:FFFF}} from the {{0:3:0200}}director{{0:3:FFFF}} at the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}.{{5:0}}\nOh, but I'm not guarding it. {{5:0}}I'm just\nsitting here watching the windmill.{{0:4}}{{3:1:0001}}I was married recently and moved here\nto my husband's hometown, so I can't\ntell you much more than that.",
+      "tr": "{{3:1:0B00}}Söylenenlere göre bu {{0:3:0200}}fenerin{{0:3:FFFF}}, {{0:3:0200}}Hateno Kadim\nTeknoloji Laboratuvarı'ndaki{{0:3:FFFF}} {{0:3:0200}}müdürden{{0:3:FFFF}}\nalınan {{0:3:0200}}Mavi Alev'le{{0:3:FFFF}} yakılması gerekiyormuş.{{5:0}}\nHa, ama ben onun başında nöbet tutmuyorum.{{5:0}}\nSadece oturmuş yel değirmenini izliyorum.{{0:4}}{{3:1:0001}}Yakın zamanda evlenip kocamın memleketine\ntaşındığım için sana bundan fazlasını\nanlatamam maalesef."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}If you're curious, why not head up the\nroad and pay a visit to the {{0:3:0200}}director{{0:3:FFFF}}?",
+      "tr": "{{3:1:0001}}Merak ediyorsan bu yoldan yukarı çıkıp\n{{0:3:0200}}müdürü{{0:3:FFFF}} bizzat ziyaret etsene?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}The windmills have to keep turning, so\nmy husband and I watch them in shifts.{{5:0}}{{0:4}}It's a pleasant job. {{5:0}}Sitting here and\nwatching the world go by makes it\nfeel like a very peaceful place.",
+      "tr": "{{3:1:0001}}Yel değirmenlerinin durmadan dönmesi\ngerekiyor; bu yüzden kocamla vardiyalı\nolarak göz kulak oluyoruz.{{5:0}}{{0:4}}Keyifli bir iş. {{5:0}}Burada oturup hayatın\nakışını seyretmek insana derin bir huzur\nveriyor."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0109}}It's a small fishing community far to\nthe south. {{5:1}}I lived there before I moved\nhere with my new husband.\nWe had to cross the {{0:3:0200}}Bridge of Hylia {{0:3:FFFF}}to\nget here, weighted down with everything\nI couldn't bear to leave behind.\nThinking back on it, it's a wonder either\nof us survived the trip...",
+      "tr": "{{3:1:0109}}Çok güneyde küçük bir balıkçı köyüdür.{{5:1}}\nEşimle evlenip buraya taşınmadan önce\norada yaşıyordum.\nGeride bırakmaya kıyamadığım onca eşyanın\nyüküyle buraya gelmek için {{0:3:0200}}Hylia Köprüsü'nü{{0:3:FFFF}}\naşmamız gerekti.\nŞimdi dönüp bakınca o yolculuktan ikimizin\nde sağ çıkması tam bir mucize..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:000B}}Lurelin Village is a small fishing\ntown on the south side of the\n{{0:3:0200}}Bridge of Hylia{{0:3:FFFF}}.{{5:1}}\nI haven't been back there yet since\nI moved here after the wedding.{{0:4}}I wonder if Father is still healthy enough\nto go raft fishing...",
+      "tr": "{{3:1:000B}}Lurelin Köyü, {{0:3:0200}}Hylia Köprüsü'nün{{0:3:FFFF}} güney\nyakasında kalan küçük bir balıkçı\nkasabasıdır.{{5:1}}\nDüğünden sonra buraya taşındığımdan\nberi oraya hiç dönemedim.{{0:4}}Acaba babam hala salla balığa çıkacak\nkadar dinç midir..."
+    }
+  ]
+}

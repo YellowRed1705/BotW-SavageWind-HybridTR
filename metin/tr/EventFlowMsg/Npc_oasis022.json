@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_oasis022.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}Even with the {{0:3:0200}}Divine Beast{{0:3:FFFF}} out there\nmaking a fuss, a little vai like you just\nstrolls into town...\nYou've done well to make it to\nGerudo Town.\n\n{{3:1:0B00}}The {{0:3:0200}}chief{{0:3:FFFF}} keeps saying that everything\nis going to be OK, but thinking about the\n{{0:3:0200}}Divine Beast {{0:3:FFFF}}makes me so uneasy...{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0000}}Dışarıda {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} ortalığı ayağa\nkaldırırken senin gibi ufak tefek bir vai\nelini kolunu sallayarak kasabaya girdi...\nGerudo Kasabası'na ulaşmayı iyi\nbaşardın.\n\n{{3:1:0B00}}{{0:3:0200}}Şef{{0:3:FFFF}} her şeyin yoluna gireceğini\nsöyleyip duruyor ama {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}}\ndüşünmek beni çok huzursuz ediyor...{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0B00}}There's no guarantee that {{0:3:0200}}Divine Beast{{0:3:FFFF}}\nwon't come marching right into town.\n\nThe {{0:3:0200}}chief{{0:3:FFFF}} keeps saying everything is\nfine... But I can't help this anxious\nfeeling.{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0B00}}O {{0:3:0200}}İlahi Canavar'ın{{0:3:FFFF}} dosdoğru kasabaya\nyürümeyeceğinin garantisi yok.\n\n{{0:3:0200}}Şef{{0:3:FFFF}} her şeyin yolunda olduğunu söylüyor...\nAma içimdeki bu kaygıyı atamıyorum.{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0004}}I know you. You're the one who came to\ntown when the {{0:3:0200}}Divine Beast{{0:3:FFFF}} was still\ncausing trouble, weren't you?\nI remember thinking it was amazing that\na slender little Hylian had made it all the\nway here in the midst of that.\nBut now it's calmed down, so it'll be\neasier for tourists like you to come visit,\nand the town will be even more lively.\n{{3:1:0B00}}Still... There's no guarantee that the\n{{0:3:0200}}Divine Beast {{0:3:FFFF}}won't act up again. Just\nthinking about it makes me uneasy.",
+      "tr": "{{3:1:0004}}Seni tanıyorum. {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} hala\nsorun çıkarırken kasabaya gelen kişi\nsendin, değil mi?\nO karmaşada narin bir Hylian'ın buraya\nkadar gelmesini ne kadar şaşırtıcı\nbulduğumu hatırlıyorum.\nArtık sakinleştiğine göre senin gibi\nturistler daha rahat gelir, kasaba da\ndaha canlı olur.\n{{3:1:0B00}}Yine de... {{0:3:0200}}İlahi Canavar'ın{{0:3:FFFF}} yeniden\nazmayacağının garantisi yok. Düşününce\nbile huzursuz oluyorum."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0000}}There have been other troubles on top of\nthe {{0:3:0200}}Divine Beast{{0:3:FFFF}} acting violently.\n\nI hear it has the {{0:3:0200}}chief{{0:3:FFFF}} and her advisors\npretty worried...{{1:4:020001000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}İlahi Canavar'ın{{0:3:FFFF}} hırçınlaşmasının üstüne\nbaşka dertler de eklendi.\n\nDuyduğuma göre {{0:3:0200}}şef{{0:3:FFFF}} ve danışmanları\nbu yüzden epey endişeliymiş...{{1:4:020001000001}}"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0000}}The {{0:3:0200}}chief{{0:3:FFFF}} says that thing used to be a\ngod who protected this area around\n100 years ago...\nBut that story sounds too crazy to\nbelieve, don't you think? I need to think\non it...{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şef{{0:3:FFFF}}, o şeyin yaklaşık 100 yıl önce\nbu toprakları koruyan bir tanrı olduğunu\nsöylüyor...\nAma kulağa inanılmayacak kadar uçuk\ngeliyor, sence de öyle değil mi?\nBunu biraz düşünmeliyim...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "The chief?",
+      "tr": "Şef mi?"
+    },
+    {
+      "label": "0002",
+      "en": "Divine Beast?",
+      "tr": "İlahi Canavar?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0004}}This town is led by our fantastic chief,\nLady Riju. She became chief after her\nmother, our old chief, passed away.\nThough young, Lady Riju was our old\nchief's only child, so naturally the duties\nof leading the Gerudo fell to her.",
+      "tr": "{{3:1:0004}}Bu kasabayı harika şefimiz Leydi Riju\nyönetiyor. Annesi, yani eski şefimiz\nvefat edince şef oldu.\nGenç olsa da Leydi Riju eski şefimizin\ntek çocuğuydu, o yüzden Gerudolara\nönderlik etme görevi doğal olarak ona\ndüştü."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0004}}You crossed the Gerudo Desert to get\nhere, right? So you must have seen the\ngiant walking around outside...\n{{3:1:0B00}}It appeared suddenly a few weeks ago.\nIt's a daunting sight.\n\n{{3:1:0000}}If you get too close to it, it'll lash out at\nyou with lightning. I can't imagine what\nwould happen if it came to town...",
+      "tr": "{{3:1:0004}}Buraya gelmek için Gerudo Çölü'nü\naştın, değil mi? Dışarıda dolaşan o devi\ngörmüşsündür...\n{{3:1:0B00}}Birkaç hafta önce aniden ortaya çıktı.\nKorkutucu bir manzara.\n\n{{3:1:0000}}Fazla yaklaşırsan yıldırımla saldırıyor.\nKasabaya gelse neler olur hayal bile\nedemiyorum..."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0004}}You should be careful and not get too\nclose to it.",
+      "tr": "{{3:1:0004}}Dikkatli ol, ona fazla yaklaşma."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0004}}Well... I'll just try to keep my spirits up.\nMaybe visit the canteen then get a good\nnight's sleep...",
+      "tr": "{{3:1:0004}}Neyse... Moralimi yüksek tutmaya\nçalışayım. Belki meyhaneye uğrar,\nardından iyi bir uyku çekerim..."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0004}}I don't know what caused it, but\nI'm relieved to see that the {{0:3:0200}}Divine Beast{{0:3:FFFF}}\ncould be calmed!\nI'm still uneasy, though... You never\nknow if it might start stomping around\nagain.",
+      "tr": "{{3:1:0004}}Sebebi neydi bilmiyorum ama {{0:3:0200}}İlahi\nCanavar'ın{{0:3:FFFF}} sakinleştirilebilmesine\nsevindim!\nYine de içim rahat değil... Ne zaman\ntekrar ortalığı inletmeye başlar,\nbilinmez."
+    }
+  ]
+}

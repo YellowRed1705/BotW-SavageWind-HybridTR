@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_Zora025.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:0109}}Prince Sidon...",
+      "tr": "{{3:1:0109}}Prens Sidon..."
+    },
+    {
+      "label": "near01",
+      "en": "{{3:1:0109}}That's our Prince Sidon!",
+      "tr": "{{3:1:0109}}İşte bizim Prens Sidon!"
+    },
+    {
+      "label": "0002",
+      "en": "Formal speech?",
+      "tr": "Resmi konuşma mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Mipha?",
+      "tr": "Mipha mı?"
+    },
+    {
+      "label": "0004",
+      "en": "Prince Sidon?",
+      "tr": "Prens Sidon mu?"
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Good morning!",
+      "tr": "{{3:1:0102}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Good day!",
+      "tr": "{{3:1:0102}}İyi günler!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Good evening!",
+      "tr": "{{3:1:0102}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}Yes, yes!",
+      "tr": "{{3:1:0102}}Evet, buyur!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}Zzz... {{5:0}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz... {{5:0}}Zzz..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0414}}Oh!{{5:0}} A Hylian?!{{5:2}} Nice to meet you!",
+      "tr": "{{3:1:0414}}Aa!{{5:0}} Bir Hylian mı?!{{5:2}} Tanıştığımıza memnun oldum!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0414}}Oh! {{5:0}}You're the guy I met at {{0:3:0200}}Zora River{{0:3:FFFF}}!{{5:2}}\nI can't believe you really came!",
+      "tr": "{{3:1:0414}}Aa! {{5:0}}Sen {{0:3:0200}}Zora Nehri'nde{{0:3:FFFF}} karşılaştığım çocuksun!{{5:2}}\nGerçekten geldiğine inanamıyorum!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0101}}The name's Tona!{{5:2}} I'm a member of\nPrince Sidon's fan club.\n\n{{3:1:0B12}}When I think about Prince Sidon, I can't\nsleep at night... I'm sooo tired...",
+      "tr": "{{3:1:0101}}Adım Tona!{{5:2}} Prens Sidon hayran kulübünün\nbir üyesiyim.\n\n{{3:1:0B12}}Prens Sidon'u düşünmekten geceleri gözüme\nuyku girmiyor... Çoook yorgunum..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0510}}Prince Sidon...{{5:0}} I wonder if I should\ngo see him...",
+      "tr": "{{3:1:0510}}Prens Sidon...{{5:0}} Acaba gidip onu\ngörsem mi..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0022}}I'm getting sleepy.",
+      "tr": "{{3:1:0022}}Uykum gelmeye başladı."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0101}}Wanna chat?{{5:0}} If you have any questions,\nI'm happy to oblige!{{1:8:020020004E00700063005F005A006F00720061003000320035005F0053006B0069006E00030020004E00700063005F005A006F00720061003000320035005F004D0069006600610004000000050000000003}}",
+      "tr": "{{3:1:0101}}Sohbet edelim mi?{{5:0}} Soracağın bir şey varsa\nseve seve yanıtlarım!{{1:8:020020004E00700063005F005A006F00720061003000320035005F0053006B0069006E00030020004E00700063005F005A006F00720061003000320035005F004D0069006600610004000000050000000003}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0104}}If there's anything you're curious about,\ngo ahead and ask!{{1:8:020020004E00700063005F005A006F00720061003000320035005F0053006B0069006E00030020004E00700063005F005A006F00720061003000320035005F004D0069006600610004000000050000000003}}",
+      "tr": "{{3:1:0104}}Merak ettiğin bir şey varsa\nhiç çekinmeden sor!{{1:8:020020004E00700063005F005A006F00720061003000320035005F0053006B0069006E00030020004E00700063005F005A006F00720061003000320035005F004D0069006600610004000000050000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0104}}Prince Sidon is the Champion Mipha's\nlittle brother and King Dorephan's son!\n\nPrince Sidon is hot stuff right now,{{5:0}}\nbut they say his big sister was a\ngorgeous Zora as well.\nFor both siblings to be so beautiful...{{5:0}}\nOh, I'm just so jealous!\n\n{{3:1:0510}}Instead of having Cleff for a big brother,\nI wish I had been born their royal little\nsister instead!",
+      "tr": "{{3:1:0104}}Prens Sidon, Şampiyon Mipha'nın küçük\nkardeşi ve Kral Dorephan'ın oğludur!\n\nPrens Sidon bugünlerde herkesin gözdesi,{{5:0}}\nama söylenenlere göre ablası da dünyalar\ngüzeli bir Zora'ymış.\nİki kardeşin de bu kadar güzel olması...{{5:0}}\nAh, nasıl kıskanıyorum anlatamam!\n\n{{3:1:0510}}Keşke ağabeyim Cleff olacağına, onların\nkraliyet ailesine küçük kız kardeş olarak\ndoğsaydım!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0104}}Mipha passed away 100 years ago.{{5:0}}\nShe was Prince Sidon's big sister.\n\nI wasn't even born 100 years ago,{{5:0}}\nso I don't really know what happened\naround that time...\nBut if you talk to someone who speaks\nsuper formally, they're likely over a\ncentury old. They might know more!",
+      "tr": "{{3:1:0104}}Mipha 100 yıl önce hayatını kaybetti.{{5:0}}\nPrens Sidon'un ablasıydı.\n\nBen 100 yıl önce daha doğmamıştım bile,{{5:0}}\no yüzden o dönem neler yaşandığını pek\nbilmiyorum...\nAma aşırı resmi konuşan birine rastlarsan\nbüyük ihtimalle bir asırdan yaşlıdır.\nOnlar daha fazlasını biliyor olabilir!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0109}}See ya!",
+      "tr": "{{3:1:0109}}Görüşürüz!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0109}}Bye-bye!",
+      "tr": "{{3:1:0109}}Güle güle!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0109}}OK!",
+      "tr": "{{3:1:0109}}Tamamdır!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0109}}See ya!",
+      "tr": "{{3:1:0109}}Görüşürüz!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0109}}Yep!{{5:2}} It's a Zora thing.{{5:0}} As we age,\nwe hold ourselves to higher speaking\nstandards. It's a matter of pride.\nSo if you find a Zora older than 100,{{5:0}}\nor maybe even an old Zora who's\nover 200...\nThey might know something about what\nhappened to Mipha a century ago!",
+      "tr": "{{3:1:0109}}Aynen öyle!{{5:2}} Bu Zoralara özgü bir adet.{{5:0}}\nYaşımız ilerledikçe konuşma üslubumuza daha\nçok özen gösteririz. Bizim için gurur meselesidir.\nYani 100 yaşını aşmış,{{5:0}} hatta belki 200 yaşını\ndevirmiş yaşlı bir Zora bulursan...\n\nBir asır önce Mipha'ya ne olduğu hakkında\nbir şeyler biliyor olabilir!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0012}}This is the first time I've seen the sun\nin a long while!{{5:0}} Anyhoo...",
+      "tr": "{{3:1:0012}}Uzun zamandır ilk kez güneşi görüyorum!{{5:0}}\nHer neyse..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0414}}You turned out to be a really swell guy!\n\n\nYou even helped our Prince Sidon\nappease {{0:3:0200}}Ruta{{0:3:FFFF}}!\n\n...\n\n\n...\n\n\n{{3:1:0109}}Look at you, all strong and silent...{{5:0}}\nYou don't have to be so modest!\n\nYou were able to help Prince Sidon,\nso it's time to be a little boastful,\ndon't you think?",
+      "tr": "{{3:1:0414}}Meğer ne harika biriymişsin sen!\n\n\nÜstelik Prens Sidon'umuza {{0:3:0200}}Ruta'yı{{0:3:FFFF}}\ndizginlemesinde yardım bile ettin!\n\n...\n\n\n...\n\n\n{{3:1:0109}}Şu haline bak, hem güçlü hem sessiz...{{5:0}}\nBu kadar alçakgönüllü olmana gerek yok!\n\nPrens Sidon'a yardım edebildiğine göre\nbirazcık böbürlenmeyi hak ediyorsun,\nsence de öyle değil mi?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0101}}Thank you for helping Prince Sidon!\n\n\nThat said, for you two to appease the\ngiant {{0:3:0200}}Ruta{{0:3:FFFF}}... {{5:0}}Wow! I suppose that's\nPrince Sidon for you.\n{{3:1:0510}}I wish my big brother, Cleff, would follow\nPrince Sidon's example...",
+      "tr": "{{3:1:0101}}Prens Sidon'a yardım ettiğin için teşekkürler!\n\n\nGerçi ikinizin koca {{0:3:0200}}Ruta'yı{{0:3:FFFF}} dizginlemesi... {{5:0}}Vay be!\nPrens Sidon'dan da bu beklenirdi zaten.\n\n{{3:1:0510}}Keşke ağabeyim Cleff de Prens Sidon'u\nbiraz örnek alsa..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0414}}Oh! {{5:0}}You're the Hylian that Prince Sidon\nbrought here, right?{{5:0}} Nice to meet you!",
+      "tr": "{{3:1:0414}}Aa! {{5:0}}Sen Prens Sidon'un buraya getirdiği\nHyliansın, değil mi?{{5:0}} Tanıştığımıza sevindim!"
+    }
+  ]
+}

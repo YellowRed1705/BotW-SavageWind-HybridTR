@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_001.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B00}}Hmm...{{5:0}} The volcano has a completely\ndifferent face when viewed from\nthis stable...",
+      "tr": "{{3:1:0B00}}Hım...{{5:0}} Yanardağ bu ahırdan bakınca\nbambaşka bir yüze bürünüyor..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Hmm...{{5:0}} That's {{0:3:0200}}Lake Kolomo{{0:3:FFFF}}, isn't it?\nIt's an oddly shaped lake west of here.\n\n{{3:1:0001}}There's a forest on the west side of it.\nYes, I can see some trees here as well.\nIt must be over there.",
+      "tr": "{{3:1:0B04}}Hım...{{5:0}} Şurası {{0:3:0200}}Kolomo Gölü{{0:3:FFFF}} değil mi?\nBuranın batısında kalan tuhaf şekilli\nbir göldür.\n{{3:1:0001}}Batı kıyısında bir orman var. Evet,\nburada da ağaçlar görünüyor. Kesin\noralarda bir yerdir."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0109}}I've been there before. It's a rather\nbeautiful spot.",
+      "tr": "{{3:1:0109}}Oraya daha önce gitmiştim. Gerçekten\nçok güzel bir yerdir."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "file": "EventFlowMsg/Npc_Goron032.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "♪",
+      "tr": "♪"
+    },
+    {
+      "label": "0000",
+      "en": "How's the water?",
+      "tr": "Su nasıl?"
+    },
+    {
+      "label": "0001",
+      "en": "Um...sorry.",
+      "tr": "Şey... kusura bakma."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}Who's there?! {{5:0}}Who's disturbing my\nmornin' bath?",
+      "tr": "{{3:1:0006}}Kim var orada?! {{5:0}}Sabah banyomu\nkim bölüyor?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0006}}Who's there?!",
+      "tr": "{{3:1:0006}}Kim var orada?!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0006}}Who's there?!{{5:0}} Who's disturbing\nmy bath?",
+      "tr": "{{3:1:0006}}Kim var orada?!{{5:0}} Banyomu\nkim bölüyor?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0006}}Who's there?!{{5:0}} You're ruinin'\nmy evening bath...",
+      "tr": "{{3:1:0006}}Kim var orada?!{{5:0}} Akşam banyomu\nberbat ediyorsun..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Hmph. {{5:0}}A Hylian tourist, eh?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Hıh. {{5:0}}Hylialı bir turist ha?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hmph.",
+      "tr": "{{3:1:0000}}Hıh."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Bah. Lukewarm.\n\n\nI'd like to relax in some reeeeally hot \nwater. A LOT hotter than this nonsense.",
+      "tr": "{{3:1:0000}}Peh. Ilık.\n\n\nŞöyle gerçeeeekten kaynar bir suda\ngevşemek isterdim. Bu saçmalıktan ÇOK daha sıcak bir suda."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}But a Hylian like you{{5:0}} should stay away\nfrom any place hotter than here.\n\nThat goes double for the area past the\n{{0:3:0000}}Bridge of Eldin{{0:3:FFFF}}.{{5:0}} It's scorching there!",
+      "tr": "{{3:1:0000}}Ama senin gibi bir Hylialı{{5:0}} buradan daha\nsıcak her yerden uzak durmalı.\n\nÖzellikle de {{0:3:0000}}Eldin Köprüsü'nü{{0:3:FFFF}} geçtikten\nsonraki bölgeden.{{5:0}} Orası cayır cayır yanıyor!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}By the way, I don't see many tourists like\nyou equipped to stand up to this heat.{{5:0}}\nI'm impressed!",
+      "tr": "{{3:1:0000}}Bu arada, bu sıcağa dayanacak donanımla\ngezen senin gibi turistlere pek rastlamam.{{5:0}}\nEtkilendim doğrusu!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0002}}...What is it?{{1:4:000001000001}}",
+      "tr": "{{3:1:0002}}...Ne vardı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Lukewarm.\n\n\nI'd like to find some reeeally hot water to\nrelax in...{{5:0}}but those fallin' rocks make it\nway too dangerous.",
+      "tr": "{{3:1:0000}}Ilık.\n\n\nGevşemek için gerçeeekten sıcak bir su\nbulmak isterdim...{{5:0}} ama gökten düşen şu\nkayalar yüzünden ortalık fazla tehlikeli."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}It's rare to see a tourist like you{{5:0}}\nequipped to stand up to this heat.\n\nBy the way, {{0:3:0200}}Rudania {{0:3:FFFF}}has settled down,{{5:0}}\nso feel free to take your time soakin'\nin the hot springs.",
+      "tr": "{{3:1:0000}}Bu sıcağa dayanacak donanımla gezen\nsenin gibi turistlere{{5:0}} nadir rastlanır.\n\nBu arada, {{0:3:0200}}Rudania{{0:3:FFFF}} artık sakinleşti;{{5:0}}\nyani kaplıcanın tadını dilediğin kadar\nçıkarabilirsin."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}In any case, gettin' across the\n{{0:3:0000}}Bridge of Eldin{{5:0}} {{0:3:FFFF}}is impossible\nright now.\nThe {{0:3:0200}}Boss{{0:3:FFFF}} probably raised {{0:3:0000}}the bridge{{0:3:FFFF}} to\nkeep{{0:3:0200}} Rudania{{0:3:FFFF}} from comin' over here.",
+      "tr": "{{3:1:0004}}Her halükarda şu an {{0:3:0000}}Eldin Köprüsü{{5:0}} {{0:3:FFFF}}üzerinden\nkarşıya geçmek imkansız.\n\n{{0:3:0200}}Patron{{0:3:FFFF}}, muhtemelen {{0:3:0000}}köprüyü{{0:3:FFFF}} {{0:3:0200}}Rudania{{0:3:FFFF}}\nbu tarafa geçemesin diye kaldırmıştır."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}Even still, don't you go near {{0:3:0200}}Rudania{{0:3:FFFF}}.\nIf ya do, no matter how well prepared\nya are...{{5:0}}you'll be burned to ashes!",
+      "tr": "{{3:1:0004}}Yine de sakın {{0:3:0200}}Rudania'ya{{0:3:FFFF}} yaklaşma.\nYaklaşırsan ne kadar hazırlıklı olursan\nol...{{5:0}} yanıp kül olursun!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Never go near {{0:3:0200}}Rudania{{0:3:FFFF}}. {{5:0}}Get too close\nand you'll be a pile of ashes before\nya know what hit ya!",
+      "tr": "{{3:1:0004}}Sakın {{0:3:0200}}Rudania'ya{{0:3:FFFF}} yaklaşma. {{5:0}}Fazla\nsokulursan neye uğradığını şaşırmadan\nbir avuç küle dönersin!"
+    }
+  ]
+}

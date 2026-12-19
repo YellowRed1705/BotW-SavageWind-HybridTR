@@ -1,0 +1,45 @@
+{
+  "file": "QuestMsg/QL_GoronsRock.msbt",
+  "entries": [
+    {
+      "label": "QL_GoronsRock_Name",
+      "en": "A Brother's Roast",
+      "tr": "Kardeşin Kaya Rostosu"
+    },
+    {
+      "label": "QL_GoronsRock_Desc",
+      "en": "Bladon's brother Gonguron should have been\nback by now...\n\nIt sounds like he went to {{0:3:0000}}Gorko Tunnel{{0:3:FFFF}},\nsouthwest of Gorko Lake, to dig up the\nsecret of the hero.",
+      "tr": "Bladon'un kardeşi Gonguron şimdiye çoktan\ndönmüş olmalıydı...\n\nAnlaşılan kahramanın sırrını kazıp çıkarmak\niçin Gorko Gölü'nün güneybatısındaki {{0:3:0000}}Gorko\nTüneli'ne{{0:3:FFFF}} gitmiş."
+    },
+    {
+      "label": "QL_GoronsRock_Step005",
+      "en": "Now that Bladon knows what his brother\nGonguron was really up to, he wants you to\nfind and bring him a {{0:3:0000}}rock roast{{0:3:FFFF}}.\n\n{{0:3:0000}}Rock roasts{{0:3:FFFF}} can be found around Gortram Cliff,\ndown the hill ahead of Gorko Tunnel.",
+      "tr": "Kardeşi Gonguron'un gerçekte neyin peşinde\nolduğunu öğrenen Bladon, şimdi senden bir\n{{0:3:0000}}kaya rostosu{{0:3:FFFF}} bulup getirmeni istiyor.\n\n{{0:3:0000}}Kaya rostoları{{0:3:FFFF}}, Gorko Tüneli'nin ilerisindeki\nyokuştan aşağıda, Gortram Yamacı civarında\nbulunabilir."
+    },
+    {
+      "label": "QL_GoronsRock_Step010",
+      "en": "Now that Bladon knows what his brother\nGonguron was really up to, he wants you to\nfind and bring him a {{0:3:0000}}rock roast{{0:3:FFFF}}.\n\nBring a {{0:3:0000}}rock roast {{0:3:FFFF}}to Bladon and his brother,\nwho are waiting at Gorko Tunnel.",
+      "tr": "Kardeşi Gonguron'un gerçekte neyin peşinde\nolduğunu öğrenen Bladon, şimdi senden bir\n{{0:3:0000}}kaya rostosu{{0:3:FFFF}} bulup getirmeni istiyor.\n\nGorko Tüneli'nde bekleyen Bladon ve kardeşine\nbir {{0:3:0000}}kaya rostosu{{0:3:FFFF}} götür."
+    },
+    {
+      "label": "QL_GoronsRock_Step020",
+      "en": "Now that Bladon knows what his brother\nGonguron was really up to, he wants you to\nfind and bring him a {{0:3:0000}}rock roast{{0:3:FFFF}}.\n\nBring a {{0:3:0000}}rock roast {{0:3:FFFF}}to Bladon and his brother,\nwho are waiting at Gorko Tunnel.",
+      "tr": "Kardeşi Gonguron'un gerçekte neyin peşinde\nolduğunu öğrenen Bladon, şimdi senden bir\n{{0:3:0000}}kaya rostosu{{0:3:FFFF}} bulup getirmeni istiyor.\n\nGorko Tüneli'nde bekleyen Bladon ve kardeşine\nbir {{0:3:0000}}kaya rostosu{{0:3:FFFF}} götür."
+    },
+    {
+      "label": "QL_GoronsRock_Step030",
+      "en": "NOT USED * REPORT IF IT APPEARS",
+      "tr": "KULLANILMIYOR * GÖRÜNÜRSE BİLDİR"
+    },
+    {
+      "label": "QL_GoronsRock_Step040",
+      "en": "NOT USED * REPORT IF IT APPEARS",
+      "tr": "KULLANILMIYOR * GÖRÜNÜRSE BİLDİR"
+    },
+    {
+      "label": "QL_GoronsRock_Finish",
+      "en": "Gonguron ate the deliciously grilled rock roast,\ngiving him the energy he needed to break the\nwall covering an ancient shrine.\n\nBladon beamed with pride to see how strong\nGonguron had become.",
+      "tr": "Gonguron nefis kızarmış kaya rostosunu yiyince\nkadim bir tapınağı örten duvarı kıracak enerjiyi\ntopladı.\n\nBladon, Gonguron'un ne kadar güçlendiğini\ngörünce gururla gülümsedi."
+    }
+  ]
+}

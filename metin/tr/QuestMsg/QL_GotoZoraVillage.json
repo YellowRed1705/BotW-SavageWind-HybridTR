@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_GotoZoraVillage.msbt",
+  "entries": [
+    {
+      "label": "QL_GotoZoraVillage_Name",
+      "en": "Reach Zora's Domain",
+      "tr": "Zora Diyarı'na Ulaş"
+    },
+    {
+      "label": "QL_GotoZoraVillage_Desc",
+      "en": "Sidon, prince of the Zora, invited you to\n{{0:3:0000}}come to Zora's Domain{{0:3:FFFF}}.\n\nHe warned you that owing to the heavy rains,\nthe rocks along the path are dangerously\nslippery.",
+      "tr": "Zora Prensi Sidon seni {{0:3:0000}}Zora Diyarı'na gelmeye{{0:3:FFFF}}\ndavet etti.\n\nŞiddetli yağmurlar yüzünden yol boyunca\nkayaların tehlikeli derecede kaygan olduğu\nkonusunda seni uyardı."
+    },
+    {
+      "label": "QL_GotoZoraVillage_Step1",
+      "en": "You arrived at Zora's Domain. The next step\nis to visit King Dorephan in the {{0:3:0000}}throne room{{0:3:FFFF}}\non the top floor.",
+      "tr": "Zora Diyarı'na ulaştın. Sıradaki adım, en üst\nkattaki {{0:3:0000}}taht odasında{{0:3:FFFF}} Kral Dorephan'ı\nziyaret etmek."
+    },
+    {
+      "label": "QL_GotoZoraVillage_Finish",
+      "en": "You arrived at the throne room in\nZora's Domain.\n\nAccording to Sidon, Zora's Domain is in\ndanger, and they need the help of a strong\nHylian.",
+      "tr": "Zora Diyarı'ndaki taht odasına ulaştın.\n\nSidon'un dediğine göre Zora Diyarı tehlikede\nve güçlü bir Hylian'ın yardımına ihtiyaçları\nvar."
+    }
+  ]
+}

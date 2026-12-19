@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_Gerudo_Ch_Poison.msbt",
+  "entries": [
+    {
+      "label": "QL_Gerudo_Ch_Poison_Name",
+      "en": "The Mystery Polluter",
+      "tr": "Gizemli Kirletici"
+    },
+    {
+      "label": "QL_Gerudo_Ch_Poison_Desc",
+      "en": "Dalia has been working hard to start an orchard,\nbut garbage keeps appearing in her water\nsource, so her efforts are all for naught.\nWhat sort of {{0:3:0000}}vile polluter{{0:3:FFFF}} would toss his or her\ngarbage away with such indifference?",
+      "tr": "Dalia meyve bahçesi kurmak için canla başla\nuğraşıyor ama su kaynağında sürekli çöp\nbiriktiği için bütün emekleri boşa gidiyor.\nBöyle umursamazca çöpünü atan bu {{0:3:0000}}vicdansız\nkirletici{{0:3:FFFF}} de kim olabilir?"
+    },
+    {
+      "label": "QL_Gerudo_Ch_Poison_Step1",
+      "en": "The water source got polluted with garbage, so\nthe water has become unusable. The cause\nturned out to be a woman throwing melon rinds\naway in the waterway upstream. She says if you\nbring her {{0:3:0000}}10 wildberries {{0:3:FFFF}}from the snow-topped\npeaks of the Gerudo Highlands, she'll stop\neating so many melons...",
+      "tr": "Su kaynağı çöplerle kirlendiği için su\nkullanılamaz hale gelmiş. Meğer bunun sebebi,\nsu yolunun yukarısından kavun kabuklarını atan\nbir kadınmış. Gerudo Yaylaları'nın karla kaplı\nzirvelerinden {{0:3:0000}}10 yaban meyvesi{{0:3:FFFF}} getirirsen bu\nkadar çok kavun yemeyi bırakacağını söylüyor..."
+    },
+    {
+      "label": "QL_Gerudo_Ch_Poison_Step2",
+      "en": "The water source was polluted with garbage, so\nthe water became unusable. The cause turned\nout to be a woman throwing melon rinds away\nin the waterway upstream. In exchange for 10\nwildberries, she agreed to stop eating melons.\nMaybe the water will clear up now.\n\nHurry back and report to Dalia.",
+      "tr": "Su kaynağı çöplerle kirlendiği için su\nkullanılamaz hale gelmişti. Meğer bunun sebebi,\nsu yolunun yukarısından kavun kabuklarını atan\nbir kadınmış. 10 yaban meyvesi karşılığında\nkavun yemeyi bırakmaya razı oldu.\nBelki su artık temizlenir.\n\nAcele et ve Dalia'ya haber ver."
+    },
+    {
+      "label": "QL_Gerudo_Ch_Poison_Finish",
+      "en": "Dalia planted the wildberries she received from\nCalyban and said that it's OK to pick them\nonce they grow in.\n\nWith the source of the water pollution cleared\nup, all that's left to do is wait for the wildberries\nto grow.",
+      "tr": "Dalia, Calyban'dan aldığı yaban meyvelerini\nekti ve yetiştiklerinde toplayabileceğini\nsöyledi.\n\nSu kirliliğinin kaynağı ortadan kalktığına göre\ngeriye sadece yaban meyvelerinin büyümesini\nbeklemek kaldı."
+    }
+  ]
+}

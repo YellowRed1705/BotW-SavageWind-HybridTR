@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_Zora004.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:010A}}As expected...",
+      "tr": "{{3:1:010A}}Beklendiği gibi..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:070B}}Oh! Link!{{1:0:14000000}} It would seem I misunderstood\nHylians before...\n\n{{3:1:0B01}}You don't have any fins or gills, yet you\nstill managed to stop the Divine Beast...\n\nI should have expected as much from\nLady Mipha's beloved. Well done.",
+      "tr": "{{3:1:070B}}Aa! Link!{{1:0:14000000}} Görünüşe göre daha önce\nHylianları yanlış tanımışım...\n\n{{3:1:0B01}}Ne yüzgecin var ne de solungacın, ama\nyine de İlahi Canavarı durdurmayı\nbaşardın...\nLeydi Mipha'nın sevdiği kişiden de\nböylesi beklenirdi. Aferin sana."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0704}}I hope you can find it in your heart to\nforgive an incompetent fool such as me!",
+      "tr": "{{3:1:0704}}Umarım benim gibi beceriksiz bir ihtiyarı\nbağışlayacak büyüklüğü gösterirsin!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0511}}Divine Beast Vah Ruta...{{5:1}}\nBehold the havoc it wreaked...",
+      "tr": "{{3:1:0511}}İlahi Canavar Vah Ruta...{{5:1}}\nYol açtığı şu yıkıma bak..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "{{3:1:000D}}You're...unclothed...",
+      "tr": "{{3:1:000D}}Üzerinde... hiçbir şey yok..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "{{3:1:0415}}Hey, that's dangerous!",
+      "tr": "{{3:1:0415}}Hey, bu çok tehlikeli!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "{{3:1:0415}}S-stop that!",
+      "tr": "{{3:1:0415}}D-dur yapma!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "{{3:1:0506}}What are you doing?",
+      "tr": "{{3:1:0506}}Ne yapıyorsun sen?"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "{{3:1:0416}}What are you DOING?!",
+      "tr": "{{3:1:0416}}Ne YAPIYORSUN sen?!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "{{3:1:0416}}Argghhh!",
+      "tr": "{{3:1:0416}}Aaağğğh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "{{3:1:0415}}What are you doing?",
+      "tr": "{{3:1:0415}}Ne yapıyorsun sen?"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{3:1:0416}}Fire! Fire!",
+      "tr": "{{3:1:0416}}Yangın var! İmdat!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "{{3:1:0013}}BUG!!!",
+      "tr": "{{3:1:0013}}BÖCEK!!!"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/Npc_oasis037.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0019}}I see... So that happened over there...\nAnd even that...happened there!",
+      "tr": "{{3:1:0019}}Anlıyorum... Demek orada o olmuş...\nHatta şu da... orada olmuş!"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0006}}Hrm?",
+      "tr": "{{3:1:0006}}Hım?"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0006}}What? You can't tell just by lookin'?\nWe're busy confirmin' a rumor.\n\nRight now the rumor of the {{0:3:0200}}Divine Beast{{0:3:FFFF}}\nis the talk o' the town. If I thoroughly\ninvestigate the {{0:3:0200}}Divine Beast{{0:3:FFFF}}...\nWell, a scoop like this could make me\nsome serious money. S'all I'm saying.{{1:4:080009000001}}",
+      "tr": "{{3:1:0006}}Ne? Bakınca anlamıyor musun?\nBir söylentiyi doğrulamakla meşgulüm.\n\nŞu an {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} söylentisi herkesin\ndilinde. {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} derinlemesine\naraştırırsam...\nBöyle bir haber bana çok iyi para\nkazandırır. Benden söylemesi.{{1:4:080009000001}}"
+    },
+    {
+      "label": "0008",
+      "en": "Did you learn anything?",
+      "tr": "Bir şey öğrendin mi?"
+    },
+    {
+      "label": "0009",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0B00}}It looks like the electric current is\ngenerated in the two humps on that\nthing's back.\nThere seems to be an entrance or\nsomethin' under the tail, so you could\nmaybe get in that way, but...\nIt's super high up, and it shoots lightnin'\nat you, so...\n\n{{3:1:0000}}It definitely wouldn't be easy to just go\ninside—that's for sure.\n\nBut if someone entangled its legs and\ntripped it, that'd work out really well...\n\n{{3:1:0800}}Wait, I shouldn't be tellin' you this! It's\nmy info! You should earn information\nusin' your own two feet!",
+      "tr": "{{3:1:0B00}}Elektrik akımı o şeyin sırtındaki iki\nhörgüçte üretiliyor gibi.\n\nKuyruğunun altında bir giriş gibi bir\nşey var, belki oradan girilebilir ama...\n\nÇok yüksekte ve üstüne yıldırım atıyor,\nyani...\n\n{{3:1:0000}}İçeri girmek kesinlikle kolay olmaz,\norası kesin.\n\nAma biri bacaklarına bir şey dolayıp onu\nçelmelese, o çok işe yarardı...\n\n{{3:1:0800}}Dur, bunları sana anlatmamalıyım! Bu\nbenim bilgim! Kendi ayaklarınla koşturup\nbilgi toplamalısın!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0708}}No one has reported anything about the\nDivine Beasts, so it's my chance to get\nthe scoop!",
+      "tr": "{{3:1:0708}}İlahi Canavarlar hakkında henüz kimse\nhaber yapmadı, yani manşeti kapma sırası\nbende!"
+    },
+    {
+      "label": "Talk_203",
+      "en": "{{3:1:0006}}What is it, ma'am? As you can see, I'm\nbusy gathering information!{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0006}}Nedir hanımefendi? Gördüğün gibi bilgi\ntoplamakla meşgulüm!{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "0010",
+      "en": "Information?",
+      "tr": "Bilgi mi?"
+    },
+    {
+      "label": "Talk_204",
+      "en": "{{3:1:0006}}Ma'am...\nDon't tell me you don't know who I am?",
+      "tr": "{{3:1:0006}}Hanımefendi...\nKim olduğumu bilmediğini söyleme bana?"
+    },
+    {
+      "label": "Talk_205",
+      "en": "{{3:1:0414}}No way... You've never heard of\nRumor Mill, either?{{1:4:0B000C000001}}",
+      "tr": "{{3:1:0414}}Olamaz... Dedikodu Değirmeni'ni de mi\nhiç duymadın?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "0011",
+      "en": "I've heard of it.",
+      "tr": "Duydum tabii."
+    },
+    {
+      "label": "0012",
+      "en": "Never heard of it.",
+      "tr": "Hiç duymadım."
+    },
+    {
+      "label": "Talk_206",
+      "en": "{{3:1:0512}}Phew, thank goodness!\n\n\n{{3:1:0000}}If you'd told me you'd never heard of\nHyrule's most popular news publication,\nRumor Mill...\nWell, I don't even know how I'd have\ntaken that news! It woulda hurt,\nthat's for sure!\nI'm Traysi herself, you know!",
+      "tr": "{{3:1:0512}}Oh, çok şükür!\n\n\n{{3:1:0000}}Hyrule'un en popüler haber yayını\nDedikodu Değirmeni'ni hiç duymadığını\nsöyleseydin...\nBunu nasıl kaldırırdım bilmiyorum!\nÇok kırılırdım, orası kesin!\n\nKarşındaki bizzat Traysi, haberin olsun!"
+    },
+    {
+      "label": "Talk_207",
+      "en": "{{3:1:0800}}ARE YOU KIDDING ME?!\n\n\nFor you to say you've never heard of\nRumor Mill, Hyrule's most popular news\npublication...{{5:2}}\n{{3:1:0200}}You... You must be lying.{{5:1}}\nActually, I know you are!\n\nI {{5:0}}AM{{5:0}} an award-winning\ninvestigative journalist, after all!\n\n{{3:1:0000}}Truth is, you can't hide anything from\nTraysi!",
+      "tr": "{{3:1:0800}}DALGA MI GEÇİYORSUN?!\n\n\nHyrule'un en popüler haber yayını\nDedikodu Değirmeni'ni hiç duymadığını\nsöylemek ha...{{5:2}}\n{{3:1:0200}}Sen... Yalan söylüyorsun.{{5:1}}\nHatta bundan eminim!\n\nNe de olsa ödüllü bir araştırmacı\ngazeteciyim {{5:0}}BEN{{5:0}}!\n\n{{3:1:0000}}Gerçek şu ki Traysi'den hiçbir şey\nsaklayamazsın!"
+    },
+    {
+      "label": "Talk_208",
+      "en": "{{3:1:0800}}Hey now! Get that wishy-washy garbage\nout of here!{{5:2}} Once more, with conviction!",
+      "tr": "{{3:1:0800}}Hey! O mıy mıy zırvaları bırak!{{5:2}}\nBir daha, bu kez daha inandırıcı!"
+    },
+    {
+      "label": "Talk_209",
+      "en": "{{3:1:0004}}Truth is...I'm Traysi herself! From\nRumor Mill!",
+      "tr": "{{3:1:0004}}Aslına bakarsan... Dedikodu Değirmeni'nden\nbizzat Traysi'yim ben!"
+    },
+    {
+      "label": "Talk_210",
+      "en": "{{3:1:0000}}I suppose that works...{{5:2}} Anyway, I hope\nyou enjoy reading Rumor Mill! I take\npride in my work!",
+      "tr": "{{3:1:0000}}Bu kadarı yeter sanırım...{{5:2}} Her neyse,\numarım Dedikodu Değirmeni'ni keyifle\nokuyorsundur! İşimle gurur duyarım!"
+    },
+    {
+      "label": "Talk_200",
+      "en": "{{3:1:0006}}Reporters must first gather information,\nbut...\n\n{{3:1:0800}}This soldier won't even give me the time\nof day! Just what about me is so\nsuspicious, anyway?!",
+      "tr": "{{3:1:0006}}Muhabirlerin önce bilgi toplaması\ngerekir ama...\n\n{{3:1:0800}}Bu asker yüzüme bile bakmıyor! Bende bu\nkadar şüpheli olan ne var ki?!"
+    },
+    {
+      "label": "Talk_201",
+      "en": "{{3:1:0B00}}I'd heard this town was goin' through\nsome tough times. I barely got away from\nthat big thing in the desert...\n{{3:1:0200}}But after all the danger to get here, this\nsoldier won't even give me the time\nof day, much less let me in!",
+      "tr": "{{3:1:0B00}}Bu kasabanın zor zamanlar geçirdiğini\nduymuştum. Çöldeki o koca şeyden zor\nkaçtım...\n{{3:1:0200}}Ama bunca tehlikeyi atlatıp geldim, bu\nasker beni içeri almak şöyle dursun\nyüzüme bile bakmıyor!"
+    },
+    {
+      "label": "Talk_211",
+      "en": "But I'm not giving up!{{5:2}}",
+      "tr": "Ama pes etmeyeceğim!{{5:2}}"
+    },
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0019}}The Gerudo are surprisin'ly serious...",
+      "tr": "{{3:1:0019}}Gerudolar şaşırtıcı derecede ciddi..."
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0019}}Male Gorons seem to have no trouble\ngetting into Gerudo Town...",
+      "tr": "{{3:1:0019}}Erkek Goronlar Gerudo Kasabası'na\nhiç zorlanmadan giriyor gibi..."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0019}}The {{0:3:0200}}Lover's Pond{{0:3:FFFF}} is a double-edged\nsword...",
+      "tr": "{{3:1:0019}}{{0:3:0200}}Aşıklar Göleti{{0:3:FFFF}} iki ucu keskin bıçak..."
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0004}}I made it all the way here, so...\n\n\nI thought I'd write a book about the\nGerudo people. I'm in the process of\ninvestigatin' them now.\n{{3:1:0708}}Oh, I know! I'll share some of the\nmaterial I have set aside with you!\n\n{{3:1:0B01}}{{0:2:5000}}The average height of a Gerudo is about the height\nof a voltfruit tree!\n\n{{3:1:0701}}{{0:2:6400}}That's good stuff, am I right?!",
+      "tr": "{{3:1:0004}}Buralara kadar geldiğime göre...\n\n\nGerudo halkı hakkında bir kitap yazayım\ndedim. Şu an onları araştırıyorum.\n\n{{3:1:0708}}Ah, buldum! Kenara ayırdığım notlardan\nbirini seninle paylaşayım!\n\n{{3:1:0B01}}{{0:2:5000}}Ortalama bir Gerudo'nun boyu yaklaşık bir volt\nmeyvesi ağacı kadardır!\n\n{{3:1:0701}}{{0:2:6400}}Harika bilgi, değil mi?!"
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0004}}I made it all the way here, so...\n\n\nI thought I'd write a book about the\nGerudo people. I'm in the process of\ninvestigatin' them now.\n{{3:1:0708}}I'll share some of the material I've got so\nfar with you!\n\n{{3:1:0B01}}{{0:2:5000}}The average Gerudo weighs as much as ten\nhydromelons!\n\n{{3:1:0701}}{{0:2:6400}}That's good stuff, am I right?!",
+      "tr": "{{3:1:0004}}Buralara kadar geldiğime göre...\n\n\nGerudo halkı hakkında bir kitap yazayım\ndedim. Şu an onları araştırıyorum.\n\n{{3:1:0708}}Şu ana kadar topladığım notlardan birini\nseninle paylaşayım!\n\n{{3:1:0B01}}{{0:2:5000}}Ortalama bir Gerudo, on su kavunu ağırlığındadır!\n\n{{3:1:0701}}{{0:2:6400}}Harika bilgi, değil mi?!"
+    },
+    {
+      "label": "Near_001",
+      "en": "{{4:1:17CD}}Ho hoh hoh hoh.",
+      "tr": "{{4:1:17CD}}Ho hoh hoh hoh."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/isso_treasure_mini.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Lost in thought?",
+      "tr": "Dalmışsın?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0004",
+      "en": "It was treasure.",
+      "tr": "Hazine çıktı."
+    },
+    {
+      "label": "0005",
+      "en": "It was a sword.",
+      "tr": "Kılıç çıktı."
+    },
+    {
+      "label": "NewText_00",
+      "en": "{{3:1:0002}}Oh... Sorry.{{5:0}} I was lost in thought.{{1:4:000001000001}}",
+      "tr": "{{3:1:0002}}Ha... Kusura bakma.{{5:0}} Düşüncelere\ndalmışım.{{1:4:000001000001}}"
+    },
+    {
+      "label": "NewText_01",
+      "en": "{{3:1:050C}}I can't believe I'm about to share this\nwith you, but I'm absolutely stumped.\n\nHave you seen that strange shape down\nat the bottom of the river?\n\nIt's hard to make out, but I'm pretty sure\nit's a treasure chest.\n\nBut I can't figure out how to fish it out of\nthere.\n\nI guess I need...some kind of machine or\nsomething to get it out.",
+      "tr": "{{3:1:050C}}Bunu seninle paylaştığıma inanamıyorum\nama resmen çaresiz kaldım.\n\nNehrin dibindeki şu tuhaf karaltıyı\ngördün mü?\n\nSeçmesi zor ama bir hazine sandığı\nolduğundan adım gibi eminim.\n\nGel gör ki onu oradan nasıl çekip\nçıkaracağımı bir türlü bulamıyorum.\n\nOnu çıkarmak için... bir tür makine ya da\nona benzer bir şey lazım sanırım."
+    },
+    {
+      "label": "NewText_03",
+      "en": "It's hard to make out,{{5:0}} but I'm pretty sure\nthere's a treasure chest down in the\nriverbed.\nI guess I need...{{5:0}}some kind of machine or\nsomething{{5:0}} to get it out.",
+      "tr": "Seçmesi zor,{{5:0}} ama nehir yatağında bir\nhazine sandığı olduğundan adım gibi\neminim.\nOnu çıkarmak için...{{5:0}} bir tür makine ya da\nöyle bir şey{{5:0}} lazım sanırım."
+    },
+    {
+      "label": "NewText_07",
+      "en": "{{3:1:0400}}Amazing treasure?!\n\n\n{{3:1:0800}}Ahh! {{5:2}}That's so frustrating!",
+      "tr": "{{3:1:0400}}Muhteşem bir hazine mi?!\n\n\n{{3:1:0800}}Ahh! {{5:2}}İnsanın içi gidiyor be!"
+    },
+    {
+      "label": "NewText_08",
+      "en": "{{3:1:0006}}What?{{5:2}} A cool sword, you say?",
+      "tr": "{{3:1:0006}}Ne?{{5:2}} Havalı bir kılıç mı dedin?"
+    },
+    {
+      "label": "NewText_09",
+      "en": "{{3:1:0000}}I don't know what kind of wizardry you\nused, but that's incredible!\n\nAnd...{{5:0}}yeah!{{5:2}} What was inside the\ntreasure chest?{{1:4:040005000002}}",
+      "tr": "{{3:1:0000}}Ne tür bir büyü kullandın bilmiyorum\nama inanılmazdı!\n\nEe...{{5:0}} hadi söyle!{{5:2}} Hazine sandığının\niçinden ne çıktı?{{1:4:040005000002}}"
+    },
+    {
+      "label": "NewText_10",
+      "en": "{{3:1:0B00}}What should I do?{{5:2}} I'm terrified of deep\nwater...",
+      "tr": "{{3:1:0B00}}Ne yapsam ki?{{5:2}} Derin sudan ödüm\nkopar..."
+    },
+    {
+      "label": "NewText_11",
+      "en": "{{3:1:0012}}I'm so curious about what's inside that\nchest, I can't even sleep.",
+      "tr": "{{3:1:0012}}Şu sandığın içinde ne olduğunu o kadar\nmerak ediyorum ki gözüme uyku girmiyor."
+    },
+    {
+      "label": "NewText_12",
+      "en": "{{3:1:0000}}If I had just managed to get that chest,\nI'd be rich!{{5:0}} And the ladies would be\ntripping over each other to be with me!",
+      "tr": "{{3:1:0000}}Şu sandığı bir çıkarabilseydim zengin\nolmuştum!{{5:0}} Kızlar da peşimde pervane\nolurdu!"
+    },
+    {
+      "label": "NewText_13",
+      "en": "{{3:1:0000}}Well, I suppose you did all of the hard\nwork with that chest. At least I can\nsleep now.",
+      "tr": "{{3:1:0000}}Eh, sandığı çıkarmak için tüm zor işi\nsen yaptın ne de olsa. En azından artık\nrahat uyuyabilirim."
+    },
+    {
+      "label": "NewText_14",
+      "en": "{{3:1:0000}}Whatever. I didn't really even want that\nlife-changing treasure anyway...",
+      "tr": "{{3:1:0000}}Aman canım. Hayatımı değiştirecek o\nhazineyi zaten pek de istemiyordum..."
+    },
+    {
+      "label": "NewText_15",
+      "en": "{{3:1:0000}}Well, at least I can relax now that I know\nwhat was inside.{{5:2}} Thanks.",
+      "tr": "{{3:1:0000}}Eh, içinde ne olduğunu öğrendiğime göre\nartık içim rahat.{{5:2}} Sağ ol."
+    },
+    {
+      "label": "NewText_16",
+      "en": "{{3:1:0001}}Oh! {{5:2}}The treasure chest!",
+      "tr": "{{3:1:0001}}Aa! {{5:2}}Hazine sandığı!"
+    },
+    {
+      "label": "NewText_17",
+      "en": "{{3:1:0000}}That was amazing!",
+      "tr": "{{3:1:0000}}Harikaydı be!"
+    },
+    {
+      "label": "NewText_18",
+      "en": "{{3:1:0000}}Th—{{5:0}}the treasure chest?!",
+      "tr": "{{3:1:0000}}H—{{5:0}}hazine sandığı mı?!"
+    },
+    {
+      "label": "NewText_19",
+      "en": "{{3:1:0A00}}What the heck?!",
+      "tr": "{{3:1:0A00}}Bu da ne böyle?!"
+    },
+    {
+      "label": "NewText_20",
+      "en": "{{3:1:0000}}...Hmm?",
+      "tr": "{{3:1:0000}}...Hımm?"
+    },
+    {
+      "label": "NewText_23",
+      "en": "{{3:1:0A00}}INCREDIBLE!{{5:2}} I can't believe you\nmanaged to get that treasure chest out\nof there!\n{{3:1:0001}}Hurry up and open it already!",
+      "tr": "{{3:1:0A00}}İNANILMAZ!{{5:2}} O hazine sandığını oradan\nçıkarmayı başardığına inanamıyorum!\n{{3:1:0001}}Hadi çabuk ol da aç şunu artık!"
+    },
+    {
+      "label": "NewText_26",
+      "en": "{{3:1:0000}}Hm...{{5:0}} How can I...",
+      "tr": "{{3:1:0000}}Hım...{{5:0}} Nasıl yapsam..."
+    },
+    {
+      "label": "NewText_27",
+      "en": "{{3:1:0000}}Ah. {{5:1}}Good-bye.",
+      "tr": "{{3:1:0000}}Ha. {{5:1}}Hoşça kal."
+    },
+    {
+      "label": "NewText_28",
+      "en": "{{3:1:0000}}Piques your interest, doesn't it?",
+      "tr": "{{3:1:0000}}İnsanın merakını kabartıyor, değil mi?"
+    },
+    {
+      "label": "NewText_29",
+      "en": "{{3:1:0700}}Whoa, buddy! How did you move that\nchest?!\n\n{{3:1:0500}}I've been racking my brain for DAYS\ntrying to think of a way to get that chest\nout!",
+      "tr": "{{3:1:0700}}Vay be dostum! O sandığı nasıl hareket\nettirdin öyle?!\n\n{{3:1:0500}}O sandığı oradan çıkarmanın bir yolunu\nbulmak için GÜNLERDİR kafa patlatıyorum!"
+    },
+    {
+      "label": "NewText_30",
+      "en": "{{3:1:0500}}Whoa, buddy!{{0:4}}I don't know who you are or what kind of\npower you have...{{5:2}}but it's awesome!{{0:4}}{{3:1:0700}}Like...{{5:0}}REALLY AWESOME!{{5:0}}\nNow hurry up and open that chest!",
+      "tr": "{{3:1:0500}}Vay be dostum!{{0:4}}Kimsin, ne tür bir gücün var bilmiyorum\nama...{{5:2}} tek kelimeyle muhteşem!{{0:4}}{{3:1:0700}}Hem de...{{5:0}} HARBİDEN MUHTEŞEM!{{5:0}}\nHadi çabuk ol da aç şu sandığı!"
+    },
+    {
+      "label": "NewText_31",
+      "en": "{{3:1:0500}}Whoa, buddy! How did you move this\nchest?!\n\nI've been racking my brain for DAYS\ntrying to think of a way to get this chest\nout!",
+      "tr": "{{3:1:0500}}Vay be dostum! Bu sandığı nasıl hareket\nettirdin öyle?!\n\nBu sandığı oradan çıkarmanın bir yolunu\nbulmak için GÜNLERDİR kafa patlatıyorum!"
+    }
+  ]
+}

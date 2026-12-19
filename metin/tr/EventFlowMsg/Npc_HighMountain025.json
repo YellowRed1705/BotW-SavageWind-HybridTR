@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain025.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Come on...",
+      "tr": "Hadi ama..."
+    },
+    {
+      "label": "near01",
+      "en": "Open beds here!",
+      "tr": "Boş yataklarımız var!"
+    },
+    {
+      "label": "near02",
+      "en": "Phew...",
+      "tr": "Puf..."
+    },
+    {
+      "label": "0000",
+      "en": "Troubles?",
+      "tr": "Dertler mi?"
+    },
+    {
+      "label": "0001",
+      "en": "Keep talkin'!",
+      "tr": "Devam et!"
+    },
+    {
+      "label": "0002",
+      "en": "Take care.",
+      "tr": "Kendine iyi bak."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0602}}Welcome to the {{0:3:0200}}Swallow's Roost{{0:3:FFFF}}, the\nfinest inn this side of Death Mountain!",
+      "tr": "{{3:1:0602}}Ölüm Dağı'nın bu yakasındaki en seçkin han,\n{{0:3:0200}}Kırlangıç Yuvası'na{{0:3:FFFF}} hoş geldin!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0602}}Welcome to the {{0:3:0200}}Swallow's Roost{{0:3:FFFF}}, the\nfinest inn you will ever step foot in.{{5:1}}\nYou must be tired at this late hour.",
+      "tr": "{{3:1:0602}}Adım atacağın en seçkin han {{0:3:0200}}Kırlangıç\nYuvası'na{{0:3:FFFF}} hoş geldin.{{5:1}} Bu geç saatte\nyorgun olmalısın."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0010}}Haven't you seen it?{{5:2}}\nThat {{0:3:0200}}monster{{0:3:FFFF}} just appeared one day.\n\nIt's been terrorizing the village nonstop.\nWe can't take much more of this.",
+      "tr": "{{3:1:0010}}Görmedin mi?{{5:2}}\nO {{0:3:0200}}canavar{{0:3:FFFF}} bir gün ansızın ortaya çıktı.\n\nO günden beri köyde terör estiriyor.\nBuna daha fazla dayanamayacağız."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:000D}}Ever since that {{0:3:0200}}monster{{0:3:FFFF}} appeared above\nthe village, there have been new victims\nevery day.",
+      "tr": "{{3:1:000D}}O {{0:3:0200}}canavar{{0:3:FFFF}} köyün tepesinde belirdiğinden\nberi her gün yeni kurbanlar veriyoruz."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0009}}Heh...{{5:0}} If you want a place to stay,\ntalk to the innkeeper.",
+      "tr": "{{3:1:0009}}Heh...{{5:0}} Kalacak yer arıyorsan hancıyla\nkonuş."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Come back soon!",
+      "tr": "{{3:1:0001}}Yine bekleriz!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0602}}Welcome to the {{0:3:0200}}Swallow's Roost{{0:3:FFFF}},\nvoted best (and only) inn in Rito Village.{{5:1}}\nLooks like you got caught in the rain.",
+      "tr": "{{3:1:0602}}Rito Köyü'nün en iyi (ve tek) hanı seçilen\n{{0:3:0200}}Kırlangıç Yuvası'na{{0:3:FFFF}} hoş geldin.{{5:1}}\nYağmura yakalanmışsın bakıyorum."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Look, I'm just running my mouth here.{{5:0}}\nIf you want to know the details, talk to\nthe {{0:3:0200}}elder{{0:3:FFFF}} on the top floor.",
+      "tr": "{{3:1:0001}}Bak, ben burada sadece çene çalıyorum.{{5:0}}\nAyrıntıları öğrenmek istiyorsan en üst\nkattaki {{0:3:0200}}bilgeyle{{0:3:FFFF}} konuş."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}Our inn is the perfect place to snooze\nyour troubles away!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Hanımız bütün dertlerini uyuyup unutmak\niçin biçilmiş kaftan!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}I will not keep you—{{5:1}}go get some rest.",
+      "tr": "{{3:1:0001}}Seni tutmayayım,{{5:1}} git biraz dinlen."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0609}}I decided to take a break.\n\n\n{{3:1:0900}}Today has been dead anyway, what with\nthat {{0:3:0200}}monster flying around {{0:3:FFFF}}up there.",
+      "tr": "{{3:1:0609}}Biraz mola vereyim dedim.\n\n\n{{3:1:0900}}Zaten bugün yaprak kımıldamıyor; tepede\n{{0:3:0200}}uçup duran o canavar{{0:3:FFFF}} yüzünden."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0602}}All right. I gotta get back to work.\n\n\nHey, buddy. You should stop by and\ntake a load off. I work at the\n{{0:3:0200}}Swallow's Roost{{0:3:FFFF}}!",
+      "tr": "{{3:1:0602}}Pekala. İşimin başına dönmem gerek.\n\n\nHey, dostum. Bir ara uğrayıp yorgunluğunu\nat. {{0:3:0200}}Kırlangıç Yuvası'nda{{0:3:FFFF}} çalışıyorum!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0613}}Oh... {{5:0}}You're a traveler.",
+      "tr": "{{3:1:0613}}Aa...{{5:0}} Gezginsin demek."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}We were just chatting about {{0:3:0200}}that\nmonster in the sky{{0:3:FFFF}}. You know,\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\nTurns out that a long, long time ago,\nthat thing was on our side.",
+      "tr": "{{3:1:0001}}Biz de {{0:3:0200}}gökteki o canavardan{{0:3:FFFF}} konuşuyorduk.\nBilirsin, {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}.\n\nMeğer çok, çok uzun zaman önce bizim\ntarafımızdaymış."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0604}}Right. {{5:0}}A long time ago, the Champion of\nRito Village,{{5:0}} Revali, tamed {{0:3:0200}}that beast{{0:3:FFFF}} and\nused it to protect the village.\n...According to the elder, at least.{{5:0}}\nAnd I believe him!",
+      "tr": "{{3:1:0604}}Doğru.{{5:0}} Çok eskiden Rito Köyü'nün Şampiyonu{{5:0}}\nRevali {{0:3:0200}}o canavarı{{0:3:FFFF}} evcilleştirmiş ve köyü\nkorumak için kullanmış.\n...En azından bilge öyle diyor.{{5:0}}\nBen de ona inanıyorum!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0B00}}So the story goes, but why did it start\nattacking us now?",
+      "tr": "{{3:1:0B00}}Hikaye böyle ama şimdi niye bize saldırmaya\nbaşladı ki?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0602}}Hey, there!{{5:2}}\n\n\nBusiness is slow right now, thanks to\n{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}up there.\nIt's really ruining my commissions!",
+      "tr": "{{3:1:0602}}Hey, selam!{{5:2}}\n\n\nTepemizdeki {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} yüzünden\nişler şu ara kesat. Primlerimi mahvediyor!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0B00}}Long ago, the village Champion, Revali,\ntamed that {{0:3:0200}}thing {{0:3:FFFF}}and used it to protect\nthe village.",
+      "tr": "{{3:1:0B00}}Çok eskiden köyün Şampiyonu Revali {{0:3:0200}}o şeyi{{0:3:FFFF}}\nevcilleştirmiş ve köyü korumak için kullanmış."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:020F}}Hah! {{5:0}}He acts like a know-it-all even\nthough he simply regurgitates what the\n{{0:3:0200}}elder {{0:3:FFFF}}says.",
+      "tr": "{{3:1:020F}}Hah!{{5:0}} {{0:3:0200}}Bilgenin{{0:3:FFFF}} dediklerini papağan gibi\ntekrarlayıp durduğu halde her şeyi bilirmiş\ngibi tavır yapıyor."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0002}}Luck is on your side, pal!{{5:2}}\nThe village has finally quieted down after\nall the commotion from the {{0:3:0200}}sky monster{{0:3:FFFF}}. ",
+      "tr": "{{3:1:0002}}Şansın yaver gitti, ahbap!{{5:2}}\n{{0:3:0200}}Gök canavarının{{0:3:FFFF}} kopardığı onca gürültüden\nsonra köy nihayet sakinleşti."
+    }
+  ]
+}

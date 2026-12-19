@@ -1,0 +1,295 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Owwwwwwwww...",
+      "tr": "Aaaahhh..."
+    },
+    {
+      "label": "near01",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0000",
+      "en": "What's the matter?",
+      "tr": "Sorun nedir?"
+    },
+    {
+      "label": "0001",
+      "en": "Take care of yourself.",
+      "tr": "Kendine iyi bak."
+    },
+    {
+      "label": "0002",
+      "en": "Please do.",
+      "tr": "Lütfen anlat."
+    },
+    {
+      "label": "0003",
+      "en": "No, I'm fine.",
+      "tr": "Yok, gerek yok."
+    },
+    {
+      "label": "0004",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0005",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0006",
+      "en": "Who's Teba?",
+      "tr": "Teba kim?"
+    },
+    {
+      "label": "0007",
+      "en": "You are?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0008",
+      "en": "Who's Medoh?",
+      "tr": "Medoh kim?"
+    },
+    {
+      "label": "0009",
+      "en": "Please.",
+      "tr": "Lütfen."
+    },
+    {
+      "label": "0010",
+      "en": "I'm fine.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "0011",
+      "en": "Are you all right?",
+      "tr": "İyi misin?"
+    },
+    {
+      "label": "0012",
+      "en": "I'm sorry!",
+      "tr": "Özür dilerim!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Arrgh... {{5:0}}Welcome.\nOwwww...{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Ahhh...{{5:0}} Hoş geldin.\nAahhh...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}No offense, but this is not your concern.\n\n\nThat cursed {{0:3:0200}}monster{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Kusura bakma ama bu seni ilgilendirmez.\n\n\nO lanet olası {{0:3:0200}}canavar{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Not really...\n\n\nIf this is what we are up against, we\nshould have put more stock in the\n{{0:3:0200}}elder{{0:3:FFFF}}'s words.",
+      "tr": "{{3:1:0000}}Pek sayılmaz...\n\n\nKarşımızdaki buysa, {{0:3:0200}}bilgenin{{0:3:FFFF}} sözlerine\ndaha çok kulak vermeliymişiz."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B01}}{{4:2:14005000610069006E00660075006C005F0030003000}}Hey, buddy...{{5:0}} I'm guessing you caught\nwind of that {{0:3:0200}}monster {{0:3:FFFF}}circling around\nour village.\n{{3:1:0000}}I suppose I should get you up to speed\non what went down.{{1:4:020003000001}}",
+      "tr": "{{3:1:0B01}}{{4:2:14005000610069006E00660075006C005F0030003000}}Hey, ahbap...{{5:0}} Köyümüzün tepesinde dönüp\nduran o {{0:3:0200}}canavarı{{0:3:FFFF}} duymuşsundur.\n\n{{3:1:0000}}Olan biteni sana da anlatsam iyi olacak.{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}Here goes...\n\n\nYou see this wound here on my wing?{{5:2}}\nI got shot by {{0:3:0200}}that thing in the sky,{{0:3:FFFF}}{{5:0}}\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\nLegend has it, that monster was once\nthe protector of this village.\n\n{{3:1:0800}}But those days are long gone—as soon\nas Teba and I approached the thing, it\njust shot at us out of nowhere.\n{{3:1:0001}}We tried to fight back, but I was too slow\nand got hit.\n\nThankfully, Teba caught me while I was\nfalling from the sky. We had no choice\nbut to retreat.\n{{3:1:0901}}When I think about what would have\nhappened had Teba not been there...{{5:0}}\nStill gives me the bumps.\n{{3:1:0B12}}So you planning to go find Teba?{{5:2}}\nI will tell you everything I know.{{1:6:08000600070003000003}}",
+      "tr": "{{3:1:0001}}Dinle bakalım...\n\n\nKanadımdaki şu yarayı görüyor musun?{{5:2}}\nBeni {{0:3:0200}}gökteki o şey{{0:3:FFFF}},{{5:0}} {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}\nvurdu.\nEfsaneye göre o canavar bir zamanlar bu köyün\nkoruyucusuymuş.\n\n{{3:1:0800}}Ama o günler çok geride kaldı; Teba ile\nyaklaşır yaklaşmaz durduk yere üzerimize\nateş açtı.\n{{3:1:0001}}Karşılık vermeye çalıştık ama ben yavaş\nkaldım ve vuruldum.\n\nNeyse ki gökten düşerken Teba beni yakaladı.\nGeri çekilmekten başka çaremiz kalmadı.\n\n{{3:1:0901}}Teba orada olmasaydı ne olurdu diye\ndüşününce...{{5:0}} Hala tüylerim diken diken oluyor.\n\n{{3:1:0B12}}Demek Teba'yı bulmaya gidiyorsun?{{5:2}}\nBildiğim her şeyi anlatırım.{{1:6:08000600070003000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hey, bud!{{5:0}} I heard the whole story.{{5:2}}\nThat was you, yeah?{{5:0}} You conquered\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}?\nAnd Teba is safe at home too? Looks like\nyou went and did everything while I was\nout of the game.\nI guess I owe you one.{{5:2}}\nThanks, pal.",
+      "tr": "{{3:1:0000}}Hey, dostum!{{5:0}} Olan biteni duydum.{{5:2}}\nO sendin, değil mi?{{5:0}} {{0:3:0200}}İlahi Canavar Vah Medoh'ya{{0:3:FFFF}}\nboyun eğdirdin!\nTeba da sağ salim evine dönmüş. Ben devre\ndışıyken bütün işi sen halletmişsin.\n\nSana bir borcum var.{{5:2}}\nSağ olasın, ahbap."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0B00}}Hey, bud.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}You meet with Teba?\n\n\n{{3:1:0001}}I imagine he is planning something crazy.\nI would ask you to talk him out of it, but\nI know better than that.",
+      "tr": "{{3:1:0B00}}Hey, dostum.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}Teba ile görüştün mü?\n\n\n{{3:1:0001}}Kesin çılgınca bir şey planlıyordur.\nOnu vazgeçirmeni isterdim ama boşuna\nuğraşma, laf dinlemez."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Are you going to see Teba?{{5:2}} I will tell you\neverything I know about\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.{{1:6:08000600070003000003}}",
+      "tr": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Teba'yı görmeye mi gidiyorsun?{{5:2}} {{0:3:0200}}İlahi Canavar\nVah Medoh{{0:3:FFFF}} hakkında bildiğim her şeyi\nanlatırım.{{1:6:08000600070003000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}...Thanks.",
+      "tr": "{{3:1:0000}}...Sağ ol."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B00}}...Are you leaving?{{5:0}} But I have more to\nsay!",
+      "tr": "{{3:1:0B00}}...Gidiyor musun?{{5:0}} Daha söyleyeceklerim\nvardı!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}Teba.{{5:2}} Him and I go way back.\nAs far as flying goes, he is undoubtedly\nthe best in the village. \nHis only downside is that he's reckless...{{5:1}}\nand has a bit of a temper...{{5:1}}and he can be\nrude.{{5:1}} But we look out for each other.\n{{3:1:0B00}}But the way he was talking...{{5:1}}saying that\nhe was going to \"blow {{0:3:0200}}Medoh {{0:3:FFFF}}out of\nthe sky.\"\nHe wants to go back up there...{{5:0}}alone.\nWhich is absolutely insane. What kind of\nmoron with a wife and a kid does that?",
+      "tr": "{{3:1:0001}}Teba.{{5:2}} Bizim dostluğumuz eskiye dayanır.\nUçma konusunda köyde kesinlikle onun üstüne\nyoktur.\nTek kusuru gözü kara olması...{{5:1}} biraz da\nasabidir...{{5:1}} hatta bazen kaba da olur.{{5:1}}\nAma birbirimizin arkasını kollarız.\n{{3:1:0B00}}Fakat son konuşmasına bakılırsa...{{5:1}}\n\"{{0:3:0200}}Medoh'yu{{0:3:FFFF}} gökten indireceğim\" diyip duruyordu.\n\nYukarıya tekrar çıkmak istiyor...{{5:0}} hem de tek\nbaşına. Tam bir delilik. Karısı çocuğu olan\nhangi akılsız böyle bir şey yapar ki?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}I am Harth. Bow craft is my trade.{{0:3:0200}} {{0:3:FFFF}}\n\n\nMy boyhood dream was to be a warrior,\nbut I gave that up once it came time to\ninherit the family business.\nMy daughter, Molli, is around the same\nage as Teba's kid, Tulin, so our families\nspend a lot of time together.\n{{3:1:0B09}}Hold on...{{5:0}} Is any of this helpful at all?",
+      "tr": "{{3:1:0001}}Ben Harth. Yay ustasıyım.{{0:3:0200}} {{0:3:FFFF}}\n\n\nÇocukluk hayalim savaşçı olmaktı ama aile\nmesleğini devralma vakti gelince vazgeçtim.\n\nKızım Molli ile Teba'nın oğlu Tulin hemen\nhemen yaşıt, o yüzden ailece çok vakit\ngeçiririz.\n{{3:1:0B09}}Dur bir dakika...{{5:0}} Bunların sana bir faydası\noldu mu hiç?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0800}}Divine Beast Vah Medoh...\n\n\n{{3:1:0000}}I don't believe it myself, but some say\nit used to protect our village before \ndisappearing 100 years ago.\nTeba and I got to wondering about it,\nand when we went to investigate, it just\nopened fire on us...{{5:0}}hence the injury.\n{{3:1:0801}}{{4:2:14005000610069006E00660075006C005F0030003000}}But as soon as I recover, I plan to fly up\nthere with a whole mess of {{0:3:0200}}bomb arrows{{0:3:FFFF}}\nand {{0:3:0000}}blow its cannons to bits{{0:3:FFFF}}!",
+      "tr": "{{3:1:0800}}İlahi Canavar Vah Medoh...\n\n\n{{3:1:0000}}Ben pek inanmıyorum ama 100 yıl önce kaybolmadan\nönce köyümüzü koruduğunu söyleyenler var.\n\nTeba ile merak edip bakmaya gittik, yaklaşınca\nüzerimize ateş açtı...{{5:0}} işte bu yara da oradan.\n\n{{3:1:0801}}{{4:2:14005000610069006E00660075006C005F0030003000}}Ama iyileşir iyileşmez bir sürü {{0:3:0200}}bomba okuyla{{0:3:FFFF}}\nyukarı uçup {{0:3:0000}}toplarını paramparça edeceğim{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}...Help Teba for me.",
+      "tr": "{{3:1:0000}}...Benim yerime Teba'ya yardım et."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0901}}{{4:2:14005000610069006E00660075006C005F0030003000}}Owww...",
+      "tr": "{{3:1:0901}}{{4:2:14005000610069006E00660075006C005F0030003000}}Aahhh..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B06}}...Me?",
+      "tr": "{{3:1:0B06}}...Ben mi?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}Anything else you wanted to ask about?{{1:6:08000600070003000003}}",
+      "tr": "{{3:1:0001}}Sormak istediğin başka bir şey var mı?{{1:6:08000600070003000003}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}I heard about it from Teba.\n\n\nSo you are the {{0:3:0200}}Hylian{{0:3:FFFF}} who conquered\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Teba'dan duydum.\n\n\nDemek {{0:3:0200}}İlahi Canavar Vah Medoh'ya{{0:3:FFFF}} boyun\neğdiren {{0:3:0200}}Hylian{{0:3:FFFF}} sensin?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}You brought Teba back safely,{{5:2}} and you\nsaved the village by dealing with\n{{0:3:0200}}Medoh{{0:3:FFFF}}.\nI wanted you to hear it from me too:{{5:2}}\nthanks, pal. We are in your debt.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Teba'yı sağ salim geri getirdin,{{5:2}} {{0:3:0200}}Medoh'yu{{0:3:FFFF}}\nhalledip köyümüzü kurtardın.\n\nBenden de duymanı istedim:{{5:2}}\nsağ olasın, ahbap. Sana borçluyuz."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Ugh... \nWelcome...{{5:0}}\nOww...{{1:8:FFFF0000070000000B000000010000000003}}",
+      "tr": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Ah...\nHoş geldin...{{5:0}}\nAhh...{{1:8:FFFF0000070000000B000000010000000003}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Welcome...{{5:0}}\nWhat do you want?{{1:8:FFFF0000070000000B000000010000000003}}",
+      "tr": "{{3:1:0001}}{{4:2:14005000610069006E00660075006C005F0030003000}}Hoş geldin...{{5:0}}\nNe lazımdı?{{1:8:FFFF0000070000000B000000010000000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}I am Harth, the bow craftsman.\n\n\nBut... {{5:0}}I cannot raise my arm right now, so\nbusiness is not exactly booming.",
+      "tr": "{{3:1:0001}}Ben Harth, yay ustasıyım.\n\n\nAma...{{5:0}} Şu an kolumu bile kaldıramıyorum,\no yüzden işler pek parlak değil."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:040E}}Hey...{{1:10:0C0001CD}}",
+      "tr": "{{3:1:040E}}Hey...{{1:10:0C0001CD}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}Heh... {{5:0}}Take it.{{5:2}}\nNot like I can use it in my condition.",
+      "tr": "{{3:1:0001}}Heh...{{5:0}} Al bakalım.{{5:2}}\nBu haldeyken zaten ben kullanamam."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}Sure, go ahead and take it.{{5:2}}\nConsider it thanks for conquering\n{{0:3:0200}}Medoh{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Tabii, alabilirsin.{{5:2}}\n{{0:3:0200}}Medoh'yu{{0:3:FFFF}} dize getirdiğin için teşekkür\nhediyesi say."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}I have nothing but time, so ask away.{{1:6:08000600070003000003}}",
+      "tr": "{{3:1:0001}}Vaktim bol, ne istersen sor.{{1:6:08000600070003000003}}"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0000}}If you break or lose the {{0:3:0200}}Great Eagle Bow{{0:3:FFFF}},\n{{5:0}}I can make a new one for you.\n\nBut you will need to bring me a\n{{0:3:0200}}swallow bow{{0:3:FFFF}}, {{0:3:0000}}five{{0:3:FFFF}} bundles of {{0:3:0200}}wood{{0:3:FFFF}},{{0:3:0200}}{{0:3:0000}}{{5:2}}{{0:3:0200}}{{0:3:FFFF}}\nand a {{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Büyük Kartal Yayı'nı{{0:3:FFFF}} kırar ya da kaybedersen{{5:0}}\nsana yenisini yapabilirim.\n\nAma bana bir {{0:3:0200}}Kırlangıç Yayı{{0:3:FFFF}}, {{0:3:0000}}beş{{0:3:FFFF}} demet {{0:3:0200}}odun{{0:3:FFFF}}{{0:3:0200}}{{0:3:0000}}{{5:2}}{{0:3:0200}}{{0:3:FFFF}}\nve bir {{0:3:0200}}elmas{{0:3:FFFF}} getirmen gerekir."
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0001}}I cannot help but notice that your\n{{0:3:0200}}Great Eagle Bow{{0:3:FFFF}} is missing.\n\n{{3:1:0001}}If you want me to make another one,\nI will need a {{0:3:0200}}swallow bow{{0:3:FFFF}}, a {{0:3:0200}}diamond{{0:3:FFFF}},\nand {{0:3:0000}}five {{0:3:FFFF}}bundles of {{0:3:0200}}wood{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Görüyorum da {{0:3:0200}}Büyük Kartal Yayı'n{{0:3:FFFF}}\nyok olmuş.\n\n{{3:1:0001}}Yenisini yapmamı istiyorsan bana bir\n{{0:3:0200}}Kırlangıç Yayı{{0:3:FFFF}}, bir {{0:3:0200}}elmas{{0:3:FFFF}} ve {{0:3:0000}}beş{{0:3:FFFF}} demet\n{{0:3:0200}}odun{{0:3:FFFF}} lazım."
+    },
+    {
+      "label": "talk53",
+      "en": "{{0:3:0200}}{{3:1:0001}}Diamonds {{0:3:FFFF}}are pretty tough to come by.\nAre you sure?{{1:4:040005000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0001}}Elmas{{0:3:FFFF}} bulması zor bir şeydir.\nEmin misin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0000}}All right...{{5:0}} Just wait over there for a bit.",
+      "tr": "{{3:1:0000}}Pekala...{{5:0}} Şurada biraz bekle."
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0000}}Got it...{{5:2}}\nStop by whenever you want me to make\nyou another one.",
+      "tr": "{{3:1:0000}}Anlaştık...{{5:2}}\nYenisini yaptırmak istersen ne zaman\nistersen uğra."
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0000}}Here ya go...{{5:0}} I made a beauty for you.{{5:2}}\nTake good care of it.",
+      "tr": "{{3:1:0000}}Al bakalım...{{5:0}} Şahane bir yay yaptım.{{5:2}}\nOna iyi bak."
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0001}}Where is your {{0:3:0200}}Great Eagle Bow{{0:3:FFFF}}? Did you\ndrop it somewhere?\n\n{{3:1:0000}}I can make you another one, but they are\nexpensive to make. Maybe you should try\nto find your old one first.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Büyük Kartal Yayı'n{{0:3:FFFF}} nerede? Bir yerde mi\ndüşürdün?\n\n{{3:1:0000}}Sana yenisini yapabilirim ama masraflı iş.\nBelki önce eskisini arasan daha iyi olur."
+    },
+    {
+      "label": "talk58",
+      "en": "{{3:1:0004}}Looks like you got everything ready.{{5:0}}\nShould I make you a new one?{{1:4:09000A000001}}",
+      "tr": "{{3:1:0004}}Baksana, her şeyi hazırlamışsın.{{5:0}}\nSana yenisini yapayım mı?{{1:4:09000A000001}}"
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0010}}If you want me to make one, get the\nmaterials together and come back.",
+      "tr": "{{3:1:0010}}Yapmamı istiyorsan malzemeleri toplayıp\ngeri gel."
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0000}}Ah... You did not bring me anything I\nneed to make it.",
+      "tr": "{{3:1:0000}}Ah... Yapım için gereken hiçbir şeyi\ngetirmemişsin."
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0000}}You did not bring a {{0:3:0200}}swallow bow{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Yanında {{0:3:0200}}Kırlangıç Yayı{{0:3:FFFF}} yok."
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0000}}You do not have a {{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Yanında {{0:3:0200}}elmas{{0:3:FFFF}} yok."
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:0001}}I am going to need more {{0:3:0200}}wood {{0:3:FFFF}}than that.",
+      "tr": "{{3:1:0001}}Bundan daha fazla {{0:3:0200}}odun{{0:3:FFFF}} lazım."
+    },
+    {
+      "label": "talk64",
+      "en": "{{3:1:0000}}Listen, bud...{{5:0}} You did not bring me a \n{{0:3:0200}}swallow bow{{0:3:FFFF}}, and you do not have\nenough {{0:3:0200}}wood{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Dinle dostum...{{5:0}} Ne {{0:3:0200}}Kırlangıç Yayı{{0:3:FFFF}} getirmişsin\nne de yeterince {{0:3:0200}}odunun{{0:3:FFFF}} var."
+    },
+    {
+      "label": "talk65",
+      "en": "{{3:1:0000}}Hey, bud...{{5:0}} You did not bring me a\n{{0:3:0200}}swallow bow {{0:3:FFFF}}or a {{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Hey dostum...{{5:0}} Ne {{0:3:0200}}Kırlangıç Yayı{{0:3:FFFF}} getirmişsin\nne de {{0:3:0200}}elmas{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk66",
+      "en": "{{3:1:0000}}Bud...{{5:0}} You do not have a {{0:3:0200}}diamond{{0:3:FFFF}}, and\nI need more {{0:3:0200}}wood {{0:3:FFFF}}than that.",
+      "tr": "{{3:1:0000}}Dostum...{{5:0}} Ne {{0:3:0200}}elmasın{{0:3:FFFF}} var ne de\nyeterince {{0:3:0200}}odun{{0:3:FFFF}} getirmişsin."
+    },
+    {
+      "label": "talk67",
+      "en": "{{3:1:0006}}You...{{5:0}}got the {{0:3:0200}}Great Eagle Bow{{5:0}}{{0:3:FFFF}} from the\n{{0:3:0200}}elder{{0:3:FFFF}}, right?",
+      "tr": "{{3:1:0006}}Sen...{{5:0}} {{0:3:0200}}Büyük Kartal Yayı'nı{{5:0}}{{0:3:FFFF}} {{0:3:0200}}bilgeden{{0:3:FFFF}}\naldın, değil mi?"
+    }
+  ]
+}

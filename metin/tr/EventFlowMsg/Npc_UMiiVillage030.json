@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_UMiiVillage030.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "I've seen her.",
+      "tr": "Onu gördüm."
+    },
+    {
+      "label": "0001",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Mornin'!",
+      "tr": "{{3:1:0000}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}G'day!",
+      "tr": "{{3:1:0000}}İyi günler!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Evenin'!",
+      "tr": "{{3:1:0000}}İyi akşamlar!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}I don't wanna be rude,{{5:0}} but I gotta ask\nyou to let me rest today.",
+      "tr": "{{3:1:0000}}Kabalaşmak istemem{{5:0}} ama bugünlük\ndinlenmeme izin vermeni rica edeceğim."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Heya!",
+      "tr": "{{3:1:0000}}Selam!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0922}}I'm sleepy...",
+      "tr": "{{3:1:0922}}Uykum geldi..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}You're in high spirits!",
+      "tr": "{{3:1:0000}}Keyfin yerinde bakıyorum!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}*snore*",
+      "tr": "{{3:1:0000}}*horlar*"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}*snore*",
+      "tr": "{{3:1:0000}}*horlar*"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Why? I'm going to bed.{{5:0}}\nCome back tomorrow.",
+      "tr": "{{3:1:0000}}Ne oldu? Yatmaya gidiyorum.{{5:0}}\nYarın tekrar gel."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}I don't wanna be rude,{{5:0}} but I gotta ask\nyou to let me rest today.",
+      "tr": "{{3:1:0000}}Kabalaşmak istemem{{5:0}} ama bugünlük\ndinlenmeme izin vermeni rica edeceğim."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}I just met with Hudson,{{5:0}} so now I'm\nfeeling pretty relaxed!\n\n{{3:1:0B00}}That reminds me, have you already\nmet{{5:0}} Hudson's fiancée?{{1:4:000001000002}}",
+      "tr": "{{3:1:0000}}Az önce Hudson ile görüştüm,{{5:0}} o yüzden\nşimdi içim epey rahatladı!\n\n{{3:1:0B00}}Aklıma gelmişken, Hudson'ın nişanlısıyla{{5:0}}\ntanıştın mı?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}She's a real beauty...",
+      "tr": "{{3:1:0000}}Gerçekten su gibi güzel..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0A00}}Oh, really?{{5:2}}\nShe's a real beauty...",
+      "tr": "{{3:1:0A00}}Aa, öyle mi?{{5:2}}\nGerçekten su gibi güzel..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}And apparently she's an amazing tailor\ntoo!{{5:0}} All those clothes she sells? She\nmakes them herself!",
+      "tr": "{{3:1:0B00}}Üstelik duyduğuma göre harika da bir\nterziymiş!{{5:0}} Sattığı o kıyafetlerin hepsini\nkendi elleriyle dikiyormuş!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Hudson's fiancée is quite lovely...",
+      "tr": "{{3:1:0000}}Hudson'ın nişanlısı pek hoş biri..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}All that's left now is to wait for the\nwedding ceremony!{{5:2}} I wonder if it's\ngonna start soon...",
+      "tr": "{{3:1:0000}}Artık geriye sadece düğün törenini\nbeklemek kaldı!{{5:2}} Acaba yakında\nbaşlar mı..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Oh, man...{{5:0}}\nThat was a real nice ceremony.\n\n{{3:1:0109}}I was a little surprised at the {{0:3:0200}}boss{{0:3:FFFF}}'s\noutburst, though...\n\n{{3:1:0001}}Oh, that's right! {{5:2}}Hudson was looking\nfor you. He wanted to talk to you about\nsomething.",
+      "tr": "{{3:1:0001}}Vay be...{{5:0}}\nGerçekten çok güzel bir törendi.\n\n{{3:1:0109}}Gerçi {{0:3:0200}}patron{{0:3:FFFF}}un o ani çıkışına biraz\nşaşırdım...\n\n{{3:1:0001}}Aa, doğru ya! {{5:2}}Hudson seni arıyordu.\nSeninle bir konu hakkında konuşmak\nistiyormuş."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}Hudson said he wanted to talk with\nyou about something.",
+      "tr": "{{3:1:0000}}Hudson seninle bir konu hakkında\nkonuşmak istediğini söyledi."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}As you wander around, make sure to\ncheck in with Hudson and see what he\nhas to say!",
+      "tr": "{{3:1:0000}}Etrafta dolaşırken mutlaka Hudson'a\nbir uğrayıp ne diyeceğine bak!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}You were really helpful in getting this\ntown into the shape it's in now,\nweren't you? Hudson is really grateful.\n{{3:1:0B00}}I can tell, whenever and wherever I\nmeet you...you're no ordinary man...",
+      "tr": "{{3:1:0000}}Bu kasabanın bugünkü haline gelmesinde\ngerçekten büyük emeğin geçti, değil mi?\nHudson sana çok minnettar.\n{{3:1:0B00}}Seninle ne zaman ve nerede karşılaşsam\nanlıyorum... sen sıradan biri değilsin..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}You know, my girlfriend also works in a\nclothing shop! {{5:0}}Although, it's her father\nmaking all the clothes they sell.\nI guess it doesn't matter...",
+      "tr": "{{3:1:0000}}Biliyor musun, kız arkadaşım da bir giyim\ndükkanında çalışıyor! {{5:0}}Gerçi sattıkları tüm\nkıyafetleri babası dikiyor.\nPek bir farkı yok gerçi..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0101}}She's too good for Hudson!",
+      "tr": "{{3:1:0101}}Hudson'a fazla bile!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0001}}But really, what does Rhondson{{5:0}} see in\nHudson, anyway?",
+      "tr": "{{3:1:0001}}Ama cidden, Rhondson{{5:0}} bizim Hudson'da\nne buluyor acaba?"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0109}}Maybe...{{5:0}}\nCould it be his silky smooth hair?",
+      "tr": "{{3:1:0109}}Belki de...{{5:0}}\nİpek gibi yumuşacık saçları mı dersin?"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0109}}Maybe...{{5:0}}\nCould it be his toned, muscular body?",
+      "tr": "{{3:1:0109}}Belki de...{{5:0}}\nBiçimli, kaslı vücudu mu dersin?"
+    }
+  ]
+}

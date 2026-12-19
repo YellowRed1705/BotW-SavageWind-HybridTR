@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Npc_OldKorok_Forest.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Weapon stash.",
+      "tr": "Silah çantası."
+    },
+    {
+      "label": "0001",
+      "en": "Bow stash.",
+      "tr": "Yay çantası."
+    },
+    {
+      "label": "0002",
+      "en": "Shield stash.",
+      "tr": "Kalkan çantası."
+    },
+    {
+      "label": "0003",
+      "en": "I'm good.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Shalaka?!\n\n\n{{3:1:0001}}{{0:2:6400}}It's you again!\n\n\n{{3:1:0900}}I'm trying to get back to Korok Forest,\nbut I've lost my way...",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}Şalaka?!\n\n\n{{3:1:0001}}{{0:2:6400}}Yine sensin!\n\n\n{{3:1:0900}}Korok Ormanı'na dönmeye çalışıyorum ama\nyolumu kaybettim..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0601}}The folks from the stable here say we're\nright on the border{{5:0}} between the {{0:3:0200}}Eldin\nRegion{{0:3:FFFF}} and the {{0:3:0200}}Great Hyrule Forest{{0:3:FFFF}}.\n{{3:1:0B00}}...Shaka! {{5:2}}That means Korok Forest must\nbe {{0:3:0000}}very near{{0:3:FFFF}}!\n\n{{3:1:0601}}But as long as I'm here, {{5:0}}I may as well\nrest up.\n\n{{3:1:0613}}Ah, wait a minute...",
+      "tr": "{{3:1:0601}}Buradaki ahırda çalışanlar, {{0:3:0200}}Eldin\nBölgesi{{0:3:FFFF}} ile {{0:3:0200}}Büyük Hyrule Ormanı'nın{{0:3:FFFF}}\ntam sınırında{{5:0}} olduğumuzu söyledi.\n{{3:1:0B00}}...Şaka! {{5:2}}Demek ki Korok Ormanı\n{{0:3:0000}}çok yakın{{0:3:FFFF}} olmalı!\n\n{{3:1:0601}}Ama madem buradayım, {{5:0}}biraz dinleneyim\nbari.\n\n{{3:1:0613}}Aa, bir dakika..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B13}}*sniff sniff*{{5:0}}\nI'd know that smell anywhere... {{5:2}}\nIt's a {{0:3:0200}}Korok seed{{0:3:FFFF}}!\n{{3:1:0700}}You've collected{{5:0}} a {{0:3:0200}}Korok seed{{0:3:FFFF}} from \nthe forest children, haven't you?!\n\nIf you give me {{0:3:0200}}Korok seeds{{0:3:FFFF}},{{5:0}} I'll increase\nthe size of one of your {{0:3:0200}}stashes{{0:3:FFFF}}! Now\nwhich {{0:3:0200}}stash {{0:3:FFFF}}do you want to expand?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B13}}*koklar*{{5:0}}\nBu kokuyu nerede olsa tanırım... {{5:2}}\nBu bir {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}!\n{{3:1:0700}}Orman çocuklarından{{5:0}} {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}\ntoplamışsın, değil mi?!\n\nBana {{0:3:0200}}Korok Tohumu{{0:3:FFFF}} verirsen{{5:0}} {{0:3:0200}}çantalarından{{0:3:FFFF}}\nbirini büyütürüm! Şimdi, hangi {{0:3:0200}}çantanı{{0:3:FFFF}}\ngenişletmek istersin?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}*sniff sniff*{{5:0}}\n\n\n{{3:1:0900}}Aww...{{5:2}} You didn't bring me any\n{{0:3:0200}}Korok seeds{{0:3:FFFF}}{{5:0}}, did you?\n\n{{3:1:0001}}C'mon, boy!{{5:2}} Go find some{{5:0}} {{0:3:0200}}Korok seeds{{0:3:FFFF}}!\nThe forest children are hiding\neverywhere.\n♪Bring me some, and I'll make your\n{{0:3:0200}}inventory{{0:3:FFFF}} bigger!♪",
+      "tr": "{{3:1:0001}}*koklar*{{5:0}}\n\n\n{{3:1:0900}}Öf...{{5:2}} Bana hiç {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}{{5:0}}\ngetirmedin mi?\n\n{{3:1:0001}}Haydi ama delikanlı!{{5:2}} Git biraz{{5:0}}\n{{0:3:0200}}Korok Tohumu{{0:3:FFFF}} bul! Orman çocukları\nher yerde saklanıyor.\n♪Bana birkaç tane getir, {{0:3:0200}}envanterini{{0:3:FFFF}}\nbüyüteyim!♪"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Ohhh, I think I remember{{5:0}} the way back\nto Korok Forest!\n\n{{3:1:0700}}And it's all thanks to you!{{5:2}} I'll definitely\nmake it home to Korok Forest this time!\n\nI'll see you there. In Korok Forest!",
+      "tr": "{{3:1:0000}}Oooh, sanırım Korok Ormanı'na dönüş\nyolunu{{5:0}} hatırladım!\n\n{{3:1:0700}}Üstelik hepsi senin sayende!{{5:2}} Bu sefer\nkesinlikle Korok Ormanı'na varacağım!\n\nOrada görüşürüz. Korok Ormanı'nda!"
+    }
+  ]
+}

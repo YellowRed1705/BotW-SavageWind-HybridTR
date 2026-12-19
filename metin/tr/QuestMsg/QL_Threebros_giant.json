@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Threebros_giant.msbt",
+  "entries": [
+    {
+      "label": "QL_Threebros_giant_Name",
+      "en": "The Three Giant Brothers",
+      "tr": "Üç Dev Kardeş"
+    },
+    {
+      "label": "QL_Threebros_giant_Desc",
+      "en": "The ancient spheres guarded by the\nMount Taran sentinels shall lead you to\nthe hero's trial.\n\nCould the {{0:3:0000}}giants {{0:3:FFFF}}who inhabit the area hold\nthe key to unlocking the trial?",
+      "tr": "Taran Dağı'nın nöbetçilerinin koruduğu kadim\nküreler seni kahramanın sınavına götürecek.\n\nAcaba bölgede yaşayan {{0:3:0000}}devler{{0:3:FFFF}}, sınavın\nkilidini açmanın anahtarını mı tutuyor?"
+    },
+    {
+      "label": "QL_Threebros_giant_Finish",
+      "en": "The three Hinox brothers living on Mount Taran\neach had an orb hanging from their neck.\n\nOffering these orbs to the matching pedestals\ncaused an ancient shrine to appear.",
+      "tr": "Taran Dağı'nda yaşayan üç Hinox kardeşin\nher birinin boynunda bir küre asılıydı.\n\nBu küreleri eşleşen kaidelere sunduğunda\nkadim bir tapınak ortaya çıktı."
+    }
+  ]
+}

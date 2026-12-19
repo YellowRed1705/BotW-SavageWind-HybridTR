@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_008.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B00}}Colorful leaves gently falling...{{5:0}} A fort that\nfell to the Great Calamity...{{5:1}} Unspeakable\nsorrow surrounds this landscape.{{5:0}}",
+      "tr": "{{3:1:0B00}}Usulca dökülen rengarenk yapraklar...{{5:0}}\nBüyük Felaket'e yenik düşmüş bir kale...{{5:1}}\nBu manzarayı tarif edilemez bir hüzün\nkaplamış.{{5:0}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Hmm...{{5:1}} I know I've seen that spring and\nthat {{0:3:0000}}Goddess Statue{{0:3:FFFF}} before...\n\n{{3:1:0001}}There was a place like this at the\nruins in {{0:3:0200}}North Akkala Valley{{0:3:FFFF}},\nto the west of here.",
+      "tr": "{{3:1:0B04}}Hım...{{5:1}} O pınarı ve {{0:3:0000}}Tanrıça Heykeli'ni{{0:3:FFFF}}\ndaha önce gördüğümü biliyorum...\n\n{{3:1:0001}}Buranın batısında, {{0:3:0200}}Kuzey Akkala\nVadisi'ndeki{{0:3:FFFF}} harabelerde böyle bir\nyer vardı."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0004}}It's pretty much directly west of here.\nI'm certain you'll be able to find it\nwithout any trouble.",
+      "tr": "{{3:1:0004}}Neredeyse tam batıda kalıyor.\nHiç zorlanmadan bulacağından eminim."
+    }
+  ]
+}

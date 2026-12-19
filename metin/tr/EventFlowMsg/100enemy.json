@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/100enemy.msbt",
+  "entries": [
+    {
+      "label": "talk17",
+      "en": "Which part of the Trial would you\nlike to challenge?{{1:5:0200030005000102}}",
+      "tr": "Sınavın hangi aşamasına meydan\nokumak istersin?{{1:5:0200030005000102}}"
+    },
+    {
+      "label": "talk18",
+      "en": "Which part of the Trial would you\nlike to challenge?{{1:6:02000300040005000203}}",
+      "tr": "Sınavın hangi aşamasına meydan\nokumak istersin?{{1:6:02000300040005000203}}"
+    },
+    {
+      "label": "talk19",
+      "en": "Which part of the Trial would you\nlike to challenge?{{1:6:02000300040005000003}}",
+      "tr": "Sınavın hangi aşamasına meydan\nokumak istersin?{{1:6:02000300040005000003}}"
+    },
+    {
+      "label": "talk20",
+      "en": "You cannot participate in the Trial when\nthe Master Sword is out of energy.",
+      "tr": "Usta Kılıç'ın enerjisi tükendiğinde\nSınava katılamazsın."
+    },
+    {
+      "label": "talk13",
+      "en": "{{4:2:10005400680069006E006B005F0030003000}}That sword you have reunited with...\nthe Master Sword...it has yet to realize\nits true splendor.\nThe trial that will awaken its true power...\n\n\nIf you wish to rise to the challenge,\nplace the Master Sword in its pedestal.",
+      "tr": "{{4:2:10005400680069006E006B005F0030003000}}Yeniden kavuştuğun o kılıç...\nUsta Kılıç... henüz gerçek ihtişamına\nerişmiş değil.\nGerçek gücünü uyandıracak sınav...\n\n\nBu sınava göğüs germek istiyorsan\nUsta Kılıç'ı kaidesine yerleştir."
+    },
+    {
+      "label": "talk14",
+      "en": "{{4:1:02CD}}The Master Sword you wield is now\nmore powerful than before.\n\nIf you desire still more power and\nwish to retry the blade's test...\n\nonce again place the Master Sword\nin its pedestal.",
+      "tr": "{{4:1:02CD}}Kuşandığın Usta Kılıç artık\neskisinden çok daha güçlü.\n\nDaha da büyük bir güç arzuluyor ve\nkılıcın sınavını yeniden denemek...\n\nistiyorsan, Usta Kılıç'ı bir kez daha\nkaidesine yerleştir."
+    },
+    {
+      "label": "talk15",
+      "en": "{{4:1:02CD}}Now your body, mind, and soul are\nready to wield the Master Sword at\nits full potential.{{5:1}}\nBut do not let your guard down.\n\n\nJust as before, if you use your sword to\nexcess, it will run out of energy and\nbecome unusable until it recovers.\nIt would be reckless to rely only on your\nblade when facing Ganon. {{5:1}}\n\nPrepare for the worst, and consider\nfreeing the Divine Beasts before\nconfronting your fate.\n{{4:1:0ECD}}Her smile... The princess's sweet smile...{{5:1}}\nHow I would love to see it once more...",
+      "tr": "{{4:1:02CD}}Artık bedenin, zihnin ve ruhun\nUsta Kılıç'ı tam gücüyle kullanmaya\nhazır.{{5:1}}\nFakat sakın gardını düşürme.\n\n\nTıpkı eskiden olduğu gibi, kılıcını\naşırı kullanırsan enerjisi tükenir ve\ngücünü toplayana dek kullanılamaz.\nGanon'un karşısına çıkarken yalnızca\nkılıcına güvenmek büyük tedbirsizlik olur.{{5:1}}\n\nEn kötüsüne hazırlan ve kaderinle\nyüzleşmeden önce İlahi Canavarları\nözgür bırakmayı düşün.\n{{4:1:0ECD}}O tebessümü... Prensesin tatlı gülüşü...{{5:1}}\nOnu bir kez daha görmeyi ne çok isterdim..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{4:1:02CD}}Now your body, mind, and soul are\nready to wield the Master Sword at\nits full potential.{{5:1}}\nBut do not let your guard down.\n\n\nJust as before, if you use your sword to\nexcess, it will run out of energy and\nbecome unusable until it recovers.\n{{4:1:08CD}}That blade is more than a tool. It is your\npartner across time, your ally from\n100 years past... Wield it with care.{{5:1}}\n{{4:1:0ECD}}Her smile... The princess's sweet smile...{{5:1}}\nHow I would love to see it once more...",
+      "tr": "{{4:1:02CD}}Artık bedenin, zihnin ve ruhun\nUsta Kılıç'ı tam gücüyle kullanmaya\nhazır.{{5:1}}\nFakat sakın gardını düşürme.\n\n\nTıpkı eskiden olduğu gibi, kılıcını\naşırı kullanırsan enerjisi tükenir ve\ngücünü toplayana dek kullanılamaz.\n{{4:1:08CD}}O kılıç bir silahtan fazlasıdır. Zamanın\nötesinden yoldaşın, yüz yıl öncesinden\nkalan dostundur... Onu özenle kullan.{{5:1}}\n{{4:1:0ECD}}O tebessümü... Prensesin tatlı gülüşü...{{5:1}}\nOnu bir kez daha görmeyi ne çok isterdim..."
+    },
+    {
+      "label": "0002",
+      "en": "Beginning Trials",
+      "tr": "Başlangıç Sınavları"
+    },
+    {
+      "label": "0003",
+      "en": "Middle Trials",
+      "tr": "Orta Sınavlar"
+    },
+    {
+      "label": "0004",
+      "en": "Final Trials",
+      "tr": "Son Sınavlar"
+    },
+    {
+      "label": "0005",
+      "en": "Cancel",
+      "tr": "Vazgeç"
+    }
+  ]
+}

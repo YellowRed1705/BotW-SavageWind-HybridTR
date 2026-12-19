@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_Goron017.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*snoooore*",
+      "tr": "*hoooor*"
+    },
+    {
+      "label": "near01",
+      "en": "*SNOOOORE*",
+      "tr": "*HOOOOOR*"
+    },
+    {
+      "label": "near02",
+      "en": "Hrmhrm...",
+      "tr": "Hımhım..."
+    },
+    {
+      "label": "0000",
+      "en": "Igneo Talus?",
+      "tr": "Ateş Talusu mu?"
+    },
+    {
+      "label": "0001",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Who's Rohan?",
+      "tr": "Rohan kim?"
+    },
+    {
+      "label": "0003",
+      "en": "Nope.",
+      "tr": "Yok."
+    },
+    {
+      "label": "0004",
+      "en": "I beat an Igneo Talus.",
+      "tr": "Ateş Talusu'nu yendim."
+    },
+    {
+      "label": "0005",
+      "en": "Sure!",
+      "tr": "Olur!"
+    },
+    {
+      "label": "0006",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0007",
+      "en": "Did you tell Rohan?",
+      "tr": "Rohan'a söyledin mi?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}This is the house of the distinguished\nGoron artisan...Master Rohan!",
+      "tr": "{{3:1:0002}}Burası seçkin Goron zanaatkarı...\nUsta Rohan'ın evidir!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}I'm afraid Master Rohan is hard at work.\nIf you wanna talk to him, be sure to\napproach him carefully.",
+      "tr": "{{3:1:0000}}Korkarım Usta Rohan şu an harıl harıl\nçalışıyor. Onunla konuşmak istiyorsan\nyanına dikkatlice yaklaş."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Well, {{0:3:0200}}Master{{0:3:FFFF}} Rohan is resting now...\nYou should get some sleep at the {{0:3:0200}}inn{{0:3:FFFF}}\nor kill time and come back tomorrow.",
+      "tr": "{{3:1:0000}}Şey, {{0:3:0200}}Usta{{0:3:FFFF}} Rohan şu an dinleniyor...\nEn iyisi {{0:3:0200}}handa{{0:3:FFFF}} biraz uyu ya da vakit\nöldürüp yarın tekrar gel."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}But {{0:3:0200}}Master{{0:3:FFFF}} Rohan isn't awake yet.\nHe greets the day every morning at 10.\nIf you wanna see him, come back then.",
+      "tr": "{{3:1:0000}}Ama {{0:3:0200}}Usta{{0:3:FFFF}} Rohan henüz uyanmadı.\nHer sabah güne saat 10'da başlar.\nOnu görmek istiyorsan o saatte gel."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0922}}It's almost time to sleep...",
+      "tr": "{{3:1:0922}}Uyku vakti yaklaşıyor..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0922}}It's time I got some sleep...but if ya\nreally need somethin', I don't mind.",
+      "tr": "{{3:1:0922}}Artık uyumam lazım... ama çok önemli\nbir işin varsa sorun değil."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0305}}Hrmph? {{5:0}}Hrm...",
+      "tr": "{{3:1:0305}}Hım? {{5:0}}Hımm..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:2:5000}}{{3:1:0B01}}{{0:3:0300}}I've got to hurry and beat the {{0:3:0200}}Igneo Talus {{0:3:0300}}at\n{{0:3:0200}}Darunia Lake{{0:3:0300}}...{{5:0}} Earn Master Rohan's approval...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B01}}{{0:3:0300}}Acele edip {{0:3:0200}}Darunia Gölü{{0:3:0300}}'ndeki {{0:3:0200}}Ateş Talusu{{0:3:0300}}'nu\nyenmeliyim...{{5:0}} Usta Rohan'ın onayını kazanmalıyım...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{0:2:5000}}{{3:1:0B01}}{{0:3:0300}}It'd sure be nice if someone heroic showed up to\nbeat the {{0:3:0200}}Igneo Talus {{0:3:0300}}at {{0:3:0200}}Darunia Lake{{0:3:0300}}...{{5:0}} If only...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B01}}{{0:3:0300}}Keşke kahraman biri çıkagelse de {{0:3:0200}}Darunia Gölü{{0:3:0300}}'ndeki\n{{0:3:0200}}Ateş Talusu{{0:3:0300}}'nu yense...{{5:0}} Ah keşke...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0B01}}You need somethin'?{{1:4:020003000001}}",
+      "tr": "{{3:1:0B01}}Bir şey mi lazımdı?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}Master Rohan is a godly blacksmith.\nHe's responsible for keepin' the\nancient arts alive!",
+      "tr": "{{3:1:0004}}Usta Rohan eşsiz bir demircidir.\nKadim zanaatı yaşatmak onun\nomuzlarındadır!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}See ya later.",
+      "tr": "{{3:1:0004}}Sonra görüşürüz."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B00}}Need somethin'?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B00}}Bir isteğin mi var?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0004}}My name is Fugo.\n\n\nI've been trainin' hard {{5:0}}so that I can\ncarry on Master Rohan's work one day.",
+      "tr": "{{3:1:0004}}Benim adım Fugo.\n\n\nBir gün Usta Rohan'ın mesleğini\ndevralabilmek için {{5:0}}sıkı çalışıyorum."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Igneo Talus {{0:3:FFFF}}is a huge beast whose\nbody is made of lava. There are a few of\n'em around {{0:3:0200}}Goron City{{0:3:FFFF}}.\nI defeated a whole lot of 'em, but no\nmatter how hard I try, I can't reach\nthe {{0:3:0200}}Igneo Talus {{0:3:FFFF}}at {{0:3:0200}}Darunia Lake{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Ateş Talusu{{0:3:FFFF}}, gövdesi lavdan oluşan\ndevasa bir canavardır. {{0:3:0200}}Goron Şehri{{0:3:FFFF}}\nçevresinde bunlardan birkaç tane var.\nPek çoğunu alt ettim ama ne kadar\nuğraşırsam uğraşayım {{0:3:0200}}Darunia Gölü'ndeki{{0:3:FFFF}}\n{{0:3:0200}}Ateş Talusu'na{{0:3:FFFF}} bir türlü ulaşamıyorum."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B00}}That place is fairly close to Goron City,\nbut it's extremely difficult to get there...",
+      "tr": "{{3:1:0B00}}Orası Goron Şehri'ne oldukça yakın\nama oraya ulaşmak aşırı derecede zor..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}{{0:3:0200}}Master {{0:3:FFFF}}fought the Igneo Talus when he\nwas young, and he got stronger that way.\n\nSome say he fought every {{0:3:0200}}Igneo Talus{{0:3:FFFF}}\nthat exists in the world and beat 'em all!\n\n{{3:1:0B00}}Hrm... {{5:0}}I hope I'm that amazing one day.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Usta{{0:3:FFFF}}, gençliğinde Ateş Talusu ile\nsavaşmış ve bu sayede güçlenmiş.\n\nSöylenenlere göre dünyadaki tüm\n{{0:3:0200}}Ateş Talusu{{0:3:FFFF}} canavarlarıyla savaşıp\nhepsini yenmiş!\n{{3:1:0B00}}Hım... {{5:0}}Umarım bir gün ben de o kadar\nmüthiş olurum."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0A00}}Whaaaa—?!{{5:2}} You say you beat the\n{{0:3:0200}}Igneo Talus{{0:3:FFFF}} at {{0:3:0200}}Darunia Lake{{0:3:FFFF}}?!\n\nHmm...I have an idea. How about ya\nsell me that achievement for a cool\n{{0:3:0000}}100 rupees{{0:3:FFFF}}?{{1:4:050006000001}}",
+      "tr": "{{3:1:0A00}}Neeee-?!{{5:2}} {{0:3:0200}}Darunia Gölü'ndeki{{0:3:FFFF}}\n{{0:3:0200}}Ateş Talusu'nu{{0:3:FFFF}} yendiğini mi söylüyorsun?!\n\nHmm... Aklıma bir fikir geldi. Bu başarını\ntam {{0:3:0000}}100 rupi{{0:3:FFFF}} karşılığında bana satmaya\nne dersin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0900}}I see...",
+      "tr": "{{3:1:0900}}Anladım..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0700}}YESSS! {{5:0}}The deal is done!{{5:2}}\nHere ya go, brother!",
+      "tr": "{{3:1:0700}}İŞTE BUUU! {{5:0}}Anlaştık gitti!{{5:2}}\nBuyur bakalım kardeşim!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0709}}Thanks! {{5:1}}Thanks so much!\n\n\n{{3:1:0101}}I can't wait to tell Master about the\n{{0:3:0200}}Igneo Talus{{0:3:FFFF}}!",
+      "tr": "{{3:1:0709}}Teşekkürler! {{5:1}}Çok teşekkür ederim!\n\n\n{{3:1:0101}}Usta'ya {{0:3:0200}}Ateş Talusu'nu{{0:3:FFFF}} anlatmak için\nsabırsızlanıyorum!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0305}}Hmm...",
+      "tr": "{{3:1:0305}}Hmm..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B00}}He's really strict with everyone—\nme included.\n\n{{3:1:0000}}In my case, he told me to beat every\n{{0:3:0200}}Igneo Talus {{0:3:FFFF}}around Goron City as\npart of my training.\n{{3:1:0900}}But I can't get to the{{0:3:0200}} Igneo Talus{{0:3:FFFF}}\nat {{0:3:0200}}Darunia Lake{{0:3:FFFF}}. *siiiigh*\n\n{{3:1:0B00}}If only someone would go in my place...",
+      "tr": "{{3:1:0B00}}Ben dahil herkese karşı çok katıdır.\n\n\n{{3:1:0000}}Eğitimimin bir parçası olarak bana\nGoron Şehri çevresindeki tüm\n{{0:3:0200}}Ateş Talusu{{0:3:FFFF}} canavarlarını yenmemi söyledi.\n{{3:1:0900}}Ama {{0:3:0200}}Darunia Gölü'ndeki{{0:3:FFFF}} {{0:3:0200}}Ateş Talusu'na{{0:3:FFFF}}\nulaşamıyorum. *iç çeker*\n\n{{3:1:0B00}}Keşke benim yerime biri gitse..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0B00}}Need somethin'?{{1:6:04000100020003000003}}",
+      "tr": "{{3:1:0B00}}Bir isteğin mi var?{{1:6:04000100020003000003}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0004}}I still haven't been able to tell him\nI defeated the {{0:3:0200}}Igneo Talus{{0:3:FFFF}} at\n{{0:3:0200}}Darunia Lake{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Darunia Gölü'ndeki{{0:3:FFFF}} {{0:3:0200}}Ateş Talusu'nu{{0:3:FFFF}}\nyendiğimi ona hala söyleyemedim."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0B00}}I haven't worked up the nerve to tell\nhim yet since I technically didn't\ndefeat it myself.\n{{3:1:0000}}I've got a long way to go before he\ntrusts me enough to teach me\nhis real secrets...",
+      "tr": "{{3:1:0B00}}Teknik olarak onu kendi başıma\nyenmediğim için henüz söylemeye\ncesaret edemedim.\n{{3:1:0000}}Gerçek sırlarını bana öğretecek kadar\ngüvenmesini sağlamak için daha\nkatedecek çok yolum var..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0B00}}Need somethin'?{{1:6:07000100020003000003}}",
+      "tr": "{{3:1:0B00}}Bir isteğin mi var?{{1:6:07000100020003000003}}"
+    }
+  ]
+}

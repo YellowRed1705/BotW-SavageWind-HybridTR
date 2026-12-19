@@ -1,0 +1,155 @@
+{
+  "file": "EventFlowMsg/Npc_Goron015.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Gahaha!",
+      "tr": "Gahaha!"
+    },
+    {
+      "label": "near01",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "I'm heading that way.",
+      "tr": "O tarafa gidiyorum."
+    },
+    {
+      "label": "0001",
+      "en": "Oh, really?",
+      "tr": "Öyle mi?"
+    },
+    {
+      "label": "0002",
+      "en": "Bye!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "label": "0003",
+      "en": "Why?",
+      "tr": "Neden?"
+    },
+    {
+      "label": "0004",
+      "en": "Yeah, I went.",
+      "tr": "Evet, gittim."
+    },
+    {
+      "label": "0005",
+      "en": "I haven't gone yet.",
+      "tr": "Henüz gitmedim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0600}}Hmph. {{5:0}}Good mornin'.",
+      "tr": "{{3:1:0600}}Hıh. {{5:0}}Günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0600}}Hmph. {{5:0}}Hello.",
+      "tr": "{{3:1:0600}}Hıh. {{5:0}}Merhaba."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}Hmph. {{5:0}}Good evenin'.",
+      "tr": "{{3:1:0600}}Hıh. {{5:0}}İyi akşamlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0600}}Hmph. {{5:0}}Bare naked!",
+      "tr": "{{3:1:0600}}Hıh. {{5:0}}Çırılçıplak!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0013}}Hm?\n\n\nHuh?\n\n\n{{3:1:0A16}}{{0:2:7D00}}Aaaah!{{0:2:6400}}\n\n\nA {{0:3:0200}}Hylian{{0:3:FFFF}}!{{5:2}} This is bad!{{1:10:030001CD}}",
+      "tr": "{{3:1:0013}}Hm?\n\n\nHa?\n\n\n{{3:1:0A16}}{{0:2:7D00}}Aaaah!{{0:2:6400}}\n\n\nBir {{0:3:0200}}Hylialı{{0:3:FFFF}}!{{5:2}} Bu hiç iyi değil!{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0900}}*yaaaaawn* {{5:0}}So sleepy...",
+      "tr": "{{3:1:0900}}*esneeer* {{5:0}}Çok uykum var..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A00}}...HUH?! {{5:0}}A {{0:3:0200}}Hylian{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A00}}...HA?! {{5:0}}Bir {{0:3:0200}}Hylialı{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0A01}}Papa says...{{5:1}}the area up ahead is\ndangerous for {{0:3:0200}}Hylians{{0:3:FFFF}}!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0A01}}Babam diyor ki...{{5:1}} ilerisi {{0:3:0200}}Hylialılar{{0:3:FFFF}}\niçin tehlikeliymiş!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0A15}}WHAT?! {{5:0}}You're gonna go?{{5:2}}\nAll the way up the mountain?!",
+      "tr": "{{3:1:0A15}}NE?! {{5:0}}Gidecek misin?{{5:2}}\nDağın ta tepesine kadar mı?!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0401}}That's right! {{0:3:0200}}Hylians {{0:3:FFFF}}should go home!\n\n\n{{0:2:7D00}}{{3:1:0815}}You should listen to grown-ups!\nThey know what's best!!{{0:2:6400}}\n\n{{3:1:0001}}...That's what my papa says, anyway.{{5:2}}\nBut hey, what do I know?\nI'm just a kid.",
+      "tr": "{{3:1:0401}}Doğru ya! {{0:3:0200}}Hylialılar{{0:3:FFFF}} evlerine dönmeli!\n\n\n{{0:2:7D00}}{{3:1:0815}}Büyüklerin sözünü dinlemelisin!\nEn iyisini onlar bilir!!{{0:2:6400}}\n\n{{3:1:0001}}...En azından babam öyle diyor.{{5:2}}\nAma ben ne bilirim ki?\nAltı üstü çocuğum."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0414}}You again?",
+      "tr": "{{3:1:0414}}Yine mi sen?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0401}}B-b-because!{{5:2}} Just beyond Goron City,\nthey're rainin' down from the sky!\n\nTons of...of {{0:2:7D00}}{{0:3:0200}}magma bombs{{0:3:FFFF}}!!{{0:2:6400}}{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0401}}Ç-ç-çünkü!{{5:2}} Goron Şehri'nin hemen\nötesinde gökten yağmur gibi yağıyorlar!\n\nSürüyle... {{0:2:7D00}}{{0:3:0200}}magma bombası{{0:3:FFFF}}!!{{0:2:6400}}{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0A01}}N-n-no! You can't!\n\n\nIt's not just {{0:3:0200}}magma bombs{{0:3:FFFF}} you have\nto worry about...{{5:0}} My papa says the\nmountain is burning hot!\n{{3:1:0B00}}It's burning!{{5:0}} It's boiling!{{5:0}} It's on fire!\n\n\n{{3:1:0800}}Well, anyway... {{5:0}}You get my point.",
+      "tr": "{{3:1:0A01}}H-h-hayır! Gidemezsin!\n\n\nTek dert {{0:3:0200}}magma bombaları{{0:3:FFFF}} da değil...{{5:0}}\nBabam dağın alev alev yandığını\nsöylüyor!\n{{3:1:0B00}}Kavruluyor!{{5:0}} Kaynıyor!{{5:0}} Alev saçıyor!\n\n\n{{3:1:0800}}Neyse işte... {{5:0}}Ne demek istediğimi anladın."
+    },
+    {
+      "label": "talk14",
+      "en": "{{0:2:5000}}{{3:1:0021}}I can't eat another bite... {{5:0}}*grumble...*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Bir lokma daha yiyemem... {{5:0}}*mırıldanır...*{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{0:2:5000}}{{3:1:0021}}Papa... {{5:0}}*grumble*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Baba... {{5:0}}*mırıldanır*{{0:2:6400}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0900}}I'm goin' to sleep now...",
+      "tr": "{{3:1:0900}}Ben artık uyumaya gidiyorum..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B00}}Are you sightseeing?{{5:2}}\nHave you been to Goron City?{{1:8:FFFF0000FFFF000004000000050000000004}}",
+      "tr": "{{3:1:0B00}}Gezmeye mi geldin?{{5:2}}\nGoron Şehri'ne gittin mi?{{1:8:FFFF0000FFFF000004000000050000000004}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0401}}Oh. {{5:0}}I see.\n\n\n{{3:1:0001}}Then I don't have anything to say.{{5:2}}\nBye now.",
+      "tr": "{{3:1:0401}}Ha. {{5:0}}Anladım.\n\n\n{{3:1:0001}}O zaman söyleyecek bir şeyim yok.{{5:2}}\nHadi güle güle."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0700}}I see! {{5:1}}Well, when you go to Goron City,\ngo to the back of Death Mountain Summit{{5:0}}\nand dig up some {{0:3:0200}}ore{{0:3:FFFF}}!\n{{3:1:070A}}Just don't tell anybody!",
+      "tr": "{{3:1:0700}}Anladım! {{5:1}}Goron Şehri'ne gittiğinde\nÖlüm Dağı Zirvesi'nin arkasına geçip{{5:0}}\nbiraz {{0:3:0200}}cevher{{0:3:FFFF}} çıkar!\n{{3:1:070A}}Sakın kimseye söyleme ha!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0A01}}Huh?! {{5:0}}Ah, it's that {{0:3:0200}}Hylian{{0:3:FFFF}} from the\nother day!",
+      "tr": "{{3:1:0A01}}Ha?! {{5:0}}Aa, geçen günkü {{0:3:0200}}Hylialı{{0:3:FFFF}}\ndeğil mi bu!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B00}}Did you go to Goron City yet?{{1:8:FFFF0000FFFF000004000000050000000004}}",
+      "tr": "{{3:1:0B00}}Goron Şehri'ne gittin mi bakalım?{{1:8:FFFF0000FFFF000004000000050000000004}}"
+    }
+  ]
+}

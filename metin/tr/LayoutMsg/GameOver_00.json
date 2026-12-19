@@ -1,0 +1,30 @@
+{
+  "file": "LayoutMsg/GameOver_00.msbt",
+  "entries": [
+    {
+      "label": "T_GameOver_00",
+      "en": "Game Over",
+      "tr": "Oyun Bitti"
+    },
+    {
+      "label": "0000",
+      "en": "Continue from last save.",
+      "tr": "Son kayıttan devam et."
+    },
+    {
+      "label": "0001",
+      "en": "Return to title screen.",
+      "tr": "Ana ekrana dön."
+    },
+    {
+      "label": "Pa_Btn_00-T_Btn_00",
+      "en": "Continue",
+      "tr": "Devam Et"
+    },
+    {
+      "label": "Pa_Btn_02-T_Btn_00",
+      "en": "Quit",
+      "tr": "Çık"
+    }
+  ]
+}

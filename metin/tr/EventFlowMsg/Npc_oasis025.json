@@ -1,0 +1,120 @@
+{
+  "file": "EventFlowMsg/Npc_oasis025.msbt",
+  "entries": [
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:001B}}Sav'otta!{{5:2}}",
+      "tr": "{{3:1:001B}}Sav'otta!{{5:2}}"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:001C}}Sav'aaq!{{5:2}}",
+      "tr": "{{3:1:001C}}Sav'aaq!{{5:2}}"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:001D}}Sav'saaba!{{5:2}}",
+      "tr": "{{3:1:001D}}Sav'saaba!{{5:2}}"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0806}}What are you doing in here?! This is the\nbarracks for the {{0:3:0200}}chief{{0:3:FFFF}}'s guards, not a\nplace for tourists to gather.\nWe're on high alert after the recent\ntheft, so you should clear out.",
+      "tr": "{{3:1:0806}}Burada ne işin var?! Burası {{0:3:0200}}şefin{{0:3:FFFF}}\nmuhafızlarının kışlası, turistlerin\ntakılacağı bir yer değil.\nSon hırsızlıktan sonra yüksek alarmdayız,\nburadan çık."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0800}}You again?! The guards are already \ntense, thanks to those thieves. Please \ndon't make it worse for them!",
+      "tr": "{{3:1:0800}}Yine mi sen?! Muhafızlar o hırsızlar\nyüzünden zaten gergin. Lütfen işlerini\ndaha da zorlaştırma!"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0800}}You again?! How many times do I have\nto tell you before you get it?!{{5:0}}\nGet. {{5:0}}Out. {{5:0}}Of. {{5:0}}Here!",
+      "tr": "{{3:1:0800}}Yine mi sen?! Anlaman için kaç kez\nsöylemem gerekiyor?!{{5:0}}\nDefol. {{5:0}}Git. {{5:0}}Buradan!{{5:0}}"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0A13}}What?{{5:0}} Buliara sent you?{{5:2}}\n\n\n{{3:1:0004}}My apologies!{{5:0}} I'm the officer in charge\nof the soldiers, Captain {{0:3:0200}}Teake{{0:3:FFFF}}.\n\nThe chief's heirloom was stolen by\nthieves belonging to the Yiga Clan\nthe other day, so everyone is on edge...{{5:2}}\n{{3:1:0B00}}We've determined that the Yiga's hideout\nis in {{0:3:0000}}Karusa Valley{{0:3:FFFF}}, but...\n\n{{3:1:0000}}The soldiers are all exhausted, so\nI was just thinking about requesting\nsome extra help...",
+      "tr": "{{3:1:0A13}}Ne?{{5:0}} Seni Buliara mı gönderdi?{{5:2}}\n\n\n{{3:1:0004}}Özür dilerim!{{5:0}} Askerlerden sorumlu\nsubayım, Yüzbaşı {{0:3:0200}}Teake{{0:3:FFFF}}.\n\nGeçen gün Yiga Klanı'ndan hırsızlar\nşefin yadigarını çaldı, bu yüzden herkes\ndiken üstünde...{{5:2}}\n{{3:1:0B00}}Yiga'ların sığınağının {{0:3:0000}}Karusa Vadisi'nde{{0:3:FFFF}}\nolduğunu tespit ettik ama...\n\n{{3:1:0000}}Askerlerin hepsi bitkin düştü, ben de\ntam dışarıdan yardım istemeyi\ndüşünüyordum..."
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{0:2:7D00}}{{3:1:0002}}Hey, everyone!{{5:1}} Listen up!{{5:2}}{{0:2:6400}}\n\n\nThis Hylian vai has agreed to help us,\nso offer her any information you can!",
+      "tr": "{{0:2:7D00}}{{3:1:0002}}Hey, herkes!{{5:1}} Buraya bakın!{{5:2}}{{0:2:6400}}\n\n\nBu Hylian vai bize yardım etmeyi kabul\netti, ona elinizdeki tüm bilgileri verin!"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0004}}Consider yourself a part of our unit!{{5:1}}\nIf you have any questions, my troops\nwill be happy to help.",
+      "tr": "{{3:1:0004}}Kendini birliğimizin bir parçası say!{{5:1}}\nSoruların olursa askerlerim memnuniyetle\nyardımcı olur."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:030C}}This should be something we take care of\non our own, but the soldiers are just\nso exhausted...\n{{3:1:0B00}}We know the Yiga Clan hideout is in\n{{0:3:0000}}Karusa Valley{{0:3:FFFF}}, but we can't find a way\nto get in...\n{{3:1:0000}}Your help in this matter is more than\nwelcome.{{5:1}} Please talk with the other\nsoldiers if you have time.",
+      "tr": "{{3:1:030C}}Bunu kendimiz halletmemiz gerekirdi\nama askerler çok bitkin...\n\n{{3:1:0B00}}Yiga Klanı sığınağının {{0:3:0000}}Karusa Vadisi'nde{{0:3:FFFF}}\nolduğunu biliyoruz ama içeri girmenin\nbir yolunu bulamıyoruz...\n{{3:1:0000}}Bu konuda yardımın bizi çok sevindirir.{{5:1}}\nVaktin varsa diğer askerlerle de konuş."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0700}}I heard all about it from Buliara! You've\ndone well to bring our chief's heirloom\nback to us!\n{{3:1:0000}}Now the {{0:3:0200}}chief{{0:3:FFFF}} should finally be able to\nrelax a little...\n\n{{3:1:0B00}}All that's left is that {{0:3:0200}}Divine Beast{{0:3:FFFF}}...\n\n\n{{3:1:0000}}In any case, I thank you from the bottom\nof my heart for your help in this case.\nI won't forget it.",
+      "tr": "{{3:1:0700}}Her şeyi Buliara'dan duydum! Şefimizin\nyadigarını geri getirmekle büyük iş\nbaşardın!\n{{3:1:0000}}Artık {{0:3:0200}}şef{{0:3:FFFF}} de biraz olsun rahat\nbir nefes alabilir...\n\n{{3:1:0B00}}Geriye bir tek şu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} kaldı...\n\n\n{{3:1:0000}}Her halükarda bu konudaki yardımın için\nsana yürekten teşekkür ederim.\nBunu unutmayacağım."
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0700}}Oh, brave Hylian vai! Will you consider\njoining our forces?{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Ah, cesur Hylian vai! Birliklerimize\nkatılmayı düşünür müsün?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0000}}To think that the Gerudo would be able\nto learn something of combat from a\nHylian...\nWill you consider joining our forces?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Gerudoların bir Hylian'dan dövüş sanatı\nöğreneceği kimin aklına gelirdi...\n\nBirliklerimize katılmayı düşünür müsün?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'd love to!",
+      "tr": "Çok isterim!"
+    },
+    {
+      "label": "0001",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0709}}Ha ha ha! That's reassuring to hear!\n\n\nHowever, I already spoke with the {{0:3:0200}}chief{{0:3:FFFF}}\nabout you...{{5:0}} You're on a very important\nmission, aren't you?\nOnce you've finished that task, we'd\ngladly accept you alongside us!",
+      "tr": "{{3:1:0709}}Ha ha ha! Bunu duymak güven veriyor!\n\n\nAncak senin hakkında {{0:3:0200}}şefle{{0:3:FFFF}} konuştum\nbile...{{5:0}} Çok önemli bir görevdesin,\ndeğil mi?\nO görevini tamamladığında seni\naramızda görmekten mutluluk duyarız!"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:030C}}Oh, really? I'm sorry to hear that...\n\n\n{{3:1:0000}}It makes sense, though. I already spoke\nwith the {{0:3:0200}}chief {{0:3:FFFF}}about you...{{5:0}} You're on a\nvery important mission, aren't you?\nMaybe once that has been handled,\nyou'll reconsider your answer...",
+      "tr": "{{3:1:030C}}Ah, öyle mi? Bunu duyduğuma üzüldüm...\n\n\n{{3:1:0000}}Ama anlaşılır bir durum. Senin hakkında\n{{0:3:0200}}şefle{{0:3:FFFF}} konuştum...{{5:0}} Çok önemli bir\ngörevdesin, değil mi?\nBelki o iş bittiğinde cevabını yeniden\ndüşünürsün..."
+    },
+    {
+      "label": "Raimei_CK_001",
+      "en": "{{3:1:0A13}}Sa'oten!{{5:2}} That's the {{0:3:0200}}Thunder Helm{{0:3:FFFF}},\nisn't it?!\n\nIt's absolutely unheard of for anyone\nother than a member of the chief's family\nto wear it...\n{{3:1:0B00}}If it's true that your help was critical in\nbringing peace back to the desert...\n\n{{3:1:0000}}Just who are you, anyway?{{5:2}}\n\n\n{{3:1:0109}}Oh, it doesn't matter what your reasons\nare. {{5:1}}That you have that helmet clearly\nshows you are a friend to the Gerudo!\nI'll keep a spot open with my troops for\nyou, so you can join us anytime!",
+      "tr": "{{3:1:0A13}}Sa'oten!{{5:2}} Bu {{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}},\ndeğil mi?!\n\nŞefin ailesi dışında birinin onu takması\nduyulmuş şey değildir...\n\n{{3:1:0B00}}Çöle barışı geri getirmekte yardımının\nbüyük payı olduğu doğruysa...\n\n{{3:1:0000}}Sen kimsin yahu?{{5:2}}\n\n\n{{3:1:0109}}Ah, sebeplerin ne olursa olsun.{{5:1}} O miğferi\ntaşıman Gerudoların dostu olduğunu\naçıkça gösteriyor!\nBirliğimde sana her zaman bir yer\nayıracağım, istediğin zaman katılabilirsin!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Think you can beat me?",
+      "tr": "Beni yenebileceğini mi sandın?"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What the heck?!",
+      "tr": "Bu da neyin nesi?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "You can't be serious...",
+      "tr": "Ciddi olamazsın..."
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "What? A trespasser?!",
+      "tr": "Ne? İzinsiz giren mi var?!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Hot! Put that fire out!",
+      "tr": "Sıcak! Şu ateşi söndür!"
+    }
+  ]
+}

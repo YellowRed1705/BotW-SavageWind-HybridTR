@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Get_MasterSword.msbt",
+  "entries": [
+    {
+      "label": "QL_Get_MasterSword_Name",
+      "en": "The Hero's Sword",
+      "tr": "Kahramanın Kılıcı"
+    },
+    {
+      "label": "QL_Get_MasterSword_Desc",
+      "en": "Through the Lost Woods and deep within the\nKorok Forest sleeps the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}, a weapon said to be capable of\nstriking down the Calamity.\n\nThough you came to claim the sword, the \nDeku Tree told you the blade would test you...\nAlthough you wielded it 100 years ago, can\nyou pull the sword out in your current state?",
+      "tr": "Kayıp Orman'ın ardında, Korok Ormanı'nın\nderinliklerinde Felaket'i yere serebilecek\ngüçte olduğu söylenen, {{0:3:0000}}karanlığı mühürleyen\nkılıç{{0:3:FFFF}} uyuyor.\n\nKılıcı almaya geldiğinde Deku Ağacı sana\nkılıcın seni sınayacağını söyledi...\nOnu 100 yıl önce kuşanmış olsan da şu anki\nhalinle yerinden çekip çıkarabilecek misin?"
+    },
+    {
+      "label": "QL_Get_MasterSword_Finish",
+      "en": "You've acquired the legendary {{0:3:0000}}Master Sword{{0:3:FFFF}},\nthat which seals the darkness. You feel that the\nsword itself delights to be in your possession...\n\nEven at this moment, Princess Zelda is within\nHyrule Castle, fighting to suppress the Calamity.\nShe endures, believing you will come for her...\n\nWill you be able to save her as you are now?",
+      "tr": "Karanlığı mühürleyen efsanevi {{0:3:0000}}Usta Kılıcı{{0:3:FFFF}}\nelde ettin. Kılıcın bizzat senin ellerinde\nolmaktan kıvanç duyduğunu hissediyorsun...\n\nPrenses Zelda tam şu anda bile Hyrule\nKalesi'nin içinde Felaket'i bastırmak için\nsavaşıyor. Senin onun için geleceğine inanarak\ndireniyor...\n\nŞu anki halinle onu kurtarabilecek misin?"
+    }
+  ]
+}

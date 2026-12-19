@@ -1,0 +1,290 @@
+{
+  "file": "EventFlowMsg/OneHundred.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis004_Talk_100",
+      "en": "{{3:1:0413}}Oh! You came back!{{5:2}}",
+      "tr": "{{3:1:0413}}Ah! Geri döndünüz!{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis004_Talk_101",
+      "en": "{{3:1:0910}}Aww, never mind...{{5:2}} I thought the gang\nhad come back.{{1:10:000001CD}}",
+      "tr": "{{3:1:0910}}Ah, boş ver...{{5:2}} Bizim ekip döndü\nsandım.{{1:10:000001CD}}"
+    },
+    {
+      "label": "0000",
+      "en": "The gang?",
+      "tr": "Ekip mi?"
+    },
+    {
+      "label": "Npc_oasis004_Talk_102",
+      "en": "{{3:1:0900}}My friends...\n\n\n{{3:1:0600}}We were all traveling together when\nsome monsters suddenly jumped us\nnear the {{0:3:0200}}Koukot Plateau path{{0:3:FFFF}}.\nI took off running as fast as I could and\ndidn't stop until I got here.\n\n{{3:1:0910}}But when I turned around to check on\nmy friends...{{5:2}}they were nowhere to be\nfound!\n{{3:1:0B01}}You don't think the monsters could\nhave...\n\n{{3:1:0600}}No, everyone's totally safe.\nThey have to be.\nThey'll be here any second.\nHey, if you happen to run into any of my\nfriends on the road, please let them\nknow Sesami is waiting for them here.\nTheir names are {{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}}, {{0:3:0200}}Canolo{{0:3:FFFF}},\nand {{0:3:0200}}Palme{{0:3:FFFF}}.",
+      "tr": "{{3:1:0900}}Arkadaşlarım...\n\n\n{{3:1:0600}}Hep birlikte yolculuk ederken\n{{0:3:0200}}Koukot Platosu yolunda{{0:3:FFFF}} canavarlar\nbirden önümüzü kesti.\nVar gücümle koşup buraya kadar hiç\ndurmadan kaçtım.\n\n{{3:1:0910}}Ama arkadaşlarıma bakmak için arkama\ndöndüğümde...{{5:2}} hiçbir yerde yoklardı!\n\n{{3:1:0B01}}Canavarlar onlara bir şey yapmış\nolamaz, değil mi...\n\n{{3:1:0600}}Yok, hepsi kesinlikle güvendedir.\nÖyle olmak zorunda.\nHer an çıkıp gelirler.\nHey, yolda arkadaşlarımdan birine\nrastlarsan Sesami'nin onları burada\nbeklediğini söyler misin?\nİsimleri {{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}}, {{0:3:0200}}Canolo{{0:3:FFFF}}\nve {{0:3:0200}}Palme{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_oasis004_100",
+      "en": "{{3:1:0004}}Hey, did you happen to see any of my\nfriends?\n\nThey're four travelers named\n{{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}}, {{0:3:0200}}Canolo{{0:3:FFFF}}, and {{0:3:0200}}Palme{{0:3:FFFF}}...",
+      "tr": "{{3:1:0004}}Hey, arkadaşlarımdan herhangi birini\ngördün mü?\n\n{{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}}, {{0:3:0200}}Canolo{{0:3:FFFF}} ve {{0:3:0200}}Palme{{0:3:FFFF}}\nadında dört gezgin..."
+    },
+    {
+      "label": "Npc_oasis004_102",
+      "en": "{{3:1:0900}}I don't know...\n\n\n{{3:1:0601}}We were all walking together when some\nmonsters suddenly jumped us near the\n{{0:3:0200}}Koukot Plateau path{{0:3:FFFF}}.\nI took off running and didn't stop until I\ngot here.\n\n{{3:1:0910}}I thought my friends were right behind\nme,{{5:2}} but when I turned around, they were\nnowhere to be found.\n{{3:1:0B01}}You don't think the monsters could\nhave...{{5:2}}\n\n{{3:1:0000}}No, they're fine. They'll be back any\nsecond now.\n\nHey, if you happen to run into any of my\nfriends on the road, please let them\nknow Sesami is waiting for them here.",
+      "tr": "{{3:1:0900}}Bilmiyorum...\n\n\n{{3:1:0601}}Hep birlikte yürürken {{0:3:0200}}Koukot Platosu\nyolunda{{0:3:FFFF}} canavarlar birden önümüzü\nkesti.\nTabanları yağlayıp buraya kadar hiç\ndurmadan koştum.\n\n{{3:1:0910}}Arkadaşlarım hemen arkamda sanmıştım{{5:2}}\nama dönüp baktığımda hiçbir yerde\nyoklardı.\n{{3:1:0B01}}Canavarlar onlara bir şey yapmış\nolamaz, değil mi...{{5:2}}\n\n{{3:1:0000}}Yok, iyilerdir. Her an geri dönerler.\n\n\nHey, yolda arkadaşlarımdan birine\nrastlarsan Sesami'nin onları burada\nbeklediğini söyler misin?"
+    },
+    {
+      "label": "Npc_oasis004_105",
+      "en": "{{3:1:0910}}Hooooooh...",
+      "tr": "{{3:1:0910}}Hooooooh..."
+    },
+    {
+      "label": "Npc_oasis004_112",
+      "en": "{{3:1:0900}}Oh, it's just you.{{5:2}}\n{{3:1:0000}}Nobody's come back yet...",
+      "tr": "{{3:1:0900}}Ah, senmişsin.{{5:2}}\n{{3:1:0000}}Henüz kimse dönmedi..."
+    },
+    {
+      "label": "Npc_oasis004_104",
+      "en": "{{3:1:0910}}Maybe the monsters really DID get them\nat the {{0:3:0200}}Koukot Plateau{{0:3:FFFF}}.\n\nI wish I could save them, but I'm not\nmuch of a fighter.\n\nNot even {{0:3:0000}}the sword of legend {{0:3:FFFF}}could turn\nme into a monster slayer.{{1:4:010002000001}}",
+      "tr": "{{3:1:0910}}Belki de canavarlar onları {{0:3:0200}}Koukot\nPlatosu'nda{{0:3:FFFF}} gerçekten yakalamıştır.\n\nKeşke kurtarabilsem ama dövüşmek pek\nbana göre değil.\n\n{{0:3:0000}}Efsanevi kılıç{{0:3:FFFF}} bile beni canavar\navcısına dönüştüremez.{{1:4:010002000001}}"
+    },
+    {
+      "label": "0001",
+      "en": "Sword of legend?",
+      "tr": "Efsanevi kılıç mı?"
+    },
+    {
+      "label": "0002",
+      "en": "See you around.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "Npc_oasis004_101",
+      "en": "{{3:1:0004}}You don't know the legend of the \n{{0:3:0000}}mythical sword {{0:3:FFFF}}that sleeps in the\nGreat Hyrule Forest?\nWell, they don't just call any old sword\n\"legendary,\" so it's gotta be really\nstrong, y'know?\n{{3:1:0B00}}Maybe a sword like that WOULD make me\ninto a monster-slaying hero...{{5:2}} But it's\njust a legend after all.\n{{3:1:0000}}Anyway, if you find my friends, could you\nlet them know that Sesami is waiting for\nthem here?\nTheir names are {{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}}, {{0:3:0200}}Canolo{{0:3:FFFF}},\nand {{0:3:0200}}Palme{{0:3:FFFF}}. I owe you one.",
+      "tr": "{{3:1:0004}}Büyük Hyrule Ormanı'nda uyuyan\n{{0:3:0000}}efsanevi kılıç{{0:3:FFFF}} söylencesini bilmiyor\nmusun?\nHer sıradan kılıca \"efsanevi\" demezler\nsonuçta, çok güçlü olmalı, değil mi?\n\n{{3:1:0B00}}Belki öyle bir kılıç beni canavar kesen\nbir kahramana dönüştürürdü...{{5:2}} Ama\nsadece bir efsane işte.\n{{3:1:0000}}Neyse, arkadaşlarımı bulursan\nSesami'nin onları burada beklediğini\nsöyler misin?\nİsimleri {{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}}, {{0:3:0200}}Canolo{{0:3:FFFF}}\nve {{0:3:0200}}Palme{{0:3:FFFF}}. Sana borçlu kalacağım."
+    },
+    {
+      "label": "Npc_oasis004_103",
+      "en": "{{3:1:0310}}My friends' names are {{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}},\n{{0:3:0200}}Canolo{{0:3:FFFF}}, and {{0:3:0200}}Palme{{0:3:FFFF}}.\n\nIf you run into any of them, can you\ntell them that I'm waiting here?",
+      "tr": "{{3:1:0310}}Arkadaşlarımın isimleri {{0:3:0200}}Oliff{{0:3:FFFF}}, {{0:3:0200}}Flaxel{{0:3:FFFF}},\n{{0:3:0200}}Canolo{{0:3:FFFF}} ve {{0:3:0200}}Palme{{0:3:FFFF}}.\n\nHerhangi birine rastlarsan onları\nburada beklediğimi söyler misin?"
+    },
+    {
+      "label": "Npc_oasis004_106",
+      "en": "{{3:1:0702}}Hey, I heard what you did! You saved my\nfriend from the monsters!\n\nI heard you gave those monsters a\nthorough beat down.\n\n{{3:1:0B00}}If I had the {{0:3:0000}}sword of legend{{0:3:FFFF}}, maybe I\ncould have helped.{{1:4:010002000001}}",
+      "tr": "{{3:1:0702}}Hey, yaptığını duydum! Arkadaşımı\ncanavarlardan kurtarmışsın!\n\nCanavarlara sağlam bir dayak attığını\nsöyledi.\n\n{{3:1:0B00}}{{0:3:0000}}Efsanevi kılıç{{0:3:FFFF}} bende olsaydı belki\nben de yardım edebilirdim.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Npc_oasis004_114",
+      "en": "{{3:1:0B00}}To tell you the truth...{{5:2}}I wasn't sure I'd\never see my friends again.\n\n{{3:1:0000}}But when I saw that one of them made it \nback safely, {{3:1:0100}}it gave me hope that my\nother friends are safe too!\n{{3:1:0000}}I want to go look for them, but I just\ncan't deal with the monsters.\n\n{{3:1:0B00}}Maybe if I got my hands on the {{0:3:0000}}sword of\nlegend{{0:3:FFFF}}, I'd be powerful enough to save\nthem.{{1:4:010002000001}}",
+      "tr": "{{3:1:0B00}}Doğruyu söylemek gerekirse...{{5:2}}\nArkadaşlarımı bir daha görebileceğimi\nhiç sanmıyordum.\n{{3:1:0000}}Ama birinin sağ salim döndüğünü\ngörünce {{3:1:0100}}diğerlerinin de güvende\nolduğuna dair umudum yeşerdi!\n{{3:1:0000}}Gidip onları aramak istiyorum ama\ncanavarlarla baş edemem.\n\n{{3:1:0B00}}Belki {{0:3:0000}}efsanevi kılıcı{{0:3:FFFF}} ele geçirsem\nonları kurtaracak güce kavuşurdum.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Npc_oasis004_107",
+      "en": "{{3:1:0004}}You don't know the legend of the \n{{0:3:0000}}mythical sword {{0:3:FFFF}}that sleeps in the\nGreat Hyrule Forest?\nWell, they don't just call any old sword\n\"legendary,\" so it's gotta be really\nstrong, y'know?\n{{3:1:0B00}}A sword like that would turn me into a\nmonster-slaying hero!{{5:2}} But it's just a\nlegend, after all.",
+      "tr": "{{3:1:0004}}Büyük Hyrule Ormanı'nda uyuyan\n{{0:3:0000}}efsanevi kılıç{{0:3:FFFF}} söylencesini bilmiyor\nmusun?\nHer sıradan kılıca \"efsanevi\" demezler\nsonuçta, çok güçlü olmalı, değil mi?\n\n{{3:1:0B00}}Öyle bir kılıç beni canavar kesen bir\nkahramana dönüştürürdü!{{5:2}} Ama sadece\nbir efsane işte."
+    },
+    {
+      "label": "Npc_oasis004_115",
+      "en": "{{3:1:0B00}}You don't know the legend of the \n{{0:3:0000}}mythical sword {{0:3:FFFF}}that sleeps in the\nGreat Hyrule Forest?\nWell, they don't just call any old sword\n\"legendary,\" so it's gotta be really\nstrong, y'know?\nIf I had a sword like that, maybe things\nwould be different...",
+      "tr": "{{3:1:0B00}}Büyük Hyrule Ormanı'nda uyuyan\n{{0:3:0000}}efsanevi kılıç{{0:3:FFFF}} söylencesini bilmiyor\nmusun?\nHer sıradan kılıca \"efsanevi\" demezler\nsonuçta, çok güçlü olmalı, değil mi?\n\nÖyle bir kılıcım olsaydı belki her şey\nfarklı olurdu..."
+    },
+    {
+      "label": "Npc_oasis004_108",
+      "en": "{{3:1:0900}}Monsters attacked my friends, and\nthey're not all accounted for yet.\n\n{{3:1:0000}}I really appreciate what you've done so\nfar, but do you think you could find all\nfour of my friends?\nI can't thank you enough...",
+      "tr": "{{3:1:0900}}Canavarlar arkadaşlarıma saldırdı ve\nhepsi hala dönmedi.\n\n{{3:1:0000}}Şimdiye kadar yaptıkların için çok\nminnettarım ama dört arkadaşımın\nhepsini bulabilir misin?\nSana ne kadar teşekkür etsem az..."
+    },
+    {
+      "label": "Npc_oasis004_116",
+      "en": "{{3:1:0900}}I really appreciate what you've done so\nfar, but do you think you could find all\nfour of my friends?\n{{3:1:0000}}I owe you one.",
+      "tr": "{{3:1:0900}}Şimdiye kadar yaptıkların için çok\nminnettarım ama dört arkadaşımın\nhepsini bulabilir misin?\n{{3:1:0000}}Sana borçluyum."
+    },
+    {
+      "label": "Npc_oasis004_109",
+      "en": "{{3:1:0702}}Hey, I heard what you did! You saved\nmy friends from the monsters!\n\n{{3:1:0000}}I heard you gave those monsters\na thorough beat down.\n\n{{3:1:0B00}}If I had the {{0:3:0000}}sword of legend{{0:3:FFFF}}, maybe\nI could have helped.{{1:4:010002000001}}",
+      "tr": "{{3:1:0702}}Hey, yaptığını duydum! Arkadaşlarımı\ncanavarlardan kurtarmışsın!\n\n{{3:1:0000}}Canavarlara sağlam bir dayak attığını\nsöylediler.\n\n{{3:1:0B00}}{{0:3:0000}}Efsanevi kılıç{{0:3:FFFF}} bende olsaydı belki\nben de yardım edebilirdim.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Npc_oasis004_110",
+      "en": "{{3:1:0A15}}Oh!\nWhoa!",
+      "tr": "{{3:1:0A15}}Ah!\nVay!"
+    },
+    {
+      "label": "Npc_oasis004_113",
+      "en": "{{3:1:0912}}Ah...it's just you.\nMaybe don't creep up on me like that\nwhen I'm sleeping.",
+      "tr": "{{3:1:0912}}Ah... senmişsin.\nUyurken öyle sessizce tepeme dikilmesen\nolmaz mı?"
+    },
+    {
+      "label": "Npc_oasis004_111",
+      "en": "{{3:1:0B00}}All four of my friends still aren't back yet.\n\n\n{{3:1:0000}}It's weird, but not knowing if my friends\nare alive makes me really understand the\npower of friendship.\n{{3:1:0900}}The more I think about them in trouble,\nthe more my heart aches.{{5:2}}\n\n{{3:1:0000}}I would have tried to rescue everyone\nmyself, but I just can’t deal with the\nmonsters.{{5:2}}\nDoes that make me a coward?\n\n\n{{3:1:0B00}}If only I had the {{0:3:0000}}sword of legend{{0:3:FFFF}}. Then\nmaybe I could find the courage and\nstrength to rescue them.{{1:4:010002000001}}",
+      "tr": "{{3:1:0B00}}Dört arkadaşım hala tamamen dönmedi.\n\n\n{{3:1:0000}}Tuhaf ama arkadaşlarımın hayatta olup\nolmadığını bilmemek bana dostluğun\ngücünü gerçekten öğretti.\n{{3:1:0900}}Başlarının dertte olduğunu düşündükçe\nyüreğim sızlıyor.{{5:2}}\n\n{{3:1:0000}}Hepsini kendim kurtarmayı denerdim\nama canavarlarla baş edemiyorum.{{5:2}}\n\nBu beni korkak mı yapar?\n\n\n{{3:1:0B00}}Keşke {{0:3:0000}}efsanevi kılıca{{0:3:FFFF}} sahip olsaydım.\nO zaman onları kurtaracak cesareti ve\ngücü bulabilirdim.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Npc_oasis004_119",
+      "en": "{{3:1:0702}}Oh, hey! I've been waiting for you.",
+      "tr": "{{3:1:0702}}Ah, selam! Seni bekliyordum."
+    },
+    {
+      "label": "Npc_oasis004_117",
+      "en": "{{3:1:0700}}You saved them! I thought my friends\nwere dead, but you brought them all\nback to me!\nI can't thank you enough.\n\n\nMy friends said you were outnumbered,\nbut you were still able to take those\nmonsters down with style.",
+      "tr": "{{3:1:0700}}Onları kurtardın! Arkadaşlarım öldü\nsanmıştım ama hepsini bana sağ salim\ngetirdin!\nSana ne kadar teşekkür etsem az.\n\n\nArkadaşlarım sayıca az olmana rağmen\no canavarları ustalıkla hakladığını\nanlattı."
+    },
+    {
+      "label": "Npc_oasis004_118",
+      "en": "{{3:1:0700}}So in the end, you're the hero who\nsaved everyone.",
+      "tr": "{{3:1:0700}}Yani sonunda herkesi kurtaran kahraman\nsen oldun."
+    },
+    {
+      "label": "Npc_oasis004_122",
+      "en": "{{3:1:0000}}As soon as they all got back safely, a\nwave of emotion washed over me.\nThank you. Thank you so much.\n{{3:1:0709}}I want you to have this.",
+      "tr": "{{3:1:0000}}Hepsi sağ salim dönünce içimi bir\nduygu seli kapladı.\nTeşekkürler. Çok ama çok teşekkürler.\n{{3:1:0709}}Bunu almanı istiyorum."
+    },
+    {
+      "label": "Npc_oasis004_120",
+      "en": "{{3:1:0910}}Sorry it's so small. Everyone chipped in\nfor it, but we're in the middle of\ntraveling, y'know?\n{{3:1:0000}}In a way, I'm kind of glad all of this\nhappened. It's helped me realize just\nhow important friendship is.\nOpening up to others might make you\nmore vulnerable, but it's also the only\nway to give your life any value.\n{{3:1:0700}}That said, caring for others is an\nemotional liability, so my friends and I\nhave all decided to part ways.\nNot really sure what the takeaway is\nhere...",
+      "tr": "{{3:1:0910}}Az olduğu için kusura bakma. Herkes\narada para topladı ama yolculuktayız\nsonuçta, anlarsın ya?\n{{3:1:0000}}Bir bakıma bunların yaşanmasına sevindim.\nDostluğun ne kadar önemli olduğunu\nanlamama yardımcı oldu.\nBaşkalarına kalbini açmak seni daha\nkırılgan yapabilir ama hayatına değer\nkatan tek şey de budur.\n{{3:1:0700}}Yine de başkalarını önemsemek duygusal\nbir yük olduğu için arkadaşlarımla\nyollarımızı ayırmaya karar verdik.\nBundan ne ders çıkarmak lazım ben de\npek emin değilim..."
+    },
+    {
+      "label": "near01",
+      "en": "My poor friends...",
+      "tr": "Zavallı arkadaşlarım..."
+    },
+    {
+      "label": "near02",
+      "en": "*snore*",
+      "tr": "*horultu*"
+    },
+    {
+      "label": "near03",
+      "en": "Oh, you're back!",
+      "tr": "Ah, geri geldin!"
+    },
+    {
+      "label": "near04",
+      "en": "{{4:1:2BCD}}C-come at me!",
+      "tr": "{{4:1:2BCD}}Ge-gelin bakalım!"
+    },
+    {
+      "label": "FR04_Talk_01",
+      "en": "{{3:1:0320}}It... {{5:0}}It's dangerous here!{{5:2}}\nG-g-g-{{5:0}}get back!{{5:2}}",
+      "tr": "{{3:1:0320}}Bu...{{5:0}} Burası tehlikeli!{{5:2}}\nGe-ge-ge-{{5:0}}geri çekil!{{5:2}}"
+    },
+    {
+      "label": "FR04_Talk_02",
+      "en": "{{3:1:0A0B}}Wh-what wonderful form!\nI've never seen anyone fight like that!\n\n{{3:1:0018}}My name is Oliff.\n\n\nI'm a decent fighter, but I was caught off\nguard while traveling with my friends...\n\nThe monsters vastly outnumbered us, so\nI thought it unwise to challenge them.\n\n{{3:1:030D}}I hate to think what would've happened\nhad you not shown up.\n\n{{3:1:0000}}By the Goddess, I'm grateful...{{1:10:030001CD}}",
+      "tr": "{{3:1:0A0B}}Ne-ne muazzam bir teknik!\nDaha önce böyle dövüşen kimseyi\ngörmedim!\n{{3:1:0018}}Adım Oliff.\n\n\nİyi bir dövüşçüyümdür ama arkadaşlarımla\nyolculuk ederken hazırlıksız yakalandım...\n\nCanavarlar sayıca bizden çok fazlaydı,\no yüzden onlara kafa tutmayı akıllıca\nbulmadım.\n{{3:1:030D}}Sen çıkagelmeseydin halim nice olurdu\ndüşünmek bile istemiyorum.\n\n{{3:1:0000}}Tanrıça aşkına, minnettarım...{{1:10:030001CD}}"
+    },
+    {
+      "label": "0003",
+      "en": "So...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "FR04_Talk_04",
+      "en": "{{3:1:0417}}Sesami is waiting for me?{{5:2}}\n\n\n{{3:1:0118}}Ah, I'm glad to hear he's safe.{{5:2}}\nI shall hurry off to the \nGerudo Canyon Stable where he waits.",
+      "tr": "{{3:1:0417}}Sesami beni mi bekliyor?{{5:2}}\n\n\n{{3:1:0118}}Ah, güvende olduğunu duyduğuma sevindim.{{5:2}}\nHemen onun beklediği Gerudo Kanyonu\nAhırı'na gideyim."
+    },
+    {
+      "label": "FR04_Talk_03",
+      "en": "{{3:1:000D}}I don't know if it's my relief at seeing\nSesami's face again, but I feel a bit weak\nin the knees.\nIt would seem that I still have much\ntraining to do.\n\n{{3:1:0504}}Especially if I ever hope to reach your\nlevel. I've never seen such\nswordsmanship!\n{{3:1:0000}}It was something straight from the tales\nof the legendary hero said to have saved\nHyrule during the Great Calamity!{{5:2}}\nThose dusty old legends are a hundred\nyears old, but here you are in the flesh!\nA modern-day hero!\n*ahem...* Excuse me for prattling on.\nI'll take my leave now. Thank you again.",
+      "tr": "{{3:1:000D}}Sesami'nin yüzünü tekrar görmenin\nrahatlamasından mıdır nedir, dizlerimin\nbağı çözüldü sanki.\nGörünüşe göre daha çok çalışmam\ngerekiyor.\n\n{{3:1:0504}}Özellikle de senin seviyene ulaşmayı\numuyorsam. Öyle bir kılıç ustalığı\nhiç görmemiştim!\n{{3:1:0000}}Büyük Felaket'te Hyrule'u kurtardığı\nsöylenen efsanevi kahramanın\nhikayelerinden fırlamış gibiydi!{{5:2}}\nO tozlu efsaneler yüz yıllık ama sen\nkanlı canlı karşımdasın! Çağımızın\nkahramanı!\n*öhöm...* Kusura bakma, çenem düştü.\nArtık müsaadeni isteyeyim. Tekrar\nteşekkürler."
+    },
+    {
+      "label": "FR04_Talk_05",
+      "en": "{{3:1:0018}}Your swordsmanship...\n\n\nIt was something straight from the tales\nof the legendary hero said to have saved\nHyrule during the Great Calamity!{{5:2}}\nThose dusty old legends are a hundred\nyears old, but here you are in the flesh!\nA modern-day hero!\n*ahem...* Excuse me for prattling on.\nI'll take my leave now. Thank you again.",
+      "tr": "{{3:1:0018}}Kılıç ustalığın...\n\n\nBüyük Felaket'te Hyrule'u kurtardığı\nsöylenen efsanevi kahramanın\nhikayelerinden fırlamış gibiydi!{{5:2}}\nO tozlu efsaneler yüz yıllık ama sen\nkanlı canlı karşımdasın! Çağımızın\nkahramanı!\n*öhöm...* Kusura bakma, çenem düştü.\nArtık müsaadeni isteyeyim. Tekrar\nteşekkürler."
+    },
+    {
+      "label": "near06",
+      "en": "{{4:1:0CCD}}BAH!",
+      "tr": "{{4:1:0CCD}}PEH!"
+    },
+    {
+      "label": "FR02_Talk_01",
+      "en": "{{3:1:020E}}Blasted monsters! Those pig-faced jerks\nare gonna get what they deserve!",
+      "tr": "{{3:1:020E}}Lanet canavarlar! O domuz suratlı\nalçaklar gününü görecek!"
+    },
+    {
+      "label": "FR02_Talk_02",
+      "en": "{{3:1:0004}}Thanks for the assist, pal. That could've\nbeen the end of me.\n\n{{3:1:0800}}Boy, I'm gonna be sore tomorrow.\nFilthy bottom-feeders...{{1:10:030001CD}}",
+      "tr": "{{3:1:0004}}Yardımın için sağ ol dostum. Yoksa\nişim bitmişti.\n\n{{3:1:0800}}Vay, yarın her yerim ağrıyacak.\nİğrenç yaratıklar...{{1:10:030001CD}}"
+    },
+    {
+      "label": "FR02_Talk_04",
+      "en": "{{3:1:0800}}So Sesami was kicking his feet up in the\nstable while I was being tortured by\nthose sorry sacks?!\nOh, I'm going to go give him a piece of\nmy mind, all right. A piece of my fist too!",
+      "tr": "{{3:1:0800}}Demek ben o sefil heriflerin elinde\neziyet çekerken Sesami ahırda ayaklarını\nuzatmış keyif çatıyordu ha?!\nGidip ağzının payını vereceğim.\nYumruğumun tadına da bakacak!"
+    },
+    {
+      "label": "FR02_Talk_03",
+      "en": "{{3:1:0004}}I was gonna yell at Sesami for leaving me\nto die, but as soon as he saw my face, he\nlooked like he was gonna start sobbing...\nI can't be mad at him for being scared.\nThat's just the way he is.",
+      "tr": "{{3:1:0004}}Beni ölüme terk ettiği için Sesami'ye\nbağıracaktım ama yüzümü görünce neredeyse\nhüngür hüngür ağlayacaktı...\nKorktuğu için ona kızamıyorum.\nHuyu böyle işte."
+    },
+    {
+      "label": "FR02_Talk_05",
+      "en": "{{3:1:0004}}I was gonna yell at Sesami for leaving me\nto die, but as soon as he saw my face, he\nlooked like he was gonna start sobbing...\nI can't be mad at him for being scared.\nThat's just the way he is.\n\n{{3:1:0700}}Anyway, thanks for the help. If I ever get\nthe chance to save you, I'll take it.",
+      "tr": "{{3:1:0004}}Beni ölüme terk ettiği için Sesami'ye\nbağıracaktım ama yüzümü görünce neredeyse\nhüngür hüngür ağlayacaktı...\nKorktuğu için ona kızamıyorum.\nHuyu böyle işte.\n\n{{3:1:0700}}Neyse, yardımın için sağ ol. Bir gün\nseni kurtarma fırsatım olursa hiç\ndüşünmem."
+    },
+    {
+      "label": "near07",
+      "en": "{{4:1:1DCD}}Sesami!",
+      "tr": "{{4:1:1DCD}}Sesami!"
+    },
+    {
+      "label": "FR03_Talk_01",
+      "en": "{{3:1:032A}}I guess this is where my story ends...\nGood-bye, Hyrule.\n\nIf only Sesami was here. He'd save me\nfor sure.",
+      "tr": "{{3:1:032A}}Hikayem burada bitiyor sanırım...\nElveda Hyrule.\n\nKeşke Sesami burada olsaydı. Beni\nkesin kurtarırdı."
+    },
+    {
+      "label": "FR03_Talk_02",
+      "en": "{{3:1:0415}}Huh? {{5:0}}I'm...{{5:2}}\n\n\n{{3:1:070A}}I'm alive?{{5:0}} But...the monsters...\nDid you get rid of them?",
+      "tr": "{{3:1:0415}}Ha?{{5:0}} Ben...{{5:2}}\n\n\n{{3:1:070A}}Hayatta mıyım?{{5:0}} Ama... canavarlar...\nOnları sen mi hakladın?"
+    },
+    {
+      "label": "FR03_Talk_04",
+      "en": "{{3:1:0700}}That's incredible!\nYOU'RE incredible!\n\nYou might even be braver than Sesami!{{1:10:030001CD}}",
+      "tr": "{{3:1:0700}}Bu inanılmaz!\nSEN inanılmazsın!\n\nSesami'den bile daha cesur olabilirsin!{{1:10:030001CD}}"
+    },
+    {
+      "label": "FR03_Talk_05",
+      "en": "{{3:1:0414}}Sesami...is waiting at the stable?\nHe didn't come to save me?\n\n{{3:1:0B06}}But he said he'd mastered the martial\narts. Did he...lie to me about that?{{5:2}}\nNah...this must be a misunderstanding.",
+      "tr": "{{3:1:0414}}Sesami... ahırda mı bekliyor?\nBeni kurtarmaya gelmedi mi?\n\n{{3:1:0B06}}Ama dövüş sanatlarında usta olduğunu\nsöylemişti. Bana... yalan mı söyledi?{{5:2}}\nYok canım... bir yanlış anlaşılma vardır."
+    },
+    {
+      "label": "FR03_Talk_03",
+      "en": "{{3:1:0B00}}I asked Sesami why he didn't come to\nsave me.\n\nHe spouted some garbage about the\n{{0:3:0000}}sword of legend{{0:3:FFFF}} in an attempt to dodge\nthe conversation.\n{{3:1:0000}}I guess Sesami is just a big wuss...",
+      "tr": "{{3:1:0B00}}Sesami'ye beni neden kurtarmaya\ngelmediğini sordum.\n\nKonuyu değiştirmek için {{0:3:0000}}efsanevi kılıç{{0:3:FFFF}}\nhakkında bir sürü saçmalık geveledi.\n\n{{3:1:0000}}Sesami meğer koca bir ödlekmiş..."
+    },
+    {
+      "label": "FR03_Talk_06",
+      "en": "{{3:1:0B00}}I asked Sesami why he didn't come to\nsave me.\n\nHe spouted some garbage about the\n{{0:3:0000}}sword of legend{{0:3:FFFF}} in an attempt to dodge\nthe conversation.\n{{3:1:0000}}I thought Sesami was a big wuss, but\nthen I realized that I'm the wussiest of\nall.\n{{3:1:0912}}Instead of trying to help myself out of\nthat mess, I cowered and waited for\nsomeone else to help me.\n{{3:1:0000}}That's why I've decided to split from the\ngroup. I need to stop relying on others\nto help me and help myself instead.\n{{3:1:0700}}And maybe once I learn to help myself,\nI'll be able to help others.{{5:2}}\nLike you helped me.",
+      "tr": "{{3:1:0B00}}Sesami'ye beni neden kurtarmaya\ngelmediğini sordum.\n\nKonuyu değiştirmek için {{0:3:0000}}efsanevi kılıç{{0:3:FFFF}}\nhakkında bir sürü saçmalık geveledi.\n\n{{3:1:0000}}Sesami'yi koca bir ödlek sanıyordum ama\nasıl en büyük ödleğin kendim olduğunu\nfark ettim.\n{{3:1:0912}}O beladan kendi başıma kurtulmaya\nçalışmak yerine sinip birinin beni\nkurtarmasını bekledim.\n{{3:1:0000}}Bu yüzden gruptan ayrılmaya karar\nverdim. Başkalarına bel bağlamayı\nbırakıp kendi ayaklarımın üstünde durmalıyım.\n{{3:1:0700}}Belki kendime yardım etmeyi öğrenince\nbaşkalarına da yardım edebilirim.{{5:2}}\nTıpkı senin bana ettiğin gibi."
+    },
+    {
+      "label": "near05",
+      "en": "{{4:1:1DCD}}I want to go home!",
+      "tr": "{{4:1:1DCD}}Eve gitmek istiyorum!"
+    },
+    {
+      "label": "FR01_Talk_01",
+      "en": "{{3:1:032A}}I can't take it anymore!\nPlease help me!",
+      "tr": "{{3:1:032A}}Artık dayanamıyorum!\nLütfen yardım et!"
+    },
+    {
+      "label": "FR01_Talk_02",
+      "en": "{{3:1:0012}}Wait...{{5:2}}\nAm I...saved?{{1:10:030001CD}}",
+      "tr": "{{3:1:0012}}Bir dakika...{{5:2}}\nKurtuldum... mu?{{1:10:030001CD}}"
+    },
+    {
+      "label": "FR01_Talk_04",
+      "en": "{{3:1:0800}}At least I'm safe now. No thanks to\nSesami.{{5:2}}\n\nAs soon as the monsters showed up,\nhe ran away as fast as he could and left\nus for dead.\n{{4:1:0CCD}}Who does that? Especially to a girl!\n\n\nHe's at the Gerudo Canyon Stable?{{5:2}}\nIf he thinks I'm going to forgive him for\nthis, he's got another thing coming!",
+      "tr": "{{3:1:0800}}En azından güvendeyim artık. Sesami'nin\nsayesinde değil tabii.{{5:2}}\n\nCanavarlar görünür görünmez tabanları\nyağlayıp bizi ölüme terk etti.\n\n{{4:1:0CCD}}Böyle şey yapılır mı? Hele bir kıza!\n\n\nGerudo Kanyonu Ahırı'nda mıymış?{{5:2}}\nOnu bunun için affedeceğimi sanıyorsa\nçok yanılıyor!"
+    },
+    {
+      "label": "FR01_Talk_03",
+      "en": "{{3:1:0B00}}Sesami is such a Cucco. If you hadn't\ncome along... *shudder*{{5:2}}\n\n{{3:1:0709}}Thanks so much.\n\n\n{{3:1:0000}}I had no idea traveling was so\ndangerous. There was nothing like this\nin the travel guidebook...\n{{3:1:0B00}}I guess you can't assume to know\nanything until you experience it for\nyourself.",
+      "tr": "{{3:1:0B00}}Sesami tam bir Cucco çıktı. Sen\ngelmeseydin... *ürperir*{{5:2}}\n\n{{3:1:0709}}Çok teşekkür ederim.\n\n\n{{3:1:0000}}Yolculuğun bu kadar tehlikeli olduğunu\nbilmiyordum. Gezi rehberinde böyle\nşeyler yazmıyordu...\n{{3:1:0B00}}İnsan bizzat yaşamadan hiçbir şeyi\nbilemiyor demek ki."
+    },
+    {
+      "label": "FR01_Talk_05",
+      "en": "{{3:1:0104}}If you hadn't come along...{{5:2}} *shudder*\nThanks for saving me.\n\n{{3:1:0B00}}I had no idea traveling was so\ndangerous. There was nothing like this\nin the travel guidebook...\n{{3:1:0000}}I guess you can't assume to know\nanything until you experience it for\nyourself.\nBut at least I've figured out that traveling\nisn't my thing.{{5:0}} I'm going to rest here\nawhile and then head back home.\n{{3:1:0709}}I get the feeling that going home isn't an\noption for you, so take care of yourself\nout there.",
+      "tr": "{{3:1:0104}}Sen gelmeseydin...{{5:2}} *ürperir*\nBeni kurtardığın için sağ ol.\n\n{{3:1:0B00}}Yolculuğun bu kadar tehlikeli olduğunu\nbilmiyordum. Gezi rehberinde böyle\nşeyler yazmıyordu...\n{{3:1:0000}}İnsan bizzat yaşamadan hiçbir şeyi\nbilemiyor demek ki.\n\nEn azından yolculuğun bana göre\nolmadığını anladım.{{5:0}} Burada biraz\ndinlenip eve döneceğim.\n{{3:1:0709}}Senin için eve dönmek pek bir seçenek\ndeğil gibi, o yüzden dışarıda kendine\niyi bak."
+    }
+  ]
+}

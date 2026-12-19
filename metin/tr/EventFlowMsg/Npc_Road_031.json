@@ -1,0 +1,415 @@
+{
+  "file": "EventFlowMsg/Npc_Road_031.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0001}}I sell bugs.{{5:1}} What? It's a living!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Böcek satıyorum.{{5:1}} Ne var? Ekmek parası!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}You all set?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Başka bir şey?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll buy.",
+      "tr": "Alayım."
+    },
+    {
+      "label": "0001",
+      "en": "Can I sell to you?",
+      "tr": "Sana satabilir miyim?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}Sounds good. See you.",
+      "tr": "{{3:1:0004}}Tamam. Görüşürüz."
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}Well, I'm still alive. {{5:0}}Guess that counts\nfor something.",
+      "tr": "{{3:1:0112}}Eh, hala hayattayım. {{5:0}}Bu da bir şeydir\nherhalde."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0B11}}And here I thought that might be\nthe end...",
+      "tr": "{{3:1:0B11}}Ben de sonum geldi sanmıştım..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0417}}Wow, look at you. {{5:0}}Nice \"moves.\"",
+      "tr": "{{3:1:0417}}Vay, sana bak. {{5:0}}Güzel \"hareketler.\""
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0109}}If a monster attacks and you don't run,\nwell... {{5:2}}You're not me, that's for sure.",
+      "tr": "{{3:1:0109}}Bir canavar saldırınca kaçmıyorsan...\n{{5:2}}Sen ben değilsin, o kesin."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0414}}Is my donkey OK? {{5:1}}What about my cargo?",
+      "tr": "{{3:1:0414}}Eşeğim iyi mi? {{5:1}}Peki ya yüküm?"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0112}}Yipes... {{5:0}}That could've gone better.",
+      "tr": "{{3:1:0112}}Eyvah... {{5:0}}Daha iyi geçebilirdi."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0911}}Now's my chance! {{5:1}}To run away, I mean.",
+      "tr": "{{3:1:0911}}İşte fırsat! {{5:1}}Kaçmak için yani."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:090C}}Ooog... {{5:1}}My donkey... {{5:1}}Is my donkey OK?",
+      "tr": "{{3:1:090C}}Ögh... {{5:1}}Eşeğim... {{5:1}}Eşeğim iyi mi?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030C}}I'm still too nervous to relax.",
+      "tr": "{{3:1:030C}}Rahatlayamayacak kadar gerginim hala."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:030C}}Why this? {{5:0}}Why now? {{5:0}}Why me?",
+      "tr": "{{3:1:030C}}Neden bu? {{5:0}}Neden şimdi? {{5:0}}Neden ben?"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}You saw me through alive.{{5:0}} I don't know if\nyou'd even want this, but it's yours.",
+      "tr": "{{3:1:0101}}Sağ salim kurtulmama yardım ettin.{{5:0}}\nİster misin bilmem ama senin olsun."
+    },
+    {
+      "label": "Near00",
+      "en": "I got both kinds here...",
+      "tr": "İki türü de var burada..."
+    },
+    {
+      "label": "Near01",
+      "en": "Anyone need some bugs?",
+      "tr": "Böcek lazım olan var mı?"
+    },
+    {
+      "label": "Near02",
+      "en": "Hot and cold bugs here!",
+      "tr": "Sıcak ve soğuk böcekler!"
+    },
+    {
+      "label": "Near03",
+      "en": "Bugs for sale! All kinds!",
+      "tr": "Satılık böcekler! Her türden!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:04CD}}Can't hurt to look.",
+      "tr": "{{4:1:04CD}}Bakmaktan zarar gelmez."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "You're selling that? I guess I can give\nyou {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Bunu mu satıyorsun? Karşılığında\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:02CD}}Great.{{5:0}} Was that all you wanted?",
+      "tr": "{{4:1:02CD}}Güzel.{{5:0}} İstediğin hepsi bu muydu?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:07CD}}*nod*",
+      "tr": "{{4:1:07CD}}*başını sallar*"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:07CD}}*nod* Thanks.",
+      "tr": "{{4:1:07CD}}*başını sallar* Sağ ol."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}Did you need something else?",
+      "tr": "{{4:1:02CD}}Başka bir şey lazım mıydı?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0FCD}}Too bad.",
+      "tr": "{{4:1:0FCD}}Yazık."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I buy anything.",
+      "tr": "Her şeyi alırım."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "If you have something to sell, don't hold\nout on me.",
+      "tr": "Satacak bir şeyin varsa saklama."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "What are you offering?",
+      "tr": "Ne teklif ediyorsun?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "Why not just show me?",
+      "tr": "Göstersene işte."
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "What did you want?",
+      "tr": "Ne istemiştin?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0FCD}}Sorry, {{5:0}}I'm out.",
+      "tr": "{{4:1:0FCD}}Kusura bakma, {{5:0}}kalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0FCD}}You can't afford that. {{5:0}}I'm running a shop,\nnot a charity.",
+      "tr": "{{4:1:0FCD}}Buna paran yetmez. {{5:0}}Dükkan işletiyorum,\nhayır kurumu değil."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0FCD}}You're out of room. {{5:1}}I can't sell you stuff\nyou can't carry.",
+      "tr": "{{4:1:0FCD}}Yerin kalmamış. {{5:1}}Taşıyamayacağın malı\nsatamam."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You're sure?{{1:4:7E157F150001}}",
+      "tr": "Emin misin?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Thanks.",
+      "tr": "{{4:1:02CD}}Sağ ol."
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:07CD}}OK. Thanks.",
+      "tr": "{{4:1:07CD}}Tamam. Sağ ol."
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:02CD}}We got both kinds of bugs here: warm\nAND cool.",
+      "tr": "{{4:1:02CD}}İki tür böcek de var bizde: ısıtan VE\nserinleten."
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:07CD}}Nice. Thanks.",
+      "tr": "{{4:1:07CD}}Güzel. Sağ ol."
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}I've got some darners...and that's\nabout it. {{5:0}}See for yourself.",
+      "tr": "{{4:1:02CD}}Biraz yusufçuğum var... hepsi bu. {{5:0}}\nKendin bak."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "How many were you thinking of selling?{{1:5:7C1584157F150002}}",
+      "tr": "Kaç tane satmayı düşünüyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0FCD}}Hmm, nah. {{5:1}}Nothing personal, I just don't\nthink I could flip it.",
+      "tr": "{{4:1:0FCD}}Hım, yok. {{5:1}}Kişisel algılama, bunu\nelden çıkarabileceğimi sanmıyorum."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0FCD}}I'm not going to buy clothes that you're\nstill wearing. {{5:0}}No merchant would...",
+      "tr": "{{4:1:0FCD}}Hala üstünde olan kıyafeti alacak\ndeğilim. {{5:0}}Hiçbir tüccar almaz..."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:02CD}}I hope you don't catch cold in this rain.{{5:1}}\nWould it help if I offered to sell you\na summerwing butterfly?",
+      "tr": "{{4:1:02CD}}Umarım bu yağmurda üşütmezsin.{{5:1}}\nSana yazkanat kelebeği satsam işine\nyarar mı?"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "How many you need?{{1:5:7E1583157F150002}}",
+      "tr": "Kaç tane lazım?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Only one? OK. That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Tek bir tane mi? Tamam. {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "ALL of them? OK. That'll be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "HEPSİNİ mi? Tamam. {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\neder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "So...all of them? Sure. I'll pay\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Yani... hepsi mi? Olur. {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nöderim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:07CD}}That's it. {{5:0}}I'm out. {{5:0}}Thanks for that.",
+      "tr": "{{4:1:07CD}}Bu kadar. {{5:0}}Tükendi. {{5:0}}Sağ ol."
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:02CD}}What can I say? You bought everything\nI had. {{5:1}}I could...pretend I still had some\nin stock? Yeah?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:02CD}}Ne diyeyim? Elimdeki her şeyi aldın.{{5:1}}\nHala stokta varmış gibi yapabilirim?\nOlur mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "One? Sure. That's {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "Bir tane mi? Olur. {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Alayım."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Gerud_00",
+      "en": "{{3:1:0011}}I'm turning back. {{5:0}}The {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}\nsands are murder on my feet, and my\ndonkey's too loaded down to ride.",
+      "tr": "{{3:1:0011}}Geri dönüyorum. {{5:0}}{{0:3:0200}}Gerudo Çölü'nün{{0:3:FFFF}}\nkumları ayaklarımı mahvediyor, eşeğim de\nbinemeyeceğim kadar yüklü."
+    },
+    {
+      "label": "MSG_Gerud_00_1",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}The {{0:3:0200}}Gerudo Desert {{0:3:FFFF}}sands are murder on\nmy feet, and my donkey's too loaded\ndown to ride.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0200}}Gerudo Çölü'nün{{0:3:FFFF}} kumları ayaklarımı\nmahvediyor, eşeğim de binemeyeceğim\nkadar yüklü."
+    },
+    {
+      "label": "MSG_Gerud_01",
+      "en": "{{3:1:0011}}The desert's scorching by day and\nfreezing at night.{{0:4}}Those Gerudo women are probably the\nonly ones prepared for both.",
+      "tr": "{{3:1:0011}}Çöl gündüz kavurucu, gece dondurucudur.{{0:4}}İkisine de hazırlıklı olan tek kişiler\nşu Gerudo kadınlarıdır herhalde."
+    },
+    {
+      "label": "MSG_Gerud_01_1",
+      "en": "{{3:1:0004}}The desert's scorching by day and\nfreezing at night. {{5:1}}You'd better be\nprepared for both!",
+      "tr": "{{3:1:0004}}Çöl gündüz kavurucu, gece dondurucudur.{{5:1}}\nİkisine de hazırlıklı olsan iyi olur!"
+    },
+    {
+      "label": "MSG_Gerud_02",
+      "en": "{{3:1:0011}}{{0:3:0200}}Gerudo Canyon Stable {{0:3:FFFF}}is a nice place\nand all, but are you going further into\nthe desert from here?\nBecause if so, you should make some\nelixirs to keep you both warm\nand cool.",
+      "tr": "{{3:1:0011}}{{0:3:0200}}Gerudo Kanyonu Ahırı{{0:3:FFFF}} güzel yer de,\nburadan çölün daha derinlerine mi\ngideceksin?\nÖyleyse hem ısıtan hem serinleten\niksirler yapmalısın."
+    },
+    {
+      "label": "MSG_Gerud_02_1",
+      "en": "{{3:1:0004}}You should make some elixirs to keep\nyou both warm and cool in the desert.",
+      "tr": "{{3:1:0004}}Çölde hem ısıtan hem serinleten\niksirler yapmalısın."
+    },
+    {
+      "label": "MSG_Gerud_03",
+      "en": "{{3:1:0011}}Got enough elixir for your trip into the\ndesert? Need any monster parts to\nmake more?\nThe daytime heat is much worse than the\nchill at night. {{5:0}}If you can only do one,\nI'd make some cooling elixir.",
+      "tr": "{{3:1:0011}}Çöl yolculuğun için yeterince iksirin\nvar mı? Daha fazla yapmak için canavar\nparçası lazım mı?\nGündüz sıcağı gece ayazından çok daha\nbeterdir. {{5:0}}Tek bir tane yapabileceksen\nserinletici iksir yap derim."
+    },
+    {
+      "label": "MSG_Gerud_03_1",
+      "en": "{{3:1:0004}}The daytime heat is much worse than\nthe chill at night. {{5:0}}If you can only do one,\nI'd make some cooling elixir.",
+      "tr": "{{3:1:0004}}Gündüz sıcağı gece ayazından çok daha\nbeterdir. {{5:0}}Tek bir tane yapabileceksen\nserinletici iksir yap derim."
+    },
+    {
+      "label": "MSG_Gerud_04",
+      "en": "{{3:1:0B11}}Careful... There's lots of monsters past \nthis point.{{5:0}} If they claim any more\ntravelers, my business is sunk.\n{{3:1:0001}}After all, what's a monster need with\nmy bugs? {{5:1}}Nah...{{5:0}} This is the end of the\nline for me.",
+      "tr": "{{3:1:0B11}}Dikkat et... Buradan ötede çok canavar\nvar.{{5:0}} Daha fazla gezgini harcarlarsa\nişim batar.\n{{3:1:0001}}Sonuçta canavar benim böceklerimi ne\nyapsın? {{5:1}}Yok...{{5:0}} Benim için yolun sonu\nburası."
+    },
+    {
+      "label": "MSG_Gerud_04_1",
+      "en": "{{3:1:0004}}I'm turning back. {{5:0}}Too many monsters\npast this point for my tastes.",
+      "tr": "{{3:1:0004}}Geri dönüyorum. {{5:0}}Buradan ötede bana\ngöre fazla canavar var."
+    },
+    {
+      "label": "RetMSG_Gerud_00",
+      "en": "{{3:1:0011}}The {{0:3:0200}}Kara Kara Bazaar {{0:3:FFFF}}just beyond the\n{{0:3:0200}}Gerudo Desert {{0:3:FFFF}}is an oasis packed with\nmerchants.\nToo much competition for me. {{5:1}}Plus I\ndon't wanna drag my donkey out there. {{5:1}}\nThe stables are more my speed.",
+      "tr": "{{3:1:0011}}{{0:3:0200}}Gerudo Çölü'nün{{0:3:FFFF}} hemen ötesindeki\n{{0:3:0200}}Kara Kara Pazarı{{0:3:FFFF}} tüccarlarla dolu bir\nvahadır.\nBana göre fazla rekabet var. {{5:1}}Üstelik\neşeğimi oraya sürüklemek istemiyorum.{{5:1}}\nAhırlar bana daha uygun."
+    },
+    {
+      "label": "RetMSG_Gerud_00_1",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}The {{0:3:0200}}Kara Kara Bazaar {{0:3:FFFF}}just beyond the\n{{0:3:0200}}Gerudo Desert {{0:3:FFFF}}is an oasis packed with\nmerchants.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0200}}Gerudo Çölü'nün{{0:3:FFFF}} hemen ötesindeki\n{{0:3:0200}}Kara Kara Pazarı{{0:3:FFFF}} tüccarlarla dolu bir\nvahadır."
+    },
+    {
+      "label": "RetMSG_Gerud_01",
+      "en": "{{3:1:0011}}Bound for the desert? Did you stock up\non medicine?{{0:4}}Did you know you can make an elixir\nthat keeps you warm or cool with just\na few bugs and monster parts?",
+      "tr": "{{3:1:0011}}Çöle mi gidiyorsun? İlaç stokladın mı?{{0:4}}Sadece birkaç böcek ve canavar parçasıyla\nseni ısıtan ya da serinleten iksir\nyapabileceğini biliyor muydun?"
+    },
+    {
+      "label": "RetMSG_Gerud_01_1",
+      "en": "{{3:1:0004}}Did you know you can make an elixir\nthat keeps you warm or cool with just\na few bugs and monster parts?",
+      "tr": "{{3:1:0004}}Sadece birkaç böcek ve canavar parçasıyla\nseni ısıtan ya da serinleten iksir\nyapabileceğini biliyor muydun?"
+    },
+    {
+      "label": "RetMSG_Gerud_02",
+      "en": "{{3:1:0011}}Are you REALLY ready to cross the\ndesert?{{5:1}} If not, you should stock up on\nelixir.\nYou can make some that warm you up\nor cool you down while taking a break\nright here at the stable. {{5:0}}Try it.",
+      "tr": "{{3:1:0011}}Çölü geçmeye GERÇEKTEN hazır mısın?{{5:1}}\nDeğilsen iksir depolamalısın.\n\nBurada ahırda mola verirken seni ısıtan\nya da serinleten iksir yapabilirsin. {{5:0}}\nDene bakalım."
+    },
+    {
+      "label": "RetMSG_Gerud_02_1",
+      "en": "{{3:1:0004}}You can make an elixir that warms you\nup or cools you down while taking a\nbreak right here at the stable. {{5:0}}Try it.",
+      "tr": "{{3:1:0004}}Burada ahırda mola verirken seni ısıtan\nya da serinleten iksir yapabilirsin. {{5:0}}\nDene bakalım."
+    },
+    {
+      "label": "RetMSG_Gerud_03",
+      "en": "{{3:1:0011}}If you're planning a trip through the\ndesert by day, you'll need an elixir to\ncool you off.\nAt night, it's a different story. {{5:0}}That's\nwhen you need some warming tonic.{{0:4}}Either one just takes a few bugs and\nsome monster parts.",
+      "tr": "{{3:1:0011}}Gündüz çölden geçmeyi planlıyorsan\nserinletici bir iksire ihtiyacın olacak.\n\nGece ise bambaşka. {{5:0}}O zaman da ısıtan\nbir iksir gerekir.{{0:4}}İkisi için de sadece birkaç böcek ve\ncanavar parçası yeterli."
+    },
+    {
+      "label": "RetMSG_Gerud_03_1",
+      "en": "{{3:1:0004}}There are elixirs that can warm you up\nand elixirs that can cool you down.{{0:4}}Either one just takes a few bugs and\nsome monster parts.",
+      "tr": "{{3:1:0004}}Seni ısıtan iksirler de var, serinleten\niksirler de.{{0:4}}İkisi için de sadece birkaç böcek ve\ncanavar parçası yeterli."
+    },
+    {
+      "label": "RetMSG_Gerud_04",
+      "en": "{{3:1:0004}}You'll need some of my bugs if you have\na long trip planned.{{0:4}}Why, you ask? {{5:1}}Good question. {{5:0}}They're\nimportant ingredients in the elixirs\nyou need to survive harsh climates.",
+      "tr": "{{3:1:0004}}Uzun bir yolculuk planlıyorsan benim\nböceklerimden lazım olacak.{{0:4}}Neden mi? {{5:1}}Güzel soru. {{5:0}}Sert iklimlerde\nhayatta kalmak için gereken iksirlerin\nönemli malzemeleridir."
+    },
+    {
+      "label": "RetMSG_Gerud_04_1",
+      "en": "{{3:1:0004}}Bugs are important ingredients in the\nelixirs you need to survive the desert\nclimate.",
+      "tr": "{{3:1:0004}}Böcekler, çöl ikliminde hayatta kalmak\niçin gereken iksirlerin önemli\nmalzemeleridir."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0011}}I'd like to travel the desert to sell my\nwares, but I haven't found a pack animal\nyet that won't get stuck in the sand.",
+      "tr": "{{3:1:0011}}Mallarımı satmak için çölü gezmek\nisterdim ama kumda batmayan bir yük\nhayvanı bulamadım henüz."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/Npc_Goron_Camp003.msbt",
+  "entries": [
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:032B}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}\n\n\nYou really are somethin' else...\nI gotta try harder... A lot harder...",
+      "tr": "{{3:1:032B}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}\n\n\nSen gerçekten bambaşkasın...\nDaha çok çabalamalıyım... Çok daha fazla..."
+    },
+    {
+      "label": "Talk_50",
+      "en": "{{3:1:0610}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}I couldn't win the {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}}...\nBut you beat the {{0:3:0000}}contest of ultimate\nendurance{{0:3:FFFF}}, so ya may stand a chance.",
+      "tr": "{{3:1:0610}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Ben {{0:3:0000}}Yürek Sınamasını{{0:3:FFFF}} kazanamadım...\nAma sen {{0:3:0000}}nihai dayanıklılık yarışmasını{{0:3:FFFF}}\ngeçtin, yani şansın olabilir."
+    },
+    {
+      "label": "Talk_60",
+      "en": "{{3:1:0610}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}I couldn't win the {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}},\nso I really have no right to say this,\nbut I...\nWell, I think you should try it for yourself\nwhenever ya think you're ready.",
+      "tr": "{{3:1:0610}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Ben {{0:3:0000}}Yürek Sınamasını{{0:3:FFFF}} kazanamadım,\no yüzden bunu söylemeye pek hakkım yok\nama...\nBence hazır olduğunu düşündüğün zaman\ngidip kendin denemelisin."
+    },
+    {
+      "label": "Talk_70",
+      "en": "{{3:1:0610}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}You really are somethin' else!\nNothin' but respect, my brother!\n\nOK, that tears it.{{5:0}} I'm gonna try to beat\nthe Gut Check Challenge{{0:3:0000}} {{0:3:FFFF}}too!\n\n{{0:2:5000}}I mean, I will tomorrow... Maybe...{{0:2:6400}}",
+      "tr": "{{3:1:0610}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Sen gerçekten bambaşkasın!\nSaygım sonsuz kardeşim!\n\nTamam, bıçak kemiğe dayandı.{{5:0}} Ben de\nYürek Sınamasını{{0:3:0000}} {{0:3:FFFF}}geçmeyi deneyeceğim!\n\n{{0:2:5000}}Yani yarın deneyeceğim... Belki...{{0:2:6400}}"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_NorthHatelHatago002.msbt",
+  "entries": [
+    {
+      "label": "0002",
+      "en": "I have to go.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "0003",
+      "en": "What's the matter?",
+      "tr": "Sorun ne?"
+    },
+    {
+      "label": "0004",
+      "en": "Directions?",
+      "tr": "Yol tarifi mi?"
+    },
+    {
+      "label": "0005",
+      "en": "What's to the east?",
+      "tr": "Doğuda ne var?"
+    },
+    {
+      "label": "0006",
+      "en": "What's to the west?",
+      "tr": "Batıda ne var?"
+    },
+    {
+      "label": "0007",
+      "en": "What's to the north?",
+      "tr": "Kuzeyde ne var?"
+    },
+    {
+      "label": "0008",
+      "en": "Yeah.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0009",
+      "en": "No, thanks...",
+      "tr": "Hayır, sağ ol..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Zzz...",
+      "tr": "{{3:1:0000}}Zzz..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}My older brothers Izra and Yolero play\nall day long, but I have to stay here and\ngive directions.{{1:10:040001CD}}",
+      "tr": "{{3:1:0000}}Ağabeylerim Izra ve Yolero bütün gün\noyun oynuyor ama ben burada kalıp yol\ntarifi vermek zorundayım.{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0900}}Hah...{{1:10:030001CD}}",
+      "tr": "{{3:1:0900}}Hah...{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Yeah.{{5:2}} Chapter four, article nine of the \nStable Association Regulations states:\n\n\"Each stable must have personnel\nready to give directions to visitors\nat all times.\"\n{{3:1:0900}}And somehow I got stuck with this dumb\njob instead of playing like my brothers.\n\n{{3:1:0000}}I guess that's what I get for being the\nonly person at Wetland Stable with a\ngrasp on geography...",
+      "tr": "{{3:1:0004}}Evet.{{5:2}} Ahır Birliği Yönetmeliği'nin\ndördüncü bölüm dokuzuncu maddesi der ki:\n\n\"Her ahırda ziyaretçilere her an yol\ntarifi verecek bir görevli bulunmak\nzorundadır.\"\n{{3:1:0900}}Ağabeylerim gibi oynamak varken bu\nsaçma iş de benim başıma kaldı.\n\n{{3:1:0000}}Sulak Alan Ahırı'nda coğrafyadan\nanlayan tek kişi olmanın cezası bu\nherhalde..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0012}}OK, let's get this over with.\nWhat do you want to know about the\nsurrounding area?{{1:8:050000000600000007000000020000000003}}",
+      "tr": "{{3:1:0012}}Tamam, aradan çıkaralım şu işi.\nÇevre hakkında ne bilmek istiyorsun?{{1:8:050000000600000007000000020000000003}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}All right. Next.{{1:8:050000000600000007000000020000000003}}",
+      "tr": "{{3:1:0000}}Tamam. Sıradaki.{{1:8:050000000600000007000000020000000003}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}You want to know what's south of\nhere?{{1:8:FFFF0000FFFF000008000000090000000003}}",
+      "tr": "{{3:1:0000}}Buranın güneyinde ne olduğunu mu\nmerak ediyorsun?{{1:8:FFFF0000FFFF000008000000090000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Me too,{{5:0}} but I never get to leave this\nstable.{{5:1}} If you really want to know, you\nshould go ask at {{0:3:0200}}Riverside Stable{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Ben de,{{5:0}} ama bu ahırdan hiç\nçıkamıyorum.{{5:1}} Gerçekten bilmek istiyorsan\ngidip {{0:3:0200}}Nehir Kenarı Ahırı'na{{0:3:FFFF}} sor."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}My life is a joke.",
+      "tr": "{{3:1:0000}}Hayatım tam bir şaka."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Zora's Domain.{{5:2}}\nThat's about it.",
+      "tr": "{{3:1:0000}}Zora Diyarı.{{5:2}}\nHepsi bu kadar."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Great question, Mr. Perceptive.\nHyrule Castle.\n\n{{4:1:02CD}}There's a hidden escape route from\nHyrule Castle called the {{0:3:0000}}East Passage{{0:3:FFFF}}.\n\nI hear it leads directly into the castle.\nIt was made for the old royal family\nthough, so who knows if it's still usable.",
+      "tr": "{{3:1:0000}}Harika soru, Bay Dikkatli.\nHyrule Kalesi.\n\n{{4:1:02CD}}Hyrule Kalesi'nden {{0:3:0000}}Doğu Geçidi{{0:3:FFFF}}\ndenen gizli bir kaçış yolu var.\n\nDoğrudan kalenin içine çıkıyormuş.\nEski kraliyet ailesi için yapılmış tabii,\nhala kullanılabilir mi kim bilir."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}You know—{{0:3:0200}}Death Mountain{{0:3:FFFF}} and some\nother junk. ",
+      "tr": "{{3:1:0000}}Bilirsin işte... {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} falan\nfilan."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}See you around...",
+      "tr": "{{3:1:0000}}Görüşürüz..."
+    }
+  ]
+}

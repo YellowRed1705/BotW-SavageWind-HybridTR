@@ -1,0 +1,25 @@
+{
+  "file": "DemoMsg/Demo701_0.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{4:2:100041006300740069007600610074006500}}Authenticating...",
+      "tr": "{{4:2:100041006300740069007600610074006500}}Doğrulanıyor..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{4:2:100041006300740069007600610074006500}}Sheikah Slate confirmed.",
+      "tr": "{{4:2:100041006300740069007600610074006500}}Sheikah Tableti doğrulandı."
+    },
+    {
+      "label": "talk02",
+      "en": "Hold the {{0:3:0200}}Sheikah Slate{{0:3:FFFF}} up to the\npedestal. {{1:0:69000000}}That will show you the way.{{1:0:8E000000}}",
+      "tr": "{{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}} kaideye yaklaştır.\n{{1:0:69000000}}Bu sana yolu gösterecektir.{{1:0:8E000000}}"
+    },
+    {
+      "label": "OP_DRC05",
+      "en": "{{1:3:B2010000}}Link...{{1:0:3C000000}} You are the light—{{1:0:3C000000}}our light—{{1:0:3C000000}}that\nmust shine upon Hyrule once again.{{1:0:7D000000}}\nNow, go...",
+      "tr": "{{1:3:B2010000}}Link...{{1:0:3C000000}} Sen o ışıksın-{{1:0:3C000000}}bizim ışığımızsın-{{1:0:3C000000}}\nHyrule'un üzerine yeniden doğacak olan.{{1:0:7D000000}}\nŞimdi, git..."
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "file": "EventFlowMsg/Npc_Road_030.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}The emporium is open! Come one, come\nall! All the little bits and bobs you need\nto spice up your dishes!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Dükkan açıldı! Buyurun, gelin! Yemeklerini\nşenlendirecek her türlü malzeme burada!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}And will that be all for you, or can I\ninterest you in something else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Hepsi bu kadar mı, yoksa başka bir\nşeyle ilgilenir misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "What have you got?",
+      "tr": "Elinde ne var?"
+    },
+    {
+      "label": "0001",
+      "en": "Look what I've got.",
+      "tr": "Bendekilere bak."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}Please visit again!",
+      "tr": "{{3:1:0004}}Yine beklerim!"
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:010B}}I'm still kicking!{{5:0}} Thanks mostly to you.",
+      "tr": "{{3:1:010B}}Hala ayaktayım!{{5:0}} Büyük ölçüde sayende."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}Scared? Me?{{5:0}} Never!",
+      "tr": "{{3:1:010B}}Korkmak mı? Ben mi?{{5:0}} Asla!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}Whew... {{5:0}}I feel like a cat on his ninth life!",
+      "tr": "{{3:1:010B}}Oh...{{5:0}} Dokuz canlı kedi gibi hissettim!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}The surefire answer for not getting killed\nby monsters is to run far, far away!",
+      "tr": "{{3:1:010B}}Canavarlara yem olmamanın en kesin\nyolu olabildiğince uzağa kaçmaktır!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0109}}If I have to have something pounce on\nme, why couldn't it be a lady?!",
+      "tr": "{{3:1:0109}}İlla üstüme bir şey atlayacaksa niye\ngüzel bir hanım değil de canavar?!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0101}}The only thing scarier than monsters...{{5:1}}{{4:1:07CD}}\nare those Gerudo ladies!",
+      "tr": "{{3:1:0101}}Canavarlardan daha korkutucu tek şey...{{5:1}}{{4:1:07CD}}\nşu Gerudo hanımları!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Monsters all clear?{{5:1}} Then now's the time\nto beat feet!",
+      "tr": "{{3:1:0900}}Canavarlar temizlendi mi?{{5:1}} O zaman\ntabanları yağlama vakti!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Ouch! {{5:1}}That stung, but not as bad as\nmy pride after asking out a Gerudo.",
+      "tr": "{{3:1:0900}}Ah!{{5:1}} Canımı yaktı ama bir Gerudo'ya\nçıkma teklif edip reddedilince kırılan\ngururum kadar değil."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Might be time to think about adjusting\nmy travel plans...",
+      "tr": "{{3:1:032A}}Yolculuk planlarımı gözden geçirme\nvakti geldi galiba..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}So you deal with monsters often,\ndo you? {{5:1}}I bet a man like you could\nuse some of my food supplies!",
+      "tr": "{{3:1:032A}}Canavarlarla sık sık uğraşıyorsun,\ndeğil mi?{{5:1}} Senin gibi bir adamın benim\nerzaklarıma ihtiyacı vardır!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}Good save! {{5:0}}I'll give you a little bonus\nfor that one!",
+      "tr": "{{3:1:0101}}İyi kurtardın!{{5:0}} Bunun için sana küçük\nbir ikramiye vereyim!"
+    },
+    {
+      "label": "Near00",
+      "en": "Don't be shy, ladies...",
+      "tr": "Utanmayın hanımlar..."
+    },
+    {
+      "label": "Near01",
+      "en": "Gerudo ladies... Whew!",
+      "tr": "Gerudo hanımları... Of!"
+    },
+    {
+      "label": "Near02",
+      "en": "What do Gerudo want?",
+      "tr": "Gerudolar ne ister ki?"
+    },
+    {
+      "label": "Near03",
+      "en": "They'll ALL come running!",
+      "tr": "HEPSİ koşa koşa gelecek!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}What have you got for me?",
+      "tr": "{{4:1:02CD}}Bana ne getirdin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "I'd pay {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} for that.{{1:4:7C157D150001}}",
+      "tr": "Buna {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Thanks! Was that all, or is there more?",
+      "tr": "{{4:1:09CD}}Sağ ol! Hepsi bu mu, devamı var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Thanks a bundle!",
+      "tr": "{{4:1:09CD}}Çok teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:07CD}}Thanks!",
+      "tr": "{{4:1:07CD}}Sağ ol!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:08CD}}I appreciate your business!",
+      "tr": "{{4:1:08CD}}Alışverişin için minnettarım!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ACD}}What a shame!",
+      "tr": "{{4:1:0ACD}}Ne yazık!"
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "If you have stuff to unload, go ahead and\nshow me!",
+      "tr": "Elden çıkaracağın eşyalar varsa göster!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Gonna sell me something?",
+      "tr": "Bana bir şey mi satacaksın?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'm interested in seeing what you've got\nfor sale.",
+      "tr": "Satılık neyin var merak ediyorum."
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "Which one did you want?",
+      "tr": "Hangisini istedin?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ACD}}Sorry, but I'm fresh out of that one!",
+      "tr": "{{4:1:0ACD}}Kusura bakma, ondan hiç kalmadı!"
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0ACD}}No rupees, no sale!{{5:0}} I'm here to sell\nmy wares not to fool around!",
+      "tr": "{{4:1:0ACD}}Rupi yoksa satış da yok!{{5:0}} Burada mal\nsatmaya geldim, oyalanmaya değil!"
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ACD}}Your pouch looks full.{{5:1}} There must be a\nfew things in there you don't need,\nright? {{5:0}}Go ahead, clear them out!",
+      "tr": "{{4:1:0ACD}}Çantan dolu görünüyor.{{5:1}} İçinde işine\nyaramayan birkaç şey vardır, değil mi?{{5:0}}\nHadi, temizle onları!"
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You all set with that?{{1:4:7E157F150001}}",
+      "tr": "Bunda karar kıldın mı?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:08CD}}Thanks a bundle!",
+      "tr": "{{4:1:08CD}}Çok teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:08CD}}Thanks a bundle!",
+      "tr": "{{4:1:08CD}}Çok teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}Thanks a heap!",
+      "tr": "{{4:1:09CD}}Çok sağ olasın!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Thanks a heap!",
+      "tr": "{{4:1:09CD}}Çok sağ olasın!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}This is all I got right at the moment.",
+      "tr": "{{4:1:02CD}}Şu an elimdekilerin hepsi bu."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "And how many of those are you looking\nto unload?{{1:5:7C1584157F150002}}",
+      "tr": "Peki bunlardan kaç tanesini elden\nçıkarmak istiyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "The whole shebang will be...{{5:1}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. How's that grab you?{{1:4:7C157D150001}}",
+      "tr": "Hepsi birden...{{5:1}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\neder. Nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ACD}}Aw, I wouldn't part you with that!",
+      "tr": "{{4:1:0ACD}}Yok, seni bundan ayıramam!"
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ECD}}I'm not gonna buy the clothes off your\nback!{{5:0}} What do you take me for?",
+      "tr": "{{4:1:0ECD}}Üstündeki kıyafetleri alacak değilim!{{5:0}}\nBeni ne sandın?"
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:09CD}}Tell you what, {{5:0}}for being such a trooper\nand coming to shop in this weather, I'll\nalso sell you this {{0:3:0200}}energetic rhino beetle{{0:3:FFFF}}!",
+      "tr": "{{4:1:09CD}}Bak ne diyeceğim,{{5:0}} bu havada alışverişe\ngeldiğin için sana şu {{0:3:0200}}canlı gergedan\nböceğini{{0:3:FFFF}} de satayım!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "The whole shebang will be...{{5:1}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. How's that grab you?{{1:4:7C157D150001}}",
+      "tr": "Hepsi birden...{{5:1}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\neder. Nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Oh, yeah? How many?{{1:5:7E1583157F150002}}",
+      "tr": "Öyle mi? Kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one, huh? {{5:0}}How about\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nuygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "All of them? Really? In that case...\nHow about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi? Cidden mi? O zaman...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "So {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}? In that case... How about\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi? O zaman...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}That's all of it. Thanks for the business!",
+      "tr": "{{4:1:09CD}}Hepsi bitti. Alışveriş için sağ ol!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:09CD}}I'm all cleaned out!{{5:0}} Thanks for all your\nbusiness. {{5:1}}Do you...want to look at what\nI'll be stocking up on soon?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:09CD}}Dükkan tamtakır!{{5:0}} Alışveriş için sağ ol.{{5:1}}\nYakında neler getireceğime göz atmak\nister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "Just one, huh? {{5:0}}That'll run you\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} Sana\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Gerud_00",
+      "en": "{{3:1:010B}}I wish I could get closer to one of these\nGerudo ladies. {{5:1}}Not for anything bad,\nI mean! {{5:0}}Just as a business partner!\n{{3:1:0001}}That's the whole reason I came, only to\nfind out that men aren't allowed in town.{{5:1}}\nFigures, don't it?",
+      "tr": "{{3:1:010B}}Keşke şu Gerudo hanımlarından biriyle\nyakınlaşabilsem.{{5:1}} Kötü niyetle değil\nyani!{{5:0}} Sadece iş ortağı olarak!\n{{3:1:0001}}Ta buralara bunun için geldim, meğer\nkasabaya erkek almıyorlarmış.{{5:1}}\nŞansıma tüküreyim, değil mi?"
+    },
+    {
+      "label": "MSG_Gerud_00_1",
+      "en": "{{3:1:0000}}I came all this way to get to know these\nGerudo ladies better...{{5:1}}only to find out\nthat they don't let men in town.",
+      "tr": "{{3:1:0000}}Gerudo hanımlarını daha yakından tanımak\niçin bunca yol geldim...{{5:1}} meğer kasabaya\nerkek almıyorlarmış."
+    },
+    {
+      "label": "MSG_Gerud_01",
+      "en": "{{3:1:0002}}Didja get a load of that giant stompy\nmonster? {{5:0}}Who'd brave the desert with\nthat thing around?\n{{3:1:0109}}On the other hand... {{5:1}}I GOTTA get to\nknow these Gerudo ladies better!{{0:4}}Think I'll just chance it and make a mad\ndash for town!",
+      "tr": "{{3:1:0002}}Şu koca güm güm yürüyen canavarı\ngördün mü?{{5:0}} O varken çöle kim çıkar?\n\n{{3:1:0109}}Öte yandan...{{5:1}} Şu Gerudo hanımlarını\nTANIMAM LAZIM!{{0:4}}Şansımı deneyip kasabaya doğru son sürat\nkoşacağım galiba!"
+    },
+    {
+      "label": "MSG_Gerud_01_1",
+      "en": "{{3:1:0000}}Truth be told, I'm too scared to go into\nthe desert. {{5:1}}Maybe I'll just make a mad\ndash for town so I can meet the ladies!",
+      "tr": "{{3:1:0000}}Doğrusunu istersen çöle girmeye çok\nkorkuyorum.{{5:1}} Belki hanımlarla tanışmak\niçin kasabaya doğru koşarım!"
+    },
+    {
+      "label": "MSG_Gerud_02",
+      "en": "{{3:1:070A}}Kicking back in the {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}},\nmaking small talk with the lovely\nGerudo... Good times, good times.\n{{3:1:0001}}Hey, don't get me wrong! {{5:0}}It's all part of\nthe job! {{5:0}}You have to make friends to\nmake money. {{5:1}}Want some apples?",
+      "tr": "{{3:1:070A}}{{0:3:0200}}Kara Kara Çarşısı'nda{{0:3:FFFF}} keyif çatıp\ngüzel Gerudolarla sohbet etmek...\nGüzel günler, güzel günler.\n{{3:1:0001}}Hey, yanlış anlama!{{5:0}} Hepsi işin parçası!{{5:0}}\nPara kazanmak için dost edinmek gerek.{{5:1}}\nElma ister misin?"
+    },
+    {
+      "label": "MSG_Gerud_02_1",
+      "en": "{{3:1:0100}}Nothing like a line of work that lets you\nmake small talk with Gerudo ladies.",
+      "tr": "{{3:1:0100}}Gerudo hanımlarıyla sohbet etmeni\nsağlayan bir işten daha iyisi yok."
+    },
+    {
+      "label": "MSG_Gerud_03",
+      "en": "{{3:1:010B}}They sure make these Gerudo ladies tall,\ndon't they? What a bunch of beauts!{{5:1}}\n{{3:1:0001}}{{0:2:5000}}Now if they'd just let me move into {{0:3:0200}}Gerudo Town{{0:3:FFFF}}...{{0:2:6400}}",
+      "tr": "{{3:1:010B}}Bu Gerudo hanımları ne uzun boylu,\ndeğil mi? Hepsi birbirinden güzel!{{5:1}}\n{{3:1:0001}}{{0:2:5000}}Ah bir de {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} taşınmama izin verseler...{{0:2:6400}}"
+    },
+    {
+      "label": "MSG_Gerud_03_1",
+      "en": "{{3:1:010B}}Fine-looking ladies, these Gerudo, every\nlast one of them. {{3:1:0001}}{{0:2:5000}}It's a crying shame they\nwon't let me move into their town...{{0:2:6400}}",
+      "tr": "{{3:1:010B}}Her biri ayrı güzel bu Gerudoların.\n{{3:1:0001}}{{0:2:5000}}Kasabalarına taşınmama izin vermemeleri\nne büyük kayıp...{{0:2:6400}}"
+    },
+    {
+      "label": "MSG_Gerud_04",
+      "en": "{{3:1:0109}}I wish more of those Gerudo ladies would\ncome by this stable! {{5:1}}{{3:1:0001}}{{0:2:5000}}I have so many apples\nfor them...apples and love...{{0:2:6400}}",
+      "tr": "{{3:1:0109}}Keşke bu ahıra daha çok Gerudo hanımı\nuğrasa!{{5:1}} {{3:1:0001}}{{0:2:5000}}Onlara verecek o kadar çok elmam\nvar ki... elma ve sevgi...{{0:2:6400}}"
+    },
+    {
+      "label": "MSG_Gerud_04_1",
+      "en": "{{3:1:0B10}}I hope we'll see more and more Gerudo\nladies come visit this place...",
+      "tr": "{{3:1:0B10}}Umarım buraya daha fazla Gerudo\nhanımı uğrar..."
+    },
+    {
+      "label": "RetMSG_Gerud_00",
+      "en": "{{3:1:0B10}}{{0:2:5000}}There must be some way in...{{0:4}}{{3:1:0415}}{{0:2:6400}}Oh!{{5:0}} Don't mind me, ha ha!{{5:1}} I wasn't\ntalking to nobody about nothing!",
+      "tr": "{{3:1:0B10}}{{0:2:5000}}İçeri girmenin bir yolu olmalı...{{0:4}}{{3:1:0415}}{{0:2:6400}}Oh!{{5:0}} Bana aldırma, haha!{{5:1}} Kimseye\nhiçbir şey demiyordum!"
+    },
+    {
+      "label": "RetMSG_Gerud_00_1",
+      "en": "{{3:1:0B10}}{{0:2:5000}}There has to be SOME way in there...{{0:4}}{{3:1:0001}}{{0:2:6400}}Whoa! {{5:0}}Just thinking out loud. {{5:1}}Don't\nmind me.",
+      "tr": "{{3:1:0B10}}{{0:2:5000}}İçeri girmenin BİR yolu olmalı...{{0:4}}{{3:1:0001}}{{0:2:6400}}Eyvah!{{5:0}} Sesli düşünüyordum.{{5:1}}\nBana aldırma."
+    },
+    {
+      "label": "RetMSG_Gerud_01",
+      "en": "{{3:1:0B10}}That old {{0:3:0200}}Divine Beast{{0:3:FFFF}} makes the road\nbetween {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}} and\n{{0:3:0200}}Gerudo Town {{0:3:FFFF}}a dangerous place.\n{{3:1:0001}}But I'm too keen on getting to know\nthose Gerudo ladies to let that stop me!{{5:0}}\nI'll dash right on through the desert!",
+      "tr": "{{3:1:0B10}}O koca {{0:3:0200}}İlahi Canavar{{0:3:FFFF}}, {{0:3:0200}}Kara Kara Çarşısı{{0:3:FFFF}}\nile {{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}} arasındaki yolu\ntehlikeli hale getiriyor.\n{{3:1:0001}}Ama Gerudo hanımlarıyla tanışmaya o\nkadar hevesliyim ki bu beni durduramaz!{{5:0}}\nÇölü koşa koşa geçeceğim!"
+    },
+    {
+      "label": "RetMSG_Gerud_01_1",
+      "en": "{{3:1:0B10}}I get nervous thinking of that {{0:3:0200}}Divine\nBeast{{0:3:FFFF}} roaming around. {{5:1}}But {{0:3:0200}}Gerudo Town{{0:3:FFFF}}\nis just past it... {{5:0}}How can I say no?",
+      "tr": "{{3:1:0B10}}Etrafta dolaşan o {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}}\ndüşününce geriliyorum.{{5:1}} Ama {{0:3:0200}}Gerudo\nKasabası{{0:3:FFFF}} hemen ötesinde...{{5:0}} Nasıl\nhayır diyeyim?"
+    },
+    {
+      "label": "RetMSG_Gerud_01_2",
+      "en": "{{3:1:0B10}}The desert's just monsters and bad\nsandstorms through and through. {{5:0}}They\ncall it a wasteland for a reason.\n{{3:1:0001}}But what else is a man supposed to do\nif he wants to meet Gerudo ladies?{{5:1}}\nWasteland, here I come!",
+      "tr": "{{3:1:0B10}}Çöl baştan sona canavar ve kum fırtınası\ndolu.{{5:0}} Boşuna çorak diyar dememişler.\n\n{{3:1:0001}}Ama Gerudo hanımlarıyla tanışmak\nisteyen bir adam başka ne yapsın?{{5:1}}\nÇorak diyar, ben geliyorum!"
+    },
+    {
+      "label": "RetMSG_Gerud_01_3",
+      "en": "{{3:1:0B10}}The desert's rough going, no two ways\nabout it, but what else is a man to do if\nhe wants to meet Gerudo ladies?",
+      "tr": "{{3:1:0B10}}Çöl zorlu, orası kesin ama Gerudo\nhanımlarıyla tanışmak isteyen bir adam\nbaşka ne yapsın?"
+    },
+    {
+      "label": "RetMSG_Gerud_02",
+      "en": "{{0:3:0200}}{{3:1:010B}}Kara Kara Bazaar {{0:3:FFFF}}is brimming with\nGerudo ladies! {{5:0}}I get antsy just thinking\nabout them!\n{{3:1:0001}}Say, speaking of antsy things, how about\nsome {{0:3:0000}}restless crickets{{0:3:FFFF}}?",
+      "tr": "{{0:3:0200}}{{3:1:010B}}Kara Kara Çarşısı{{0:3:FFFF}} Gerudo hanımlarıyla\ndolu!{{5:0}} Onları düşündükçe yerimde\nduramıyorum!\n{{3:1:0001}}Yerinde duramayan demişken, biraz\n{{0:3:0000}}huzursuz cırcır böceğine{{0:3:FFFF}} ne dersin?"
+    },
+    {
+      "label": "RetMSG_Gerud_02_1",
+      "en": "{{3:1:010B}}I get antsy around these Gerudo\nknockouts. {{5:0}}Restless as a cricket.{{5:1}}\nIs that a phrase? It is now!",
+      "tr": "{{3:1:010B}}Bu harika Gerudoların yanında yerimde\nduramıyorum.{{5:0}} Cırcır böceği gibi\nhuzursuzum.{{5:1}} Böyle bir deyim var mı?\nArtık var!"
+    },
+    {
+      "label": "RetMSG_Gerud_03",
+      "en": "{{3:1:0A16}}Wh-who goes there?!{{5:1}} Oh...just a Hylian.{{0:4}}{{3:1:0001}}Someone told me there were thieves in\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}, and I've been jumping at\nshadows ever since!",
+      "tr": "{{3:1:0A16}}K-kim var orada?!{{5:1}} Ah... sadece bir\nHylian.{{0:4}}{{3:1:0001}}Biri bana {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}} hırsızlar\nolduğunu söyledi, o zamandan beri\ngölgemden bile korkar oldum!"
+    },
+    {
+      "label": "RetMSG_Gerud_03_1",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}I haven't had any peace of mind\nsince I heard there were thieves in\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}} hırsızlar olduğunu\nduyduğumdan beri içim hiç rahat değil."
+    },
+    {
+      "label": "RetMSG_Gerud_04",
+      "en": "{{3:1:0B10}}{{0:2:5000}}I'll get into {{0:3:0200}}Gerudo Town {{0:3:FFFF}}and cozy up to those\nladies if it's the last thing I do...{{0:4}}{{3:1:0401}}{{0:2:6400}}Hm? Oh, just sales stuff. {{5:1}}I mutter so\nno one learns my important business\nsecrets!",
+      "tr": "{{3:1:0B10}}{{0:2:5000}}Son nefesime kadar uğraşıp {{0:3:0200}}Gerudo\nKasabası'na{{0:3:FFFF}} gireceğim ve o hanımlarla\nyakınlaşacağım...{{0:4}}{{3:1:0401}}{{0:2:6400}}Hım? Ah, sadece iş meseleleri.{{5:1}}\nÖnemli ticari sırlarımı kimse duymasın\ndiye mırıldanıyorum!"
+    },
+    {
+      "label": "RetMSG_Gerud_04_1",
+      "en": "{{3:1:0415}}Business is my top priority! {{5:1}}Wh-why,\nwhat else would I be interested in?",
+      "tr": "{{3:1:0415}}İş her zaman önceliğimdir!{{5:1}} N-ne yani,\nbaşka neyle ilgileneceğim ki?"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0109}}You got a thing for Gerudo girls too?{{5:0}}\nThat's OK, buddy. Nothing to be\nashamed of!\nWhat's not to love? They're tall, strong,\nbeautiful...{{5:1}}strong... {{5:2}}I mentioned how\nstrong they are, right?",
+      "tr": "{{3:1:0109}}Senin de Gerudo kızlarına ilgin mi var?{{5:0}}\nSorun yok dostum. Utanılacak bir şey\ndeğil!\nNesini sevmeyesin ki? Uzun boylu, güçlü,\ngüzel...{{5:1}} güçlü...{{5:2}} Ne kadar güçlü\nolduklarını söylemiştim, değil mi?"
+    }
+  ]
+}

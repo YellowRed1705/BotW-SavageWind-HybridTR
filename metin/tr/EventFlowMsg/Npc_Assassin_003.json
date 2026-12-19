@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_003.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B00}}About a year ago...{{5:2}}I was walking along\nthe road here at night, when I suddenly\nsaw a blinding light in the sky.\nWhen my eyes finally adjusted, I found\nmyself looking at a shimmering object\nfloating overhead. I couldn't look away.\nThe next thing I knew, I was bathed in\nlight. {{5:1}}When I came to, I woke up in bed\ncovered in sweat.",
+      "tr": "{{3:1:0B00}}Yaklaşık bir yıl önce...{{5:2}} Gece vakti\nbu yolda yürürken gökyüzünde göz\nkamaştıran bir ışık gördüm.\nGözlerim ışığa alıştığında tepemde\nsüzülen parıltılı bir cisim vardı.\nGözlerimi ondan alamadım.\nSonra birden ışığın içine çekildim. {{5:1}}\nKendime geldiğimde ter içinde bir\nyatakta uyandım."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0006}}What...{{5:0}}do you think about that?{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Bu konuda...{{5:0}} ne düşünüyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sounds like a dream.",
+      "tr": "Rüya gibi."
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0B0D}}At first I thought it was just a bad dream.{{5:1}}\nBut the bed I woke up in...{{5:1}}\nwasn't my bed.\nIt was a bed full of liquid in an empty\nroom. And when I looked in the corner...{{5:2}}\nthere was a weird glowing device.\n{{4:1:0ECD}}And when I touched the device...\n\n\nI was overwhelmed with a feeling of...{{5:1}}\nfamiliarity.{{5:1}} When I came to, I was here...",
+      "tr": "{{3:1:0B0D}}Başta ben de kabus sandım.{{5:1}}\nAma uyandığım yatak...{{5:1}}\nbenim yatağım değildi.\nBoş bir odada, sıvıyla dolu bir yataktı.\nKöşeye baktığımda ise...{{5:2}}\ntuhaf, parlayan bir cihaz vardı.\n{{4:1:0ECD}}O cihaza dokunduğumda...\n\n\nİçimi tarifsiz bir...{{5:1}} aşinalık hissi\nkapladı.{{5:1}} Kendime geldiğimde\nburadaydım..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0006}}What...{{5:0}}do you think about that?{{1:4:020003000001}}",
+      "tr": "{{3:1:0006}}Bu konuda...{{5:0}} ne düşünüyorsun?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "That's...um...",
+      "tr": "Bu... şey..."
+    },
+    {
+      "label": "0003",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0100}}Does that story sound familiar...{{5:2}}\nHylian Champion?",
+      "tr": "{{3:1:0100}}Bu hikaye sana tanıdık geliyor mu...{{5:2}}\nHylian Şampiyonu?"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0000}}Why so mum...{{5:1}}Hylian Champion?",
+      "tr": "{{3:1:0000}}Neden susuyorsun...{{5:1}} Hylian Şampiyonu?"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0019}}I heard the weather is going to be nice\ntomorrow.{{1:4:040005000001}}",
+      "tr": "{{3:1:0019}}Yarın hava güzel olacakmış.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Can't wait!",
+      "tr": "Sabırsızlanıyorum!"
+    },
+    {
+      "label": "0005",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0101}}Too bad you won't be alive to enjoy it...",
+      "tr": "{{3:1:0101}}Ne yazık ki tadını çıkaracak kadar\nyaşamayacaksın..."
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}Your story ends here, hero boy!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}Hikayen burada bitiyor, kahraman!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}FOR MASTER KOHGA!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}USTA KOHGA ADINA!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0ECD}}*grumble*",
+      "tr": "{{4:1:0ECD}}*homurdanır*"
+    }
+  ]
+}

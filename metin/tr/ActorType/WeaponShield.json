@@ -1,0 +1,495 @@
+{
+  "file": "ActorType/WeaponShield.msbt",
+  "entries": [
+    {
+      "label": "Weapon_Shield_030_Name",
+      "en": "Hylian Shield",
+      "tr": "Hylian Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_030_Desc",
+      "en": "A shield passed down through the Hyrulean\nroyal family, along with the legend of the\nhero who wielded it. Its defensive capabilities\nand durability outshine all other shields.",
+      "tr": "Onu kullanan kahramanın efsanesiyle birlikte\nHyrule kraliyet ailesinde kuşaktan kuşağa\naktarılan kalkan. Savunma gücü ve dayanıklılığı\ndiğer tüm kalkanları gölgede bırakır."
+    },
+    {
+      "label": "Weapon_Shield_030_PictureBook",
+      "en": "A shield passed down through the Hyrulean\nroyal family, along with the legend of the\nhero who wielded it. Its defensive capabilities\nand durability outshine all other shields.",
+      "tr": "Onu kullanan kahramanın efsanesiyle birlikte\nHyrule kraliyet ailesinde kuşaktan kuşağa\naktarılan kalkan. Savunma gücü ve dayanıklılığı\ndiğer tüm kalkanları gölgede bırakır."
+    },
+    {
+      "label": "Weapon_Shield_040_Name",
+      "en": "Pot Lid",
+      "tr": "Tencere Kapağı"
+    },
+    {
+      "label": "Weapon_Shield_040_Desc",
+      "en": "The lid of a large soup pot. It smells vaguely\nof poultry broth... Yum! It can take quite a\nbeating before breaking.",
+      "tr": "Büyük bir çorba tenceresinin kapağı. Hafifçe\ntavuk suyu kokuyor... Nefis! Kırılmadan önce\nepey bir darbeye dayanabilir."
+    },
+    {
+      "label": "Weapon_Shield_040_PictureBook",
+      "en": "The lid of a large soup pot. It smells vaguely\nof poultry broth... Yum! It can take quite a\nbeating before breaking.",
+      "tr": "Büyük bir çorba tenceresinin kapağı. Hafifçe\ntavuk suyu kokuyor... Nefis! Kırılmadan önce\nepey bir darbeye dayanabilir."
+    },
+    {
+      "label": "Weapon_Shield_001_Name",
+      "en": "Wooden Shield",
+      "tr": "Ahşap Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_001_Desc",
+      "en": "This lightweight, simple shield is ideal for\nless-experienced fighters. It can withstand\nlight attacks, but blocking stronger blows\nis not recommended.",
+      "tr": "Bu hafif ve sade kalkan deneyimsiz savaşçılar\niçin idealdir. Hafif saldırılara dayanabilir\nama daha güçlü darbeleri bununla karşılamak\ntavsiye edilmez."
+    },
+    {
+      "label": "Weapon_Shield_001_PictureBook",
+      "en": "This lightweight, simple shield is ideal for\nless-experienced fighters. It can withstand\nlight attacks, but blocking stronger blows\nis not recommended.",
+      "tr": "Bu hafif ve sade kalkan deneyimsiz savaşçılar\niçin idealdir. Hafif saldırılara dayanabilir\nama daha güçlü darbeleri bununla karşılamak\ntavsiye edilmez."
+    },
+    {
+      "label": "Weapon_Shield_034_Name",
+      "en": "Emblazoned Shield",
+      "tr": "Armalı Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_034_Desc",
+      "en": "This shield features a traditional design from\nNecluda. Its combat capabilities aren't much\nbetter than the standard wooden shield, but\nit found popularity for its design.",
+      "tr": "Necluda bölgesine özgü geleneksel bir desen\ntaşıyan kalkan. Savaş performansı sıradan\nahşap kalkandan pek üstün olmasa da tasarımı\nsayesinde çok sevilmiştir."
+    },
+    {
+      "label": "Weapon_Shield_034_PictureBook",
+      "en": "This shield features a traditional design from\nNecluda. Its combat capabilities aren't much\nbetter than the standard wooden shield, but\nit found popularity for its design.",
+      "tr": "Necluda bölgesine özgü geleneksel bir desen\ntaşıyan kalkan. Savaş performansı sıradan\nahşap kalkandan pek üstün olmasa da tasarımı\nsayesinde çok sevilmiştir."
+    },
+    {
+      "label": "Weapon_Shield_031_Name",
+      "en": "Hunter's Shield",
+      "tr": "Avcı Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_031_Desc",
+      "en": "Favored by hunters for its rabbit design,\nwhich is said to bring luck on hunts. It's\neasy to use, but its durability leaves\nsomething to be desired.",
+      "tr": "Avda şans getirdiğine inanılan tavşan deseni\nyüzünden avcıların gözdesidir. Kullanımı\nkolaydır ama dayanıklılığı biraz zayıf kalır."
+    },
+    {
+      "label": "Weapon_Shield_031_PictureBook",
+      "en": "Favored by hunters for its rabbit design,\nwhich is said to bring luck on hunts. It's\neasy to use, but its durability leaves\nsomething to be desired.",
+      "tr": "Avda şans getirdiğine inanılan tavşan deseni\nyüzünden avcıların gözdesidir. Kullanımı\nkolaydır ama dayanıklılığı biraz zayıf kalır."
+    },
+    {
+      "label": "Weapon_Shield_032_Name",
+      "en": "Fisherman's Shield",
+      "tr": "Balıkçı Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_032_Desc",
+      "en": "Often carried by fishermen for its fish design,\nwhich represents hope for a great catch. Its\nlight wooden construction makes it\nconvenient to take onto a boat.",
+      "tr": "Bereketli bir av umudunu simgeleyen balık\ndeseniyle balıkçıların sıkça taşıdığı kalkan.\nHafif ahşap yapısı onu sandala almayı kolay\nkılar."
+    },
+    {
+      "label": "Weapon_Shield_032_PictureBook",
+      "en": "Often carried by fishermen for its fish design,\nwhich represents hope for a great catch. Its\nlight wooden construction makes it\nconvenient to take onto a boat.",
+      "tr": "Bereketli bir av umudunu simgeleyen balık\ndeseniyle balıkçıların sıkça taşıdığı kalkan.\nHafif ahşap yapısı onu sandala almayı kolay\nkılar."
+    },
+    {
+      "label": "Weapon_Shield_035_Name",
+      "en": "Traveler's Shield",
+      "tr": "Gezgin Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_035_Desc",
+      "en": "A sturdy shield loved by many an adventurer.\nIt is made of animal hide and sturdy wood\nand is best suited to defending against weak\nmonsters or animals.",
+      "tr": "Pek çok maceracının sevdiği sağlam bir kalkan.\nHayvan derisi ve dayanıklı ahşaptan yapılmıştır;\nzayıf canavarlara ve yabani hayvanlara karşı\nsavunma için en uygunudur."
+    },
+    {
+      "label": "Weapon_Shield_035_PictureBook",
+      "en": "A sturdy shield loved by many an adventurer.\nIt is made of animal hide and sturdy wood\nand is best suited to defending against weak\nmonsters or animals.",
+      "tr": "Pek çok maceracının sevdiği sağlam bir kalkan.\nHayvan derisi ve dayanıklı ahşaptan yapılmıştır;\nzayıf canavarlara ve yabani hayvanlara karşı\nsavunma için en uygunudur."
+    },
+    {
+      "label": "Weapon_Shield_002_Name",
+      "en": "Soldier’s Shield",
+      "tr": "Asker Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_002_Desc",
+      "en": "A shield once used by the guards of Hyrule\nCastle. It's easy to handle, but its core is \nmade of wood, so it can catch fire.",
+      "tr": "Bir zamanlar Hyrule Kalesi muhafızlarının\nkullandığı bir kalkan. Kullanımı rahattır ama\niç kısmı ahşap olduğundan alev alabilir."
+    },
+    {
+      "label": "Weapon_Shield_002_PictureBook",
+      "en": "A shield once used by the guards of Hyrule\nCastle. It's easy to handle, but its core is \nmade of wood, so it can catch fire.",
+      "tr": "Bir zamanlar Hyrule Kalesi muhafızlarının\nkullandığı bir kalkan. Kullanımı rahattır ama\niç kısmı ahşap olduğundan alev alabilir."
+    },
+    {
+      "label": "Weapon_Shield_003_Name",
+      "en": "Knight's Shield",
+      "tr": "Şövalye Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_003_Desc",
+      "en": "A shield favored by the knights who served\nthe Hyrulean royal family. Its sturdy metal\nconstruction makes it quite durable, but\nits weight requires decent skill to wield.",
+      "tr": "Hyrule kraliyet ailesine hizmet eden\nşövalyelerin gözde kalkanı. Sağlam metal\nyapısı onu epey dayanıklı kılar ama ağırlığı\nyüzünden kullanmak için ustalık gerekir."
+    },
+    {
+      "label": "Weapon_Shield_003_PictureBook",
+      "en": "A shield favored by the knights who served\nthe Hyrulean royal family. Its sturdy metal\nconstruction makes it quite durable, but\nits weight requires decent skill to wield.",
+      "tr": "Hyrule kraliyet ailesine hizmet eden\nşövalyelerin gözde kalkanı. Sağlam metal\nyapısı onu epey dayanıklı kılar ama ağırlığı\nyüzünden kullanmak için ustalık gerekir."
+    },
+    {
+      "label": "Weapon_Shield_022_Name",
+      "en": "Royal Shield",
+      "tr": "Kraliyet Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_022_Desc",
+      "en": "A shield issued to the Hyrulean royal\nfamily's immediate guard detail. It boasts a\nhigh defense, but these days it's more a\ncollector's item due to its ornamentation.",
+      "tr": "Hyrule kraliyet ailesinin yakın muhafızlarına\nverilen bir kalkan. Savunması yüksektir ama\ngünümüzde süslemeleri yüzünden daha çok\nkoleksiyon parçası olarak görülür."
+    },
+    {
+      "label": "Weapon_Shield_022_PictureBook",
+      "en": "A shield issued to the Hyrulean royal\nfamily's immediate guard detail. It boasts a\nhigh defense, but these days it's more a\ncollector's item due to its ornamentation.",
+      "tr": "Hyrule kraliyet ailesinin yakın muhafızlarına\nverilen bir kalkan. Savunması yüksektir ama\ngünümüzde süslemeleri yüzünden daha çok\nkoleksiyon parçası olarak görülür."
+    },
+    {
+      "label": "Weapon_Shield_023_Name",
+      "en": "Forest Dweller's Shield",
+      "tr": "Orman Sakini Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_023_Desc",
+      "en": "The Koroks made this shield specifically for\nHylians. It's made from the finest hard wood\nof trees that grow only in the Korok forest, so\nit's sturdier than it looks.",
+      "tr": "Korokların özellikle Hylianlar için yaptığı\nbir kalkan. Yalnızca Korok Ormanı'nda yetişen\nağaçların en sert kerestesinden yapıldığı\niçin göründüğünden daha sağlamdır."
+    },
+    {
+      "label": "Weapon_Shield_023_PictureBook",
+      "en": "The Koroks made this shield specifically for\nHylians. It's made from the finest hard wood\nof trees that grow only in the Korok forest, so\nit's sturdier than it looks.",
+      "tr": "Korokların özellikle Hylianlar için yaptığı\nbir kalkan. Yalnızca Korok Ormanı'nda yetişen\nağaçların en sert kerestesinden yapıldığı\niçin göründüğünden daha sağlamdır."
+    },
+    {
+      "label": "Weapon_Shield_025_Name",
+      "en": "Silver Shield",
+      "tr": "Gümüş Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_025_Desc",
+      "en": "A Zora-made shield adorned with intricate\nornamentation. It's said that true masters\nof this shield can redirect attacks as a rock\nredirects rushing water.",
+      "tr": "İnce işlemelerle süslenmiş Zora yapımı bir\nkalkan. Bu kalkanın gerçek ustalarının,\nsaldırıları bir kayanın suyu yönlendirdiği\ngibi savuşturabildiği söylenir."
+    },
+    {
+      "label": "Weapon_Shield_025_PictureBook",
+      "en": "A Zora-made shield adorned with intricate\nornamentation. It's said that true masters\nof this shield can redirect attacks as a rock\nredirects rushing water.",
+      "tr": "İnce işlemelerle süslenmiş Zora yapımı bir\nkalkan. Bu kalkanın gerçek ustalarının,\nsaldırıları bir kayanın suyu yönlendirdiği\ngibi savuşturabildiği söylenir."
+    },
+    {
+      "label": "Weapon_Shield_042_Name",
+      "en": "Kite Shield",
+      "tr": "Uçurtma Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_042_Desc",
+      "en": "Rito warriors cherish this shield. Its unique\nshape is designed with mid-battle flight in\nmind to facilitate aerial combat.",
+      "tr": "Rito savaşçılarının çok değer verdiği bir\nkalkan. Özgün biçimi, hava muharebesini\nkolaylaştırmak için uçuş sırasında kullanım\ndüşünülerek tasarlanmıştır."
+    },
+    {
+      "label": "Weapon_Shield_042_PictureBook",
+      "en": "Rito warriors cherish this shield. Its unique\nshape is designed with mid-battle flight in\nmind to facilitate aerial combat.",
+      "tr": "Rito savaşçılarının çok değer verdiği bir\nkalkan. Özgün biçimi, hava muharebesini\nkolaylaştırmak için uçuş sırasında kullanım\ndüşünülerek tasarlanmıştır."
+    },
+    {
+      "label": "Weapon_Shield_026_Name",
+      "en": "Gerudo Shield",
+      "tr": "Gerudo Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_026_Desc",
+      "en": "The design of this metal shield has changed\nover time to match the Gerudo's sword-and-\nshield fighting style. It's favored by soldiers\nand travelers alike.",
+      "tr": "Bu metal kalkanın tasarımı, zamanla Gerudoların\nkılıç ve kalkan dövüş tarzına uyacak şekilde\ngelişmiştir. Hem askerler hem de gezginler\ntarafından tercih edilir."
+    },
+    {
+      "label": "Weapon_Shield_026_PictureBook",
+      "en": "The design of this metal shield has changed\nover time to match the Gerudo's sword-and-\nshield fighting style. It's favored by soldiers\nand travelers alike.",
+      "tr": "Bu metal kalkanın tasarımı, zamanla Gerudoların\nkılıç ve kalkan dövüş tarzına uyacak şekilde\ngelişmiştir. Hem askerler hem de gezginler\ntarafından tercih edilir."
+    },
+    {
+      "label": "Weapon_Shield_036_Name",
+      "en": "Radiant Shield",
+      "tr": "Parıldayan Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_036_Desc",
+      "en": "This extravagant shield is presented to\nGerudo warriors who rise to the rank of\ncaptain. Its apparent opulence is rivaled\nonly by its combat capabilities.",
+      "tr": "Yüzbaşı rütbesine yükselen Gerudo savaşçılarına\nverilen gösterişli bir kalkan. Göz alıcı\nihtişamıyla yarışabilecek tek şey savaş\nperformansıdır."
+    },
+    {
+      "label": "Weapon_Shield_036_PictureBook",
+      "en": "This extravagant shield is presented to\nGerudo warriors who rise to the rank of\ncaptain. Its apparent opulence is rivaled\nonly by its combat capabilities.",
+      "tr": "Yüzbaşı rütbesine yükselen Gerudo savaşçılarına\nverilen gösterişli bir kalkan. Göz alıcı\nihtişamıyla yarışabilecek tek şey savaş\nperformansıdır."
+    },
+    {
+      "label": "Weapon_Shield_037_Name",
+      "en": "Daybreaker",
+      "tr": "Şafak Söken"
+    },
+    {
+      "label": "Weapon_Shield_037_Desc",
+      "en": "This shield was cherished by the Gerudo\nChampion Urbosa. The gold used to make it\nwas handpicked to ensure a design that is\nboth lightweight and very durable.",
+      "tr": "Gerudo Şampiyonu Urbosa'nın çok değer verdiği\nkalkan. Hem hafif hem de çok dayanıklı olması\niçin yapımında kullanılan altın özenle\nseçilmiştir."
+    },
+    {
+      "label": "Weapon_Shield_037_PictureBook",
+      "en": "This shield was cherished by the Gerudo\nChampion Urbosa. The gold used to make it\nwas handpicked to ensure a design that is\nboth lightweight and very durable.",
+      "tr": "Gerudo Şampiyonu Urbosa'nın çok değer verdiği\nkalkan. Hem hafif hem de çok dayanıklı olması\niçin yapımında kullanılan altın özenle\nseçilmiştir."
+    },
+    {
+      "label": "Weapon_Shield_041_Name",
+      "en": "Shield of the Mind's Eye",
+      "tr": "Zihin Gözü Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_041_Desc",
+      "en": "A small Sheikah-made shield. Its design is\nintended to decrease blind spots without\nsacrificing too much defense.",
+      "tr": "Sheikah yapımı küçük bir kalkan. Savunmadan\nfazla ödün vermeden kör noktaları azaltacak\nşekilde tasarlanmıştır."
+    },
+    {
+      "label": "Weapon_Shield_041_PictureBook",
+      "en": "A small Sheikah-made shield. Its design is\nintended to decrease blind spots without\nsacrificing too much defense.",
+      "tr": "Sheikah yapımı küçük bir kalkan. Savunmadan\nfazla ödün vermeden kör noktaları azaltacak\nşekilde tasarlanmıştır."
+    },
+    {
+      "label": "Weapon_Shield_038_Name",
+      "en": "Ancient Shield",
+      "tr": "Kadim Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_038_Desc",
+      "en": "This shield was made using ancient Sheikah\ntechnology. Its surface glows blue when\nraised in defense. Enhanced functionality\nallows it to deflect Guardian beams.",
+      "tr": "Kadim Sheikah teknolojisiyle üretilmiş bir\nkalkan. Savunmaya kaldırıldığında yüzeyi mavi\nparlar. Gelişmiş işlevi sayesinde Muhafız\nışınlarını geri yansıtabilir."
+    },
+    {
+      "label": "Weapon_Shield_038_PictureBook",
+      "en": "This shield was made using ancient Sheikah\ntechnology. Its surface glows blue when\nraised in defense. Enhanced functionality\nallows it to deflect Guardian beams.",
+      "tr": "Kadim Sheikah teknolojisiyle üretilmiş bir\nkalkan. Savunmaya kaldırıldığında yüzeyi mavi\nparlar. Gelişmiş işlevi sayesinde Muhafız\nışınlarını geri yansıtabilir."
+    },
+    {
+      "label": "Weapon_Shield_021_Name",
+      "en": "Rusty Shield",
+      "tr": "Paslı Kalkan"
+    },
+    {
+      "label": "Weapon_Shield_021_Desc",
+      "en": "It's likely this rusty old shield once belonged\nto a knight. It still has some defensive\ncapabilities, but its usefulness has been\nworn down by time.",
+      "tr": "Bu eski ve paslı kalkan muhtemelen bir\nzamanlar bir şövalyeye aitti. Hala bir miktar\nsavunma sağlasa da zamanla işlevini büyük\nölçüde yitirmiştir."
+    },
+    {
+      "label": "Weapon_Shield_021_PictureBook",
+      "en": "It's likely this rusty old shield once belonged\nto a knight. It still has some defensive\ncapabilities, but its usefulness has been\nworn down by time.",
+      "tr": "Bu eski ve paslı kalkan muhtemelen bir\nzamanlar bir şövalyeye aitti. Hala bir miktar\nsavunma sağlasa da zamanla işlevini büyük\nölçüde yitirmiştir."
+    },
+    {
+      "label": "Weapon_Shield_033_Name",
+      "en": "Royal Guard's Shield",
+      "tr": "Kraliyet Muhafızı Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_033_Desc",
+      "en": "This shield was forged using ancient Sheikah\ntechnology. It boasts extremely high stopping\npower, but its structural weakness made its\nlow durability impractical for combat.",
+      "tr": "Kadim Sheikah teknolojisiyle dövülmüş bir\nkalkan. Son derece yüksek bir durdurma gücüne\nsahiptir, ancak yapısal zayıflığı ve düşük\ndayanıklılığı onu savaşta kullanışsız kılar."
+    },
+    {
+      "label": "Weapon_Shield_033_PictureBook",
+      "en": "This shield was forged using ancient Sheikah\ntechnology. It boasts extremely high stopping\npower, but its structural weakness made its\nlow durability impractical for combat.",
+      "tr": "Kadim Sheikah teknolojisiyle dövülmüş bir\nkalkan. Son derece yüksek bir durdurma gücüne\nsahiptir, ancak yapısal zayıflığı ve düşük\ndayanıklılığı onu savaşta kullanışsız kılar."
+    },
+    {
+      "label": "Weapon_Shield_057_Name",
+      "en": "Hero's Shield",
+      "tr": "Kahraman Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_057_Desc",
+      "en": "A shield said to have been the favorite of a\nhero who traveled the open seas. It was\napparently a family heirloom, passed down\nthrough many generations.",
+      "tr": "Açık denizlerde yolculuk eden bir kahramanın\ngözdesi olduğu söylenen kalkan. Görünüşe göre\nnesiller boyunca aktarılan bir aile yadigarı."
+    },
+    {
+      "label": "Weapon_Shield_004_Name",
+      "en": "Boko Shield",
+      "tr": "Boko Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_004_Desc",
+      "en": "A Bokoblin-made shield created by attaching\na handhold to any flat tree bark picked up\noff the ground. It's pretty shoddy, so don't\nexpect it to last very long.",
+      "tr": "Yerden bulunan düz bir ağaç kabuğuna tutacak\ntakılarak yapılmış bir Bokoblin kalkanı. Epey\nderme çatma olduğu için uzun süre dayanmasını\nbekleme."
+    },
+    {
+      "label": "Weapon_Shield_004_PictureBook",
+      "en": "A Bokoblin-made shield created by attaching\na handhold to any flat tree bark picked up\noff the ground. It's pretty shoddy, so don't\nexpect it to last very long.",
+      "tr": "Yerden bulunan düz bir ağaç kabuğuna tutacak\ntakılarak yapılmış bir Bokoblin kalkanı. Epey\nderme çatma olduğu için uzun süre dayanmasını\nbekleme."
+    },
+    {
+      "label": "Weapon_Shield_005_Name",
+      "en": "Spiked Boko Shield",
+      "tr": "Dikenli Boko Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_005_Desc",
+      "en": "A Boko shield made of slightly stronger\nwood and reinforced with animal bones.",
+      "tr": "Biraz daha sağlam ahşaptan yapılmış ve hayvan\nkemikleriyle güçlendirilmiş bir Boko Kalkanı."
+    },
+    {
+      "label": "Weapon_Shield_005_PictureBook",
+      "en": "A Boko shield made of slightly stronger\nwood and reinforced with animal bones.",
+      "tr": "Biraz daha sağlam ahşaptan yapılmış ve hayvan\nkemikleriyle güçlendirilmiş bir Boko Kalkanı."
+    },
+    {
+      "label": "Weapon_Shield_006_Name",
+      "en": "Dragonbone Boko Shield",
+      "tr": "Ejder Kemiği Boko Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_006_Desc",
+      "en": "This Boko shield is reinforced with fossilized\nbone. Its defensive capabilities are\nrespectable, but its predictably slipshod\ncraftsmanship spells low durability.",
+      "tr": "Fosil kemikle güçlendirilmiş bir Boko Kalkanı.\nSavunma gücü hatırı sayılır düzeydedir, ancak\nbekleneceği üzere özensiz işçiliği yüzünden\ndayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Shield_006_PictureBook",
+      "en": "This Boko shield is reinforced with fossilized\nbone. Its defensive capabilities are\nrespectable, but its predictably slipshod\ncraftsmanship spells low durability.",
+      "tr": "Fosil kemikle güçlendirilmiş bir Boko Kalkanı.\nSavunma gücü hatırı sayılır düzeydedir, ancak\nbekleneceği üzere özensiz işçiliği yüzünden\ndayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Shield_007_Name",
+      "en": "Lizal Shield",
+      "tr": "Lizal Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_007_Desc",
+      "en": "A common shield found among the Lizalfos.\nIt's made of metal, but its sloppy\ncraftsmanship offers poor durability.",
+      "tr": "Lizalfoslar arasında yaygın olarak görülen\nbir kalkan. Metalden yapılmıştır ama özensiz\nişçiliği yüzünden dayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Shield_007_PictureBook",
+      "en": "A common shield found among the Lizalfos.\nIt's made of metal, but its sloppy\ncraftsmanship offers poor durability.",
+      "tr": "Lizalfoslar arasında yaygın olarak görülen\nbir kalkan. Metalden yapılmıştır ama özensiz\nişçiliği yüzünden dayanıklılığı düşüktür."
+    },
+    {
+      "label": "Weapon_Shield_008_Name",
+      "en": "Reinforced Lizal Shield",
+      "tr": "Güçlendirilmiş Lizal Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_008_Desc",
+      "en": "This Lizal shield has been strengthened by\nadding a different type of metal to the mix.\nThe edge is lined with spikes, so handle\nwith care.",
+      "tr": "Karışıma farklı bir metal eklenerek\ngüçlendirilmiş bir Lizal Kalkanı. Kenarları\ndikenlerle çevrili olduğu için dikkatli tut."
+    },
+    {
+      "label": "Weapon_Shield_008_PictureBook",
+      "en": "This Lizal shield has been strengthened by\nadding a different type of metal to the mix.\nThe edge is lined with spikes, so handle\nwith care.",
+      "tr": "Karışıma farklı bir metal eklenerek\ngüçlendirilmiş bir Lizal Kalkanı. Kenarları\ndikenlerle çevrili olduğu için dikkatli tut."
+    },
+    {
+      "label": "Weapon_Shield_009_Name",
+      "en": "Steel Lizal Shield",
+      "tr": "Çelik Lizal Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_009_Desc",
+      "en": "This Lizal shield is adorned with several\nmetal shells as a means of reinforcement.\nIts defensive capabilities are high, but its\nweight requires a skilled soldier to bear.",
+      "tr": "Güçlendirmek amacıyla birkaç metal kabukla\nkaplanmış bir Lizal Kalkanı. Savunma gücü\nyüksektir ama ağırlığını taşımak için usta\nbir asker gerekir."
+    },
+    {
+      "label": "Weapon_Shield_009_PictureBook",
+      "en": "This Lizal shield is adorned with several\nmetal shells as a means of reinforcement.\nIts defensive capabilities are high, but its\nweight requires a skilled soldier to bear.",
+      "tr": "Güçlendirmek amacıyla birkaç metal kabukla\nkaplanmış bir Lizal Kalkanı. Savunma gücü\nyüksektir ama ağırlığını taşımak için usta\nbir asker gerekir."
+    },
+    {
+      "label": "Weapon_Shield_013_Name",
+      "en": "Guardian Shield",
+      "tr": "Muhafız Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_013_Desc",
+      "en": "A shield made with ancient Sheikah\ntechnology. It can deflect a Guardian\nScout's beam.",
+      "tr": "Kadim Sheikah teknolojisiyle üretilmiş bir\nkalkan. Bir Keşif Muhafızı'nın ışınını geri\nyansıtabilir."
+    },
+    {
+      "label": "Weapon_Shield_013_PictureBook",
+      "en": "A shield made with ancient Sheikah\ntechnology. It can deflect a Guardian\nScout's beam.",
+      "tr": "Kadim Sheikah teknolojisiyle üretilmiş bir\nkalkan. Bir Keşif Muhafızı'nın ışınını geri\nyansıtabilir."
+    },
+    {
+      "label": "Weapon_Shield_014_Name",
+      "en": "Guardian Shield+",
+      "tr": "Muhafız Kalkanı+"
+    },
+    {
+      "label": "Weapon_Shield_014_Desc",
+      "en": "This larger version of a Guardian shield\nhas had its output level boosted. Its\ndefensive capabilities are comparable to\nthose of a metal shield's.",
+      "tr": "Güç seviyesi artırılmış, daha büyük bir\nMuhafız Kalkanı. Savunma gücü metal bir\nkalkanınkiyle boy ölçüşebilir."
+    },
+    {
+      "label": "Weapon_Shield_014_PictureBook",
+      "en": "This larger version of a Guardian shield\nhas had its output level boosted. Its\ndefensive capabilities are comparable to\nthose of a metal shield's.",
+      "tr": "Güç seviyesi artırılmış, daha büyük bir\nMuhafız Kalkanı. Savunma gücü metal bir\nkalkanınkiyle boy ölçüşebilir."
+    },
+    {
+      "label": "Weapon_Shield_015_Name",
+      "en": "Guardian Shield++",
+      "tr": "Muhafız Kalkanı++"
+    },
+    {
+      "label": "Weapon_Shield_015_Desc",
+      "en": "The output level of this shield has been\nboosted to maximum. Its combat capabilities\nsurpass those of metallic shields, and it\ncan deflect Guardian Scout beams.",
+      "tr": "Güç seviyesi en üst düzeye çıkarılmış bir\nkalkan. Savaş performansı metal kalkanları\ngeride bırakır ve Keşif Muhafızı ışınlarını\ngeri yansıtabilir."
+    },
+    {
+      "label": "Weapon_Shield_015_PictureBook",
+      "en": "The output level of this shield has been\nboosted to maximum. Its combat capabilities\nsurpass those of metallic shields, and it\ncan deflect Guardian Scout beams.",
+      "tr": "Güç seviyesi en üst düzeye çıkarılmış bir\nkalkan. Savaş performansı metal kalkanları\ngeride bırakır ve Keşif Muhafızı ışınlarını\ngeri yansıtabilir."
+    },
+    {
+      "label": "Weapon_Shield_016_Name",
+      "en": "Lynel Shield",
+      "tr": "Lynel Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_016_Desc",
+      "en": "A sturdy shield favored by Lynels for its\ndefensive and offensive capabilities. First\nand foremost a shield, but the bladed edges\ncan deal slashing attacks when deflecting.",
+      "tr": "Hem savunma hem saldırı gücüyle Lynellerin\ngözdesi olan sağlam bir kalkan. Öncelikle bir\nkalkan olsa da keskin kenarları savuşturma\nsırasında düşmanı kesebilir."
+    },
+    {
+      "label": "Weapon_Shield_016_PictureBook",
+      "en": "A sturdy shield favored by Lynels for its\ndefensive and offensive capabilities. First\nand foremost a shield, but the bladed edges\ncan deal slashing attacks when deflecting.",
+      "tr": "Hem savunma hem saldırı gücüyle Lynellerin\ngözdesi olan sağlam bir kalkan. Öncelikle bir\nkalkan olsa da keskin kenarları savuşturma\nsırasında düşmanı kesebilir."
+    },
+    {
+      "label": "Weapon_Shield_017_Name",
+      "en": "Mighty Lynel Shield",
+      "tr": "Güçlü Lynel Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_017_Desc",
+      "en": "This Lynel-made shield has been reinforced\nwith armor and even more blades. Stronger\nin both defense and offense, it can tear\nthrough basic armor when deflecting.",
+      "tr": "Zırh ve daha fazla bıçakla güçlendirilmiş\nLynel yapımı kalkan. Hem savunmada hem\nsaldırıda daha güçlüdür; savuşturma sırasında\nbasit zırhları parçalayabilir."
+    },
+    {
+      "label": "Weapon_Shield_017_PictureBook",
+      "en": "This Lynel-made shield has been reinforced\nwith armor and even more blades. Stronger\nin both defense and offense, it can tear\nthrough basic armor when deflecting.",
+      "tr": "Zırh ve daha fazla bıçakla güçlendirilmiş\nLynel yapımı kalkan. Hem savunmada hem\nsaldırıda daha güçlüdür; savuşturma sırasında\nbasit zırhları parçalayabilir."
+    },
+    {
+      "label": "Weapon_Shield_018_Name",
+      "en": "Savage Lynel Shield",
+      "tr": "Vahşi Lynel Kalkanı"
+    },
+    {
+      "label": "Weapon_Shield_018_Desc",
+      "en": "This ultimate Lynel shield is used only by the\nwhite-haired Lynels. It excels at defending\nagainst even the most brutal of attacks and\ncutting down powerful foes when deflecting.",
+      "tr": "Yalnızca ak yeleli Lynellerin kullandığı en\nüstün Lynel kalkanı. En acımasız saldırıları\nbile savuşturur ve karşı hamlede güçlü\nrakipleri biçip geçer."
+    },
+    {
+      "label": "Weapon_Shield_018_PictureBook",
+      "en": "This ultimate Lynel shield is used only by the\nwhite-haired Lynels. It excels at defending\nagainst even the most brutal of attacks and\ncutting down powerful foes when deflecting.",
+      "tr": "Yalnızca ak yeleli Lynellerin kullandığı en\nüstün Lynel kalkanı. En acımasız saldırıları\nbile savuşturur ve karşı hamlede güçlü\nrakipleri biçip geçer."
+    }
+  ]
+}

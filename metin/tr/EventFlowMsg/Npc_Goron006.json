@@ -1,0 +1,430 @@
+{
+  "file": "EventFlowMsg/Npc_Goron006.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmm...",
+      "tr": "Hımm..."
+    },
+    {
+      "label": "near01",
+      "en": "*grumble*",
+      "tr": "*homurdanır*"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Oh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Wanna have a go at it?",
+      "tr": "Kozlarımızı mı paylaşalım?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "But whyyyy?!",
+      "tr": "Ama nedeeen?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Oh!",
+      "tr": "Ah!"
+    },
+    {
+      "label": "0001",
+      "en": "I'm a traveler.",
+      "tr": "Ben bir gezginim."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0007",
+      "en": "Who is Rudania?",
+      "tr": "Rudania kim?"
+    },
+    {
+      "label": "0008",
+      "en": "Who is Yunobo?",
+      "tr": "Yunobo kim?"
+    },
+    {
+      "label": "0010",
+      "en": "What's wrong?",
+      "tr": "Sorun ne?"
+    },
+    {
+      "label": "0011",
+      "en": "Are you OK?",
+      "tr": "İyi misin?"
+    },
+    {
+      "label": "0012",
+      "en": "Boulder Breaker?",
+      "tr": "Kaya Kırıcı mı?"
+    },
+    {
+      "label": "0021",
+      "en": "Where's Rudania?",
+      "tr": "Rudania nerede?"
+    },
+    {
+      "label": "0015",
+      "en": "Legendary sword?",
+      "tr": "Efsanevi kılıç mı?"
+    },
+    {
+      "label": "0017",
+      "en": "Daruk?",
+      "tr": "Daruk mu?"
+    },
+    {
+      "label": "0018",
+      "en": "I told him, but...",
+      "tr": "Söyledim ama..."
+    },
+    {
+      "label": "0019",
+      "en": "Not yet...",
+      "tr": "Henüz değil..."
+    },
+    {
+      "label": "0020",
+      "en": "About that reward...",
+      "tr": "Şu ödül meselesi..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0901}}Hmph, it's just some back pain...\n\n\n{{3:1:0B06}}Wait. {{5:0}}Who are you?{{1:4:010002000001}}",
+      "tr": "{{3:1:0901}}Hıh, altı üstü biraz bel ağrısı...\n\n\n{{3:1:0B06}}Dur bakalım. {{5:0}}Sen kimsin?{{1:4:010002000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}*grumble*",
+      "tr": "{{3:1:0002}}*homurdanır*"
+    },
+    {
+      "label": "talk04",
+      "en": "{{0:2:7D00}}{{3:1:0901}}{{4:2:180043007500730074006F006D0059006F007500540073007500}}Arrrgh...{{0:2:6400}}{{5:1}}",
+      "tr": "{{0:2:7D00}}{{3:1:0901}}{{4:2:180043007500730074006F006D0059006F007500540073007500}}Ağğğh...{{0:2:6400}}{{5:1}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0901}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}Youch... {{5:0}}Owwwowow...{{1:10:0B0001CD}}",
+      "tr": "{{3:1:0901}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}Ayyy... {{5:0}}Oy oy oyyy...{{1:10:0B0001CD}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0002}}It's another scorcher today.",
+      "tr": "{{3:1:0002}}Bugün de hava kavuruyor."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0002}}It's still early in the day, but it's already\nhot out...",
+      "tr": "{{3:1:0002}}Daha sabahın körü ama dışarısı şimdiden\nyanıyor..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:000C}}It sure gets dark at night...",
+      "tr": "{{3:1:000C}}Geceleri de amma kararıyor ortalık..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0100}}Hm? {{5:0}}Hey! It's you!{{5:2}} Yunobo told me\neverything. You really are somethin'\nelse, brother. Ya know that?\nI can't believe you conquered {{0:3:0200}}Rudania{{0:3:FFFF}}...{{5:0}}\nColor me impressed.\n\n{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}But good grief...{{5:0}}did ya have to do it just\nwhen my back pain went away? I was all\nready and rarin' to go at {{0:3:0200}}Rudania{{0:3:FFFF}} myself!\n{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Now you've gone and made it look like\nI was just fibbin' about my back pain\nthis whole time! Imagine that! ME!\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}{{0:2:7D00}}GWA HA HA HA!{{0:2:6400}}\n\n\n{{3:1:0100}}Oh! And I'm also happy to see Yunobo\nfinally got his act together. I know that's\nyour doing, as well.\nBut enough back patting and other\nsuch nonsense.{{5:0}} Take a look at this!",
+      "tr": "{{3:1:0100}}Hım? {{5:0}}Hey! Sensin!{{5:2}} Yunobo bana her şeyi\nanlattı. Sen gerçekten bambaşka birisin\nkardeşim. Biliyorsun değil mi?\n{{0:3:0200}}Rudania'yı{{0:3:FFFF}} dize getirdiğine inanamıyorum...{{5:0}}\nDoğrusu çok etkilendim.\n\n{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}Ama insaf be...{{5:0}} tam da bel ağrım geçmişken\nyapmak zorunda mıydın? Bizzat gidip\n{{0:3:0200}}Rudania'ya{{0:3:FFFF}} haddini bildirmeye hazırdım!\n{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Şimdi senin yüzünden bunca zamandır bel\nağrısı konusunda numara yapıyormuşum\ngibi göründü! Düşünebiliyor musun! BEN!\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}{{0:2:7D00}}GUA HA HA HA!{{0:2:6400}}\n\n\n{{3:1:0100}}Ha! Ayrıca Yunobo'nun nihayet kendini\ntoparladığını görmek beni çok sevindirdi.\nBunun da senin eserin olduğunu biliyorum.\nNeyse, sırt sıvazlamayı ve laf kalabalığını\nbırakalım.{{5:0}} Şuna bir bak bakalım!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0B00}}I see...{{5:2}} So, then, you came all this\nway{{5:0}} to pay your respects to me?{{5:0}}\nI like you already, brother!\n{{0:2:7D00}}{{3:1:0001}}Well, {{0:3:0200}}{{4:2:1E0043007500730074006F006D0049006E00740072006F006400750063006500}}{{5:1}}{{0:3:FFFF}}my name's {{0:3:0200}}Bludo{{0:3:FFFF}}.{{0:2:6400}}\n\n\nI'm the great Goron {{0:3:0200}}Boss {{0:3:FFFF}}who's fearsome\nenough to silence a crying child! {{5:0}}Or to\nmake a silenced child cry, either way.\nYes, it is none other than I, {{0:3:0200}}Bludo{{0:3:FFFF}}!",
+      "tr": "{{3:1:0B00}}Anlıyorum...{{5:2}} Demek ta buralara kadar{{5:0}}\nbana hürmetlerini sunmaya geldin ha?{{5:0}}\nŞimdiden kanım sana ısındı kardeşim!\n{{0:2:7D00}}{{3:1:0001}}Pekala, {{0:3:0200}}{{4:2:1E0043007500730074006F006D0049006E00740072006F006400750063006500}}{{5:1}}{{0:3:FFFF}}benim adım {{0:3:0200}}Bludo{{0:3:FFFF}}.{{0:2:6400}}\n\n\nAğlayan çocuğu bile susturacak kadar\nheybetli büyük Goron {{0:3:0200}}Patron'uyum{{0:3:FFFF}} ben!{{5:0}}\nYa da susan çocuğu ağlatacak kadar.\nEvet, karşındaki bizzat benim, {{0:3:0200}}Bludo{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Divine Beast Vah Rudania {{0:3:FFFF}}has\ncalmed down and returned to his\npeaceful ways.\nNow we can get back to diggin' for {{0:3:0200}}ore{{0:3:FFFF}}\naround {{0:3:0200}}Death Mountain{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}İlahi Canavar Vah Rudania {{0:3:FFFF}}sakinleşti ve\neski huzurlu haline döndü.\n\nArtık {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} çevresinde {{0:3:0200}}cevher{{0:3:FFFF}}\nkazmaya geri dönebiliriz."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Divine Beast Vah Rudania {{0:3:FFFF}}has\nfinally calmed down and returned\nto his peaceful ways.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}İlahi Canavar Vah Rudania {{0:3:FFFF}}nihayet\nsakinleşti ve eski huzurlu haline döndü."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0004}}If you ever lose the {{0:3:0200}}Boulder Breaker{{0:3:FFFF}},\njust go talk to Rohan the blacksmith.\nHe'll be happy to help ya out.",
+      "tr": "{{3:1:0004}}Olur da {{0:3:0200}}Kaya Kırıcı'yı{{0:3:FFFF}} kaybedersen\ndemirci Rohan'la konuşman yeter.\nSana seve seve yardımcı olacaktır."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0700}}...Oh, right! I've still gotta\nthank you, brother!",
+      "tr": "{{3:1:0700}}...Ha, doğru ya! Sana hala teşekkür\nborçluyum kardeşim!"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0901}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}{{0:2:5000}}Ouch... Argh...{{0:2:6400}}",
+      "tr": "{{3:1:0901}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}{{0:2:5000}}Ayyy... Ağğh...{{0:2:6400}}"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Boulder Breaker{{0:3:FFFF}} once belonged to\nYunobo's ancestor... In other words,\nit was Daruk's.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Kaya Kırıcı{{0:3:FFFF}} bir zamanlar Yunobo'nun\natasına aitti... Yani Daruk'undu."
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0000}}I was just about to turn in for the night...",
+      "tr": "{{3:1:0000}}Ben de tam yatmaya hazırlanıyordum..."
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:070A}}There's even a rumor that Daruk...{{5:0}}\nused it to fan himself sometimes.",
+      "tr": "{{3:1:070A}}Hatta bir söylentiye göre Daruk...{{5:0}}\nbazen serinlemek için onu yelpaze gibi\nsallarmış."
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0900}}Hm? {{5:2}}What could you possibly want\nat this hour?!",
+      "tr": "{{3:1:0900}}Hım? {{5:2}}Gecenin bu saatinde ne istiyor\nolabilirsin ki?!"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0A00}}That said, you've got a rather\n{{0:3:0000}}fine blade {{0:3:FFFF}}already, don'tcha?\n\n{{3:1:0000}}Come to think of it...you look just like\nthe {{0:3:0200}}Hylian Champion {{0:3:FFFF}}who fought the\n{{0:3:0000}}Calamity {{0:3:FFFF}}alongside Daruk!\n{{3:1:070A}}{{0:2:7D00}}GWA HA HA HA!{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}Gerçi elinde zaten epey {{0:3:0000}}sağlam bir\nkılıç {{0:3:FFFF}}var, değil mi?\n\n{{3:1:0000}}Şöyle bir düşününce... tıpkı Daruk'la\nomuz omuza {{0:3:0000}}Felaket'e{{0:3:FFFF}} karşı savaşan o\n{{0:3:0200}}Hylialı Şampiyon'a{{0:3:FFFF}} benziyorsun!\n{{3:1:070A}}{{0:2:7D00}}GUA HA HA HA!{{0:2:6400}}"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0600}}However...\n\n\nWell, as a {{0:3:0200}}Hylian{{0:3:FFFF}}, you probably already\nknow this, but...\n\nApparently, 100 years ago, the {{0:3:0200}}Hylian\nChampion {{0:3:FFFF}}had a legendary {{0:3:0000}}blade{{0:3:FFFF}}—{{0:3:0000}}\nthe sword that seals the darkness{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Ancak...\n\n\nGerçi bir {{0:3:0200}}Hylialı{{0:3:FFFF}} olarak bunu muhtemelen\nzaten biliyorsundur ama...\n\nGörünüşe göre 100 yıl önce {{0:3:0200}}Hylialı\nŞampiyon'un{{0:3:FFFF}} efsanevi bir {{0:3:0000}}kılıcı{{0:3:FFFF}}, yani{{0:3:0000}}\nkaranlığı mühürleyen kılıcı{{0:3:FFFF}} varmış."
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0600}}I bet you'd like to find it, eh?\nYou should go lookin'!",
+      "tr": "{{3:1:0600}}Eminim onu bulmak isterdin ha?\nBence aramaya çıkmalısın!"
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0000}}They say the {{0:3:0000}}sword {{0:3:FFFF}}sleeps in a\n{{0:3:0000}}forest {{0:3:FFFF}}somewhere... Waiting...",
+      "tr": "{{3:1:0000}}Söylenenlere göre o {{0:3:0000}}kılıç {{0:3:FFFF}}bir yerlerdeki\nbir {{0:3:0000}}ormanda {{0:3:FFFF}}uyuyormuş... Bekliyormuş..."
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0000}}They say the {{0:3:0000}}sword{{0:3:FFFF}} sleeps in the\n{{0:3:0000}}Lost Woods{{0:3:FFFF}}... Waiting...",
+      "tr": "{{3:1:0000}}Söylenenlere göre o {{0:3:0000}}kılıç{{0:3:FFFF}}, {{0:3:0000}}Kayıp Orman'da{{0:3:FFFF}}\nuyuyormuş... Bekliyormuş..."
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0000}}The {{0:3:0000}}sword{{0:3:FFFF}} is rumored to sleep in the{{0:3:0000}}\nLost Woods {{0:3:FFFF}}just {{0:3:0000}}west{{0:3:FFFF}} of here...",
+      "tr": "{{3:1:0000}}Söylentiye göre o {{0:3:0000}}kılıç{{0:3:FFFF}},{{0:3:0000}}\nKayıp Orman'da{{0:3:FFFF}}, buranın hemen {{0:3:0000}}batısında{{0:3:FFFF}}\nuyuyormuş..."
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0002}}Oh! {{5:0}}It's you!",
+      "tr": "{{3:1:0002}}Aa! {{5:0}}Sensin!"
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0002}}Hey, little man!",
+      "tr": "{{3:1:0002}}Hey ufaklık!"
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0000}}Do ya need somethin'?{{1:6:0F000C00150002000003}}",
+      "tr": "{{3:1:0000}}Bir şey mi lazımdı?{{1:6:0F000C00150002000003}}"
+    },
+    {
+      "label": "talk61",
+      "en": "{{0:3:0200}}{{3:1:0004}}Rudania{{0:3:FFFF}} is right where ya left him!",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Rudania{{0:3:FFFF}} tam bıraktığın yerde duruyor!"
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0000}}You saved me the trouble of defeatin'\nhim myself, heh! {{5:2}}Thanks, brother.",
+      "tr": "{{3:1:0000}}Beni gidip onu bizzat alt etme zahmetinden\nkurtardın, heh! {{5:2}}Sağ ol kardeşim."
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:0004}}They say a long time ago the {{0:3:0200}}Hylian\nChampion {{0:3:FFFF}}had a legendary sword—\n{{0:3:0000}}the sword that seals the darkness{{0:3:FFFF}}.\nIt was apparently much stronger than\neven the {{0:3:0200}}Boulder Breaker{{0:3:FFFF}}!\n\nBut hey, you've got a pretty sharp blade\nyourself...{{5:2}} I wonder where ya got it!",
+      "tr": "{{3:1:0004}}Derler ki uzun zaman önce {{0:3:0200}}Hylialı\nŞampiyon'un{{0:3:FFFF}} efsanevi bir kılıcı varmış:\n{{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}}.\nGörünüşe göre {{0:3:0200}}Kaya Kırıcı'dan{{0:3:FFFF}} bile çok\ndaha güçlüymüş!\n\nGerçi senin elindeki kılıç da epey keskin\ngörünüyor...{{5:2}} Nereden buldun acaba!"
+    },
+    {
+      "label": "talk64",
+      "en": "{{3:1:0A00}}You're a {{0:3:0200}}Hylian{{0:3:FFFF}}, but you don't know\nabout this?!\n\n{{3:1:0000}}The blade that the {{0:3:0200}}Hylian Champion {{0:3:FFFF}}used\n100 years ago, {{0:3:0000}}the sword that seals the\ndarkness{{0:3:FFFF}}, was apparently somethin' else.",
+      "tr": "{{3:1:0A00}}Sen bir {{0:3:0200}}Hylialısın{{0:3:FFFF}} ama bunu bilmiyor\nmusun?!\n\n{{3:1:0000}}{{0:3:0200}}Hylialı Şampiyon'un{{0:3:FFFF}} 100 yıl önce\nkullandığı {{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}}\ndenen silah bambaşka bir şeymiş."
+    },
+    {
+      "label": "talk67",
+      "en": "{{3:1:0301}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}{{0:2:5000}}Ugh... {{5:0}}Ouch...{{0:2:6400}}",
+      "tr": "{{3:1:0301}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}{{0:2:5000}}Of... {{5:0}}Ayyy...{{0:2:6400}}"
+    },
+    {
+      "label": "talk69",
+      "en": "{{3:1:0B00}}I've gotta fierce urge to go and crush\n{{0:3:0200}}Rudania{{0:3:FFFF}}, but I can't until Yunobo returns\nfrom the {{0:3:0000}}Abandoned North Mine{{0:3:FFFF}}...",
+      "tr": "{{3:1:0B00}}Gidip {{0:3:0200}}Rudania'yı{{0:3:FFFF}} ezmek için yanıp\ntutuşuyorum ama Yunobo {{0:3:0000}}Terk Edilmiş\nKuzey Madeni'nden{{0:3:FFFF}} dönmeden yapamam..."
+    },
+    {
+      "label": "talk72",
+      "en": "{{3:1:0000}}See that statue up there?{{5:1}}\nThat's {{0:3:0200}}Daruk{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Yukarıdaki şu heykeli görüyor musun?{{5:1}}\nİşte o {{0:3:0200}}Daruk{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk79",
+      "en": "{{3:1:0000}}Was there somethin' else ya needed?{{1:6:0F000C00150002000003}}",
+      "tr": "{{3:1:0000}}Başka bir isteğin var mıydı?{{1:6:0F000C00150002000003}}"
+    },
+    {
+      "label": "talk80",
+      "en": "{{3:1:0000}}There's some {{0:3:0200}}treasure {{0:3:FFFF}}in my house.{{5:0}}\nGrab it. Keep it. It's yours.\n\n{{3:1:0000}}It's a sharp blade that Daruk himself\nonce wielded. I'm sure you'll be able\nto make good use of it!",
+      "tr": "{{3:1:0000}}Evimde bir {{0:3:0200}}hazine {{0:3:FFFF}}var.{{5:0}}\nAl. Sende kalsın. Senindir.\n\n{{3:1:0000}}Bizzat Daruk'un bir zamanlar kullandığı\nkeskin bir silahtır. Onu hakkıyla\nkullanacağından eminim!"
+    },
+    {
+      "label": "talk81",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Drat! {{5:0}}That blasted {{0:3:0200}}Rudania{{0:3:FFFF}}!{{0:2:6400}}{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}Kahretsin! {{5:0}}Lanet olası {{0:3:0200}}Rudania{{0:3:FFFF}}!{{0:2:6400}}{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "talk82",
+      "en": "{{3:1:000C}}With {{0:3:0200}}Rudania {{0:3:FFFF}}runnin' wild recently,{{5:0}}\nDeath Mountain's eruptions have\ngotten real bad.",
+      "tr": "{{3:1:000C}}{{0:3:0200}}Rudania {{0:3:FFFF}}son zamanlarda iyice azıttığı\niçin{{5:0}} Ölüm Dağı'nın patlamaları çok\nkötüleşti."
+    },
+    {
+      "label": "talk83",
+      "en": "{{3:1:0000}}Do ya see {{0:3:0200}}Rudania {{0:3:FFFF}}stompin' around up\nthere on the mountain?\n\nThey say that 100 years ago, it actually\nused to protect our people from harm...{{5:0}}\nbut that was then, and this is now!\nNow all it does is mess up our mining\noperations! {{5:0}}We're all suffering because\nit's stoppin' us from doin' business!",
+      "tr": "{{3:1:0000}}Yukarıda, dağın tepesinde gümbür gümbür\ndolaşan {{0:3:0200}}Rudania'yı{{0:3:FFFF}} görüyor musun?\n\nDerler ki 100 yıl önce halkımızı\ntehlikelerden korurmuş...{{5:0}}\nama o eskidenmiş, devir değişti!\nŞimdi tek yaptığı madencilik işlerimizi\nmahvetmek! {{5:0}}İş yapmamızı engellediği\niçin hepimiz perişan haldeyiz!"
+    },
+    {
+      "label": "talk84",
+      "en": "{{3:1:0000}}I can't tell ya how many times we've\nused the {{0:3:0000}}cannon{{0:3:FFFF}} to chase off that fiend.",
+      "tr": "{{3:1:0000}}O iblisi kovalamak için {{0:3:0000}}topu{{0:3:FFFF}} kaç kez\nkullandık sayısını bile unuttum."
+    },
+    {
+      "label": "talk85",
+      "en": "{{0:2:7D00}}{{3:1:0800}}But it always comes back!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}Ama her seferinde geri geliyor!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk86",
+      "en": "{{3:1:0000}}I was plannin' to drive off {{0:3:0200}}Rudania{{0:3:FFFF}} like\nI always do, but then this blasted pain\nin my back flared up outta nowhere...",
+      "tr": "{{3:1:0000}}Her zamanki gibi gidip {{0:3:0200}}Rudania'yı{{0:3:FFFF}}\npüskürtecektim ama durup dururken bu\nlanet bel ağrım nüksetti..."
+    },
+    {
+      "label": "talk87",
+      "en": "{{3:1:0B00}}{{0:2:5000}}That blasted {{0:3:0000}}Yunobo{{0:3:FFFF}}... When will he return?{{0:2:6400}}{{1:10:080001CD}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Şu haylaz {{0:3:0000}}Yunobo{{0:3:FFFF}}... Ne zaman dönecek acaba?{{0:2:6400}}{{1:10:080001CD}}"
+    },
+    {
+      "label": "talk88",
+      "en": "{{0:3:0000}}{{3:1:0000}}Yunobo {{0:3:FFFF}}is a young Goron who helps me\ndrive off {{0:3:0200}}Rudania{{0:3:FFFF}}.",
+      "tr": "{{0:3:0000}}{{3:1:0000}}Yunobo{{0:3:FFFF}}, {{0:3:0200}}Rudania'yı{{0:3:FFFF}} püskürtmeme yardım\neden genç bir Goron'dur."
+    },
+    {
+      "label": "talk89",
+      "en": "{{3:1:0000}}He went to grab some painkillers for my\nback from the {{0:3:0000}}Abandoned North Mine{{0:3:FFFF}},{{5:0}}\nbut he hasn't come back yet...",
+      "tr": "{{3:1:0000}}Belim için {{0:3:0000}}Terk Edilmiş Kuzey Madeni'nden{{0:3:FFFF}}\nağrı kesici almaya gitti{{5:0}} ama hala\ndönmedi..."
+    },
+    {
+      "label": "talk90",
+      "en": "{{0:2:5000}}{{3:1:0B0C}}Slacker...{{5:2}} I bet he's off somewhere wastin' time...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B0C}}Tembel teneke...{{5:2}} Kesin bir yerlerde oyalanıyordur...{{0:2:6400}}"
+    },
+    {
+      "label": "talk91",
+      "en": "{{3:1:0000}}Hey... {{5:0}}If ya happen to see {{0:3:0000}}Yunobo{{0:3:FFFF}},{{5:0}}\nwill ya let him know I'm lookin'\nfor him?",
+      "tr": "{{3:1:0000}}Hey... {{5:0}}Olur da {{0:3:0000}}Yunobo'yu{{0:3:FFFF}} görürsen,{{5:0}}\nonu aradığımı haber verir misin?"
+    },
+    {
+      "label": "talk92",
+      "en": "{{3:1:0900}}I hope Yunobo comes back soon...",
+      "tr": "{{3:1:0900}}Umarım Yunobo yakında döner..."
+    },
+    {
+      "label": "talk93",
+      "en": "{{0:2:7D00}}{{3:1:0700}}Ah! {{5:0}}It's the tiny traveler!{{0:2:6400}}\n\n\nYunobo told me all about how you\nhelped him, brother.",
+      "tr": "{{0:2:7D00}}{{3:1:0700}}Ha! {{5:0}}Bizim minik gezgin gelmiş!{{0:2:6400}}\n\n\nYunobo ona nasıl yardım ettiğini bir bir\nanlattı bana kardeşim."
+    },
+    {
+      "label": "talk95",
+      "en": "{{3:1:0000}}Here's a reward for ya. {{5:2}}Hylians like you\nneed this sorta thing, right?",
+      "tr": "{{3:1:0000}}İşte sana bir ödül. {{5:2}}Senin gibi Hylialılara\nböyle şeyler lazım oluyor, değil mi?"
+    },
+    {
+      "label": "talk96",
+      "en": "{{3:1:0300}}Huh, looks like your pack is full.{{5:2}}\nWell, if ya ever lighten your load,\ncome on back and see me.",
+      "tr": "{{3:1:0300}}Hım, görünüşe göre çantan dolu.{{5:2}}\nEh, yükünü biraz hafifletirsen gelip beni\ngör."
+    },
+    {
+      "label": "talk98",
+      "en": "{{3:1:0A00}}Are ya really tellin' me ya don't know\nabout {{0:3:0200}}Daruk{{0:3:FFFF}}?{{5:0}} The Goron {{0:3:0200}}Champion{{0:3:FFFF}}?!",
+      "tr": "{{3:1:0A00}}Bana gerçekten {{0:3:0200}}Daruk'u{{0:3:FFFF}} tanımadığını mı\nsöylüyorsun?{{5:0}} Goron {{0:3:0200}}Şampiyonu'nu{{0:3:FFFF}} ha?!"
+    },
+    {
+      "label": "talk103",
+      "en": "{{3:1:0600}}All right, {{5:0}}that's enough outta me.{{5:2}}\nTime to go drive off Rudania!",
+      "tr": "{{3:1:0600}}Pekala, {{5:0}}bu kadar çene yeter.{{5:2}}\nRudania'yı püskürtme vakti!"
+    },
+    {
+      "label": "talk107",
+      "en": "{{3:1:0906}}Did ya tell Yunobo that I'm cancelin'\nfor today?{{1:4:120013000001}}",
+      "tr": "{{3:1:0906}}Yunobo'ya bugünlük işi iptal ettiğimi\nsöyledin mi?{{1:4:120013000001}}"
+    },
+    {
+      "label": "talk108",
+      "en": "{{3:1:0300}}Oh, good. {{5:0}}Thanks, brother.\n\n\n{{3:1:0900}}*sigh* {{5:2}}Nothin' left for me to do but\nrest and try to heal fast.",
+      "tr": "{{3:1:0300}}Ha, güzel. {{5:0}}Sağ ol kardeşim.\n\n\n{{3:1:0900}}*iç çeker* {{5:2}}Artık dinlenip çabucak\niyileşmeye çalışmaktan başka çarem yok."
+    },
+    {
+      "label": "talk109",
+      "en": "{{3:1:0300}}Oh. Well, I'm countin' on ya!",
+      "tr": "{{3:1:0300}}Ha. Eh, sana güveniyorum!"
+    },
+    {
+      "label": "talk110",
+      "en": "{{3:1:0000}}Do ya need somethin'?{{1:10:140001CD}}",
+      "tr": "{{3:1:0000}}Bir şey mi lazımdı?{{1:10:140001CD}}"
+    },
+    {
+      "label": "talk111",
+      "en": "{{3:1:0506}}Reward?{{5:1}} But I already gave you the\nspecial weapon used by {{0:3:0200}}Daruk{{0:3:FFFF}},\ndidn't I?\n{{3:1:0B00}}...\n\n\n{{3:1:0A00}}Oh, I get it!{{5:0}} I still haven't rewarded\nyou for saving Yunobo from the\nabandoned mine.",
+      "tr": "{{3:1:0506}}Ödül mü?{{5:1}} Ama sana {{0:3:0200}}Daruk'un{{0:3:FFFF}} kullandığı\nözel silahı zaten verdim, değil mi?\n\n{{3:1:0B00}}...\n\n\n{{3:1:0A00}}Ha, şimdi anladım!{{5:0}} Yunobo'yu terk edilmiş\nmadenden kurtardığın için sana henüz\nödülünü vermemiştim."
+    },
+    {
+      "label": "talk112",
+      "en": "{{3:1:0000}}Oh, it's you...\n\n\nWho are you anyway?{{1:4:010002000001}}",
+      "tr": "{{3:1:0000}}Ha, sen misin...\n\n\nSen kimsin kuzum?{{1:4:010002000001}}"
+    },
+    {
+      "label": "talk113",
+      "en": "{{3:1:0600}}OK then. {{5:0}}Well, I took my painkillers, so I\nguess it's time to meet up with Yunobo.\n\nI mean no disrespect to {{0:3:0200}}Daruk{{0:3:FFFF}}'s legacy,{{5:0}}\nbut if I'm not there to give that {{0:3:0200}}Rudania{{0:3:FFFF}}\na good walloping...{{1:10:110001CD}}",
+      "tr": "{{3:1:0600}}Pekala o zaman. {{5:0}}Ağrı kesicilerimi aldığıma\ngöre artık Yunobo'yla buluşma vakti.\n\n{{0:3:0200}}Daruk'un{{0:3:FFFF}} mirasına saygısızlık etmek\nistemem{{5:0}} ama gidip şu {{0:3:0200}}Rudania'ya{{0:3:FFFF}} güzel\nbir dayak atmazsam...{{1:10:110001CD}}"
+    },
+    {
+      "label": "talk114",
+      "en": "{{3:1:0600}}...What's gotten into you? Hylians sure\nare strange. {{5:2}}Anyway, {{0:3:0200}}Yunobo {{0:3:FFFF}}is actually\na descendant of the Great {{0:3:0200}}Daruk{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}...Neyin var senin? Hylialılar gerçekten\ntuhaf millet. {{5:2}}Her neyse, {{0:3:0200}}Yunobo {{0:3:FFFF}}aslında\nBüyük {{0:3:0200}}Daruk'un{{0:3:FFFF}} soyundan gelir."
+    },
+    {
+      "label": "talk115",
+      "en": "{{3:1:0000}}That's why that slacker can even use\n{{0:3:0200}}Daruk's Protection{{0:3:FFFF}}!\n\nHe uses it to protect himself when we\nfire him at {{0:3:0200}}Rudania{{0:3:FFFF}}. {{5:0}}That's the only way\nwe can chase that blasted beast away.\nWe have no choice because normal\ncannonballs are no good against him.",
+      "tr": "{{3:1:0000}}O tembel teneke bu sayede {{0:3:0200}}Daruk'un\nKoruması'nı{{0:3:FFFF}} bile kullanabiliyor!\n\nOnu {{0:3:0200}}Rudania'ya{{0:3:FFFF}} fırlattığımızda kendini\nkorumak için bunu kullanır. {{5:0}}O lanet\ncanavarı kovalamamızın tek yolu budur.\nBaşka çaremiz yok çünkü normal top\ngülleleri ona hiç işlemiyor."
+    },
+    {
+      "label": "talk116",
+      "en": "{{3:1:0901}}{{0:2:5000}}Oh, yeah, just peachy.{{5:2}} Dumb traveler.\nOF COURSE I'm not OK.{{0:2:6400}}\n\n{{3:1:0901}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}Owww... Arghhh...{{5:2}} I'm afraid I won't be\ngoin' anywhere today.",
+      "tr": "{{3:1:0901}}{{0:2:5000}}Tabii canım, turp gibiyim.{{5:2}} Şapşal gezgin.\nTABİİ Kİ iyi değilim.{{0:2:6400}}\n\n{{3:1:0901}}{{4:2:220043007500730074006F006D0059006F00750054007300750041006600740065007200}}Ayyy... Ağğğh...{{5:2}} Korkarım bugün hiçbir\nyere gidecek halim yok."
+    },
+    {
+      "label": "talk117",
+      "en": "{{3:1:0901}}I hate to put you on the spot, but...{{5:2}}\ncan ya please go tell Yunobo{{5:0}} that I'm\ngonna have to cancel for today?\nHe should be at {{0:3:0000}}Eldin Bridge{{0:3:FFFF}}.",
+      "tr": "{{3:1:0901}}Seni zora sokmak istemem ama...{{5:2}}\nlütfen gidip Yunobo'ya{{5:0}} bugünlük işi\niptal etmek zorunda kaldığımı söyler misin?\n{{0:3:0000}}Eldin Köprüsü'nde{{0:3:FFFF}} olması lazım."
+    },
+    {
+      "label": "talk118",
+      "en": "{{0:2:5000}}{{0:3:0300}}Didn't he say, \"I told him,\" just moments ago...{{5:2}}\nWell, whatever.{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}Az önce \"Söyledim\" dememiş miydi bu...{{5:2}}\nAman, neyse ne.{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk119",
+      "en": "{{0:2:5000}}{{0:3:0300}}Didn't he say, \"Not yet,\" just moments ago...{{5:2}}\nWell, whatever.{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}Az önce \"Henüz değil\" dememiş miydi bu...{{5:2}}\nAman, neyse ne.{{0:3:FFFF}}{{0:2:6400}}"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_RitoHatago002.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Yes, I do.",
+      "tr": "Evet, lazım."
+    },
+    {
+      "label": "0001",
+      "en": "No, I don't.",
+      "tr": "Hayır, lazım değil."
+    },
+    {
+      "label": "0002",
+      "en": "Where am I?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk_00",
+      "en": "{{3:1:0700}}Good morning.{{5:1}}\nDo you need a bed?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0700}}Günaydın.{{5:1}}\nYatak lazım mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk_01",
+      "en": "{{3:1:0700}}Hello. {{5:1}}Do you need a bed?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0700}}Merhaba.{{5:1}} Yatak lazım mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk_02",
+      "en": "{{3:1:040B}}You're coming in pretty late. You need a\nbed?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:040B}}Hayli geç geldin. Yatak lazım mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk_04",
+      "en": "{{3:1:0104}}If you'd like to use the stable,{{5:0}} speak to\nthe master at the counter.",
+      "tr": "{{3:1:0104}}Ahırı kullanmak istersen{{5:0}} tezgahın\nbaşındaki ustayla konuş."
+    },
+    {
+      "label": "talk_08",
+      "en": "{{3:1:0704}}Ah, a customer. Need a bed?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0704}}Ah, bir müşteri. Yatak lazım mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk_09",
+      "en": "{{3:1:000C}}Oh, I see...",
+      "tr": "{{3:1:000C}}Ah, anladım..."
+    },
+    {
+      "label": "talk_10",
+      "en": "{{3:1:0104}}Ha!{{5:0}} Are you lost or something?{{5:1}}\nThis is {{0:3:0200}}Rito Stable{{0:3:FFFF}}.\n\n{{3:1:0000}}We can help you with horse affairs\nat the counter outside,{{5:0}} or you can stay\nthe night at the inn inside.\nIf you're wondering why we called this\nplace {{0:3:0200}}Rito Stable{{0:3:FFFF}}, well...",
+      "tr": "{{3:1:0104}}Ha!{{5:0}} Kayıp mı oldun yoksa?{{5:1}}\nBurası {{0:3:0200}}Rito Ahırı{{0:3:FFFF}}.\n\n{{3:1:0000}}At işlerin için dışarıdaki tezgahta\nyardımcı olabiliriz,{{5:0}} ya da gecelemek\niçin içerideki handa kalabilirsin.\nBuraya neden {{0:3:0200}}Rito Ahırı{{0:3:FFFF}} dediğimizi\nmerak ediyorsan..."
+    },
+    {
+      "label": "talk_11",
+      "en": "{{3:1:000C}}I see... {{5:0}}Good-bye.",
+      "tr": "{{3:1:000C}}Anladım...{{5:0}} Hoşça kal."
+    },
+    {
+      "label": "talk_12",
+      "en": "{{3:1:0109}}We took our name from the {{0:3:0200}}Rito {{0:3:FFFF}}people\nwho live there.",
+      "tr": "{{3:1:0109}}Adımızı orada yaşayan {{0:3:0200}}Rito{{0:3:FFFF}} halkından\naldık."
+    },
+    {
+      "label": "talk_13",
+      "en": "{{3:1:0700}}Good morning.{{5:0}}\nIt looks like we're going to have beautiful\nweather today.",
+      "tr": "{{3:1:0700}}Günaydın.{{5:0}}\nBugün hava çok güzel olacak gibi\ngörünüyor."
+    },
+    {
+      "label": "talk_14",
+      "en": "{{3:1:0600}}Good morning.{{5:0}}\nIt's too bad the weather's like this\ntoday...",
+      "tr": "{{3:1:0600}}Günaydın.{{5:0}}\nBugün havanın böyle olması ne kötü..."
+    },
+    {
+      "label": "talk_15",
+      "en": "{{3:1:0000}}You see that tower over there?",
+      "tr": "{{3:1:0000}}Şu ilerideki kuleyi görüyor musun?"
+    },
+    {
+      "label": "talk_16",
+      "en": "{{3:1:0104}}This is {{0:3:0200}}Rito Stable{{0:3:FFFF}}.\n\n\nWe can help you with horse affairs\nat the counter outside,{{5:0}} or you can stay\nthe night at the inn inside.\nThe {{0:3:0200}}Rito{{0:3:FFFF}} live in the village just west of\nhere.\n\nHence the name {{0:3:0200}}Rito Stable{{0:3:FFFF}}. ",
+      "tr": "{{3:1:0104}}Burası {{0:3:0200}}Rito Ahırı{{0:3:FFFF}}.\n\n\nAt işlerin için dışarıdaki tezgahta\nyardımcı olabiliriz,{{5:0}} ya da gecelemek\niçin içerideki handa kalabilirsin.\n{{0:3:0200}}Ritolar{{0:3:FFFF}} hemen buranın batısındaki\nköyde yaşar.\n\nAdımız o yüzden {{0:3:0200}}Rito Ahırı{{0:3:FFFF}}."
+    }
+  ]
+}

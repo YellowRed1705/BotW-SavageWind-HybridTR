@@ -1,0 +1,215 @@
+{
+  "file": "EventFlowMsg/MiniGame_GambleTreasureBox.msbt",
+  "entries": [
+    {
+      "label": "talk03",
+      "en": "{{3:1:0002}}Psst... C'mere.{{5:1}} No, closer.",
+      "tr": "{{3:1:0002}}Şşşt... Gel buraya.{{5:1}} Yok, biraz daha yaklaş."
+    },
+    {
+      "label": "talk34",
+      "en": "How'd you like to be rich...{{5:0}}without\nhaving to work for it?",
+      "tr": "Hiç ter dökmeden...{{5:0}} zengin olmaya\nne dersin?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0709}}Hey, hey, simmer down.{{5:1}} I'm not talking\nabout anything illegal here.",
+      "tr": "{{3:1:0709}}Hey, hey, sakin ol bakalım.{{5:1}} Yasa dışı\nbir işten bahsetmiyorum burada."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}See those treasure chests over there?{{5:1}}\nWhaddaya say to a little wager on 'em?{{0:4}}The idea is you pick any chest you want\nand open it.{{5:1}} Simple, right?",
+      "tr": "{{3:1:0000}}Şuradaki hazine sandıklarını görüyor\nmusun?{{5:1}} Üzerlerine ufak bir bahse ne dersin?{{0:4}}Olay şu; istediğin bir sandığı seçip\naçıyorsun.{{5:1}} Gayet basit, değil mi?"
+    },
+    {
+      "label": "talk06",
+      "en": "The best part is{{5:0}} whatever chest you\nopen,{{5:0}} you get all the money inside.{{0:4}}Course, only one chest is worth opening,\nheh heh.{{5:1}} Don't come crying to me if you\npick wrong.",
+      "tr": "İşin en güzel yanı da{{5:0}} hangi sandığı\naçarsan aç,{{5:0}} içindeki paranın hepsi senin.{{0:4}}Tabii açmaya değecek tek bir sandık var,\nheh heh.{{5:1}} Yanlış seçersen gelip bana\nağlama sakın."
+    },
+    {
+      "label": "talk07",
+      "en": "Before you go opening any boxes,{{5:0}} you'll\nhave to show me what it's worth to you.",
+      "tr": "Sandıkları açmaya girişmeden önce,{{5:0}} bu\nişin senin için ne kadar ettiğini göstermen\nlazım."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0704}}What's a bet, after all, if you don't stand\nto lose a bundle on it?{{5:1}} That's the part\nthat really gets a man's heart racing!",
+      "tr": "{{3:1:0704}}Ucunda yüklüce kaybetme ihtimali yoksa\nbahsin ne tadı kalır ki zaten?{{5:1}} İnsanın\nkalbini küt küt attıran kısım orasıdır!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}It's up to you how much you want to\nthrow in.{{5:1}} But the more you bet, the more\nyou stand to win.\nA man like you must have expenses.{{5:1}}\nCouldn't hurt to make some quick cash—\nright here, right now—{{5:0}}am I right?",
+      "tr": "{{3:1:0000}}Ortaya ne kadar koyacağın sana kalmış.{{5:1}}\nAma ne kadar yüksek oynarsan, kazanacağın\nmiktar da o kadar büyür.\nSenin gibi bir adamın masrafı çoktur.{{5:1}}\nHemen şuracıkta havadan biraz nakit\nkazanmanın kime zararı olur,{{5:0}} haksız mıyım?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}Whaddaya say?{{5:1}} All you've got to lose\nis your pride...and your money.{{1:5:0100020003000002}}",
+      "tr": "{{3:1:0001}}Ne diyorsun?{{5:1}} Kaybedeceğin tek şey\ngururun... bir de paran.{{1:5:0100020003000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0102}}How 'bout it?{{5:1}} Wanna try your luck?{{1:5:0100020003000002}}",
+      "tr": "{{3:1:0102}}Ee, ne dersin?{{5:1}} Şansını denemek ister\nmisin?{{1:5:0100020003000002}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}All right, listen up.",
+      "tr": "{{3:1:0004}}Pekala, kulağını aç da iyi dinle."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0910}}Psh... {{5:1}}Lady Luck has no time for a man\nwho won't take any chances.",
+      "tr": "{{3:1:0910}}Peh... {{5:1}}Şans Meleği'nin risk almaktan\nkorkan adamla işi olmaz."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Well, suit yourself.{{5:1}} But if you ever feel\nlike trying your luck, I'm always here.",
+      "tr": "{{3:1:0000}}Eh, sen bilirsin.{{5:1}} Ama ne zaman şansını\ndenemek istersen ben hep buradayım."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:070B}}Attaboy...",
+      "tr": "{{3:1:070B}}Koçum benim..."
+    },
+    {
+      "label": "talk16",
+      "en": "Now for the million-rupee question:{{5:1}}\nHow much are you betting?{{1:6:04000500060007000003}}",
+      "tr": "Şimdi gelelim milyon rupilik soruya:{{5:1}}\nOrtaya ne kadar koyuyorsun?{{1:6:04000500060007000003}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0009}}Just tipping a toe in the water, eh?{{5:1}}\nProbably smart.",
+      "tr": "{{3:1:0009}}Önce ayağını suya sokup yokluyorsun ha?{{5:1}}\nAkıllıca doğrusu."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:010A}}Now we're talkin'!{{5:1}} Looks like someone's\nready to make some REAL money!",
+      "tr": "{{3:1:010A}}İşte bu be!{{5:1}} Görünüşe göre birileri\nGERÇEK para kazanmaya hazır!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:010A}}Way to live on the edge, pal!{{5:1}} That\nrecklessness—I mean, fearlessness—\nalmost reminds me of me!",
+      "tr": "{{3:1:010A}}Uçlarda yaşamak buna denir dostum!{{5:1}}\nBu pervasızlık -yani korkusuzluk-\nneredeyse bana kendi gençliğimi hatırlattı!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0910}}...Waaaait a minute.{{5:1}} No making bets you\ncan't cover.",
+      "tr": "{{3:1:0910}}...Duuuur bakalım bir dakika.{{5:1}} Altından\nkalkamayacağın bahse giremezsin."
+    },
+    {
+      "label": "talk21",
+      "en": "You can't gamble without putting cash on\nthe table.{{5:2}} Come back when you have at\nleast enough to go for the minimum.",
+      "tr": "Masaya nakit koymadan kumar oynanmaz.{{5:2}}\nEn azından alt sınırı karşılayacak kadar\nparan olduğunda geri gel."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}I'll go get set up.{{5:1}} No peeking while I'm\nfiddling with the chests,{{5:0}} got it?",
+      "tr": "{{3:1:0000}}Gidip hazırlığı yapayım.{{5:1}} Ben sandıklarla\nuğraşırken gizlice bakmak yok,{{5:0}} anlaşıldı mı?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0604}}There we go.{{5:1}} Step right up and take\nyour chances!{{0:4}}Take all the time you need to choose a\nchest to open.{{5:1}} Look, listen, smell...{{5:0}}taste\n'em if you think it'll help.",
+      "tr": "{{3:1:0604}}İşte tamam.{{5:1}} Buyur yaklaş da şansını\ndene bakalım!{{0:4}}Açacağın sandığı seçmek için acele etme.{{5:1}}\nBak, dinle, kokla...{{5:0}} işine yarayacaksa\ntadına bile bak."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0709}}Them's the breaks.{{5:1}} But hey, surely you'll\nwin big NEXT time!",
+      "tr": "{{3:1:0709}}Kısmet bu işler.{{5:1}} Ama hey, BİR DAHAKİ\nsefere kesin turnayı gözünden vurursun!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0709}}Whoa!{{5:0}} Who'd have thought?!{{5:1}} I mean,\nit was pure luck, but...",
+      "tr": "{{3:1:0709}}Vay!{{5:0}} Kim tahmin ederdi ki?!{{5:1}} Yani tamamen\nacemi şansı ama..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:070B}}Nice find!{{5:1}} See what comes to those who\nbet big?",
+      "tr": "{{3:1:070B}}Güzel seçim!{{5:1}} Büyük oynayanın neler\nkazandığını gördün mü?"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0A14}}Where did that...{{5:0}} What did you...{{5:0}} How\ndid you score a prize like that?!{{5:1}} Can you\nintroduce me to Lady Luck?",
+      "tr": "{{3:1:0A14}}Nereden çıktı o...{{5:0}} Nasıl yaptın...{{5:0}} Böylesi\nbir ödülü nasıl tutturuverdin yahu?!{{5:1}} Beni\nde Şans Meleği'yle tanıştırsana?"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0001}}You are gonna keep going, right?{{5:1}} Or do\nyou admit defeat?{{1:4:010003000001}}",
+      "tr": "{{3:1:0001}}Devam edeceksin, değil mi?{{5:1}} Yoksa\nyenilgiyi kabul mü ediyorsun?{{1:4:010003000001}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0900}}I hear you.{{5:1}} Hey, if that's what you want...",
+      "tr": "{{3:1:0900}}Anladım seni.{{5:1}} Eh, madem öyle istiyorsun..."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0001}}Fair enough.{{5:1}} Every good gambler knows\nthere's a time to walk away.{{0:4}}I'm always here{{5:0}} in case you ever feel like\ntrying your luck again.",
+      "tr": "{{3:1:0001}}Haklısın.{{5:1}} Her iyi kumarbaz masadan\nne zaman kalkacağını bilir.{{0:4}}Şansını tekrar denemek istersen diye{{5:0}}\nben hep buradayım."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0009}}What's with that look?{{5:2}} Pay attention,\nor Lady Luck will lose interest.",
+      "tr": "{{3:1:0009}}O bakış da ne öyle?{{5:2}} Aklını oyuna ver,\nyoksa Şans Meleği senden yüz çevirir."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0009}}You must be feeling cocky if you're\ntalking to me instead of picking a chest.{{0:4}}Just so you know, I don't give do-overs.\nYou pay your money, and you take your\nchances.",
+      "tr": "{{3:1:0009}}Sandık seçmek yerine benimle çene\nçaldığına göre kendine bayağı güveniyorsun.{{0:4}}Baştan söyleyeyim, bende geri alma yok.\nParayı bastırır, şansını denersin."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0B04}}You can only see inside the chest with\nyour heart, not your eyes.{{0:4}}Close your eyes...{{5:0}}look deep inside...{{5:0}}\nand pray to Lady Luck...{{0:4}}If you're truly sincere, she'll give you\nthe sign you—{{5:0}} HAAAAhahahaha! I can't\nfinish with a straight face.\n{{3:1:070A}}What a load of hooey!",
+      "tr": "{{3:1:0B04}}Sandığın içini gözlerinle değil, ancak\nyüreğinle görebilirsin.{{0:4}}Gözlerini kapat...{{5:0}} derinlere bak...{{5:0}}\nve Şans Meleği'ne dua et...{{0:4}}Eğer gerçekten içtensen sana aradığın\nişareti—{{5:0}} HAAAAhahahaha! Ciddi kalarak\nbitiremeyeceğim.\n{{3:1:070A}}Amma palavra sıktım ha!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:080E}}Hey, pal! Where're you going?{{5:1}} There's\nno chests outside. I wouldn't pull a fast\none on you like that.\n{{3:1:0000}}The prize is in one of these three chests,\ncross my heart.{{5:1}} Now get back here.",
+      "tr": "{{3:1:080E}}Hey, ahbap! Nereye gidiyorsun?{{5:1}} Dışarıda\nsandık falan yok. Sana öyle üçkağıt\nyapacak değilim.\n{{3:1:0000}}Ödül bu üç sandıktan birinde, vallahi\nbillahi.{{5:1}} Hadi dön buraya."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:080E}}Whoa there, buddy!{{5:1}} Those aren't your\nchests to open!{{0:4}}But if you really wanna open them, have\nI got a deal for you...",
+      "tr": "{{3:1:080E}}Hop, ağır ol bakalım dostum!{{5:1}} O sandıkları\nkafana göre açamazsın!{{0:4}}Ama illa açmak istiyorsan sana şahane\nbir teklifim var..."
+    },
+    {
+      "label": "0001",
+      "en": "I'm in.",
+      "tr": "Varım."
+    },
+    {
+      "label": "0002",
+      "en": "How's it work again?",
+      "tr": "Nasıl oynanıyordu?"
+    },
+    {
+      "label": "0003",
+      "en": "I don't think so.",
+      "tr": "Pek sanmıyorum."
+    },
+    {
+      "label": "0004",
+      "en": "...10 rupees.",
+      "tr": "...10 rupi."
+    },
+    {
+      "label": "0005",
+      "en": "50 rupees.",
+      "tr": "50 rupi."
+    },
+    {
+      "label": "0006",
+      "en": "100 rupees!",
+      "tr": "100 rupi!"
+    },
+    {
+      "label": "0007",
+      "en": "I changed my mind.",
+      "tr": "Fikrimi değiştirdim."
+    },
+    {
+      "label": "Near00",
+      "en": "Place your bets!",
+      "tr": "Bahisler açıldı!"
+    }
+  ]
+}

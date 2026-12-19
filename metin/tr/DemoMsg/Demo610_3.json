@@ -1,0 +1,70 @@
+{
+  "file": "DemoMsg/Demo610_3.msbt",
+  "entries": [
+    {
+      "label": "Npc_DungeonPriest_HeroGerudoRelief_001",
+      "en": "I applaud your courage in coming here.\n\n\nThe locations that will be revealed to\nyou are of trials that will enhance\nthe power sleeping within.\nDo not let your guard down...",
+      "tr": "Buraya gelme cesaretini gösterdiğin için\nseni kutluyorum.\n\nSana gösterilecek konumlar, içinde uyuyan\ngücü büyütecek sınavların yeridir.\nSakın gardını düşürme..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_000",
+      "en": "{{3:1:0B06}}Hm? {{5:1}}How strange to see someone else\nat this ample altitude. I wonder what\nbrought him here...",
+      "tr": "{{3:1:0B06}}Hı? {{5:1}}Bu kadar yüksek bir yerde başka\nbirini görmek ne tuhaf. Acaba onu buraya\nne getirdi..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_002",
+      "en": "{{3:1:0300}}Oh! How embarrassing. I'm afraid\ntraveling on my own encourages\nme to talk to myself on occasion.",
+      "tr": "{{3:1:0300}}Ah! Ne utanç verici. Korkarım tek başıma\nyolculuk etmek zaman zaman kendi kendime\nkonuşmama yol açıyor."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_004",
+      "en": "{{3:1:0100}}Ah, such a rush of happiness I feel at\nbeing able to sing while the {{0:3:0200}}Divine\nBeast{{0:3:FFFF}} watches over us...",
+      "tr": "{{3:1:0100}}Ah, {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} bizi gözetlerken şarkı\nsöyleyebilmek içimi tarifsiz bir sevinçle\ndolduruyor..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_005",
+      "en": "{{1:3:8C000000}}{{3:1:0100}}The song my teacher left behind...\nThere's {{0:3:0200}}a verse{{0:3:FFFF}} about the trials that\n{{0:3:0200}}Champion Urbosa {{0:3:FFFF}}overcame.\n{{1:3:28000000}}Allow me to sing it for you...",
+      "tr": "{{1:3:8C000000}}{{3:1:0100}}Hocamın geride bıraktığı şarkıda...\n{{0:3:0200}}Şampiyon Urbosa'nın{{0:3:FFFF}} aştığı sınavları anlatan\n{{0:3:0200}}bir kıta{{0:3:FFFF}} var.\n{{1:3:28000000}}İzninle senin için söyleyeyim..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_100",
+      "en": "{{1:3:13010000}}{{1:1:CDCCCC3E}}♪Lightning king {{5:1}}of the desert.{{1:0:42000000}}\n{{0:3:0200}}Naboris{{0:3:FFFF}}'s Champion, {{5:1}}the stalwart.♪",
+      "tr": "{{1:3:13010000}}{{1:1:CDCCCC3E}}♪Çölün {{5:1}}yıldırım hükümdarı,{{1:0:42000000}}\n{{0:3:0200}}Naboris'in{{0:3:FFFF}} Şampiyonu, {{5:1}}sarsılmaz savaşçı.♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_101",
+      "en": "{{1:3:2C010000}}{{1:1:CDCCCC3E}}♪The hero's power {{5:1}}shall grow.{{1:0:54000000}}\nSeek trials {{5:1}}{{0:3:0200}}monuments{{0:3:FFFF}} show.♪",
+      "tr": "{{1:3:2C010000}}{{1:1:CDCCCC3E}}♪Kahramanın gücü {{5:1}}büyüyecek yarın.{{1:0:54000000}}\nİzini sür {{5:1}}{{0:3:0200}}anıtların{{0:3:FFFF}} gösterdiği sınavların.♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_102",
+      "en": "{{1:3:13010000}}{{1:1:CDCCCC3E}}♪One, {{5:1}}{{0:3:0000}}fight the brute of the sand{{0:3:FFFF}}.{{1:0:5A000000}}\nTwo, {{5:1}}{{0:3:0000}}chase rings upon the land{{0:3:FFFF}}.♪",
+      "tr": "{{1:3:13010000}}{{1:1:CDCCCC3E}}♪Bir, {{5:1}}{{0:3:0000}}savaş kumların azgın canavarıyla{{0:3:FFFF}}.{{1:0:5A000000}}\nİki, {{5:1}}{{0:3:0000}}kovala halkaları çöl topraklarında{{0:3:FFFF}}.♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_103",
+      "en": "{{1:3:4A010000}}{{1:1:CDCCCC3E}}♪Three, {{5:1}}{{0:3:0000}}throw the orb underground{{0:3:FFFF}}.{{1:0:54000000}}\nChampion, {{5:1}}trials abound!♪",
+      "tr": "{{1:3:4A010000}}{{1:1:CDCCCC3E}}♪Üç, {{5:1}}{{0:3:0000}}küreyi yerin derinliğine at{{0:3:FFFF}}.{{1:0:54000000}}\nŞampiyon, {{5:1}}sınavlar kapında kat kat!♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_201",
+      "en": "{{3:1:030C}}Hmm... It's as though the Champions are\nspeaking to me through the song...\nI hear their silent plea for its completion.",
+      "tr": "{{3:1:030C}}Hmm... Sanki Şampiyonlar bu şarkı\naracılığıyla bana sesleniyor...\nTamamlanması için sessiz yakarışlarını\nduyuyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_206",
+      "en": "{{3:1:0000}}That's why I must learn more about\nthe Champions of Hyrule's past...",
+      "tr": "{{3:1:0000}}İşte bu yüzden Hyrule'un geçmişindeki\nŞampiyonlar hakkında daha fazla şey\nöğrenmeliyim..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_204",
+      "en": "{{3:1:0000}}Luckily, the {{0:3:0200}}Gerudo{{0:3:FFFF}} chief,{{0:3:0200}} Riju{{0:3:FFFF}}, and her\nguard, {{0:3:0200}}Buliara{{0:3:FFFF}}, shared some precious\ntales of their Champion with me.",
+      "tr": "{{3:1:0000}}Neyse ki {{0:3:0200}}Gerudo{{0:3:FFFF}} reisi{{0:3:0200}} Riju{{0:3:FFFF}} ve muhafızı\n{{0:3:0200}}Buliara{{0:3:FFFF}}, Şampiyonlarına dair kıymetli\nhikayeleri benimle paylaştılar."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroGerudoRelief_205",
+      "en": "{{3:1:0601}}I'm grateful I was able to visit\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}, even though I had to...\nwell, leave my comfort zone a bit.",
+      "tr": "{{3:1:0601}}{{0:3:0200}}Gerudo Kasabası'nı{{0:3:FFFF}} gezebildiğim için\nminnettarım; her ne kadar... şey, biraz\nrahat alanımdan çıkmam gerekse de."
+    }
+  ]
+}

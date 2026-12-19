@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Carnivorous_Boy.msbt",
+  "entries": [
+    {
+      "label": "QL_Carnivorous_Boy_Name",
+      "en": "A Rare Find",
+      "tr": "Nadir Bir Lezzet"
+    },
+    {
+      "label": "QL_Carnivorous_Boy_Desc",
+      "en": "Trott, a stable hand on the edge of the plain,\nis in the doldrums. The only thing that could\nlift his spirits is some raw gourmet meat.",
+      "tr": "Ovanın kenarındaki bir seyis olan Trott'un\nkeyfi hiç yerinde değil. Onun moralini\ndüzeltebilecek tek şey biraz çiğ gurme et."
+    },
+    {
+      "label": "QL_Carnivorous_Boy_Finish",
+      "en": "Trott, a stable hand at the Outskirt Stable,\nfound color returning to his cheeks for the first\ntime in a while after a meaty dinner.\n\nFrom now on, he'll pay you {{0:3:0000}}100 rupees {{0:3:FFFF}}out of\nhis own pocket each time you bring him some\nraw gourmet meat.",
+      "tr": "Dış Sınır Ahırı'nın seyisi Trott, doyurucu\nbir et ziyafetinin ardından uzun zaman sonra\nilk kez kendine geldi.\n\nArtık ona ne zaman çiğ gurme et getirsen\nkendi cebinden {{0:3:0000}}100 rupi{{0:3:FFFF}} ödeyecek."
+    }
+  ]
+}

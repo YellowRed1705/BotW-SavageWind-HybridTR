@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_NorthHateru003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Ha! Hep!",
+      "tr": "Ha! Hop!"
+    },
+    {
+      "label": "near01",
+      "en": "Huyah!",
+      "tr": "Huyah!"
+    },
+    {
+      "label": "near02",
+      "en": "Raaargh!",
+      "tr": "Raaagh!"
+    },
+    {
+      "label": "near03",
+      "en": "Hup!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "near04",
+      "en": "Must...practice...",
+      "tr": "Çalışmam... lazım..."
+    },
+    {
+      "label": "0000",
+      "en": "Amazing!",
+      "tr": "Harika!"
+    },
+    {
+      "label": "0001",
+      "en": "Really?",
+      "tr": "Cidden mi?"
+    },
+    {
+      "label": "0002",
+      "en": "Something like that.",
+      "tr": "Öyle sayılır."
+    },
+    {
+      "label": "0003",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0004",
+      "en": "The Master Sword.",
+      "tr": "Usta Kılıç."
+    },
+    {
+      "label": "0005",
+      "en": "{{3:1:0000}}It's not important.",
+      "tr": "{{3:1:0000}}Önemli değil."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}I don't care who you are!{{5:2}}\nJust lend me an ear!\n\n{{3:1:0700}}I've finally got it in my hands—{{5:1}}\nthe legendary weapon!{{1:4:000001000002}}",
+      "tr": "{{3:1:0000}}Kim olduğun umurumda değil!{{5:2}}\nSadece bana kulak ver!\n\n{{3:1:0700}}Sonunda ellerimde—{{5:1}}\nefsanevi silah!{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0709}}Ha! Prepare to be jealous!{{5:2}}\nI'm sure you've heard of it...\n\n{{3:1:0000}}You know...{{5:0}}\nThe legendary weapon that only the\nchosen hero can wield?",
+      "tr": "{{3:1:0709}}Ha! Kıskanmaya hazır ol!{{5:2}}\nKesin duymuşsundur...\n\n{{3:1:0000}}Bilirsin işte...{{5:0}}\nSadece seçilmiş kahramanın\nkullanabildiği o efsanevi silah?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Heh... {{5:0}}Prepare to be blown away.{{5:2}}\nAre you ready?",
+      "tr": "{{3:1:0000}}Heh... {{5:0}}Aklının başından gitmesine\nhazır ol.{{5:2}} Hazır mısın?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}It's called...\n\n\n{{0:2:7D00}}{{3:1:070A}}{{0:2:6400}}the {{0:2:7D00}}MASTER TORCH!{{0:2:6400}}\n\n\n{{3:1:0000}}I'm...{{5:1}}pretty sure that's what it's called,\nanyway.\n\nWhatever... Leave me be, commoner.{{5:0}}\nI'm trying to practice here!",
+      "tr": "{{3:1:0000}}Adı...\n\n\n{{0:2:7D00}}{{3:1:070A}}{{0:2:6400}}{{0:2:7D00}}USTA MEŞALE!{{0:2:6400}}\n\n\n{{3:1:0000}}Yani...{{5:1}} adının bu olduğundan\nepey eminim.\n\nHer neyse... Rahat bırak beni, sıradan\nvatandaş.{{5:0}} Burada talim yapıyorum!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:000A}}The flame that lights the darkness...{{5:1}}\nThe MASTER TORCH!",
+      "tr": "{{3:1:000A}}Karanlığı aydınlatan alev...{{5:1}}\nUSTA MEŞALE!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Scram, foul wanderer!\n\n\nLest I burn you with the sacred light of\nmy Master Torch!",
+      "tr": "{{3:1:0000}}Defol, sefil gezgin!\n\n\nYoksa seni Usta Meşale'min kutsal\nışığıyla yakarım!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Ha...hooooo...{{5:2}}\nAre you some kind of wanderer?{{1:8:FFFF0000FFFF000002000000030000000003}}",
+      "tr": "{{3:1:0000}}Ha... hoooo...{{5:2}}\nSen bir tür gezgin misin?{{1:8:FFFF0000FFFF000002000000030000000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}Nice baby sword, pal.\nI bet it can't even keep a flame going.\nWhat's its name?{{1:8:FFFF0000FFFF000004000000050000000003}}",
+      "tr": "{{3:1:0B00}}Güzel oyuncak kılıç, dostum.\nBahse girerim alev bile yakamıyordur.\nAdı ne bunun?{{1:8:FFFF0000FFFF000004000000050000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0006}}Wha—?\nMaster Sword?\n\nHa ha!{{5:2}} Must be some kind of off-brand\nknockoff of my legendary Master Torch!\n\nFor I am Yolero,{{5:0}} the hero of legend\nchosen to wield the Master Torch!",
+      "tr": "{{3:1:0006}}Ne?!\nUsta Kılıç mı?\n\nHa ha!{{5:2}} Benim efsanevi Usta Meşale'min\nucuz bir taklidi olmalı!\n\nÇünkü ben Yolero,{{5:0}} Usta Meşale'yi\ntaşımak için seçilmiş efsanevi kahraman!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Ha! You've got that right.\n\n\nNo ordinary sword can hold a candle\nto my legendary Master Torch!",
+      "tr": "{{3:1:0000}}Ha! Aynen öyle.\n\n\nHiçbir sıradan kılıç benim efsanevi\nUsta Meşale'min eline su dökemez!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Well, if you'll excuse me, I need to go\nsave the world.",
+      "tr": "{{3:1:0000}}Neyse, müsaadenle, gidip dünyayı\nkurtarmam gerek."
+    }
+  ]
+}

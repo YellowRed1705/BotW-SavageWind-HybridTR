@@ -1,0 +1,55 @@
+{
+  "file": "QuestMsg/QL_Electric_Relic.msbt",
+  "entries": [
+    {
+      "label": "QL_Electric_Relic_Name",
+      "en": "Divine Beast Vah Naboris",
+      "tr": "İlahi Canavar Vah Naboris"
+    },
+    {
+      "label": "QL_Electric_Relic_Desc",
+      "en": "The leader of the Gerudo, Lady Riju, asked for\nyour help in conquering\nDivine Beast Vah Naboris.\n\nBefore you can confront the Divine Beast, the\nGerudo need help recovering the chief's\nheirloom, which has been stolen. Captain {{0:3:0000}}Teake{{0:3:FFFF}}\nin the soldiers' barracks has the latest\ninformation on the thieves.",
+      "tr": "Gerudoların lideri Leydi Riju, İlahi Canavar\nVah Naboris'i durdurmak için senden yardım\nistedi.\n\nİlahi Canavar'ın karşısına çıkmadan önce\nGerudoların, çalınan şef yadigarını geri\nalmak için yardıma ihtiyacı var. Askeri\nkışladaki Yüzbaşı {{0:3:0000}}Teake{{0:3:FFFF}}, hırsızlar hakkında\nen güncel bilgilere sahip."
+    },
+    {
+      "label": "QL_Electric_Relic_Search",
+      "en": "After speaking with Captain Teake, you learned\nthat the thieves are hiding out in {{0:3:0000}}Karusa Valley{{0:3:FFFF}},\nbut the hideout itself has not been scouted by\nany of the soldiers.\n\nGather additional information from the soldiers,\nand then head for the thieves' hideout.",
+      "tr": "Yüzbaşı Teake ile konuştuktan sonra hırsızların\n{{0:3:0000}}Karusa Vadisi'nde{{0:3:FFFF}} saklandığını öğrendin; ancak\nsığınağın içi henüz hiçbir asker tarafından\nkeşfedilmemiş.\n\nAskerlerden daha fazla bilgi topla, ardından\nhırsızların sığınağına doğru yola çık."
+    },
+    {
+      "label": "QL_Electric_Relic_Arrival",
+      "en": "You've arrived in the thieves' hideout! You can\nsense many people waiting within—you would\nbe at a disadvantage if a fight were to\nbreak out.\n\nSneak into the hideout, and recover the\nGerudo chief's heirloom.",
+      "tr": "Hırsızların sığınağına ulaştın! İçeride pek çok\nkişinin beklediğini seziyorsun; bir çatışma\nçıkarsa dezavantajlı duruma düşersin.\n\nSığınağa gizlice sız ve Gerudo şefinin\nyadigarını geri al."
+    },
+    {
+      "label": "QL_Electric_Relic_GetBack",
+      "en": "You retrieved the chief's heirloom from the\nthieves' leader!\n\nIt's time to head back to Gerudo Town\nand return the heirloom to Riju!",
+      "tr": "Hırsızların liderinden şefin yadigarını geri\naldın!\n\nArtık Gerudo Kasabası'na dönüp yadigarı\nRiju'ya teslim etme vakti!"
+    },
+    {
+      "label": "QL_Electric_Relic_Deliver",
+      "en": "At last you are ready to take on the\nDivine Beast Vah Naboris. Head for the\nlookout post where Riju is waiting for you.\n\nRiju has told you that a fight with the Divine\nBeast will go much more smoothly for one\nwho knows how to sand-seal surf.",
+      "tr": "Nihayet İlahi Canavar Vah Naboris ile yüzleşmeye\nhazırsın. Riju'nun seni beklediği gözetleme\nnoktasına git.\n\nRiju, kum foku sörfü yapmayı bilen biri için\nİlahi Canavar'la mücadelenin çok daha kolay\ngeçeceğini söyledi."
+    },
+    {
+      "label": "QL_Electric_Relic_Strategy",
+      "en": "The fight with the Divine Beast Vah Naboris\nhas begun. Attack the feet of the Divine Beast\nusing bomb arrows to stop its movement.\n\nIt seems that staying close to Riju will nullify the\neffects of the Divine Beast's powerful lightning\nattacks.",
+      "tr": "İlahi Canavar Vah Naboris ile mücadele başladı.\nHareketini durdurmak için bombalı oklarla\nİlahi Canavar'ın ayaklarına saldır.\n\nGörünüşe göre Riju'ya yakın durmak, İlahi\nCanavar'ın güçlü yıldırım saldırılarını\netkisiz kılıyor."
+    },
+    {
+      "label": "QL_Electric_Relic_Invasion",
+      "en": "You succeeded in taking out all four of the\nDivine Beast Vah Naboris's feet, stopping\nits movement!\n\nContinue your quest by entering Naboris.",
+      "tr": "İlahi Canavar Vah Naboris'in dört ayağını da\netkisiz hale getirip hareketini durdurmayı\nbaşardın!\n\nNaboris'in içine girerek görevine devam et."
+    },
+    {
+      "label": "QL_Electric_Relic_Defeat",
+      "en": "You defeated the Thunderblight Ganon\nlurking deep within the\nDivine Beast Vah Naboris!\n\nUrbosa's Divine Beast Vah Naboris has\ntaken up a position in the eastern region of\nthe Gerudo Desert.\n\nMake your way back to Gerudo Town, and\nreport to the chief of the Gerudo, Riju!",
+      "tr": "İlahi Canavar Vah Naboris'in derinliklerinde\npusuya yatmış Yıldırım Laneti Ganon'u yendin!\n\nUrbosa'nın İlahi Canavar'ı Vah Naboris,\nGerudo Çölü'nün doğu kesiminde konumlandı.\n\nGerudo Kasabası'na dön ve Gerudoların şefi\nRiju'ya durumu bildir!"
+    },
+    {
+      "label": "QL_Electric_Relic_Finish",
+      "en": "You've reported to Riju that you've conquered\nDivine Beast Vah Naboris!\n\nYou've learned how to use Urbosa's Fury,\none of the Champions' blessings.",
+      "tr": "İlahi Canavar Vah Naboris'i kurtardığını\nRiju'ya bildirdin!\n\nŞampiyonların kutsamalarından biri olan\nUrbosa'nın Öfkesi'ni kullanmayı öğrendin."
+    }
+  ]
+}

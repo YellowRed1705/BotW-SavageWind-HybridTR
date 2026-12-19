@@ -1,0 +1,515 @@
+{
+  "file": "EventFlowMsg/CarryingBlueFireEXMini.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Don't spill the beans!",
+      "tr": "Sakın ağzından kaçırma!"
+    },
+    {
+      "label": "near01",
+      "en": "Hmph...",
+      "tr": "Hıh..."
+    },
+    {
+      "label": "near02",
+      "en": "♪Take my picture!♪ ",
+      "tr": "♪Fotoğrafımı çek!♪"
+    },
+    {
+      "label": "near03",
+      "en": "I'm countin' on ya!",
+      "tr": "Sana güveniyorum!"
+    },
+    {
+      "label": "near04",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0002",
+      "en": "I don't remember.",
+      "tr": "Hatırlamıyorum."
+    },
+    {
+      "label": "0003",
+      "en": "I remember...",
+      "tr": "Hatırlıyorum..."
+    },
+    {
+      "label": "0004",
+      "en": "Yes, please!",
+      "tr": "Evet, lütfen!"
+    },
+    {
+      "label": "0005",
+      "en": "Once more?",
+      "tr": "Bir daha söyler misin?"
+    },
+    {
+      "label": "0006",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0007",
+      "en": "I did.",
+      "tr": "Öyle sandım."
+    },
+    {
+      "label": "0008",
+      "en": "I did not.",
+      "tr": "Sanmadım."
+    },
+    {
+      "label": "0009",
+      "en": "Ancient furnace?",
+      "tr": "Kadim ocak mı?"
+    },
+    {
+      "label": "0010",
+      "en": "Got any pointers?",
+      "tr": "Bir ipucun var mı?"
+    },
+    {
+      "label": "0011",
+      "en": "And you are?",
+      "tr": "Peki sen kimsin?"
+    },
+    {
+      "label": "0012",
+      "en": "Nope.",
+      "tr": "Yok."
+    },
+    {
+      "label": "0013",
+      "en": "SNAAAP!",
+      "tr": "ŞİPŞAAAK!"
+    },
+    {
+      "label": "0014",
+      "en": "Snap?",
+      "tr": "Şipşak mı?"
+    },
+    {
+      "label": "0015",
+      "en": "Nah...",
+      "tr": "Yok ya..."
+    },
+    {
+      "label": "0016",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0017",
+      "en": "Aren't you a child?",
+      "tr": "Sen çocuk değil misin?"
+    },
+    {
+      "label": "0019",
+      "en": "I took one!",
+      "tr": "Çektim bile!"
+    },
+    {
+      "label": "0020",
+      "en": "Camera?",
+      "tr": "Kamera mı?"
+    },
+    {
+      "label": "0021",
+      "en": "One moment.",
+      "tr": "Bir saniye."
+    },
+    {
+      "label": "0022",
+      "en": "That's true, but...",
+      "tr": "Doğru ama..."
+    },
+    {
+      "label": "0023",
+      "en": "Precisely.",
+      "tr": "Aynen öyle."
+    },
+    {
+      "label": "0026",
+      "en": "Pic?",
+      "tr": "Fotoğraf mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0009}}Anywaaay. Linky! {{5:0}}Do you remember\nany dreams from your time in the\n{{0:3:0200}}Slumber of Restoration{{0:3:FFFF}}?\nYou don't look like you've changed a bit\nin the last 100 years,{{5:0}} but SOMETHING\nmust have happened in all that time!\n{{3:1:0101}}Well, no matter! I'm just happy you're\nstill in one piece.\n\n{{3:1:0B00}}...Linky? {{5:0}}What's with that look?{{5:0}}\nYou do still remember me, right?{{1:4:020003000002}}",
+      "tr": "{{3:1:0009}}Her neyseee. Linkçiğim! {{5:0}}{{0:3:0200}}Yenilenme Uykusu{{0:3:FFFF}}\nsırasında gördüğün herhangi bir rüyayı\nhatırlıyor musun?\nSon 100 yılda zerre kadar değişmemiş\ngörünüyorsun{{5:0}} ama o kadar zamanda\nMUTLAKA bir şeyler olmuştur!\n{{3:1:0101}}Neyse, boş ver! Tek parça olmana\nbile çok sevindim.\n\n{{3:1:0B00}}...Linkçiğim? {{5:0}}O bakış da ne öyle?{{5:0}}\nBeni hala hatırlıyorsun, değil mi?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0113}}Anyway.{{5:0}} Enough about that!{{5:0}}\nBack to the topic at hand!",
+      "tr": "{{3:1:0113}}Her neyse.{{5:0}} Bunu geçelim!{{5:0}}\nAsıl konumuza dönelim!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{0:2:7D00}}{{3:1:0A01}}{{4:2:1000530063006100720065005F0030003000}}{{0:2:6400}}Really?!{{5:0}} Well! I'm so shocked I don't\nknow if I'll ever be able to recover\nfrom this!",
+      "tr": "{{0:2:7D00}}{{3:1:0A01}}{{4:2:1000530063006100720065005F0030003000}}{{0:2:6400}}Gerçekten mi?!{{5:0}} Vay canına! Öyle bir\nşoka uğradım ki kendime gelebilecek\nmiyim bilmiyorum!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0301}}{{4:2:1000530063006100720065005F0030003100}}Hmm... {{5:0}}I heard the hesitation in\nyour voice.",
+      "tr": "{{3:1:0301}}{{4:2:1000530063006100720065005F0030003100}}Hım... {{5:0}}Sesindeki tereddüdü\nfark etmedim sanma."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0010}}Even though, {{5:0}}100 years ago,{{5:0}} I took you\nto the {{0:3:0200}}Shrine of Resurrection {{0:3:FFFF}}after\n{{0:3:0200}}Calamity Ganon{{0:3:FFFF}} fatally wounded you...\nEven though {{5:0}}I was the one who put you\nsafely into the {{0:3:0200}}Slumber of Restoration{{0:3:FFFF}}...\n\nDespite all that, you still don't\nremember me?{{1:4:020010000002}}",
+      "tr": "{{3:1:0010}}Oysa {{5:0}}100 yıl önce,{{5:0}} {{0:3:0200}}Felaket Ganon{{0:3:FFFF}} seni\nölümcül şekilde yaraladığında seni\n{{0:3:0200}}Diriliş Tapınağı'na{{0:3:FFFF}} götüren bendim...\nÜstelik {{5:0}}seni sağ salim {{0:3:0200}}Yenilenme\nUykusu'na{{0:3:FFFF}} yatıran da bendim...\n\nBütün bunlara rağmen beni hala\nhatırlamıyor musun?{{1:4:020010000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:070A}}Hey! Heeeey! {{5:0}}Are you surprised?!\n\n\nThe director of this laboratory is\nNOT Symin.{{5:0}} It's ME!",
+      "tr": "{{3:1:070A}}Hey! Heeeey! {{5:0}}Şaşırdın mı?!\n\n\nBu laboratuvarın müdürü Symin DEĞİL.{{5:0}}\nBENİM!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0002}}This is the really important bit,{{5:0}}\nso listen up!",
+      "tr": "{{3:1:0002}}Asıl önemli kısım burası,{{5:0}}\no yüzden kulağını dört aç!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0B01}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hmm...{{5:0}} As expected.\n\n\nAfter 100 years in the {{0:3:0200}}Slumber of Restoration{{0:3:FFFF}}{{5:0}},\nsubject...has...lost...all...memories.{{5:0}} Noted!{{0:2:6400}}",
+      "tr": "{{3:1:0B01}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hım...{{5:0}} Beklendiği gibi.\n\n\n100 yıllık {{0:3:0200}}Yenilenme Uykusu{{0:3:FFFF}}{{5:0}} sonrasında denek...\ntüm... anılarını... kaybetmiş.{{5:0}} Not edildi!{{0:2:6400}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{0:3:0200}}{{3:1:000B}}{{0:3:FFFF}}Here you are, after 100 years! \n\n\n{{3:1:0801}}Here to defeat {{0:3:0200}}Calamity Ganon{{0:3:FFFF}},\nwho is growing in strength with\nevery passing moment!\n{{3:1:0709}}And to rescue our beloved {{0:3:0200}}Princess\nZelda{{0:3:FFFF}}! {{5:0}}That is, if you've got the\ncourage to try.\nAnd to help the one true hero, I, the one\nand only Purah, {{5:0}}will restore the {{0:3:0000}}basic\nfunctions {{0:3:FFFF}}missing from the {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}!\n{{0:3:0200}}{{3:1:0B01}}{{0:3:FFFF}}Aaaand what do you say to thaaaat?{{1:5:0400050006000002}}",
+      "tr": "{{0:3:0200}}{{3:1:000B}}{{0:3:FFFF}}100 yılın ardından işte buradasın!\n\n\n{{3:1:0801}}Her geçen an gücü daha da artan\n{{0:3:0200}}Felaket Ganon'u{{0:3:FFFF}} alt etmek için\nburadasın!\n{{3:1:0709}}Ve sevgili {{0:3:0200}}Prenses Zelda'mızı{{0:3:FFFF}}\nkurtarmak için! {{5:0}}Tabii denemeye\ncesaretin varsa.\nVe tek gerçek kahramana yardım etmek\niçin ben, eşsiz Purah, {{5:0}}eksik {{0:3:0000}}temel\nişlevleri{{0:3:FFFF}} {{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} yükleyeceğim!\n{{0:3:0200}}{{3:1:0B01}}{{0:3:FFFF}}Eeee, buna ne diyorsuuuun?{{1:5:0400050006000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:070A}}I knew you'd say that!",
+      "tr": "{{3:1:070A}}Böyle diyeceğini biliyordum!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hmmm... I see, I see.\n\n\nPost-{{0:3:0200}}Slumber of Restoration{{0:3:FFFF}},{{5:0}} the subject's verbal\ncomprehension skills have...somewhat...atrophied.\n{{5:0}}Noted!{{0:2:6400}}",
+      "tr": "{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hımmm... Anlıyorum, anlıyorum.\n\n\n{{0:3:0200}}Yenilenme Uykusu{{0:3:FFFF}} sonrasında,{{5:0}} deneğin sözel anlama\nbecerileri... biraz... körelmiş.\n{{5:0}}Not edildi!{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0800}}Oh, REALLY?",
+      "tr": "{{3:1:0800}}Ya, GERÇEKTEN Mİ?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hmmm... Post {{0:3:0200}}Slumber of Restoration{{0:3:FFFF}}, {{5:0}}subject\nhas a tendency to give...uncomfortable...\nresponses...to questions.{{5:0}} Noted!{{0:2:6400}}",
+      "tr": "{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hımmm... {{0:3:0200}}Yenilenme Uykusu{{0:3:FFFF}} sonrasında, {{5:0}}denek\nsorulara... rahatsız edici... yanıtlar...\nverme eğiliminde.{{5:0}} Not edildi!{{0:2:6400}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Well, if you change your mind...{{5:0}}\nYou know where to find me.",
+      "tr": "{{3:1:0000}}Eh, fikrini değiştirirsen...{{5:0}}\nBeni nerede bulacağını biliyorsun."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}All right, then. {{5:0}}First I need you to \nrun an {{0:3:0000}}errand{{0:3:FFFF}} for me.\n\n{{3:1:0001}}...\n\n\n{{3:1:0B01}}What's with that look on your face?\n\n\nYou didn't think {{5:0}}I'd fix your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}\nfor free, {{5:0}}did you?{{1:4:070008000002}}",
+      "tr": "{{3:1:0001}}Pekala öyleyse. {{5:0}}Önce benim için ufak\nbir {{0:3:0000}}ayak işi{{0:3:FFFF}} yapmanı istiyorum.\n\n{{3:1:0001}}...\n\n\n{{3:1:0B01}}Yüzündeki o ifade de ne öyle?\n\n\nYoksa {{5:0}}{{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}} bedavaya tamir\nedeceğimi mi {{5:0}}sandın?{{1:4:070008000002}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Hm?{{5:0}} You weren't asking about my name?\n\n\nOh, I get it. You want to know my age,\ndon't you?\n\n{{3:1:000C}}Well, Linky, I must say...{{5:0}} It's not polite\nto ask a young maiden such as myself\nher age!\nAnd also don't ask me why I know so\nmany ancient terms! And ALSO don't\nask about {{0:3:0200}}my diary upstairs{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Hım?{{5:0}} Adımı sormuyor muydun?\n\n\nHa, şimdi anladım. Yaşımı öğrenmek\nistiyorsun, değil mi?\n\n{{3:1:000C}}Doğrusu Linkçiğim...{{5:0}} Benim gibi genç\nbir hanıma yaşını sormak hiç nazikçe\ndeğil!\nAyrıca neden bu kadar çok kadim terim\nbildiğimi de sorma! Ve SAKIN {{0:3:0200}}üst kattaki\ngünlüğümü{{0:3:FFFF}} de sorma!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:060B}}OK then. {{5:0}}I'm counting on you for that\n{{0:3:0200}}blue flame{{0:3:FFFF}}!",
+      "tr": "{{3:1:060B}}Tamamdır öyleyse. {{5:0}}O {{0:3:0200}}mavi alev{{0:3:FFFF}} için\nsana güveniyorum!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Linky, thank you so much!{{5:0}} Now then,\ntake a look over there!",
+      "tr": "{{3:1:0000}}Linkçiğim, çok teşekkürler!{{5:0}} Şimdi,\nşuraya bir bak bakalım!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}I'd rather not have to repeat myself\nover and over...",
+      "tr": "{{3:1:0000}}Aynı şeyleri tekrar tekrar söylemek\nzorunda kalmak istemem..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0800}}Huh.{{5:2}} So you failed...again?",
+      "tr": "{{3:1:0800}}Hıh.{{5:2}} Yine mi başaramadın yoksa?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hmmm...{{5:2}} Post {{0:3:0200}}Slumber of Restoration{{0:3:FFFF}},{{5:0}}\nsubject is plagued by...presumptuous...\ntendencies.{{5:0}} Noted!{{0:2:6400}}",
+      "tr": "{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}{{0:2:5000}}Hımmm...{{5:2}} {{0:3:0200}}Yenilenme Uykusu{{0:3:FFFF}} sonrasında,{{5:0}}\ndenek... haddini bilmez... eğilimlerden...\nmuzdarip.{{5:0}} Not edildi!{{0:2:6400}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Hmm. {{5:0}}You're pretty considerate for a\nyoung person.\n\nBut then...{{5:0}}I suppose that's because\nyou're actually over 100 years old!",
+      "tr": "{{3:1:0001}}Hım. {{5:0}}Genç birine göre epey düşüncelisin.\n\nGerçi...{{5:0}} sanırım bunun sebebi aslında\n100 yaşını aşmış olman!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}Let me explain what this errand entails.\n\n\nYou know the unlit {{0:3:0200}}furnace {{0:3:FFFF}}on the wall\njust outside this laboratory?",
+      "tr": "{{3:1:0000}}Bu ayak işinin ne olduğunu anlatayım.\n\n\nLaboratuvarın hemen dışındaki duvarda\nduran sönük {{0:3:0200}}ocağı{{0:3:FFFF}} biliyorsun, değil mi?"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Okaaay then. {{5:0}}Well, you'll just have to\nstart over!",
+      "tr": "{{3:1:0001}}Peeekala öyleyse. {{5:0}}Eh, baştan başlaman\ngerekecek!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}This is the first documented case\nof someone waking up from the\n{{0:3:0200}}Slumber of Restoration{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Bu, birinin {{0:3:0200}}Yenilenme Uykusu'ndan{{0:3:FFFF}}\nuyandığına dair kayda geçen ilk vaka!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003100}}You'll find the {{0:3:0200}}ancient furnace{{0:3:FFFF}} on the\n{{0:3:0000}}high ground {{0:3:FFFF}}behind Reede's house.\n\nAs soon as you leave this {{0:3:0200}}laboratory{{0:3:FFFF}},{{5:0}}\nhead left until you're at the cliff's edge.\nThen make use of your scope!\nYou'll see a {{0:3:0200}}blue flame{{0:3:FFFF}}. That's the\n{{0:3:0200}}ancient furnace{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003100}}{{0:3:0200}}Kadim ocağı{{0:3:FFFF}}, Reede'in evinin arkasındaki\n{{0:3:0000}}yüksek tepede{{0:3:FFFF}} bulacaksın.\n\nBu {{0:3:0200}}laboratuvardan{{0:3:FFFF}} çıkar çıkmaz{{5:0}} uçurumun\nkenarına kadar sola ilerle. Sonra da\ndürbününü kullan!\nBir {{0:3:0200}}mavi alev{{0:3:FFFF}} göreceksin. İşte orası\n{{0:3:0200}}kadim ocak{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0006}}Ummm, can I help you?{{1:6:09000A000B000C000003}}",
+      "tr": "{{3:1:0006}}Şeeey, yardımcı olabilir miyim?{{1:6:09000A000B000C000003}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}{{0:3:0200}}Blue flame{{0:3:FFFF}} makes it sound fancy, but it's\nreally just the same as a regular flame.{{5:0}}\nIf it gets wet, that's that.\nIt'll help to light the village {{0:3:0200}}lanterns{{0:3:FFFF}}\nyou'll see on your way back here{{5:0}} and\nto {{0:3:0000}}avoid steep inclines{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Mavi alev{{0:3:FFFF}} kulağa havalı gelse de aslında\nsıradan bir alevden farkı yoktur.{{5:0}} Islanırsa\nsöner gider.\nDönüş yolunda göreceğin köy {{0:3:0200}}fenerlerini{{0:3:FFFF}}\nyakmak{{5:0}} ve {{0:3:0000}}dik yokuşlardan kaçınmak{{0:3:FFFF}}\nişini kolaylaştıracaktır."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0700}}I'm Purah!",
+      "tr": "{{3:1:0700}}Ben Purah!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}When bringing back the {{0:3:0200}}blue flame {{0:3:FFFF}}from\nthe ancient furnace, {{5:0}}you may find it\nhelpful to use a {{0:3:0200}}torch{{0:3:FFFF}}.\nThere should be one at the entrance of\nthis house.{{5:0}} Feel free to use it.",
+      "tr": "{{3:1:0000}}Kadim ocaktan {{0:3:0200}}mavi alevi{{0:3:FFFF}} getirirken{{5:0}}\nbir {{0:3:0200}}meşale{{0:3:FFFF}} kullanmak işine\nyarayabilir.\nBu evin girişinde bir tane olacaktı.{{5:0}}\nÇekinmeden kullanabilirsin."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0709}}The {{0:3:0200}}Guidance Stone {{0:3:FFFF}}must be starting\nto react!{{5:2}} There's nothing mysterious\nabout it—this is pure science!\n{{3:1:0101}}{{4:2:16004C0061007500670068004200610064005F0030003000}}{{0:2:5000}}Heh...{{5:0}} My sweet little {{0:3:0200}}Guidance Stone{{0:3:FFFF}}...{{5:2}}\nyou sure know how to make this old\nresearcher's heart flutter!{{0:2:6400}}",
+      "tr": "{{3:1:0709}}{{0:3:0200}}Rehber Taşı{{0:3:FFFF}} tepki vermeye başlıyor\nolmalı!{{5:2}} Bunda gizemli bir taraf yok -\ntamamen saf bilim bu!\n{{3:1:0101}}{{4:2:16004C0061007500670068004200610064005F0030003000}}{{0:2:5000}}Heh...{{5:0}} Benim tatlı minik {{0:3:0200}}Rehber Taşı'm{{0:3:FFFF}}...{{5:2}}\nbu yaşlı araştırmacının kalbini nasıl\npır pır ettireceğini iyi biliyorsun!{{0:2:6400}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}Give me a nice {{4:2:1C0043007500730074006F006D004700720065006500740069006E006700}}SNAP!{{5:2}} Go on, no time to\nbe shy about it!{{1:5:0D000E000F000002}}",
+      "tr": "{{3:1:0001}}Bana güzel bir {{4:2:1C0043007500730074006F006D004700720065006500740069006E006700}}ŞİPŞAK yap!{{5:2}} Hadi ama,\nutanmanın sırası değil!{{1:5:0D000E000F000002}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0010}}Hmm... {{5:0}}That was pretty weak.{{5:0}}\nBut that's OK.",
+      "tr": "{{3:1:0010}}Hım... {{5:0}}Bu epey cılız oldu.{{5:0}}\nNeyse, zararı yok."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0701}}{{4:2:16004C0061007500670068004200610064005F0030003000}}Heh heh... {{5:0}}Here it comes...",
+      "tr": "{{3:1:0701}}{{4:2:16004C0061007500670068004200610064005F0030003000}}Heh heh... {{5:0}}İşte geliyor..."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:070A}}Aaaand...it's done!{{5:2}} So?!{{5:0}} Is it all fixed\nup now?",
+      "tr": "{{3:1:070A}}Veeee... bitti!{{5:2}} Ee?!{{5:0}} Her şeyi tamir\noldu mu bakalım?"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0000}}...\n\n\n{{3:1:0A15}}Huh? {{5:0}}Oh, I guess that's my cue!\n\n\n{{3:1:0901}}Sorry, I kind of lost it there.{{5:0}} It wasn't\non purpose.",
+      "tr": "{{3:1:0000}}...\n\n\n{{3:1:0A15}}Ha? {{5:0}}Aa, sıra bende sanırım!\n\n\n{{3:1:0901}}Kusura bakma, bir an dalıp gitmişim.{{5:0}}\nBilerek olmadı."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0301}}Hmmm...\n\n\n{{3:1:0006}}Ah, it's not just a pretty girl in these\nimages.{{5:0}} Yes, there are also some {{0:3:0000}}old\nlandscape photos{{0:3:FFFF}} stored in the {{0:3:0200}}album{{0:3:FFFF}}.\n{{3:1:0B01}}I knew Princess Zelda had made frequent\nuse of the {{0:3:0200}}Camera {{0:3:FFFF}}feature, but this...\n\n{{3:1:0001}}Hey, Linky! {{5:0}}It dawns on me that you were\nPrincess Zelda's appointed knight, which\nmeans...\nthere's a strong possibility that you\n{{0:3:0000}}accompanied {{0:3:FFFF}}her to all of the {{0:3:0000}}places\nwhere these pictures were taken{{0:3:FFFF}}.\n{{3:1:030C}}Oh...right. {{5:0}}The \"lost memory\" thing\ncould prove troublesome.\n\n{{3:1:0A00}}But don't lose hope! It just means these\npictures could be the missing piece{{5:0}}\nto help restore your lost memories!\n{{0:3:0000}}{{3:1:0601}}{{0:3:FFFF}}If my hunch is correct, I suggest you\ncheck in with {{0:3:0000}}Impa{{0:3:FFFF}}.{{5:1}} She knows more\nabout Princess Zelda than even I do!",
+      "tr": "{{3:1:0301}}Hımmm...\n\n\n{{3:1:0006}}Ha, bu görüntülerde sadece güzel bir kız\nyokmuş.{{5:0}} Evet, bazı {{0:3:0000}}eski manzara\nfotoğrafları{{0:3:FFFF}} da kayıtlıymış {{0:3:0200}}albümde{{0:3:FFFF}}.\n{{3:1:0B01}}Prenses Zelda'nın {{0:3:0200}}Kamera{{0:3:FFFF}} özelliğini sık\nsık kullandığını biliyordum ama bu...\n\n{{3:1:0001}}Hey, Linkçiğim! {{5:0}}Şimdi dank etti; sen\nPrenses Zelda'nın atanmış şövalyesiydin,\nyani bu demek oluyor ki...\n{{0:3:0000}}bu fotoğrafların çekildiği yerlerin{{0:3:FFFF}}\nhepsinde ona {{0:3:0000}}eşlik etmiş{{0:3:FFFF}} olma ihtimalin\nçok yüksek!\n{{3:1:030C}}Ah... doğru ya. {{5:0}}Şu \"hafıza kaybı\" meselesi\nbiraz sıkıntı çıkarabilir.\n\n{{3:1:0A00}}Ama umudunu kaybetme! Bu fotoğraflar,\nkayıp anılarını geri kazanmanı sağlayacak{{5:0}}\neksik parça olabilir!\n{{0:3:0000}}{{3:1:0601}}{{0:3:FFFF}}Sezgilerim doğruysa {{0:3:0000}}Impa'ya{{0:3:FFFF}} bir uğramanı{{5:1}}\nöneririm. Prenses Zelda'yı benden bile\ndaha iyi tanır!"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0800}}You know... {{5:0}}That's not a very good\neffort, now is it?",
+      "tr": "{{3:1:0800}}Biliyor musun... {{5:0}}Pek de özenmişsin\ngibi durmuyor, değil mi?"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0001}}How's the picture taking going?{{5:2}}\nDid you get a cute pic of me\nwith the {{0:3:0000}}Camera{{0:3:FFFF}}?{{1:8:13000000140000001A000000150000000003}}",
+      "tr": "{{3:1:0001}}Fotoğraf çekimi nasıl gidiyor?{{5:2}}\n{{0:3:0000}}Kamera{{0:3:FFFF}} ile benim tatlı bir\nfotoğrafımı çektin mi?{{1:8:13000000140000001A000000150000000003}}"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0709}}Nice one!",
+      "tr": "{{3:1:0709}}Harika olmuş!"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0001}}...\n\n\n{{3:1:0A13}}Oh, yeah! {{5:0}}There's just one more thing\nI need from you!\n\n{{3:1:0001}}You don't have to worry about this until\nafter you see Impa, {{5:0}}but I want you to\nbring me back some {{0:3:0000}}ancient materials{{0:3:FFFF}}!\nBring them either to {{0:3:0000}}me{{0:3:FFFF}} {{0:3:0000}}{{5:0}}{{0:3:FFFF}}or to {{0:3:0000}}Robbie {{0:3:FFFF}}at\nthe {{0:3:0000}}Akkala Ancient Tech Lab{{0:3:FFFF}}.\n\n{{3:1:0109}}As if my joy weren't enough, if you\nbring us {{0:3:0000}}ancient materials{{0:3:FFFF}},{{5:0}} we'll give\nyou {{0:3:0000}}something good {{0:3:FFFF}}as a reward.",
+      "tr": "{{3:1:0001}}...\n\n\n{{3:1:0A13}}Ha, doğru ya! {{5:0}}Senden istediğim bir\nşey daha var!\n\n{{3:1:0001}}Impa'yı görene kadar bunu dert etmene\ngerek yok {{5:0}}ama bana biraz {{0:3:0000}}kadim malzeme{{0:3:FFFF}}\ngetirmeni istiyorum!\nOnları ya {{0:3:0000}}bana{{0:3:FFFF}} {{0:3:0000}}{{5:0}}{{0:3:FFFF}}ya da {{0:3:0000}}Robbie'ye{{0:3:FFFF}}, {{0:3:0000}}Akkala\nKadim Teknoloji Laboratuvarı'na{{0:3:FFFF}} getir.\n\n{{3:1:0109}}Benim sevincim yetmezmiş gibi, bize\n{{0:3:0000}}kadim malzeme{{0:3:FFFF}} getirirsen{{5:0}} ödül olarak\nsana {{0:3:0000}}güzel bir şey{{0:3:FFFF}} de vereceğiz!"
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0000}}Could you please bring the {{0:3:0200}}blue flame{{0:3:FFFF}}\nfrom the {{0:3:0200}}ancient furnace{{0:3:FFFF}} in town?{{5:0}}\nOh, and also use it to light our {{0:3:0200}}furnace{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Lütfen kasabadaki {{0:3:0200}}kadim ocaktan{{0:3:FFFF}}\n{{0:3:0200}}mavi alevi{{0:3:FFFF}} getirir misin?{{5:0}} Ha, bir de\nonunla bizim {{0:3:0200}}ocağı{{0:3:FFFF}} yakar mısın?"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}This sweet little {{0:3:0200}}Guidance Stone{{0:3:FFFF}} will start\nworking once you do that,{{5:0}} allowing us to\nrestore your missing {{0:3:0000}}runes{{0:3:FFFF}}!\n{{0:3:0300}}{{0:2:5000}}Huh... I wonder if young women these days still say\nthings like \"sweet\" and \"little.\"{{5:2}} Ah, well. {{5:0}}I suppose\nit doesn't matter anyway.{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0000}}Bunu yaptığında bu tatlı minik {{0:3:0200}}Rehber Taşı{{0:3:FFFF}}\nçalışmaya başlayacak{{5:0}} ve eksik {{0:3:0000}}rünlerini{{0:3:FFFF}}\ngeri yükleyebileceğiz!\n{{0:3:0300}}{{0:2:5000}}Hım... Acaba bugünün genç kızları hala \"tatlı\"\nve \"minik\" gibi laflar kullanıyor mudur?{{5:2}} Aman\nneyse. {{5:0}}Fark etmez zaten.{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0000}}Well then... Let's go ahead {{5:0}}and restore\nthose {{0:3:0200}}Sheikah Slate{{0:3:FFFF}} {{0:3:0000}}runes {{0:3:FFFF}}for you!",
+      "tr": "{{3:1:0000}}Pekala öyleyse... Hadi başlayalım{{5:0}} da şu\n{{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} {{0:3:0000}}rünlerini{{0:3:FFFF}} geri yükleyelim!"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}All right! Let's do this!",
+      "tr": "{{3:1:0000}}Pekala! Hadi yapalım şu işi!"
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0000}}Snappity snap!",
+      "tr": "{{3:1:0000}}Şipşak da şipşak!"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0001}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003000}}{{0:3:0200}}Camera{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}album{{0:3:FFFF}}...{{5:2}}\nYep, looks good!",
+      "tr": "{{3:1:0001}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003000}}{{0:3:0200}}Kamera{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}Hyrule Ansiklopedisi{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}albüm{{0:3:FFFF}}...{{5:2}}\nEvet, gayet iyi görünüyor!"
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0001}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003000}}{{0:3:0200}}Camera{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}album{{0:3:FFFF}}, {{5:0}}and\nthe {{0:3:0200}}Sheikah Sensor{{0:3:FFFF}}...{{5:2}} Yep, looks good!",
+      "tr": "{{3:1:0001}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003000}}{{0:3:0200}}Kamera{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}Hyrule Ansiklopedisi{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}albüm{{0:3:FFFF}} {{5:0}}ve\n{{0:3:0200}}Sheikah Sensörü{{0:3:FFFF}}...{{5:2}} Evet, gayet iyi!"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0002}}Take a {{0:3:0000}}picture{{0:3:FFFF}} of me with the {{0:3:0000}}Camera{{0:3:FFFF}}!\nOh, and don't forget to lemme see it!",
+      "tr": "{{3:1:0002}}Benim bir {{0:3:0000}}fotoğrafımı{{0:3:FFFF}} çek {{0:3:0000}}Kamera{{0:3:FFFF}} ile!\nHa, sonra bana göstermeyi de unutma!"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0001}}Oh, sooooorry...{{5:2}} I have a bad habit of\ntaking notes rather abruptly like that.\nIt's a charming quirk, isn't it?\n{{3:1:0B01}}Anyhoo... Do you have any questions\nfor me?{{1:10:110001CD}}",
+      "tr": "{{3:1:0001}}Ayy, kusura bakmaaa...{{5:2}} Böyle durup\ndururken not alma gibi kötü bir huyum\nvar. Çok sevimli bir tuhaflık, değil mi?\n{{3:1:0B01}}Neyse ne... Bana sormak istediğin\nbir şey var mı?{{1:10:110001CD}}"
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0800}}How very rude!{{5:2}}\n\n\n{{3:1:0301}}{{0:2:5000}}Hm, or perhaps it's not rude at all...{{5:1}}\nI suppose that's actually a rather\nlogical conclusion to jump to.{{0:2:6400}}\n{{3:1:0001}}{{4:2:10005400680069006E006B005F0030003000}}The truth is,{{5:2}} I look this way because of\na failed experiment.\n\nWell, I say \"failed,\" but...{{5:0}}in some ways,\nit was a success. {{5:0}}I documented the full\naffair in my {{0:3:0200}}diary upstairs{{0:3:FFFF}}.\nBUT! The whole thing is embarrassing,\nso I insist you refrain from reading it!",
+      "tr": "{{3:1:0800}}Ne büyük kabalık!{{5:2}}\n\n\n{{3:1:0301}}{{0:2:5000}}Hım, ya da belki hiç de kaba değildir...{{5:1}}\nAslında varılabilecek gayet mantıklı\nbir sonuç bu sanırım.{{0:2:6400}}\n{{3:1:0001}}{{4:2:10005400680069006E006B005F0030003000}}Doğrusu şu ki{{5:2}} başarısız bir deney\nyüzünden böyle görünüyorum.\n\nGerçi \"başarısız\" dedim ama...{{5:0}} bazı\naçılardan başarılıydı. {{5:0}}Tüm olayı {{0:3:0200}}üst\nkattaki günlüğüme{{0:3:FFFF}} yazdım.\nAMA! Baştan sona çok utanç verici, o\nyüzden okumaman konusunda ısrarcıyım!"
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0000}}Oh, but...{{5:0}}it's raining now, {{5:0}}so I guess\nyou can't.",
+      "tr": "{{3:1:0000}}Aa, ama...{{5:0}} şu an yağmur yağıyor,{{5:0}}\nyani getiremezsin sanırım."
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0000}}It might be best to rest at an {{0:3:0200}}inn {{0:3:FFFF}}and\nwait for the rain to stop.{{5:0}} Once it does,\nI'm counting on you!",
+      "tr": "{{3:1:0000}}En iyisi bir {{0:3:0200}}handa{{0:3:FFFF}} dinlenip yağmurun\ndinmesini beklemek.{{5:0}} Dindiğinde\nsana güveniyorum!"
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0000}}It's fine to wait for the rain to stop,{{5:0}}\nbut I'll be counting on you for that\n{{0:3:0200}}blue flame {{0:3:FFFF}}when it does!",
+      "tr": "{{3:1:0000}}Yağmurun dinmesini beklemen sorun değil{{5:0}}\nama dindiğinde o {{0:3:0200}}mavi alev{{0:3:FFFF}} için\nsana güveniyorum!"
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0001}}It's fine, really. No need to stress.{{5:2}}\nJust make sure you take a cute one\nof me! And soon!",
+      "tr": "{{3:1:0001}}Sorun değil canım, gerilmene gerek yok.{{5:2}}\nYeter ki beni tatlı çek! Hem de\nbir an önce!"
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0000}}It's one of the {{0:3:0200}}Sheikah Slate{{0:3:FFFF}} {{0:3:0000}}runes{{0:3:FFFF}}, silly.{{5:2}}\nPrincess Zelda used it long ago.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} {{0:3:0000}}rünlerinden{{0:3:FFFF}} biri, şapşal.{{5:2}}\nPrenses Zelda uzun zaman önce kullanırdı."
+    },
+    {
+      "label": "talk58",
+      "en": "{{3:1:0000}}Use it the same way as {{0:3:0200}}Remote Bombs{{0:3:FFFF}}\nand the like.{{5:0}} Just equip it and SNAP!{{5:0}}\nJust like that!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Uzaktan Bomba{{0:3:FFFF}} ve benzerleri gibi\nkullanacaksın.{{5:0}} Sadece kuşan ve ŞİPŞAK!{{5:0}}\nİşte bu kadar!"
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0000}}Use it the same way as {{0:3:0200}}Cryonis {{0:3:FFFF}}and\nthe like.{{5:0}} Just equip it and SNAP!{{5:0}}\nJust like that!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Cryonis{{0:3:FFFF}} ve benzerleri gibi\nkullanacaksın.{{5:0}} Sadece kuşan ve ŞİPŞAK!{{5:0}}\nİşte bu kadar!"
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0000}}Use it the same way as {{0:3:0200}}Stasis {{0:3:FFFF}}and\nthe like.{{5:0}} Just equip it and SNAP!{{5:0}}\nJust like that!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Stasis{{0:3:FFFF}} ve benzerleri gibi\nkullanacaksın.{{5:0}} Sadece kuşan ve ŞİPŞAK!{{5:0}}\nİşte bu kadar!"
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0000}}Use it as you would {{0:3:0200}}Magnesis {{0:3:FFFF}}and\nthe like.{{5:0}} Just equip it and SNAP!{{5:0}}\nJust like that!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Magnesis{{0:3:FFFF}} ve benzerleri gibi\nkullanacaksın.{{5:0}} Sadece kuşan ve ŞİPŞAK!{{5:0}}\nİşte bu kadar!"
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0B01}}Hmmm, lessee here... Which one is it...",
+      "tr": "{{3:1:0B01}}Hımmm, dur bakalım... Hangisiymiş..."
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:0009}}Oooh, I can't wait to see it!{{5:2}}\nLemme see, lemme see!",
+      "tr": "{{3:1:0009}}Oooo, görmek için sabırsızlanıyorum!{{5:2}}\nBakayım, bakayım!"
+    },
+    {
+      "label": "talk64",
+      "en": "{{3:1:000C}}Did you get a good one this time?",
+      "tr": "{{3:1:000C}}Bu sefer güzel bir tane yakaladın mı?"
+    },
+    {
+      "label": "talk65",
+      "en": "{{3:1:0000}}You can also use the {{0:3:0200}}zoom {{0:3:FFFF}}function if\nyou want.{{5:0}} Just make sure I look cute!",
+      "tr": "{{3:1:0000}}İstersen {{0:3:0200}}yakınlaştırma{{0:3:FFFF}} işlevini de\nkullanabilirsin.{{5:0}} Yeter ki tatlı çıkayım!"
+    },
+    {
+      "label": "talk66",
+      "en": "{{4:2:100041006300740069007600610074006500}}Hateno Ancient Tech Lab is now\nset as a travel gate.",
+      "tr": "{{4:2:100041006300740069007600610074006500}}Hateno Kadim Teknoloji Laboratuvarı artık\nbir seyahat kapısı olarak ayarlandı."
+    },
+    {
+      "label": "talk67",
+      "en": "{{3:1:0000}}Do you have any other questions?{{1:6:09000A000B000C000003}}",
+      "tr": "{{3:1:0000}}Başka bir sorun var mı?{{1:6:09000A000B000C000003}}"
+    },
+    {
+      "label": "talk68",
+      "en": "{{0:2:7D00}}{{3:1:0A0B}}Whaaaaa—?! {{5:2}}Linky?!\nIs it really you?{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A0B}}Neeeee-?! {{5:2}}Linkçiğim?!\nGerçekten sen misin?{{0:2:6400}}"
+    },
+    {
+      "label": "talk69",
+      "en": "{{3:1:0601}}{{4:2:220043007500730074006F006D004700720065006500740069006E0067005F0030003000}}Snappity... {{5:0}}SNAP!",
+      "tr": "{{3:1:0601}}{{4:2:220043007500730074006F006D004700720065006500740069006E0067005F0030003000}}Şip... {{5:0}}ŞİPŞAK!"
+    },
+    {
+      "label": "talk70",
+      "en": "{{0:2:5000}}{{3:1:0B00}}No, no, no! Now is not the time for this...\n\n\nThe {{0:3:0200}}Guidance Stone{{0:3:FFFF}} is suddenly working again,{{5:0}}\nand now Linky has arrived...{{0:2:6400}}\n\n{{3:1:0000}}Hmmm... Say, Linky!{{5:0}} Did you, by any\nchance,{{5:0}} happen to light the {{0:3:0200}}furnace{{0:3:FFFF}}\nwith a {{0:3:0200}}blue flame{{0:3:FFFF}}?{{1:10:160001CD}}\nIf you figured out how to do that without\nbeing told...{{5:0}} You must've come out of the\nSlumber of Restoration in good shape!\n{{3:1:0A00}}Oh! Yes, I forgot to introduce myself.\n\n\n{{3:1:0600}}I am the Hateno Ancient Tech Lab's\ndistinguished director...{{5:0}} ♪Purah!♪",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Hayır, hayır! Şimdi bunun sırası değil...\n\n\n{{0:3:0200}}Rehber Taşı{{0:3:FFFF}} durup dururken tekrar çalıştı,{{5:0}}\nüstüne bir de Linkçiğim çıkageldi...{{0:2:6400}}\n\n{{3:1:0000}}Hımmm... Şey, Linkçiğim!{{5:0}} Yoksa dışarıdaki{{5:0}}\n{{0:3:0200}}ocağı{{0:3:FFFF}} bir {{0:3:0200}}mavi alevle{{0:3:FFFF}} yakan sen miydin,\ndoğru mu?{{1:10:160001CD}}\nKimse söylemeden bunu nasıl yapacağını\nçözdüysen...{{5:0}} Yenilenme Uykusu'ndan gayet\nsağlam çıkmış olmalısın!\n{{3:1:0A00}}Aa! Doğru ya, kendimi tanıtmayı unuttum.\n\n\n{{3:1:0600}}Ben Hateno Kadim Teknoloji Laboratuvarı'nın\nseçkin müdürü...{{5:0}} ♪Purah!♪"
+    },
+    {
+      "label": "talk71",
+      "en": "{{3:1:0601}}My apologies, Linky.{{5:2}} It seems you have\nyet to fully grasp the specifics of the\nsituation at hand.\nI'll just speak bluntly, how about?\n\n\nYou were instructed by {{0:3:0200}}Impa{{0:3:FFFF}} {{5:0}}to come\nhere to have your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}\nrepaired,{{5:0}} correct?{{1:10:170001CD}}\n{{3:1:0709}}♪Called it!♪ {{5:2}}And we'll get to that,{{5:0}}\nbut first I have some questions!",
+      "tr": "{{3:1:0601}}Kusura bakma Linkçiğim.{{5:2}} Görünüşe göre\niçinde bulunduğumuz durumun ayrıntılarını\nhenüz tam kavrayamamışsın.\nAçık açık konuşayım, ne dersin?\n\n\n{{0:3:0200}}Impa{{0:3:FFFF}} sana,{{5:0}} {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}} tamir\nettirmek için buraya gelmeni söyledi,{{5:0}}\ndeğil mi?{{1:10:170001CD}}\n{{3:1:0709}}♪Biliyordum!♪ {{5:2}}O işe de geleceğiz{{5:0}}\nama önce sana birkaç sorum var!"
+    },
+    {
+      "label": "talk72",
+      "en": "{{3:1:0600}}Ah, yes. {{5:0}}It seems I spilled the beans all\nby myself{{5:0}} about my role as the true\ndirector of this place.",
+      "tr": "{{3:1:0600}}Ha, evet. {{5:0}}Görünüşe göre buranın gerçek\nmüdürü olduğumu{{5:0}} kendi ağzımla ele\nverdim."
+    },
+    {
+      "label": "talk73",
+      "en": "{{3:1:0600}}Symin can't keep a secret for anything...",
+      "tr": "{{3:1:0600}}Symin'in ağzında da hiç bakla ıslanmıyor..."
+    },
+    {
+      "label": "talk74",
+      "en": "{{3:1:0600}}When you take a picture, you must be\nsure to {{0:3:0000}}center{{0:3:FFFF}} the subject. {{5:0}}Got it?",
+      "tr": "{{3:1:0600}}Fotoğraf çekerken özneyi tam {{0:3:0000}}ortalamaya{{0:3:FFFF}}\ndikkat etmelisin. {{5:0}}Anlaşıldı mı?"
+    },
+    {
+      "label": "talk75",
+      "en": "{{3:1:0001}}A {{0:3:0200}}picture {{0:3:FFFF}}is an image that is a perfect\nlikeness of its subject. {{5:0}}All you need\nto create one is a {{0:3:0200}}Camera{{0:3:FFFF}}.\n{{0:3:0200}}Pictures {{0:3:FFFF}}of animals and objects will\nbe automatically registered in the\n{{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}.\nIn other words, {{5:0}}you should basically\ngo and take pictures of anything\nand everything!",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Fotoğraf{{0:3:FFFF}}, öznesinin birebir görüntüsünü\nyansıtan bir resimdir. {{5:0}}Çekmek için tek\nihtiyacın olan şey bir {{0:3:0200}}Kamera{{0:3:FFFF}}.\nHayvanların ve nesnelerin {{0:3:0200}}fotoğrafları{{0:3:FFFF}}\notomatik olarak {{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}}\nkaydedilir.\nYani uzun lafın kısası,{{5:0}} gördüğün her\nşeyin ama her şeyin fotoğrafını\nçekmelisin!"
+    },
+    {
+      "label": "talk76",
+      "en": "{{3:1:0001}}So {{5:0}}I know this is sudden, {{5:0}}but hear\nme out.",
+      "tr": "{{3:1:0001}}Şimdi, {{5:0}}biliyorum biraz ani oldu {{5:0}}ama\nbeni bir dinle."
+    }
+  ]
+}

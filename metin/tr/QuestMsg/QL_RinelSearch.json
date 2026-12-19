@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_RinelSearch.msbt",
+  "entries": [
+    {
+      "label": "QL_RinelSearch_Name",
+      "en": "Lynel Safari",
+      "tr": "Lynel Safarisi"
+    },
+    {
+      "label": "QL_RinelSearch_Desc",
+      "en": "Laflat asked that you {{0:3:0000}}show her{{0:3:FFFF}} a picture of a\nred-maned {{0:3:0000}}Lynel{{0:3:FFFF}} if you see one. The nearest\none she knows of is on Ploymus Mountain.\n\nUse whatever means you have at your\ndisposal to give her a look.",
+      "tr": "Laflat, kızıl yeleli bir {{0:3:0000}}Lynel{{0:3:FFFF}} görürsen\nfotoğrafını {{0:3:0000}}ona göstermeni{{0:3:FFFF}} istedi. Bildiği en\nyakın Lynel Ploymus Dağı'nda.\n\nElindeki imkanları kullanarak ona bir göz\natmasını sağla."
+    },
+    {
+      "label": "QL_RinelSearch_Finish",
+      "en": "You showed Laflat a picture of a red-maned\n{{0:3:0000}}Lynel{{0:3:FFFF}}.\n\nShe gave you her Zora greaves as a reward.",
+      "tr": "Laflat'a kızıl yeleli bir {{0:3:0000}}Lynel{{0:3:FFFF}} fotoğrafı\ngösterdin.\n\nÖdül olarak sana Zora dizliklerini verdi."
+    }
+  ]
+}

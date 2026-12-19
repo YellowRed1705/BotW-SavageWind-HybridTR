@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_FirstTower.msbt",
+  "entries": [
+    {
+      "label": "QL_FirstTower_Name",
+      "en": "Follow the Sheikah Slate",
+      "tr": "Sheikah Tabletini İzle"
+    },
+    {
+      "label": "QL_FirstTower_Desc",
+      "en": "From out of nowhere, you hear a woman's\nvoice speak to you... She instructs you to head\nto the {{0:3:0000}}marker {{0:3:FFFF}}displayed on the Sheikah Slate.\n\nThe slate is both alien and somehow familiar\nto you... You find that you can access its\nmap by pressing the {{1:7:18CD}} button.",
+      "tr": "Hiç beklenmedik bir anda bir kadının sesini\nduyuyorsun... Sana Sheikah Tabletinde görünen\n{{0:3:0000}}işarete{{0:3:FFFF}} gitmeni söylüyor.\n\nTablet sana hem yabancı hem de garip biçimde\ntanıdık geliyor... {{1:7:18CD}} düğmesine basarak\nharitasını açabileceğini fark ettin."
+    },
+    {
+      "label": "QL_FirstTower_Finish",
+      "en": "When you inserted your Sheikah Slate in the\npedestal marked on the map, a giant tower\nerupted upward from the ground, carrying you\nhigh into the air.\n\nFrom Hyrule Castle, off in the distance, you hear\nthe woman's voice speaking to you again...",
+      "tr": "Sheikah Tabletini haritada işaretli kaideye\nyerleştirdiğinde yerden devasa bir kule\nyükselip seni gökyüzüne doğru taşıdı.\n\nUzaklardaki Hyrule Kalesi'nden o kadının\nsesini bir kez daha duyuyorsun..."
+    }
+  ]
+}

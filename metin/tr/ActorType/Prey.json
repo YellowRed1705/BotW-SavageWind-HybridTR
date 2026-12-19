@@ -1,0 +1,415 @@
+{
+  "file": "ActorType/Prey.msbt",
+  "entries": [
+    {
+      "label": "Animal_Squirrel_A_Name",
+      "en": "Bushy-Tailed Squirrel",
+      "tr": "Gür Kuyruklu Sincap"
+    },
+    {
+      "label": "Animal_Squirrel_A_PictureBook",
+      "en": "These small creatures are known for their\nlarge tails. They tend to live in forests and\nsubsist on acorns and other nuts. They\ncarry their food in their mouths but will\nsometimes drop it when surprised in an\nadorable display of shock.",
+      "tr": "İri kuyruklarıyla tanınan bu küçük canlılar\ngenellikle ormanlarda yaşar, meşe palamudu ve\ndiğer yemişlerle beslenir. Yiyeceklerini\nağızlarında taşırlar ama ürktüklerinde sevimli\nbir şaşkınlıkla yere düşürebilirler."
+    },
+    {
+      "label": "Animal_Boar_A_Name",
+      "en": "Woodland Boar",
+      "tr": "Orman Yaban Domuzu"
+    },
+    {
+      "label": "Animal_Boar_A_PictureBook",
+      "en": "These medium-sized beasts can be found all\nthroughout Hyrule. You can most often find\nthem foraging for food in forests or meadows.\nAlthough usually docile, they won't hesitate\nto charge you full force if you get too close.",
+      "tr": "Bu orta boy hayvanlara Hyrule'un her yanında\nrastlanır. En çok ormanlarda ve çayırlarda\nyiyecek ararken görülürler. Genellikle uysal\nolsalar da fazla yaklaşırsan tüm güçleriyle\nüzerine atılmaktan çekinmezler."
+    },
+    {
+      "label": "Animal_Boar_B_Name",
+      "en": "Red-Tusked Boar",
+      "tr": "Kızıl Dişli Yaban Domuzu"
+    },
+    {
+      "label": "Animal_Boar_B_PictureBook",
+      "en": "These boars are known for their red tusks and\nblack fur. They're similar to your average\nboars but are considerably stronger. Extra\ncaution is advised when hunting these.",
+      "tr": "Bu yaban domuzları kızıl dişleri ve siyah\nkürkleriyle tanınır. Sıradan yaban domuzlarına\nbenzeseler de onlardan çok daha güçlüdürler.\nAvlarken ekstra dikkatli olman önerilir."
+    },
+    {
+      "label": "Animal_WildGoat_A_Name",
+      "en": "Mountain Goat",
+      "tr": "Dağ Keçisi"
+    },
+    {
+      "label": "Animal_WildGoat_A_PictureBook",
+      "en": "These herbivores make their home in\nmeadows and rocky areas. Their\ncharacteristically strong legs and\nhooves facilitate easy climbing over\nrocks. Goats aren't very quick, so\nthey make good targets for\nbeginning hunters.",
+      "tr": "Bu otçul hayvanlar çayırlarda ve kayalık\nalanlarda yaşar. Kendine özgü güçlü bacakları\nve toynakları kayalara kolayca tırmanmalarını\nsağlar. Çok hızlı olmadıklarından acemi\navcılar için iyi birer hedeftirler."
+    },
+    {
+      "label": "Animal_Deer_A_Name",
+      "en": "Mountain Buck",
+      "tr": "Erkek Dağ Geyiği"
+    },
+    {
+      "label": "Animal_Deer_A_PictureBook",
+      "en": "These male deer are usually found deep in\nthe forest. They're well known for their huge,\nbranching antlers, which they'll swing in self-\ndefense if threatened. Deer are cautious by\nnature so it can be tricky getting close, but\nif you can capture one, you may be able to\ntake it for a ride.",
+      "tr": "Bu erkek geyikler genellikle ormanların\nderinliklerinde bulunur. Tehdit altında\nkendilerini savunmak için savurdukları dev,\ndallı boynuzlarıyla ünlüdürler. Doğaları gereği\ntemkinli olduklarından yaklaşmak zordur ama\nbirini yakalarsan sırtına binebilirsin."
+    },
+    {
+      "label": "Animal_Doe_A_Name",
+      "en": "Mountain Doe",
+      "tr": "Dişi Dağ Geyiği"
+    },
+    {
+      "label": "Animal_Doe_A_PictureBook",
+      "en": "These female deer are often found alongside\na male. They're very timid animals by nature,\nbut they tend to let their guard down when\neating apples, a favorite food. This tidbit\nof information can be useful to hunters.",
+      "tr": "Bu dişi geyikler çoğunlukla bir erkeğin\nyanında görülür. Doğaları gereği çok ürkek\nhayvanlardır ama en sevdikleri yiyecek olan\nelmayı yerken gardlarını düşürürler. Bu küçük\nbilgi avcıların işine yarayabilir."
+    },
+    {
+      "label": "Animal_Bull_A_Name",
+      "en": "Water Buffalo",
+      "tr": "Su Mandası"
+    },
+    {
+      "label": "Animal_Bull_A_PictureBook",
+      "en": "These wild cows come equipped with big,\nstrong horns. They live off grass that grows\nnear the waterfront. Their meat is considered\nto be high quality, so they're a common target\namong hunters. Fun fact: the domesticated\nHateno cow, often raised in villages, was bred\nthrough selective breeding using these.",
+      "tr": "İri ve güçlü boynuzlara sahip bu yabani\nsığırlar su kenarlarındaki otlarla beslenir.\nEtleri çok kaliteli sayıldığından avcıların\ngözde hedeflerindendir. İlginç bir bilgi:\nköylerde beslenen evcil Hateno ineği, bu\ntürün seçici ıslahıyla üretilmiştir."
+    },
+    {
+      "label": "Animal_Fox_A_Name",
+      "en": "Grassland Fox",
+      "tr": "Çayır Tilkisi"
+    },
+    {
+      "label": "Animal_Fox_A_PictureBook",
+      "en": "This breed of fox is common to grasslands\nand forests and is hallmarked by its fluffy,\nwhite-tipped tail. Unlike other foxes, they\ntend to act independently rather than form\npacks. Being omnivores, they hunt animals\nsmaller than themselves and often stick to\neating fruit and insects.",
+      "tr": "Çayır ve ormanlarda sık görülen bu tilki türü,\nucu beyaz kabarık kuyruğuyla ayırt edilir.\nDiğer tilkilerin aksine sürü kurmak yerine\ntek başına dolaşır. Hepçil olduğundan\nkendinden küçük hayvanları avlar, çoğu zaman\nda meyve ve böceklerle beslenir."
+    },
+    {
+      "label": "Animal_Fox_B_Name",
+      "en": "Snowcoat Fox",
+      "tr": "Kar Tilkisi"
+    },
+    {
+      "label": "Animal_Fox_B_PictureBook",
+      "en": "This particular breed of grassland fox\nmakes its home in cold climates such\nas the Tabantha region. Its fur turned\nwhite as a means of adapting to snowy\nweather, serving as a natural camouflage.\nBecause of this, spotting one in the snow\ntakes a keen eye.",
+      "tr": "Çayır tilkisinin bu türü Tabantha bölgesi\ngibi soğuk iklimlerde yaşar. Karlı havalara\nuyum sağlamak için kürkü beyaza dönmüştür\nve bu ona doğal bir kamuflaj sağlar. Bu\nyüzden karda birini fark etmek keskin gözler\ngerektirir."
+    },
+    {
+      "label": "Animal_Wolf_A_Name",
+      "en": "Maraudo Wolf",
+      "tr": "Maraudo Kurdu"
+    },
+    {
+      "label": "Animal_Wolf_A_PictureBook",
+      "en": "These wolves are not only carnivorous but\ncan also be downright fierce. They're highly\naggressive and aren't afraid to attack people.\nThey hunt in groups and surround their prey\nas a means of bringing it down. That said, if\none of their own is injured, the rest are wise\nenough to run away. They communicate via\nhowls, so if you're wandering the forest and\nhear their call, you had best take care.",
+      "tr": "Bu etçil kurtlar son derece vahşi olabilir.\nAşırı saldırgandırlar ve insanlara saldırmaktan\nçekinmezler. Sürü halinde avlanıp avlarının\netrafını sararak onu yere sererler. Ancak\naralarından biri yaralanırsa diğerleri kaçacak\nkadar akıllıdır. Uluyarak haberleştiklerinden\normanda seslerini duyarsan dikkatli olsan iyi\nedersin."
+    },
+    {
+      "label": "Animal_Wolf_B_Name",
+      "en": "Wasteland Coyote",
+      "tr": "Çöl Çakalı"
+    },
+    {
+      "label": "Animal_Wolf_B_PictureBook",
+      "en": "This contentious beast is native to the\nGerudo region. It makes its home in the\ndesert, so it doesn't have a problem with hot,\narid climates. They do hunt other beasts and\nsmall animals but more often turn their sights\non people. They're a threat to anyone\ntraveling through the desert.",
+      "tr": "Bu kavgacı hayvan Gerudo bölgesine özgüdür.\nÇölde yaşadığı için sıcak ve kurak iklimlere\nkolayca dayanır. Başka hayvanları ve küçük\navları yakalasa da çoğunlukla gözünü insanlara\ndiker. Çölden geçen herkes için ciddi bir\ntehdit oluşturur."
+    },
+    {
+      "label": "Animal_Wolf_C_Name",
+      "en": "Cold-Footed Wolf",
+      "tr": "Buz Ayaklı Kurt"
+    },
+    {
+      "label": "Animal_Wolf_C_PictureBook",
+      "en": "This breed of maraudo wolf lives in snowy,\nmountainous areas, such as the Hebra\nMountains. They travel in packs similar to\ntheir maraudo relatives but are considerably\ntougher thanks to having adapted to their\nharsh environment. They're made even\nmore dangerous by their white fur, which\nprovides a natural camouflage in the snow.",
+      "tr": "Maraudo kurdunun bu türü Hebra Dağları gibi\nkarlı ve dağlık bölgelerde yaşar. Maraudo\nakrabaları gibi sürüler halinde dolaşır ama\nzorlu çevreye uyum sağladığı için çok daha\ndayanıklıdır. Karda doğal kamuflaj sağlayan\nbeyaz kürkü onu daha da tehlikeli kılar."
+    },
+    {
+      "label": "Animal_Elk_A_Name",
+      "en": "Tabantha Moose",
+      "tr": "Tabantha Sığını"
+    },
+    {
+      "label": "Animal_Elk_A_PictureBook",
+      "en": "The largest breed of deer in Hyrule, this\nmammal's origin was traced back to the\nTabantha region. It's easily distinguished\nby its immense antlers, which these moose\nshed and regrow yearly. Their meat is\ntender and high quality, so it works well\nin a stew.",
+      "tr": "Hyrule'daki en iri geyik türü olan bu memeli\nköken olarak Tabantha bölgesinden gelir.\nHer yıl dökülüp yeniden çıkan devasa\nboynuzlarıyla kolayca ayırt edilir. Eti\nyumuşak ve kaliteli olduğundan yahnilerde\nharika sonuç verir."
+    },
+    {
+      "label": "Animal_Rhino_A_Name",
+      "en": "Great-Horned Rhinoceros",
+      "tr": "Büyük Boynuzlu Gergedan"
+    },
+    {
+      "label": "Animal_Rhino_A_PictureBook",
+      "en": "This animal's horn is a whopping half the size\nof its body. Although originally members of\narid-region rhinoceroses, these migrated to\ncolder climates and adapted to live in snowy\nmountains. Their hides are particularly thick,\nand their horns can cause some serious\ndamage, so only experienced hunters\nshould track these.",
+      "tr": "Bu hayvanın boynuzu gövdesinin tam yarısı\nkadardır. Aslen kurak bölge gergedanlarından\ngelse de soğuk iklimlere göç edip karlı\ndağlara uyum sağlamıştır. Derisi çok kalın,\nboynuzuysa ağır hasar verecek kadar güçlüdür;\nbu yüzden yalnızca usta avcılar peşine\ndüşmelidir."
+    },
+    {
+      "label": "Animal_Bear_A_Name",
+      "en": "Honeyvore Bear",
+      "tr": "Balcıl Ayı"
+    },
+    {
+      "label": "Animal_Bear_A_PictureBook",
+      "en": "This king among animals is dangerous game\nfor even the most seasoned hunters. They'll\nattack anyone who wanders into their territory\nregardless of the wanderer's weaponry. As\ntheir name implies, they have a natural love\nof honey. Extreme caution is advised when\nyou spot one, but if you're sneaky enough\nand maybe just a little bit crazy...\nyou just may be able to ride one.",
+      "tr": "Hayvanlar aleminin bu kralı, en deneyimli\navcılar için bile tehlikeli bir avdır. Silahı\nne olursa olsun bölgesine giren herkese\nsaldırır. Adından da anlaşılacağı gibi bala\ndoğal bir düşkünlüğü vardır. Birini görünce\nçok dikkatli olmalısın ama yeterince sessiz\nve belki biraz da çılgınsan... sırtına\nbile binebilirsin."
+    },
+    {
+      "label": "Animal_Bear_B_Name",
+      "en": "Grizzlemaw Bear",
+      "tr": "Boz Çeneli Ayı"
+    },
+    {
+      "label": "Animal_Bear_B_PictureBook",
+      "en": "This breed of honeyvore bear is distinguished\nby its gray fur. Even more ferocious than their\nrelatives, they're commonly believed to be\nthe most dangerous wild animal. They live\nin deep snow away from villages, so it's\nuncommon to encounter one. That said, if\nyou do find one, you'd be better off not\npicking a fight with it.",
+      "tr": "Balcıl ayının gri kürküyle ayrılan bu türü,\nakrabalarından bile daha vahşidir ve en\ntehlikeli yaban hayvanı olarak bilinir.\nKöylerden uzak, derin karlı bölgelerde\nyaşadığından karşılaşmak nadirdir. Yine de\nkarşına çıkarsa onunla dövüşmemen en iyisi."
+    },
+    {
+      "label": "Animal_Cassowary_A_Name",
+      "en": "Eldin Ostrich",
+      "tr": "Eldin Deve Kuşu"
+    },
+    {
+      "label": "Animal_Cassowary_A_PictureBook",
+      "en": "This large bird makes its home in the volcanic\nregion of Eldin. Their heat-resistant feathers\nand skin are evolutionary traits produced by\nthe harsh environment. Their wings are too\nsmall to facilitate flight, but their long legs\nmake them pretty speedy runners.",
+      "tr": "Bu iri kuş, Eldin'in volkanik bölgesinde\nyaşar. Isıya dayanıklı tüyleri ve derisi,\nzorlu doğa koşullarının getirdiği evrimsel\nözelliklerdir. Kanatları uçmak için fazla\nküçüktür ama uzun bacakları sayesinde oldukça\nhızlı koşar."
+    },
+    {
+      "label": "Animal_Sunazarashi_A_Name",
+      "en": "Sand Seal",
+      "tr": "Kum Foku"
+    },
+    {
+      "label": "Animal_Sunazarashi_A_PictureBook",
+      "en": "These seals use their large flippers to move\nthrough the sand as if swimming. They were\nonce wild animals but have since been\ndomesticated by the Gerudo. They rely on\ntheir excellent hearing to find their way while\nsubmerged in the sand. Their large, distinct\ntusks look pretty ferocious, but their favorite\nfood is actually fruit.",
+      "tr": "Bu foklar iri yüzgeçlerini kullanarak kumda\nyüzer gibi ilerler. Bir zamanlar yabani olan\nbu hayvanlar Gerudolar tarafından\nevcilleştirilmiştir. Kumun altındayken yön\nbulmak için keskin işitme duyularına güvenirler.\nİri dişleri korkutucu görünse de en sevdikleri\nyiyecek aslında meyvedir."
+    },
+    {
+      "label": "Animal_SunazarashiSP_C_Name",
+      "en": "Patricia",
+      "tr": "Patricia"
+    },
+    {
+      "label": "Animal_SunazarashiSP_C_PictureBook",
+      "en": "This is Riju's own sand seal. It may look\nintense, but she dotes on it regularly; the\nribbon it wears was a gift from her, and it even\nhas its own pen in Gerudo Town. It's far more\nagile than any other sand seal and far more\noutgoing. An ever-reliable partner to Riju,\nPatricia is always ready to take off through\nthe desert at a moment's notice.",
+      "tr": "Bu, Riju'nun kendi kum fokudur. Sert görünse\nde Riju ona gözü gibi bakar; taktığı kurdele\nRiju'nun hediyesidir ve Gerudo Kasabası'nda\nkendine ait ağılı bile vardır. Diğer kum\nfoklarından çok daha çevik ve cana yakındır.\nRiju'nun güvenilir yoldaşı Patricia, her an\nçöle atılmaya hazırdır."
+    },
+    {
+      "label": "Animal_Goat_A_Name",
+      "en": "White Goat",
+      "tr": "Beyaz Keçi"
+    },
+    {
+      "label": "Animal_Goat_A_PictureBook",
+      "en": "These goats are raised for their multiple uses.\nTheir milk can be drank or made into butter,\nand their soft fur is used to make clothes.\nDomesticated goats wear bells around their\nnecks so they can be easily found after being\nlet out to graze.",
+      "tr": "Bu keçiler pek çok amaçla yetiştirilir.\nSütleri içilir ya da tereyağı yapılır, yumuşak\nkıllarından ise giysi üretilir. Evcil keçiler\notlamaya bırakıldıklarında kolayca bulunsunlar\ndiye boyunlarında çıngırak taşırlar."
+    },
+    {
+      "label": "Animal_Cow_A_Name",
+      "en": "Hateno Cow",
+      "tr": "Hateno İneği"
+    },
+    {
+      "label": "Animal_Cow_A_PictureBook",
+      "en": "Originating in Hateno Village, these cows are\nkept as livestock primarily for their milk. Their\nhorns are smaller than a water buffalo's, and\nthey're much more docile and therefore\neasier to raise. Their horns are decorated\nwith bright colors when taken out to pasture.",
+      "tr": "Hateno Köyü'nden gelen bu inekler başlıca\nsütleri için yetiştirilir. Boynuzları su\nmandasınınkinden daha küçüktür; çok daha\nuysal olduklarından bakımları kolaydır.\nOtlaklara çıkarılırken boynuzları canlı\nrenklerle süslenir."
+    },
+    {
+      "label": "Animal_Sheep_A_Name",
+      "en": "Highland Sheep",
+      "tr": "Yayla Koyunu"
+    },
+    {
+      "label": "Animal_Sheep_A_PictureBook",
+      "en": "Originally native to the mountainous regions, \nthese sheep were domesticated for their wool\nand have since found a home in villages.\nOnce the fluffy wool grows out, it's harvested\nand used to make clothing and bedding. \nThey're calm, timid creatures and move about \nin small herds.",
+      "tr": "Aslen dağlık bölgelere özgü olan bu koyunlar,\nyünleri için evcilleştirilerek köylerde\nyetiştirilmeye başlanmıştır. Kabarık yünleri\nuzayınca kırkılır, giysi ve yatak yapımında\nkullanılır. Sakin ve ürkek canlılardır; küçük\nsürüler halinde dolaşırlar."
+    },
+    {
+      "label": "Animal_Dog_A_Name",
+      "en": "Hylian Retriever",
+      "tr": "Hylian Av Köpeği"
+    },
+    {
+      "label": "Animal_Dog_A_PictureBook",
+      "en": "The native breed of this mammal varies by\nregion, but one thing remains true: this\nanimal has been known as \"man's best friend\"\nsince ancient times. They're very clever and\nobedient, so aside from serving as pets, they\nare also put to work watching over grazing\nlivestock. It's said that all Hylian retrievers\nare descendants of the dog once owned by\nthe king of Hyrule.",
+      "tr": "Bölgeye göre çeşitlilik gösterse de bu memeli\nkadim çağlardan beri \"insanın en sadık dostu\"\nolarak bilinir. Çok zeki ve itaatkar olduğu\niçin evcil hayvan olmanın yanı sıra otlayan\nsürüleri gütmekte de görev alır. Tüm Hylian av\nköpeklerinin bir zamanlar Hyrule kralına ait\nolan köpeğin soyundan geldiği söylenir."
+    },
+    {
+      "label": "Animal_RupeeRabbit_A_Name",
+      "en": "Blupee",
+      "tr": "Blupee"
+    },
+    {
+      "label": "Animal_RupeeRabbit_A_PictureBook",
+      "en": "They may look like mere rabbits at a fleeting\nglance, but these strange and aptly named\ncreatures glow with a mysterious blue light.\nWhile the details of their origins are entirely\nunknown, there is one thing we do know:\nthese peculiar little things have a penchant\nfor collecting rupees.",
+      "tr": "İlk bakışta sıradan bir tavşanı andırsalar da\nbu tuhaf ve adına yakışır canlılar gizemli\nmavi bir ışıkla parıldar. Kökenlerine dair\nhiçbir şey bilinmese de kesin olan tek bir şey\nvardır: bu acayip ufaklıkların rupi\nbiriktirmeye büyük bir merakı vardır."
+    },
+    {
+      "label": "Animal_Kokko_A_Name",
+      "en": "Cucco",
+      "tr": "Cucco"
+    },
+    {
+      "label": "Animal_Kokko_A_PictureBook",
+      "en": "Villages often raise these birds for their eggs,\nbut some people actually keep them as pets.\nThey can't fly but can flap their wings mighty\nfuriously if picked up. They're usually calm\ncreatures, but if you're persistent in your\ntorment of them... Well...",
+      "tr": "Köylerde çoğunlukla yumurtaları için\nyetiştirilen bu kuşları bazıları evcil hayvan\nolarak besler. Uçamasalar da kucağa alınınca\nkanatlarını çılgınca çırparlar. Genellikle\nsakin canlılardır ama onları ısrarla kızdırıp\ndurursan... Eh..."
+    },
+    {
+      "label": "Animal_LittleBird_A_Name",
+      "en": "Common Sparrow",
+      "tr": "Yaygın Serçe"
+    },
+    {
+      "label": "Animal_LittleBird_A_PictureBook",
+      "en": "As the name suggests, these birds are rather\ncommon around Hyrule. They mainly live in\nplains or forests but sometimes venture out\nto villages. Their diet consists of nuts and\nsmall insects. They look pretty cute when\nthey jump around, but they don't have much\nlove for people.",
+      "tr": "Adından da anlaşılacağı gibi bu kuşlar Hyrule\ngenelinde oldukça yaygındır. Çoğunlukla ova\nve ormanlarda yaşar, bazen köylere de uğrarlar.\nYemiş ve küçük böceklerle beslenirler. Sekerek\ndolaşırken çok sevimli görünseler de insanlarla\naraları pek iyi değildir."
+    },
+    {
+      "label": "Animal_LittleBird_B_Name",
+      "en": "Red Sparrow",
+      "tr": "Kızıl Serçe"
+    },
+    {
+      "label": "Animal_LittleBird_B_PictureBook",
+      "en": "These small birds live in the Hebra region and\neat mainly nuts and wild plants. Their bright-\nred feathers are often used as decorations.",
+      "tr": "Hebra bölgesinde yaşayan bu küçük kuşlar\nçoğunlukla yemiş ve yabani bitkilerle beslenir.\nParlak kızıl tüyleri sıkça süs eşyası olarak\nkullanılır."
+    },
+    {
+      "label": "Animal_LittleBird_C_Name",
+      "en": "Blue Sparrow",
+      "tr": "Mavi Serçe"
+    },
+    {
+      "label": "Animal_LittleBird_C_PictureBook",
+      "en": "This breed of sparrow is most often seen in\nthe Lanayru region. They get most of their\nfood from leaves and plants that grow near\nwater. If it's safe enough, they can be spotted\nbathing in puddles or shallow rivers.",
+      "tr": "Bu serçe türü en çok Lanayru bölgesinde\ngörülür. Besinlerinin çoğunu su kenarındaki\nyaprak ve bitkilerden sağlar. Ortam güvenliyse\nsu birikintilerinde ya da sığ nehirlerde\nyıkanırken görülebilir."
+    },
+    {
+      "label": "Animal_LittleBird_D_Name",
+      "en": "Rainbow Sparrow",
+      "tr": "Gökkuşağı Serçesi"
+    },
+    {
+      "label": "Animal_LittleBird_D_PictureBook",
+      "en": "These small birds hail from the Faron region.\nAs the name suggests, their feathers are\nmore colorful than other sparrows', which\nhas made them a favorite among dilettantes.\nThey feed on small rain-forest insects, but\nthe omnivore in them loves nuts as well.",
+      "tr": "Bu küçük kuşlar Faron bölgesinden gelir.\nAdından da anlaşılacağı gibi tüyleri diğer\nserçelerden daha renklidir; bu da onları\nmeraklılarının gözdesi yapmıştır. Yağmur\normanlarındaki küçük böceklerle beslense de\nhepçil doğası gereği yemişleri de çok sever."
+    },
+    {
+      "label": "Animal_LittleBird_E_Name",
+      "en": "Sand Sparrow",
+      "tr": "Kum Serçesi"
+    },
+    {
+      "label": "Animal_LittleBird_E_PictureBook",
+      "en": "This desert-dwelling breed of sparrow has\nadapted to withstand the heat in the arid\nclimate of the Gerudo region. Sometimes\nthey can be spotted half-buried in the\nsand, holding perfectly still as a means\nof evading predators.",
+      "tr": "Çölde yaşayan bu serçe türü, Gerudo bölgesinin\nkurak iklimindeki sıcağa dayanacak şekilde\nuyum sağlamıştır. Bazen yırtıcılardan saklanmak\niçin kuma yarı gömülü halde kıpırdamadan\nbeklerken görülebilir."
+    },
+    {
+      "label": "Animal_LittleBird_F_Name",
+      "en": "Golden Sparrow",
+      "tr": "Altın Serçe"
+    },
+    {
+      "label": "Animal_LittleBird_F_PictureBook",
+      "en": "This breed of sparrow is native to the Eldin\nregion. Their down is resistant to burning,\nan evolutionary trait produced by the harsh\nvolcanic environment. They subsist on small\ninsects that hide inside rocks.",
+      "tr": "Bu serçe türü Eldin bölgesine özgüdür.\nYanmaya dayanıklı yumuşak tüyleri, zorlu\nvolkanik ortamın kazandırdığı evrimsel bir\nözelliktir. Kayaların içine saklanan küçük\nböceklerle beslenir."
+    },
+    {
+      "label": "Animal_Pigeon_A_Name",
+      "en": "Wood Pigeon",
+      "tr": "Orman Güvercini"
+    },
+    {
+      "label": "Animal_Pigeon_A_PictureBook",
+      "en": "These pigeons inhabit vast regions all\nthroughout Hyrule, so they can often be\nfound in forests, grasslands, or even villages.\nThey don't have a very strong sense of\nawareness, so even less-skilled hunters\ncan nab them pretty easily.",
+      "tr": "Bu güvercinler Hyrule'un geniş alanlarına\nyayılmıştır; ormanlarda, çayırlarda ve hatta\nköylerde sıkça görülürler. Çevrelerine karşı\npek tetikte olmadıklarından acemi avcılar bile\nonları kolayca avlayabilir."
+    },
+    {
+      "label": "Animal_Pigeon_B_Name",
+      "en": "Rainbow Pigeon",
+      "tr": "Gökkuşağı Güvercini"
+    },
+    {
+      "label": "Animal_Pigeon_B_PictureBook",
+      "en": "This breed of pigeon is well known for its vivid\nfeathers. They live mainly in the northern\nforests and grasslands of Hyrule. They're most\nfond of nuts and grain but won't pass up the\noccasional insect or earthworm if offered.\nTheir meat is of a higher quality than a\ntypical wood pigeon's.",
+      "tr": "Bu güvercin türü canlı tüyleriyle ünlüdür.\nGenellikle Hyrule'un kuzeyindeki orman ve\nçayırlarda yaşar. En çok yemiş ve tahıl sever\nama önüne böcek ya da solucan çıkarsa da\nkaçırmaz. Eti sıradan orman güvercininden\ndaha kalitelidir."
+    },
+    {
+      "label": "Animal_Ptarmigan_B_Name",
+      "en": "Hotfeather Pigeon",
+      "tr": "Alev Tüylü Güvercin"
+    },
+    {
+      "label": "Animal_Ptarmigan_B_PictureBook",
+      "en": "This rare breed of pigeon lives near Death\nMountain. Their fireproof feathers are\nvaluable as clothing material. Their meat,\non the other hand, is not fireproof, and\nit'll burn up as soon as it's struck.",
+      "tr": "Bu nadir güvercin türü Ölüm Dağı yakınlarında\nyaşar. Yanmaz tüyleri giysi yapımında değerli\nbir malzemedir. Öte yandan eti yanmaz değildir\nve vurulduğu anda yanıp kavrulur."
+    },
+    {
+      "label": "Animal_Ptarmigan_A_Name",
+      "en": "White Pigeon",
+      "tr": "Beyaz Güvercin"
+    },
+    {
+      "label": "Animal_Ptarmigan_A_PictureBook",
+      "en": "This white-feathered breed of pigeon lives in\nthe Hebra region. It's said that a wood pigeon\nsurvived atop a snowy mountain by changing\nits feathers to blend in with the snow and\nsoon after became a white pigeon. They\nhave an extra layer of fat to guard against\nthe cold, so they have been known to yield\nhigh-quality meat.",
+      "tr": "Beyaz tüylü bu güvercin türü Hebra bölgesinde\nyaşar. Bir orman güvercininin karlı dağda\nhayatta kalmak için tüylerini kara uydurup\nbeyaz güvercine dönüştüğü söylenir. Soğuktan\nkorunmak için ekstra yağ tabakasına sahip\nolduğundan kaliteli et verir."
+    },
+    {
+      "label": "Animal_Crow_A_Name",
+      "en": "Mountain Crow",
+      "tr": "Dağ Kargası"
+    },
+    {
+      "label": "Animal_Crow_A_PictureBook",
+      "en": "This bird is known for its cleverness and for\nits distinct claws. They make their homes in\nmountains, forests, and villages alike. Not\nonly are their jet-black feathers seen as an\nill omen, but they'll steal the crops right out\nof a farmer's hands if given the chance.\nBecause of this, they're often met with enmity.",
+      "tr": "Bu kuş zekası ve belirgin pençeleriyle tanınır.\nDağlarda, ormanlarda ve köylerde yaşar.\nKuzguni siyah tüyleri uğursuzluk sayılmakla\nkalmaz, fırsatını bulunca çiftçinin elinden\nekinleri bile kapar. Bu yüzden pek sevilmez."
+    },
+    {
+      "label": "Animal_WildDuck_A_Name",
+      "en": "Bright-Chested Duck",
+      "tr": "Parlak Göğüslü Ördek"
+    },
+    {
+      "label": "Animal_WildDuck_A_PictureBook",
+      "en": "These birds can be found on waterfronts all\nover Hyrule. Their webbed feet make them\nexcellent swimmers, and their long necks\nallow them to duck their heads underwater\nto find food. Their fatty meat is high quality.",
+      "tr": "Bu kuşlar Hyrule'un her yerindeki su\nkenarlarında bulunur. Perdeli ayakları onları\nusta birer yüzücü yapar; uzun boyunlarıysa\nyiyecek aramak için başlarını suya daldırmaya\nyarar. Yağlı eti oldukça kalitelidir."
+    },
+    {
+      "label": "Animal_Heron_A_Name",
+      "en": "Blue-Winged Heron",
+      "tr": "Mavi Kanatlı Balıkçıl"
+    },
+    {
+      "label": "Animal_Heron_A_PictureBook",
+      "en": "These birds live on waterfronts all throughout\nHyrule. Their characteristically thin legs and\nlong necks help them catch water-dwelling\nfish or frogs for food. They lie perfectly still\nin wait for their prey and then stretch out\ntheir long necks to capture their meal.",
+      "tr": "Bu kuşlar Hyrule genelindeki su kenarlarında\nyaşar. İnce bacakları ve uzun boyunları,\nsudaki balık ve kurbağaları avlamalarına\nyardım eder. Avlarını kıpırdamadan bekler,\nardından uzun boyunlarını uzatıp kaparlar."
+    },
+    {
+      "label": "Animal_Heron_B_Name",
+      "en": "Pink Heron",
+      "tr": "Pembe Balıkçıl"
+    },
+    {
+      "label": "Animal_Heron_B_PictureBook",
+      "en": "This breed of heron is characterized by the\npink tips of its feathers. Unlike its waterfront-\ndwelling relative the blue-winged heron, these\nlive in grasslands or arid regions and subsist\non insects that live in the grass. They can\noften be found walking about searching for\nfood but will fly away if they sense danger.",
+      "tr": "Bu balıkçıl türü pembe uçlu tüyleriyle ayırt\nedilir. Su kenarında yaşayan akrabası mavi\nkanatlı balıkçılın aksine çayır ve kurak\nbölgelerde yaşar, otlardaki böceklerle beslenir.\nÇoğunlukla yürüyerek yiyecek arar ama tehlike\nhissedince uçup gider."
+    },
+    {
+      "label": "Animal_Hawk_A_Name",
+      "en": "Islander Hawk",
+      "tr": "Ada Şahini"
+    },
+    {
+      "label": "Animal_Hawk_A_PictureBook",
+      "en": "These carnivorous birds live in plains or\nhighlands. They use their sharp talons\nand beaks to catch and eat small animals\nand other birds. They soar calmly through\nthe sky and search for prey from above.",
+      "tr": "Bu etçil kuşlar ovalarda ve yaylalarda yaşar.\nKeskin pençeleri ve gagalarıyla küçük\nhayvanları ve diğer kuşları avlayıp yerler.\nGökyüzünde sakince süzülerek yukarıdan av\nararlar."
+    },
+    {
+      "label": "Animal_Gull_A_Name",
+      "en": "Seagull",
+      "tr": "Martı"
+    },
+    {
+      "label": "Animal_Gull_A_PictureBook",
+      "en": "These birds live near the ocean. They eat\nmainly fish, so a flock of seagulls hovering\nover water is a good indication of where\nthere are fish. Fishermen use this to their\nadvantage when searching for a catch\nof their own.",
+      "tr": "Okyanus kıyılarında yaşayan bu kuşlar\nçoğunlukla balıkla beslenir; bu yüzden suyun\nüzerinde süzülen bir martı sürüsü balıkların\nyerine işaret eder. Balıkçılar av ararken\nbundan yararlanır."
+    }
+  ]
+}

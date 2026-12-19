@@ -1,0 +1,75 @@
+{
+  "file": "DemoMsg/Demo610_2.msbt",
+  "entries": [
+    {
+      "label": "Npc_DungeonPriest_HeroZoraRelief_001",
+      "en": "I applaud your courage in coming here.\n\n\nThe locations that will be revealed to\nyou are of trials that will enhance\nthe power sleeping within.\nDo not let your guard down...",
+      "tr": "Buraya gelme cesaretini gösterdiğin için\nseni kutluyorum.\n\nSana gösterilecek konumlar, içinde uyuyan\ngücü büyütecek sınavların yeridir.\nSakın gardını düşürme..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_001",
+      "en": "{{3:1:0B06}}Hm? Fellow traveler...{{5:0}}\nWhat brings you here?{{5:1}}",
+      "tr": "{{3:1:0B06}}Hı? Yol arkadaşım...{{5:0}}\nSeni buraya getiren nedir?{{5:1}}"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_002",
+      "en": "{{3:1:0001}}I suppose everyone has their own\nreasons for traveling.",
+      "tr": "{{3:1:0001}}Sanırım herkesin yollara düşmek için\nkendince sebepleri var."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_004",
+      "en": "{{3:1:0701}}{{4:2:0E0045006100730065005F0030003000}}Ah, sweet joy! How glorious to sing this\nsong in the very land it describes...",
+      "tr": "{{3:1:0701}}{{4:2:0E0045006100730065005F0030003000}}Ah, ne tatlı bir sevinç! Bu şarkıyı tam da\nanlattığı topraklarda söylemek ne muhteşem..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_005",
+      "en": "{{1:3:8C000000}}{{3:1:0100}}The song my teacher left behind...\nThere's {{0:3:0200}}a verse{{0:3:FFFF}} about the trials that\n{{0:3:0200}}Champion Mipha {{0:3:FFFF}}overcame.\n{{1:3:28000000}}Allow me to sing it for you...",
+      "tr": "{{1:3:8C000000}}{{3:1:0100}}Hocamın geride bıraktığı şarkıda...\n{{0:3:0200}}Şampiyon Mipha'nın{{0:3:FFFF}} aştığı sınavları anlatan\n{{0:3:0200}}bir kıta{{0:3:FFFF}} var.\n{{1:3:28000000}}İzninle senin için söyleyeyim..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_100",
+      "en": "{{1:3:13010000}}{{1:1:CDCCCC3E}}♪Reaching skyward {{5:1}}from waters blue.{{1:0:3F000000}}\n{{0:3:0200}}Ruta{{0:3:FFFF}}'s Champion {{5:1}}a heart true.♪",
+      "tr": "{{1:3:13010000}}{{1:1:CDCCCC3E}}♪Mavi sulardan {{5:1}}göklere uzanan,{{1:0:3F000000}}\n{{0:3:0200}}Ruta'nın{{0:3:FFFF}} Şampiyonu, {{5:1}}saf yürekli kahraman.♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_101",
+      "en": "{{1:3:35010000}}{{1:1:CDCCCC3E}}♪The hero's power {{5:1}}shall grow.{{1:0:5D000000}}\nSeek trials {{5:1}}{{0:3:0200}}monuments{{0:3:FFFF}} show.♪",
+      "tr": "{{1:3:35010000}}{{1:1:CDCCCC3E}}♪Kahramanın gücü {{5:1}}büyüyecek yarın.{{1:0:5D000000}}\nİzini sür {{5:1}}{{0:3:0200}}anıtların{{0:3:FFFF}} gösterdiği sınavların.♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_102",
+      "en": "{{1:3:1D010000}}{{1:1:CDCCCC3E}}♪One, {{5:1}}{{0:3:0000}}find what the light's path shows{{0:3:FFFF}}.{{1:0:63000000}}\nTwo, {{5:1}}{{0:3:0000}}conquer the ancient foes{{0:3:FFFF}}.♪",
+      "tr": "{{1:3:1D010000}}{{1:1:CDCCCC3E}}♪Bir, {{5:1}}{{0:3:0000}}bul ışığın yolunun gösterdiğini{{0:3:FFFF}}.{{1:0:63000000}}\nİki, {{5:1}}{{0:3:0000}}alt et kadim düşmanların hepsini{{0:3:FFFF}}.♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_103",
+      "en": "{{1:3:4A010000}}{{1:1:CDCCCC3E}}♪Three, {{5:1}}{{0:3:0000}}chase rings of the waterfall{{0:3:FFFF}}.{{1:0:54000000}}\nChampion, {{5:1}}the trials call!♪",
+      "tr": "{{1:3:4A010000}}{{1:1:CDCCCC3E}}♪Üç, {{5:1}}{{0:3:0000}}şelaledeki halkaların izinden git{{0:3:FFFF}}.{{1:0:54000000}}\nŞampiyon, {{5:1}}sınavların çağrısını işit!♪"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_201",
+      "en": "{{3:1:030C}}I can feel it... My teacher surely sang\nthis very verse from this very spot...",
+      "tr": "{{3:1:030C}}Hissedebiliyorum... Hocam bu dizeleri\nkesinlikle tam da bu noktada söylemiş\nolmalı..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_202",
+      "en": "{{3:1:0101}}I wish nothing more than to carry on my\nteacher's dream to complete and perform\nthis special song.",
+      "tr": "{{3:1:0101}}Hocamın bu özel şarkıyı tamamlayıp\nsöyleme hayalini sürdürmekten başka\nbir şey istemiyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_203",
+      "en": "{{3:1:0001}}To do so, I must learn all there is to know\nabout the Champions of old...",
+      "tr": "{{3:1:0001}}Bunun için kadim Şampiyonlar hakkında\nbilinmesi gereken her şeyi öğrenmeliyim..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_204",
+      "en": "{{3:1:0000}}Thankfully, {{0:3:0200}}the Zora king and prince{{0:3:FFFF}}\nshared memories of their Champion\nwith me.",
+      "tr": "{{3:1:0000}}Neyse ki {{0:3:0200}}Zora kralı ve prensi{{0:3:FFFF}},\nŞampiyonlarına dair anılarını\nbenimle paylaştılar."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroZoraRelief_205",
+      "en": "{{3:1:0018}}To sing the completed song under this\nsky that my teacher so loved...that is\nthe end goal of this long journey.",
+      "tr": "{{3:1:0018}}Hocamın çok sevdiği bu gökyüzü altında\ntamamlanmış şarkıyı söylemek... İşte bu\nuzun yolculuğun nihai amacı bu."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_ZoraMini_DiveChallenge.msbt",
+  "entries": [
+    {
+      "label": "QL_ZoraMini_DiveChallenge_Name",
+      "en": "Diving is Beauty!",
+      "tr": "Dalış Güzelliktir!"
+    },
+    {
+      "label": "QL_ZoraMini_DiveChallenge_Desc",
+      "en": "Gruve wants to see a beautiful dive and asked\nyou to perform one.\n\nEveryone knows a feetfirst dive isn't all that\nbeautiful, so {{0:3:0000}}dive in headfirst{{0:3:FFFF}}.",
+      "tr": "Gruve güzel bir dalış görmek istiyor ve senden\nbir tane yapmanı rica etti.\n\nAyak üstü atlayışın pek de güzel olmadığını\nherkes bilir, bu yüzden {{0:3:0000}}balıklama dal{{0:3:FFFF}}."
+    },
+    {
+      "label": "QL_ZoraMini_DiveChallenge_Step1",
+      "en": "You performed a beautiful dive, and Gruve was\nmost pleased, but now he wants to see you\n{{0:3:0000}}climb the waterfall{{0:3:FFFF}}.",
+      "tr": "Güzel bir dalış yaptın ve Gruve bundan çok\nhoşlandı ama şimdi de {{0:3:0000}}şelaleye tırmandığını{{0:3:FFFF}}\ngörmek istiyor."
+    },
+    {
+      "label": "QL_ZoraMini_DiveChallenge_Step2",
+      "en": "You climbed the waterfall as requested, and\nGruve was simply blown away.\n\nPay {{0:3:0000}}Gruve{{0:3:FFFF}} a visit to hear his final assessment.",
+      "tr": "İstediği gibi şelaleye tırmandın ve Gruve\nadeta büyülendi.\n\nSon değerlendirmesini dinlemek için {{0:3:0000}}Gruve'a{{0:3:FFFF}}\nuğra."
+    },
+    {
+      "label": "QL_ZoraMini_DiveChallenge_Finish",
+      "en": "Your diving and waterfall climbing was so\nbeautiful you made Gruve's very soul flutter\nwith a mighty vigor.",
+      "tr": "Dalışın ve şelale tırmanışın o kadar güzeldi\nki Gruve'un ruhu müthiş bir coşkuyla kanat\nçırptı."
+    }
+  ]
+}

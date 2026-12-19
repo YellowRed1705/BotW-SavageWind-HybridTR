@@ -1,0 +1,165 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleDepthHatago006.msbt",
+  "entries": [
+    {
+      "label": "FirstTalk00",
+      "en": "{{3:1:0701}}You're finally here...",
+      "tr": "{{3:1:0701}}Sonunda geldin..."
+    },
+    {
+      "label": "FirstTalk01",
+      "en": "{{3:1:070A}}So it was true! I met the hero of Hyrule\nunder this sacred tree!{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:070A}}Demek doğruymuş! Hyrule'un kahramanıyla\nbu kutsal ağacın altında tanıştım!{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "1000",
+      "en": "Uh... What?",
+      "tr": "Şey... Ne?"
+    },
+    {
+      "label": "1001",
+      "en": "Yes, I am the hero.",
+      "tr": "Evet, kahraman benim."
+    },
+    {
+      "label": "1002",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "NoSword00",
+      "en": "{{3:1:0A00}}So...uh...you're not the hero of Hyrule?\nI was so sure...\n\n{{3:1:0B01}}...But now you mention it, you're way too\nscrawny to be a hero. You don't even\nhave a sword!",
+      "tr": "{{3:1:0A00}}Yani... şey... Hyrule'un kahramanı\ndeğil misin? O kadar emindim ki...\n\n{{3:1:0B01}}...Gerçi şimdi bakınca kahraman olmak\niçin fazla sıskasın. Kılıcın bile yok!"
+    },
+    {
+      "label": "NoSword01",
+      "en": "{{3:1:0700}}I knew it! At long last I—\n\n\n{{3:1:080F}}Wait a minute! You don't even have a\nsword. You can't be the hero of legend!\n\nNice try, buddy. The hero of Hyrule\nalways carries the {{0:3:0000}}legendary sword{{0:3:FFFF}} with\nhim. Plus he's way tougher looking...",
+      "tr": "{{3:1:0700}}Biliyordum! Sonunda ben...\n\n\n{{3:1:080F}}Bir dakika! Senin kılıcın bile yok.\nEfsanevi kahraman olamazsın!\n\nİyi denemeydi dostum. Hyrule'un\nkahramanı yanında hep {{0:3:0000}}efsanevi kılıcı{{0:3:FFFF}}\ntaşır. Hem de çok daha sert görünür..."
+    },
+    {
+      "label": "NomalSword00",
+      "en": "{{3:1:0A00}}So, uh, you're not the hero of legend?\nI was so sure...\n\n{{3:1:0B01}}...But now that you mention it, you're\nway too scrawny to be the hero. And you\ndon't have the {{0:3:0000}}legendary sword{{0:3:FFFF}}.",
+      "tr": "{{3:1:0A00}}Yani, şey, efsanevi kahraman değil\nmisin? O kadar emindim ki...\n\n{{3:1:0B01}}...Gerçi şimdi bakınca kahraman olmak\niçin fazla sıskasın. Üstelik sende\n{{0:3:0000}}efsanevi kılıç{{0:3:FFFF}} da yok."
+    },
+    {
+      "label": "NomalSword01",
+      "en": "{{3:1:0700}}I knew it! At long last I—\n\n\n{{3:1:080F}}...Wait a minute!\nYou can't fool me!\n\nEveryone knows the hero of Hyrule\nwields the {{0:3:0000}}legendary sword{{0:3:FFFF}}!\nYou don't have it!",
+      "tr": "{{3:1:0700}}Biliyordum! Sonunda ben...\n\n\n{{3:1:080F}}...Bir dakika!\nBeni kandıramazsın!\n\nHyrule'un kahramanının {{0:3:0000}}efsanevi kılıcı{{0:3:FFFF}}\nkullandığını herkes bilir!\nSende o yok!"
+    },
+    {
+      "label": "MasterSword00",
+      "en": "{{3:1:0A00}}Don't try to hide it!\n\n\nThat sword there is proof enough...\nYou are the hero I've been waiting for!",
+      "tr": "{{3:1:0A00}}Saklamaya çalışma!\n\n\nO kılıç yeterince kanıt...\nBeklediğim kahraman sensin!"
+    },
+    {
+      "label": "MasterSword01",
+      "en": "{{3:1:0700}}I knew it was you!\n\n\nThat sword leaves no room for doubt.\nI'm so happy to finally meet you!",
+      "tr": "{{3:1:0700}}Sen olduğunu biliyordum!\n\n\nO kılıç hiçbir şüpheye yer bırakmıyor.\nSonunda seninle tanıştığıma çok sevindim!"
+    },
+    {
+      "label": "FirstGoodBye00",
+      "en": "{{3:1:0402}}Wait!",
+      "tr": "{{3:1:0402}}Bekle!"
+    },
+    {
+      "label": "FirstGoodBye01",
+      "en": "{{3:1:0001}}If you happen to meet the hero who\nwields the {{0:3:0000}}legendary sword {{0:3:FFFF}}during your\ntravels...\n{{3:1:0109}}Tell him I'm waiting for him here.",
+      "tr": "{{3:1:0001}}Yolculukların sırasında {{0:3:0000}}efsanevi kılıcı{{0:3:FFFF}}\ntaşıyan kahramana rastlarsan...\n\n{{3:1:0109}}Ona burada kendisini beklediğimi söyle."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0704}}Oh, did you meet the hero of Hyrule that\nwielded the {{0:3:0000}}legendary sword{{0:3:FFFF}}?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0704}}Ah, {{0:3:0000}}efsanevi kılıcı{{0:3:FFFF}} taşıyan Hyrule\nkahramanıyla karşılaştın mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0700}}Hee hee...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0700}}Hihi...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Legendary hero?",
+      "tr": "Efsanevi kahraman mı?"
+    },
+    {
+      "label": "0001",
+      "en": "Legendary sword?",
+      "tr": "Efsanevi kılıç mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0B00}}Oh, come on...\nYou know—the hero who saves Hyrule\nwhenever the Calamity takes hold?\n{{3:1:0101}}He carries the {{0:3:0000}}legendary sword {{0:3:FFFF}}on his\nback like it's no big thing.\nHow cool is that?",
+      "tr": "{{3:1:0B00}}Ah, yapma ama...\nBiliyorsun işte, Felaket ne zaman baş\ngösterse Hyrule'u kurtaran kahraman!\n{{3:1:0101}}{{0:3:0000}}Efsanevi kılıcı{{0:3:FFFF}} sırtında sıradan bir\nşeymiş gibi taşır. Ne kadar havalı,\ndeğil mi?"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B00}}The stories say that the sword sleeps\nsomewhere in the forest...waiting for the\nhero to awaken it.\n{{3:1:0101}}Oh, I wish I could meet him...",
+      "tr": "{{3:1:0B00}}Hikayelere göre o kılıç ormanda bir\nyerde uyuyormuş... kendisini uyandıracak\nkahramanı bekliyormuş.\n{{3:1:0101}}Ah, keşke onunla tanışabilsem..."
+    },
+    {
+      "label": "MasterTalk00",
+      "en": "{{3:1:0704}}So did you meet the hero of Hyrule?{{1:4:030002000001}}",
+      "tr": "{{3:1:0704}}Ee, Hyrule'un kahramanıyla karşılaştın\nmı?{{1:4:030002000001}}"
+    },
+    {
+      "label": "0003",
+      "en": "I am he.",
+      "tr": "O benim."
+    },
+    {
+      "label": "MasterTalk01",
+      "en": "{{3:1:0A00}}WHAT?!\n\n\n{{3:1:0101}}So...it WAS you!\n\n\nThat sword is proof enough...{{5:1}}\nI'M SO HAPPY RIGHT NOW!",
+      "tr": "{{3:1:0A00}}NE?!\n\n\n{{3:1:0101}}Demek... SENMİŞSİN!\n\n\nO kılıç yeterince kanıt...{{5:1}}\nŞU AN ÇOK MUTLUYUM!"
+    },
+    {
+      "label": "MasterTalk02",
+      "en": "{{3:1:070A}}This...is a little something I've been\nsaving for you. Please take it!",
+      "tr": "{{3:1:070A}}Bu... senin için sakladığım ufak bir\nşey. Lütfen kabul et!"
+    },
+    {
+      "label": "MasterTalk02_PorchFull",
+      "en": "{{3:1:0B00}}I want to give you something, but your\npouch is totally full...as I would expect of\na hero!\n{{3:1:0101}}Please come see me again once you have\na little room in there. I'll be waiting!",
+      "tr": "{{3:1:0B00}}Sana bir şey vermek istiyorum ama\nçantan ağzına kadar dolu... bir\nkahramandan bekleneceği gibi!\n{{3:1:0101}}Biraz yer açınca tekrar gel, olur mu?\nSeni bekliyorum!"
+    },
+    {
+      "label": "MasterTalk03",
+      "en": "{{3:1:000D}}Oh, man. It feels SO good to check that\noff the bucket list!\n\n{{3:1:0B00}}But...{{5:0}}now that I've met you, some of the\nexcitement's gone.{{5:2}} I mean, you're not\neven my type...",
+      "tr": "{{3:1:000D}}Oh be. Yapılacaklar listemden bunu\nda çizmek ÇOK iyi hissettirdi!\n\n{{3:1:0B00}}Ama...{{5:0}} seninle tanışınca bütün heyecan\nkaçtı sanki.{{5:2}} Yani, benim tipim bile\ndeğilsin..."
+    },
+    {
+      "label": "MasterTalk04",
+      "en": "{{3:1:0709}}Sorry, buddy.\n\n\nWell, toodle-oo!",
+      "tr": "{{3:1:0709}}Kusura bakma dostum.\n\n\nNeyse, bay bay!"
+    },
+    {
+      "label": "MasterTalk05",
+      "en": "{{3:1:0B00}}You must be really busy, you know,\nsaving the world and all.\n\n{{3:1:0701}}So instead of spending your time\nchatting with random strangers, maybe\nthink about doing your job, yeah?",
+      "tr": "{{3:1:0B00}}Dünyayı kurtarmakla falan çok meşgul\nolmalısın, değil mi?\n\n{{3:1:0701}}O yüzden rastgele yabancılarla laflamak\nyerine kendi işine baksan daha iyi\nolmaz mı?"
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0709}}Please search for the hero of Hyrule!\nTell him I'm waiting for him!",
+      "tr": "{{3:1:0709}}Lütfen Hyrule'un kahramanını ara!\nOna kendisini beklediğimi söyle!"
+    },
+    {
+      "label": "Run_Rain00",
+      "en": "{{3:1:030C}}Eek! Rain!",
+      "tr": "{{3:1:030C}}Ay! Yağmur!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:07CD}}Heh hah hoh...",
+      "tr": "{{4:1:07CD}}Heh hah hoh..."
+    },
+    {
+      "label": "Near01",
+      "en": "Aaah!",
+      "tr": "Aaah!"
+    }
+  ]
+}

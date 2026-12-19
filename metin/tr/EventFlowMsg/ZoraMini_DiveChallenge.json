@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/ZoraMini_DiveChallenge.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:010A}}Diving is beauty!",
+      "tr": "{{3:1:010A}}Dalış zarafettir!"
+    },
+    {
+      "label": "0004",
+      "en": "Zora armor?",
+      "tr": "Zora Zırhı mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Diving?",
+      "tr": "Dalış mı?"
+    },
+    {
+      "label": "0006",
+      "en": "Your soul's memory?",
+      "tr": "Ruhunun hafızası mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Hey! It's you!",
+      "tr": "{{3:1:0102}}Hey! Sensin!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0109}}Congratulations on the new {{0:3:0200}}Zora armor{{0:3:FFFF}}.\nIt is most impressive indeed.",
+      "tr": "{{3:1:0109}}Yeni {{0:3:0200}}Zora Zırhı'n{{0:3:FFFF}} için tebrik ederim.\nGerçekten son derece etkileyici."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0101}}It is my observation that a person's true\ncolors shine the brightest when they\ndive freely into the waves!",
+      "tr": "{{3:1:0101}}Gözlemlerime göre bir insanın gerçek\ncevheri, dalgaların arasına özgürce daldığı\nanda en parlak haliyle ışıldar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0101}}Wearing the {{0:3:0200}}Zora armor{{0:3:FFFF}}, {{5:0}}even a Hylian\nlike you can {{0:3:0000}}climb a waterfall{{0:3:FFFF}} and get\nback up here in no time at all.",
+      "tr": "{{3:1:0101}}{{0:3:0200}}Zora Zırhı'nı{{0:3:FFFF}} giydiğinde, {{5:0}}senin gibi bir\nHylian bile {{0:3:0000}}şelale tırmanabilir{{0:3:FFFF}} ve kaşla\ngöz arasında buraya geri çıkabilir."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:010B}}That said, if you don't mind me asking,\nwould you please show me your true\ncolors as you dive into the water?\nYou can dive {{0:3:0000}}headfirst{{0:3:FFFF}} from here into the\nwater below!{{5:2}} It would be true beauty\nmade flesh! Please consider!",
+      "tr": "{{3:1:010B}}Bununla birlikte, sormamda bir sakınca\nyoksa suya dalarken bana gerçek cevherini\ngösterir misin lütfen?\nBuradan aşağıdaki suya {{0:3:0000}}balıklama{{0:3:FFFF}}\natlayabilirsin!{{5:2}} Gerçek zarafetin vücut\nbulmuş hali olur bu! Lütfen bir düşün!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:010B}}Come now!{{5:0}} Won't you please express\nyour soul's potential with a glorious\ndive from here?",
+      "tr": "{{3:1:010B}}Haydi ama!{{5:0}} Buradan yapacağın görkemli\nbir dalışla ruhunun potansiyelini dışa\nvurmaz mısın lütfen?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0112}}I want nothing more than to witness the\nbeauty of an effortless and free dive!{{5:0}}\nTo feel it burned on my soul's memory!{{1:8:040000000500000006000000070000000003}}",
+      "tr": "{{3:1:0112}}Zahmetsiz ve özgür bir dalışın güzelliğine\ntanıklık etmekten başka bir şey istemiyorum!{{5:0}}\nOnu ruhumun hafızasına kazımak istiyorum!{{1:8:040000000500000006000000070000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0104}}If you have any soul at all, then dive into\nthe {{0:3:0000}}water below{{0:3:FFFF}}! {{5:2}}Go on, I'm on the edge\nof my seat!",
+      "tr": "{{3:1:0104}}İçinde zerre kadar ruh varsa {{0:3:0000}}aşağıdaki\nsuya{{0:3:FFFF}} dal! {{5:2}}Haydi durma, meraktan yerimde\nduramıyorum!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0110}}Do you have a question for me?{{1:8:040000000500000006000000070000000003}}",
+      "tr": "{{3:1:0110}}Bana bir sorun mu var?{{1:8:040000000500000006000000070000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0110}}As a traveler, I am sure you must have\ntried diving at least once or twice, yes?\n\nWould you mind showing me? Please?\n\n\n{{3:1:010B}}When you dive, do so headfirst.{{5:0}}\nBreak the water's surface straight\non down to the tips of your toes!",
+      "tr": "{{3:1:0110}}Bir gezgin olarak eminim en az bir iki kez\nsuya dalmayı denemişsindir, değil mi?\n\nBana da gösterir misin? Lütfen?\n\n\n{{3:1:010B}}Dalarken balıklama atla.{{5:0}} Suyun yüzeyini\nbaştan ayak parmaklarının ucuna dek\ndümdüz yararak gir!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0110}}Have you ever seen something that made\nyour heart flutter with emotion? {{5:0}}For me,\nseeing a person's diving form does that.\n{{3:1:0112}}The sight of a diver just before they\nbecome one with the water... {{5:2}}I believe\nthat to be the ultimate form of beauty.",
+      "tr": "{{3:1:0110}}Hiç kalbini heyecanla pır pır ettiren bir\nşey gördün mü? {{5:0}}Benim için bir insanın\ndalış duruşunu görmek tam olarak budur.\n{{3:1:0112}}Suyla bütünleşmeden hemen önceki o dalış\nanı... {{5:2}}Bence güzelliğin ulaşabileceği en\nyüce mertebe budur."
+    },
+    {
+      "label": "talk11",
+      "en": "{{0:2:7D00}}{{3:1:010B}}Blinding brightness!{{0:2:6400}}\n\n\nRadiant beauty!\n\n\n{{3:1:0104}}*ahem* OK, now {{0:3:0000}}climb the waterfall{{0:3:FFFF}} and\nthen meet me back here!",
+      "tr": "{{0:2:7D00}}{{3:1:010B}}Göz kamaştıran bir ihtişam!{{0:2:6400}}\n\n\nIşıl ışıl bir zarafet!\n\n\n{{3:1:0104}}*öhm* Pekala, şimdi {{0:3:0000}}şelaleyi tırman{{0:3:FFFF}} ve\nburada yeniden benimle buluş!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:070A}}{{0:2:7D00}}Fantastic!{{0:2:6400}}\n\n\nCan you feel that?! My soul is on fire!\nIt's pulsating with beauty!\n\n{{3:1:0112}}You showed me something truly special!{{5:0}}\nThank you so much!{{5:2}} Now then,\ncome over here real quick!",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}Muhteşem!{{0:2:6400}}\n\n\nHissedebiliyor musun?! Ruhum alev aldı!\nGüzellikle dolup taşıyor!\n\n{{3:1:0112}}Bana gerçekten çok özel bir manzara izlettin!{{5:0}}\nÇok teşekkür ederim!{{5:2}} Şimdi hemen\nyanıma gel bakalım!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:2:7D00}}{{3:1:070B}}That was amazing!{{0:2:6400}}\n\n\nI saw your dive and waterfall climb with\nmy own lucky eyes!{{5:2}} And now those very\neyes are flooded with tears of joy!",
+      "tr": "{{0:2:7D00}}{{3:1:070B}}İnanılmazdı!{{0:2:6400}}\n\n\nHem dalışını hem de şelale tırmanışını\nbu şanslı gözlerimle gördüm!{{5:2}} Şimdi o\ngözler sevinç gözyaşlarıyla dolup taşıyor!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0101}}Yes! I must thank you somehow!",
+      "tr": "{{3:1:0101}}Evet! Sana mutlaka teşekkür etmeliyim!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0110}}I'd like to give you something as\nthanks, but it seems you do not have\nroom for my {{0:3:0000}}five{{0:3:FFFF}} {{0:3:0200}}fleet-lotus seeds{{0:3:FFFF}}.\nPlease lighten your load, and then come\nback to speak with me again.",
+      "tr": "{{3:1:0110}}Teşekkür olarak sana bir şey vermek\nisterdim ama görünüşe göre {{0:3:0000}}beş{{0:3:FFFF}} {{0:3:0200}}çevik nilüfer\ntohumu{{0:3:FFFF}} için çantanda yer yok.\nLütfen yükünü biraz hafifletip benimle\nyeniden konuşmaya gel."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0112}}Oh! I feel emotionally ravaged after that!\n\n\nIt's not every day I get to see a diving\nform as beautiful as yours, you know!\n\n{{3:1:010B}}I'll be looking forward to your next dive!\nI really will!",
+      "tr": "{{3:1:0112}}Ah! Az önceki gösteriden sonra duygusal\nolarak darmadağın oldum!\n\nSeninki kadar zarif bir dalış duruşunu her\ngün göremiyorum ne de olsa!\n\n{{3:1:010B}}Bir sonraki dalışını dört gözle bekleyeceğim!\nGerçekten bekleyeceğim!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0106}}Huh? {{5:2}}How did you get back here{{5:0}} without\n{{0:3:0000}}climbing the waterfall{{0:3:FFFF}}?",
+      "tr": "{{3:1:0106}}Ha? {{5:2}}{{0:3:0000}}Şelaleyi tırmanmadan{{0:3:FFFF}}{{5:0}} buraya nasıl\ngeri çıktın?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0101}}If you don't mind, I'd love for you to\nshow me how you {{0:3:0000}}climb a waterfall{{0:3:FFFF}}\nfrom the water below.\n{{3:1:0104}}If you have the {{0:3:0200}}Zora armor{{0:3:FFFF}}, it should be\nfairly easy!",
+      "tr": "{{3:1:0101}}Sakıncası yoksa aşağıdaki sudan {{0:3:0000}}şelaleyi\nnasıl tırmandığını{{0:3:FFFF}} bana göstermeni çok\nisterim.\n{{3:1:0104}}{{0:3:0200}}Zora Zırhı'n{{0:3:FFFF}} varsa oldukça kolay olacaktır!"
+    }
+  ]
+}

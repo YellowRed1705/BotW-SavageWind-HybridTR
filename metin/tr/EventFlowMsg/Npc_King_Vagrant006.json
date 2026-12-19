@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_King_Vagrant006.msbt",
+  "entries": [
+    {
+      "label": "FirstTalk00",
+      "en": "{{3:1:0006}}I'm surprised it took you so long to\ncatch up with an old man like me!{{1:4:000001000002}}",
+      "tr": "{{3:1:0006}}Benim gibi yaşlı bir adama yetişmenin\nbu kadar uzun sürmesine şaşırdım!{{1:4:000001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "How did you...",
+      "tr": "Nasıl..."
+    },
+    {
+      "label": "0001",
+      "en": "Did you...fly here?",
+      "tr": "Buraya... uçarak mı geldin?"
+    },
+    {
+      "label": "FirstTalk01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} Leave an old man his secrets.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ho ho ho!{{5:1}} Yaşlı bir adamın sırları\nkendine kalsın."
+    },
+    {
+      "label": "FirstTalk02",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho! So you think an old man like me\nneeds to fly to stay ahead of you?\n\n{{3:1:0001}}I still have a few tricks left in me.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho! Senden önde olmak için\nuçmaya ihtiyacım olduğunu mu\nsanıyorsun?\n{{3:1:0001}}Hala birkaç numaram var."
+    },
+    {
+      "label": "FirstTalk03",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Well, you certainly took your time.\nDid you forget how to travel instantly?{{1:4:020003000002}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Epey oyalandın doğrusu. Anında nasıl\nyolculuk edildiğini mi unuttun?{{1:4:020003000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "No, I remember.",
+      "tr": "Hayır, hatırlıyorum."
+    },
+    {
+      "label": "0003",
+      "en": "Yep, I forgot...",
+      "tr": "Evet, unuttum..."
+    },
+    {
+      "label": "FirstTalk05",
+      "en": "Open the {{0:3:0200}}map {{0:3:FFFF}}on your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}},\nand select one of the blue tower or\nshrine icons.\nIf you've registered that location to the\n{{0:3:0200}}map{{0:3:FFFF}}, you can travel there instantly.",
+      "tr": "{{0:3:0200}}Sheikah Tableti'ndeki{{0:3:FFFF}} {{0:3:0200}}haritayı{{0:3:FFFF}} aç ve\nmavi kule veya tapınak simgelerinden\nbirini seç.\nO yeri {{0:3:0200}}haritana{{0:3:FFFF}} kaydettiysen oraya\nanında gidebilirsin."
+    },
+    {
+      "label": "FirstTalk06",
+      "en": "{{3:1:0002}}I was observing you the entire time you\nwere searching for the shrines...",
+      "tr": "{{3:1:0002}}Tapınakları ararken seni baştan sona\nizliyordum..."
+    },
+    {
+      "label": "FirstTalk07",
+      "en": "It's best to search for things from a\n{{0:3:0000}}high vantage point{{0:3:FFFF}}.{{5:1}} I doubt you need\na reminder of that, though.\nTaking in the view here can teach you\nmuch about shrine locations...",
+      "tr": "Bir şeyleri {{0:3:0000}}yüksek bir noktadan{{0:3:FFFF}}\naramak en iyisidir.{{5:1}} Bunu sana\nhatırlatmam gerekmez gerçi.\nBuradan manzaraya bakmak sana\ntapınakların yeri hakkında çok şey\nöğretebilir..."
+    },
+    {
+      "label": "FirstTalk08",
+      "en": "{{3:1:0001}}Now then...\n\n\n{{4:1:00CD}}I wanted you to join me up here so you\ncould use this as a vantage point to\nsearch for shrines.",
+      "tr": "{{3:1:0001}}Şimdi...\n\n\n{{4:1:00CD}}Tapınakları aramak için burayı\ngözetleme noktası olarak kullan diye\nyanıma çıkmanı istedim."
+    },
+    {
+      "label": "FirstTalk09",
+      "en": "{{3:1:0001}}Now then...{{5:1}}{{4:1:02CD}} Have you been using the\n{{0:3:0200}}scope{{0:3:FFFF}} on your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}?\n\nYou can see all the shrines from up here.\nWhen you find one, just stick a pin in it.",
+      "tr": "{{3:1:0001}}Şimdi...{{5:1}}{{4:1:02CD}} {{0:3:0200}}Sheikah Tableti'ndeki{{0:3:FFFF}}\n{{0:3:0200}}dürbünü{{0:3:FFFF}} kullanıyor musun?\n\nBuradan bütün tapınakları görebilirsin.\nBirini bulunca hemen bir iğne tak."
+    },
+    {
+      "label": "FirstTalk10",
+      "en": "Did you know about the {{0:3:0200}}scope{{0:3:FFFF}}\non your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}?\n\nLook through it, and you can stick a pin\nanywhere you'd like to mark on the map.",
+      "tr": "{{0:3:0200}}Sheikah Tableti'ndeki{{0:3:FFFF}} {{0:3:0200}}dürbünü{{0:3:FFFF}}\nbiliyor muydun?\n\nOndan bakıp haritada işaretlemek\nistediğin her yere iğne koyabilirsin."
+    },
+    {
+      "label": "FirstTalk11",
+      "en": "{{4:1:02CD}}The pins on your {{0:3:0200}}map{{0:3:FFFF}} serve as reference\npoints for your travels. Just stick a pin\nanywhere you're interested in!{{1:4:040005000001}}",
+      "tr": "{{4:1:02CD}}{{0:3:0200}}Haritandaki{{0:3:FFFF}} iğneler yolculuğunda\nrehber olur. İlgini çeken her yere\nbir iğne koy!{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "How do you know?",
+      "tr": "Nereden biliyorsun?"
+    },
+    {
+      "label": "0005",
+      "en": "I got it.",
+      "tr": "Anladım."
+    },
+    {
+      "label": "FirstTalk12",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho! \n\n\n{{3:1:0001}}Just a few tricks I've picked up\nafter many, many years in the wild...{{5:1}}\nYou may take my advice or leave it.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!\n\n\n{{3:1:0001}}Doğada geçirdiğim uzun yıllar boyunca\nöğrendiğim birkaç numara işte...{{5:1}}\nTavsiyemi ister tut ister tutma."
+    },
+    {
+      "label": "FirstTalk13",
+      "en": "{{3:1:0009}}Experience, wisdom...{{5:0}}instinct?{{5:1}}\nCall it what you will and believe\nit only if you so please.",
+      "tr": "{{3:1:0009}}Tecrübe, bilgelik...{{5:0}} içgüdü?{{5:1}}\nAdını ne koyarsan koy, canın isterse\ninan."
+    },
+    {
+      "label": "FirstTalk14",
+      "en": "{{3:1:0001}}Go ahead and take a look if you feel\ninclined to do so.",
+      "tr": "{{3:1:0001}}İçinden geliyorsa şöyle bir etrafa\nbak bakalım."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0006}}Having trouble finding the shrines?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Tapınakları bulmakta zorlanıyor\nmusun?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "1002",
+      "en": "Help me out here.",
+      "tr": "Bana biraz yardım et."
+    },
+    {
+      "label": "1003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:000C}}So...{{5:1}} How long were you planning on\ngoing au naturel? Just curious.",
+      "tr": "{{3:1:000C}}Ee...{{5:1}} Daha ne kadar çıplak gezmeyi\ndüşünüyorsun? Merak ettim de."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}The sun will set soon.",
+      "tr": "{{3:1:0000}}Güneş batmak üzere."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}The plateau is so quiet at night...",
+      "tr": "{{3:1:0000}}Plato geceleri ne kadar sessiz..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0000}}Your shrine search is going well,\nis it not?{{1:4:EC03EB030001}}",
+      "tr": "{{3:1:0000}}Tapınak arayışın iyi gidiyor,\ndeğil mi?{{1:4:EC03EB030001}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}So then...{{5:1}} Can I surmise that your shrine\nsearch is going well?{{1:4:EC03EB030001}}",
+      "tr": "{{3:1:0000}}Ee...{{5:1}} Tapınak arayışının iyi gittiğini\nsöyleyebilir miyiz?{{1:4:EC03EB030001}}"
+    },
+    {
+      "label": "1004",
+      "en": "Yes!",
+      "tr": "Evet!"
+    },
+    {
+      "label": "Clear1_00",
+      "en": "{{4:1:0ACD}}Your confidence is to be admired...\nbut you've only cleared one shrine.{{1:4:EA03EB030001}}",
+      "tr": "{{4:1:0ACD}}Özgüvenin takdire şayan...\nama sadece bir tapınak tamamlamışsın.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Clear2_00",
+      "en": "{{4:1:07CD}}A spirited answer!{{5:1}} Yes, it appears you\nhave cleared two shrines now.{{1:4:EA03EB030001}}",
+      "tr": "{{4:1:07CD}}Coşkulu bir cevap!{{5:1}} Evet, iki tapınak\ntamamlamış görünüyorsun.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Clear3_00",
+      "en": "{{4:1:09CD}}You have cleared three shrines now.\nGood work.\n\nHowever...{{5:1}}there is still one more that\neludes you, correct?{{1:4:EA03EB030001}}",
+      "tr": "{{4:1:09CD}}Artık üç tapınak tamamlamışsın.\nGüzel iş.\n\nAncak...{{5:1}} hala bulamadığın bir tane\ndaha var, değil mi?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Kotsu00",
+      "en": "I just remembered something that may\nhelp you.\n\nYou can review some of the abilities\nyou've learned on the pause screen.",
+      "tr": "İşine yarayabilecek bir şey hatırladım.\n\nÖğrendiğin yeteneklerin bazılarını\nduraklatma ekranından gözden\ngeçirebilirsin."
+    },
+    {
+      "label": "Kotsu01",
+      "en": "{{4:1:02CD}}If you're searching for shrines, use the\n{{0:3:0200}}scope {{0:3:FFFF}}on your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.",
+      "tr": "{{4:1:02CD}}Tapınak arıyorsan {{0:3:0200}}Sheikah\nTableti'ndeki{{0:3:FFFF}} {{0:3:0200}}dürbünü{{0:3:FFFF}} kullan."
+    },
+    {
+      "label": "Kotsu02",
+      "en": "{{4:1:0BCD}}Must I keep repeating myself?\nYou really need to learn some\nself-reliance, my friend.\nJust check the pause screen if you ever\nneed a reminder of what you can do.",
+      "tr": "{{4:1:0BCD}}Kendimi tekrar edip durmam mı lazım?\nBiraz kendi başının çaresine bakmayı\nöğrenmelisin, dostum.\nNeler yapabildiğini unutursan\nduraklatma ekranına bakıver."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ho ho ho!{{5:1}} Hala {{0:3:0200}}planörü{{0:3:FFFF}} istiyorsan\nbiraz çaba göstermelisin. Onu öylece\nveremem, anlarsın ya."
+    },
+    {
+      "label": "GoodBye02",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho! Wonderful!{{5:1}} Just two more until\nyou can have my paraglider.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho! Harika!{{5:1}} Planörümü almana\nsadece iki tane kaldı."
+    },
+    {
+      "label": "GoodBye03",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho! Fantastic!{{5:1}} Just one more until\nyou can have my paraglider.",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho! Muhteşem!{{5:1}} Planörümü\nalmana sadece bir tane kaldı."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:07CD}}One more...",
+      "tr": "{{4:1:07CD}}Bir tane daha..."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:07CD}}Two more...",
+      "tr": "{{4:1:07CD}}İki tane daha..."
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:07CD}}Three more...",
+      "tr": "{{4:1:07CD}}Üç tane daha..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir bu?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcakmış..."
+    }
+  ]
+}

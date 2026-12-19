@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_kokiri006.msbt",
+  "entries": [
+    {
+      "label": "Npc_kokiri006_Talk000",
+      "en": "{{3:1:0022}}Zzz... {{5:1}} No.{{5:1}} Vegetarians everywhere!{{5:2}}\nSTOP!{{5:0}} THAT'S MY FACE!\n\nAhhh! {{5:0}}Sorry about that. I must have\ndozed off for a bit...",
+      "tr": "{{3:1:0022}}Zzz... {{5:1}} Hayır.{{5:1}} Her yer otçul dolu!{{5:2}}\nDUR!{{5:0}} O BENİM YÜZÜM!\n\nAaaah! {{5:0}}Kusura bakma. Biraz dalmışım\ngaliba..."
+    },
+    {
+      "label": "Npc_kokiri006_Talk001",
+      "en": "{{3:1:0A14}}Oh... {{5:0}}OOOOOOOH!\nYou're Mr. Hero, aren't you?!",
+      "tr": "{{3:1:0A14}}Aa... {{5:0}}AAAAAAH!\nSen Bay Kahraman'sın, değil mi?!"
+    },
+    {
+      "label": "Npc_kokiri006_Talk002",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Great Deku Tree{{0:3:FFFF}} told me all about\nyou. So you finally made it to our forest,\nhuh?\nI've been waiting for so long, I thought\nI might start to put down roots.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Büyük Deku Ağacı{{0:3:FFFF}} bana senden çok\nbahsetti. Demek sonunda ormanımıza\ngelip ulaşabildin, ha?\nSeni o kadar uzun zamandır bekliyorum ki\nneredeyse kök salacaktım."
+    },
+    {
+      "label": "Npc_kokiri006_Talk003",
+      "en": "{{3:1:0700}}Welcome to the {{0:3:0200}}{{5:0}}Great Deku Tree's Navel{{0:3:FFFF}}!",
+      "tr": "{{3:1:0700}}{{0:3:0200}}{{5:0}}Büyük Deku Ağacı'nın Göbeği'ne{{0:3:FFFF}} hoş geldin!"
+    },
+    {
+      "label": "Npc_kokiri006_Talk010",
+      "en": "{{3:1:0B22}}*mumble*{{5:1}}\nAh...{{5:0}} I nodded off again...\nWelcome to the {{0:3:0200}}Great Deku Tree's Navel{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B22}}*mırıldanır*{{5:1}}\nAa...{{5:0}} Yine içim geçmiş...\n{{0:3:0200}}Büyük Deku Ağacı'nın Göbeği'ne{{0:3:FFFF}} hoş geldin."
+    },
+    {
+      "label": "Npc_kokiri006_Talk020",
+      "en": "{{3:1:0B22}}Zzz...{{5:1}}\nOh, {{5:0}}Mr. Hero. Welcome to the\n{{0:3:0200}}Great Deku Tree's Navel{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B22}}Zzz...{{5:1}}\nAa, {{5:0}}Bay Kahraman. {{0:3:0200}}Büyük Deku Ağacı'nın\nGöbeği'ne{{0:3:FFFF}} hoş geldin."
+    },
+    {
+      "label": "Npc_kokiri006_Talk030",
+      "en": "{{3:1:000B}}I made a bed out of leaves just for you,\nMr. Hero!",
+      "tr": "{{3:1:000B}}Sırf senin için yapraklardan yatak\nyaptım, Bay Kahraman!"
+    },
+    {
+      "label": "Npc_kokiri006_Talk040",
+      "en": "{{3:1:0A00}}Of course you don't need sleep,\nMr. Hero! You look like a million rupees!",
+      "tr": "{{3:1:0A00}}Elbette uykuya ihtiyacın yok,\nBay Kahraman! Turp gibisin maşallah!"
+    },
+    {
+      "label": "Npc_kokiri006_Talk041",
+      "en": "{{3:1:0900}}But...{{5:0}}I...{{5:0}}work so hard every day to set\nup this bed especially for you, Mr. Hero.\n\nYour rupees are no good here,{{5:0}} so feel\nfree to stop by and snooze whenever\nyou'd like.",
+      "tr": "{{3:1:0900}}Ama...{{5:0}} ben...{{5:0}} her gün sırf senin için\nbu yatağı hazırlamaya uğraşıyorum,\nBay Kahraman.\nBurada rupin geçmez,{{5:0}} o yüzden ne zaman\nistersen uğrayıp kestirebilirsin."
+    },
+    {
+      "label": "Npc_kokiri006_Talk050",
+      "en": "{{3:1:0701}}How long would you like to snooze?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0701}}Ne zamana kadar kestirmek istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "Npc_kokiri006_Talk060",
+      "en": "{{3:1:0613}}Until I say \"good morning\"?\nAll right. Go get some rest.",
+      "tr": "{{3:1:0613}}Ben \"günaydın\" diyene kadar mı?\nTamam. Haydi güzelce dinlen."
+    },
+    {
+      "label": "Npc_kokiri006_Talk070",
+      "en": "{{3:1:0613}}Until I say \"good afternoon\"?\nAll right. Go get some rest.",
+      "tr": "{{3:1:0613}}Ben \"tünaydın\" diyene kadar mı?\nTamam. Haydi güzelce dinlen."
+    },
+    {
+      "label": "Npc_kokiri006_Talk080",
+      "en": "{{3:1:0613}}Until I say \"good evening\"?\nAll right. Go get some rest.\nZzzzz...",
+      "tr": "{{3:1:0613}}Ben \"iyi akşamlar\" diyene kadar mı?\nTamam. Haydi güzelce dinlen.\nZzzzz..."
+    },
+    {
+      "label": "Npc_kokiri006_Talk081",
+      "en": "Take as long as you like with yawns\nand the ZZZs!{{1:5:0000010002000002}}",
+      "tr": "İstediğin kadar esneyip horlayabilirsin!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sleep.",
+      "tr": "Uyu."
+    },
+    {
+      "label": "0001",
+      "en": "How much?",
+      "tr": "Ne kadar?"
+    },
+    {
+      "label": "0002",
+      "en": "Gotta go.",
+      "tr": "Gitmeliyim."
+    },
+    {
+      "label": "0003",
+      "en": "Until morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0004",
+      "en": "Until noon.",
+      "tr": "Öğlene kadar."
+    },
+    {
+      "label": "0005",
+      "en": "Until evening.",
+      "tr": "Akşama kadar."
+    },
+    {
+      "label": "0006",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Npc_kokiri006_Talk090",
+      "en": "{{3:1:0700}}Good morning!{{5:0}} You can grab some\nbreakfast next door at the Spore Store!",
+      "tr": "{{3:1:0700}}Günaydın!{{5:0}} Yan taraftaki Spor Dükkanı'ndan\nkahvaltılık bir şeyler alabilirsin!"
+    },
+    {
+      "label": "Npc_kokiri006_Talk100",
+      "en": "{{3:1:0700}}Good afternoon!{{5:0}}\nI stood watch while you were asleep!",
+      "tr": "{{3:1:0700}}Tünaydın!{{5:0}}\nSen uyurken ben nöbet tuttum!"
+    },
+    {
+      "label": "Npc_kokiri006_Talk110",
+      "en": "{{3:1:0B22}}Good...zzz...evening.{{5:0}}\nBe careful...{{5:0}}out there...",
+      "tr": "{{3:1:0B22}}İyi... zzz... akşamlar.{{5:0}}\nDışarıda...{{5:0}} dikkatli ol..."
+    },
+    {
+      "label": "Npc_kokiri006_Talk120",
+      "en": "{{3:1:0000}}If you're tired, or even if you're not,\ncome back and catch some z's soon, OK?",
+      "tr": "{{3:1:0000}}Yorgunsan, hatta yorgun değilsen bile,\nyine gelip biraz kestir, tamam mı?"
+    },
+    {
+      "label": "Npc_kokiri006_Talk130",
+      "en": "{{3:1:0A00}}Oh,{{5:0}} I don't want your rupees!\nYou're the great Mr. Hero!\n\n{{3:1:0601}}I prepared this bed for you ages ago!\nAll I want is to help you get some sleep.",
+      "tr": "{{3:1:0A00}}Aa,{{5:0}} senden rupi istemem!\nSen yüce Bay Kahraman'sın!\n\n{{3:1:0601}}Bu yatağı senin için çok uzun zaman önce\nhazırladım! Tek istediğim güzelce\nuyumana yardım etmek."
+    },
+    {
+      "label": "Npc_kokiri006_Talk131",
+      "en": "{{3:1:0B22}}I was waiting for so long...{{5:0}}I got really{{5:1}}\n*yawn*{{5:1}} sleepy...",
+      "tr": "{{3:1:0B22}}O kadar uzun bekledim ki...{{5:0}} iyice{{5:1}}\n*esner*{{5:1}} uykum geldi..."
+    },
+    {
+      "label": "Npc_kokiri006_Near000",
+      "en": "Good night, Mr. Hero.",
+      "tr": "İyi geceler, Bay Kahraman."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage017.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "near01",
+      "en": "♪",
+      "tr": "♪"
+    },
+    {
+      "label": "near02",
+      "en": "So tired...",
+      "tr": "Çok yorgunum..."
+    },
+    {
+      "label": "0000",
+      "en": "What's this thing?",
+      "tr": "Bu şey ne?"
+    },
+    {
+      "label": "0001",
+      "en": "What are you up to?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "I'm lost.",
+      "tr": "Kayboldum."
+    },
+    {
+      "label": "0004",
+      "en": "I'm a thief.",
+      "tr": "Hırsızım ben."
+    },
+    {
+      "label": "0005",
+      "en": "I'm a traveler.",
+      "tr": "Gezginim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}The night wind is cold, eh?{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0000}}Gece rüzgarı sert esiyor, değil mi?{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}What an ugly day...{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0000}}Ne berbat bir hava...{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}I'm headed to bed. {{5:0}}The day shift is up to\nmy lovely wife.",
+      "tr": "{{3:1:0000}}Yatmaya gidiyorum. {{5:0}}Gündüz vardiyası\ngüzeller güzeli karımda."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}See you later.",
+      "tr": "{{3:1:0001}}Sonra görüşürüz."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Carrying the {{0:3:0200}}blue flame{{0:3:FFFF}}, I see. {{5:0}}It's been\na while since I've seen anyone rekindle\nit. {{5:0}}Is it finally back for good?",
+      "tr": "{{3:1:0004}}Bakıyorum da {{0:3:0200}}Mavi Alev{{0:3:FFFF}} taşıyorsun. {{5:0}}Onu\nyeniden yakan birini görmeyeli uzun zaman\nolmuştu. {{5:0}}Nihayet temelli geri mi döndü?"
+    },
+    {
+      "label": "talk05",
+      "en": "Huh. {{5:0}}I always thought if anyone would\ncarry the {{0:3:0200}}blue flame{{0:3:FFFF}}, it would be the\ndirector, not some wandering youth.",
+      "tr": "Allah Allah. {{5:0}}Biri {{0:3:0200}}Mavi Alev{{0:3:FFFF}} taşıyacaksa bu\ngezgin bir genç değil, bizzat müdür olur\ndiye düşünürdüm hep."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}It's about time I started work...",
+      "tr": "{{3:1:0001}}İşe başlama vaktim geldi..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}It's bedtime for me.{{5:2}} I spend nights\nworking, so I have to get my sleep in\nwhere I can.",
+      "tr": "{{3:1:0000}}Benim uyku vaktim geldi.{{5:2}} Geceleri\nçalıştığım için bulduğum her fırsatta\nuykumu almam gerekiyor."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B22}}Hrrrmmm...{{5:2}}is it my turn already?{{0:4}}{{3:1:0901}}Ah, well.{{5:0}} Say, not to pry, but...I have to\nask. {{5:1}}Who are you supposed to be?",
+      "tr": "{{3:1:0B22}}Hırrrmmm... {{5:2}}sıra şimdiden bana mı geldi?{{0:4}}{{3:1:0901}}Neyse ne.{{5:0}} Burnumu sokmak gibi olmasın\nama... sormam lazım. {{5:1}}Sen kimsin bakalım?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0311}}The demands of my job mean that\nnights and days are switched for me.{{5:0}}\nSo please let me sleep just a bit more.",
+      "tr": "{{3:1:0311}}İşimin gereği benim gecemle gündüzüm\nyer değiştirmiş durumda.{{5:0}} O yüzden ne\nolur birazcık daha uyumama izin ver."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}Funny, that was going to be my question\nto you!{{5:1}} What are you doing skulking\naround in the dead of night?{{1:6:03000400050002000003}}",
+      "tr": "{{3:1:0001}}Tuhaf tesadüf, ben de sana tam bunu\nsoracaktım!{{5:1}} Gecenin bu köründe sinsi\nsinsi ne dolanıyorsun?{{1:6:03000400050002000003}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0609}}Hahaha, really?{{5:0}} {{3:1:0001}}Well, they say everyone\nis lost in the woods of life.{{5:1}} Or words\nto that effect.",
+      "tr": "{{3:1:0609}}Hahaha, ciddi misin?{{5:0}} {{3:1:0001}}Eh, herkes hayat\normanında yolunu kaybetmiştir derler.{{5:1}}\nYa da ona benzer bir şey işte."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}The {{0:3:0200}}inn {{0:3:FFFF}}is down the hill, past the bridge.{{5:0}}\nThey've got soft beds and reasonable\nrates there if you want a night's sleep.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Han{{0:3:FFFF}} tepenin aşağısında, köprüyü geçince.{{5:0}}\nGeceyi uyuyarak geçirmek istersen yumuşak\nyatakları ve makul fiyatları vardır."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0609}}Haha, you want to play guards and\nbandits?{{5:0}} Sure, OK. \"You're under arrest!\"{{5:0}}\nSatisfied?",
+      "tr": "{{3:1:0609}}Haha, muhafız ve haydutçuluk mu oynamak\nistiyorsun?{{5:0}} Olur, peki. \"Tutuklusun!\"{{5:0}}\nOldu mu şimdi?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B00}}Something I can do for you?{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0B00}}Senin için yapabileceğim bir şey var mı?{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B00}}This?{{5:2}} Good question. I'm not quite\nsure myself.{{0:4}}{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}But apparently the director at the\n{{0:3:0200}}Hateno Ancient Tech Lab {{0:3:FFFF}}lights it\nwith a {{0:3:0200}}blue flame{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Bu mu?{{5:2}} Güzel soru. Ben de tam olarak\nemin değilim.{{0:4}}{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Ama duyduğuma göre {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'ndaki{{0:3:FFFF}} müdür onu {{0:3:0200}}Mavi Alev'le{{0:3:FFFF}}\nyakıyormuş."
+    },
+    {
+      "label": "talk16",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}The Hateno Ancient Tech Lab is at the\ntop of this hill. {{5:0}}Mark the smoke pouring\nfrom the chimney, and you'll find it.\nNobody lives there but a weird {{0:3:0000}}old man\nand a strange old lady{{0:3:FFFF}}. {{5:0}}Only the kids in\ntown are foolish enough to go near it.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Hateno Kadim Teknoloji Laboratuvarı bu\ntepenin zirvesindedir. {{5:0}}Bacasından tüten\ndumanı takip edersen kolayca bulursun.\nOrada tuhaf {{0:3:0000}}yaşlı bir adamla garip yaşlı\nbir kadından{{0:3:FFFF}} başka kimse yaşamaz. {{5:0}}Yalnızca\nköyün çocukları yanına yaklaşacak kadar saf."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}What's it look like? {{5:0}}I'm keeping watch\nover the windmills. {{5:0}}My devoted wife and\nI stand guard day and night.\nShe's not here right now, I mean. {{5:0}}It's\nmore of a...time-sharing sort of thing.{{0:4}}My love for her is so powerful that she\nsuggested we take shifts.{{5:0}} That way it\nfeels more special when we're together!",
+      "tr": "{{3:1:0001}}Neye benziyor? {{5:0}}Yel değirmenlerini gözetliyorum.{{5:0}}\nFedakar karımla birlikte gece gündüz\nnöbet tutuyoruz.\nYani şu an kendisi burada değil. {{5:0}}Bizimkisi\ndaha ziyade... dönüşümlü mesai gibi bir şey.{{0:4}}Ona olan aşkım öyle güçlü ki vardiyalı\nçalışmayı kendisi önerdi.{{5:0}} Böylece bir\naraya geldiğimiz anlar çok daha özel oluyor!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}I'm watching the windmills. {{5:0}}They have\nto maintain a steady speed or the\nconsistency of the flour will be off.",
+      "tr": "{{3:1:0001}}Yel değirmenlerini gözetliyorum. {{5:0}}Sabit bir\nhızda dönmeleri şart, yoksa unun kıvamı\nbozulur."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}I saw the {{0:3:0200}}Hateno Ancient Tech Lab\ndirector {{0:3:FFFF}}lighting the {{0:3:0200}}blue flame {{0:3:FFFF}}long\nago, {{3:1:0010}}but I never found out why.\nShe never was one for explaining herself\nto ordinary folks.",
+      "tr": "{{3:1:0001}}Çok eskiden {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı müdürünü{{0:3:FFFF}} {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} yakarken\ngörmüştüm {{3:1:0010}}ama sebebini hiç öğrenemedim.\nSıradan insanlara açıklama yapacak tipte\nbiri değildi zaten."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0009}}Sure, robber man, sure. {{5:0}}You're wasting\nyour time here; we have nothing worth\nstealing.\nMy most valuable possession is my\nwife's boundless love for me.",
+      "tr": "{{3:1:0009}}Tabii sayın soyguncu, tabii. {{5:0}}Burada boşuna\nvakit kaybediyorsun; bizde çalmaya değer\nhiçbir şey yok.\nSahip olduğum en değerli hazine karımın\nbana duyduğu sonsuz sevgidir."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B00}}Be that as it may, I'm in no position to\nshow you around. {{0:4}}{{3:1:0001}}But the {{0:3:0200}}inn{{0:3:FFFF}} is always open. {{5:0}}You might\ntry them.",
+      "tr": "{{3:1:0B00}}Öyle olsa bile sana etrafı gezdirebilecek\ndurumda değilim.{{0:4}}{{3:1:0001}}Ama {{0:3:0200}}han{{0:3:FFFF}} her zaman açıktır. {{5:0}}Oraya bir\nuğrayabilirsin."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}It was once a common sight to see the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}{{5:0}}'s {{0:3:0200}}director {{0:3:FFFF}}go\naround setting the {{0:3:0200}}lanterns{{0:3:FFFF}} alight.",
+      "tr": "{{3:1:0001}}Bir zamanlar {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı{{0:3:FFFF}}{{5:0}} {{0:3:0200}}müdürünü{{0:3:FFFF}} dolaşıp {{0:3:0200}}fenerleri{{0:3:FFFF}}\nyakarken görmek sıradan bir manzaraydı."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}It was once a common sight to see Ms.\nPurah of the {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}{{5:0}}{{0:3:0200}} {{0:3:FFFF}}go\naround setting the {{0:3:0200}}lanterns{{0:3:FFFF}} alight.",
+      "tr": "{{3:1:0001}}Bir zamanlar {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'ndan{{0:3:FFFF}}{{5:0}}{{0:3:0200}} {{0:3:FFFF}}Bayan Purah'yı dolaşıp\n{{0:3:0200}}fenerleri{{0:3:FFFF}} yakarken sık sık görürdük."
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}The {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}'s\ndirector has to be getting up there\nin years by now.",
+      "tr": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}{{0:3:0200}}Hateno Kadim Teknoloji Laboratuvarı'nın{{0:3:FFFF}}\nmüdürü artık yaşını başını epey almış\nolmalı."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B00}}Ms. Purah has to be getting up there\nin years by now.",
+      "tr": "{{3:1:0B00}}Bayan Purah artık yaşını başını epey\nalmış olmalı."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Well hello there, lost boy.",
+      "tr": "{{3:1:0000}}Vay, merhaba kayıp çocuk."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Uh-oh, it's the robber man!{{5:0}} Hide your\njewels and heirlooms!",
+      "tr": "{{3:1:0000}}Eyvah, soyguncu geldi!{{5:0}} Mücevherlerinizi ve\naile yadigarlarınızı saklayın!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Hey there.",
+      "tr": "{{3:1:0000}}Selamlar."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0B00}}So what's your business out of doors\ntonight?{{1:6:03000400050002000003}}",
+      "tr": "{{3:1:0B00}}Peki bu gece vakti dışarıda ne işin var?{{1:6:03000400050002000003}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0B00}}What are you really doing out tonight?{{1:6:03000400050002000003}}",
+      "tr": "{{3:1:0B00}}Bu gece dışarıda gerçekten ne arıyorsun?{{1:6:03000400050002000003}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}Hello and good morning.",
+      "tr": "{{3:1:0000}}Merhaba, günaydın."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}Hello and good day.",
+      "tr": "{{3:1:0000}}Merhaba, iyi günler."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}Hello and good evening.",
+      "tr": "{{3:1:0000}}Merhaba, iyi akşamlar."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0018}}Are you, now. {{5:2}}Well, that's fine. {{5:0}}You seem\nharmless enough.",
+      "tr": "{{3:1:0018}}Öylesin demek. {{5:2}}Eh, pekala. {{5:0}}Zararsız birine\nbenziyorsun."
+    }
+  ]
+}

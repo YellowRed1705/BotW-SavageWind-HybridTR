@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/Npc_OasisStep_B.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0800}}Halt!{{5:2}}\nThis isn't a place someone like you can\nwalk in and out of whenever you like!\nIf you don't want me to skewer you right\nhere, you'd better leave at once!",
+      "tr": "{{3:1:0800}}Dur!{{5:2}}\nBurası senin gibilerin kafasına göre\ngirip çıkabileceği bir yer değil!\nBuracıkta şişe geçirilmek istemiyorsan\nderhal uzaklaş!"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0006}}You've got permission to enter\nthe {{0:3:0200}}chief{{0:3:FFFF}}'s bedroom?!\n\nWho ARE you?",
+      "tr": "{{3:1:0006}}{{0:3:0200}}Şefin{{0:3:FFFF}} yatak odasına girme iznin mi\nvar?!\n\nSen KİMSİN?"
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "So jealous...",
+      "tr": "Çok kıskandım..."
+    }
+  ]
+}

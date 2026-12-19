@@ -1,0 +1,165 @@
+{
+  "file": "EventFlowMsg/Npc_UMiiVillage010.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Phew phew...",
+      "tr": "Uf uf..."
+    },
+    {
+      "label": "near01",
+      "en": "Haah...",
+      "tr": "Haah..."
+    },
+    {
+      "label": "near02",
+      "en": "♪",
+      "tr": "♪"
+    },
+    {
+      "label": "near03",
+      "en": "So...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0000",
+      "en": "What's the matter?",
+      "tr": "Sorun nedir?"
+    },
+    {
+      "label": "0001",
+      "en": "Take care.",
+      "tr": "Kendine iyi bak."
+    },
+    {
+      "label": "0002",
+      "en": "Are you all right?",
+      "tr": "İyi misin?"
+    },
+    {
+      "label": "0003",
+      "en": "Take this.",
+      "tr": "Bunu al."
+    },
+    {
+      "label": "0004",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Good morning.",
+      "tr": "{{3:1:0004}}Günaydın."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}Hello.",
+      "tr": "{{3:1:0004}}Merhaba."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Good evening.",
+      "tr": "{{3:1:0004}}İyi akşamlar."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0006}}You are?",
+      "tr": "{{3:1:0006}}Sen kimsin?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{0:2:5000}}{{3:1:0310}}*sigh*{{5:2}} {{0:3:0000}}At night{{0:3:FFFF}}, I've got to ask Papa for\nadvice again...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0310}}*iç çeker*{{5:2}} {{0:3:0000}}Gece olunca{{0:3:FFFF}} beyime yine akıl\ndanışmam gerekecek...{{0:2:6400}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}Do you need something from me?{{1:8:03002E0055004D0069006900560069006C006C006100670065005F004E00500043003000310030005F0048006500720065000000300055004D0069006900560069006C006C006100670065005F004E00500043003000310030005F004600690072007300740002002A0055004D0069006900560069006C006C006100670065005F004E00500043003000310030005F004F004B00010000000003}}",
+      "tr": "{{3:1:0001}}Benden bir isteğin mi var?{{1:8:03002E0055004D0069006900560069006C006C006100670065005F004E00500043003000310030005F0048006500720065000000300055004D0069006900560069006C006C006100670065005F004E00500043003000310030005F004600690072007300740002002A0055004D0069006900560069006C006C006100670065005F004E00500043003000310030005F004F004B00010000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Yes...",
+      "tr": "{{3:1:0000}}Evet..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{0:2:5000}}{{3:1:0012}}I think I'll go to sleep...{{0:2:6400}}\n\n\n{{3:1:0401}}Oops!{{5:0}} There I go, talking to myself...",
+      "tr": "{{0:2:5000}}{{3:1:0012}}Sanırım artık uyuyacağım...{{0:2:6400}}\n\n\n{{3:1:0401}}Eyvah!{{5:0}} Yine kendi kendime konuşuyorum..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}Our daughter has been in poor health\nlately... My husband believed that moving\nhere could help, so he bought a house.\n{{3:1:0109}}I do like it here... The air is clean. There\naren't too many people... \n\n{{3:1:0001}}Despite my husband's determination, I\nwasn't sure if a move was a good idea...\nbut our daughter is slowly improving.\n{{3:1:0B00}}The only thing left is for her appetite to\nreturn. I'm sure she'd get well faster if\nshe ate more.",
+      "tr": "{{3:1:0001}}Kızımızın sağlığı son zamanlarda pek iyi\ndeğildi... Kocam buraya taşınmanın iyi\ngeleceğine inanıp bir ev satın aldı.\n{{3:1:0109}}Burası gerçekten hoşuma gitti... Havası temiz.\nÇok fazla kalabalık da yok...\n\n{{3:1:0001}}Kocamın kararlılığına rağmen taşınmanın\niyi bir fikir olup olmadığından emin değildim...\nama kızımız yavaş yavaş iyileşiyor.\n{{3:1:0B00}}Geriye bir tek iştahının açılması kaldı.\nDaha çok yese eminim çok daha çabuk\ntoparlanır."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}Yes... {{5:0}}Don't worry yourself.\n\n\n{{3:1:0512}}I only wish that my daughter would eat\nmore and recover her strength...",
+      "tr": "{{3:1:0001}}Evet... {{5:0}}Sen hiç merak etme.\n\n\n{{3:1:0512}}Tek dileğim kızımın daha çok yemek yiyip\nyeniden gücüne kavuşması..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0010}}I'm sorry... {{5:0}}This is a very personal matter.{{5:0}}\nCould you leave, please?",
+      "tr": "{{3:1:0010}}Özür dilerim... {{5:0}}Bu çok özel bir mesele.{{5:0}}\nLütfen bizi yalnız bırakır mısın?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0010}}Our daughter... {{5:0}}The only thing she'll eat\nis {{0:3:0000}}cake{{0:3:FFFF}}.{{5:2}} Can't anything be done?",
+      "tr": "{{3:1:0010}}Kızımız... {{5:0}}Ağzına koyduğu tek şey\n{{0:3:0000}}pasta{{0:3:FFFF}}.{{5:2}} Yapılabilecek hiçbir şey yok mu?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0010}}We've scoured the world, searching for a\ncake that would please her. None have.{{5:0}}\nImagine how much money we've spent...",
+      "tr": "{{3:1:0010}}Hoşuna gidecek bir pasta bulmak için dünyayı\naltüst ettik. Hiçbirini beğenmedi.{{5:0}}\nNe kadar para harcadığımızı bir düşün..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0800}}Papa, excuse me!{{5:2}}\nWhat's more important to you, money or\nour daughter?\n{{3:1:0000}}...I see. If that's the case...\n\n\nEven if I have to sell my soul to a\n{{0:3:0000}}monster{{0:3:FFFF}}{{5:0}}, I'll get my hands on a {{0:3:0000}}cake{{0:3:FFFF}}\nthat can cure our daughter!",
+      "tr": "{{3:1:0800}}Pardon ama bey!{{5:2}}\nSenin için hangisi daha önemli, para mı\nyoksa kızımız mı?\n{{3:1:0000}}...Anlıyorum. Madem durum böyle...\n\n\nRuhumu bir {{0:3:0000}}canavar{{0:3:FFFF}}a{{5:0}} satmam gerekse bile,\nkızımızı iyileştirecek bir {{0:3:0000}}pasta{{0:3:FFFF}} bulacağım!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0900}}You're talking about {{0:3:0000}}monsters {{0:3:FFFF}}now...\n{{5:0}}This is absolutely insane, Mama...",
+      "tr": "{{3:1:0900}}Şimdi de {{0:3:0000}}canavarlar{{0:3:FFFF}}dan bahsediyorsun...\n{{5:0}}Bu tam bir delilik hanım..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0006}}What is...{{5:2}} Is this a {{0:3:0200}}monster cake{{0:3:FFFF}}?\n\n\n{{3:1:0501}}I should give this {{5:0}}to my daughter?{{1:10:040001CD}}",
+      "tr": "{{3:1:0006}}Bu da ne...{{5:2}} Yoksa bu bir {{0:3:0200}}Canavar Pastası{{0:3:FFFF}} mı?\n\n\n{{3:1:0501}}Bunu kızıma mı {{5:0}}vermeliyim?{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0100}}Thank you so much!\n\n\n{{3:1:0000}}That {{0:3:0200}}monster cake{{0:3:FFFF}}...{{5:0}} Our daughter\nwolfed it down with unbelievable gusto.\nIt seems her health has returned to her!\n{{3:1:0004}}I don't even know what to say—I'm just\nso thankful! {{5:1}}Oh, I know. This isn't much,\nbut please take it.",
+      "tr": "{{3:1:0100}}Çok teşekkür ederim!\n\n\n{{3:1:0000}}O {{0:3:0200}}Canavar Pastası{{0:3:FFFF}}...{{5:0}} Kızımız inanılmaz bir\niştahla silip süpürdü.\nGörünüşe göre sağlığına yeniden kavuştu!\n{{3:1:0004}}Ne diyeceğimi bile bilmiyorum, sana öyle\nminnettarım ki! {{5:1}}Aa, buldum. Pek fazla bir şey\ndeğil ama lütfen bunu kabul et."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Could you maybe...{{5:0}}try talking to her\nsome time, as well.",
+      "tr": "{{3:1:0001}}Belki bir ara... {{5:0}}onunla da konuşmayı\ndeneyebilir misin?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0A13}}Ah, {{5:0}}you're...",
+      "tr": "{{3:1:0A13}}Aa, {{5:0}}sen..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}Thank you so much!{{5:2}}\nOh, wow. It's certainly quite pungent...\nPhew.\nI suppose I can't complain about things\nlike that.{{5:0}} If our daughter can get better\nthanks to this cake...",
+      "tr": "{{3:1:0001}}Çok teşekkür ederim!{{5:2}}\nVay canına. Kokusu bayağı keskinmiş...\nUf.\nGerçi böyle şeylerden şikayet edemem.{{5:0}}\nEğer kızımız bu pasta sayesinde iyileşecekse..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}I'll try to get her to eat it right away.",
+      "tr": "{{3:1:0001}}Hemen ona yedirmeyi deneyeceğim."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}I'll wake her up right away and try to get\nher to eat it.",
+      "tr": "{{3:1:0001}}Hemen uyandırıp ona yedirmeyi deneyeceğim."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}Thank you for all of your help.",
+      "tr": "{{3:1:0001}}Tüm yardımların için teşekkür ederim."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "QuestMsg/QL_GanonQuest.msbt",
+  "entries": [
+    {
+      "label": "QL_GanonQuest_Name",
+      "en": "Destroy Ganon",
+      "tr": "Ganon'u Yok Et"
+    },
+    {
+      "label": "QL_GanonQuest_Desc",
+      "en": "The ghost of King Rhoam told you that\nHyrule is on the brink of annihilation.\n\nPrincess Zelda is currently fighting to contain\n{{0:3:0000}}Calamity Ganon{{0:3:FFFF}} inside Hyrule Castle, but her\npower cannot keep him at bay forever.\nEventually, Ganon will regain his full\nstrength and destroy the world.\n\nYour ultimate task is to aid Princess Zelda in\ndefeating Ganon before that can happen.",
+      "tr": "Kral Rhoam'ın hayaleti sana Hyrule'un yok\nolmanın eşiğinde olduğunu söyledi.\n\nPrenses Zelda şu anda Hyrule Kalesi'nin içinde\n{{0:3:0000}}Felaket Ganon'u{{0:3:FFFF}} dizginlemek için savaşıyor,\nancak gücü onu sonsuza dek tutmaya yetmez.\nEr ya da geç Ganon tüm gücüne yeniden kavuşup\ndünyayı yerle bir edecek.\n\nAsıl görevin, bu gerçekleşmeden önce Ganon'u\nalt etmesi için Prenses Zelda'ya yardım etmek."
+    },
+    {
+      "label": "QL_GanonQuest_Finished",
+      "en": "{{0:0:04000600753088304630}}不要？\nガノンの{{0:0:04000800513044305F304430}}形態によってステップを{{0:0:020002008F30}}分けた{{0:0:020004007B304630}}方がいいかも"
+    }
+  ]
+}

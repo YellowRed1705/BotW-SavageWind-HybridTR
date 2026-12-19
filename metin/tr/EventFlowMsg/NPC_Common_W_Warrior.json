@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/NPC_Common_W_Warrior.msbt",
+  "entries": [
+    {
+      "label": "NakedPlayer_00",
+      "en": "{{4:1:11CD}}You're...missing clothes.",
+      "tr": "{{4:1:11CD}}Üstünde... kıyafet yok."
+    },
+    {
+      "label": "NakedPlayer_01",
+      "en": "{{4:1:11CD}}Ugh...",
+      "tr": "{{4:1:11CD}}Of..."
+    },
+    {
+      "label": "NakedPlayer_02",
+      "en": "{{4:1:11CD}}You dare walk unarmored?",
+      "tr": "{{4:1:11CD}}Zırhsız dolaşmaya cüret mi ediyorsun?"
+    },
+    {
+      "label": "TerrorSword_00",
+      "en": "You looking to fight?!",
+      "tr": "Kavga mı arıyorsun?!"
+    },
+    {
+      "label": "TerrorSword_01",
+      "en": "What are you doing?!",
+      "tr": "Ne yapıyorsun?!"
+    },
+    {
+      "label": "TerrorSword_02",
+      "en": "Bring it on!",
+      "tr": "Gel bakalım!"
+    },
+    {
+      "label": "TerrorArrow_00",
+      "en": "What are you doing?!",
+      "tr": "Ne yapıyorsun?!"
+    },
+    {
+      "label": "TerrorArrow_01",
+      "en": "Stop that!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow_02",
+      "en": "Give it your best shot!",
+      "tr": "Elinden geleni ardına koyma!"
+    },
+    {
+      "label": "TerrorBomb_00",
+      "en": "Wh-what are you doing?",
+      "tr": "N-ne yapıyorsun?"
+    },
+    {
+      "label": "TerrorBomb_01",
+      "en": "Ungh!",
+      "tr": "Ugh!"
+    },
+    {
+      "label": "TerrorBomb_02",
+      "en": "What's this?",
+      "tr": "Bu da ne?"
+    },
+    {
+      "label": "TerrorExplosion_00",
+      "en": "Yikes!",
+      "tr": "Eyvah!"
+    },
+    {
+      "label": "TerrorExplosion_01",
+      "en": "Waaah!",
+      "tr": "Vaaah!"
+    },
+    {
+      "label": "TerrorExplosion_02",
+      "en": "Ahhhh!",
+      "tr": "Ahhhh!"
+    },
+    {
+      "label": "TerrorLightning_00",
+      "en": "Yikes!",
+      "tr": "Eyvah!"
+    },
+    {
+      "label": "TerrorLightning_01",
+      "en": "Waaah!",
+      "tr": "Vaaah!"
+    },
+    {
+      "label": "TerrorLightning_02",
+      "en": "Ahhhh!",
+      "tr": "Ahhhh!"
+    },
+    {
+      "label": "TerrorEnemy_00",
+      "en": "Have at you!",
+      "tr": "Al bakalım!"
+    },
+    {
+      "label": "TerrorEnemy_01",
+      "en": "Know your place!",
+      "tr": "Haddini bil!"
+    },
+    {
+      "label": "TerrorEnemy_02",
+      "en": "Come on!",
+      "tr": "Hadi gel!"
+    },
+    {
+      "label": "TerrorGuardian_00",
+      "en": "It's a Guardian!",
+      "tr": "Bu bir Muhafız!"
+    },
+    {
+      "label": "TerrorGuardian_01",
+      "en": "This is bad!",
+      "tr": "Bu kötü!"
+    },
+    {
+      "label": "TerrorGuardian_02",
+      "en": "Gyaah!",
+      "tr": "Aaaah!"
+    },
+    {
+      "label": "TerrorImpulse_00",
+      "en": "Ooooof!",
+      "tr": "Offf!"
+    },
+    {
+      "label": "TerrorImpulse_01",
+      "en": "Waaah!",
+      "tr": "Vaaah!"
+    },
+    {
+      "label": "TerrorImpulse_02",
+      "en": "Ahhhh!",
+      "tr": "Ahhhh!"
+    },
+    {
+      "label": "TerrorFire_00",
+      "en": "Hot!",
+      "tr": "Sıcak!"
+    },
+    {
+      "label": "TerrorFire_01",
+      "en": "Hot! Hot!",
+      "tr": "Sıcak! Sıcak!"
+    },
+    {
+      "label": "TerrorFire_02",
+      "en": "Yikes!",
+      "tr": "Eyvah!"
+    },
+    {
+      "label": "TerrorInsect_00",
+      "en": "Get them away!",
+      "tr": "Uzaklaştır şunları!"
+    },
+    {
+      "label": "TerrorInsect_01",
+      "en": "Hey!",
+      "tr": "Hey!"
+    },
+    {
+      "label": "TerrorInsect_02",
+      "en": "Waaah!",
+      "tr": "Vaaah!"
+    },
+    {
+      "label": "TerrorHorse_00",
+      "en": "Careful!",
+      "tr": "Dikkat!"
+    },
+    {
+      "label": "TerrorHorse_01",
+      "en": "Hey!",
+      "tr": "Hey!"
+    },
+    {
+      "label": "TerrorHorse_02",
+      "en": "Look out!",
+      "tr": "Dikkat et!"
+    },
+    {
+      "label": "TerrorAnimal_00",
+      "en": "Come on!",
+      "tr": "Hadi gel!"
+    },
+    {
+      "label": "TerrorAnimal_01",
+      "en": "Bring it!",
+      "tr": "Gel bakalım!"
+    },
+    {
+      "label": "TerrorAnimal_02",
+      "en": "You pest!",
+      "tr": "Seni baş belası!"
+    },
+    {
+      "label": "ClearTerrorEnemy_00",
+      "en": "Haah...haah...",
+      "tr": "Hah... hah..."
+    },
+    {
+      "label": "ClearTerrorEnemy_01",
+      "en": "Somehow...I made it...",
+      "tr": "Zar zor... kurtuldum..."
+    },
+    {
+      "label": "ClearTerrorEnemy_02",
+      "en": "Phew...",
+      "tr": "Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian_00",
+      "en": "Phew... Safe at last...",
+      "tr": "Oh... Sonunda güvendeyim..."
+    },
+    {
+      "label": "ClearTerrorGuardian_01",
+      "en": "Haah...haah...",
+      "tr": "Hah... hah..."
+    },
+    {
+      "label": "ClearTerrorGuardian_02",
+      "en": "Somehow...I made it...",
+      "tr": "Zar zor... kurtuldum..."
+    }
+  ]
+}

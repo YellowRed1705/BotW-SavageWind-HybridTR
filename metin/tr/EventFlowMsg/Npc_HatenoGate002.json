@@ -1,0 +1,60 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoGate002.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}You here to meet your soul mate too?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Sen de mi ruh eşinle tanışmaya geldin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Aynen öyle."
+    },
+    {
+      "label": "0001",
+      "en": "Huh?",
+      "tr": "Ha?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}Yeah, same.{{0:4}}{{3:1:0000}}There's just one problem...{{0:4}}{{3:1:0900}}Nobody's shown up yet.{{0:4}}I thought this was the \"sweetheart's\npond\" everyone talks about, but maybe\nI'm in the wrong place?",
+      "tr": "{{3:1:0700}}Evet, ben de.{{0:4}}{{3:1:0000}}Tek bir sorun var...{{0:4}}{{3:1:0900}}Henüz kimsecikler gelmedi.{{0:4}}Herkesin dilindeki \"aşıklar göleti\" burası\nsandım ama yanlış yere mi geldim acaba?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0700}}Hey, don't be shy. {{5:0}}I'm here for the same\nreason, after all. {{5:0}}Why else would anyone\ncome all the way out here?\n{{3:1:0000}}To be honest, though, I've been waiting\nfor a pretty long time, and...well...{{0:4}}{{3:1:0900}}Nobody's shown up yet.{{0:4}}I thought this was the \"sweetheart's\npond\" everyone talks about, but maybe\nI'm in the wrong place?",
+      "tr": "{{3:1:0700}}Hey, utanmana gerek yok. {{5:0}}Ne de olsa ben\nde aynı sebeple buradayım. {{5:0}}Yoksa insan ta\nburalara niye gelsin ki?\n{{3:1:0000}}Gerçi dürüst olmak gerekirse epey uzun\nzamandır bekliyorum ve... şey...{{0:4}}{{3:1:0900}}Henüz kimsecikler gelmedi.{{0:4}}Herkesin dilindeki \"aşıklar göleti\" burası\nsandım ama yanlış yere mi geldim acaba?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}Where's that special someone I've been\nwaiting for?{{5:1}} Is this a sign?{{5:0}} Should I put\nmyself out there more?{{1:4:020003000001}}",
+      "tr": "{{3:1:0B00}}Yolunu gözlediğim o özel kişi nerede kaldı?{{5:1}}\nBu bir işaret mi yoksa?{{5:0}} İnsan içine daha mı\nçok karışmalıyım?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Believe in yourself!",
+      "tr": "Kendine inan!"
+    },
+    {
+      "label": "0003",
+      "en": "Try another pond.",
+      "tr": "Başka göleti dene."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Are you trying to cheer me up?{{0:4}}{{3:1:0709}}Because don't worry about me! My mom\nalways said, \"You can do anything you\nput your mind to, Mimos.\"\n{{3:1:0000}}Anyway, what about you? Putting your\nfaith in some silly legend won't make the\nladies come calling!",
+      "tr": "{{3:1:0001}}Moralimi düzeltmeye mi çalışıyorsun?{{0:4}}{{3:1:0709}}Beni hiç merak etme sen! Annem hep,\n\"Aklına koyduğun her şeyi başarabilirsin\nMimos,\" derdi.\n{{3:1:0000}}Neyse, ya sen ne yapacaksın? Saçma bir\nefsaneye bel bağlamakla kızlar kapına\ndizilmez!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Hmm. Hmmmmm...{{0:4}}{{3:1:0A00}}You really think that'll help?{{5:2}}",
+      "tr": "{{3:1:0000}}Hım. Hımmmm...{{0:4}}{{3:1:0A00}}Gerçekten işe yarayacağını düşünüyor musun?{{5:2}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}You must really be hungry for love,\ncoming out here in this weather.",
+      "tr": "{{3:1:0000}}Bu havada buralara kadar geldiğine göre\naşka gerçekten susamış olmalısın."
+    }
+  ]
+}

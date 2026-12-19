@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/Npc_oasis016.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0109}}{{0:3:0200}}Wildberries{{0:3:FFFF}} are amazing! Yeah! Yeah!\nWhen I buried one in the ground...\n\n{{3:1:0700}}{{0:2:7D00}}SHLOOP! SHLOOP! SHLOOP!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0100}}More and more sprouted up, one after\nthe other!\n\n{{3:1:0700}}I think that first {{0:3:0200}}wildberry{{0:3:FFFF}} must have\nbeen a MAGIC {{0:3:0200}}wildberry{{0:3:FFFF}}!",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Yabani meyveler{{0:3:FFFF}} harika! Evet! Evet!\nBir tanesini toprağa gömdüğümde...\n\n{{3:1:0700}}{{0:2:7D00}}FIRT! FIRT! FIRT!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0100}}Peş peşe bir sürü daha filizlendi!\n\n\n{{3:1:0700}}Bence o ilk {{0:3:0200}}yabani meyve{{0:3:FFFF}} kesin\nSİHİRLİ bir {{0:3:0200}}yabani meyveydi{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0109}}{{0:3:0200}}Wildberries{{0:3:FFFF}} are amazing! Yeah! Yeah!\nWhen I buried one in the ground...\n\n{{3:1:0700}}{{0:2:7D00}}SHLOOP! SHLOOP! SHLOOP!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0100}}More and more sprouted up, one after\nthe other!\n\n{{3:1:0700}}I worked so hard to clean up the rubbish\nand make the earth here happy, but...\n\nI think that first {{0:3:0200}}wildberry{{0:3:FFFF}} must have \nbeen a MAGIC {{0:3:0200}}wildberry{{0:3:FFFF}}!",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Yabani meyveler{{0:3:FFFF}} harika! Evet! Evet!\nBir tanesini toprağa gömdüğümde...\n\n{{3:1:0700}}{{0:2:7D00}}FIRT! FIRT! FIRT!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0100}}Peş peşe bir sürü daha filizlendi!\n\n\n{{3:1:0700}}Çöpleri temizleyip toprağı mutlu etmek\niçin çok uğraştım ama...\n\nBence o ilk {{0:3:0200}}yabani meyve{{0:3:FFFF}} kesin\nSİHİRLİ bir {{0:3:0200}}yabani meyveydi{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0709}}Heehee! {{5:0}}I'm still keeping it a secret from\nMama, but I'm growing a fruit\ngarden here!\nThen I can eat all the fruit I want until\nmy tummy gets filled right up!\n\n{{3:1:0B00}}I haven't figured out what I want to\nplant here yet, though...{{5:2}}\n\n{{3:1:0700}}If I grow a lot, I'll share some of it\nwith you, OK?",
+      "tr": "{{3:1:0709}}Hihi! {{5:0}}Annemden hala gizli tutuyorum\nama burada meyve bahçesi yetiştiriyorum!\n\nO zaman karnım şişene kadar istediğim\nkadar meyve yiyebilirim!\n\n{{3:1:0B00}}Gerçi buraya ne dikeceğime hala karar\nveremedim...{{5:2}}\n\n{{3:1:0700}}Çok yetiştirirsem seninle de paylaşırım,\ntamam mı?"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0000}}What's a vai from out of town doing in\na place like this?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Şehir dışından gelen bir vai böyle bir\nyerde ne yapıyor?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0001",
+      "en": "Sightseeing.",
+      "tr": "Etrafı geziyorum."
+    },
+    {
+      "label": "0002",
+      "en": "Whatcha doing here?",
+      "tr": "Burada ne yapıyorsun?"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0800}}Aw, but this is my secret field! You can't\ncome sightseeing here!{{5:2}}\n\n{{3:1:0704}}Oh, but if you want to go sightseeing, I\nknow some good spots for it!\n\nThere's a Goddess Statue near the\nsoutheast gate!\n\nNot many people go there, so Mama says\nit's a good, little-known spot!",
+      "tr": "{{3:1:0800}}Ama burası benim gizli tarlam! Burayı\ngezemezsin!{{5:2}}\n\n{{3:1:0704}}Ah, ama gezmek istiyorsan güzel yerler\nbiliyorum!\n\nGüneydoğu kapısının yanında bir\nTanrıça Heykeli var!\n\nOraya pek kimse gitmez, annem gizli\nkalmış güzel bir yer olduğunu söylüyor!"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0006}}What's up, lady?{{1:4:020001000001}}",
+      "tr": "{{3:1:0006}}Ne haber, abla?{{1:4:020001000001}}"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0000}}Umm... I feel like I told you about this\nalready, but...\n\n{{3:1:0000}}The truth is...\n\n\nI'm growing a secret fruit garden here!{{5:1}}\nBut don't tell anyone—it's a secret.{{5:1}}\nI haven't even told Mama!\n{{3:1:0B00}}I haven't figured out what I want to\nplant yet, though...{{5:2}}\n\n{{3:1:0700}}If I'm able to grow a lot, I'll share some\nof it with you, OK?",
+      "tr": "{{3:1:0000}}Şey... Bunu sana daha önce söylemiştim\nsanki ama...\n\n{{3:1:0000}}Aslında...\n\n\nBurada gizli bir meyve bahçesi yapıyorum!{{5:1}}\nAma kimseye söyleme, bu bir sır.{{5:1}}\nAnneme bile söylemedim!\n{{3:1:0B00}}Gerçi ne dikeceğime hala karar\nveremedim...{{5:2}}\n\n{{3:1:0700}}Çok yetiştirirsem seninle de paylaşırım,\ntamam mı?"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0800}}This is my secret place, you know! You\ncan't do any sightseeing around here!{{5:2}}\n\n{{3:1:0000}}If you want to go sightseeing, why don't\nyou go and visit the Goddess Statue at \nthe southeast gate?\nNot many people go there, so Mama says\nit's a good, little-known spot!",
+      "tr": "{{3:1:0800}}Burası benim gizli yerim! Buralarda\ngezinemezsin!{{5:2}}\n\n{{3:1:0000}}Gezmek istiyorsan güneydoğu kapısındaki\nTanrıça Heykeli'ni ziyaret etsene?\n\nOraya pek kimse gitmez, annem gizli\nkalmış güzel bir yer olduğunu söylüyor!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}Sorry, lady, but I'm in a hurry!\n\n\nSee ya! Sav'orq! ",
+      "tr": "{{3:1:0000}}Üzgünüm abla, acelem var!\n\n\nGörüşürüz! Sav'orq!"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0709}}My mama sells a bunch of fruit! They're\nsuper yummy, so you should buy some,\nvai-from-out-of-town!\nAnyway, sav'orq!",
+      "tr": "{{3:1:0709}}Annem bir sürü meyve satıyor! Hepsi\nçok lezzetli, mutlaka al, şehir dışından\ngelen vai!\nNeyse, sav'orq!"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0709}}My mama sells lots of fruit!\n\n\nThey're all super yummy, so you should\nbuy some, vai-from-out-of-town!\n\n{{3:1:0000}}{{0:2:5000}}But don't tell Mama about the {{0:3:0200}}wildberries{{0:3:FFFF}}, OK?!{{0:2:6400}}",
+      "tr": "{{3:1:0709}}Annem bir sürü meyve satıyor!\n\n\nHepsi çok lezzetli, mutlaka al, şehir\ndışından gelen vai!\n\n{{3:1:0000}}{{0:2:5000}}Ama anneme {{0:3:0200}}yabani meyvelerden{{0:3:FFFF}} sakın\nbahsetme, tamam mı?!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0709}}My mama sells lots of fruit!\n\n\nThey're all super yummy, so how about\nyou try some, vai-from-out-of-town?\n\n{{3:1:0000}}{{0:2:5000}}But don't tell Mama about the {{0:3:0200}}wildberries{{0:3:FFFF}}, OK?!{{0:2:6400}}",
+      "tr": "{{3:1:0709}}Annem bir sürü meyve satıyor!\n\n\nHepsi çok lezzetli, bir denesene, şehir\ndışından gelen vai!\n\n{{3:1:0000}}{{0:2:5000}}Ama anneme {{0:3:0200}}yabani meyvelerden{{0:3:FFFF}} sakın\nbahsetme, tamam mı?!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{0:2:5000}}I'm gonna eat a lot of fruit...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Bir sürü meyve yiyeceğim...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{0:2:5000}}I'm gonna eat a lot of wildberries...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Bir sürü yabani meyve yiyeceğim...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0701}}{{4:1:18CD}}♪Dalia's garden!♪\n♪Dalia's garden!♪",
+      "tr": "{{3:1:0701}}{{4:1:18CD}}♪Dalia'nın bahçesi!♪\n♪Dalia'nın bahçesi!♪"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0701}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0701}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0701}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0701}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0701}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0701}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0A1F}}Ah, my {{0:3:0200}}wildberries{{0:3:FFFF}}!\n\n\n{{3:1:0800}}That's bad! You're bad!\n\n\nAnd bad people get punished! Next time\nyou do something bad, you'll get it!",
+      "tr": "{{3:1:0A1F}}Ah, {{0:3:0200}}yabani meyvelerim{{0:3:FFFF}}!\n\n\n{{3:1:0800}}Bu kötü bir şey! Sen kötüsün!\n\n\nKötüler cezalandırılır! Bir daha kötü\nbir şey yaparsan görürsün gününü!"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0A1F}}AHHH! You did another bad thing!\n\n\n{{3:1:0800}}Bad people get punished!",
+      "tr": "{{3:1:0A1F}}AAAH! Yine kötü bir şey yaptın!\n\n\n{{3:1:0800}}Kötüler cezalandırılır!"
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0709}}Heehee! Berries are great, but money is\neven more great!",
+      "tr": "{{3:1:0709}}Hihi! Meyveler harika ama para ondan\nda harika!"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0B00}}Hmm...{{5:2}} Maybe you don't need to get\npunished after all...\n\n{{3:1:0700}}I can just plant this wildberry and it will\ncome back up like SHLOOP! SHLOOP!\nSHLOOP!",
+      "tr": "{{3:1:0B00}}Hmm...{{5:2}} Belki de cezalandırılmana\ngerek yoktur...\n\n{{3:1:0700}}Bu yabani meyveyi tekrar dikerim,\nFIRT! FIRT! FIRT! diye yeniden çıkar!"
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:071A}}♪Dalia's berries...\nTaste so light and airy...♪",
+      "tr": "{{3:1:071A}}♪Dalia'nın meyveleri...\nTadı pamuk şekeri...♪"
+    }
+  ]
+}

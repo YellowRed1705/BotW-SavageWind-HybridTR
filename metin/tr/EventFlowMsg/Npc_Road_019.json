@@ -1,0 +1,435 @@
+{
+  "file": "EventFlowMsg/Npc_Road_019.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0101}}I'm selling a few things I've picked up\nin my travels.{{5:1}} Doesn't cost to look!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}Yollarda topladığım birkaç şeyi\nsatıyorum.{{5:1}} Bakmak bedava!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0101}}Thanks!{{5:1}} Need anything else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0101}}Sağ olasın!{{5:1}} Başka bir şey lazım mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll take a look.",
+      "tr": "Bir bakayım."
+    },
+    {
+      "label": "0001",
+      "en": "I want to sell.",
+      "tr": "Satmak istiyorum."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0104}}Take care out there.",
+      "tr": "{{3:1:0104}}Kendine dikkat et."
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0104}}Whoof!{{5:0}} That was dangerous!",
+      "tr": "{{3:1:0104}}Vay be!{{5:0}} Tehlikeliydi!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0102}}Nice work, kiddo!{{5:1}} You weren't half bad!{{5:0}}\nYou didn't get too beat up, did you?",
+      "tr": "{{3:1:0102}}Aferin evlat!{{5:1}} Hiç fena değildin!{{5:0}}\nÇok hırpalanmadın, değil mi?"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0700}}For such a young kid, you're pretty\ntough.",
+      "tr": "{{3:1:0700}}Bu kadar genç biri için epey sağlamsın."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0700}}I'd've been monster meat if it weren't\nfor your help.{{5:0}} Thank you.",
+      "tr": "{{3:1:0700}}Yardımın olmasa canavarlara yem\nolmuştum.{{5:0}} Sağ olasın."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:010C}}I owe you my life...",
+      "tr": "{{3:1:010C}}Sana hayatımı borçluyum..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0414}}Wow, kiddo...{{5:0}} You're a lot stronger than\nyou look, aren't you?{{5:1}} You don't have to\nanswer.",
+      "tr": "{{3:1:0414}}Vay canına evlat...{{5:0}} Göründüğünden çok\ndaha güçlüsün, değil mi?{{5:1}} Cevap\nvermene gerek yok."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Is it gone? Did the monster leave? {{5:1}}\nQuick, let's get out of here, while\nwe've got the chance!",
+      "tr": "{{3:1:0900}}Gitti mi? Canavar gitti mi? {{5:1}}\nÇabuk, fırsatımız varken buradan\nuzaklaşalım!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Dang it...{{5:1}} If I were just twenty years\nyounger, I'da showed them what's what!",
+      "tr": "{{3:1:0900}}Tüh be...{{5:1}} Yirmi yaş genç olsaydım\nonlara gününü gösterirdim!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Listen up.{{5:0}} I think we've still got a bit of a\nmonster problem. Maybe it'd be safer if\nwe traveled up higher, along the cliff?",
+      "tr": "{{3:1:032A}}Dinle beni.{{5:0}} Hala biraz canavar derdimiz\nvar gibi. Daha yukarıdan, uçurum\nboyunca gitsek daha mı güvenli olur?"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Mountain climbing really toughened me\nup, back when I was a lad. But fighting\nmonsters? That's a whole nother story.",
+      "tr": "{{3:1:032A}}Gençken dağcılık beni iyice pişirmişti.\nAma canavarlarla dövüşmek? O bambaşka\nbir iş."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}That's it! {{5:1}}I'm out of here!{{5:1}} There's no way\nI'm going toe-to-toe with a {{0:3:0200}}Guardian{{0:3:FFFF}}!",
+      "tr": "{{3:1:0416}}Buraya kadar! {{5:1}}Ben kaçtım!{{5:1}} Bir\n{{0:3:0200}}Muhafız{{0:3:FFFF}} ile kapışacak halim yok!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}This isn't much,{{5:0}} but I want you to have\nit. Go on, take it.",
+      "tr": "{{3:1:0101}}Çok bir şey değil{{5:0}} ama senin olsun\nistiyorum. Hadi, al."
+    },
+    {
+      "label": "Near00",
+      "en": "I love the morning light...",
+      "tr": "Sabah ışığına bayılırım..."
+    },
+    {
+      "label": "Near01",
+      "en": "It's nice and bright out...",
+      "tr": "Dışarısı ne güzel aydınlık..."
+    },
+    {
+      "label": "Near02",
+      "en": "What a bright sunset...",
+      "tr": "Ne parlak bir gün batımı..."
+    },
+    {
+      "label": "Near03",
+      "en": "I'm up past my bedtime...",
+      "tr": "Uyku vaktimi geçirdim..."
+    },
+    {
+      "label": "Near04",
+      "en": "Climbin' is hard in the rain.",
+      "tr": "Yağmurda tırmanmak zor."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}Well? Show me what you got.",
+      "tr": "{{4:1:02CD}}Ee? Göster bakalım neyin var."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "Yeah, I'll buy that. I'll give you... How's\nabout {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}? Is that OK?{{1:4:7C157D150001}}",
+      "tr": "Evet, bunu alırım. Sana... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nvereyim. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Much obliged, kiddo.{{5:0}} Anything else\nyou're fixin' to sell?",
+      "tr": "{{4:1:09CD}}Eyvallah evlat.{{5:0}} Satacağın başka bir\nşey var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Sounds good.{{5:0}} You have anything else\nyou're up for selling?",
+      "tr": "{{4:1:09CD}}Güzel.{{5:0}} Satmak istediğin başka bir\nşey var mı?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:02CD}}Sure thing.{{5:0}} You got anything else\nyou're looking to sell?",
+      "tr": "{{4:1:02CD}}Olur tabii.{{5:0}} Satacağın başka bir\nşeyin var mı?"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}Thanks. You've really helped me out\nhere.{{5:0}} Just let me know if you've got\nanything else to sell.",
+      "tr": "{{4:1:02CD}}Sağ olasın. Çok işime yaradı.{{5:0}} Satacak\nbaşka bir şeyin varsa söyle."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:02CD}}Right, I gotcha.",
+      "tr": "{{4:1:02CD}}Tamam, anladım."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "Yeah, I'll buy whatever you've got.",
+      "tr": "Evet, neyin varsa alırım."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Whatever you've got, I'll buy it. I ain't\ntoo discriminatin' when it comes to\nstocking up.",
+      "tr": "Neyin varsa alırım. Mal toplarken pek\nseçici olmam."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "I'll buy anything you've got, whatever it\nis. If you don't want it, I'm sure I can\nfind someone who does.",
+      "tr": "Neyin varsa alırım, fark etmez. Sen\nistemiyorsan isteyen birini bulurum ben."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "As long as you're sellin', I'm buyin'.",
+      "tr": "Sen sattığın sürece ben alırım."
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "What are you fixin' to buy?",
+      "tr": "Ne almayı düşünüyorsun?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ECD}}Sorry, but I sold you my last one.",
+      "tr": "{{4:1:0ECD}}Kusura bakma, sonuncusunu sana sattım."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0ECD}}I hate to tell you this, kiddo, but...{{5:1}}it looks\nlike you don't have enough rupees.",
+      "tr": "{{4:1:0ECD}}Bunu söylemek istemem evlat ama...{{5:1}}\nyeterli rupin yok gibi."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ECD}}Your inventory's full.{{5:0}} Hard to give you\nanything if you don't make a little space.",
+      "tr": "{{4:1:0ECD}}Çantan dolmuş.{{5:0}} Biraz yer açmazsan\nsana bir şey veremem."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You want to buy that\n{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}?{{1:4:7E157F150001}}",
+      "tr": "Şu {{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}\nalmak mı istiyorsun?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Thanks a heap.",
+      "tr": "{{4:1:02CD}}Çok sağ olasın."
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:02CD}}Thank you kindly.",
+      "tr": "{{4:1:02CD}}Çok teşekkür ederim."
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}You're a good customer, kiddo.",
+      "tr": "{{4:1:09CD}}İyi müşterisin evlat."
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}You're really helping me out.",
+      "tr": "{{4:1:09CD}}Çok makbule geçti."
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}This is my finest stuff.{{5:0}} Ingredients\nguaranteed to give you a boost of vigor\nwhen you're out on the road.",
+      "tr": "{{4:1:02CD}}En iyi mallarım bunlar.{{5:0}} Yoldayken\nsana dinçlik verecek malzemeler."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "And how many are you selling?{{1:5:7C1584157F150002}}",
+      "tr": "Kaç tane satıyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "It's gonna be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, all right?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}I'm sorry.{{5:0}} I'll buy just about anything,\nbut I can't buy that from you.",
+      "tr": "{{4:1:0ECD}}Kusura bakma.{{5:0}} Neredeyse her şeyi\nalırım ama bunu senden alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ECD}}Take your clothes off before you sell\nthem.{{5:2}} That's{{5:0}} a good rule to learn. It'll\nserve you well in life.",
+      "tr": "{{4:1:0ECD}}Kıyafetini satmadan önce üstünden çıkar.{{5:2}}\nBu{{5:0}} hayatta işine yarayacak iyi bir\nkuraldır."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:02CD}}Don't let the weather get you down.\nTell you what, I'll sell you some of my\nspecial reserve stock to cheer you up!",
+      "tr": "{{4:1:02CD}}Hava moralini bozmasın.\nBak ne diyeceğim, keyfin yerine gelsin\ndiye özel zulamdakilerden satayım sana!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "All told, that comes to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}... {{5:0}}\nHow's that do you?{{1:4:7E157F150001}}",
+      "tr": "Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} ediyor... {{5:0}}\nNasıl, uyar mı?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Great. How many you need?{{1:5:7E1583157F150002}}",
+      "tr": "Harika. Kaç tane lazım?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "Just the one?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nDoes that work for you?{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.\nUyar mı sana?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "You want 'em all? Sure thing.{{5:0}}\nThere are {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, which comes to\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Sound good?{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi istiyorsun? Olur tabii.{{5:0}}\n{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane var, toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\neder. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "Sure, I'll be happy to buy them all.{{5:1}} I'll\ngive you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Sound good?{{1:4:7C157D150001}}",
+      "tr": "Tabii, hepsini seve seve alırım.{{5:1}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "And that's the last of 'em.{{5:1}} Thanks for\nbuying, uh, everything?",
+      "tr": "Sonuncusu da gitti.{{5:1}} Şey, her şeyi\naldığın için sağ ol!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "I'm all out of, uh, everything.{{5:1}} If you\nwant, I can show you what I'll be\nreordering.{{1:4:7C157D150001}}",
+      "tr": "Elimde... şey, hiçbir şey kalmadı.{{5:1}}\nİstersen yeniden sipariş edeceklerimi\ngösterebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Alayım."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0002}}Have you ever been to Kakariko Village?{{5:1}}\nThey've got great food and great clothes,\nbut it ain't cheap!",
+      "tr": "{{3:1:0002}}Kakariko Köyü'ne hiç gittin mi?{{5:1}}\nYemekleri de kıyafetleri de harikadır\nama hiç ucuz değildir!"
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0000}}Kakariko Village is a great place if you\nlike good food and fashion. There are\nsome rare finds there, if you've got cash.",
+      "tr": "{{3:1:0000}}Güzel yemek ve giyim seviyorsan\nKakariko Köyü harika yerdir. Paran\nvarsa nadir şeyler bulabilirsin."
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0002}}I got a question for ya,{{5:0}} kiddo.{{5:1}} Are\nyou much of a mountain climber?\n\nI was, back when I was your age.\nNothing gets me going like the sight of\na treacherous cliff, daring me to climb it!",
+      "tr": "{{3:1:0002}}Sana bir sorum var{{5:0}} evlat.{{5:1}} Dağcılıkla\naran nasıl?\n\nSenin yaşındayken ben çok tırmanırdım.\nBeni tırmanmaya davet eden dik bir\nuçurum görmek kadar heyecanlandıran\nbaşka bir şey yoktu!"
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0000}}Take a look at these cliffs. So steep, so\ntreacherous. Back in my day, I wouldn't\nhave hesitated to climb right up 'em.",
+      "tr": "{{3:1:0000}}Şu kayalıklara bak. Ne dik, ne sarp.\nBenim zamanımda gözümü kırpmadan\ntırmanırdım bunlara."
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0004}}{{0:3:0200}}Kakariko Village{{0:3:FFFF}} is just a short jump to\nthe north of the bridge,{{5:0}} but the road to\n{{0:3:0200}}Hateno Village{{0:3:FFFF}}, to the east, is very long.\nYou want my advice,{{5:0}} you'd buy stuff that\nfills you with vigor, you know? Gives you\nthe stamina you need.{{5:1}}\nThat's just if you want my advice.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kakariko Köyü{{0:3:FFFF}} köprünün hemen\nkuzeyinde,{{5:0}} ama doğudaki {{0:3:0200}}Hateno\nKöyü'ne{{0:3:FFFF}} giden yol çok uzundur.\nTavsiyemi istersen,{{5:0}} sana dinçlik ve\ndayanıklılık verecek şeyler al.{{5:1}}\nTabii tavsiyemi istersen."
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{0:3:0200}}{{3:1:0000}}Kakariko Village{{0:3:FFFF}} is just a short jump to\nthe north of the bridge,{{5:0}} but the road to\n{{0:3:0200}}Hateno Village{{0:3:FFFF}}, to the east, is very long.\nYou want my advice,{{5:0}} you'd buy stuff that\nfills you with vigor, you know? Gives you\nthe stamina you need.{{5:1}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}Kakariko Köyü{{0:3:FFFF}} köprünün hemen\nkuzeyinde,{{5:0}} ama doğudaki {{0:3:0200}}Hateno\nKöyü'ne{{0:3:FFFF}} giden yol çok uzundur.\nTavsiyemi istersen,{{5:0}} sana dinçlik ve\ndayanıklılık verecek şeyler al.{{5:1}}"
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0004}}Whenever you feel your stamina starting\nto dip down low, you should chow down\non stamina-boosting foods to fix you up.\nIf you're intent on running around all\nover the place,{{5:0}} you'll want to keep some\nstamina-boosting ingredients on hand.",
+      "tr": "{{3:1:0004}}Dayanıklılığının azaldığını hissettiğin\nan toparlanmak için dayanıklılık artıran\nyemekler yemelisin.\nDört bir yana koşturmaya niyetliysen{{5:0}}\nelinin altında dayanıklılık artıran\nmalzemeler bulundur."
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0000}}Climbing and running are hard work, and\nyou'll want foods that boost your stamina\non-hand to keep you from tuckering out.",
+      "tr": "{{3:1:0000}}Tırmanmak ve koşmak yorucu iştir,\nyorgun düşmemek için elinin altında\ndayanıklılık artıran yemekler bulundur."
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0104}}That girl at the Kakariko Village clothes\nshop is a real cutie-pie,{{5:0}} but she's out of\nmy reach—like a flower on a high peak.{{5:0}}\n{{3:1:0001}}She has a nice {{0:3:0200}}stealth chest guard{{0:3:FFFF}},{{5:0}} but\nit costs a pretty penny. Makes it harder\nfor monsters to find you, she says.{{5:0}}\nAlas, I'm too old for her, and too poor\nfor that outfit...",
+      "tr": "{{3:1:0104}}Kakariko Köyü'ndeki kıyafet dükkanındaki\nkız çok tatlı,{{5:0}} ama bana ulaşılması zor,\nyüksek zirvelerdeki bir çiçek gibi.{{5:0}}\n{{3:1:0001}}Güzel bir {{0:3:0200}}gizlilik göğüslüğü{{0:3:FFFF}} satıyor{{5:0}}\nama epey pahalı. Canavarların seni fark\netmesini zorlaştırıyormuş.{{5:0}}\nNe yazık ki ona yaşlı, o kıyafete de\nfakir kalıyorum..."
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0000}}The stealth chest guard masks your\nmovements and makes it hard for\nmonsters to spot you.\nIt'd come in real handy when I'm on the\nroad,{{5:1}} but at that price, it's out of my\nreach...just like the cutie who sells it.",
+      "tr": "{{3:1:0000}}Gizlilik göğüslüğü hareketlerini gizleyip\ncanavarların seni fark etmesini\nzorlaştırır.\nYollarda çok işime yarardı{{5:1}} ama o fiyata\nulaşamam... tıpkı onu satan o tatlı\nkıza ulaşamadığım gibi."
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0002}}When I was a young lad, I used to use\nDueling Peaks Stable as a base for when\nI'd go mountain climbing.\nIt's the busiest place around these parts.",
+      "tr": "{{3:1:0002}}Gençken dağcılığa çıkacağım zaman\nDüello Zirveleri Ahırı'nı üs olarak\nkullanırdım.\nBuraların en işlek yeridir."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0000}}When I was a young lad, I used to use\nDueling Peaks Stable as a base for when\nI'd go mountain climbing.",
+      "tr": "{{3:1:0000}}Gençken dağcılığa çıkacağım zaman\nDüello Zirveleri Ahırı'nı üs olarak\nkullanırdım."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0002}}We're right near the stable.{{5:0}} I can see by\nthat look in your eyes that even if you\nrest the night, you won't stay for long.\nI know what it's like to hear the sound\nof adventure calling your name.",
+      "tr": "{{3:1:0002}}Ahıra çok yakınız.{{5:0}} Gözlerindeki o\nbakıştan anlıyorum, gece dinlensen bile\nuzun süre kalmazsın.\nMaceranın seni çağıran sesini duymak\nnasıldır bilirim."
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0000}}We're right near the stable. I can't wait\nto rest these old bones.",
+      "tr": "{{3:1:0000}}Ahıra çok yakınız. Şu yaşlı kemiklerimi\ndinlendirmek için sabırsızlanıyorum."
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0004}}If you're looking to head toward\nHateno Village, just cross the bridge\nand head to the east.",
+      "tr": "{{3:1:0004}}Hateno Köyü'ne gideceksen köprüden\ngeçip doğuya doğru devam et."
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0000}}If you're headed for Hateno Village, it's\nover the bridge then to the east. But if\nyou're going by foot, it's quite a trek.",
+      "tr": "{{3:1:0000}}Hateno Köyü'ne gideceksen köprüyü\ngeçip doğuya dön. Ama yürüyerek\ngideceksen epey uzun yoldur."
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0004}}Climbing cliffs is a challenge on a rainy\nday, even for an old hand like me.{{5:1}} Best\nto just wait out the rain on those days.",
+      "tr": "{{3:1:0004}}Yağmurlu günde kayalığa tırmanmak\nbenim gibi eski bir kurt için bile\nzordur.{{5:1}} Yağmurun dinmesini beklemek\nen iyisi."
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0000}}Climbing cliffs is a challenge on a rainy\nday. Just find yourself a place to hole\nup 'til it passes.",
+      "tr": "{{3:1:0000}}Yağmurlu günde kayalığa tırmanmak\nzordur. Yağmur geçene kadar sığınacak\nbir yer bul."
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0B10}}I hear tell of a strange fountain about\nhalfway up the side of the mountain by\nthis village.\n{{3:1:0001}}If you're looking for adventure, go seek\nit out. And why not bring some food for\nthe trip, just to cover your bases?",
+      "tr": "{{3:1:0B10}}Bu köyün yanındaki dağın yarı yolunda\ntuhaf bir pınar olduğunu duydum.\n\n{{3:1:0001}}Macera arıyorsan gidip bir bak. Ne olur\nne olmaz, yanına biraz da yiyecek al."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0000}}I'm real curious about that strange\nfountain. If you decide to check it out,\nmake sure you're prepared for the trip.",
+      "tr": "{{3:1:0000}}Şu tuhaf pınarı çok merak ediyorum.\nGidip bakmaya karar verirsen yolculuğa\nhazırlıklı çık."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}Taking a break, kiddo?{{5:0}} Not a bad idea,\nthat. As a climber myself, I understand\nwhere you're coming from.{{5:0}}\n{{3:1:0B10}}It's not always about pushing your\nstamina to the limit.{{5:0}} But if you DO, I'd\nrecommend a nice stamella shroom. \n{{3:1:0001}}Any food you cook with one of those\nbaked in will give you a surge of vigor.{{5:1}}\nShould be just the boost you need!",
+      "tr": "{{3:1:0000}}Mola mı verdin evlat?{{5:0}} Fena fikir\ndeğil. Bir dağcı olarak halinden\nanlıyorum.{{5:0}}\n{{3:1:0B10}}Her zaman dayanıklılığını sonuna kadar\nzorlamak gerekmez.{{5:0}} Ama zorlarsan da\ngüzel bir dinçlik mantarı öneririm.\n{{3:1:0001}}İçinde ondan pişen her yemek sana\ndinçlik verir.{{5:1}} Tam ihtiyacın olan\ndestek!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0010}}There's some folks who've got what you\nmight call a connection with the rain.\nFollows 'em wherever they go.{{5:1}}\nMe, I've got a connection to the\nmountains. I'd be climbing right now if\nthe weather didn't make it so dangerous.",
+      "tr": "{{3:1:0010}}Bazı insanların yağmurla bağı vardır,\nnereye gitseler peşlerinden gelir.{{5:1}}\nBenimse dağlarla bağım var. Hava bu\nkadar tehlikeli olmasa şu an tırmanıyor\nolurdum."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0010}}I guess I'm stuck until this rain passes...{{5:2}}\n\n\nHey, kiddo, you want to buy some\ningredients that'll give your stamina\na kick?",
+      "tr": "{{3:1:0010}}Yağmur dinene kadar burada mahsur\nkaldım galiba...{{5:2}}\n\n\nHey evlat, dayanıklılığına güç katacak\nbirkaç malzeme almak ister misin?"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/FironeMini_GiantHorse.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Hey there!{{5:1}} It's not every day that I see\nsomeone all the way out here!\n\nWe're doing an ecological study on the\nwild animals in the area.\n\nWe'd heard that there was a {{0:3:0000}}giant horse{{0:3:FFFF}}\nliving in this region.{{5:1}} Apparently it\ncan't be found anywhere else...\nThat was all we needed to hear!\nWe headed this way to investigate\nright away!{{1:10:020001CD}}",
+      "tr": "{{3:1:0102}}Selam!{{5:1}} Buralara kadar gelen birine\nher gün rastlamıyoruz!\n\nBu bölgedeki yaban hayvanları üzerine\nbir ekoloji araştırması yapıyoruz.\n\nBuralarda {{0:3:0000}}dev bir atın{{0:3:FFFF}} yaşadığını\nduyduk.{{5:1}} Anlatılanlara göre başka hiçbir\nyerde bulunmuyormuş...\nBunu duymamız yetti de arttı!\nHemen araştırmak için yola koyulduk!{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}The really big horse in this region is\nlikely part of a rare, local species.\n\nHowever, with all the monsters roaming\naround, {{5:0}}we simply can't go any farther.{{5:1}}\nTo be so close to discovery...{{1:10:030001CD}}",
+      "tr": "{{3:1:0004}}Bu bölgedeki o kocaman at, büyük\nihtimalle buraya özgü nadir bir tür.\n\nAncak etrafta o kadar çok canavar\ndolaşıyor ki{{5:0}} daha ileri gidemiyoruz.{{5:1}}\nKeşfe bu kadar yaklaşmışken...{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B10}}That's right...{{5:0}} There was even a monster\nthat looked quite a lot like a horse...\n\nI approached it, thinking at first that it\nwas the {{0:3:0000}}giant horse{{0:3:FFFF}} we've been looking\nfor,{{5:1}} but... {{5:0}}Oh, it was terrible...\n{{3:1:0000}}Just from looking at you, I'd guess that\nyou're an adventurer, right?\nYou certainly look strong.\nHrm...{{5:1}} Hey, how would you like to go and\ncatch a {{0:3:0000}}giant horse{{0:3:FFFF}} for us?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B10}}Öyle...{{5:0}} Hatta ata çok benzeyen bir\ncanavar bile vardı...\n\nBaşta aradığımız {{0:3:0000}}dev at{{0:3:FFFF}} sanıp yanına\nyaklaştım{{5:1}} ama...{{5:0}} Ah, korkunçtu...\n\n{{3:1:0000}}Görünüşüne bakılırsa maceracısın,\ndeğil mi? Oldukça güçlü duruyorsun.\n\nHmm...{{5:1}} Ne dersin, bizim için gidip\n{{0:3:0000}}dev atı{{0:3:FFFF}} yakalamak ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0606}}Well? What do you say?{{5:0}} Are you willing\nto help us investigate these stories of a\n{{0:3:0000}}giant horse{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0606}}Ee, ne diyorsun?{{5:0}} Şu {{0:3:0000}}dev at{{0:3:FFFF}}\nsöylentilerini araştırmamıza yardım\netmeye var mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0700}}Ah, you're a lifesaver!",
+      "tr": "{{3:1:0700}}Ah, hızır gibi yetiştin!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:030C}}I see. Well... Oh, well, then...{{5:1}}\n\n\nIf you change your mind, come back and\ntalk to me again!",
+      "tr": "{{3:1:030C}}Anladım. Neyse... Sağlık olsun...{{5:1}}\n\n\nFikrini değiştirirsen gelip tekrar\nkonuş benimle!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A00}}That horse...{{5:0}} It's huge...{{5:0}}\n\n\nI've never seen one that big! That is\ndefinitely an endemic species!",
+      "tr": "{{3:1:0A00}}Şu at...{{5:0}} Kocaman...{{5:0}}\n\n\nHayatımda bu kadar büyüğünü görmedim!\nBu kesinlikle bölgeye özgü bir tür!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Sorry, but can I take a good look\nat that horse?{{1:10:040001CD}}",
+      "tr": "{{3:1:0000}}Kusura bakma ama şu ata yakından\nbakabilir miyim?{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}Thanks, I'll be right back.",
+      "tr": "{{3:1:0000}}Sağ olasın, hemen dönüyorum."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0006}}Hrmmm.{{5:2}} This is impressive.{{1:3:3C000000}}",
+      "tr": "{{3:1:0006}}Hmmmm.{{5:2}} Gerçekten etkileyici.{{1:3:3C000000}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:000B}}Ah, hmm.{{5:2}} Quite interesting.{{1:3:5A000000}}",
+      "tr": "{{3:1:000B}}Ah, hmm.{{5:2}} Hayli ilginç.{{1:3:5A000000}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0100}}Wow. With this much info, I can feel my\nspirit for discovery murmuring in\ncontentment.\nIt's definitely different, seeing something\nwith your own eyes rather than just\nreading about it. Thank you!",
+      "tr": "{{3:1:0100}}Vay canına. Bu kadar veriyle içimdeki\nkeşif ruhunun keyiften mırıldandığını\nhissedebiliyorum.\nBir şeyi kitaplardan okumakla kendi\ngözlerinle görmek bambaşka gerçekten.\nÇok teşekkürler!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Hey,{{5:0}} we're out here doing an\necological study on the wildlife of\nthis area.\nSpecifically, we're here to look into\nreports of a giant horse.\n\n{{3:1:0100}}And you brought it right to us!{{5:1}} Thanks\nto you, we were able to meet the giant\nhorse without having to search!",
+      "tr": "{{3:1:0004}}Selam,{{5:0}} biz bu bölgedeki yaban hayatı\nüzerine ekoloji araştırması yapıyoruz.\n\nÖzellikle de dev bir atla ilgili\nsöylentileri incelemek için buradayız.\n\n{{3:1:0100}}Ve sen onu ayağımıza kadar getirdin!{{5:1}}\nSayende aramamıza gerek kalmadan\ndev atla tanışmış olduk!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}This is to thank you for helping with our\ninvestigation!",
+      "tr": "{{3:1:0004}}Araştırmamıza yardım ettiğin için\nteşekkür niyetine bunu kabul et!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0400}}To think that there is actually a horse\nthis big out there. How surprising!",
+      "tr": "{{3:1:0400}}Gerçekten de bu kadar büyük bir at\nvarmış demek. Ne şaşırtıcı!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}How's it going?{{5:0}} Have you made progress\nin studying the {{0:3:0000}}giant horse{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Nasıl gidiyor?{{5:0}} {{0:3:0000}}Dev at{{0:3:FFFF}} araştırmasında\nbir ilerleme var mı?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}They say that the {{0:3:0000}}giant horse{{0:3:FFFF}} lives\naround the {{0:3:0200}}Taobab Grassland{{0:3:FFFF}}... That'd\nbe northwest of here.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Dev atın{{0:3:FFFF}} {{0:3:0200}}Taobab Çayırı{{0:3:FFFF}} civarında\nyaşadığı söyleniyor... Buranın\nkuzeybatısında kalıyor."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Do you think you could catch it and\nbring it back here?{{5:0}} Don't stress out\nover the request, though!",
+      "tr": "{{3:1:0000}}Onu yakalayıp buraya getirebilir\nmisin?{{5:0}} Ama bu iş için kendini fazla\nstrese sokma, tamam mı?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0510}}What do you want at this hour?",
+      "tr": "{{3:1:0510}}Bu saatte ne istiyorsun?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}It's gotten really late.{{5:0}} Why not rest for\nthe night, hmm?",
+      "tr": "{{3:1:0000}}Vakit hayli geç oldu.{{5:0}} Geceyi burada\ndinlenerek geçirmeye ne dersin?"
+    },
+    {
+      "label": "Near00",
+      "en": "So...big...",
+      "tr": "Çok... büyük..."
+    },
+    {
+      "label": "Near01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near02",
+      "en": "Ohhh...",
+      "tr": "Vay be..."
+    },
+    {
+      "label": "Near03",
+      "en": "Hey there!",
+      "tr": "Hey, merhaba!"
+    },
+    {
+      "label": "0000",
+      "en": "Leave it to me.",
+      "tr": "Bana bırak."
+    },
+    {
+      "label": "0001",
+      "en": "I'm not interested.",
+      "tr": "İlgilenmiyorum."
+    },
+    {
+      "label": "0002",
+      "en": "Giant horse?",
+      "tr": "Dev at mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Monsters?",
+      "tr": "Canavarlar mı?"
+    },
+    {
+      "label": "0004",
+      "en": "Go ahead.",
+      "tr": "Buyur, bak."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_001.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:010B}}That was...stupendous. {{5:0}}I suppose I\nshould have expected nothing less.{{5:1}}{{0:4}}No doubt I shall see you again.{{5:0}}\nMay the light illuminate your path.",
+      "tr": "{{3:1:010B}}Bu... olağanüstüydü. {{5:0}}Senden de aşağısı\nbeklenmezdi doğrusu.{{5:1}}{{0:4}}Hiç kuşkusuz yine karşılaşırız.{{5:0}}\nIşık yolunu aydınlatsın."
+    },
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:030D}}Excuse me.{{5:0}}\nI fear I may have gotten carried away.\nNostalgia will do that to a person.{{5:1}}",
+      "tr": "{{3:1:030D}}Bağışla beni.{{5:0}}\nKendimi biraz fazla kaptırdım galiba.\nMazi insana böyle yapıyor işte.{{5:1}}"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What's your problem?!",
+      "tr": "Derdin ne senin?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WHOOOOA!",
+      "tr": "VAAAAAY!"
+    }
+  ]
+}

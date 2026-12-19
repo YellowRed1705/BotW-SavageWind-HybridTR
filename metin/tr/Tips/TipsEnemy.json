@@ -1,0 +1,180 @@
+{
+  "file": "Tips/TipsEnemy.msbt",
+  "entries": [
+    {
+      "label": "EnemyGuardian_00",
+      "en": "Guardians{{0:4}}Guardians are ancient, highly advanced weapons, so items from the\ncurrent age won't deal much damage. Weapons from their own era\nlike ancient arrows are better suited to combat them.",
+      "tr": "Muhafızlar{{0:4}}Muhafızlar son derece gelişmiş kadim silahlardır; bu yüzden günümüzün\nekipmanları onlara pek hasar vermez. Kadim oklar gibi kendi çağlarına\nait silahlar onlarla savaşmak için çok daha etkilidir."
+    },
+    {
+      "label": "EnemyBokoblin_00",
+      "en": "Bokoblins{{0:4}}Without much in the way of clothing to protect them, they tend to\nrun when menaced by bees.",
+      "tr": "Bokoblinler{{0:4}}Üzerlerinde kendilerini koruyacak pek giysi olmadığından,\narıların saldırısına uğradıklarında kaçışırlar."
+    },
+    {
+      "label": "EnemyBokoblin_01",
+      "en": "Bokoblins{{0:4}}These omnivorous monsters enjoy not only meat and fish but also\nfresh fruit.",
+      "tr": "Bokoblinler{{0:4}}Bu hepçil canavarlar yalnızca et ve balığı değil,\ntaze meyveleri de bayılarak yerler."
+    },
+    {
+      "label": "EnemyLizalfos_00",
+      "en": "Lizalfos{{0:4}}As carnivores, they eat meat, fish, and even insects.",
+      "tr": "Lizalfoslar{{0:4}}Etçil olduklarından et, balık ve hatta böcek yerler."
+    },
+    {
+      "label": "EnemyMoriblin_00",
+      "en": "Moblins{{0:4}}These large carnivores require sizable helpings of meat and fish\nto sustain their bulky frames.",
+      "tr": "Moblinler{{0:4}}Bu iri etçil canavarlar, cüsselerini besleyebilmek için\nbol miktarda et ve balığa ihtiyaç duyarlar."
+    },
+    {
+      "label": "EnemyChuchu_00",
+      "en": "Chuchus{{0:4}}They will explode when attacked. Try throwing something at them\nfrom a safe distance.",
+      "tr": "Chuchular{{0:4}}Saldırıya uğradıklarında patlarlar. Onlara güvenli bir mesafeden\nbir şey fırlatmayı dene."
+    },
+    {
+      "label": "Tactics_00",
+      "en": "Stealth Tip{{0:4}}It's harder to hear footsteps when it's raining...making it the\nperfect time to sneak up on some monsters!",
+      "tr": "Gizlilik İpucu{{0:4}}Yağmur yağarken ayak seslerini duymak zorlaşır... Bu da canavarlara\ngizlice yaklaşmak için kusursuz bir fırsattır!"
+    },
+    {
+      "label": "Tactics_01",
+      "en": "Stealth Tip{{0:4}}Crouching in a grassy field makes it harder for monsters and enemies\nto detect you. Keep this in mind if you want to ambush enemies or\navoid fighting altogether.",
+      "tr": "Gizlilik İpucu{{0:4}}Çimenlikte çömelmek canavarların ve düşmanların seni fark etmesini\nzorlaştırır. Pusu kurmak ya da çatışmadan tamamen kaçınmak\nistediğinde bunu aklında tut."
+    },
+    {
+      "label": "Tactics_02",
+      "en": "Critical Hits{{0:4}}Hitting a monster or enemy in the head with an arrow deals double\nthe normal amount of damage.",
+      "tr": "Kritik Vuruşlar{{0:4}}Bir canavarı veya düşmanı okla başından vurmak,\nnormal hasarın iki katını verir."
+    },
+    {
+      "label": "Tactics_03",
+      "en": "Horseback Battles{{0:4}}When fighting on horseback, weapons with reach such as spears and\nbig swords have an advantage over short swords and clubs.",
+      "tr": "At Sırtında Savaş{{0:4}}At sırtında savaşırken mızraklar ve büyük kılıçlar gibi uzun menzilli\nsilahlar, kısa kılıç ve sopalara göre daha avantajlıdır."
+    },
+    {
+      "label": "Tactics_04",
+      "en": "Battle Tip{{0:4}}The difference between winning and losing a battle often comes down\nto strategy. With the right tactics, you may be able to defeat an entire\ngroup of enemies at once.",
+      "tr": "Savaş İpucu{{0:4}}Bir savaşı kazanmakla kaybetmek arasındaki fark çoğu zaman stratejiye\nbağlıdır. Doğru taktikle kalabalık bir düşman grubunu tek seferde\nyenebilirsin."
+    },
+    {
+      "label": "Tactics_05",
+      "en": "Battle Tip{{0:4}}Monsters sometimes leave their weapons lying around their camp.\nSneaking up and stealing these items will make defeating them\nmuch easier!",
+      "tr": "Savaş İpucu{{0:4}}Canavarlar bazen silahlarını kamplarında ortalıkta bırakırlar.\nGizlice yaklaşıp bu silahları çalarsan onları yenmek\nçok daha kolaylaşır!"
+    },
+    {
+      "label": "Tactics_06",
+      "en": "Ice Arrows{{0:4}}If you find yourself surrounded by an overwhelming number of\nenemies, try using ice arrows to freeze them in their tracks.",
+      "tr": "Buz Okları{{0:4}}Kendini kalabalık bir düşman grubunun ortasında bulursan,\nonları oldukları yerde dondurmak için buz oklarını kullanmayı dene."
+    },
+    {
+      "label": "Tactics_07",
+      "en": "Fire Arrows{{0:4}}Use fire arrows to burn dry grass and defeat multiple enemies\nat the same time.",
+      "tr": "Ateş Okları{{0:4}}Kuru otları tutuşturup birden fazla düşmanı aynı anda\nalt etmek için ateş okları kullan."
+    },
+    {
+      "label": "Tactics_08",
+      "en": "Shock Arrows{{0:4}}Shoot shock arrows into water or metallic objects to electrify\nenemies and monsters.",
+      "tr": "Elektrik Okları{{0:4}}Düşmanları ve canavarları elektrikle çarpmak için suya ya da\nmetal nesnelere elektrik oku at."
+    },
+    {
+      "label": "Tactics_09",
+      "en": "Battle Tip{{0:4}}Monsters on the lookout in watchtowers will sound the alarm if they\nspot you. Defeat these foes first before they alert the others.",
+      "tr": "Savaş İpucu{{0:4}}Gözetleme kulelerinde nöbet tutan canavarlar seni görürse alarm verir.\nDiğerlerini uyarmadan önce bu gözcüleri hakla."
+    },
+    {
+      "label": "Tactics_10",
+      "en": "Battle Tip{{0:4}}If an enemy camp has multiple levels, each packed with monsters,\nconsider using the paraglider to sneak your way to the top.",
+      "tr": "Savaş İpucu{{0:4}}Bir düşman kampı canavarlarla dolu birkaç kattan oluşuyorsa,\nPlanör'ü kullanarak en üst kata gizlice süzülmeyi dene."
+    },
+    {
+      "label": "Tactics_11",
+      "en": "Battle Tip{{0:4}}Using Magnesis to toss metal objects into a camp full of monsters\nis a great way to do some damage.",
+      "tr": "Savaş İpucu{{0:4}}Canavarlarla dolu bir kampa Manyetizma ile metal nesneler fırlatmak,\nhasar vermenin harika bir yoludur."
+    },
+    {
+      "label": "Tactics_12",
+      "en": "Battle Tip{{0:4}}Monsters have a harder time detecting you if you press {{1:7:21CD}}\nto crouch and quietly approach them.",
+      "tr": "Savaş İpucu{{0:4}}{{1:7:21CD}} düğmesine basarak çömelip sessizce yaklaşırsan,\ncanavarların seni fark etmesi zorlaşır."
+    },
+    {
+      "label": "Tactics_13",
+      "en": "Battle Tip{{0:4}}Monsters need their beauty rest too. If you see a group of monsters\nsleeping, use that opportunity to sneak-attack them!",
+      "tr": "Savaş İpucu{{0:4}}Canavarların da uykuya ihtiyacı vardır. Uyuyan bir canavar grubu\ngörürsen bu fırsatı değerlendirip gizlice saldır!"
+    },
+    {
+      "label": "Tactics_14",
+      "en": "Bomb Barrels{{0:4}}Shoot a fire arrow into a bomb barrel to make it explode.\nTossing a burning weapon at one works too.",
+      "tr": "Bomba Fıçıları{{0:4}}Bir bomba fıçısını patlatmak için içine ateş oku at.\nYanan bir silah fırlatmak da aynı işi görür."
+    },
+    {
+      "label": "Tactics_15",
+      "en": "Electric Chuchus{{0:4}}When you attack Electric Chuchus, they explode in a burst of sparks.\nUse this to your advantage to shock nearby monsters.",
+      "tr": "Elektrik Chuchuları{{0:4}}Elektrik Chuchularına saldırdığında kıvılcımlar saçarak patlarlar.\nYakındaki canavarları elektrikle çarpmak için bundan faydalan."
+    },
+    {
+      "label": "Tactics_16",
+      "en": "Fire Chuchus{{0:4}}When you attack Fire Chuchus, they explode and start a fire.\nUse this to your advantage to turn up the heat on nearby monsters.",
+      "tr": "Ateş Chuchuları{{0:4}}Ateş Chuchularına saldırdığında patlayıp etrafı ateşe verirler.\nYakındaki canavarları alevler içinde bırakmak için bundan faydalan."
+    },
+    {
+      "label": "Tactics_17",
+      "en": "Ice Chuchus{{0:4}}When you attack Ice Chuchus, they explode in a burst of frost.\nUse this to your advantage to put nearby monsters on ice.",
+      "tr": "Buz Chuchuları{{0:4}}Buz Chuchularına saldırdığında dondurucu bir soğukla patlarlar.\nYakındaki canavarları buz kesmek için bundan faydalan."
+    },
+    {
+      "label": "Tactics_18",
+      "en": "Critical Hits{{0:4}}Weapons that you have no use for are perfect for throwing\nat monsters. If one hits, it will deal double damage.",
+      "tr": "Kritik Vuruşlar{{0:4}}Artık işine yaramayan silahlar canavarlara fırlatmak için birebirdir.\nİsabet ederse iki kat hasar verir."
+    },
+    {
+      "label": "Tactics_19",
+      "en": "Battle Tip{{0:4}}If the foe you're fighting is too powerful, train yourself up! You can\nstart by finding a stronger weapon or collecting Spirit Orbs\nto get more hearts or increase your Stamina Wheel.",
+      "tr": "Savaş İpucu{{0:4}}Karşındaki düşman fazla güçlüyse kendini geliştir! Daha güçlü\nbir silah bulabilir ya da Ruh Küresi toplayarak daha fazla kalp\nkazanıp Dayanıklılık Çarkını büyütebilirsin."
+    },
+    {
+      "label": "Tactics_20",
+      "en": "Electric Lizalfos{{0:4}}If you hit an Electric Lizalfos's horn with an arrow, it will discharge\na massive electric shock.",
+      "tr": "Elektrik Lizalfosları{{0:4}}Bir Elektrik Lizalfosu'nun boynuzunu okla vurursan,\nçevreye şiddetli bir elektrik şoku yayar."
+    },
+    {
+      "label": "Tactics_21",
+      "en": "Horseback Battles{{0:4}}When fighting on horseback, use {{1:7:0FCD}} to focus your attention,\nmaking it easier to aim.",
+      "tr": "At Sırtında Savaş{{0:4}}At sırtında savaşırken {{1:7:0FCD}} ile hedefe odaklanabilir,\nböylece daha kolay nişan alabilirsin."
+    },
+    {
+      "label": "Tactics_22",
+      "en": "Battle Tip{{0:4}}If a monster is hiding behind a shield, you can bat the shield away\nby hitting it with a heavy sword or axe.",
+      "tr": "Savaş İpucu{{0:4}}Bir canavar kalkanının arkasına saklanıyorsa, ağır bir kılıç veya\nbaltayla vurarak kalkanını savurabilirsin."
+    },
+    {
+      "label": "Tactics_23",
+      "en": "Elemental Weaknesses{{0:4}}If you use a fiery attack against an icy enemy, you may defeat it\nin one hit.",
+      "tr": "Element Zayıflıkları{{0:4}}Buz türü bir düşmana ateşli bir saldırı yaparsan,\nonu tek vuruşta alt edebilirsin."
+    },
+    {
+      "label": "Tactics_24",
+      "en": "Elemental Weaknesses{{0:4}}If you use an icy attack against a fiery enemy, you may defeat it\nin one hit.",
+      "tr": "Element Zayıflıkları{{0:4}}Ateş türü bir düşmana buzlu bir saldırı yaparsan,\nonu tek vuruşta alt edebilirsin."
+    },
+    {
+      "label": "Tactics_25",
+      "en": "Perfect Dodge{{0:4}}If you backflip or side hop away from a monster's attack at just the\nright moment, you will be rewarded with a chance to let loose\nwith a flurry of attacks.",
+      "tr": "Kusursuz Kaçınma{{0:4}}Bir canavarın saldırısından tam zamanında geri takla veya yana\nsıçrama ile kaçınırsan, peş peşe seri saldırılar yapma\nfırsatı yakalarsın."
+    },
+    {
+      "label": "Tactics_26",
+      "en": "Perfect Guard{{0:4}}When equipped with a shield, if you press {{1:7:0ACD}} to deflect a monster's\nattack at just the right moment, you will be rewarded with a chance to\ncounter the attack.",
+      "tr": "Kusursuz Savunma{{0:4}}Elinde kalkan varken bir canavarın saldırısını tam zamanında {{1:7:0ACD}} ile\nsavuşturursan, karşı saldırı yapma fırsatı yakalarsın."
+    },
+    {
+      "label": "Tactics_27",
+      "en": "Charged Attack{{0:4}}You can ready a charged attack by holding {{1:7:0DCD}}. Doing so depletes\nyour stamina, so be sure to time your attack carefully.",
+      "tr": "Yüklü Saldırı{{0:4}}{{1:7:0DCD}} düğmesini basılı tutarak yüklü bir saldırı hazırlayabilirsin.\nBu hareket dayanıklılığını tüketir; bu yüzden zamanlamanı iyi ayarla."
+    },
+    {
+      "label": "Tactics_28",
+      "en": "Jump Slash{{0:4}}Perform a jump slash by pressing {{1:7:0DCD}} after jumping or while in the\nair. The shock wave created when you hit the ground can affect\nnearby monsters.",
+      "tr": "Zıplama Saldırısı{{0:4}}Zıpladıktan sonra veya havadayken {{1:7:0DCD}} düğmesine basarak zıplama\nsaldırısı yapabilirsin. Yere indiğinde oluşan şok dalgası\nyakındaki canavarları da etkileyebilir."
+    }
+  ]
+}

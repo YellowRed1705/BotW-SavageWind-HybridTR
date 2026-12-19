@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Oasis_Drug_Challenge.msbt",
+  "entries": [
+    {
+      "label": "QL_Oasis_Drug_Challenge_Name",
+      "en": "An Ice Guy",
+      "tr": "Buz Gibi Bir Adam"
+    },
+    {
+      "label": "QL_Oasis_Drug_Challenge_Desc",
+      "en": "Guy of the Kara Kara Bazaar needs a\n{{0:3:0000}}cooling elixir {{0:3:FFFF}}to beat the heat.\n\nThe medicine is made by combining a {{0:3:0000}}bug with \nchilling effects {{0:3:FFFF}}with {{0:3:0000}}monster parts{{0:3:FFFF}}. You'll find\nthe bug in question in the {{0:3:0000}}cooler parts of the\nGerudo Highlands{{0:3:FFFF}}.",
+      "tr": "Kara Kara Çarşısı'ndan Guy'ın sıcaktan\nkurtulmak için {{0:3:0000}}serinletici bir iksire{{0:3:FFFF}}\nihtiyacı var.\n\nBu ilaç, {{0:3:0000}}serinletici etkili bir böcek{{0:3:FFFF}} ile\n{{0:3:0000}}canavar parçaları{{0:3:FFFF}} birleştirilerek yapılır.\nSöz konusu böceği {{0:3:0000}}Gerudo Yaylaları'nın\nserin bölgelerinde{{0:3:FFFF}} bulabilirsin."
+    },
+    {
+      "label": "QL_Oasis_Drug_Challenge_Finish",
+      "en": "You made a cooling elixir by combining a\nchilling insect with monster parts. Guy\nappreciated what you did for him.\n\nYour knowledge of the ingredients for a\ncooling elixir could come in handy later.",
+      "tr": "Serinletici bir böcekle canavar parçalarını\nbirleştirerek serinletici iksir yaptın. Guy\nonun için yaptıklarına çok minnettar kaldı.\n\nSerinletici iksirin malzemelerini bilmek\nileride işine yarayabilir."
+    }
+  ]
+}

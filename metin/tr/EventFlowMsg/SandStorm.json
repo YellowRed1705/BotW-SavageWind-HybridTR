@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/SandStorm.msbt",
+  "entries": [
+    {
+      "label": "Npc_SmallOasis007_R_001",
+      "en": "{{3:1:0B00}}That sandstorm... They say it stops for\na few hours a day, but it hasn't let up\neven a little since I've been watching.",
+      "tr": "{{3:1:0B00}}Şu kum fırtınası... Günde birkaç saat\ndindiğini söylüyorlar ama ben\nizlediğimden beri hiç hız kesmedi."
+    },
+    {
+      "label": "Npc_SmallOasis007_R_005",
+      "en": "{{3:1:0000}}Rumor has it {{0:3:0000}}an ancient civilization hid a\ntreasure{{0:3:FFFF}} inside that sandstorm.\n\nI've been here for days waiting for the\nstorm to settle down so I can nab it!{{5:2}}\n{{3:1:0B00}}I just hope it wasn't a bad lead...",
+      "tr": "{{3:1:0000}}Söylentiye göre {{0:3:0000}}kadim bir uygarlık o\nkum fırtınasının içine bir hazine\nsaklamış{{0:3:FFFF}}.\nFırtına dinsin de kapayım diye günlerdir\nburada bekliyorum!{{5:2}}\n{{3:1:0B00}}Umarım yanlış bir ipucu değildir..."
+    },
+    {
+      "label": "Npc_SmallOasis007_R_002",
+      "en": "{{0:2:5000}}{{3:1:0000}}Tomorrow will be the day I see this sandstorm swirl\nto a halt... I just know it!{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}Yarın bu kum fırtınasının durduğunu göreceğim...\nBuna adım gibi eminim!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_001",
+      "en": "{{3:1:0000}}A {{0:3:0000}}treasure hidden inside a sandstorm by\nan ancient civilization{{0:3:FFFF}}...\nThe makings of a fine adventure for sure.\n{{3:1:0B00}}They say the sandstorm lets up for a few\nhours each day, but I haven't seen it\nsettle down for even an instant.\nI've had my eyes glued to it all this time.{{5:1}}\nExcept for when I've fallen asleep...",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Kadim bir uygarlığın kum fırtınasına\nsakladığı hazine{{0:3:FFFF}}...\nTam bir macera hikayesi doğrusu.\n{{3:1:0B00}}Kum fırtınasının günde birkaç saat\ndindiği söylenir ama bir an olsun\nsakinleştiğini görmedim.\nBütün bu süre boyunca gözümü ondan\nayırmadım.{{5:1}} Uykuya daldığım anlar\nhariç tabii..."
+    },
+    {
+      "label": "Npc_SmallOasis007_F_008",
+      "en": "{{3:1:0000}}Wait, who did you say you are again?",
+      "tr": "{{3:1:0000}}Dur, sen kimdin demiştin?"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_010",
+      "en": "{{3:1:0000}}An adventure like this has been a lifelong\ndream! You could never understand!",
+      "tr": "{{3:1:0000}}Böyle bir macera ömürlük hayalim benim!\nSen asla anlayamazsın!"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_004",
+      "en": "{{3:1:0000}}A {{0:3:0000}}treasure hidden inside a sandstorm by\nan ancient civilization{{0:3:FFFF}}...\n\nSounds like an adventure just waiting\nto happen.\n\n{{3:1:0B00}}They say the sandstorm lets up for a few\nhours each day, but I haven't seen it\nsettle down for even an instant.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Kadim bir uygarlığın kum fırtınasına\nsakladığı hazine{{0:3:FFFF}}...\n\nKulağa tam bir macera gibi geliyor.\n\n\n{{3:1:0B00}}Kum fırtınasının günde birkaç saat\ndindiği söylenir ama bir an olsun\nsakinleştiğini görmedim.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_002",
+      "en": "{{0:2:5000}}{{3:1:0000}}Tomorrow will be the day I see this sandstorm swirl\nto a halt... I just know it!{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}Yarın bu kum fırtınasının durduğunu göreceğim...\nBuna adım gibi eminim!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_011",
+      "en": "{{3:1:0000}}Not now! You'll distract me!",
+      "tr": "{{3:1:0000}}Şimdi olmaz! Dikkatimi dağıtıyorsun!"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_003",
+      "en": "{{3:1:0006}}Shifty merchants? Sorry, no idea\nwhat you're talking about.\n\nThe only things I'm interested in right\nnow are this sandstorm and the treasure\nhiding inside its...{{5:0}}storming...{{5:0}}sands...",
+      "tr": "{{3:1:0006}}Şüpheli tüccarlar mı? Kusura bakma,\nne dediğin hakkında hiçbir fikrim yok.\n\nŞu an ilgilendiğim tek şey bu kum\nfırtınası ve onun...{{5:0}} fırtınalı...{{5:0}}\nkumlarında saklı hazine..."
+    },
+    {
+      "label": "Npc_SmallOasis007_F_007",
+      "en": "OK, OK, I know I keep asking you this,\nbut...{{5:2}} Who are you?",
+      "tr": "Tamam, tamam, bunu sorup durduğumu\nbiliyorum ama...{{5:2}} Kimsin sen?"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_005",
+      "en": "{{3:1:0B00}}I haven't taken my eyes off this\nsandstorm for days. Except for when\nI've fallen asleep...",
+      "tr": "{{3:1:0B00}}Günlerdir gözümü bu kum fırtınasından\nayırmadım. Uykuya daldığım anlar hariç\ntabii..."
+    },
+    {
+      "label": "Npc_SmallOasis007_F_006",
+      "en": "{{3:1:0000}}And that brings me to my next point!{{5:1}}\n...Who are you?",
+      "tr": "{{3:1:0000}}Bu da beni asıl soruma getiriyor!{{5:1}}\n...Kimsin sen?"
+    },
+    {
+      "label": "Npc_SmallOasis007_F_012",
+      "en": "{{3:1:0413}}Huh?{{5:1}} Did it...{{5:0}}\nDid the sandstorm stop?!\n\n{{3:1:0000}}After all this time watching it...{{5:1}}\nWhy did it just disappear like that?{{5:0}}\nWhat a mystery!",
+      "tr": "{{3:1:0413}}Ha?{{5:1}} Yoksa...{{5:0}}\nKum fırtınası durdu mu?!\n\n{{3:1:0000}}Onca zaman bekledikten sonra...{{5:1}}\nNeden öylece yok oldu ki?{{5:0}}\nNe büyük gizem!"
+    },
+    {
+      "label": "0000",
+      "en": "Any shifty merchants?",
+      "tr": "Şüpheli tüccar gördün mü?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    }
+  ]
+}

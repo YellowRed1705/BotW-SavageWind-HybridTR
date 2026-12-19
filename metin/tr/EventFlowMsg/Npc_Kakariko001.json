@@ -1,0 +1,570 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko001.msbt",
+  "entries": [
+    {
+      "label": "FirstTalk00",
+      "en": "{{3:1:0001}}...So you're finally awake.{{1:0:66000000}}",
+      "tr": "{{3:1:0001}}...Demek nihayet uyandın.{{1:0:66000000}}"
+    },
+    {
+      "label": "FirstTalk01",
+      "en": "{{3:1:0701}}{{1:3:78000000}}It has been quite a long time...Link.\n\n\n{{1:3:C8000000}}I am much older now, but...\nyou remember me, don't you?",
+      "tr": "{{3:1:0701}}{{1:3:78000000}}Çok uzun zaman oldu... Link.\n\n\n{{1:3:C8000000}}Artık çok yaşlandım ama...\nbeni hatırlıyorsun, değil mi?"
+    },
+    {
+      "label": "Anataha00",
+      "en": "{{3:1:0014}}What is the matter?{{5:2}}\n\n\nYou are looking at me as though I am a\nstranger to you. Those eyes... They lack\nthe light of familiarity.\nIt is I, courageous one. Impa.{{5:0}}\nSurely you must at least remember\nthe name Impa?{{5:2}}",
+      "tr": "{{3:1:0014}}Neyin var?{{5:2}}\n\n\nBana sanki bir yabancıymışım gibi\nbakıyorsun. O gözler... Tanıdık bir\nbakışın ışığından eser yok.\nBenim, ey cesur yürekli. Impa.{{5:0}}\nHiç değilse Impa adını hatırlıyorsundur,\ndeğil mi?{{5:2}}"
+    },
+    {
+      "label": "Anataha03",
+      "en": "{{3:1:0A16}}I see... {{5:0}}So you have lost your memory.{{5:2}}\n\n\n{{3:1:0910}}Well, it matters not. {{5:0}}In fact, that may\nactually be a blessing in disguise for\nthe time being.\nDearest Link... {{5:1}}Please come a bit closer.",
+      "tr": "{{3:1:0A16}}Anlıyorum... {{5:0}}Demek hafızanı yitirdin.{{5:2}}\n\n\n{{3:1:0910}}Pekala, zararı yok. {{5:0}}Hatta şimdilik\nböylesi senin için daha bile hayırlı\nolabilir.\nSevgili Link... {{5:1}}Lütfen biraz yaklaş."
+    },
+    {
+      "label": "Anataha06",
+      "en": "{{3:1:080E}}A hundred years ago...{{5:2}}",
+      "tr": "{{3:1:080E}}Yüz yıl önce...{{5:2}}"
+    },
+    {
+      "label": "Anataha07",
+      "en": "{{3:1:0900}}Yes...{{5:0}} A hundred years ago, the kingdom\nof Hyrule was destroyed.\n\nAfter you fell, Princess Zelda's final wish\nwas to place you in a sacred slumber.\n\nAnd then...all alone...{{5:0}} Alone she went\nto face {{0:3:0000}}Ganon{{0:3:FFFF}}.",
+      "tr": "{{3:1:0900}}Evet...{{5:0}} Yüz yıl önce Hyrule Krallığı\nyerle bir oldu.\n\nSen düştükten sonra Prenses Zelda'nın\nson arzusu seni kutsal bir uykuya\nyatırmaktı.\nVe ardından... yapayalnız...{{5:0}} Tek başına\n{{0:3:0000}}Ganon'un{{0:3:FFFF}} karşısına dikildi."
+    },
+    {
+      "label": "Anataha08",
+      "en": "{{3:1:0501}}Before Princess Zelda went to nobly\nmeet her fate...she entrusted me with\n{{0:3:0000}}some words {{0:3:FFFF}}she wished to say to you.\n{{3:1:0000}}I have been waiting 100 years {{5:0}}to\ndeliver the princess's message.",
+      "tr": "{{3:1:0501}}Prenses Zelda kaderini asaletle\nkarşılamaya gitmeden önce... sana\nsöylemek istediği {{0:3:0000}}bazı sözleri{{0:3:FFFF}} bana\nemanet etti.\n{{3:1:0000}}Prensesin mesajını sana iletmek için\ntam 100 yıl {{5:0}}bekledim."
+    },
+    {
+      "label": "Anataha01",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}However!{{0:2:6400}}{{5:2}}",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}Ne var ki!{{0:2:6400}}{{5:2}}"
+    },
+    {
+      "label": "Anataha02",
+      "en": "{{3:1:0001}}These words, which the princess risked\nher life to leave you...{{5:0}} Well, if you are to\nhear them...\n{{3:1:080E}}You must be prepared to risk your life\nas well.{{5:2}}\n\n{{3:1:0901}}But I am afraid that burden {{5:1}}may be too\nmuch to bear while you are still without\nyour memories.\n{{3:1:0000}}I leave the choice to you. When you feel\nyou are ready to receive the princess's\nmessage, return to me.",
+      "tr": "{{3:1:0001}}Prensesin sana bırakmak uğruna canını\nortaya koyduğu bu sözleri...{{5:0}} Eğer\nduymak istiyorsan...\n{{3:1:080E}}Sen de canını ortaya koymaya hazır\nolmalısın.{{5:2}}\n\n{{3:1:0901}}Fakat korkarım hafızan henüz yerine{{5:1}}\ngelmemişken bu yükü taşımak senin için\nçok ağır olabilir.\n{{3:1:0000}}Seçimi sana bırakıyorum. Prensesin\nemanet ettiği sözleri duymaya hazır\nolduğunda yanıma dön."
+    },
+    {
+      "label": "0000",
+      "en": "I am.",
+      "tr": "Hazırım."
+    },
+    {
+      "label": "0002",
+      "en": "I don't know...",
+      "tr": "Bilmiyorum..."
+    },
+    {
+      "label": "hime00",
+      "en": "{{3:1:0709}}Ha!{{5:1}}\n\n\nNot a memory to your name, yet you are\nas intent as ever to charge forward with\nonly courage and justice on your side.\nYou have not changed a bit.\nOnce a hero, always a hero.{{5:1}}",
+      "tr": "{{3:1:0709}}Ha!{{5:1}}\n\n\nGeçmişine dair tek bir anın bile yok;\nyine de yalnızca cesaretin ve adaletinle\natılmaya dünden razısın.\nZerre kadar değişmemişsin.\nKahraman doğan, hep kahraman kalır.{{5:1}}"
+    },
+    {
+      "label": "Sayonara00",
+      "en": "{{3:1:0A18}}Oh? I see...{{5:1}}\n\n\nThere was a time when you would have\nfearlessly charged forward on such a\nchallenge without a moment's hesitation.{{5:2}}\n{{3:1:0000}}Well, it is what it is. In any case, please\nreturn here once your heart remembers\nwhat your mind has forgotten.",
+      "tr": "{{3:1:0A18}}Öyle mi? Anlıyorum...{{5:1}}\n\n\nBir zamanlar böyle bir sınava bir an\nbile tereddüt etmeden, korkusuzca\natılırdın.{{5:2}}\n{{3:1:0000}}Elden ne gelir... Zihnin unutmuş olsa da\nyüreğin gerçeği hatırladığında lütfen\nyeniden buraya dön."
+    },
+    {
+      "label": "Sayonara01",
+      "en": "{{3:1:0709}}I have been waiting for 100 years.{{5:0}}\nNeedless to say, I can certainly wait\na bit longer, if I must.{{5:1}}\nThis is an important decision. You must\nnot make it lightly.{{5:0}} Please take your\ntime thinking it over.{{5:1}}",
+      "tr": "{{3:1:0709}}Tam 100 yıl bekledim.{{5:0}}\nGerekirse biraz daha bekleyebileceğimi\nsöylememe bile gerek yok.{{5:1}}\nBu mühim bir karar; hafife almamalısın.{{5:0}}\nLütfen iyice düşünüp taşın.{{5:1}}"
+    },
+    {
+      "label": "FirstTalk05",
+      "en": "{{3:1:0004}}Very well.{{5:1}}\n\n\nSince you have lost your memory,{{5:0}} I will\nrecount for you all that has happened...{{5:1}}",
+      "tr": "{{3:1:0004}}Pekala.{{5:1}}\n\n\nHafızanı yitirdiğine göre,{{5:0}} olup biten\nher şeyi sana baştan anlatacağım...{{5:1}}"
+    },
+    {
+      "label": "FirstTalk07",
+      "en": "{{3:1:0004}}A hundred years ago...{{5:1}}\n\n\nin preparation for the foretold revival of\nGanon, {{5:1}}we strove to follow the lead of\nour ancestors of 10,000 years prior.{{5:0}}\n{{3:1:0900}}But...in the end...{{5:1}}\n\n\nDespite our best efforts and careful\nplanning, we underestimated his power.\n\n{{3:1:0000}}In order to avoid ever making that grave\nmistake again, {{5:1}}the princess left you\nthese words...",
+      "tr": "{{3:1:0004}}Yüz yıl önce...{{5:1}}\n\n\nGanon'un kehanet edilen dirilişine\nhazırlanırken, {{5:1}}10.000 yıl önceki\natalarımızın izinden gitmeye çalıştık.{{5:0}}\n{{3:1:0900}}Fakat... sonunda...{{5:1}}\n\n\nTüm çabamıza ve titiz hazırlığımıza\nrağmen onun gücünü hafife aldık.\n\n{{3:1:0000}}O vahim hataya bir daha asla düşmemek\niçin, {{5:1}}prenses sana şu sözleri bıraktı..."
+    },
+    {
+      "label": "Kotoba00",
+      "en": "{{3:1:0A16}}{{0:3:0000}}Free the four Divine Beasts{{0:3:FFFF}}.{{5:1}}\nThat is what she said.{{1:4:070006000001}}",
+      "tr": "{{3:1:0A16}}{{0:3:0000}}Dört İlahi Canavar'ı özgür bırak{{0:3:FFFF}}.{{5:1}}\nSöylediği sözler bunlardı.{{1:4:070006000001}}"
+    },
+    {
+      "label": "0007",
+      "en": "Four Divine Beasts?",
+      "tr": "Dört İlahi Canavar mı?"
+    },
+    {
+      "label": "Shinju00",
+      "en": "{{3:1:0000}}The {{0:3:0000}}four Divine Beasts {{0:3:FFFF}}{{5:1}}are the ancient\nSheikah weapons wielded by the four\nChampions who Ganon defeated.\nThe {{0:3:0000}}Divine Beast Vah{{0:3:FFFF}} {{0:3:0000}}Rudania{{0:3:FFFF}},\ncontrolled by {{0:3:0200}}Daruk {{0:3:FFFF}}of the Gorons.{{5:0}}\n\nThe {{0:3:0000}}Divine Beast Vah Medoh{{0:3:FFFF}},\ncontrolled by {{0:3:0200}}Revali {{0:3:FFFF}}of the Rito.{{5:0}}\n\nThe {{0:3:0000}}Divine Beast Vah{{0:3:FFFF}} {{0:3:0000}}Ruta{{0:3:FFFF}},\ncontrolled by {{0:3:0200}}Mipha {{0:3:FFFF}}of the Zora.{{5:0}}\n\nAnd the {{0:3:0000}}Divine Beast Vah{{0:3:FFFF}} {{0:3:0000}}Naboris{{0:3:FFFF}},\ncontrolled by {{0:3:0200}}Urbosa {{0:3:FFFF}}of the Gerudo.{{5:0}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Dört İlahi Canavar{{0:3:FFFF}},{{5:1}} Ganon'un alt ettiği\ndört Şampiyon tarafından kullanılan\nkadim Sheikah silahlarıdır.\n{{0:3:0000}}İlahi Canavar Vah{{0:3:FFFF}} {{0:3:0000}}Rudania{{0:3:FFFF}};\nGoronlardan {{0:3:0200}}Daruk{{0:3:FFFF}} tarafından yönetilirdi.{{5:0}}\n\n{{0:3:0000}}İlahi Canavar Vah Medoh{{0:3:FFFF}};\nRitolardan {{0:3:0200}}Revali{{0:3:FFFF}} tarafından yönetilirdi.{{5:0}}\n\n{{0:3:0000}}İlahi Canavar Vah{{0:3:FFFF}} {{0:3:0000}}Ruta{{0:3:FFFF}};\nZoralardan {{0:3:0200}}Mipha{{0:3:FFFF}} tarafından yönetilirdi.{{5:0}}\n\nVe {{0:3:0000}}İlahi Canavar Vah{{0:3:FFFF}} {{0:3:0000}}Naboris{{0:3:FFFF}};\nGerudolardan {{0:3:0200}}Urbosa{{0:3:FFFF}} tarafından yönetilirdi.{{5:0}}"
+    },
+    {
+      "label": "Shinju01",
+      "en": "{{3:1:0904}}It would be extremely ill-advised to face\n{{0:3:0000}}Ganon {{0:3:FFFF}}without the power of the {{0:3:0200}}Divine\nBeasts{{0:3:FFFF}} to help you...\nYou must infiltrate the {{0:3:0200}}Divine Beasts{{0:3:FFFF}} that\nwere stolen away by {{0:3:0000}}Ganon{{0:3:FFFF}} 100 years\nago and bring them back to our side.\n{{3:1:0000}}More information about these {{0:3:0200}}Divine\nBeasts {{0:3:FFFF}}can be found by locating the\n{{0:3:0000}}four races {{0:3:FFFF}}scattered across Hyrule.",
+      "tr": "{{3:1:0904}}{{0:3:0000}}Ganon'un{{0:3:FFFF}} karşısına {{0:3:0200}}İlahi Canavarlar'ın{{0:3:FFFF}}\ngücü arkanda olmadan çıkmak son derece\nakılsızca olur...\n100 yıl önce {{0:3:0200}}İlahi Canavarlar'ı{{0:3:FFFF}} ele geçiren\n{{0:3:0000}}Ganon'un{{0:3:FFFF}} elinden onları kurtarmak için\niçlerine sızmalı ve safımıza katmalısın.\n{{3:1:0000}}Bu {{0:3:0200}}İlahi Canavarlar{{0:3:FFFF}} hakkında daha fazla\nbilgiyi, Hyrule'un dört bir yanına dağılmış\n{{0:3:0000}}dört halkı{{0:3:FFFF}} bularak edinebilirsin."
+    },
+    {
+      "label": "Shinju02",
+      "en": "{{3:1:0009}}You... You have already found them.\nYes, I can feel their power emanating\nfrom you even now...\n{{3:1:0701}}Ha! It would seem I had no cause\nto worry after all.{{5:1}}",
+      "tr": "{{3:1:0009}}Sen... Onları şimdiden bulmuşsun bile.\nEvet, güçlerinin şu anda dahi senden\nyayıldığını hissedebiliyorum...\n{{3:1:0701}}Ha! Görünüşe göre endişelenmeme\nhiç gerek yokmuş.{{5:1}}"
+    },
+    {
+      "label": "ThirdShinju02",
+      "en": "{{0:3:0200}}{{4:1:02CD}}{{0:3:FFFF}}The {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}will guide you on\nyour way. {{5:1}}You must go where it tells\nyou and meet with each {{0:3:0000}}leader {{0:3:FFFF}}there.",
+      "tr": "{{0:3:0200}}{{4:1:02CD}}{{0:3:FFFF}}{{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} yolculuğunda sana\nrehberlik edecek. {{5:1}}Gösterdiği yerlere\ngitmeli ve her {{0:3:0000}}liderle{{0:3:FFFF}} görüşmelisin."
+    },
+    {
+      "label": "kioku_00",
+      "en": "{{3:1:0011}}...It seems to me that your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}\nis not yet complete.",
+      "tr": "{{3:1:0011}}...Görünüşe göre elindeki {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}}\nhenüz eksiksiz değil."
+    },
+    {
+      "label": "kioku_01",
+      "en": "{{3:1:0000}}The device Princess Zelda left you is\nyour guide {{5:2}}and also your memory.{{5:1}}\n\n{{3:1:0B11}}Now, let's see...{{5:1}}",
+      "tr": "{{3:1:0000}}Prenses Zelda'nın sana bıraktığı bu cihaz\nhem rehberin {{5:2}}hem de hafızandır.{{5:1}}\n\n{{3:1:0B11}}Şimdi bakalım...{{5:1}}"
+    },
+    {
+      "label": "kioku_02",
+      "en": "{{3:1:0000}}Someone at the {{0:3:0000}}research lab in\nHateno Village {{0:3:FFFF}}might be able to\nhelp you...{{1:4:050006000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Hateno Köyü'ndeki araştırma\nlaboratuvarında{{0:3:FFFF}} sana yardım edebilecek\nbiri olabilir...{{1:4:050006000001}}"
+    },
+    {
+      "label": "ThirdKioku02",
+      "en": "{{4:1:02CD}}The location shining on the eastern edge\nis{{0:3:0000}} Hateno Village{{0:3:FFFF}}.{{5:0}}\n\nIt is a small village... {{5:0}}One of the very few\nplaces that avoided suffering significant\ndamage during the Great Calamity.",
+      "tr": "{{4:1:02CD}}Doğu kıyısında parlayan bu yer\n{{0:3:0000}}Hateno Köyü'dür{{0:3:FFFF}}.{{5:0}}\n\nKüçük bir köydür... {{5:0}}Büyük Felaket\nsırasında ağır yıkımdan kurtulabilen\nsayılı yerlerden biridir."
+    },
+    {
+      "label": "ThirdKioku03",
+      "en": "{{3:1:0000}}You are Princess Zelda's only hope...\nand Hyrule's, as well...{{5:1}}\n\n{{3:1:0A01}}You cannot turn back now.{{5:0}}\nFollow your heart and\nseize your destiny!",
+      "tr": "{{3:1:0000}}Prenses Zelda'nın tek umudu sensin...\nHyrule'un da öyle...{{5:1}}\n\n{{3:1:0A01}}Artık geri dönemezsin.{{5:0}}\nYüreğinin sesini dinle ve\nkaderine sahip çık!"
+    },
+    {
+      "label": "FirstTalk02",
+      "en": "{{3:1:0004}}The words that the princess risked her\nlife to impart to you...{{5:0}}I cannot pass them\non to someone who lacks conviction.\nAre you prepared to risk your life\nfor the greater good?{{1:4:000002000001}}",
+      "tr": "{{3:1:0004}}Prensesin sana ulaştırmak uğruna canını\nortaya koyduğu sözleri...{{5:0}} Kararlılıktan\nyoksun birine emanet edemem.\nYüce bir gaye uğruna canını ortaya\nkoymaya hazır mısın?{{1:4:000002000001}}"
+    },
+    {
+      "label": "FirstTalk_consecutive",
+      "en": "{{3:1:0014}}Is something wrong?{{5:1}}\n\n\n{{3:1:0A01}}Do not tell me the steel has slipped from\nyour spine...\n\n{{3:1:0B01}}I realize you have just awoken. I am\nnot suggesting that you must defeat\n{{0:3:0000}}Calamity Ganon{{0:3:FFFF}} right this moment.\n{{3:1:0000}}For now, you should focus on getting\nthat broken {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}fixed.\n\nHurry to the {{0:3:0000}}research lab {{0:3:FFFF}}in\n{{0:3:0000}}Hateno Village{{0:3:FFFF}}.{{1:6:050008000D0006000003}}",
+      "tr": "{{3:1:0014}}Bir sorun mu var?{{5:1}}\n\n\n{{3:1:0A01}}Sakın bana cesaretini yitirdiğini\nsöyleme...\n\n{{3:1:0B01}}Henüz yeni uyandığının farkındayım.\nSenden {{0:3:0000}}Felaket Ganon'u{{0:3:FFFF}} şu dakika\nalt etmeni beklemiyorum.\n{{3:1:0000}}Şimdilik o hasarlı {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}}\nonartmaya odaklanmalısın.\n\nVakit kaybetmeden {{0:3:0000}}Hateno Köyü'ndeki{{0:3:FFFF}}\n{{0:3:0000}}araştırma laboratuvarına{{0:3:FFFF}} git.{{1:6:050008000D0006000003}}"
+    },
+    {
+      "label": "SecondTalk01",
+      "en": "{{3:1:0910}}You're still here?\n\n\n{{3:1:0000}}Princess Zelda gifted that {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}\nto you. {{5:0}}It is the only guide that can lead\nyou to {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}.\nBut you cannot use it to its full potential\nin its present state...",
+      "tr": "{{3:1:0910}}Sen gitmedin mi daha?\n\n\n{{3:1:0000}}O {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}} sana Prenses Zelda\narmağan etti. {{5:0}}Seni {{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}}\ngötürebilecek tek rehber odur.\nFakat mevcut durumuyla gerçek gücünden\ntam anlamıyla yararlanamazsın..."
+    },
+    {
+      "label": "SecondTalk01_ch4",
+      "en": "{{3:1:0000}}Hurry to {{0:3:0000}}Hateno Village{{0:3:FFFF}}.{{1:6:050008000D0006000003}}",
+      "tr": "{{3:1:0000}}Çabuk {{0:3:0000}}Hateno Köyü'ne{{0:3:FFFF}} git.{{1:6:050008000D0006000003}}"
+    },
+    {
+      "label": "SecondTalk01_ch3",
+      "en": "{{3:1:0000}}Hurry to{{0:3:0000}} Hateno Village{{0:3:FFFF}}.{{1:5:05000D0006000002}}",
+      "tr": "{{3:1:0000}}Çabuk {{0:3:0000}}Hateno Köyü'ne{{0:3:FFFF}} git.{{1:5:05000D0006000002}}"
+    },
+    {
+      "label": "Sukuitai00_ch4",
+      "en": "{{3:1:0000}}In any case... If you ever lose\nyour way, simply look to your\n{{0:3:0200}}Sheikah Slate {{0:3:FFFF}}to guide you.{{1:6:050008000D0006000003}}",
+      "tr": "{{3:1:0000}}Her neyse... Yolu şaşıracak olursan,\nsana rehberlik etmesi için elindeki\n{{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} bakman yeterli.{{1:6:050008000D0006000003}}"
+    },
+    {
+      "label": "Sukuitai00_ch3",
+      "en": "{{3:1:0000}}In any case... If you ever lose\nyour way, simply look to your\n{{0:3:0200}}Sheikah Slate {{0:3:FFFF}}to guide you.{{1:5:05000D0006000002}}",
+      "tr": "{{3:1:0000}}Her neyse... Yolu şaşıracak olursan,\nsana rehberlik etmesi için elindeki\n{{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} bakman yeterli.{{1:5:05000D0006000002}}"
+    },
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0011}}You may not remember your last meeting\nwith Ganon,{{5:1}} but it did not end well for\nyou.",
+      "tr": "{{3:1:0011}}Ganon ile son karşılaşmanı hatırlamıyor\nolabilirsin,{{5:1}} fakat senin için hiç iyi\nsonuçlanmamıştı."
+    },
+    {
+      "label": "Talk_00_ch4",
+      "en": "{{3:1:0001}}If you want a different outcome this \ntime around, you'll need to be properly\nequipped.{{1:6:080009000D000A000003}}",
+      "tr": "{{3:1:0001}}Bu kez farklı bir sonuç almak istiyorsan,\niyice donanmış olman gerekecek.{{1:6:080009000D000A000003}}"
+    },
+    {
+      "label": "Talk_00_ch3",
+      "en": "{{3:1:0001}}If you want a different outcome this \ntime around, you'll need to be properly\nequipped.{{1:5:08000D000A000002}}",
+      "tr": "{{3:1:0001}}Bu kez farklı bir sonuç almak istiyorsan,\niyice donanmış olman gerekecek.{{1:5:08000D000A000002}}"
+    },
+    {
+      "label": "Talk_12_ch4",
+      "en": "{{3:1:0001}}All I can do is tell you what took place...\nand so I shall. I will tell you all that\nI know.{{1:6:080009000D000A000003}}",
+      "tr": "{{3:1:0001}}Elimden gelen tek şey yaşananları anlatmak...\nBen de öyle yapacağım. Bildiğim her şeyi\nsana anlatacağım.{{1:6:080009000D000A000003}}"
+    },
+    {
+      "label": "Talk_12_ch3",
+      "en": "{{3:1:0001}}All I can do is tell you what took place...\nand so I shall. I will tell you all that\nI know.{{1:5:08000D000A000002}}",
+      "tr": "{{3:1:0001}}Elimden gelen tek şey yaşananları anlatmak...\nBen de öyle yapacağım. Bildiğim her şeyi\nsana anlatacağım.{{1:5:08000D000A000002}}"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0900}}Though {{0:3:0000}}Ganon{{0:3:FFFF}}'s power is weak, I do not\nknow how much longer the princess\nwill be able to hold out.",
+      "tr": "{{3:1:0900}}{{0:3:0000}}Ganon'un{{0:3:FFFF}} gücü zayıflamış olsa da\nprensesin daha ne kadar dayanabileceğini\nbilemiyorum."
+    },
+    {
+      "label": "Talk_18_ch4",
+      "en": "{{3:1:0000}}The princess...our Zelda...{{5:1}}I leave her life\nin your hands.{{1:6:0B0009000D000A000003}}",
+      "tr": "{{3:1:0000}}Prensesi... bizim Zelda'mızı...{{5:1}} Onun\nhayatını senin ellerine emanet ediyorum.{{1:6:0B0009000D000A000003}}"
+    },
+    {
+      "label": "Talk_18_ch3",
+      "en": "{{3:1:0000}}The princess...our Zelda...{{5:1}}I leave her life\nin your hands.{{1:5:0B000D000A000002}}",
+      "tr": "{{3:1:0000}}Prensesi... bizim Zelda'mızı...{{5:1}} Onun\nhayatını senin ellerine emanet ediyorum.{{1:5:0B000D000A000002}}"
+    },
+    {
+      "label": "Talk_19_ch4",
+      "en": "{{3:1:0000}}You should have everything you need to\nconfront Ganon.{{5:1}} I leave the princess's\nlife in your hands.{{1:6:0B0009000D000A000003}}",
+      "tr": "{{3:1:0000}}Ganon'un karşısına çıkmak için gereken\nher şeye sahipsin.{{5:1}} Prensesin hayatını\nsenin ellerine emanet ediyorum.{{1:6:0B0009000D000A000003}}"
+    },
+    {
+      "label": "Talk_19_ch3",
+      "en": "{{3:1:0000}}You should have everything you need to\nconfront Ganon.{{5:1}} I leave the princess's\nlife in your hands.{{1:5:0B000D000A000002}}",
+      "tr": "{{3:1:0000}}Ganon'un karşısına çıkmak için gereken\nher şeye sahipsin.{{5:1}} Prensesin hayatını\nsenin ellerine emanet ediyorum.{{1:5:0B000D000A000002}}"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0900}}Paya has been like that ever since the\n{{0:3:0200}}Sheikah heirloom {{0:3:FFFF}}was stolen... {{5:0}}To think\nthat it would be taken, just like that.\n{{3:1:0B00}}We would like your help, of course,\nbut we understand you have an\nimportant mission to complete.",
+      "tr": "{{3:1:0900}}Paya, {{0:3:0200}}Sheikah yadigarı{{0:3:FFFF}} çalındığından beri\nbu durumda... {{5:0}}Böyle bir anda çalınıp\ngideceği kimin aklına gelirdi.\n{{3:1:0B00}}Yardımını elbette isteriz ama tamamlaman\ngereken çok mühim bir görevin olduğunu\nbiliyoruz."
+    },
+    {
+      "label": "Talk_20_ch4a",
+      "en": "{{3:1:0000}}I am only here to help guide you to\nthe princess...{{1:6:080009000D000A000003}}",
+      "tr": "{{3:1:0000}}Ben yalnızca prensese giden yolda sana\nrehberlik etmek için buradayım...{{1:6:080009000D000A000003}}"
+    },
+    {
+      "label": "Talk_20_ch3a",
+      "en": "{{3:1:0000}}I am only here to help guide you to\nthe princess...{{1:5:08000D000A000002}}",
+      "tr": "{{3:1:0000}}Ben yalnızca prensese giden yolda sana\nrehberlik etmek için buradayım...{{1:5:08000D000A000002}}"
+    },
+    {
+      "label": "Talk_20_ch4b",
+      "en": "{{3:1:0000}}I am only here to help guide you to\nthe princess...{{1:6:0B0009000D000A000003}}",
+      "tr": "{{3:1:0000}}Ben yalnızca prensese giden yolda sana\nrehberlik etmek için buradayım...{{1:6:0B0009000D000A000003}}"
+    },
+    {
+      "label": "Talk_20_ch3b",
+      "en": "{{3:1:0000}}I am only here to help guide you to\nthe princess...{{1:5:0B000D000A000002}}",
+      "tr": "{{3:1:0000}}Ben yalnızca prensese giden yolda sana\nrehberlik etmek için buradayım...{{1:5:0B000D000A000002}}"
+    },
+    {
+      "label": "0005",
+      "en": "Hateno Village?",
+      "tr": "Hateno Köyü mü?"
+    },
+    {
+      "label": "0008",
+      "en": "Four Divine Beasts?",
+      "tr": "Dört İlahi Canavar mı?"
+    },
+    {
+      "label": "0009",
+      "en": "My memories?",
+      "tr": "Anılarım mı?"
+    },
+    {
+      "label": "0013",
+      "en": "10,000 years ago?",
+      "tr": "10.000 yıl önce mi?"
+    },
+    {
+      "label": "0011",
+      "en": "Where should I go?",
+      "tr": "Nereye gitmeliyim?"
+    },
+    {
+      "label": "0006",
+      "en": "Understood.",
+      "tr": "Anlaşıldı."
+    },
+    {
+      "label": "0010",
+      "en": "I won't fail.",
+      "tr": "Başarısız olmam."
+    },
+    {
+      "label": "FirstTalk06",
+      "en": "{{3:1:0000}}Very well.{{5:1}} Since you lost your memory,{{5:0}}\nI will gladly tell you as many times as\nyou need me to.",
+      "tr": "{{3:1:0000}}Pekala.{{5:1}} Hafızanı yitirdiğine göre,{{5:0}}\nihtiyaç duyduğun her seferinde sana\nmemnuniyetle anlatırım."
+    },
+    {
+      "label": "FirstTalk08",
+      "en": "{{3:1:0010}}A hundred years ago...{{5:1}}\n\n\nin preparation for the foretold revival of\n{{0:3:0000}}Ganon{{0:3:FFFF}}, {{5:1}}we strove to follow the lead of\nour ancestors of 10,000 years prior.{{5:0}}\n{{3:1:0900}}But...in the end...{{5:1}}\n\n\nDespite our best efforts and careful\nplanning, we underestimated his power.\n\n{{3:1:0000}}We must never again make that mistake.\nThe {{0:3:0200}}princess {{0:3:FFFF}}has left the future of Hyrule\nin your hands.",
+      "tr": "{{3:1:0010}}Yüz yıl önce...{{5:1}}\n\n\n{{0:3:0000}}Ganon'un{{0:3:FFFF}} kehanet edilen dirilişine\nhazırlanırken, {{5:1}}10.000 yıl önceki\natalarımızın izinden gitmeye çalıştık.{{5:0}}\n{{3:1:0900}}Fakat... sonunda...{{5:1}}\n\n\nTüm çabamıza ve titiz hazırlığımıza\nrağmen onun gücünü hafife aldık.\n\n{{3:1:0000}}O hataya bir daha asla düşmemeliyiz.\n{{0:3:0200}}Prenses{{0:3:FFFF}}, Hyrule'un geleceğini senin\nellerine emanet etti."
+    },
+    {
+      "label": "ChottoMatte00",
+      "en": "{{3:1:0904}}Princess Zelda is fighting {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}\nall alone.{{5:1}}\n\n{{3:1:0801}}You are the only one who can save her—\nthe only one who can save Hyrule.\nNow go. You must!",
+      "tr": "{{3:1:0904}}Prenses Zelda, {{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} karşı\nyapayalnız savaşıyor.{{5:1}}\n\n{{3:1:0801}}Onu kurtarabilecek tek kişi sensin -\nHyrule'u kurtarabilecek tek kişi de!\nŞimdi git. Gitmelisin!"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0000}}Princess Zelda's memories are your\nmemories as well.{{5:0}}\n\n{{3:1:0B11}}Visit the locations chronicled by the\n{{0:3:0000}}Camera{{0:3:FFFF}}, and you may be able to\nrecover bits of your memory.\n{{3:1:0000}}Once you have visited all of\nthe locations, return to me.",
+      "tr": "{{3:1:0000}}Prenses Zelda'nın anıları aynı zamanda\nsenin de anılarındır.{{5:0}}\n\n{{3:1:0B11}}{{0:3:0000}}Kamera{{0:3:FFFF}} ile kaydedilen yerleri ziyaret\nedersen, hafızanın bir kısmını geri\nkazanabilirsin.\n{{3:1:0000}}Tüm o yerleri ziyaret ettiğinde\nyanıma dön."
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0000}}Princess Zelda's memories {{5:1}}are your\nmemories as well.\n\n{{3:1:0B11}}Visit the locations chronicled by the\n{{0:3:0000}}Camera{{0:3:FFFF}}, and you may be able to\nrecover bits of your memory.\n{{3:1:0000}}If you manage to visit even one of\nthose locations...come back and\nsee me.\n{{3:1:010B}}After all, there is still something I wish\nto give you.",
+      "tr": "{{3:1:0000}}Prenses Zelda'nın anıları {{5:1}}aynı zamanda\nsenin de anılarındır.\n\n{{3:1:0B11}}{{0:3:0000}}Kamera{{0:3:FFFF}} ile kaydedilen yerleri ziyaret\nedersen, hafızanın bir kısmını geri\nkazanabilirsin.\n{{3:1:0000}}O yerlerden tek bir tanesini bile ziyaret\netmeyi başarırsan... yanıma gelip\nbeni gör.\n{{3:1:010B}}Ne de olsa sana vermek istediğim bir şey\ndaha var."
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0000}}Princess Zelda's memories {{5:1}}are your\nmemories as well.\n\nEven if you do not remember,\nyou must surely feel something\nstirring in your heart...",
+      "tr": "{{3:1:0000}}Prenses Zelda'nın anıları {{5:1}}aynı zamanda\nsenin de anılarındır.\n\nHatırlamasan bile yüreğinde bir şeylerin\nkıpırdandığını mutlaka hissediyorsundur..."
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0000}}The final location of Princess Zelda's\nlost memories...\n\n{{3:1:0911}}Even I do not know where it is.\n\n\n{{3:1:0000}}But although you do not remember,\nyou spent much time with the princess.\nI have faith you will find it somehow.",
+      "tr": "{{3:1:0000}}Prenses Zelda'nın kayıp anılarındaki\nson yer...\n\n{{3:1:0911}}Neresi olduğunu ben dahi bilmiyorum.\n\n\n{{3:1:0000}}Fakat hatırlamasan da prensesle çok\nvakit geçirdin. Bir yolunu bulup orayı\nkeşfedeceğine inancım tam."
+    },
+    {
+      "label": "Connective_CarryingBlueFireEXMini",
+      "en": "{{3:1:0001}}I apologize... {{5:2}}It seems I strayed from\nthe topic at hand.",
+      "tr": "{{3:1:0001}}Bağışla... {{5:2}}Görünüşe göre asıl konudan\nuzaklaştım."
+    },
+    {
+      "label": "CarryingBlueFireEXMini02",
+      "en": "{{3:1:0018}}Huh...{{5:1}}\n\n\n{{3:1:0701}}I heard Purah was giving you the\nrunaround, but you seem just fine.",
+      "tr": "{{3:1:0018}}Hmm...{{5:1}}\n\n\n{{3:1:0701}}Purah'nın seni bir hayli koşturduğunu\nduydum ama gayet iyi görünüyorsun."
+    },
+    {
+      "label": "CarryingBlueFireEXMini03",
+      "en": "{{3:1:0000}}Now then...{{5:1}} Let me see.",
+      "tr": "{{3:1:0000}}Pekala...{{5:1}} Bir bakalım."
+    },
+    {
+      "label": "CarryingBlueFireEXMini05",
+      "en": "{{3:1:0A16}}Aha!{{5:1}} This is, without a doubt, the {{0:3:0000}}Camera{{0:3:FFFF}}\nthat Princess Zelda used 100 years ago.",
+      "tr": "{{3:1:0A16}}Aha!{{5:1}} Hiç şüphe yok ki bu, Prenses\nZelda'nın 100 yıl önce kullandığı {{0:3:0000}}Kamera{{0:3:FFFF}}."
+    },
+    {
+      "label": "CarryingBlueFireEXMini06",
+      "en": "{{3:1:0B01}}...{{5:1}}\n\n\n{{3:1:0118}}It could be that if you visit the locations\nwithin those {{0:3:0000}}pictures{{0:3:FFFF}}, {{5:1}}you will be able\nto restore some of your lost memories.",
+      "tr": "{{3:1:0B01}}...{{5:1}}\n\n\n{{3:1:0118}}O {{0:3:0000}}resimlerdeki{{0:3:FFFF}} yerleri ziyaret edersen,{{5:1}}\nyitirdiğin anılarının bir kısmını geri\nkazanabilirsin."
+    },
+    {
+      "label": "Shinju4",
+      "en": "{{3:1:0000}}Come back here once you have tried\ngoing to at least one of those locations.\n\n{{3:1:010B}}There is something I wish to give to you.",
+      "tr": "{{3:1:0000}}O yerlerden en az birine gitmeyi\ndenedikten sonra buraya dön.\n\n{{3:1:010B}}Sana vermek istediğim bir şey var."
+    },
+    {
+      "label": "Connective_Find_4Relic_One",
+      "en": "{{3:1:0000}}I am curious how your adventure is\ngoing so far...",
+      "tr": "{{3:1:0000}}Yolculuğunun şimdiye dek nasıl gittiğini\nmerak ediyorum..."
+    },
+    {
+      "label": "Shinju_01",
+      "en": "{{3:1:0118}}Ha! I see...",
+      "tr": "{{3:1:0118}}Ha! Demek öyle..."
+    },
+    {
+      "label": "Shinju_02_Wind",
+      "en": "{{3:1:0000}}So, you've gained the {{0:3:0000}}power of Revali{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Demek {{0:3:0000}}Revali'nin gücünü{{0:3:FFFF}} kazandın."
+    },
+    {
+      "label": "Shinju_02_Electric",
+      "en": "{{3:1:0000}}So, you've gained the {{0:3:0000}}power of Urbosa{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Demek {{0:3:0000}}Urbosa'nın gücünü{{0:3:FFFF}} kazandın."
+    },
+    {
+      "label": "Shinju_02_Water",
+      "en": "{{3:1:0000}}So, you've gained the {{0:3:0000}}power of Mipha{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Demek {{0:3:0000}}Mipha'nın gücünü{{0:3:FFFF}} kazandın."
+    },
+    {
+      "label": "Shinju_02_Fire",
+      "en": "{{3:1:0000}}So, you've gained the {{0:3:0000}}power of Daruk{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Demek {{0:3:0000}}Daruk'un gücünü{{0:3:FFFF}} kazandın."
+    },
+    {
+      "label": "Shinju_03",
+      "en": "{{3:1:0B17}}I thank you for freeing one of the\n{{0:3:0200}}Divine Beasts{{0:3:FFFF}} from{{0:3:0000}} Calamity Ganon{{0:3:FFFF}}'s\ncontrol... But there are others still.",
+      "tr": "{{3:1:0B17}}{{0:3:0200}}İlahi Canavarlar'dan{{0:3:FFFF}} birini {{0:3:0000}}Felaket Ganon'un{{0:3:FFFF}}\nhakimiyetinden kurtardığın için minnettarım...\nFakat geride kurtarılacak diğerleri var."
+    },
+    {
+      "label": "Shinju_04_Wind",
+      "en": "{{3:1:0000}}{{0:3:0000}}Revali's power{{0:3:FFFF}} is that of wind.\nIt will prove to be most useful.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Revali'nin gücü{{0:3:FFFF}} rüzgara hükmeder.\nFazlasıyla işine yarayacaktır."
+    },
+    {
+      "label": "Shinju_04_Electric",
+      "en": "{{3:1:0000}}{{0:3:0000}}Urbosa's power{{0:3:FFFF}} is that of lightning.\nIt will help you put evil in its place.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Urbosa'nın gücü{{0:3:FFFF}} yıldırıma hükmeder.\nKötülüğe haddini bildirmene yardım eder."
+    },
+    {
+      "label": "Shinju_04_Water",
+      "en": "{{3:1:0000}}{{0:3:0000}}Mipha's power{{0:3:FFFF}} is that of healing.\nIt will aid you when your strength\nhas been exhausted.{{5:1}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Mipha'nın gücü{{0:3:FFFF}} şifa bahşeder.\nGücün tükendiğinde imdadına\nyetişecektir.{{5:1}}"
+    },
+    {
+      "label": "Shinju_04_Fire",
+      "en": "{{0:3:0000}}{{3:1:0000}}Daruk's power{{0:3:FFFF}} is that of defense.\nIt will protect you from evil.{{5:1}}",
+      "tr": "{{0:3:0000}}{{3:1:0000}}Daruk'un gücü{{0:3:FFFF}} savunma sağlar.\nSeni kötülükten koruyacaktır.{{5:1}}"
+    },
+    {
+      "label": "Shinju_05_Wind",
+      "en": "{{3:1:0000}}Still, the {{0:3:0000}}Divine Beast{{0:3:FFFF}} {{0:3:0000}}Vah Medoh{{0:3:FFFF}}\nremains. That one was controlled\nby Revali of the Rito.",
+      "tr": "{{3:1:0000}}Geriye {{0:3:0000}}İlahi Canavar{{0:3:FFFF}} {{0:3:0000}}Vah Medoh{{0:3:FFFF}} kaldı.\nOnu Ritolardan Revali yönetirdi."
+    },
+    {
+      "label": "Shinju_05_noko_Electric",
+      "en": "{{3:1:0000}}Still, the {{0:3:0000}}Divine Beast{{0:3:FFFF}} {{0:3:0000}}Vah Naboris{{0:3:FFFF}}\nremains. That one was controlled\nby Urbosa of the Gerudo.",
+      "tr": "{{3:1:0000}}Geriye {{0:3:0000}}İlahi Canavar{{0:3:FFFF}} {{0:3:0000}}Vah Naboris{{0:3:FFFF}} kaldı.\nOnu Gerudolardan Urbosa yönetirdi."
+    },
+    {
+      "label": "Shinju_05_Electric",
+      "en": "{{3:1:0000}}{{0:3:0000}}Divine Beast Vah Naboris{{0:3:FFFF}} also remains.\nThat one was controlled by Urbosa\nof the Gerudo.",
+      "tr": "{{3:1:0000}}Ayrıca {{0:3:0000}}İlahi Canavar Vah Naboris{{0:3:FFFF}} de\nduruyor. Onu Gerudolardan Urbosa\nyönetirdi."
+    },
+    {
+      "label": "Shinju_05_noko_Water",
+      "en": "{{3:1:0000}}Still, the {{0:3:0000}}Divine Beast{{0:3:FFFF}} {{0:3:0000}}Vah Ruta {{0:3:FFFF}}remains.\nThat one was controlled by Mipha\nof the Zora.",
+      "tr": "{{3:1:0000}}Geriye {{0:3:0000}}İlahi Canavar{{0:3:FFFF}} {{0:3:0000}}Vah Ruta{{0:3:FFFF}} kaldı.\nOnu Zoralardan Mipha yönetirdi."
+    },
+    {
+      "label": "Shinju_05_Water",
+      "en": "{{3:1:0000}}{{0:3:0000}}Divine Beast Vah Ruta{{0:3:FFFF}} also remains.\nThat one was controlled by Mipha\nof the Zora.",
+      "tr": "{{3:1:0000}}Ayrıca {{0:3:0000}}İlahi Canavar Vah Ruta{{0:3:FFFF}} da\nduruyor. Onu Zoralardan Mipha\nyönetirdi."
+    },
+    {
+      "label": "Shinju_05_noko_Fire",
+      "en": "{{3:1:0000}}Still, the {{0:3:0000}}Divine Beast{{0:3:FFFF}} {{0:3:0000}}Vah Rudania{{0:3:FFFF}}\nremains. That one was controlled\nby Daruk of the Gorons.",
+      "tr": "{{3:1:0000}}Geriye {{0:3:0000}}İlahi Canavar{{0:3:FFFF}} {{0:3:0000}}Vah Rudania{{0:3:FFFF}} kaldı.\nOnu Goronlardan Daruk yönetirdi."
+    },
+    {
+      "label": "Shinju_05_Fire",
+      "en": "{{3:1:0000}}{{0:3:0000}}Divine Beast Vah Rudania{{0:3:FFFF}} also remains.\nThat one was controlled by Daruk\nof the Gorons.",
+      "tr": "{{3:1:0000}}Ayrıca {{0:3:0000}}İlahi Canavar Vah Rudania{{0:3:FFFF}} da\nduruyor. Onu Goronlardan Daruk\nyönetirdi."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{4:1:02CD}}You should be able to find the general\nlocation of any remaining Divine Beasts\non your map.",
+      "tr": "{{4:1:02CD}}Geriye kalan İlahi Canavarların yaklaşık\nkonumlarını haritanda görebilirsin."
+    },
+    {
+      "label": "Connective_Find_4Relic_TwoOrMore",
+      "en": "{{3:1:0000}}By the way...{{5:1}}",
+      "tr": "{{3:1:0000}}Bu arada...{{5:1}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0118}}It seems you are doing well in following\nthe princess's words.{{5:0}}\n\nThe spirits of some Divine Beasts have\nbeen appeased, and the powers of\nevil have weakened.\nThe princess must sense this as well...",
+      "tr": "{{3:1:0118}}Görünüşe göre prensesin sözlerini yerine\ngetirme konusunda gayet iyi gidiyorsun.{{5:0}}\n\nBazı İlahi Canavarların ruhları huzura\nkavuştu ve kötülüğün gücü zayıfladı.\nPrenses de bunu hissediyor olmalı..."
+    },
+    {
+      "label": "Connective_Comp_Find_4Relic",
+      "en": "{{3:1:0000}}By the way...{{5:2}} How are you faring\nthus far?",
+      "tr": "{{3:1:0000}}Bu arada...{{5:2}} Şimdiye dek durumun nasıl?"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0918}}I sense it...{{5:1}}\n\n\nTheir presence.{{5:1}}",
+      "tr": "{{3:1:0918}}Hissediyorum...{{5:1}}\n\n\nOnların varlığını.{{5:1}}"
+    },
+    {
+      "label": "Talk_07_2",
+      "en": "{{3:1:0000}}Daruk.{{5:0}} Urbosa.{{5:0}}\nRevali.{{5:0}} Mipha.{{5:2}}\n\nA hundred years ago, {{5:1}}I put my life on\nthe line to fight alongside everyone.\n\n{{3:1:0900}}But...I could not protect them.{{5:1}}\n\n\nThey died without fulfilling their\ndestinies. {{5:1}}I have lived all this time\nthinking they died in vain.\n{{3:1:0000}}But this energy I feel from\ntheir presence...{{5:1}}\n\n{{3:1:0718}}It seems they have not given up.\n\n\nI can also sense...{{5:1}}that they were all\noverjoyed to see you again.",
+      "tr": "{{3:1:0000}}Daruk.{{5:0}} Urbosa.{{5:0}}\nRevali.{{5:0}} Mipha.{{5:2}}\n\nYüz yıl önce, {{5:1}}herkesle omuz omuza\nsavaşmak için canımı ortaya koydum.\n\n{{3:1:0900}}Fakat... onları koruyamadım.{{5:1}}\n\n\nKaderlerini gerçekleştiremeden can\nverdiler. {{5:1}}Bunca zaman boş yere\nöldüklerini düşünerek yaşadım.\n{{3:1:0000}}Ama varlıklarından yayılan bu gücü\nhissedince...{{5:1}}\n\n{{3:1:0718}}Anlaşılan pes etmemişler.\n\n\nÜstelik...{{5:1}} seni yeniden gördükleri için\nne kadar sevindiklerini de hissediyorum."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0A16}}Now you all serve the same purpose!\n\n\nNow it is time to attack {{0:3:0000}}Calamity Ganon{{0:3:FFFF}},\nwhile he is weak!{{5:0}} Hurry to the princess!\nGo, now!",
+      "tr": "{{3:1:0A16}}Artık hepiniz tek bir gayeye hizmet\nediyorsunuz!\n\nŞimdi güçten düşmüşken {{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}}\nsaldırma vaktidir!{{5:0}} Çabuk prensese koş!\nHaydi, durma!"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{4:1:14CD}}I believe you will find {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}\nin {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.",
+      "tr": "{{4:1:14CD}}{{0:3:0000}}Felaket Ganon'u{{0:3:FFFF}} {{0:3:0200}}Hyrule Kalesi'nde{{0:3:FFFF}}\nbulacağına inanıyorum."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0000}}Even with blessings of the {{0:3:0200}}Divine Beasts{{0:3:FFFF}}\non your side, you must be careful.\n{{0:3:0000}}Calamity Ganon {{0:3:FFFF}}will be well protected.\nBe prepared for anything!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}İlahi Canavarlar'ın{{0:3:FFFF}} lütfu yanında olsa\nbile dikkatli olmalısın.\n{{0:3:0000}}Felaket Ganon{{0:3:FFFF}} sıkı korunuyor olacaktır.\nHer şeye hazırlıklı ol!"
+    },
+    {
+      "label": "Connective_Demo309_0",
+      "en": "{{3:1:0000}}Ah, that's right...{{5:2}}",
+      "tr": "{{3:1:0000}}Ah, doğru ya...{{5:2}}"
+    },
+    {
+      "label": "Connective_PictureMemory_All",
+      "en": "{{3:1:0000}}Ah, that's right...{{5:2}}",
+      "tr": "{{3:1:0000}}Ah, doğru ya...{{5:2}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0118}}It seems you have visited all of\nthe locations.{{5:2}}",
+      "tr": "{{3:1:0118}}Görünüşe göre tüm o yerleri ziyaret\netmişsin.{{5:2}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}A hundred years ago, you and the\nprincess were quite close.\n\nYou were a comfort and an encouraging\npresence to her as she struggled\neach day to fulfill her destiny.",
+      "tr": "{{3:1:0000}}Yüz yıl önce prensesle birbirinize\noldukça yakındınız.\n\nKaderini yerine getirmek için her gün\nçabalarken ona teselli ve güç veren\nsendin."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}That is why she believes in you...\nand why she has the strength\nto fight {{0:3:0000}}Ganon {{0:3:FFFF}}all alone.",
+      "tr": "{{3:1:0000}}İşte bu yüzden sana inanıyor...\nve {{0:3:0000}}Ganon'a{{0:3:FFFF}} karşı tek başına savaşacak\ngücü kendinde buluyor."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0900}}Link.\n\n\nThe princess...\n\n\nPlease hurry and save our princess!\nShe has been fighting all alone for\n100 years.",
+      "tr": "{{3:1:0900}}Link.\n\n\nPrensesimiz...\n\n\nLütfen elini çabuk tut ve prensesimizi\nkurtar! Tam 100 yıldır yapayalnız\nsavaşıyor."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0013}}Hm?{{5:2}}\n\n\n{{3:1:0A16}}Ah...{{5:2}}\n\n\n{{3:1:0718}}So the sword has been returned to\nits rightful owner.{{5:1}} Heh, just as I\nexpected of you, hero.{{5:1}}\n{{3:1:0000}}The {{0:3:0200}}sword that seals the darkness{{0:3:FFFF}} is\nyour counterpart...{{5:2}}\n\nSo long as that blade is at your side,\nyou shall wield enormous power.\n\nThe princess risked everything for you\nand that sword. Do not forget that,\nand do not waste this chance.",
+      "tr": "{{3:1:0013}}Hm?{{5:2}}\n\n\n{{3:1:0A16}}Ah...{{5:2}}\n\n\n{{3:1:0718}}Demek kılıç gerçek sahibine geri döndü.{{5:1}}\nHeh, senden de bu beklenirdi ey kahraman.{{5:1}}\n\n{{3:1:0000}}{{0:3:0200}}Karanlığı mühürleyen kılıç{{0:3:FFFF}} senin ayrılmaz\nbir parçandır...{{5:2}}\n\nO kılıç yanında olduğu sürece muazzam\nbir güce hükmedeceksin.\n\nPrenses senin ve o kılıcın uğruna her\nşeyini feda etti. Bunu sakın unutma ve\nbu fırsatı boşa harcama."
+    },
+    {
+      "label": "Connective_Give_ChampionShirt",
+      "en": "{{3:1:0A14}}Ah, that's right...",
+      "tr": "{{3:1:0A14}}Ah, doğru ya..."
+    },
+    {
+      "label": "Give_ChampionShirt_00",
+      "en": "{{3:1:0000}}Now that you have seen some of the\nprincess's memories, you must have\nstarted to remember certain things...\nHere. I will hand this over to you now,\nbefore I forget.",
+      "tr": "{{3:1:0000}}Prensesin anılarından bazılarını gördüğüne\ngöre, kimi şeyleri hatırlamaya başlamış\nolmalısın...\nAl bakalım. Unutmadan şunu sana teslim\nedeyim."
+    },
+    {
+      "label": "Give_ChampionShirt_10",
+      "en": "{{3:1:0000}}This is something of yours that I have\nbeen keeping safe, by request of\nthe princess.\nThis clothing was specially made for\nyou when you became a Champion.\nPlease handle it with care.",
+      "tr": "{{3:1:0000}}Bu sana ait bir emanet; prensesin ricası\nüzerine özenle sakladım.\n\nŞampiyon olduğunda senin için özel\nolarak dikilmişti. Lütfen ona gözün gibi\nbak."
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0709}}Ha!{{5:1}} How strange...\n\n\nTo think, 100 years ago, you wore that\n{{0:3:0000}}Champion's tunic {{0:3:FFFF}}every day. {{5:1}}I feel as\nthough I've been transported in time...{{5:1}}\n{{3:1:0000}}Link... {{5:1}}Our {{0:3:0200}}princess{{0:3:FFFF}}...{{5:1}}\nyou must rescue her!",
+      "tr": "{{3:1:0709}}Ha!{{5:1}} Ne tuhaf...\n\n\nDüşünsene, 100 yıl önce bu {{0:3:0000}}Şampiyon\ntuniğini{{0:3:FFFF}} her gün giyerdin. {{5:1}}Sanki zamanda\ngeçmişe dönmüş gibiyim...{{5:1}}\n{{3:1:0000}}Link... {{5:1}}Bizim {{0:3:0200}}prensesimiz{{0:3:FFFF}}...{{5:1}}\nOnu mutlaka kurtarmalısın!"
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Put on some clothes!",
+      "tr": "Üzerine bir şeyler giy!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Don't be a fool...",
+      "tr": "Ahmaklık etme..."
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Don't be a fool...",
+      "tr": "Ahmaklık etme..."
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Settle down!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "What are you doing?!",
+      "tr": "Ne yapıyorsun sen?!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "The joke has gone too far!",
+      "tr": "Bu şaka fazlasıyla ileri gitti!"
+    }
+  ]
+}

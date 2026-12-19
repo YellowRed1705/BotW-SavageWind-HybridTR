@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoGate003.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}The more I see of this place, the more\nit hits me just how hard the old tragedy\nstruck here.{{0:4}}{{3:1:0000}}But even knowing that, seeing so many\nGuardians... It boggles the mind.{{0:4}}That warrior must have been some threat\nto the forces of darkness, huh?",
+      "tr": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}Buraya baktıkça o eski felaketin burayı ne\nkadar ağır vurduğunu daha iyi anlıyorum.{{0:4}}{{3:1:0000}}Ama bunu bilsem bile bu kadar çok Muhafız\ngörmek... İnsanın aklı almıyor.{{0:4}}O savaşçı karanlığın güçleri için ne büyük bir\ntehditmiş meğer, değil mi?"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0B00}}If I'd been alive 100 years ago...I like\nto think I'd have fought these Guardians\nhere, right at the warrior's side.",
+      "tr": "{{3:1:0B00}}100 yıl önce hayatta olsaydım... burada, o\nsavaşçının hemen yanında bu Muhafızlara\nkarşı omuz omuza çarpışırdım diye düşünüyorum."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0000}}Almost hard to believe they managed to\nhold back a whole horde of Guardians\nhere.\nIf not for {{0:3:0200}}Fort Hateno{{0:3:FFFF}} and the warrior,\nthere'd be no such place as\n{{0:3:0200}}Hateno Village{{0:3:FFFF}} anymore.",
+      "tr": "{{3:1:0000}}Koca bir Muhafız ordusunu burada durdurmayı\nbaşardıklarına inanmak neredeyse imkansız.\n\n{{0:3:0200}}Hateno Kalesi{{0:3:FFFF}} ve o savaşçı olmasaydı bugün\n{{0:3:0200}}Hateno Köyü{{0:3:FFFF}} diye bir yer kalmazdı."
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0700}}The warrior and his soldiers at\n{{0:3:0200}}Fort Hateno {{0:3:FFFF}}risked their lives to\nprotect the world.{{0:4}}I wasn't there at the time, but I'm alive\nnow because of them, and I've got to\nmake sure future generations know it!",
+      "tr": "{{3:1:0700}}{{0:3:0200}}Hateno Kalesi'ndeki{{0:3:FFFF}} savaşçı ve askerleri\ndünyayı korumak uğruna canlarını ortaya\nkoydular.{{0:4}}O zamanlar dünyada değildim ama bugün\nonlar sayesinde hayattayım; bunu gelecek\nnesillere aktarmak boynumun borcu!"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}I'd love to keep jawing with you about\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}} and the warrior—don't get\nme wrong.{{0:4}}But I'm observing a moment of silence\nfor the warrior and his troops who fought\nto the last against the Guardians.\nWe can pick it up again in the morning.",
+      "tr": "{{3:1:0000}}Yanlış anlama, seninle {{0:3:0200}}Hateno Kalesi{{0:3:FFFF}} ve o\nsavaşçı hakkında sohbet etmeye bayılırım.{{0:4}}Ama Muhafızlara karşı son nefesine dek\nçarpışan savaşçı ve birlikleri için saygı\nduruşundayım.\nSabah kaldığımız yerden devam ederiz."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0010}}I used to think the old tragedy was\nancient history. Nothing to do with\nmy life.{{0:4}}But when I stop to consider that my\nlife is only possible because of those\nwho fought tooth and nail for us...{{5:2}}\n{{3:1:0B01}}Well, I start to feel a tear in my eye.\nAlthough that could also just be the rain.",
+      "tr": "{{3:1:0010}}Eskiden o eski felaketin çok gerilerde kalmış\nbir tarih olduğunu, hayatımla bir ilgisi\nolmadığını sanırdım.{{0:4}}Ama bugün hayatta olmamın, bizim için\ndişini tırnağına takıp savaşanlar sayesinde\nmümkün olduğunu düşününce...{{5:2}}\n{{3:1:0B01}}Gözlerim dolmaya başlıyor işte.\nGerçi sadece yağmurdan da olabilir."
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0000}}Hiya! My name's Garill. Come to see\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}}, I take it?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Selam! Benim adım Garill. {{0:3:0200}}Hateno Kalesi'ni{{0:3:FFFF}}\ngörmeye geldin sanırım?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Doğru bildin."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0100}}Figured as much. It's well worth seeing!{{0:4}}{{3:1:0000}}{{0:3:0200}}Fort Hateno{{0:3:FFFF}} here was the last line of\ndefense between Hateno Village and the\nawful tragedy all those years ago.\nEveryone's got to come and pay their\nrespects at least once in life, right?",
+      "tr": "{{3:1:0100}}Tahmin etmiştim. Kesinlikle görülmeye değer!{{0:4}}{{3:1:0000}}Buradaki {{0:3:0200}}Hateno Kalesi{{0:3:FFFF}}, bunca yıl önceki o\nkorkunç felaketle Hateno Köyü arasındaki\nson savunma hattıydı.\nHerkesin hayatında en az bir kez gelip\nsaygısını sunması gerekir, değil mi?"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0414}}You come up to talk to me and then\ngive me the brush-off? What gives?{{0:4}}{{3:1:0000}}Listen, {{0:3:0200}}Fort Hateno{{0:3:FFFF}} here was the last line\nof defense between Hateno Village and\nthe tragedy all those years ago.\nYou're a Hylian—you ought to know \nthese things!{{5:0}} Have some respect!\n{{5:0}}Learn some history!",
+      "tr": "{{3:1:0414}}Yanıma kadar konuşmaya gelip sonra da\nbeni başından mı savıyorsun? Derdin ne?{{0:4}}{{3:1:0000}}Dinle, buradaki {{0:3:0200}}Hateno Kalesi{{0:3:FFFF}} bunca yıl önceki\no felaketle Hateno Köyü arasındaki son\nsavunma hattıydı.\nSen bir Hylian'sın, bunları bilmen gerekir!{{5:0}}\nBiraz saygı duy!{{5:0}} Biraz tarih öğren!"
+    },
+    {
+      "label": "Talk13",
+      "en": "I wasn't sleeping...{{5:2}} I wasn't!{{0:4}}I was praying for the souls of the warrior\nand all who died here at {{0:3:0200}}Fort Hateno{{0:3:FFFF}}.{{5:0}}\nThat's a totally different thing!\nYou're welcome to join me if you want.{{1:4:020003000001}}\n",
+      "tr": "Uyumuyordum...{{5:2}} Gerçekten uyumuyordum!{{0:4}}Savaşçının ve burada, {{0:3:0200}}Hateno Kalesi'nde{{0:3:FFFF}} can\nveren herkesin ruhuna dua ediyordum.{{5:0}}\nİkisi bambaşka şeyler!\nİstersen sen de bana katılabilirsin.{{1:4:020003000001}}\n"
+    },
+    {
+      "label": "0002",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "0003",
+      "en": "I'll pass.",
+      "tr": "Almayayım."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0000}}I don't mean to pressure you. But\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}} here was the last line of\ndefense for Hateno all those years ago.\nIf not for this fort and the soldiers who\nheld the line here, Hateno Village as we\nknow it might be gone entirely.\nI hang around to pray that those who\ngave their lives find peace and to pass\non the story of the hero.\nI owe that much to the soldiers who\nfought so that we might live today!\n{{5:0}}I think everyone does.",
+      "tr": "{{3:1:0000}}Seni zorlamak istemem. Ama buradaki\n{{0:3:0200}}Hateno Kalesi{{0:3:FFFF}}, bunca yıl önce Hateno'nun\nson savunma hattıydı.\nBu kale ve hattı tutan askerler olmasaydı,\nbildiğimiz Hateno Köyü tamamen yok olup\ngidebilirdi.\nCanlarını feda edenlerin huzur bulması için\ndua etmek ve kahramanın hikayesini\naktarmak için buralarda takılıyorum.\nBugün yaşayabilmemiz için çarpışan\naskerlere en azından bu kadarını borçluyum!\n{{5:0}}Bence herkes borçlu."
+    },
+    {
+      "label": "Talk17",
+      "en": "That's a pretty enlightened thing to say\nfor such a young kid!{{0:4}}{{0:3:0200}}Fort Hateno{{0:3:FFFF}} here was the last line of\ndefense between Hateno Village and the\nterrible tragedy all those years ago.\nIf not for this fort and the soldiers who\nheld the line here, Hyrule as we know it\nmight be gone entirely.\nIt's our duty as the survivors to pray that\nthose who gave their lives find peace\nand to pass on the story of the warrior.",
+      "tr": "Bu kadar genç biri için oldukça olgun bir söz!{{0:4}}Buradaki {{0:3:0200}}Hateno Kalesi{{0:3:FFFF}}, bunca yıl önceki o\nkorkunç felaketle Hateno Köyü arasındaki\nson savunma hattıydı.\nBu kale ve hattı tutan askerler olmasaydı,\nbildiğimiz Hyrule tamamen yok olup\ngidebilirdi.\nCanlarını feda edenlerin huzur bulması için\ndua etmek ve o savaşçının hikayesini yaşatmak,\nhayatta kalanlar olarak bizim görevimiz."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0000}}Do you know the story of the warrior\nwho fought here at {{0:3:0200}}Fort Hateno{{0:3:FFFF}}?{{1:4:040005000002}}",
+      "tr": "{{3:1:0000}}Burada, {{0:3:0200}}Hateno Kalesi'nde{{0:3:FFFF}} çarpışan savaşçının\nhikayesini biliyor musun?{{1:4:040005000002}}"
+    },
+    {
+      "label": "0004",
+      "en": "No, tell me.",
+      "tr": "Hayır, anlat bana."
+    },
+    {
+      "label": "0005",
+      "en": "You could say that.",
+      "tr": "Öyle denebilir."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0004}}So 100 years ago, we had these\nspecial warriors called Champions.{{0:4}}The warrior who fought here was\nsupposedly one of them.{{5:0}} I heard the\nothers all died in the big fight.\nThe warrior, though... Some say he gave\nhis life here too.{{0:4}}But others think he went into a deep\nsleep to prepare to fight another day.{{5:0}}\nWhich would mean he's still alive, right?\nI wonder if I'll still be around when he\nwakes up.{{5:0}} I'd love to meet the guy.",
+      "tr": "{{3:1:0004}}100 yıl önce Şampiyonlar adında özel\nsavaşçılarımız varmış.{{0:4}}Söylenenlere göre burada dövüşen savaşçı da\nonlardan biriymiş.{{5:0}} Diğerlerinin hepsi büyük\nsavaşta can vermiş diye duydum.\nAma bu savaşçıya gelince... Kimileri onun\nda burada canını feda ettiğini söylüyor.{{0:4}}Kimileriyse başka bir gün yeniden savaşmaya\nhazırlanmak için derin bir uykuya daldığına\ninanıyor.{{5:0}} Yani hala hayatta olabilir, değil mi?\nAcaba uyandığında ben hala buralarda olur\nmuyum?{{5:0}} Onunla tanışmayı çok isterdim."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0004}}Oh, that's excellent! {{5:0}}Saves me the\ntrouble of having to tell you.{{0:4}}You know, most people think the warrior\ngave his life here in battle with the\nforces of darkness.\nBut some believe he actually went into a\ndeep sleep, so he could live again to\nfight another day!\nIf that's true, he must still be alive.{{5:0}}\nI wonder if I'll still be around when he\nwakes up...{{5:0}} I'd love to meet the guy.",
+      "tr": "{{3:1:0004}}Oo, bu harika! {{5:0}}Beni anlatma zahmetinden\nkurtardın.{{0:4}}Bilirsin, çoğu kişi o savaşçının burada\nkaranlığın güçleriyle çarpışırken canını\nfeda ettiğini düşünür.\nAma bazıları, başka bir gün yeniden yaşayıp\nsavaşabilmek için derin bir uykuya daldığına\ninanıyor!\nEğer bu doğruysa hala hayatta olmalı.{{5:0}}\nUyandığında ben hala hayatta olur muyum\nacaba...{{5:0}} Onunla tanışmayı çok isterdim."
+    },
+    {
+      "label": "near00",
+      "en": "Incredible!",
+      "tr": "İnanılmaz!"
+    },
+    {
+      "label": "near01",
+      "en": "Check out this angle!",
+      "tr": "Şu açıya bak!"
+    },
+    {
+      "label": "near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    }
+  ]
+}

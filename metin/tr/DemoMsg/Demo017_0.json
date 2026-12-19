@@ -1,0 +1,35 @@
+{
+  "file": "DemoMsg/Demo017_0.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0A01}}{{4:2:2400480069006400640065006E004B006F0072006F006B005F00410070007000650061007200}}Ya-ha-ha! You found me!\n\n\n{{3:1:0B00}}Huh?{{5:0}} You're not Hestu!\n\n\n{{3:1:0000}}But you can...{{5:1}}see me?{{5:1}}\nI didn't know your kind could see the\nchildren of the forest!\n{{3:1:0700}}Well,{{5:0}} if you run into Hestu, please\nreturn this to him.",
+      "tr": "{{3:1:0A01}}{{4:2:2400480069006400640065006E004B006F0072006F006B005F00410070007000650061007200}}Ya-ha-ha! Beni buldun!\n\n\n{{3:1:0B00}}Hı?{{5:0}} Sen Hestu değilsin!\n\n\n{{3:1:0000}}Ama sen...{{5:1}}beni görebiliyor musun?{{5:1}}\nSenin gibilerin ormanın çocuklarını\ngörebildiğini bilmiyordum!\n{{3:1:0700}}Neyse,{{5:0}} Hestu'ya rastlarsan lütfen\nbunu ona geri ver."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}Oh, and my friends are hiding in lots of\ndifferent places too! Don't be shy about\npoking your nose into suspicious places!",
+      "tr": "{{3:1:0000}}Ha, bir de arkadaşlarım bir sürü farklı\nyerde saklanıyor! Şüpheli gördüğün yerlere\nburnunu sokmaktan hiç çekinme!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0A01}}{{4:2:2400480069006400640065006E004B006F0072006F006B005F00410070007000650061007200}}Yahaha! You found me!",
+      "tr": "{{3:1:0A01}}{{4:2:2400480069006400640065006E004B006F0072006F006B005F00410070007000650061007200}}Yahaha! Beni buldun!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0700}}Buh-bye!",
+      "tr": "{{3:1:0700}}Bay bay!"
+    },
+    {
+      "label": "CompTalk01",
+      "en": "You've found all of the hidden Koroks!\nYou should tell Hestu the good news!",
+      "tr": "Gizlenen tüm Korokları buldun!\nBu güzel haberi Hestu'ya vermelisin!"
+    },
+    {
+      "label": "CompTalk02",
+      "en": "You found all the hidden Koroks!",
+      "tr": "Gizlenen tüm Korokları buldun!"
+    }
+  ]
+}

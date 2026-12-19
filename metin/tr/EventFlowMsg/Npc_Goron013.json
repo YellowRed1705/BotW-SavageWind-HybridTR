@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_Goron013.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "♪Break time!♪",
+      "tr": "♪Mola vakti!♪"
+    },
+    {
+      "label": "0000",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0001",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "The Boss?",
+      "tr": "Patron mu?"
+    },
+    {
+      "label": "0004",
+      "en": "Got it!",
+      "tr": "Anladım!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0001}}I need to concentrate while I'm workin'.\nIf you wanna talk, come see me when\nit's {{0:3:0000}}nighttime{{0:3:FFFF}}. ",
+      "tr": "{{3:1:0001}}Çalışırken odaklanmam gerekiyor.\nKonuşmak istiyorsan {{0:3:0000}}gece vakti{{0:3:FFFF}}\nyanıma gel."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A15}}Bah! {{5:2}}You scared me!\n\n\n{{3:1:0001}}What is it?!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0A15}}Hah! {{5:2}}Ödümü kopardın!\n\n\n{{3:1:0001}}Ne var?!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Me?{{5:2}} I'm Jengo.",
+      "tr": "{{3:1:0001}}Ben mi?{{5:2}} Ben Jengo."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0900}}Oh, it's you again. {{5:2}}It's not time for me\nto stop workin' yet, ya know...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0900}}Aa, yine mi sensin. {{5:2}}Mesaim daha\nbitmedi, biliyorsun değil mi...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}I'm Jengo.",
+      "tr": "{{3:1:0001}}Ben Jengo."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0004}}Well then... {{5:0}}Time to work.\n\n\nDon't talk to me while I'm workin', OK?{{5:0}}\nI need to concentrate.",
+      "tr": "{{3:1:0004}}Pekala... {{5:0}}İş vakti.\n\n\nÇalışırken benimle konuşma, tamam mı?{{5:0}}\nOdaklanmam lazım."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:011A}}♪Work, work, work!♪",
+      "tr": "{{3:1:011A}}♪Çalış, çalış, çalış!♪"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0012}}It's finally break time!{{5:2}} We can talk once\nI'm good and relaxed.",
+      "tr": "{{3:1:0012}}Sonunda mola vakti!{{5:2}} İyice bir dinleneyim,\nsonra konuşuruz."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0310}}If you wanna talk, {{5:0}}lemme sit down\na bit first, OK?",
+      "tr": "{{3:1:0310}}Konuşmak istiyorsan {{5:0}}önce biraz\nsoluklanmama izin ver, tamam mı?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}Take a look around. This is where we dig\nup {{0:3:0200}}ore{{0:3:FFFF}}. {{5:2}}We call it the Southern Mine.",
+      "tr": "{{3:1:0001}}Şöyle bir etrafına bak. Burası {{0:3:0200}}cevher{{0:3:FFFF}}\nçıkardığımız yerdir. {{5:2}}Güney Madeni deriz."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0612}}Heh... I'm exhausted.{{5:2}} But now I've got\nsome time to talk. So what did ya wanna\nask me?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0612}}Heh... Pestilim çıktı.{{5:2}} Ama artık konuşacak\nvaktim var. Bana ne sormak\nistiyordun?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}See ya later.",
+      "tr": "{{3:1:0001}}Sonra görüşürüz."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}I'm a proud Goron of Goron City.\nIf we dig up {{0:3:0200}}ore {{0:3:FFFF}}like this, Goron City \nwill prosper. Everyone wins!",
+      "tr": "{{3:1:0001}}Ben Goron Şehri'nin gururlu bir Goron'uyum.\nBöyle {{0:3:0200}}cevher{{0:3:FFFF}} çıkardıkça Goron Şehri\ngelişip zenginleşir. Herkes kazanır!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}Yeah, yeah. What is it?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Evet, evet. Ne vardı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B00}}But right now, we've got that {{0:3:0200}}lizard\nmonster {{0:3:FFFF}}sittin' up on {{0:3:0200}}Death Mountain{{0:3:FFFF}}.\n\nNormally we can pull up good {{0:3:0200}}ore {{0:3:FFFF}}from\nnear the mountain peak...{{5:0}} But for now,\nwe have to mine here instead.\n{{3:1:0001}}You should ask the {{0:3:0200}}Boss {{0:3:FFFF}}for more details.\nHe's in Goron City.{{1:4:030004000001}}",
+      "tr": "{{3:1:0B00}}Ama şu sıralar {{0:3:0200}}Ölüm Dağı'nın{{0:3:FFFF}} tepesine\nçöreklenmiş bir {{0:3:0200}}kertenkele canavar{{0:3:FFFF}} var.\n\nNormalde dağın zirvesine yakın yerlerden\nkaliteli {{0:3:0200}}cevher{{0:3:FFFF}} çıkarırız...{{5:0}} Ama şimdilik\nmecburen burayı kazıyoruz.\n{{3:1:0001}}Ayrıntıları {{0:3:0200}}Patron'a{{0:3:FFFF}} sormalısın.\nKendisi Goron Şehri'ndedir.{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}The {{0:3:0200}}Boss {{0:3:FFFF}}is the most important Goron\nin Goron City! {{5:0}}His name is {{0:3:0000}}Bludo{{0:3:FFFF}}.\n\nHe's the visionary who thought to set up\ndig sites here and at {{0:3:0200}}Death Mountain {{0:3:FFFF}}so\nwe can sell the {{0:3:0200}}ore {{0:3:FFFF}}we find.\nThanks to the Boss, Goron City is happy\nand prosperous.{{5:0}} Nowhere else can even\ncompete! No way, no how!",
+      "tr": "{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}{{0:3:0200}}Patron{{0:3:FFFF}}, Goron Şehri'ndeki en önemli\nGoron'dur! {{5:0}}Adı {{0:3:0000}}Bludo{{0:3:FFFF}}.\n\nBulduğumuz {{0:3:0200}}cevherleri{{0:3:FFFF}} satabilelim diye\nburada ve {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} kazı alanları\nkurmayı akıl eden ileri görüşlü kişi odur.\nPatron sayesinde Goron Şehri mutlu\nve refah içinde.{{5:0}} Başka hiçbir yer bizimle\naşık atamaz! Asla, kesinlikle!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}The {{0:3:0200}}lizard monster {{0:3:FFFF}}on {{0:3:0200}}Death Mountain{{0:3:FFFF}}\ncalmed down, {{5:0}}so the {{0:3:0200}}Boss {{0:3:FFFF}}has instructed\nus to start mining this site again!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Ölüm Dağı'ndaki{{0:3:FFFF}} {{0:3:0200}}kertenkele canavar{{0:3:FFFF}}\nsakinleşti, {{5:0}}bu yüzden {{0:3:0200}}Patron{{0:3:FFFF}} bize burada\nyeniden kazıya başlama talimatı verdi!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}Anything else you wanna ask?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Sormak istediğin başka bir şey var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0B00}}Problem is, there's a {{0:3:0200}}lizard monster{{0:3:FFFF}}\non the summit right now.\n\n{{3:1:0001}}We can get better ore up there,\nbut we're stuck mining here for the\ntime being.\nThe {{0:3:0200}}Boss {{0:3:FFFF}}at Goron City can explain the\nwhole thing if you're interested.",
+      "tr": "{{3:1:0B00}}Sorun şu ki şu an zirvede bir\n{{0:3:0200}}kertenkele canavar{{0:3:FFFF}} var.\n\n{{3:1:0001}}Yukarıdan daha iyi cevher çıkarabiliyoruz\nama şimdilik burada kazı yapmak\nzorundayız.\nMerak ediyorsan Goron Şehri'ndeki\n{{0:3:0200}}Patron{{0:3:FFFF}} sana her şeyi anlatabilir."
+    }
+  ]
+}

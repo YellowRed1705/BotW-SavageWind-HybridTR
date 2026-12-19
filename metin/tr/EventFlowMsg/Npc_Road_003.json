@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_003.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0012}}Are all the monsters all gone?{{5:0}} Well?",
+      "tr": "{{3:1:0012}}Bütün canavarlar gitti mi?{{5:0}} Eee?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}I was certain I wasn't going to make it...",
+      "tr": "{{3:1:0012}}Kesin kurtulamayacağım sanmıştım..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0012}}I feel like I just had a brush with death!",
+      "tr": "{{3:1:0012}}Azrail'le burun buruna geldim sanki!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0012}}I'm not cut out for adventure{{5:0}} or anything\nlike that. Adventure makes me break out\nin a cold sweat.",
+      "tr": "{{3:1:0012}}Ben macera{{5:0}} falan işlerine hiç göre\ndeğilim. Macera beni soğuk terler\ndöktürüyor."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0012}}There've been a lot of monsters\nwandering around here lately.",
+      "tr": "{{3:1:0012}}Son zamanlarda buralarda çok fazla\ncanavar dolaşıyor."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0012}}I wonder if we should get out of here\nnow while we have a chance...",
+      "tr": "{{3:1:0012}}Fırsatımız varken buradan hemen\nuzaklaşsak mı acaba..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0320}}Ow ow ow...{{5:0}} My bum knee's started\nacting up on me now, too!",
+      "tr": "{{3:1:0320}}Ah ah ah...{{5:0}} Sakat dizim de şimdi\nsızlamaya başladı!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}I'm feeling really stressed out...{{5:0}} What if\nwe get attacked again?",
+      "tr": "{{3:1:030C}}Gerçekten çok gerginim...{{5:0}} Ya yine\nsaldırıya uğrarsak?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0320}}Whew...{{5:0}} Hoo, boy...{{5:1}} That was\npretty dangerous for both of\nus.{{5:0}} But mostly for you.",
+      "tr": "{{3:1:0320}}Oh...{{5:0}} Aman aman...{{5:1}} İkimiz için de\nbayağı tehlikeliydi.{{5:0}} Ama en çok\nsenin için."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}I don't like the look of this... There are\nstill some monsters running around...",
+      "tr": "{{3:1:032A}}Bunu hiç gözüm tutmadı... Etrafta hala\nbirkaç canavar dolanıyor..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}We've got to get out of here!{{5:1}}\nThere's a {{0:3:0200}}Guardian{{0:3:FFFF}} after us!",
+      "tr": "{{3:1:041F}}Buradan kaçmalıyız!{{5:1}}\nPeşimizde bir {{0:3:0200}}Muhafız{{0:3:FFFF}} var!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Thanks for saving me.{{5:0}} I'm worried that\nI might not be grateful enough, so take\nthis...",
+      "tr": "{{3:1:010B}}Beni kurtardığın için sağ ol.{{5:0}} Yeterince\nminnettar olamam diye endişeleniyorum,\no yüzden şunu al..."
+    },
+    {
+      "label": "Near00",
+      "en": "I'm so sleepy at sunup...",
+      "tr": "Gün doğarken çok uykum oluyor..."
+    },
+    {
+      "label": "Near01",
+      "en": "My nerves are a wreck...",
+      "tr": "Sinirlerim altüst oldu..."
+    },
+    {
+      "label": "Near02",
+      "en": "Not a bad day...",
+      "tr": "Fena gün değil..."
+    },
+    {
+      "label": "Near03",
+      "en": "So much to worry about...",
+      "tr": "Endişelenecek o kadar şey var ki..."
+    },
+    {
+      "label": "Near04",
+      "en": "Aw. Now I'm all wet...",
+      "tr": "Of. Sırılsıklam oldum..."
+    },
+    {
+      "label": "MSG_Rane_00",
+      "en": "{{3:1:0510}}I've been really worried about Zora River\nlately...{{5:1}} It's been raining nonstop, from\nwhat I hear...{{5:1}}\nThose poor Zora can't hang their\nlaundry out to dry. {{5:0}}Not in weather\nlike that!\n{{3:1:0506}}Wait.{{5:0}} Do Zora even wear clothes?{{5:1}}\nMaybe? {{5:1}}I can never remember...\nShould I be worried about my memory?",
+      "tr": "{{3:1:0510}}Son günlerde Zora Nehri için çok\nendişeleniyorum...{{5:1}} Duyduğuma göre\ndurmadan yağmur yağıyormuş...{{5:1}}\nZavallı Zoralar çamaşırlarını kurutmaya\nasamıyordur.{{5:0}} Öyle havada imkansız!\n\n{{3:1:0506}}Dur bir dakika.{{5:0}} Zoralar kıyafet giyiyor\nmuydu ki?{{5:1}} Belki?{{5:1}} Hiç hatırlayamıyorum...\nHafızam için endişelenmeli miyim?"
+    },
+    {
+      "label": "MSG_Rane_00_1",
+      "en": "{{3:1:0004}}It's been raining for ages upstream\non Zora River.{{5:0}} I'm worried that nobody's\nlaundry will dry...",
+      "tr": "{{3:1:0004}}Zora Nehri'nin yukarısında günlerdir\nyağmur yağıyormuş.{{5:0}} Kimsenin çamaşırı\nkurumayacak diye endişeleniyorum..."
+    },
+    {
+      "label": "MSG_Rane_01",
+      "en": "{{3:1:0006}}Have you ever met any Zora?\n\n\nThey're an aquatic race that lives in this\nwatery region.{{5:0}} I'm a little worried about\nhow they'll take to you, though...\nSeeing as how you don't have fins.",
+      "tr": "{{3:1:0006}}Hiç Zoralarla tanıştın mı?\n\n\nBu sulak bölgede yaşayan su canlısı\nbir ırk.{{5:0}} Yine de seni nasıl karşılarlar\ndiye biraz endişeleniyorum...\nSonuçta yüzgeçlerin yok."
+    },
+    {
+      "label": "MSG_Rane_01_1",
+      "en": "{{3:1:0006}}Have you ever met any Zora?{{5:2}} They're\nthe, uh, how should I put this...{{5:0}}\nThe fishy ones.",
+      "tr": "{{3:1:0006}}Hiç Zoralarla tanıştın mı?{{5:2}} Şey,\nnasıl desem...{{5:0}} Balıksı olanlar."
+    },
+    {
+      "label": "MSG_Rane_02",
+      "en": "{{3:1:0510}}I'm not sure I should tell you this...\nI'm worried about what you'd do with\nthe knowledge...{{5:0}}\n{{3:1:0001}}Oh, well.{{5:0}} I guess I'll tell you anyway!\nHere's how you get to {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.\n\n{{3:1:0004}}So pay attention.{{5:1}} At the fork in the road\nhere, head east.\n\nOf course, now that I've told you how to\nget there...{{5:0}} I'm worried you'll never\nmake it.",
+      "tr": "{{3:1:0510}}Bunu sana söylesem mi bilmiyorum...\nBu bilgiyle ne yapacağından\nendişeleniyorum...{{5:0}}\n{{3:1:0001}}Eh, neyse.{{5:0}} Yine de söyleyeyim bari!\n{{0:3:0200}}Kakariko Köyü'ne{{0:3:FFFF}} nasıl gideceğini\nanlatayım.\n{{3:1:0004}}İyi dinle.{{5:1}} Buradaki yol ayrımından\ndoğuya dön.\n\nTabii yolu tarif ettikten sonra...{{5:0}}\nya oraya hiç varamazsan diye\nendişelenmeye başladım."
+    },
+    {
+      "label": "MSG_Rane_02_1",
+      "en": "{{3:1:0004}}If you're trying to get to {{0:3:0200}}Kakariko Village{{0:3:FFFF}},\nhead east at the fork here.{{5:2}} But I'm a little\nworried about you making it all the way.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kakariko Köyü'ne{{0:3:FFFF}} gitmek istiyorsan\nburadaki yol ayrımından doğuya dön.{{5:2}}\nAma oraya kadar varabilecek misin diye\nbiraz endişeleniyorum."
+    },
+    {
+      "label": "MSG_Rane_03",
+      "en": "{{3:1:0510}}I'm worried about the farmers in\n{{0:3:0200}}Kakariko Village{{0:3:FFFF}}...{{5:0}}\n\nThey grow pumpkins and carrots. It's\nsort of their specialty. But I hear there's\na little war going on between them...",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Kakariko Köyü'ndeki{{0:3:FFFF}} çiftçiler için\nendişeleniyorum...{{5:0}}\n\nBalkabağı ve havuç yetiştiriyorlar.\nKöyün meşhur ürünleri bunlar. Ama\naralarında küçük bir savaş varmış..."
+    },
+    {
+      "label": "MSG_Rane_03_1",
+      "en": "{{3:1:0510}}Farmers in {{0:3:0200}}Kakariko Village {{0:3:FFFF}}are fighting\nover whether carrots or pumpkins should\nbe their official vegetable.{{5:2}}\nI worry about them...",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Kakariko Köyü'ndeki{{0:3:FFFF}} çiftçiler köyün\nresmi sebzesi havuç mu olsun balkabağı\nmı diye kavga ediyormuş.{{5:2}}\nOnlar için endişeleniyorum..."
+    },
+    {
+      "label": "MSG_Rane_04",
+      "en": "{{3:1:0510}}I've been worried about the elder of\n{{0:3:0200}}Kakariko Village{{0:3:FFFF}} lately...{{5:0}}\n\nShe's lived a really long life...{{5:0}}so her\nbirthday cake must be just covered in\ncandles...{{5:0}} What if it just tastes like wax...",
+      "tr": "{{3:1:0510}}Son zamanlarda {{0:3:0200}}Kakariko Köyü'nün{{0:3:FFFF}}\nbilgesi için endişeleniyorum...{{5:0}}\n\nÇok uzun bir ömür sürmüş...{{5:0}} demek ki\ndoğum günü pastası mumla doludur...{{5:0}}\nYa pasta sadece balmumu tadı veriyorsa..."
+    },
+    {
+      "label": "MSG_Rane_04_1",
+      "en": "{{3:1:0004}}The elder of {{0:3:0200}}Kakariko Village{{0:3:FFFF}}{{5:0}} has lived a\nvery long life.{{5:0}} I bet her birthday cake\nis just covered in candles...",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kakariko Köyü'nün{{0:3:FFFF}}{{5:0}} bilgesi çok uzun\nbir ömür sürmüş.{{5:0}} Doğum günü pastası\nkesin mumla doludur..."
+    },
+    {
+      "label": "RetMSG_Rane_00",
+      "en": "{{3:1:0510}}I'm worried about you...{{5:0}} You're going\nto head northwest, even if I warn you\nnot to, aren't you?\nIt's especially dangerous around\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}},{{5:0}} so if you insist on\ngoing, make sure you're well equipped.",
+      "tr": "{{3:1:0510}}Senin için endişeleniyorum...{{5:0}} Seni\nuyarsam da kuzeybatıya gideceksin,\ndeğil mi?\nÖzellikle {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} civarı çok\ntehlikelidir,{{5:0}} illa gideceksen ekipmanın\ntam olsun."
+    },
+    {
+      "label": "RetMSG_Rane_00_1",
+      "en": "{{3:1:0004}}The area around {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}, up\nnorthwest from here, is dangerous,{{5:0}} but if\nyou must go, have your gear ready first.",
+      "tr": "{{3:1:0004}}Buranın kuzeybatısındaki {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}}\ncivarı tehlikelidir,{{5:0}} ama illa gideceksen\nönce teçhizatını hazırla."
+    },
+    {
+      "label": "RetMSG_Rane_01",
+      "en": "{{3:1:0510}}I'm worried about my safety. You see...{{5:0}}\nI know too much. About Hyrule Castle,\nspecifically.\nSee, there's this secret {{0:3:0200}}West Passage{{0:3:FFFF}}\nyou use to sneak in.{{5:1}} I've heard there's\ntreasure inside, too.",
+      "tr": "{{3:1:0510}}Güvenliğimden endişe ediyorum. Bak...{{5:0}}\nÇok şey biliyorum. Özellikle Hyrule\nKalesi hakkında.\nİçeri gizlice girmek için gizli bir\n{{0:3:0200}}Batı Geçidi{{0:3:FFFF}} varmış.{{5:1}} İçeride hazine\nolduğunu da duydum."
+    },
+    {
+      "label": "RetMSG_Rane_01_1",
+      "en": "{{3:1:0004}}There's a way into {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}through\nthe {{0:3:0200}}West Passage{{0:3:FFFF}} is what I've heard. And\nthey say there's treasure inside, too.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Hyrule Kalesi'ne{{0:3:FFFF}} {{0:3:0200}}Batı Geçidi'nden{{0:3:FFFF}} girilen\nbir yol varmış diye duydum. İçeride\nhazine de varmış."
+    },
+    {
+      "label": "RetMSG_Rane_02",
+      "en": "{{3:1:0510}}I'm worried about you...{{5:0}} You're planning\nto go treasure hunting inside the castle\neven if I try to stop you, aren't you?\nSure, there are bound to be plenty of\nstrong weapons inside,{{5:0}} but before you\neven reach them...{{5:0}} Oh, I'm so worried.",
+      "tr": "{{3:1:0510}}Senin için endişeleniyorum...{{5:0}} Seni\ndurdurmaya çalışsam da kaleye hazine\navına gideceksin, değil mi?\nİçeride güçlü silahlar olduğuna şüphe\nyok,{{5:0}} ama onlara ulaşamadan...{{5:0}}\nAh, çok endişeleniyorum."
+    },
+    {
+      "label": "RetMSG_Rane_02_1",
+      "en": "{{3:1:0006}}You'd head for the castle to look for\ntreasure even if I tried to stop you...{{5:2}} The\nlure of powerful weapons is too strong.",
+      "tr": "{{3:1:0006}}Durdurmaya çalışsam da hazine aramak\niçin kaleye gideceksin...{{5:2}} Güçlü silahların\ncazibesi çok ağır basıyor."
+    },
+    {
+      "label": "RetMSG_Rane_03",
+      "en": "{{3:1:0510}}I'm worried about carrots...{{5:0}}\n\n\nDid you know that if you accidentally\nmix two different types of carrot,{{5:0}} your\ndish will be a disaster?\nOh, no... I can see by that look in your\neye... You won't listen to me...{{5:0}} You're\ngoing to mix them anyway, aren't you?",
+      "tr": "{{3:1:0510}}Havuçlar için endişeleniyorum...{{5:0}}\n\n\nYanlışlıkla iki farklı tür havucu\nkarıştırırsan{{5:0}} yemeğin felaket olur,\nbiliyor muydun?\nEyvah... Gözündeki o bakıştan belli...\nBeni dinlemeyeceksin...{{5:0}} Yine de\nkarıştıracaksın, değil mi?"
+    },
+    {
+      "label": "RetMSG_Rane_03_1",
+      "en": "{{3:1:0004}}Don't take my word for it, but any dish\nyou make by mixing two types of carrot\nwill definitely be a disaster.",
+      "tr": "{{3:1:0004}}Sözüme güvenme ama iki farklı tür\nhavucu karıştırarak yapacağın her yemek\nkesinlikle felaket olur."
+    },
+    {
+      "label": "RetMSG_Rane_04",
+      "en": "{{3:1:0510}}I'm worried about my salt intake...{{5:0}}\n\n\nAfter all, it's pretty easy to get your\nhands on {{0:3:0200}}rock salt{{0:3:FFFF}} in {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.{{5:0}}\nAnd it tastes good with everything...",
+      "tr": "{{3:1:0510}}Tuz tüketimim için endişeleniyorum...{{5:0}}\n\n\nSonuçta {{0:3:0200}}Kakariko Köyü'nde{{0:3:FFFF}} {{0:3:0200}}kaya tuzu{{0:3:FFFF}}\nbulmak oldukça kolay.{{5:0}} Her şeyle de\nçok güzel gidiyor..."
+    },
+    {
+      "label": "RetMSG_Rane_04_1",
+      "en": "{{3:1:0510}}It's pretty easy to get your hands on\n{{0:3:0200}}rock salt{{0:3:FFFF}} in {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.{{5:0}} And it\ntastes good with everything...",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Kakariko Köyü'nde{{0:3:FFFF}} {{0:3:0200}}kaya tuzu{{0:3:FFFF}} bulmak\noldukça kolay.{{5:0}} Her şeyle de çok güzel\ngidiyor..."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}I'm no adventurer, not like you.{{5:0}} I'd\nrather keep away from dangerous\nplaces like Hyrule Field.\nEven if it's a bit of a trek, I prefer safer\nhikes, like around {{0:3:0200}}Kakariko Village{{0:3:FFFF}} or\nthe {{0:3:0200}}Wetland Stable{{0:3:FFFF}}.",
+      "tr": "{{3:1:0002}}Ben senin gibi maceracı değilim.{{5:0}}\nHyrule Ovası gibi tehlikeli yerlerden\nuzak durmayı tercih ederim.\nBiraz yürüyüş gerektirse de {{0:3:0200}}Kakariko\nKöyü{{0:3:FFFF}} veya {{0:3:0200}}Sulak Alan Ahırı{{0:3:FFFF}} civarındaki\ndaha güvenli rotaları severim."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}I'm worried about you in this rain...{{5:0}}\n\n\nI mean, imagine how irritated you'd be{{5:0}}\nif you tried to climb a cliff in the rain, but\nyou kept slipping and couldn't...",
+      "tr": "{{3:1:0510}}Bu yağmurda senin için endişeleniyorum...{{5:0}}\n\n\nDüşünsene, yağmurda bir kayaya\ntırmanmaya çalışıp{{5:0}} sürekli kayarak\ntırmanamamak ne sinir bozucu olur..."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}They say there's no such thing as an\nendless rain,{{5:0}} but I'm worried that,\nwhoever they are, they might be wrong.",
+      "tr": "{{3:1:0510}}Hiçbir yağmur sonsuza dek sürmez\nderler,{{5:0}} ama bunu söyleyenler ya\nyanılıyorsa diye endişeleniyorum."
+    }
+  ]
+}

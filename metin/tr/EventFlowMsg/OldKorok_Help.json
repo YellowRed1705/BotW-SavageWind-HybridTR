@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/OldKorok_Help.msbt",
+  "entries": [
+    {
+      "label": "Near01",
+      "en": "Shalaka...",
+      "tr": "Şalaka..."
+    },
+    {
+      "label": "Near02",
+      "en": "Maracas...",
+      "tr": "Marakaslarım..."
+    },
+    {
+      "label": "Near03",
+      "en": "Korok seed...",
+      "tr": "Korok Tohumu..."
+    },
+    {
+      "label": "Near04",
+      "en": "Sha-shaka...",
+      "tr": "Şa-şaka..."
+    },
+    {
+      "label": "0000",
+      "en": "Weapon stash.",
+      "tr": "Silah çantası."
+    },
+    {
+      "label": "0001",
+      "en": "Bow stash.",
+      "tr": "Yay çantası."
+    },
+    {
+      "label": "0002",
+      "en": "Shield stash.",
+      "tr": "Kalkan çantası."
+    },
+    {
+      "label": "0003",
+      "en": "On second thought...",
+      "tr": "Vazgeçtim..."
+    },
+    {
+      "label": "0004",
+      "en": "Yes, please!",
+      "tr": "Evet, lütfen!"
+    },
+    {
+      "label": "0005",
+      "en": "No thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0010",
+      "en": "I can see you.",
+      "tr": "Seni görebiliyorum."
+    },
+    {
+      "label": "0011",
+      "en": "I can't see you.",
+      "tr": "Seni göremiyorum."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}Shalaka?!{{0:2:6400}}\n\n\nYou!{{5:2}} You can see me?!{{1:4:0A000B000002}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Şalaka?!{{0:2:6400}}\n\n\nSen!{{5:2}} Beni görebiliyor musun?!{{1:4:0A000B000002}}"
+    },
+    {
+      "label": "Talk01_01",
+      "en": "{{3:1:0900}}Those monsters over there stole my\nbeloved {{0:3:0000}}maracas{{0:3:FFFF}}!",
+      "tr": "{{3:1:0900}}Şuradaki canavarlar sevgili\n{{0:3:0000}}marakaslarımı{{0:3:FFFF}} çaldı!"
+    },
+    {
+      "label": "Talk01_02",
+      "en": "{{3:1:0001}}I can't use my {{0:3:0200}}powers{{0:3:FFFF}} without them.{{5:0}}\n{{0:2:5000}}Shoko...{{0:2:6400}}\n\n{{3:1:0500}}So please!{{5:2}} PLEASE get my {{0:3:0000}}maracas{{0:3:FFFF}} back\nfrom them!",
+      "tr": "{{3:1:0001}}Onlar olmadan {{0:3:0200}}güçlerimi{{0:3:FFFF}} kullanamıyorum.{{5:0}}\n{{0:2:5000}}Şoko...{{0:2:6400}}\n\n{{3:1:0500}}O yüzden lütfen!{{5:2}} LÜTFEN {{0:3:0000}}marakaslarımı{{0:3:FFFF}}\nonlardan geri al!"
+    },
+    {
+      "label": "Talk01_03",
+      "en": "{{3:1:0001}}I think they're still there on the other\nside of those rocks.",
+      "tr": "{{3:1:0001}}Sanırım hala şu kayaların diğer\ntarafındalar."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Soooooooo...{{5:0}} Did you get my {{0:3:0000}}maracas{{0:3:FFFF}}\nback yet?\n\nThey better not be shaking them.",
+      "tr": "{{3:1:0000}}Eeeeeeeee...{{5:0}} {{0:3:0000}}Marakaslarımı{{0:3:FFFF}} geri\nalabildin mi?\n\nSakın onları sallıyor olmasınlar."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}SHALA-KALA!{{5:0}}\nThose are...{{0:2:6400}}\n\n{{3:1:071A}}Those are my {{0:3:0000}}maracas{{0:3:FFFF}}!{{5:2}}\nPlease giiiiiive them to {{5:0}}meeeeeeeee!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}ŞALA-KALA!{{5:0}}\nBunlar...{{0:2:6400}}\n\n{{3:1:071A}}Bunlar benim {{0:3:0000}}marakaslarım{{0:3:FFFF}}!{{5:2}}\nLütfen bana veeeeeer{{5:0}} onlarıııııııı!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0700}}♪SHAAAAAA-{{5:0}}LAAAAAH-{{5:0}}KAAAAAAH!♪{{5:0}}\n\n\n{{3:1:0000}}But wait!{{5:1}} There's something wrong with\nmy maracas!\n\n{{3:1:0900}}The {{0:3:0000}}Korok seeds {{0:3:FFFF}}inside are gone!{{5:0}}\nHow am I supposed to dance now?{{5:0}}\nShoko{{0:2:5000}}...{{0:2:6400}}\nIf I had just {{0:3:0000}}one{{0:3:FFFF}} {{0:3:0000}}Korok seed{{0:3:FFFF}},{{5:0}} I could\nsing, dance, and use my {{0:3:0200}}powers{{0:3:FFFF}} {{5:0}}to help\nyou.",
+      "tr": "{{3:1:0700}}♪ŞAAAAAA-{{5:0}}LAAAAAH-{{5:0}}KAAAAAAH!♪{{5:0}}\n\n\n{{3:1:0000}}Ama bir dakika!{{5:1}} Marakaslarımda bir\ntuhaflık var!\n\n{{3:1:0900}}İçindeki {{0:3:0000}}Korok Tohumları{{0:3:FFFF}} gitmiş!{{5:0}}\nŞimdi nasıl dans edeceğim ben?{{5:0}}\nŞoko{{0:2:5000}}...{{0:2:6400}}\nSadece {{0:3:0000}}bir{{0:3:FFFF}} {{0:3:0000}}Korok Tohumum{{0:3:FFFF}} olsaydı{{5:0}}\nşarkı söyler, dans eder ve sana yardım\netmek için {{0:3:0200}}güçlerimi{{0:3:FFFF}} {{5:0}}kullanabilirdim."
+    },
+    {
+      "label": "Talk04_01",
+      "en": "{{3:1:0000}}You see, I have the power of {{0:3:0200}}inventory{{0:3:FFFF}}\nexpansion!{{5:1}} So let me know if you find\nsome {{0:3:0000}}Korok seeds{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Bak, bende {{0:3:0200}}envanter{{0:3:FFFF}} genişletme gücü\nvar!{{5:1}} O yüzden {{0:3:0000}}Korok Tohumu{{0:3:FFFF}} bulursan\nbana haber ver!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B13}}*sniff*{{5:1}}\nBut wait...{{5:1}}\n*sniff sniff*\nDo you have a {{0:3:0000}}Korok seed{{0:3:FFFF}}?!\n\n\n{{3:1:0700}}You do!{{5:2}} You got a {{0:3:0000}}Korok seed{{0:3:FFFF}} from one\nof the forest children!\n\nIf you'll give me just {{0:3:0000}}one{{0:3:FFFF}} {{0:3:0000}}Korok seed{{0:3:FFFF}},{{5:0}} I'll \nmake your {{0:3:0200}}inventory {{0:3:FFFF}}bigger in return!{{1:4:040005000001}}",
+      "tr": "{{3:1:0B13}}*koklar*{{5:1}}\nDur bir dakika...{{5:1}}\n*koklar koklar*\nSende {{0:3:0000}}Korok Tohumu{{0:3:FFFF}} mu var?!\n\n\n{{3:1:0700}}Var!{{5:2}} Orman çocuklarından birinden\n{{0:3:0000}}Korok Tohumu{{0:3:FFFF}} almışsın!\n\nBana sadece {{0:3:0000}}bir{{0:3:FFFF}} {{0:3:0000}}Korok Tohumu{{0:3:FFFF}} verirsen{{5:0}}\nkarşılığında {{0:3:0200}}envanterini{{0:3:FFFF}} büyütürüm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "Talk05_01",
+      "en": "{{3:1:0B00}}Shaka! {{0:3:0200}}{{5:2}}{{0:3:FFFF}}You're gonna give me the\n{{0:3:0000}}Korok seed{{0:3:FFFF}}?\n\n{{3:1:0001}}If you give me {{0:3:0000}}one{{0:3:FFFF}} {{0:3:0000}}Korok seed{{0:3:FFFF}},{{5:0}} I'll make\nyour {{0:3:0200}}inventory{{0:3:FFFF}} bigger!{{1:4:040005000001}}",
+      "tr": "{{3:1:0B00}}Şaka! {{0:3:0200}}{{5:2}}{{0:3:FFFF}}Bana o {{0:3:0000}}Korok Tohumunu{{0:3:FFFF}}\nverecek misin?\n\n{{3:1:0001}}Bana {{0:3:0000}}bir{{0:3:FFFF}} {{0:3:0000}}Korok Tohumu{{0:3:FFFF}} verirsen{{5:0}}\n{{0:3:0200}}envanterini{{0:3:FFFF}} büyütürüm!{{1:4:040005000001}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0A00}}Oh! {{5:0}}Look at the time!\n\n\n{{3:1:0900}}I need to get back before {{0:3:0000}}Grandpa{{0:3:FFFF}} yells\nat me.{{5:2}} {{0:2:5000}}Shoko...{{0:2:6400}}\n\n{{3:1:0000}}Sorry, I have to go. But I still need\nKorok seeds,{{5:0}} so bring some to\n{{0:3:0000}}Korok Forest{{0:3:FFFF}} if you find any!",
+      "tr": "{{3:1:0A00}}Aaa! {{5:0}}Saate bak!\n\n\n{{3:1:0900}}{{0:3:0000}}Dedecik{{0:3:FFFF}} bana kızmadan geri dönmem\nlazım.{{5:2}} {{0:2:5000}}Şoko...{{0:2:6400}}\n\n{{3:1:0000}}Kusura bakma, gitmeliyim. Ama hala\nKorok Tohumuna ihtiyacım var,{{5:0}} bulursan\n{{0:3:0000}}Korok Ormanı'na{{0:3:FFFF}} getir!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0900}}{{0:2:5000}}Shoko...{{0:2:6400}}",
+      "tr": "{{3:1:0900}}{{0:2:5000}}Şoko...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}The children of the forest must have \ntaken the {{0:3:0000}}Korok seeds {{0:3:FFFF}}from my beloved\nmaracas.\n{{3:1:0900}}I never thought I'd be the target of one\nof their pranks.{{5:0}} Shoko...",
+      "tr": "{{3:1:0000}}Sevgili marakaslarımın içindeki {{0:3:0000}}Korok\nTohumlarını{{0:3:FFFF}} kesin orman çocukları aldı.\n\n{{3:1:0900}}Şakalarının hedefi olacağımı hiç\ndüşünmezdim.{{5:0}} Şoko..."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0700}}SHALAKA!{{5:0}} {{5:2}}So which {{0:3:0200}}stash{{0:3:FFFF}} do you want\nmore slots in?{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}",
+      "tr": "{{3:1:0700}}ŞALAKA!{{5:0}} {{5:2}}Peki hangi {{0:3:0200}}çantana{{0:3:FFFF}} daha fazla\nyer açayım?{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{4:2:160043007500730074006F006D0048006100700070007900}}{{3:1:0001}}{{0:2:7D00}}OH, YEAH!{{0:2:6400}}\n\n\n♪Shaky sha-kah!♪",
+      "tr": "{{4:2:160043007500730074006F006D0048006100700070007900}}{{3:1:0001}}{{0:2:7D00}}İŞTE BU!{{0:2:6400}}\n\n\n♪Şıngır şa-kah!♪"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0A01}}SHOLOKO?!\n\n\n{{3:1:0601}}Then how are you talking to me, silly\nboy?",
+      "tr": "{{3:1:0A01}}ŞOLOKO?!\n\n\n{{3:1:0601}}Öyleyse benimle nasıl konuşuyorsun,\nşapşal çocuk?"
+    },
+    {
+      "label": "Talk11_1",
+      "en": "{{3:1:0000}}Your {{0:3:0200}}weapon stash {{0:3:FFFF}}has been expanded.{{5:2}}\n{{0:2:5000}}Shalaka!{{0:2:6400}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Silah çantan{{0:3:FFFF}} genişletildi.{{5:2}}\n{{0:2:5000}}Şalaka!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk11_2",
+      "en": "{{3:1:0000}}Your {{0:3:0200}}bow stash {{0:3:FFFF}}has been expanded!{{5:2}}\n{{0:2:5000}}Shalaka!{{0:2:6400}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yay çantan{{0:3:FFFF}} genişletildi!{{5:2}}\n{{0:2:5000}}Şalaka!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk11_3",
+      "en": "{{3:1:0000}}Your {{0:3:0200}}shield stash {{0:3:FFFF}}has been expanded!{{5:2}}\n{{0:2:5000}}Shalaka!{{0:2:6400}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Kalkan çantan{{0:3:FFFF}} genişletildi!{{5:2}}\n{{0:2:5000}}Şalaka!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0B00}}*sniff sniff*{{5:2}}\nYou don't happen to have any\n{{0:3:0000}}Korok seeds{{0:3:FFFF}},{{5:0}} do you?",
+      "tr": "{{3:1:0B00}}*koklar*{{5:2}}\nSende hiç {{0:3:0000}}Korok Tohumu{{0:3:FFFF}} var mı{{5:0}}\nacaba?"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0000}}...{{5:2}}Shalaka?{{5:2}}",
+      "tr": "{{3:1:0000}}...{{5:2}}Şalaka?{{5:2}}"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0709}}♪Shala-zah!{{5:0}} Shala-kah!♪\n\n\nIt's been 100 years since anyone has\nbeen able to see me!\n\n{{3:1:0002}}I'm Hestu, {{5:1}}and I need your help!",
+      "tr": "{{3:1:0709}}♪Şala-zah!{{5:0}} Şala-kah!♪\n\n\nYüz yıldır beni görebilen tek bir kişi\nbile çıkmamıştı!\n\n{{3:1:0002}}Ben Hestu, {{5:1}}ve yardımına ihtiyacım var!"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}Shalaka?! {{5:0}}Could it be?{{0:2:6400}}\n\n\nMy {{0:3:0000}}maracas{{0:3:FFFF}}!{{5:2}}\nYou got them back!\n\n♪PLEASE GIVE THEM TO MEEEEEEE!♪",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Şalaka?! {{5:0}}Yoksa?{{0:2:6400}}\n\n\n{{0:3:0000}}Marakaslarım{{0:3:FFFF}}!{{5:2}}\nOnları geri almışsın!\n\n♪LÜTFEN ONLARI BANA VEEEEEER!♪"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0613}}I still smell {{0:3:0200}}Korok seeds{{0:3:FFFF}} on you.{{5:2}}\nWant me to expand your {{0:3:0200}}inventory{{0:3:FFFF}}\nagain?{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}",
+      "tr": "{{3:1:0613}}Üzerinde hala {{0:3:0200}}Korok Tohumu{{0:3:FFFF}} kokusu\nalıyorum.{{5:2}} {{0:3:0200}}Envanterini{{0:3:FFFF}} tekrar\ngenişletmemi ister misin?{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0700}}♪Shalaka!♪\n\n\n{{3:1:0601}}I'll be here for a little while,{{5:0}} so if you find\nmore {{0:3:0200}}Korok seeds{{0:3:FFFF}}, bring them to me!",
+      "tr": "{{3:1:0700}}♪Şalaka!♪\n\n\n{{3:1:0601}}Bir süre daha buralardayım,{{5:0}} daha fazla\n{{0:3:0200}}Korok Tohumu{{0:3:FFFF}} bulursan bana getir!"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0900}}{{0:2:5000}}Shoko...{{0:2:6400}}\n\n\n{{3:1:0601}}I'll be here for a little while,{{5:0}} so if you\nwant to expand your {{0:3:0200}}inventory{{0:3:FFFF}}, come talk\nto me.",
+      "tr": "{{3:1:0900}}{{0:2:5000}}Şoko...{{0:2:6400}}\n\n\n{{3:1:0601}}Bir süre daha buralardayım,{{5:0}} {{0:3:0200}}envanterini{{0:3:FFFF}}\ngenişletmek istersen gelip benimle konuş."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0600}}Shala-kala! \n\n\nYou want to expand your {{0:3:0200}}inventory{{0:3:FFFF}}? {{5:1}}\nI need those {{0:3:0200}}Korok seeds{{0:3:FFFF}}!{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}",
+      "tr": "{{3:1:0600}}Şala-kala!\n\n\n{{0:3:0200}}Envanterini{{0:3:FFFF}} genişletmek mi istiyorsun? {{5:1}}\nO {{0:3:0200}}Korok Tohumlarına{{0:3:FFFF}} ihtiyacım var!{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}"
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0B00}}Want to expand a different {{0:3:0200}}stash{{0:3:FFFF}}?{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}",
+      "tr": "{{3:1:0B00}}Başka bir {{0:3:0200}}çantanı{{0:3:FFFF}} genişletmek ister\nmisin?{{1:8:00002A004E00700063005F004F006C0064004B006F0072006F006B005F0057006500610070006F006E0031003100010024004E00700063005F004F006C0064004B006F0072006F006B005F0042006F0077003000380002002A004E00700063005F004F006C0064004B006F0072006F006B005F0053006800690065006C00640031003600030000000003}}"
+    }
+  ]
+}

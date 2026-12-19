@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_SouthHateru005.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}{{0:2:5000}}Hey, Shibo... You think this nosy guy right here\nis interested in horses?{{0:2:6400}}",
+      "tr": "{{3:1:0006}}{{0:2:5000}}Hey, Shibo... Sence şu meraklı abi\natlarla ilgileniyor mudur?{{0:2:6400}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0010}}{{0:2:5000}}Looks like it to me, Darton... Judging from his eyes,\nhe's just itching to get into the saddle.{{0:2:6400}}",
+      "tr": "{{3:1:0010}}{{0:2:5000}}Bana öyle geliyor, Darton... Gözlerine bakılırsa\neyere atlamak için can atıyor.{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}{{0:2:5000}}You're right. He's got eyes that just say, like...\n\"Nothing in this world matters to me\nexcept horses.\"{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:5000}}Haklısın. Gözleri resmen şöyle diyor:\n\"Bu dünyada atlardan başka hiçbir şey\numurumda değil.\"{{0:2:6400}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:2:5000}}{{3:1:0101}}That means...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0101}}Bu da demek oluyor ki...{{0:2:6400}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0101}}{{0:2:5000}}THAT MEANS...{{0:2:6400}}",
+      "tr": "{{3:1:0101}}{{0:2:5000}}BU DA DEMEK OLUYOR Kİ...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:070B}}That means we've got ourselves\na customer!",
+      "tr": "{{3:1:070B}}Yeni bir müşterimiz var!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:070A}}Howdy, mister man!{{5:0}} Welcome to\n{{0:3:0200}}Dueling Peaks Stables{{0:3:FFFF}}!\n\nOr...{{5:1}}welcome to the front of\n{{0:3:0200}}Dueling Peaks Stables{{0:3:FFFF}}, I guess.",
+      "tr": "{{3:1:070A}}Selam, bayım!{{5:0}} {{0:3:0200}}Düello Zirveleri\nAhırı'na{{0:3:FFFF}} hoş geldin!\n\nYa da...{{5:1}} {{0:3:0200}}Düello Zirveleri Ahırı'nın{{0:3:FFFF}}\nönüne hoş geldin diyelim."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}You really can tell just by looking into\nhis eyes!\n\nBro, his head is just filled with horse\nstuff, right?",
+      "tr": "{{3:1:0000}}Gerçekten de gözlerinden anlaşılıyor!\n\n\nKardeşim, kafasının içi tamamen atlarla\ndolu, değil mi?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}That's right! Just look at his eyes!{{5:0}}\nRight now in his head, it's all{{5:0}} horses,\nhorses, horses, food, and horses...right?",
+      "tr": "{{3:1:0000}}Aynen öyle! Şu gözlere bak!{{5:0}} Şu an\nkafasında sadece{{5:0}} atlar, atlar, atlar,\nyemek ve atlar var... değil mi?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0709}}In that case, you should feel free to ask\nus anything at all about horses!",
+      "tr": "{{3:1:0709}}Öyleyse atlar hakkında aklına ne gelirse\nbize çekinmeden sorabilirsin!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0709}}Do you want to hear some tips to help\nyou master your horse?{{5:1}} Yay or neigh?\n\n{{0:2:5000}}I didn't think of that joke, by the way.{{5:1}} That's one\nof my dad's jokes!{{0:2:6400}}{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0709}}Atına hakim olman için birkaç ipucu\nduymak ister misin?{{5:1}} Ne dersin, bu\nfikre dörtnala koşar mısın?\n{{0:2:5000}}Bu arada bu espri benim değil.{{5:1}} Babamın\nesprilerinden biri!{{0:2:6400}}{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Catching a horse...",
+      "tr": "At yakalamak..."
+    },
+    {
+      "label": "0001",
+      "en": "Good horses?",
+      "tr": "İyi atlar?"
+    },
+    {
+      "label": "0002",
+      "en": "How do I train one?",
+      "tr": "Nasıl eğitirim?"
+    },
+    {
+      "label": "0003",
+      "en": "No, I'm fine.",
+      "tr": "Yok, sağ olun."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}Wild horses get scared easily, and if they\nnotice people near them, they'll take off.\n\nJust sneak up on 'em from behind real\nslow. When you get good and close...\n\n{{3:1:0700}}grab 'em and jump on quick!",
+      "tr": "{{3:1:0004}}Yabani atlar kolay ürker, yakınlarında\nbirini fark ederlerse hemen kaçarlar.\n\nArkalarından usulca, yavaşça yaklaş.\nİyice yaklaşınca da...\n\n{{3:1:0700}}yakalayıp hemen sırtına atla!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0510}}If you crouch and sneak up quietly...\n\n\n{{3:1:070A}}they won't notice you!",
+      "tr": "{{3:1:0510}}Çömelip sessizce yaklaşırsan...\n\n\n{{3:1:070A}}seni fark etmezler!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}Horses with {{0:3:0200}}spots {{0:3:FFFF}}on them are even-\ntempered and easy to train.\n\nOn the other hand, horses that are all\n{{0:3:0200}}one color{{0:3:FFFF}}, like straight black or white,\nare a bit more wild and harder to train.",
+      "tr": "{{3:1:0004}}Üzerinde {{0:3:0200}}benekler{{0:3:FFFF}} olan atlar uysaldır\nve kolay eğitilir.\n\nÖte yandan tamamen siyah ya da beyaz\ngibi {{0:3:0200}}tek renk{{0:3:FFFF}} atlar biraz daha vahşi\nve eğitmesi zordur."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B00}}But a {{0:3:0200}}one-color{{0:3:FFFF}} horse has more\nstamina and runs faster, right?",
+      "tr": "{{3:1:0B00}}Ama {{0:3:0200}}tek renk{{0:3:FFFF}} atların dayanıklılığı daha\nfazladır ve daha hızlı koşarlar, değil mi?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0601}}Dad said they're hard to handle at first,\nbut if you spend a lot of time with a\n{{0:3:0200}}one-color {{0:3:FFFF}}horse, you'll be best buds!",
+      "tr": "{{3:1:0601}}Babam başta zor olduklarını ama\n{{0:3:0200}}tek renk{{0:3:FFFF}} bir atla çok vakit geçirirsen\nen iyi dost olacağınızı söyledi!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Dad also said that beginners should start\nwith {{0:3:0200}}spotted {{0:3:FFFF}}horses...{{5:1}} When I grow up,\nI'll ride a {{0:3:0200}}one-color{{0:3:FFFF}} horse, though!",
+      "tr": "{{3:1:0000}}Babam yeni başlayanların {{0:3:0200}}benekli{{0:3:FFFF}} atlarla\nbaşlaması gerektiğini de söyledi...{{5:1}}\nAma büyüyünce ben {{0:3:0200}}tek renk{{0:3:FFFF}} at süreceğim!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}They're really wild, so they'll run in\ndifferent directions and buck here and\nthere because they aren't trained yet.\nWhen that happens, you've gotta soothe\nthem!",
+      "tr": "{{3:1:0004}}Çok vahşidirler, henüz eğitilmedikleri\niçin sağa sola koşup huysuzluk ederler.\n\nÖyle olunca onları sakinleştirmen\ngerekir!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0B00}}But dad also said that just constantly\nsoothing them won't do at all.",
+      "tr": "{{3:1:0B00}}Ama babam sürekli sakinleştirmenin de\nhiç işe yaramayacağını söyledi."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0601}}The trick is to soothe them when they do\nwhat you want them to do.\n\nIt's like saying \"thanks\" to them for a job\nwell done!",
+      "tr": "{{3:1:0601}}İşin sırrı, istediğini yaptıklarında onları\nsakinleştirmektir.\n\nİyi iş çıkardıkları için \"teşekkürler\"\ndemek gibi!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:010A}}Hey, mister! Ya get all that?",
+      "tr": "{{3:1:010A}}Hey, bayım! Hepsini anladın mı?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0709}}Dad taught us a lot.\nJust leave the horsin' around to us!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0709}}Babam bize çok şey öğretti.\nAt işlerini bize bırak!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0704}}See ya! Bye-bye!{{5:0}}\nTake care, now!",
+      "tr": "{{3:1:0704}}Görüşürüz! Bay bay!{{5:0}}\nKendine iyi bak!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0709}}My dad was the second-best horse\nguy, you know!",
+      "tr": "{{3:1:0709}}Babam en iyi ikinci at uzmanıydı,\nbiliyor musun!"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0700}}Pretty impressive, right!",
+      "tr": "{{3:1:0700}}Epey etkileyici, değil mi!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0004}}Look, Shibo, it's the twinless dude!",
+      "tr": "{{3:1:0004}}Bak Shibo, ikizsiz abi gelmiş!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0004}}Look, Darton, it's the—{{5:2}}\nOh,{{5:1}} you already said that.",
+      "tr": "{{3:1:0004}}Bak Darton, ikizsiz—{{5:2}}\nHa,{{5:1}} sen zaten söylemişsin."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0109}}Dad taught us a lot! If you wanna know\nabout horses, just ask us!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0109}}Babam bize çok şey öğretti! Atlar\nhakkında bir şey öğrenmek istersen\nbize sor!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0922}}{{0:2:5000}}So sleepy...{{0:2:6400}}",
+      "tr": "{{3:1:0922}}{{0:2:5000}}Çok uykum var...{{0:2:6400}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{0:2:5000}}{{3:1:0021}}One spotted horse...{{5:2}}\nTwo spotted horses...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Bir benekli at...{{5:2}}\nİki benekli at...{{0:2:6400}}"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}Today I'm gonna beat {{0:3:0200}}Darton{{0:3:FFFF}}\nto the place where the horses are!",
+      "tr": "{{3:1:0000}}Bugün atların olduğu yere {{0:3:0200}}Darton'dan{{0:3:FFFF}}\nönce varacağım!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0700}}All right! I got here before Darton!",
+      "tr": "{{3:1:0700}}Harika! Darton'dan önce geldim!"
+    },
+    {
+      "label": "Near_01",
+      "en": "Phwee...",
+      "tr": "Fiyuu..."
+    },
+    {
+      "label": "Near_02",
+      "en": "Nay...",
+      "tr": "İhaa..."
+    }
+  ]
+}

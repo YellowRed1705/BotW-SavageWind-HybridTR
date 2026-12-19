@@ -1,0 +1,375 @@
+{
+  "file": "EventFlowMsg/HatenoMini_BlueFire.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Busy, busy...",
+      "tr": "İş başımdan aşkın..."
+    },
+    {
+      "label": "near01",
+      "en": "Put in the materials!",
+      "tr": "Malzemeleri at içine!"
+    },
+    {
+      "label": "near02",
+      "en": "Ready and waiting.",
+      "tr": "Hazır ve nazır."
+    },
+    {
+      "label": "near03",
+      "en": "Open for business.",
+      "tr": "Dükkan açık."
+    },
+    {
+      "label": "near04",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near05",
+      "en": "Oho!",
+      "tr": "Oho!"
+    },
+    {
+      "label": "near06",
+      "en": "*huff* *huff*",
+      "tr": "*puflama* *puflama*"
+    },
+    {
+      "label": "0000",
+      "en": "The furnace is lit.",
+      "tr": "Ocak yandı."
+    },
+    {
+      "label": "0002",
+      "en": "I met a child.",
+      "tr": "Bir çocukla tanıştım."
+    },
+    {
+      "label": "0003",
+      "en": "Who's Purah?",
+      "tr": "Purah kim?"
+    },
+    {
+      "label": "0004",
+      "en": "I know!",
+      "tr": "Biliyorum!"
+    },
+    {
+      "label": "0005",
+      "en": "I didn't know.",
+      "tr": "Bilmiyordum."
+    },
+    {
+      "label": "0006",
+      "en": "Let's do it!",
+      "tr": "Hadi yapalım!"
+    },
+    {
+      "label": "0008",
+      "en": "Ancient soldier gear?",
+      "tr": "Kadim asker teçhizatı mı?"
+    },
+    {
+      "label": "0009",
+      "en": "Ancient furnace?",
+      "tr": "Kadim Ocak mı?"
+    },
+    {
+      "label": "0010",
+      "en": "Cherry?",
+      "tr": "Cherry mi?"
+    },
+    {
+      "label": "0011",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0012",
+      "en": "Tell me!",
+      "tr": "Anlat!"
+    },
+    {
+      "label": "0013",
+      "en": "You don't have to.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "0014",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0015",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0016",
+      "en": "Rupees?",
+      "tr": "Rupi mi?"
+    },
+    {
+      "label": "0017",
+      "en": "That's right!",
+      "tr": "Doğru!"
+    },
+    {
+      "label": "0018",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0019",
+      "en": "Purah got younger.",
+      "tr": "Purah gençleşmiş."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}Are you...{{5:0}}the one called...{{5:0}}Link?{{1:4:0E000F000001}}",
+      "tr": "{{3:1:0B00}}Sen...{{5:0}} şu...{{5:0}} Link denen kişi misin?{{1:4:0E000F000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:000C}}Hm? {{5:0}}Hm. {{5:0}}That's too bad. If you WERE\nthe legendary Link, there would be\nsomething important I'd need to tell you.\nBut how can I determine with full\ncertainty whether or not you are the\ntrue hero? Yes, how indeed? Hm?\n{{3:1:0B00}}Hm, hm, yes. If you can show me the\nwounds your {{0:3:0000}}body {{0:3:FFFF}}suffered 100 years\nago, that should prove you are truly Link.",
+      "tr": "{{3:1:000C}}Hım? {{5:0}}Hım. {{5:0}}Çok yazık. Efsanevi Link\nOLSAYDIN sana söylemem gereken çok\nönemli bir şey vardı.\nFakat gerçek kahraman olup olmadığını\nkesin olarak nasıl anlayabilirim? Evet,\nnasıl acaba? Hım?\n{{3:1:0B00}}Hım, hım, evet. 100 yıl önce {{0:3:0000}}bedeninin {{0:3:FFFF}}\naldığı yaraları bana gösterirsen gerçek\nLink olduğunu kanıtlamış olursun."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Hm? Hm! Hmm...{{5:0}} Yes, the number of\nscars on your body...{{5:2}}just as I remember.\n\nMost seem to have healed, but they do\nline up with the scars I know you got\nduring the {{0:3:0000}}Great Calamity {{0:3:FFFF}}100 years ago.",
+      "tr": "{{3:1:0000}}Hım? Hım! Hımm...{{5:0}} Evet, vücudundaki\nyara izlerinin sayısı...{{5:2}} tıpkı hatırladığım\ngibi.\nÇoğu iyileşmiş görünüyor ama 100 yıl\nönce {{0:3:0000}}Büyük Felaket {{0:3:FFFF}}sırasında aldığını\nbildiğim izlerle birebir örtüşüyor."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Hm. Just as I thought.{{5:2}} Then get out. {{5:0}}\nGet out now—right this moment.",
+      "tr": "{{3:1:0000}}Hım. Tahmin ettiğim gibi.{{5:2}} Öyleyse çık\ndışarı. {{5:0}}Hemen çık - şu saniye."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B01}}Hm? {{5:0}}Purah? A child?\n\n\n{{3:1:0A00}}What?! She really has a kid? {{5:2}}Hmm. Or do\nyou mean that Purah aged backward...{{5:0}}\nand SHE is now a child?{{1:10:130001CD}}\nHm?{{5:0}} Are you certain?\n{{0:2:5000}}{{3:1:0900}}Hm! {{5:2}}So she's as crazy as ever.{{0:2:6400}}\n\n{{3:1:0001}}Okeydoke. {{5:0}}Knowing her{{5:0}}, I'm guessing\nshe screwed up some experiment.\nHm, hm, yes. Typical.",
+      "tr": "{{3:1:0B01}}Hım? {{5:0}}Purah mı? Bir çocuk mu?\n\n\n{{3:1:0A00}}Ne?! Çocuğu mu olmuş?! {{5:2}}Hımm. Yoksa\nPurah tersine yaşlanıp...{{5:0}} KENDİSİ mi\nçocuk oldu demek istiyorsun?{{1:10:130001CD}}\nHım?{{5:0}} Emin misin?\n{{0:2:5000}}{{3:1:0900}}Hım! {{5:2}}Demek hala eskisi gibi çatlak.{{0:2:6400}}\n\n{{3:1:0001}}Tamamdır. {{5:0}}Onu tanıyorsam{{5:0}} kesin bir\ndeneyi eline yüzüne bulaştırmıştır.\nHım, hım, evet. Tam ona göre."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hm, yes, OK. {{5:0}}That's fine if you\ndon't know.",
+      "tr": "{{3:1:0000}}Hım, evet, peki. {{5:0}}Bilmemen sorun değil."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0601}}Let us return to the subject at hand, hm?",
+      "tr": "{{3:1:0601}}Konumuza dönelim, hım?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Did you know that the {{0:3:0000}}Calamity {{0:3:FFFF}}is\nregaining its power?{{1:4:040005000002}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Felaket'in {{0:3:FFFF}}gücünü yeniden topladığını\nbiliyor muydun?{{1:4:040005000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Hmm, I see. {{5:0}}Then I don't need to tell you\nmy story, hm?{{1:4:0C000D000002}}",
+      "tr": "{{3:1:0000}}Hımm, anlıyorum. {{5:0}}Öyleyse sana hikayemi\nanlatmama gerek yok, hım?{{1:4:0C000D000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0A00}}Are {{5:0}}you{{5:0}} serious?!{{5:2}} Well then, I suppose\nI should tell you my story, hm?{{1:4:0C000D000002}}",
+      "tr": "{{3:1:0A00}}Ciddi {{5:0}}misin{{5:0}} sen?!{{5:2}} O halde sana hikayemi\nanlatsam iyi olacak, hım?{{1:4:0C000D000002}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}The goal of our Sheikah research lab is\nsimple, really. {{5:0}}We aim to destroy the\n{{0:3:0000}}Calamity {{0:3:FFFF}}that has endured across time...\nto rid Hyrule of its dark influence...\nand above all...{{5:0}}to rescue Princess Zelda,\nwho is now a prisoner of the {{0:3:0000}}Calamity{{0:3:FFFF}}.\n{{3:1:0300}}We have worked ourselves to the bone\nconducting our research. For a time,\nI feared I'd pass before we could prevail.\n{{0:2:7D00}}{{3:1:0600}}{{0:2:6400}}HOWEVER!{{5:0}} You, {{0:3:0200}}Link{{0:3:FFFF}}, managed to\nawaken before this old sack of flesh\ngave out. That means...\nTHE TIME IS NOW! {{5:2}}Hm, yes, yes!",
+      "tr": "{{3:1:0000}}Sheikah araştırma laboratuvarımızın amacı\naslında çok basit. {{5:0}}Çağlar boyu varlığını\nsürdüren {{0:3:0000}}Felaket'i {{0:3:FFFF}}yok etmeyi...\nHyrule'u onun karanlık pençesinden\nkurtarmayı ve her şeyden önce...{{5:0}} {{0:3:0000}}Felaket'in{{0:3:FFFF}}\nesiri olan Prenses Zelda'yı kurtarmayı!\n{{3:1:0300}}Araştırmalarımız uğruna canımızı dişimize\ntaktık. Bir ara zafere ulaşamadan göçüp\ngideceğim diye korkmuştum.\n{{0:2:7D00}}{{3:1:0600}}{{0:2:6400}}ANCAK!{{5:0}} Sen, {{0:3:0200}}Link{{0:3:FFFF}}, bu ihtiyar kemik\ntorbası pes etmeden uyanmayı başardın.\nBu da demek oluyor ki...\nVAKİT ŞİMDİDİR! {{5:2}}Hım, evet, evet!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}We must destroy the {{0:3:0000}}Calamity{{0:3:FFFF}}!{{1:10:060001CD}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Felaket'i{{0:3:FFFF}} yok etmeliyiz!{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0601}}Hm! Hm?{{5:0}} Did you catch all that?",
+      "tr": "{{3:1:0601}}Hım! Hım?{{5:0}} Hepsini yakaladın mı?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B13}}Hm? Me?\n\n\n{{0:2:7D00}}{{3:1:0A00}}Are {{5:2}}you{{5:2}} serious?!{{0:2:6400}}\n\n\n{{3:1:0601}}It seems I got so excited I forgot to\nintroduce myself!{{5:2}} I'll start over, hm?",
+      "tr": "{{3:1:0B13}}Hım? Ben mi?\n\n\n{{0:2:7D00}}{{3:1:0A00}}Ciddi {{5:2}}misin{{5:2}} sen?!{{0:2:6400}}\n\n\n{{3:1:0601}}Heyecandan kendimi tanıtmayı unutmuşum\nanlaşılan!{{5:2}} Baştan alayım, hım?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Yes, bye!",
+      "tr": "{{3:1:0000}}Evet, güle güle!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Ah... {{5:1}} The ancient oven...{{5:1}} You see, it's a\nbit out of sorts right now, so it's\nimpossible to make {{0:3:0000}}ancient soldier gear{{0:3:FFFF}}.\nHm... {{5:0}}Yes, I suppose we'll have to\ncarry the {{0:3:0200}}blue flame{{0:3:FFFF}} over from the\n{{0:3:0200}}ancient furnace {{0:3:FFFF}}again.{{1:6:080009000A000B000003}}",
+      "tr": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Ah... {{5:1}}Kadim fırın...{{5:1}} Şu sıralar keyfi biraz\nkaçıktır, o yüzden {{0:3:0000}}kadim asker teçhizatı{{0:3:FFFF}}\nüretmek imkansız.\nHım... {{5:0}}Evet, sanırım {{0:3:0200}}Kadim Ocak'tan {{0:3:FFFF}}\ntekrar buraya {{0:3:0200}}Mavi Alev{{0:3:FFFF}} taşımamız\ngerekecek.{{1:6:080009000A000B000003}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}Ancient soldier gear is something we\nSheikah developed with ancient power.\nIt's easy to make it. {{5:0}}Yes, hm! A breeze!\nJust take the {{0:3:0200}}ancient materials{{0:3:FFFF}}\nthat the {{0:3:0200}}Guardians {{0:3:FFFF}}drop...{{5:0}}\n{{0:2:5000}}And some rupees...{{0:2:6400}}\nAnd toss them into {{0:3:0200}}Cherry{{0:3:FFFF}}.{{5:2}} I mean...\ninto the ancient oven. Yes. That.\n\n{{3:1:0900}}However! {{5:0}}The ancient oven is still out\nof sorts. {{5:0}}Hmm... Who do we know who\ncan do something about that?",
+      "tr": "{{3:1:0001}}Kadim asker teçhizatı, biz Sheikah'ların\nkadim güçle geliştirdiği ekipmandır.\nÜretmesi çok kolaydır. {{5:0}}Evet, hım! Çocuk oyuncağı!\n{{0:3:0200}}Muhafızların {{0:3:FFFF}}düşürdüğü {{0:3:0200}}kadim\nmalzemeleri{{0:3:FFFF}} al...{{5:0}}\n{{0:2:5000}}Biraz da rupi ekle...{{0:2:6400}}\nSonra hepsini {{0:3:0200}}Cherry'nin{{0:3:FFFF}} içine at.{{5:2}} Yani...\nkadim fırının içine. Evet. Öyle.\n\n{{3:1:0900}}Gelgelelim! {{5:0}}Kadim fırının keyfi hala\nyerinde değil. {{5:0}}Hımm... Bu işe el atabilecek\nkimi tanıyoruz acaba?"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}An {{0:3:0200}}ancient furnace {{0:3:FFFF}}can be simply\ndescribed as{{5:0}} a singular place that\ngathers massive amounts of energy.\nGet the {{0:3:0200}}blue flame {{0:3:FFFF}}from {{0:3:0200}}Tumlea Heights{{0:3:FFFF}},\nput it in the {{0:3:0200}}furnace{{0:3:FFFF}}, and then {{0:3:0200}}Cherry{{0:3:FFFF}}...{{5:2}}\nI mean...the ancient oven will be fixed.\nHowever! {{5:0}}At my age, it's not so easy to\nclimb mountains and cross rivers. Hm.\n\n{{3:1:0900}}And my wife is jealous of {{0:3:0200}}Cherry{{0:3:FFFF}}, so she\nrefuses to get the {{0:3:0200}}blue flame {{0:3:FFFF}}for me...{{5:0}}\n*sigh*",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Kadim Ocak{{0:3:FFFF}}, kısaca muazzam miktarda{{5:0}}\nenerjiyi tek bir noktada toplayan eşsiz bir\nyer olarak tanımlanabilir.\n{{0:3:0200}}Tumlea Tepeleri'nden{{0:3:FFFF}} {{0:3:0200}}Mavi Alev'i {{0:3:FFFF}}alıp\ndışarıdaki {{0:3:0200}}ocağa{{0:3:FFFF}} koyarsan {{0:3:0200}}Cherry{{0:3:FFFF}}...{{5:2}}\nyani kadim fırın düzelir.\nAncak! {{5:0}}Benim yaşımda dağ tırmanıp\nnehir aşmak pek kolay olmuyor. Hım.\n\n{{3:1:0900}}Eşim de {{0:3:0200}}Cherry'yi{{0:3:FFFF}} kıskandığı için benim\nyerime {{0:3:0200}}Mavi Alev'i {{0:3:FFFF}}getirmeyi reddediyor...{{5:0}}\n*iç çeker*"
+    },
+    {
+      "label": "talk18",
+      "en": "{{0:2:7D00}}Robbie!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}Robbie!{{0:2:6400}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Hm! Yes, I see.{{5:2}} In that case...",
+      "tr": "{{3:1:0000}}Hım! Evet, anlıyorum.{{5:2}} O halde..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0A00}}You! Link!{{5:2}} Listen up, hm!\n\n\n{{4:2:16004800610070007000790052006F006200650072007900}}{{3:1:0701}}My darling {{0:3:0200}}Cherry{{0:3:FFFF}} is back to normal!\nSuch is the power of love...{{5:0}} My love\nmade {{0:3:0200}}Cherry {{0:3:FFFF}}well again!{{1:10:000001CD}}\n{{3:1:0B01}}...\n\n\n{{3:1:0B12}}Oh... Well, thank you. Yes, quite.\n\n\n{{3:1:0001}}Now then, {{5:2}}please take this as a gift of\nmy gratitude now that {{0:3:0200}}Cherry{{0:3:FFFF}} is fixed!",
+      "tr": "{{3:1:0A00}}Hey sen! Link!{{5:2}} Kulaklarını aç da dinle, hım!\n\n\n{{4:2:16004800610070007000790052006F006200650072007900}}{{3:1:0701}}Biricik {{0:3:0200}}Cherry'm{{0:3:FFFF}} eski haline döndü!\nAşkın gücü böyle bir şey işte...{{5:0}} Aşkım\n{{0:3:0200}}Cherry'yi {{0:3:FFFF}}iyileştirdi!{{1:10:000001CD}}\n{{3:1:0B01}}...\n\n\n{{3:1:0B12}}Ha... Şey, teşekkür ederim. Evet, aynen.\n\n\n{{3:1:0001}}Pekala o zaman, {{5:2}}madem {{0:3:0200}}Cherry{{0:3:FFFF}} düzeldi,\nminnetimin bir nişanesi olarak lütfen\nbunu kabul et!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}In addition to {{0:3:0200}}ancient arrows{{0:3:FFFF}},{{5:0}} {{0:3:0200}}Cherry{{0:3:FFFF}} can\nmake all kinds of ancient soldier gear.\n\nIf you're looking to acquire some,{{5:0}}\ngive your {{0:3:0200}}ancient materials{{0:3:FFFF}}{{0:2:5000}}...\nand rupees...{{0:2:6400}}to {{0:3:0200}}Cherry{{0:3:FFFF}}.{{1:10:100001CD}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Kadim okların{{0:3:FFFF}} yanı sıra,{{5:0}} {{0:3:0200}}Cherry{{0:3:FFFF}} her türlü\nkadim asker teçhizatını üretebilir.\n\nEdinmek istersen{{5:0}} elindeki {{0:3:0200}}kadim\nmalzemeleri{{0:3:FFFF}}{{0:2:5000}}... ve rupileri...{{0:2:6400}} {{0:3:0200}}Cherry'ye{{0:3:FFFF}}\nvermen yeter.{{1:10:100001CD}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0601}}Hm?{{5:2}} Hmmmmmm?!\n\n\n{{0:2:7D00}}{{3:1:0A00}}Don't TELL me...{{5:2}}you're Link?!{{1:10:110001CD}}{{0:2:6400}}\n\n\n{{0:2:7D00}}{{4:2:16004800610070007000790052006F006200650072007900}}{{3:1:0701}}Whoa!{{0:2:6400}}\n\n\n{{3:1:0601}}Today is eventful, hm?{{5:0}} Yes, downright\ncrazy! {{5:2}}To think I'd get to see Link\n100 years after he went to sleep.\nOn top of that, {{0:3:0200}}Cherry{{0:3:FFFF}}...{{5:0}}I mean,\nmy {{0:3:0200}}ancient oven{{0:3:FFFF}}...is finally up\nand running again!{{1:10:000001CD}}\nThank you, hm! {{5:2}}Heh, though at first\nI truly believed she started working\nagain{{5:0}} by the power of my love...{{1:10:120001CD}}",
+      "tr": "{{3:1:0601}}Hım?{{5:2}} Hımmmmmm?!\n\n\n{{0:2:7D00}}{{3:1:0A00}}YOKSA sen...{{5:2}} Link misin?!{{1:10:110001CD}}{{0:2:6400}}\n\n\n{{0:2:7D00}}{{4:2:16004800610070007000790052006F006200650072007900}}{{3:1:0701}}Vay be!{{0:2:6400}}\n\n\n{{3:1:0601}}Bugün amma olaylı bir gün, hım?{{5:0}} Evet,\ntek kelimeyle çılgınca! {{5:2}}Uykuya dalmasından\n100 yıl sonra Link'i göreceğim kimin aklına gelirdi!\nÜstelik {{0:3:0200}}Cherry{{0:3:FFFF}}...{{5:0}} yani benim {{0:3:0200}}kadim\nfırınım{{0:3:FFFF}} da nihayet yeniden çalışmaya\nbaşladı!{{1:10:000001CD}}\nTeşekkürler, hım! {{5:2}}Heh, gerçi ilk başta\naşkımın gücüyle yeniden çalışmaya{{5:0}}\nbaşladığına gerçekten inanmıştım...{{1:10:120001CD}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Then let's do it, hm? The two of us,\nas soon as possible, yes. Let's...",
+      "tr": "{{3:1:0000}}Öyleyse yapalım, hım? İkimiz el ele,\nmümkün olan en kısa sürede, evet. Hadi..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}Hm. {{5:0}}Yes, I acknowledge you as the\nreal Link.{{5:2}} So let us begin again...",
+      "tr": "{{3:1:0000}}Hım. {{5:0}}Evet, gerçek Link olduğunu kabul\nediyorum.{{5:2}} Öyleyse baştan başlayalım..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}I am the lead {{0:3:0200}}Guardian {{0:3:FFFF}}researcher and\ndirector of the {{0:3:0200}}Akkala Ancient Tech Lab{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Ben baş {{0:3:0200}}Muhafız {{0:3:FFFF}}araştırmacısı ve {{0:3:0200}}Akkala\nKadim Teknoloji Laboratuvarı'nın{{0:3:FFFF}}\nmüdürüyüm."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0B00}}In any case... {{5:0}}I really am impressed that\nyou made it all the way out to this\nrather remote location.\n{{3:1:0000}}Did you, perchance, {{5:0}}meet Purah and\nborrow her power?{{1:4:020003000002}}",
+      "tr": "{{3:1:0B00}}Her neyse... {{5:0}}Bu ücra köşeye kadar\ngelebilmiş olman beni gerçekten çok\netkiledi.\n{{3:1:0000}}Yoksa yolda {{5:0}}Purah ile karşılaşıp onun\ngücünden mi yararlandın?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{0:3:0200}}{{3:1:0000}}Cherry{{0:3:FFFF}}...{{5:0}}that is, the ancient oven...\nis a machine I made to create\nancient soldier gear.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}Cherry{{0:3:FFFF}}...{{5:0}} yani kadim fırın... kadim asker\nteçhizatı üretmek için yaptığım bir\nmakinedir."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0109}}Isn't she adorable?{{5:0}} Yes, hm?\n\n\nMy first love... {{5:0}}She shares the name of\nmy first love, you see. {{5:0}}My wife...isn't as\ncrazy about her as I am.",
+      "tr": "{{3:1:0109}}Çok sevimli değil mi?{{5:0}} Evet, hım?\n\n\nİlk aşkım... {{5:0}}Kendisi ilk aşkımın adını\ntaşıyor da. {{5:0}}Eşim... ona benim kadar\nbayılmıyor tabii."
+    },
+    {
+      "label": "talk29",
+      "en": "Yes, when I call her {{0:3:0200}}Cherry{{0:3:FFFF}}, my wife gets\nangry and throws things. That's why I\ncall her the ancient oven now.",
+      "tr": "Evet, ona {{0:3:0200}}Cherry{{0:3:FFFF}} dediğimde eşim küplere\nbinip etrafa eşya fırlatıyor. O yüzden\nartık ona kadim fırın diyorum."
+    },
+    {
+      "label": "talk30",
+      "en": "You! {{5:0}}Now is the time to join forces with\nus Sheikah, yes?",
+      "tr": "Hey sen! {{5:0}}Biz Sheikah'larla güç birliği\nyapmanın tam vakti, değil mi?"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}Conquer the {{0:3:0000}}Calamity{{0:3:FFFF}}, hm!",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Felaket'i{{0:3:FFFF}} dize getir, hım!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}Hey, you! {{5:0}}What are you doing here?",
+      "tr": "{{3:1:0000}}Hey, sen! {{5:0}}Ne işin var burada?"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0B10}}Hmmm... {{5:2}}Hm?",
+      "tr": "{{3:1:0B10}}Hımmm... {{5:2}}Hım?"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0001}}{{0:2:7D00}}Hmmm?{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:7D00}}Hımmm?{{0:2:6400}}"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0900}}{{0:3:0200}}Cherry{{0:3:FFFF}}...{{5:1}}erm, the ancient oven...\ncreates ancient soldier gear. But I fear\nshe's out of sorts at the moment.\nHm. {{5:0}}I'm afraid someone will have to\nbring the {{0:3:0200}}blue flame {{0:3:FFFF}}from the\n{{0:3:0200}}ancient furnace {{0:3:FFFF}}again...",
+      "tr": "{{3:1:0900}}{{0:3:0200}}Cherry{{0:3:FFFF}}...{{5:1}} öhm, kadim fırın... kadim asker\nteçhizatı üretir. Ama korkarım şu an\nkeyfi pek yerinde değil.\nHım. {{5:0}}Korkarım birinin {{0:3:0200}}Kadim Ocak'tan {{0:3:FFFF}}\ntekrar {{0:3:0200}}Mavi Alev {{0:3:FFFF}}getirmesi gerekecek..."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0000}}Do you have any other questions?{{1:6:080009000A000B000003}}",
+      "tr": "{{3:1:0000}}Başka sorun var mı?{{1:6:080009000A000B000003}}"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0000}}Doctooooor...",
+      "tr": "{{3:1:0000}}Doktoooor..."
+    },
+    {
+      "label": "talk38",
+      "en": "{{0:2:5000}}{{3:1:0B0C}}Hm... {{5:0}}I wish someone would light the furnace\noutside with the {{0:3:0200}}blue flame{{0:3:FFFF}}...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B0C}}Hım... {{5:0}}Keşke biri dışarıdaki ocağı {{0:3:0200}}Mavi Alev{{0:3:FFFF}}\nile yaksa...{{0:2:6400}}"
+    },
+    {
+      "label": "talk39",
+      "en": "{{0:2:5000}}{{3:1:000C}}Did you hear that?{{0:2:6400}}\n\n\nAh! Forgive me, Link.\n\n\nEver since the fall of Hyrule Castle,{{5:0}}\nwe haven't had much in the way of\nfunds for our research.\nThat's why I thought you might be willing\nto help us out!{{5:2}} With rupees. {{5:0}}\nLots of them. {{5:0}}I BEG OF YOU!",
+      "tr": "{{0:2:5000}}{{3:1:000C}}Duydun mu dediğimi?{{0:2:6400}}\n\n\nAh! Kusura bakma, Link.\n\n\nHyrule Kalesi düştüğünden beri{{5:0}}\naraştırmalarımız için pek ödenek\nbulamıyoruz.\nBu yüzden bize destek olmak isteyebilirsin\ndiye düşündüm!{{5:2}} Rupiyle tabii. {{5:0}}\nHem de bolca. {{5:0}}YALVARIRIM SANA!"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0701}}{{4:2:16004800610070007000790052006F006200650072007900}}{{0:2:7D00}}Yes!{{5:0}} That is correct!{{0:2:6400}}\n\n\nYou and I are going to join forces\nto put an end to the {{0:3:0000}}Calamity{{0:3:FFFF}}!\n\n{{3:1:0000}}And on that note...{{5:0}} Sorry for the long\npreamble, {{5:0}}but I'd like to provide you\nwith some{{0:3:0200}} {{0:3:0000}}ancient soldier gear{{0:3:0200}}{{0:3:FFFF}}.",
+      "tr": "{{3:1:0701}}{{4:2:16004800610070007000790052006F006200650072007900}}{{0:2:7D00}}Evet!{{5:0}} Aynen öyle!{{0:2:6400}}\n\n\nSen ve ben güçlerimizi birleştirip\n{{0:3:0000}}Felaket'e{{0:3:FFFF}} bir son vereceğiz!\n\n{{3:1:0000}}Yeri gelmişken...{{5:0}} Lafı uzattığım için\nkusura bakma {{5:0}}ama sana biraz{{0:3:0200}} {{0:3:0000}}kadim asker\nteçhizatı{{0:3:0200}}{{0:3:FFFF}} vermek istiyorum."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0600}}To start, I'll hand these over.",
+      "tr": "{{3:1:0600}}Başlangıç olarak şunları al bakalım."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0601}}They are made using secret Sheikah\ntechnology.{{5:0}} With the addition of my\nupgrades, they have morphed into...\nAnti-Calamity weapons! {{5:2}}So to speak...{{5:0}}\nNeedless to say, they are an incredibly\npowerful type of ancient soldier gear.\nI like to call them...",
+      "tr": "{{3:1:0601}}Bunlar gizli Sheikah teknolojisiyle üretildi.{{5:0}}\nBenim geliştirmelerim de eklenince adeta...\n\nFelaket Savar silahlara dönüştüler! {{5:2}}Öyle\ndiyebiliriz...{{5:0}} Söylememe gerek bile yok,\nson derece güçlü kadim asker teçhizatıdır.\nBen bunlara şöyle diyorum..."
+    },
+    {
+      "label": "talk44",
+      "en": "{{0:1:0400}}{{0:2:7D00}}{{3:1:0600}}{{0:3:0200}}Ancient arrows{{0:3:FFFF}}!{{0:2:6400}}{{0:1:FFFF}}",
+      "tr": "{{0:1:0400}}{{0:2:7D00}}{{3:1:0600}}{{0:3:0200}}Kadim oklar{{0:3:FFFF}}!{{0:2:6400}}{{0:1:FFFF}}"
+    },
+    {
+      "label": "talk90",
+      "en": "{{3:1:0620}}Wha...{{5:2}}is...",
+      "tr": "{{3:1:0620}}Ne...{{5:2}}bu..."
+    },
+    {
+      "label": "talk91",
+      "en": "{{3:1:0620}}The...{{5:2}}mat...",
+      "tr": "{{3:1:0620}}Mal...{{5:2}}ze..."
+    },
+    {
+      "label": "talk92",
+      "en": "{{3:1:0620}}An...{{5:2}}it's...",
+      "tr": "{{3:1:0620}}Ka...{{5:2}}bu..."
+    },
+    {
+      "label": "talk93",
+      "en": "{{3:1:0620}}I...{{5:2}}it's...",
+      "tr": "{{3:1:0620}}B...{{5:2}}bu..."
+    },
+    {
+      "label": "talk100",
+      "en": "{{4:2:100041006300740069007600610074006500}}Akkala Ancient Tech Lab has been added\nto your map as a travel gate.",
+      "tr": "{{4:2:100041006300740069007600610074006500}}Akkala Kadim Teknoloji Laboratuvarı\nharitana seyahat kapısı olarak eklendi."
+    }
+  ]
+}

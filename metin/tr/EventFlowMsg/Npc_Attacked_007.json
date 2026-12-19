@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_007.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0104}}Whoa, you sure pack a punch, fella.\nI can respect that.",
+      "tr": "{{3:1:0104}}Vay, bileğin epey sağlammış dostum.\nSaygı duydum."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0104}}Good hustle, fella. You saved our skin.",
+      "tr": "{{3:1:0104}}İyi iş çıkardın dostum. Paçamızı\nkurtardın."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}Whoa, that was some show of strength.\nWe better get to where we're going\nbefore you beat us there!",
+      "tr": "{{3:1:010B}}Vay, ne güç gösterisiydi ama.\nSen bizden önce varmadan gideceğimiz\nyere ulaşsak iyi olur!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}Nice save, fella! Keep up the good work!",
+      "tr": "{{3:1:010B}}İyi kurtardın dostum! Böyle devam!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0109}}My life was flashing before my eyes for\na second. {{5:0}}But thanks to you, my troubles\nare over!",
+      "tr": "{{3:1:0109}}Bir an hayatım gözlerimin önünden film\nşeridi gibi geçti. {{5:0}}Ama sayende derdim\nbitti!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0417}}Where'd you learn how to do THAT?!{{5:0}}\nAnd more importantly, can you teach\nme? {{5:1}}Here, I'll give you this!",
+      "tr": "{{3:1:0417}}BUNU yapmayı nereden öğrendin?!{{5:0}}\nDaha da önemlisi, bana da öğretir\nmisin? {{5:1}}Al, bu senin olsun!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:090D}}I'm positive they said even monsters\ncouldn't survive in this desert heat,\nbut they're everywhere!\nYou think it's because of the weirdness\nthat's been going on lately?",
+      "tr": "{{3:1:090D}}Bu çöl sıcağında canavarların bile\nyaşayamayacağını söylediklerine eminim\nama her yerdeler!\nSence son zamanlardaki tuhaflıklar\nyüzünden mi?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Aaaaah! Noooo! I'm too pretty to die!",
+      "tr": "{{3:1:0900}}Aaaaah! Hayııır! Ölmek için fazla\nyakışıklıyım!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:000D}}Whew... I nearly ended up dead.\nOr worse—scarred!",
+      "tr": "{{3:1:000D}}Oh be... Az daha ölüyordum.\nYa da daha kötüsü, yüzüm çizilecekti!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030D}}Why are there monsters here, anyway?!{{5:0}}\nIs it because of all the weirdness going\non everywhere?",
+      "tr": "{{3:1:030D}}Burada neden canavar var ki?!{{5:0}}\nHer yerde olan şu tuhaflıklar\nyüzünden mi?"
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:030C}}Dillie... Don't die on me, pal...",
+      "tr": "{{3:1:030C}}Dillie... Sakın ölme dostum..."
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:030C}}They can't take Dillie! They just can't!",
+      "tr": "{{3:1:030C}}Dillie'yi alamazlar! Alamazlar!"
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:030C}}Help! My pal is still tangling with those\nmonsters!",
+      "tr": "{{3:1:030C}}İmdat! Arkadaşım hala o canavarlarla\nboğuşuyor!"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:020E}}I'm fine! Go help Dillie!",
+      "tr": "{{3:1:020E}}Ben iyiyim! Git Dillie'ye yardım et!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0220}}Hoof it! There's a Guardian coming!",
+      "tr": "{{3:1:0220}}Tabanları yağla! Muhafız geliyor!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0723}}Time to hit Gerudo Town in style!{{5:0}}\nWouldn't want to disappoint my future\nwife by running late!",
+      "tr": "{{3:1:0723}}Gerudo Kasabası'na havalı bir giriş\nyapma vakti!{{5:0}} Müstakbel eşimi geç\nkalarak bekletmek istemem!"
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:0A00}}I'm leading the way?!{{5:0}} What?!{{5:0}} When did\nwe decide this?",
+      "tr": "{{3:1:0A00}}Yolu ben mi gösteriyorum?!{{5:0}} Ne?!{{5:0}}\nBuna ne zaman karar verdik?"
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0109}}We're on our way to Gerudo Town. {{5:0}}\nCourse, we need to make it out of this\nhuge desert first.\n{{3:1:0101}}But Dillie knows the way, so we should\nbe fine. {{5:0}}Once we get there, we're hitting\nthe big time!",
+      "tr": "{{3:1:0109}}Gerudo Kasabası'na gidiyoruz. {{5:0}}\nTabii önce bu koca çölden çıkmamız\nlazım.\n{{3:1:0101}}Ama Dillie yolu biliyor, sorun olmaz. {{5:0}}\nOraya varınca turnayı gözünden\nvuracağız!"
+    },
+    {
+      "label": "Meeting03",
+      "en": "{{3:1:0013}}Uh, I thought you knew the way.{{5:1}} I was\nfollowing you, right?{{5:0}} Uh-oh...",
+      "tr": "{{3:1:0013}}Şey, yolu sen biliyorsun sanıyordum.{{5:1}}\nSeni takip ediyordum, değil mi?{{5:0}} Eyvah..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0002}}Gerudo Town, here we come! We're\nyoung, we're single, and we're on our\nway to a burg full of ladies!\n{{3:1:0109}}I bet they'd dig your way with a sword,\nfella. Too bad about your face, though.",
+      "tr": "{{3:1:0002}}Gerudo Kasabası, geliyoruz! Genciz,\nbekarız ve kadınlarla dolu bir kasabaya\ngidiyoruz!\n{{3:1:0109}}Kılıç kullanışına bayılırlardı dostum.\nYüzün için üzüldüm ama."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0FCD}}Where IS that town?",
+      "tr": "{{4:1:0FCD}}Nerede BU kasaba?"
+    }
+  ]
+}

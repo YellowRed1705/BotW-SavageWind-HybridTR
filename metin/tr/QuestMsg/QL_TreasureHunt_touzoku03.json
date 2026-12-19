@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku03.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku03_Name",
+      "en": "EX Treasure: Fairy Clothes",
+      "tr": "EX Hazine: Peri Kıyafetleri"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku03_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. Among the items stolen\nwere a fairy's green garments.\n\nThere's a journal that places the locations of\nthe treasure somewhere in the {{0:3:0000}}Outpost Ruins{{0:3:FFFF}}...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında bir perinin yeşil giysileri de vardı.\n\nBu hazinelerin yerlerini gösteren bir günlük,\n{{0:3:0000}}Karakol Harabeleri'nde{{0:3:FFFF}} bir yerlerdeymiş..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku03_Step01",
+      "en": "\"The green garments of the man who wished to\nbe a fairy are hidden {{0:3:0000}}in the ruins of Hyrule Field{{0:3:FFFF}}.\nFind these pieces {{0:3:0000}}at the ruins where trade\nflourished{{0:3:FFFF}}...{{0:3:0000}}at the ruins where sinners were\nimprisoned{{0:3:FFFF}}...and {{0:3:0000}}at the village ruins next to\nfarmland where many people once gathered{{0:3:FFFF}}.\"\n\nMisko's EX Journal gives the location\nof the fairy's green garments.\nGarments still hidden: {{0:3:0000}}{{2:2:460054007200650061007300750072006500480075006E0074005F0074006F0075007A006F006B007500300033005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}",
+      "tr": "\"Peri olmak isteyen adamın yeşil giysileri\n{{0:3:0000}}Hyrule Ovası'ndaki harabelerde{{0:3:FFFF}} gizli.\nBu parçaları {{0:3:0000}}ticaretin geliştiği harabelerde{{0:3:FFFF}}...\n{{0:3:0000}}günahkarların hapsedildiği harabelerde{{0:3:FFFF}}... ve\n{{0:3:0000}}bir zamanlar pek çok insanın toplandığı\ntarım arazisinin yanındaki köy harabelerinde{{0:3:FFFF}}\nbul.\"\n\nMisko'nun EX Günlüğü perinin yeşil giysilerinin\nyerini veriyor.\nHala gizli giysi: {{0:3:0000}}{{2:2:460054007200650061007300750072006500480075006E0074005F0074006F0075007A006F006B007500300033005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku03_Finish",
+      "en": "\"The green garments of the man who wished to\nbe a fairy are hidden in the ruins of Hyrule Field.\nFind these pieces at the ruins where trade\nflourished...at the ruins where sinners were\nimprisoned...and at the village ruins next to\nfarmland where many people once gathered.\"\n\nYou found the treasure that was hidden\nat Exchange Ruins, Castle Town Prison,\nand Mabe Village Ruins. You obtained\n{{0:3:0000}}Tingle's Outfit{{0:3:FFFF}}!",
+      "tr": "\"Peri olmak isteyen adamın yeşil giysileri\nHyrule Ovası'ndaki harabelerde gizli.\nBu parçaları ticaretin geliştiği harabelerde...\ngünahkarların hapsedildiği harabelerde... ve\nbir zamanlar pek çok insanın toplandığı\ntarım arazisinin yanındaki köy harabelerinde\nbul.\"\n\nTicaret Harabeleri, Kale Kasabası Zindanı ve\nMabe Köyü Harabeleri'nde saklı hazineleri\nbuldun. {{0:3:0000}}Tingle'ın Kıyafeti'ni{{0:3:FFFF}} elde ettin!"
+    }
+  ]
+}

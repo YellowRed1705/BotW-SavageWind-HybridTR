@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_AoC_BalladOfHeroes_Last.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B00}}I dearly hope we meet again someday.{{5:0}}{{0:4}}As for the souls of the Champions\nwatching over Hyrule...{{5:0}}may they\nfinally rest in peace.{{5:1}}",
+      "tr": "{{3:1:0B00}}Bir gün yeniden karşılaşmayı tüm\nkalbimle dilerim.{{5:0}}{{0:4}}Hyrule'u gözeten Şampiyonların\nruhları ise...{{5:0}} nihayet huzur içinde\nuyusunlar.{{5:1}}"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Yikes!",
+      "tr": "{{4:1:14CD}}Aman!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Stop this madness!",
+      "tr": "Bu deliliğe son ver!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please don't do that!",
+      "tr": "Lütfen yapma!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAH!",
+      "tr": "VAAAH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa there!",
+      "tr": "Yavaş ol!"
+    }
+  ]
+}

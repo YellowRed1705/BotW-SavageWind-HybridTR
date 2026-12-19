@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/SanrokuMini_Lizard.msbt",
+  "entries": [
+    {
+      "label": "NewText_01",
+      "en": "{{3:1:0320}}Sure is hot, ain't it?",
+      "tr": "{{3:1:0320}}Amma sıcak, değil mi?"
+    },
+    {
+      "label": "NewText_02",
+      "en": "{{3:1:0320}}How's it going, buddy?{{5:0}} Sure is hot\naround these parts, ain't it? Even at\nnight, like you wouldn't believe.\nBut those folks from Goron City, I'll\ntell ya... Sure are amazing, huh?{{5:0}}\nEating hotpot even in this heat.",
+      "tr": "{{3:1:0320}}Nasıl gidiyor dostum?{{5:0}} Buralar amma sıcak,\ndeğil mi? Geceleri bile inanılmaz kavurucu\noluyor.\nAma şu Goron Şehri ahalisi var ya,\nsana söyleyeyim... Harbiden inanılmazlar ha!{{5:0}}\nBu sıcakta bile güveç yiyorlar."
+    },
+    {
+      "label": "NewText_04",
+      "en": "{{3:1:0700}}Oh, hey!{{5:0}} Perfect!{{5:0}}\nYou showed up at just the right time.",
+      "tr": "{{3:1:0700}}Ooo, hey!{{5:0}} Harika!{{5:0}}\nTam zamanında çıkageldin."
+    },
+    {
+      "label": "NewText_05",
+      "en": "{{3:1:0001}}I'm on my way back from {{0:3:0200}}Goron City{{0:3:FFFF}}{{5:0}}\nbut forgot to buy souvenirs.\n\nI wanted to capture some of those\n{{0:3:0200}}fireproof lizards {{0:3:FFFF}}that live here on Death\nMountain, but those suckers are quick.\nSay, you look pretty speedy. I bet you\ncould catch a ton! If you bring me {{0:3:0000}}10{{0:3:FFFF}}, I'll\neven give you some heat-resistant armor.\nSo what do you say, buddy? Help a pal\nout of a jam by capturing me some \n{{0:3:0200}}fireproof lizards{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Goron Şehri'nden{{0:3:FFFF}} dönüyorum{{5:0}}\nama hediyelik almayı unuttum.\n\nÖlüm Dağı'nda yaşayan şu {{0:3:0200}}ateşgeçirmez\nkertenkelelerden {{0:3:FFFF}}yakalamak istedim ama\nkeratalar çok çevik.\nBaksana, sen epey atik birine benziyorsun.\nBahse girerim sürüyle yakalarsın! Bana {{0:3:0000}}10{{0:3:FFFF}} tane\ngetirirsen sana ısıya dayanıklı bir zırh bile veririm.\nNe dersin dostum? Bana birkaç {{0:3:0200}}ateşgeçirmez\nkertenkele{{0:3:FFFF}} yakalayıp bu arkadaşını dertten\nkurtarır mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "NewText_06",
+      "en": "{{3:1:0600}}If you bring me {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0200}}fireproof lizards{{0:3:FFFF}}, I'll\ngive you this heat-resistant armor I have.\n\nWhat do you say, buddy? Up for catching\nme some {{0:3:0200}}fireproof lizards{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0600}}Bana {{0:3:0000}}10{{0:3:FFFF}} {{0:3:0200}}ateşgeçirmez kertenkele{{0:3:FFFF}} getirirsen\nelimdeki şu ısıya dayanıklı zırhı sana veririm.\n\nNe dersin dostum? Benim için {{0:3:0200}}ateşgeçirmez\nkertenkele{{0:3:FFFF}} yakalamaya var mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Leave it to me!",
+      "tr": "Bana bırak!"
+    },
+    {
+      "label": "0001",
+      "en": "Maybe later...",
+      "tr": "Belki sonra..."
+    },
+    {
+      "label": "NewText_07",
+      "en": "{{3:1:0700}}Great!{{5:1}}\nThanks, buddy!\n\nJust {{0:3:0000}}10 {{0:3:0200}}fireproof lizards{{0:3:0000}}{{0:3:FFFF}} should be\nenough.{{5:0}} You can probably find some\nright around here!",
+      "tr": "{{3:1:0700}}Harika!{{5:1}}\nSağ olasın dostum!\n\nSadece {{0:3:0000}}10 {{0:3:0200}}ateşgeçirmez kertenkele{{0:3:0000}}{{0:3:FFFF}} yeterli\nolacaktır.{{5:0}} Muhtemelen hemen şu civarda\nbulabilirsin!"
+    },
+    {
+      "label": "NewText_08",
+      "en": "{{3:1:0900}}Oh, you aren't up for it?{{5:1}} I guess I'll just\nhave to try harder.{{5:0}} I mean, my knees are\npretty bad, but I'll figure it out.",
+      "tr": "{{3:1:0900}}Aa, pek niyetin yok mu?{{5:1}} Sanırım kendim\ndaha çok çabalamalıyım.{{5:0}} Gerçi dizlerim\nepey ağrıyor ama bir çaresine bakacağım."
+    },
+    {
+      "label": "NewText_09",
+      "en": "{{3:1:0700}}Wow, look at all them {{0:3:0200}}fireproof lizards{{0:3:FFFF}}!\n{{5:0}}You actually managed to chase down {{0:3:0000}}10{{0:3:FFFF}}\nof those suckers?!\n{{3:1:0101}}Well, a deal's a deal.{{5:0}} Hand them over and\nI'll give you this heat-resistant armor.{{1:4:020003000001}}",
+      "tr": "{{3:1:0700}}Vay be, şu {{0:3:0200}}ateşgeçirmez kertenkelelere{{0:3:FFFF}} bak!\n{{5:0}}Gerçekten o keratalardan {{0:3:0000}}10{{0:3:FFFF}} tanesini kovalayıp\nyakalamayı başardın mı?!\n{{3:1:0101}}Eh, anlaşma anlaşmadır.{{5:0}} Onları bana ver,\nben de sana bu ısıya dayanıklı zırhı vereyim.{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Here you go.",
+      "tr": "Buyur bakalım."
+    },
+    {
+      "label": "0003",
+      "en": "Not right now...",
+      "tr": "Şimdi olmaz..."
+    },
+    {
+      "label": "NewText_11",
+      "en": "{{3:1:030C}}Did you find any{{0:3:0000}}{{5:0}}{{0:3:FFFF}} {{0:3:0200}}fireproof lizards{{0:3:FFFF}}?\nIf you find {{0:3:0000}}10{{0:3:FFFF}}, feel free to drop them off\nwith me, buddy!",
+      "tr": "{{3:1:030C}}Hiç{{0:3:0000}}{{5:0}}{{0:3:FFFF}} {{0:3:0200}}ateşgeçirmez kertenkele{{0:3:FFFF}} bulabildin mi?\n{{0:3:0000}}10{{0:3:FFFF}} tane bulursan çekinmeden bana uğrayıp\nbırak dostum!"
+    },
+    {
+      "label": "NewText_12",
+      "en": "{{3:1:0900}}Huh? {{5:0}}You wanna keep them for yourself?\nWell, that's too bad... {{5:0}}But I guess fair's\nfair. You caught them, after all.\n{{3:1:0000}}But I'll be glad to take them off your\nhands if you change your mind.",
+      "tr": "{{3:1:0900}}Ha? {{5:0}}Kendine mi saklamak istiyorsun?\nTüh, kötü oldu... {{5:0}}Ama haklısın tabii.\nNe de olsa sen yakaladın.\n{{3:1:0000}}Yine de fikrini değiştirirsen onları senden\nmemnuniyetle alırım."
+    },
+    {
+      "label": "NewText_13",
+      "en": "{{3:1:0700}}Thanks, buddy!{{5:0}}\nHere, take this.",
+      "tr": "{{3:1:0700}}Sağ olasın dostum!{{5:0}}\nAl bakalım, bu senin."
+    },
+    {
+      "label": "NewText_14",
+      "en": "{{3:1:0510}}Oh, um... {{5:0}}I'm not trying to shortchange\nyou, buddy, but...{{5:0}}you're holding too\nmany things already.\n{{3:1:0020}}I'll hold on to this until you can free up\nsome space, so just come back then.",
+      "tr": "{{3:1:0510}}Şey, ımm... {{5:0}}Hakkını yemeye çalışmıyorum\ndostum ama...{{5:0}} şu an zaten çok fazla eşya\ntaşıyorsun.\n{{3:1:0020}}Sen çantanda biraz yer açana kadar bunu\nsenin için saklayacağım, yer açınca gel yeter."
+    },
+    {
+      "label": "NewText_15",
+      "en": "{{3:1:0000}}...{{5:2}}{{3:1:0013}}Hmm?{{5:2}} Something the matter, buddy?\n\n\n{{3:1:0013}}My helmet?{{5:0}} Sorry, it ain't for lending!{{5:1}} It's\ntoo expensive for that. You can buy your\nown in {{0:3:0200}}Goron City{{0:3:FFFF}}.\nTo get to {{0:3:0200}}Goron City{{0:3:FFFF}}, head north from\nhere. It's the fifth stop up the trail.",
+      "tr": "{{3:1:0000}}...{{5:2}}{{3:1:0013}}Hım?{{5:2}} Bir sorun mu var dostum?\n\n\n{{3:1:0013}}Miğferim mi?{{5:0}} Kusura bakma, ödünç veremem!{{5:1}}\nÖdünç verilemeyecek kadar pahalı. Kendininkini\n{{0:3:0200}}Goron Şehri'nden{{0:3:FFFF}} satın alabilirsin.\n{{0:3:0200}}Goron Şehri'ne{{0:3:FFFF}} gitmek için buradan kuzeye\nyönel. Patikadan yukarı çıkarken beşinci durak."
+    },
+    {
+      "label": "NewText_16",
+      "en": "{{3:1:0104}}I'm sure you'd agree, buddy, that it's\nalways handy to have some spare\nsouvenirs on hand.\nSo if you come across any more\n{{0:3:0200}}fireproof lizards{{0:3:FFFF}}, I'll buy them\noff you at {{0:3:0000}}20 rupees{{0:3:FFFF}} for {{0:3:0000}}three{{0:3:FFFF}}.\nAnd if I get my hands on some\n{{0:3:0200}}fireproof lizards {{0:3:FFFF}}and some {{0:3:0200}}monster\nparts{{0:3:FFFF}}...\nI can make some {{0:3:0200}}fireproof elixirs{{0:3:FFFF}}\nto boot!",
+      "tr": "{{3:1:0104}}Eminim sen de katılırsın dostum, elde\nfazladan birkaç hediyelik bulundurmak her\nzaman işe yarar.\nYani daha fazla {{0:3:0200}}ateşgeçirmez kertenkele{{0:3:FFFF}}\nbulursan {{0:3:0000}}üç{{0:3:FFFF}} tanesini senden {{0:3:0000}}20 rupi{{0:3:FFFF}} karşılığında\nsatın alırım.\nÜstelik biraz {{0:3:0200}}ateşgeçirmez kertenkele {{0:3:FFFF}}ile\nbiraz {{0:3:0200}}canavar parçası{{0:3:FFFF}} bulabilirsem...\n\nÜstüne bir de {{0:3:0200}}ateşgeçirmez iksir{{0:3:FFFF}}\nhazırlayabilirim!"
+    },
+    {
+      "label": "Near_00",
+      "en": "Are there any over here?",
+      "tr": "Bu tarafta var mı acaba?"
+    },
+    {
+      "label": "Near_02",
+      "en": "Heeeere, lizard, lizard...",
+      "tr": "Geeel kertenkele, gel..."
+    },
+    {
+      "label": "Near_03",
+      "en": "*sigh...*",
+      "tr": "*iç çeker...*"
+    }
+  ]
+}

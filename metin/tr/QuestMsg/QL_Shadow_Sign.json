@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Shadow_Sign.msbt",
+  "entries": [
+    {
+      "label": "QL_Shadow_Sign_Name",
+      "en": "Sign of the Shadow",
+      "tr": "Gölgenin İşareti"
+    },
+    {
+      "label": "QL_Shadow_Sign_Desc",
+      "en": "\"As light shines from the northwest skies,\nFrom the tower's shadow an arrow flies.\nPierce heaven's light to reveal the prize.\"\n\nSolving the riddle of the ancient song that\nKass sang for you at Gerudo Tower is likely\nto reveal a{{0:3:0000}} shrine{{0:3:FFFF}}.",
+      "tr": "\"Kuzeybatı göğünden ışık parladığında,\nKulenin gölgesinden bir ok uçar havada.\nGöklerin ışığını del de ödül çıksın ortaya.\"\n\nKass'ın Gerudo Kulesi'nde sana söylediği kadim\nşarkının bilmecesini çözmek muhtemelen bir\n{{0:3:0000}}tapınağı{{0:3:FFFF}} ortaya çıkaracaktır."
+    },
+    {
+      "label": "QL_Shadow_Sign_Finish",
+      "en": "\"As light shines from the northwest skies,\nFrom the tower's shadow an arrow flies.\nPierce heaven's light to reveal the prize.\"\n\nWhen the light was in the northwest, you saw\nGerudo Tower cast a shadow upon a pedestal.\nAfter firing an arrow toward the light from the top\nof that pedestal, a shrine appeared!",
+      "tr": "\"Kuzeybatı göğünden ışık parladığında,\nKulenin gölgesinden bir ok uçar havada.\nGöklerin ışığını del de ödül çıksın ortaya.\"\n\nIşık kuzeybatıdayken Gerudo Kulesi'nin bir\nkaideye gölge düşürdüğünü gördün.\nO kaidenin tepesinden ışığa doğru bir ok\nattığında bir tapınak ortaya çıktı!"
+    }
+  ]
+}

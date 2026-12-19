@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/Npc_OasisSoldier_B.msbt",
+  "entries": [
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.{{5:2}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.{{5:2}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.{{5:2}}"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:082D}}Those thieves sure have guts, scheming\nagainst us like that. {{5:1}}We'd never have lost\nin a fair fight.\n{{0:2:5000}}But this training... It's so tough...{{0:2:6400}}",
+      "tr": "{{3:1:082D}}O hırsızlarda amma cesaret varmış, bize\nböyle tuzak kurdular. {{5:1}}Adil bir dövüşte\nasla kaybetmezdik.\n{{0:2:5000}}Ama bu eğitim... Çok ağır...{{0:2:6400}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}That Babi... {{5:1}}\"Training without rest is the\npinnacle of discipline!\"\n\n{{3:1:0900}}I wonder if that's what she's thinking...\nI just can't keep up with her, though.\nI wish she could feel how tired I am...",
+      "tr": "{{3:1:0000}}Şu Babi yok mu... {{5:1}}\"Dinlenmeden çalışmak\ndisiplinin zirvesidir!\"\n\n{{3:1:0900}}Aklından geçen bu mu acaba... Ona\nyetişemiyorum artık. Keşke ne kadar\nyorgun olduğumu hissedebilse..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Babi... If no one stopped her, I think she\nwould keep training for days and days\nwithout taking a break.\nI've gotta avoid eye contact... I don't\nwant to accidentally get dragged into\nmore training.",
+      "tr": "{{3:1:0000}}Babi... Kimse durdurmasa mola vermeden\ngünlerce eğitim yaptırır bence.\n\nGöz göze gelmekten kaçınmalıyım...\nYanlışlıkla daha fazla eğitime\nsürüklenmek istemiyorum."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Sounds like the team over there is having\ntrouble, but I'm sure it's just Barta again\nanyway.\nShe's normally the source of their woes,\nthat's for sure.\n\nI'm gonna avoid eye contact so\nI don't get wrapped up in it...",
+      "tr": "{{3:1:0000}}Şuradaki ekibin başı dertte gibi ama\nkesin yine Barta yüzündendir.\n\nDertlerinin kaynağı hep o zaten.\n\n\nO işe bulaşmamak için göz göze\ngelmemeye çalışacağım..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Oh, you're here! I heard you were able\nto get the helm back for us, huh?\n\nYou really saved us by doing that, you\nknow?\n\nIf it was still in the hands of those\nthieves, we'd all be stuck doing more\nspear training...",
+      "tr": "{{3:1:0000}}Ah, geldin! Miğferi bizim için geri\nalabilmişsin, öyle mi?\n\nBunu yaparak bizi gerçekten kurtardın,\nhaberin var mı?\n\nHala o hırsızların elinde olsaydı\nhepimiz daha fazla mızrak eğitimine\nmahkum olacaktık..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Those thieves learned their lesson, so I\nthought we'd be able to relax for a little\nwhile...\n{{3:1:0900}}But just looking at Babi, I can tell there\nwon't be any resting for some time.\n\nI think I'll just avoid making eye contact\nand try not to get singled out...",
+      "tr": "{{3:1:0000}}Hırsızlar dersini aldığına göre biraz\nrahatlarız sanmıştım...\n\n{{3:1:0900}}Ama Babi'ye bakınca bir süre daha\ndinlenme yüzü göremeyeceğimiz belli.\n\nGöz göze gelmeyeyim de hedef tahtası\nolmayayım..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Now that the thieves have been defeated\nand the Divine Beast has calmed down,\nI thought we'd definitely get a break...\n{{3:1:0900}}But just looking at Babi, I can tell there\nwon't be any resting for a while yet.\n\nAnyway, I'm gonna avoid eye contact and\ntry not to get sucked into things...",
+      "tr": "{{3:1:0000}}Hırsızlar yenildi, İlahi Canavar da\nsakinleşti, kesin mola veririz\nsanmıştım...\n{{3:1:0900}}Ama Babi'ye bakınca bir süre daha\ndinlenme yüzü göremeyeceğimiz belli.\n\nNeyse, göz göze gelmeyeyim de işin içine\nçekilmeyeyim..."
+    },
+    {
+      "label": "near00",
+      "en": "So exhausted, ugh...",
+      "tr": "Çok yoruldum, of..."
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "That's the Thunder—",
+      "tr": "O Yıldırım..."
+    }
+  ]
+}

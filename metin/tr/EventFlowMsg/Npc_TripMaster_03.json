@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_TripMaster_03.msbt",
+  "entries": [
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0002}}Oh!{{5:0}} I knew I'd see you again.{{5:1}}\nI think that technically makes you\nmy stalker!{{5:2}} HAHAHAHA!\n{{3:1:080E}}But seriously, I'm going to have to ask\nyou to stop following me around.\n\n{{3:1:0201}}...{{5:2}}\n\n\n{{3:1:0013}}Who am I kidding?{{5:1}} I love the attention!",
+      "tr": "{{3:1:0002}}Ah!{{5:0}} Seni yine göreceğimi biliyordum.{{5:1}}\nTeknik olarak bu seni benim gizli\ntakipçim yapar!{{5:2}} HAHAHAHA!\n{{3:1:080E}}Ama ciddiyim, peşimde dolaşmayı\nbırakmanı istemek zorundayım.\n\n{{3:1:0201}}...{{5:2}}\n\n\n{{3:1:0013}}Kimi kandırıyorum ki?{{5:1}} İlgiye bayılırım!"
+    },
+    {
+      "label": "Near",
+      "en": "{{4:1:18CD}}Love is the answer...",
+      "tr": "{{4:1:18CD}}Çare sevgide..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Owww!",
+      "tr": "Ahhh!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please stop!",
+      "tr": "Lütfen dur!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "WHOA NOW!",
+      "tr": "HOP DUR!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Haaaaeeeeee!",
+      "tr": "Haaaaaiiiii!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "AHHH!",
+      "tr": "AHHH!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Eeeeeeeeek!",
+      "tr": "İiiiiiiik!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "Hyeeeeeeehh!",
+      "tr": "Hiyeeeeeehh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Ohhh!",
+      "tr": "Ohhh!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I don't like fire!",
+      "tr": "Ateşi sevmem!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "NOT BEES! AHHHH!",
+      "tr": "ARILAR OLMAZ! AHHHH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Get back!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "{{4:1:10CD}}That was scary...",
+      "tr": "{{4:1:10CD}}Çok korkunçtu..."
+    }
+  ]
+}

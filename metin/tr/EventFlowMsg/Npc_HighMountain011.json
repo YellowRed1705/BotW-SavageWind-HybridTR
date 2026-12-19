@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain011.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Where am I?",
+      "tr": "Neredeyim ben?"
+    },
+    {
+      "label": "0001",
+      "en": "What's going on?",
+      "tr": "Neler oluyor?"
+    },
+    {
+      "label": "0002",
+      "en": "Can't talk now.",
+      "tr": "Şimdi konuşamam."
+    },
+    {
+      "label": "0004",
+      "en": "Divine beast?",
+      "tr": "İlahi Canavar mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Do you know Teba?",
+      "tr": "Teba'yı tanıyor musun?"
+    },
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0001}}I'd like to show you around, but now's\nnot really a good time.{{1:8:05002C005200690074006F005F004E00500043003000310031005F00430068006F0069006300650054006500620061000000000001000000020000000003}}",
+      "tr": "{{3:1:0001}}Sana etrafı gezdirmek isterdim ama\nşimdi pek uygun bir zaman değil.{{1:8:05002C005200690074006F005F004E00500043003000310031005F00430068006F0069006300650054006500620061000000000001000000020000000003}}"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0004}}Oh...{{5:0}} It's you.",
+      "tr": "{{3:1:0004}}Aa...{{5:0}} Sensin."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0000}}This is Rito Village, but...{{5:1}}\nWell, you could say we're not in a\nwelcoming mood.\nTalk to the folks in the village to hear all\nabout it.",
+      "tr": "{{3:1:0000}}Burası Rito Köyü ama...{{5:1}}\nŞey, pek misafir ağırlayacak havada değiliz\ndiyebilirsin.\nHer şeyi öğrenmek istiyorsan köy halkıyla\nkonuş."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0000}}Did you see the {{0:3:0200}}beast in the sky{{0:3:FFFF}}?{{5:2}}\nThat's {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\n\nIt showed up a while back. The Rito\nwarriors who flew up to check it out\nwere shot down.\nThey say it used to be a {{0:3:0200}}divine being {{0:3:FFFF}}that\nprotected the village, but it doesn't seem\nvery divine to me.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Gökteki canavarı{{0:3:FFFF}} gördün mü?{{5:2}}\nO, {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}.\n\nBir süre önce ortaya çıktı. Bakmak için yukarı\nuçan Rito savaşçıları vurulup düşürüldü.\n\nEskiden köyü koruyan {{0:3:0200}}ilahi bir varlık{{0:3:FFFF}}\nolduğunu söylüyorlar ama bana pek ilahi\ngörünmedi."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}Don't let me keep you.",
+      "tr": "{{3:1:0000}}Seni yolundan alıkoymayayım."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0B06}}Let me guess—you've come to see\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.{{1:4:040002000001}}",
+      "tr": "{{3:1:0B06}}Tahmin edeyim... {{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}}\ngörmeye geldin.{{1:4:040002000001}}"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0000}}Thankfully, the thing only shoots at\nanything flying high up above the village.\n\n{{3:1:0900}}{{5:0}}But still... It is pretty demoralizing for us\nRito to have to fly so low to the ground.",
+      "tr": "{{3:1:0000}}Neyse ki o şey sadece köyün çok üstünde\nuçanlara ateş ediyor.\n\n{{3:1:0900}}{{5:0}}Yine de... Biz Ritolar için yere bu kadar yakın\nuçmak zorunda kalmak epey moral bozucu."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0B13}}Hmm? {{5:0}}Are you a traveler?",
+      "tr": "{{3:1:0B13}}Hımm?{{5:0}} Gezgin misin?"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0B13}}Hmm? {{5:0}}A traveler at this hour?",
+      "tr": "{{3:1:0B13}}Hımm?{{5:0}} Bu saatte bir gezgin mi?"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0B13}}Hmm? {{5:0}}A traveler in this weather?",
+      "tr": "{{3:1:0B13}}Hımm?{{5:0}} Bu havada bir gezgin mi?"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0001}}There was this big beast called\n{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}flying above\nthe village up until a while ago.\nBut someone took care of it, and things\nhave finally settled down.{{1:4:040002000001}}",
+      "tr": "{{3:1:0001}}Kısa süre öncesine kadar köyün tepesinde\n{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} denen koca bir\ncanavar uçup duruyordu.\nAma biri icabına baktı da ortalık nihayet\nduruldu.{{1:4:040002000001}}"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0001}}Yeah, {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}is\nperched above the village now. It has not\nmoved an inch since it stopped there.",
+      "tr": "{{3:1:0001}}Evet, {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} artık köyün\ntepesine tünemiş durumda. Oraya konduğundan\nberi bir santim bile kıpırdamadı."
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0000}}I am surprised that rock up there can\nsupport all that weight.",
+      "tr": "{{3:1:0000}}Yukarıdaki o kayanın bütün o ağırlığı\ntaşıyabilmesine şaşıyorum doğrusu."
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0001}}Things are the same as always\naround here.{{1:8:05002C005200690074006F005F004E00500043003000310031005F00430068006F0069006300650054006500620061000000000001000000020000000003}}",
+      "tr": "{{3:1:0001}}Buralarda her şey her zamanki gibi.{{1:8:05002C005200690074006F005F004E00500043003000310031005F00430068006F0069006300650054006500620061000000000001000000020000000003}}"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0004}}If you're looking for Teba, he's not in the\nvillage.\n\nI bet Gesane knows where Teba is.\nGesane is probably patrolling the bridges\nto the mainland.",
+      "tr": "{{3:1:0004}}Teba'yı arıyorsan köyde değil.\n\n\nGesane onun nerede olduğunu biliyordur.\nMuhtemelen ana karaya giden köprülerde\ndevriye geziyordur."
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0004}}If you're looking for Teba, he left the\nvillage.\n\nI bet Gesane knows more. He patrols the\nbridges into town.",
+      "tr": "{{3:1:0004}}Teba'yı arıyorsan köyden ayrıldı.\n\n\nGesane daha fazlasını biliyordur. Köye giriş\nköprülerinde devriye geziyor."
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0001}}Any other questions?{{1:8:05002C005200690074006F005F004E00500043003000310031005F00430068006F0069006300650054006500620061000000000001000000020000000003}}",
+      "tr": "{{3:1:0001}}Başka sorun var mı?{{1:8:05002C005200690074006F005F004E00500043003000310031005F00430068006F0069006300650054006500620061000000000001000000020000000003}}"
+    }
+  ]
+}

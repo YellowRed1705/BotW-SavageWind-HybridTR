@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_001.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0103}}Heeeey! You there!{{1:4:000001000001}}",
+      "tr": "{{3:1:0103}}Heeey! Hey, sen!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Me?",
+      "tr": "Ben mi?"
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0704}}Yeaaaah, you! {{5:1}}I'm talkin' to YOU!",
+      "tr": "{{3:1:0704}}Eveeeet, sen! {{5:1}}SANA diyorum!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0800}}Hey there...{{5:0}}friend.",
+      "tr": "{{3:1:0800}}Selam...{{5:0}}dostum."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0101}}Come oooon, I'm not some creeper!{{5:1}}\nI just wanna taaaalk, my frieeend!\nWhaddaya say?{{1:4:020003000001}}",
+      "tr": "{{3:1:0101}}Hadi amaaa, tuhaf biri değilim ki!{{5:1}}\nSadece biraz konuşmaaaak istiyorum, dostuuuum!\nNe dersin?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "OK...",
+      "tr": "Peki..."
+    },
+    {
+      "label": "0003",
+      "en": "I refuse!",
+      "tr": "Reddediyorum!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0700}}Oh, jooooy! Thaaaank you!{{5:1}}\nNow then, let me start oooover...\n\n{{3:1:0500}}That thiiiing hanging on your hip...{{5:1}}\nIs thaaaaat...a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}?{{1:4:040005000001}}",
+      "tr": "{{3:1:0700}}Oh, ne güzeeel! Teşekkürleeer!{{5:1}}\nÖyleyse baştan başlayayııım...\n\n{{3:1:0500}}Belinde asılı duran o şeeeey...{{5:1}}\nO yoksaaaa... bir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} mi?{{1:4:040005000001}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B00}}Whaaaat?! Why would you refuuuse?{{5:1}}\nSee, you're the reeeeeal creeper\nheeeeere...\n{{3:1:0001}}Now...that thiiiing hanging on your hip...{{5:1}}\nIs thaaaaat...a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}?{{1:4:040005000001}}",
+      "tr": "{{3:1:0B00}}Neeee?! Neden reddediyorsuuun?{{5:1}}\nBak, burada asıl tuhaaaaf olan\nseeeensin...\n{{3:1:0001}}Şimdi... belinde asılı duran o şeeeey...{{5:1}}\nO yoksaaaa... bir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} mi?{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Yes, it is.",
+      "tr": "Evet, öyle."
+    },
+    {
+      "label": "0005",
+      "en": "No, it's not.",
+      "tr": "Hayır, değil."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0709}}Seeee! I kneeeew it!{{5:1}}\nWell then!",
+      "tr": "{{3:1:0709}}Gördün müüü! Biliyorduuuum!{{5:1}}\nPekala!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0406}}Whaaaa—?! You say it's noooot, but...{{5:1}}\nEven stiiiiill...",
+      "tr": "{{3:1:0406}}Neeee?! Değiiiil diyorsun ama...{{5:1}}\nYine deeee..."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0102}}Long tiiiime no see, riiiiight?\n{{3:1:0B01}}Don't you remember meee?{{1:4:060007000001}}",
+      "tr": "{{3:1:0102}}Uzun zamaaaan oldu, değil miiii?\n{{3:1:0B01}}Beni hatırlamıyor musuuun?{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "You!",
+      "tr": "Sen!"
+    },
+    {
+      "label": "0007",
+      "en": "Nope.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0109}}Oooh, now that's what I'd expeeect...{{5:1}}\nfrom the hero...",
+      "tr": "{{3:1:0109}}Oooh, işte beklediğiiim tepki bu...{{5:1}}\nkahramandan..."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:030D}}Whaaa?! You don't remember meeee?\nThat's not what I expected froooom...{{5:1}}\nthe hero.",
+      "tr": "{{3:1:030D}}Neee?! Beni hatırlamıyor musuuun?\nHiç beklediğim gibi değil...{{5:1}}\nbir kahramandan."
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{0:2:7D00}}{{3:1:080E}}{{1:1:00004040}}Nooow...you must DIIIIE!{{1:3:3C000000}}{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}{{1:1:00004040}}Şimdiii... ÖLMELİSİİİN!{{1:3:3C000000}}{{0:2:6400}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}Begone, enemy of my maaaaster!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:080E}}{{1:1:00004040}}{{0:2:7D00}}Yok ol, ustamın düşmanııı!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:01CD}}Waaait uuup!",
+      "tr": "{{4:1:01CD}}Bekleee!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Yooou! Hey, yooou!",
+      "tr": "Seeen! Hey, seeen!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Yooou! Hey, yooou!",
+      "tr": "Seeen! Hey, seeen!"
+    }
+  ]
+}

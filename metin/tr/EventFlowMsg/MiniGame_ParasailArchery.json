@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/MiniGame_ParasailArchery.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Yaaay!",
+      "tr": "Yaşasııın!"
+    },
+    {
+      "label": "near01",
+      "en": "Good luck!",
+      "tr": "Bol şans!"
+    },
+    {
+      "label": "0000",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0001",
+      "en": "I'm all right.",
+      "tr": "Fena değilimdir."
+    },
+    {
+      "label": "0002",
+      "en": "Sure!",
+      "tr": "Olur!"
+    },
+    {
+      "label": "0003",
+      "en": "Is that all the rules?",
+      "tr": "Kurallar bu kadar mı?"
+    },
+    {
+      "label": "0004",
+      "en": "Maybe next time.",
+      "tr": "Belki başka sefere."
+    },
+    {
+      "label": "0007",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0009",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0010",
+      "en": "Hey, Tulin!",
+      "tr": "Selam Tulin!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0702}}Hey! {{5:2}}Hey, Link!{{1:10:0A0001CD}}{{0:4}}{{3:1:0B06}}You're Link, right?{{5:2}} My dad told me\nabout you! {{5:2}}Also, he said you're REAL\ngood with a bow! Is that true?{{1:4:000001000002}}",
+      "tr": "{{3:1:0702}}Hey! {{5:2}}Hey, Link!{{1:10:0A0001CD}}{{0:4}}{{3:1:0B06}}Sen Link'sin, değil mi?{{5:2}} Babam bana\nsenden bahsetti! {{5:2}}Ayrıca yay kullanmakta\nÇOK iyi olduğunu söyledi! Doğru mu bu?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0A0B}}Wow! That's so neat!{{0:4}}{{3:1:0000}}You gotta show me!",
+      "tr": "{{3:1:0A0B}}Vay canına! Çok havalı!{{0:4}}{{3:1:0000}}Bana da göstermelisin!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0800}}Nuh-uh!{{5:2}} Dad said you were great, and\nDad never lies, so it must be true!{{0:4}}{{3:1:0000}}Come on, show me!",
+      "tr": "{{3:1:0800}}Hı-hıı, yemezler!{{5:2}} Babam harika olduğunu\nsöyledi ve babam asla yalan söylemez,\ndemek ki doğru!{{0:4}}{{3:1:0000}}Hadi ama, göster bana!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}I'll count down, and you'll break all the\n{{0:3:0000}}targets {{0:3:FFFF}}before time's up!{{0:4}}When you break a bunch, I'll give you\na prize!{{0:4}}{{3:1:0604}}Are you ready yet?!{{1:5:0200030004000002}}",
+      "tr": "{{3:1:0001}}Ben geri sayacağım, sen de süre\nbitmeden tüm {{0:3:0000}}hedefleri{{0:3:FFFF}} vuracaksın!{{0:4}}Bir sürü hedef kırarsan sana ödül\nvereceğim!{{0:4}}{{3:1:0604}}Hazır mısın bakalım?!{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}Ooh! {{5:0}}On your mark...",
+      "tr": "{{3:1:0001}}Ooo! {{5:0}}Yerine geç..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Aww...{{5:0}} You don't wanna?",
+      "tr": "{{3:1:0001}}Öf ya...{{5:0}} İstemiyor musun?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:070A}}Link!{{5:2}} Will you show me what you can do\nwith a {{0:3:0200}}bow{{0:3:FFFF}}?",
+      "tr": "{{3:1:070A}}Link!{{5:2}} Bana {{0:3:0200}}yayla{{0:3:FFFF}} neler yapabildiğini\ngösterir misin?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}Yeah, it's just like I said!",
+      "tr": "{{3:1:0004}}Evet, aynen anlattığım gibi!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0910}}Is that really all you got?",
+      "tr": "{{3:1:0910}}Bütün hünerin gerçekten bu kadar mı?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0613}}Huh?{{5:0}} You don't have a bow, Link?{{0:4}}You should go find a {{0:3:0200}}bow{{0:3:FFFF}} somewhere!{{5:0}}\nThen you can come back and show me\nyour neat bow tricks!",
+      "tr": "{{3:1:0613}}Ha?{{5:0}} Yayın yok mu Link?{{0:4}}Gidip bir yerlerden {{0:3:0200}}yay{{0:3:FFFF}} bulmalısın!{{5:0}}\nSonra geri gelip bana havalı yay\nnumaralarını gösterirsin!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0003}}Your {{0:3:0200}}bow{{0:3:FFFF}} is gone?!{{5:2}} Wait, come back\nreal quick!",
+      "tr": "{{3:1:0003}}{{0:3:0200}}Yayın{{0:3:FFFF}} kırıldı mı?!{{5:2}} Dur, hemen buraya\ngeri dön!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0003}}You're out of {{0:3:0200}}arrows{{0:3:FFFF}}?!{{5:2}} Wait, come back\nreal quick!",
+      "tr": "{{3:1:0003}}{{0:3:0200}}Okun{{0:3:FFFF}} mu bitti?!{{5:2}} Dur, hemen buraya\ngeri dön!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0003}}Time's up!{{5:2}} Come back!",
+      "tr": "{{3:1:0003}}Süre doldu!{{5:2}} Geri dön!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0003}}Uh-oh, you went too far! {{5:2}}Come back\nreal quick!",
+      "tr": "{{3:1:0003}}Eyvah, çok uzağa gittin! {{5:2}}Çabuk geri dön!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0613}}Huh?{{5:2}} But...you're not carrying any\n{{0:3:0200}}arrows{{0:3:FFFF}} at all!{{0:4}}Go get some {{0:3:0200}}arrows {{0:3:FFFF}}somewhere so you\ncan show me your neat bow tricks!",
+      "tr": "{{3:1:0613}}Ha?{{5:2}} Ama... yanında hiç {{0:3:0200}}ok{{0:3:FFFF}} yok ki!{{0:4}}Bir yerlerden biraz {{0:3:0200}}ok{{0:3:FFFF}} bul da gelip\nbana havalı yay numaralarını göster!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0606}}What's wrong?{{5:0}} Are you quitting?!{{1:4:070009000001}}",
+      "tr": "{{3:1:0606}}Ne oldu?{{5:0}} Bırakıyor musun?!{{1:4:070009000001}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}OK!{{5:2}} Go break those {{0:3:0000}}targets{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Tamam!{{5:2}} Git kır şu {{0:3:0000}}hedefleri{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0714}}You're amazing, Link!{{5:2}} When you fired\nyour bow, it was like time stopped!{{0:4}}Oh, {{0:3:0200}}Dad{{0:3:FFFF}} told me to give you {{0:3:0200}}this {{0:3:FFFF}}to \nthank you.",
+      "tr": "{{3:1:0714}}İnanılmazsın Link!{{5:2}} Yayını gerip atış\nyaptığında zaman durdu sanki!{{0:4}}Ha, teşekkür olarak {{0:3:0200}}şunu{{0:3:FFFF}} sana vermemi\n{{0:3:0200}}babam{{0:3:FFFF}} tembihledi."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:070A}}Yaaay! I knew you could do it, Link!\nI'll remember the way you shoot when\nI practice!\nOh, {{0:3:0200}}Dad{{0:3:FFFF}} told me to give you {{0:3:0200}}this{{0:3:FFFF}} to\nthank you.{{5:2}} Come back to show me\nyour neat tricks again anytime!",
+      "tr": "{{3:1:070A}}Yaşasın! Başaracağını biliyordum Link!\nAntrenman yaparken senin nasıl ok\nattığını hep aklımda tutacağım!\nHa, teşekkür olarak {{0:3:0200}}şunu{{0:3:FFFF}} sana vermemi\n{{0:3:0200}}babam{{0:3:FFFF}} tembihledi.{{5:2}} İstediğin zaman gelip\nhavalı numaralarını yine göster!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0709}}That was nifty, Link!{{0:4}}Oh, {{0:3:0200}}Dad{{0:3:FFFF}} told me to give you {{0:3:0200}}this{{0:3:FFFF}} to\nthank you.{{5:2}} Come back and try again\nanytime!",
+      "tr": "{{3:1:0709}}Çok sıkıydı Link!{{0:4}}Ha, teşekkür olarak {{0:3:0200}}şunu{{0:3:FFFF}} sana vermemi\n{{0:3:0200}}babam{{0:3:FFFF}} tembihledi.{{5:2}} Ne zaman istersen\ngelip tekrar dene!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0104}}You had some trouble, but that's OK.\nI have trouble too sometimes. {{5:0}}I still\nlearned a lot watching you!\nOh, {{0:3:0200}}Dad{{0:3:FFFF}} told me to give you {{0:3:0200}}this{{0:3:FFFF}} to\nthank you.{{5:2}} Come back and show me\nmore anytime!",
+      "tr": "{{3:1:0104}}Biraz zorlandın ama olsun. Ben de\nbazen zorlanıyorum. {{5:0}}Yine de seni\nizlerken çok şey öğrendim!\nHa, teşekkür olarak {{0:3:0200}}şunu{{0:3:FFFF}} sana vermemi\n{{0:3:0200}}babam{{0:3:FFFF}} tembihledi.{{5:2}} Ne zaman istersen\ngelip daha fazlasını göster!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0500}}Huh?{{5:0}} Um...{{5:0}}what was such a big deal\nabout that?{{0:4}}{{3:1:0001}}Next time, make sure you show me\nsomething a lot cooler, OK?",
+      "tr": "{{3:1:0500}}Ha?{{5:0}} Şey...{{5:0}} bunun neresi o kadar\nbüyütülecek bir şeydi ki?{{0:4}}{{3:1:0001}}Bir dahaki sefere çok daha havalı bir\nşeyler göster, tamam mı?"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0700}}Whooooooa!{{5:0}} Awesome!",
+      "tr": "{{3:1:0700}}Vaaaaaay!{{5:0}} Süperdi!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0700}}Oooooh!{{5:0}} Look at that!",
+      "tr": "{{3:1:0700}}Oooooo!{{5:0}} Şuna bak!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0700}}Oooooh!{{5:0}} That's really cool!",
+      "tr": "{{3:1:0700}}Oooooo!{{5:0}} Çok havalıydı!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0700}}Wooooow!{{5:0}} You're amazing!",
+      "tr": "{{3:1:0700}}Vaaaay canına!{{5:0}} Harikasın!"
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0002}}It's you...{{5:2}} Haven't seen you in a while.{{5:2}}\nNow that {{0:3:0200}}Medoh{{0:3:FFFF}}'s calmed down,{{5:0}} I've\nstarted training Tulin again.\nIf you have the time, would you mind\nshowing Tulin how you handle a bow?{{0:4}}He gets his bluntness from me, but he\ndoesn't mean anything by it.{{5:1}} Don't let\nwhatever he says get to you.",
+      "tr": "{{3:1:0002}}Demek sensin...{{5:2}} Görüşmeyeli epey oldu.{{5:2}}\n{{0:3:0200}}Medoh{{0:3:FFFF}} sakinleştiğine göre{{5:0}} Tulin'e\nyeniden antrenman yaptırmaya başladım.\nVaktin varsa Tulin'e nasıl yay kullandığını\ngösterir misin?{{0:4}}Patavatsızlığını benden almış ama kötü\nbir niyeti yoktur.{{5:1}} Ne söylerse söylesin\nkafana takma."
+    },
+    {
+      "label": "talk101",
+      "en": "{{3:1:0600}}Would you mind showing Tulin how you\nhandle a bow?{{0:4}}Watching a master at work and trying to\ncopy their techniques is a good start\nwhen it comes to training, after all.",
+      "tr": "{{3:1:0600}}Tulin'e nasıl yay kullandığını gösterir\nmisin?{{0:4}}İş başındaki bir ustayı izleyip tekniğini\ntaklit etmeye çalışmak eğitimde her\nzaman iyi bir başlangıçtır ne de olsa."
+    },
+    {
+      "label": "talk102",
+      "en": "{{3:1:0600}}Show Tulin how you handle a bow.{{5:2}} It\ncould set a good example for him.",
+      "tr": "{{3:1:0600}}Tulin'e nasıl yay kullandığını göster.{{5:2}}\nOnun için çok iyi bir örnek olacaktır."
+    },
+    {
+      "label": "talk103",
+      "en": "{{3:1:0006}}Is something wrong?{{5:2}} If you want to stop,\nthen take it up with Tulin.",
+      "tr": "{{3:1:0006}}Bir sorun mu var?{{5:2}} Bırakmak istiyorsan\ngit Tulin'le konuş."
+    }
+  ]
+}

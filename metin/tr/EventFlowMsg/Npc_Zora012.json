@@ -1,0 +1,225 @@
+{
+  "file": "EventFlowMsg/Npc_Zora012.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Lady Mipha...",
+      "tr": "Leydi Mipha..."
+    },
+    {
+      "label": "0000",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0004",
+      "en": "I'm a Hylian.",
+      "tr": "Ben bir Hylianyım."
+    },
+    {
+      "label": "0005",
+      "en": "Um...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0006",
+      "en": "Your dad?",
+      "tr": "Baban mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Your mom?",
+      "tr": "Annen mi?"
+    },
+    {
+      "label": "0008",
+      "en": "What's wrong?",
+      "tr": "Sorun nedir?"
+    },
+    {
+      "label": "0009",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0010",
+      "en": "Veiled Falls?",
+      "tr": "Peçeli Şelale mi?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0302}}Good morning...",
+      "tr": "{{3:1:0302}}Günaydın..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0302}}Good day...",
+      "tr": "{{3:1:0302}}İyi günler..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0302}}Good evening...",
+      "tr": "{{3:1:0302}}İyi akşamlar..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0302}}Ah...",
+      "tr": "{{3:1:0302}}Ah..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}{{0:2:5000}}Zzz... Zzz...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}Zzz... Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0302}}Hmm... {{5:0}}Hrmm...",
+      "tr": "{{3:1:0302}}Hmm... {{5:0}}Hımm..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0306}}Do you need something?{{1:8:06001E004E00700063005F005A006F00720061003000310032005F0044006100640007001E004E00700063005F005A006F00720061003000310032005F004D006F006D0008000000090000000003}}",
+      "tr": "{{3:1:0306}}Bir şeye mi ihtiyacın var?{{1:8:06001E004E00700063005F005A006F00720061003000310032005F0044006100640007001E004E00700063005F005A006F00720061003000310032005F004D006F006D0008000000090000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0306}}Um... {{5:0}}Who are you?{{1:4:040005000002}}",
+      "tr": "{{3:1:0306}}Şey... {{5:0}}Sen kimsin?{{1:4:040005000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0304}}Oh...",
+      "tr": "{{3:1:0304}}Aa..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:030E}}Hey! Don't copy me!\n\n\nOh... Now that I have a closer look, I see\nyou're a Hylian...",
+      "tr": "{{3:1:030E}}Hey! Beni taklit etme!\n\n\nAa... Şimdi yakından bakınca senin bir\nHylian olduğunu fark ettim..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0306}}So if you're a Hylian, did you come from\nfar away?\n\nI ask because my...\n\n\n...\n\n\n{{3:1:0310}}Oh, never mind.\n\n\nMy dad told me{{5:0}} not to talk to strangers.",
+      "tr": "{{3:1:0306}}Hylian olduğuna göre uzaklardan mı\ngeldin?\n\nSoruyorum çünkü benim...\n\n\n...\n\n\n{{3:1:0310}}Neyse, boş ver.\n\n\nBabam bana{{5:0}} yabancılarla konuşmamamı\nsöyledi."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}...",
+      "tr": "{{3:1:0000}}..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:030E}}N-nothing's wrong.{{5:1}} Just leave me alone.",
+      "tr": "{{3:1:030E}}B-bir sorun yok.{{5:1}} Beni rahat bırak."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0301}}{{0:2:5000}}Mom...{{5:0}} Where are you?{{0:2:6400}}",
+      "tr": "{{3:1:0301}}{{0:2:5000}}Anne...{{5:0}} Neredesin?{{0:2:6400}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0301}}{{0:2:5000}}Mom...{{0:2:6400}}",
+      "tr": "{{3:1:0301}}{{0:2:5000}}Anne...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:030E}}That is not a Hylian's business...",
+      "tr": "{{3:1:030E}}Bu bir Hylianyı ilgilendirmez..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0304}}You turned out to be a truly amazing\nperson...",
+      "tr": "{{3:1:0304}}Meğer gerçekten harika biriymişsin..."
+    },
+    {
+      "label": "talk17",
+      "en": "In that case... Well, my mom...\n\n\n{{3:1:0310}}No, never mind...",
+      "tr": "Madem öyle... Şey, annem...\n\n\n{{3:1:0310}}Yok, boş ver..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:030B}}Mister...{{5:2}} If something else happens to us,\nI hope you'll be around to help again...",
+      "tr": "{{3:1:030B}}Abi...{{5:2}} Başımıza yine bir şey gelirse\numarım bize yardım etmek için yine\nburalarda olursun..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0306}}My mom is my mom!\n\n\nHer name is...{{5:2}}\n\n\nUm...Mom.",
+      "tr": "{{3:1:0306}}Annem benim annemdir!\n\n\nAdı da...{{5:2}}\n\n\nŞey... Anne."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0310}}Dad is probably out there somewhere\ndoing his work.\n\nHe finishes in the evening...{{5:2}} So my big\nbrother, Tumbo, goes out to meet him.",
+      "tr": "{{3:1:0310}}Babam muhtemelen dışarıda bir yerlerde\nişini yapıyordur.\n\nAkşamları işi biter...{{5:2}} O yüzden abim Tumbo\nonu karşılamaya gider."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:030C}}I can't believe...{{5:0}}I forgot Mom's name.",
+      "tr": "{{3:1:030C}}İnanamıyorum...{{5:0}} Annemin adını unuttum."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0301}}If you ask Dad,{{5:2}} he'll probably know what\nMom's name is...",
+      "tr": "{{3:1:0301}}Babama sorarsan{{5:2}} annemin adını\nmuhtemelen biliyordur..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0310}}I wonder where Dad is...\n\n\nIf you follow Tumbo in the evening,{{5:0}}\nyou can probably find him.",
+      "tr": "{{3:1:0310}}Acaba babam nerede...\n\n\nAkşam vakti Tumbo'yu takip edersen{{5:0}}\nmuhtemelen onu bulabilirsin."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:000B}}I'm so happy that my mom came home!",
+      "tr": "{{3:1:000B}}Annem eve döndüğü için çok mutluyum!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0009}}Mom...{{5:0}} She went far away to work...",
+      "tr": "{{3:1:0009}}Annem...{{5:0}} Çalışmak için çok uzaklara\ngitmiş..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0306}}Do you need something?{{1:8:FFFF00000A0022004E00700063005F005A006F00720061003000310032005F00460061006C006C00730000000000090000000003}}",
+      "tr": "{{3:1:0306}}Bir şeye mi ihtiyacın var?{{1:8:FFFF00000A0022004E00700063005F005A006F00720061003000310032005F00460061006C006C00730000000000090000000003}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0304}}Spear practice...",
+      "tr": "{{3:1:0304}}Mızrak talimi..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0304}}{{0:3:0200}}Veiled Falls{{0:3:FFFF}}...\n\n\nAt the base of the falls, I saw a {{0:3:0000}}pedestal{{0:3:FFFF}}{{5:0}}\nthat reminds me of the one this statue of\n{{0:3:0200}}Lady Mipha{{0:3:FFFF}} is on.\nThat {{0:3:0000}}pedestal{{0:3:FFFF}} is the only thing I could\nsee... So I'm sure it's there.",
+      "tr": "{{3:1:0304}}{{0:3:0200}}Peçeli Şelale{{0:3:FFFF}}...\n\n\nŞelalenin dibinde, şu {{0:3:0200}}Leydi Mipha{{0:3:FFFF}}\nheykelinin üzerinde durduğu kaideyi\nandıran bir {{0:3:0000}}kaide{{0:3:FFFF}}{{5:0}} gördüm.\nGörebildiğim tek şey o {{0:3:0000}}kaideydi{{0:3:FFFF}}...\nOrada olduğundan eminim."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0510}}I want to be able to jump high enough\nto {{0:3:0000}}pierce{{0:3:FFFF}} that {{0:3:0000}}pedestal{{0:3:FFFF}}...",
+      "tr": "{{3:1:0510}}O {{0:3:0000}}kaideye{{0:3:FFFF}} mızrak {{0:3:0000}}saplayabilecek{{0:3:FFFF}} kadar\nyükseğe zıplayabilmek istiyorum..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:030C}}But I can't even jump high enough to\nreach Lady Mipha's {{0:3:0000}}pedestal{{0:3:FFFF}}.\n\nUrgh, that {{0:3:0000}}pedestal{{0:3:FFFF}}!{{5:0}} I feel like I've seen\nit somewhere before...\n\n{{3:1:0310}}Was there a pedestal at {{0:3:0200}}Veiled Falls{{0:3:FFFF}}?",
+      "tr": "{{3:1:030C}}Ama daha Leydi Mipha'nın {{0:3:0000}}kaidesine{{0:3:FFFF}}\nyetişecek kadar bile yükseğe\nzıplayamıyorum.\nOf, şu {{0:3:0000}}kaide{{0:3:FFFF}}!{{5:0}} Sanki daha önce bir yerde\ngörmüş gibiyim...\n\n{{3:1:0310}}{{0:3:0200}}Peçeli Şelale'de{{0:3:FFFF}} de bir kaide var mıydı?"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0304}}I've got to start my spear practice soon...",
+      "tr": "{{3:1:0304}}Yakında mızrak talimine başlamalıyım..."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0306}}Even if you follow me, you won't have\nany fun.{{5:1}} Probably...",
+      "tr": "{{3:1:0306}}Peşimden gelsen bile hiç eğlenmezsin.{{5:1}}\nMuhtemelen..."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0310}}Dad is unreliable...{{5:2}}and all my brother\ndoes is play...\n\nSo it's up to me to protect Mom!",
+      "tr": "{{3:1:0310}}Babama pek güven olmaz...{{5:2}} abimin de\ntek yaptığı oyun oynamak...\n\nO yüzden annemi korumak bana düşüyor!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:022D}}Hyah!",
+      "tr": "{{3:1:022D}}Hiyah!"
+    }
+  ]
+}

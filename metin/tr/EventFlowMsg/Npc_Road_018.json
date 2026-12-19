@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_018.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0012}}The monsters are gone, right? {{5:1}}Right?",
+      "tr": "{{3:1:0012}}Canavarlar gitti, değil mi?{{5:1}} Değil mi?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}Phew... {{5:0}}I managed to get away\nsomehow...",
+      "tr": "{{3:1:0012}}Oh...{{5:0}} Kaçmayı başardım sonunda..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}I thought for sure I was done for, but I\nsomehow managed to narrowly\nescape death!",
+      "tr": "{{3:1:010B}}Kesin işim bitti sanmıştım ama ölümden\nkıl payı kurtuldum!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}Wow, you're really powerful!{{5:2}} I'll never\nforget that I owe you my life!",
+      "tr": "{{3:1:010B}}Vay canına, gerçekten çok güçlüsün!{{5:2}}\nSana can borçlu olduğumu asla\nunutmayacağım!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:010B}}I owe you my life!{{5:1}}",
+      "tr": "{{3:1:010B}}Sana can borçluyum!{{5:1}}"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0012}}If you hadn't shown up when you did,{{5:0}}\nright now I'd probably be... Well...",
+      "tr": "{{3:1:0012}}Tam zamanında yetişmeseydin{{5:0}} şu an\nmuhtemelen... Neyse..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}Ouch, this scratch...{{5:1}} I hope it'll heal...",
+      "tr": "{{3:1:030C}}Ah, şu çizik...{{5:1}} Umarım iyileşir..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}Ow! Owowowow... {{5:0}}What a terrible thing\nto have happen to me...",
+      "tr": "{{3:1:030C}}Ah! Ahahah...{{5:0}} Başıma ne korkunç bir\nşey geldi böyle..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0320}}*pant{{5:0}} pant* {{5:1}}\nFrankly, I thought I was done for...",
+      "tr": "{{3:1:0320}}*soluk{{5:0}} soluğa*{{5:1}}\nAçıkçası işimin bittiğini sanmıştım..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Shh! {{5:1}}Looks like there are still some\nmonsters about...{{5:1}}",
+      "tr": "{{3:1:032A}}Şşş!{{5:1}} Etrafta hala birkaç canavar\nvar gibi...{{5:1}}"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}We've got to run!{{5:0}} There's a {{0:3:0200}}Guardian{{0:3:FFFF}}\ncoming this way!",
+      "tr": "{{3:1:041F}}Kaçmalıyız!{{5:0}} Bu tarafa bir {{0:3:0200}}Muhafız{{0:3:FFFF}}\ngeliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}This is to show my thanks!",
+      "tr": "{{3:1:010B}}Bu da teşekkürüm olsun!"
+    },
+    {
+      "label": "Near00",
+      "en": "♪Morn'n diamonds.♪",
+      "tr": "♪Sabah elmasları.♪"
+    },
+    {
+      "label": "Near01",
+      "en": "♪Sun rays of topaz.♪",
+      "tr": "♪Topazdan güneş ışınları.♪"
+    },
+    {
+      "label": "Near02",
+      "en": "♪Rupees over rubies.♪",
+      "tr": "♪Yakut üstüne rupiler.♪"
+    },
+    {
+      "label": "Near03",
+      "en": "♪Stars are sapphires.♪",
+      "tr": "♪Yıldızlar safirdir.♪"
+    },
+    {
+      "label": "Near04",
+      "en": "♪It's raining opals.♪",
+      "tr": "♪Opal yağıyor.♪"
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0510}}Hmm... I don't know how interested\nyou'd be to hear about this, really...\n\n{{3:1:0001}}Oh, what the heck!{{5:0}} I wanted to talk about\ngems!{{5:0}} Still interested? Maybe not, but...\n\n{{3:1:0006}}What would you say if I told you that you\ncan sell gems at ridiculously high prices!\nInterested now?",
+      "tr": "{{3:1:0510}}Hım... Bunu duymak ne kadar ilgini\nçeker bilmem ama...\n\n{{3:1:0001}}Aman ne olacak!{{5:0}} Mücevherlerden\nbahsetmek istiyordum!{{5:0}} Hala ilgini\nçekiyor mu? Belki hayır ama...\n{{3:1:0006}}Sana mücevherleri akıl almaz yüksek\nfiyatlara satabileceğini söylesem ne\ndersin? Şimdi ilgini çekti mi?"
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0004}}Even if the sight of gems doesn't spur\nyou to action, I'm sure the sight of what\nthey sell for will!",
+      "tr": "{{3:1:0004}}Mücevherlerin görüntüsü seni harekete\ngeçirmese bile, satıldıkları fiyatlar\nkesin geçirir!"
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0002}}...Have you ever been to the\nDueling Peaks?\n\nThose mountains are really rich in ore!\nI want to get out there with a trusty\nhammer and really mine up a fortune!\n{{3:1:0109}}I can see it now...{{5:0}} Big piles of gems\nstacked neatly as far as the eye can see.\nA buyer giving me tons of rupees...\n{{3:1:0501}}Oh! Sorry...{{5:0}} When I think about gems,\nI just get so excited...",
+      "tr": "{{3:1:0002}}...Hiç Düello Zirveleri'ne gittin mi?\n\n\nO dağlar cevher bakımından çok zengin!\nSağlam bir çekiç alıp orada bir servet\nkazmak istiyorum!\n{{3:1:0109}}Gözümün önüne geliyor...{{5:0}} Göz alabildiğine\nuzanan mücevher yığınları. Bana tomarla\nrupi veren bir alıcı...\n{{3:1:0501}}Ah! Kusura bakma...{{5:0}} Mücevherleri\ndüşününce çok heyecanlanıyorum..."
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0004}}You can dig up a bunch of ore on \nDueling Peaks!{{5:0}} Now that I think about it,\nI should use a hammer to mine that ore!",
+      "tr": "{{3:1:0004}}Düello Zirveleri'nde bir sürü cevher\nçıkarabilirsin!{{5:0}} Düşündüm de, o cevheri\nkazmak için çekiç kullanmalıyım!"
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0002}}You wouldn't happen to be heading to\n{{0:3:0200}}Kakariko Village{{0:3:FFFF}}, would you?\n\nIf you are, just follow the roads north.\n\n\n{{3:1:0109}}That village is one of the places I\nsell ore at, so I know the way\nreally well!",
+      "tr": "{{3:1:0002}}Yoksa {{0:3:0200}}Kakariko Köyü'ne{{0:3:FFFF}} mi gidiyorsun?\n\n\nÖyleyse yolu kuzeye doğru takip et.\n\n\n{{3:1:0109}}O köy cevher sattığım yerlerden biri,\no yüzden yolu çok iyi bilirim!"
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0004}}To get to {{0:3:0200}}Kakariko Village{{0:3:FFFF}}, follow the\nroads north.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kakariko Köyü'ne{{0:3:FFFF}} gitmek için yolu\nkuzeye doğru takip et."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0510}}...{{5:1}}\n\n\n{{3:1:0004}}Oh, yikes! I'm sorry!{{5:0}} I was having such a\nbeautiful daydream, I was completely\nzoned out...\nThinking about{{5:0}} {{0:3:0200}}rubies{{0:3:FFFF}} and {{0:3:0200}}sapphires{{0:3:FFFF}}...\n\n\nThose two gems can be sold at really\nhigh prices!{{5:0}} They're some of the best\ngems to sell for serious money!!{{5:1}}\n{{3:1:0013}}...Sorry.{{5:1}} I just get so carried away when\nit comes to gems...",
+      "tr": "{{3:1:0510}}...{{5:1}}\n\n\n{{3:1:0004}}Ah, eyvah! Kusura bakma!{{5:0}} O kadar güzel\nbir hayale dalmışım ki tamamen\nkopmuşum...\n{{5:0}}{{0:3:0200}}Yakutları{{0:3:FFFF}} ve {{0:3:0200}}safirleri{{0:3:FFFF}} düşünüyordum...\n\n\nO iki mücevher çok yüksek fiyatlara\nsatılabiliyor!{{5:0}} Ciddi para kazanmak için\nen iyi mücevherler onlar!!{{5:1}}\n{{3:1:0013}}...Kusura bakma.{{5:1}} Konu mücevher olunca\nkendimden geçiyorum..."
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0004}}The best way to realize a gem's true\nvalue is by selling it!{{5:2}} {{0:3:0200}}Rubies{{0:3:FFFF}} and\n{{0:3:0200}}sapphires{{0:3:FFFF}} sell for a high price!\nBetter to sell than to hold on to them\nuntil you're old and gray!",
+      "tr": "{{3:1:0004}}Bir mücevherin gerçek değerini anlamanın\nen iyi yolu onu satmaktır!{{5:2}} {{0:3:0200}}Yakutlar{{0:3:FFFF}} ve\n{{0:3:0200}}safirler{{0:3:FFFF}} yüksek fiyata gider!\nYaşlanana kadar saklamaktansa satmak\ndaha iyidir!"
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0002}}A gem's value lies in its beauty... I was\njust thinking about all the wonderful\ngems I've seen!\nAnd I was thinking about the glee I've\nfelt when I consider all the money one\ncan sell a beautiful gem for!\n{{3:1:0109}}Not to brag, but I just made a few sales\nand am feeling full of glee at\nthe moment...",
+      "tr": "{{3:1:0002}}Bir mücevherin değeri güzelliğindedir...\nGördüğüm tüm o harika mücevherleri\ndüşünüyordum!\nBir de güzel bir mücevheri satıp\nkazanılacak parayı düşününce duyduğum\nsevinci!\n{{3:1:0109}}Övünmek gibi olmasın ama az önce\nbirkaç satış yaptım, şu an keyfim çok\nyerinde..."
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0004}}Physically owning something as\nbeautiful as a gem is important, but...{{5:2}}\nmoney is nice, too.",
+      "tr": "{{3:1:0004}}Mücevher kadar güzel bir şeye sahip\nolmak önemlidir ama...{{5:2}} para da güzel."
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0002}}I love pretty much everything that\nsparkles...{{5:0}} Stars in the night sky... {{5:0}}The\nshimmer off a lake...{{5:0}} Gems...\nOh, gems, I'd pick you over everything\nelse!\n\n{{3:1:0109}}...Because I can sell you at a high price\nand be rolling in money!\n\n*sigh* I love things that sparkle so much.",
+      "tr": "{{3:1:0002}}Parlayan neredeyse her şeyi severim...{{5:0}}\nGece göğündeki yıldızlar...{{5:0}} Göldeki\nparıltı...{{5:0}} Mücevherler...\nAh mücevherler, sizi her şeye tercih\nederim!\n\n{{3:1:0109}}...Çünkü sizi yüksek fiyata satıp paraya\npara demeyebilirim!\n\n*iç çeker* Parlayan şeyleri çok seviyorum."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0004}}I love the way a gem sparkles in the right\nlight, but the profits selling a gem can\nbring also sparkle something wonderful.\n{{3:1:0109}}I guess I just really love things\nthat sparkle.",
+      "tr": "{{3:1:0004}}Mücevherlerin ışıkta parlamasını severim\nama onları satınca gelen kar da bir\nbaşka parlıyor.\n{{3:1:0109}}Sanırım parlayan şeyleri gerçekten çok\nseviyorum."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0002}}I know this may seem a little random, but\nhave you got a hammer?{{5:0}} It'll be helpful\nto have one if you're gonna collect ore.\nSome people use explosives instead,\nthough...{{5:1}} It's really dangerous, but they\nstill do it.\nJust... {{5:0}}Please don't use explosives near\nme, OK?",
+      "tr": "{{3:1:0002}}Biraz alakasız olacak ama çekicin var\nmı?{{5:0}} Cevher toplayacaksan bir tane\nolması çok işe yarar.\nBazıları bunun yerine patlayıcı\nkullanıyor...{{5:1}} Çok tehlikeli ama yine de\nyapıyorlar.\nSadece...{{5:0}} Lütfen benim yakınımda\npatlayıcı kullanma, tamam mı?"
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0004}}Some people use bombs...{{5:0}} \nBut hammers are the best for mining.",
+      "tr": "{{3:1:0004}}Bazıları bomba kullanıyor...{{5:0}}\nAma madencilik için en iyisi çekiçtir."
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0002}}You're lost, aren't you?{{5:1}} Oh, no, it's OK!\nEveryone gets lost from time to time.\n\nThe {{0:3:0200}}Dueling Peaks Stable{{0:3:FFFF}} is to the south,\nand {{0:3:0200}}Hateno Village{{0:3:FFFF}} is to the east.{{5:0}} If you\nhave a map, look at it as you travel.\n{{3:1:0512}}It's too bad there isn't a map to life,\nyou know?",
+      "tr": "{{3:1:0002}}Kayboldun, değil mi?{{5:1}} Yok, sorun değil!\nHerkes arada kaybolur.\n\n{{0:3:0200}}Düello Zirveleri Ahırı{{0:3:FFFF}} güneyde,\n{{0:3:0200}}Hateno Köyü{{0:3:FFFF}} ise doğuda.{{5:0}} Haritan\nvarsa giderken ona bak.\n{{3:1:0512}}Keşke hayatın da bir haritası olsaydı,\ndeğil mi?"
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Dueling Peaks Stable{{0:3:FFFF}} is to the south,\nand {{0:3:0200}}Hateno Village{{0:3:FFFF}} is to the east.{{5:0}} Make\nuse of your map while you're traveling.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Düello Zirveleri Ahırı{{0:3:FFFF}} güneyde,\n{{0:3:0200}}Hateno Köyü{{0:3:FFFF}} ise doğuda.{{5:0}} Yolculukta\nharitandan faydalan."
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0002}}Have you got some experience handling\ndangerous items?{{5:0}} Like...bombs?\n\nThere's a ton of high-quality ore around\nhere, and bombs can be used to mine it\nquickly. Plus, there'll be a cool explosion!\n{{3:1:0506}}Just... {{5:0}}Don't set the bombs off near\nme, OK?",
+      "tr": "{{3:1:0002}}Tehlikeli eşyalarla aran nasıl?{{5:0}}\nMesela... bombalarla?\n\nBuralarda bir sürü kaliteli cevher var,\nbombayla hızlıca çıkarılabilir. Üstelik\nhavalı bir patlama da olur!\n{{3:1:0506}}Sadece...{{5:0}} Bombaları benim yakınımda\npatlatma, tamam mı?"
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0004}}There's a lot of high-quality ore around\nhere...{{5:2}} How about using a bomb to make\nan exciting {{0:3:0000}}explosion{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}Buralarda çok kaliteli cevher var...{{5:2}}\nBomba kullanıp heyecanlı bir {{0:3:0000}}patlama{{0:3:FFFF}}\nyapmaya ne dersin?"
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0002}}I can't think about anything else... {{5:1}}\nIt's just ore and gems and making money\nall the time...\nMaybe I should try thinking about things\nthat can help others and not just my\nwallet...\n{{3:1:0510}}For example... Did you know you can put\na {{0:3:0200}}bird egg{{0:3:FFFF}} into a hot spring and you'll\nmake a hard-boiled egg? That's helpful!",
+      "tr": "{{3:1:0002}}Başka hiçbir şey düşünemiyorum...{{5:1}}\nHep cevher, mücevher ve para kazanmak...\n\nBelki de sadece cüzdanımı değil,\nbaşkalarına faydalı olacak şeyleri de\ndüşünmeliyim...\n{{3:1:0510}}Mesela... Bir {{0:3:0200}}kuş yumurtasını{{0:3:FFFF}} kaplıcaya\natarsan haşlanmış yumurta olacağını\nbiliyor muydun? Bu faydalı işte!"
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0004}}My stomach is rumbling...{{5:1}}\nMaybe I'll put a {{0:3:0200}}bird egg {{0:3:FFFF}}into a \nhot spring to make a hard-boiled egg...",
+      "tr": "{{3:1:0004}}Karnım gurulduyor...{{5:1}}\nBelki bir {{0:3:0200}}kuş yumurtasını{{0:3:FFFF}} kaplıcaya\natıp haşlanmış yumurta yaparım..."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}You've got a nice pouch for carrying\nthings,{{5:0}} but are you carrying a lot of ore?\n\nIf you're just carrying it around,{{5:0}} you're\nmissing out on a chance to make a\nkilling!{{5:1}} Ore is valuable!",
+      "tr": "{{3:1:0002}}Eşya taşımak için güzel bir çantan var,{{5:0}}\npeki içinde çok cevher taşıyor musun?\n\nÖylece yanında taşıyorsan{{5:0}} büyük para\nkazanma fırsatını kaçırıyorsun!{{5:1}}\nCevher değerlidir!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}When it's pouring rain, the fuses on\nbomb arrows will go out, so they\nwon't explode.\n{{3:1:0006}}What's with that look?{{5:1}} Am I not allowed\nto talk about something besides ore?",
+      "tr": "{{3:1:0000}}Bardaktan boşanırcasına yağmur yağarken\nbomba oklarının fitili söner, o yüzden\npatlamazlar.\n{{3:1:0006}}Ne o bakış?{{5:1}} Cevher dışında başka\nbir şeyden konuşamaz mıyım?"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}...{{5:1}}\n\n\nHonestly, I don't feel much like talking\nwhen it's all rainy out...",
+      "tr": "{{3:1:0510}}...{{5:1}}\n\n\nAçıkçası hava böyle yağmurluyken pek\nkonuşasım gelmiyor..."
+    }
+  ]
+}

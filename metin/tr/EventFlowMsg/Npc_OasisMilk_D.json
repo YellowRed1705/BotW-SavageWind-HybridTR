@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/Npc_OasisMilk_D.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0825}}\"I don't like girls twice my height...\"{{5:2}}\nWhat's he mean by that?!{{5:1}} {{4:1:23CD}}I'm only\neight feet tall!",
+      "tr": "{{3:1:0825}}\"Boyumun iki katı kızlardan hoşlanmam...\"{{5:2}}\nNe demek istiyor o?!{{5:1}} {{4:1:23CD}}Altı üstü iki\nbuçuk metre boyundayım!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0825}}\"I like to be the one to do the cooking.\"{{5:2}}\nJerk waits until AFTER I take the\ncooking class to tell me this...",
+      "tr": "{{3:1:0825}}\"Yemeği kendim yapmayı severim.\"{{5:2}}\nYemek kursuna gittikten SONRA söylüyor\nbunu, densiz..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0825}}\"I really like shorter hair...\"{{5:2}}\nI grew my hair out because he said he\nliked LONG hair!",
+      "tr": "{{3:1:0825}}\"Kısa saçı daha çok seviyorum...\"{{5:2}}\nUZUN saç seviyor dedi diye saçımı\nuzatmıştım oysa!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0825}}\"I'm engaged.\"{{5:2}}\n\n\n{{4:1:23CD}}*sigh*{{5:1}}\nI can't even be angry at that one...",
+      "tr": "{{3:1:0825}}\"Nişanlıyım.\"{{5:2}}\n\n\n{{4:1:23CD}}*of*{{5:1}}\nBuna kızamıyorum bile..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{4:1:1FCD}}{{0:2:5000}}Stupid voe... Who needs them...{{0:2:6400}}",
+      "tr": "{{4:1:1FCD}}{{0:2:5000}}Aptal voe'lar... Kimin ihtiyacı var ki...{{0:2:6400}}"
+    },
+    {
+      "label": "near00",
+      "en": "Ugh...",
+      "tr": "Öff..."
+    },
+    {
+      "label": "near01",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    }
+  ]
+}

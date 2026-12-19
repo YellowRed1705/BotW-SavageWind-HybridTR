@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_UMiiVillage009.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Haaah...",
+      "tr": "Haaah..."
+    },
+    {
+      "label": "near01",
+      "en": "Hmmm...",
+      "tr": "Hımmm..."
+    },
+    {
+      "label": "0000",
+      "en": "I'm a traveler.",
+      "tr": "Gezginim."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0003",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0006",
+      "en": "A...down payment?",
+      "tr": "Ön... ödeme mi?"
+    },
+    {
+      "label": "0007",
+      "en": "I don't need money.",
+      "tr": "Paraya ihtiyacım yok."
+    },
+    {
+      "label": "0008",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0009",
+      "en": "Actually, never mind.",
+      "tr": "Aslında vazgeçtim."
+    },
+    {
+      "label": "0010",
+      "en": "Guardians kaput!",
+      "tr": "Muhafızların işi bitti!"
+    },
+    {
+      "label": "0011",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0006}}What's the deal? You're...{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Mesele nedir? Sen...{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}Hmpf...",
+      "tr": "{{3:1:0001}}Hıh..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}I don't care about the details.{{5:0}}\nHere, take it.",
+      "tr": "{{3:1:0000}}Detaylar umurumda değil.{{5:0}}\nAl bakalım şunu."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}I normally don't have time to mingle with\ncommoners...{{5:0}}but I have a feeling about\nyou. I'll make an exception this time.\nYour clothes...{{5:0}}\nI'm guessing you're a little hard up for\ncash. Am I right?{{1:4:020003000001}}",
+      "tr": "{{3:1:0001}}Normalde avam tabakasıyla muhatap olmaya\nvaktim olmaz... {{5:0}}ama sende bir ışık sezdim.\nBu seferlik bir istisna yapacağım.\nŞu üstün başın...{{5:0}}\nTahminimce nakit sıkıntısı çekiyorsun.\nHaklı mıyım?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}I appreciate your honesty.",
+      "tr": "{{3:1:0000}}Dürüstlüğünü takdir ettim."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}So for the down payment...{{5:0}}\nI'd say {{0:3:0200}}100 rupees{{0:3:FFFF}} sounds fair, yes?{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Ön ödemeye gelirsek...{{5:0}}\n{{0:3:0200}}100 rupi{{0:3:FFFF}} kulağa adil geliyor, değil mi?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:010A}}Hoh ho ho!{{5:2}}\nSo you accept, then? Excellent!\n\n{{3:1:0001}}Now, listen to what I have to say.",
+      "tr": "{{3:1:010A}}Hoh ho ho!{{5:2}}\nDemek kabul ediyorsun? Mükemmel!\n\n{{3:1:0001}}Şimdi söyleyeceklerimi iyi dinle."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Torin Wetland{{0:3:FFFF}} lies to the west of\nhere.{{5:2}} You're aware that there are\n{{0:3:0200}}Guardians {{0:3:FFFF}}there? Not just one, either...\n{{3:1:020E}}{{0:2:7D00}}{{0:3:0000}}Two {{0:3:FFFF}}of them!!{{0:2:6400}}\n\n\n{{3:1:0B01}}You know how dangerous they are...{{5:0}}\n\n\n{{3:1:0000}}So, sonny boy... {{5:0}}I'd like you to find and\nwallop {{0:3:0000}}both {{0:3:FFFF}}of them in {{0:3:0200}}Torin Wetland{{0:3:FFFF}}.\nThen come and see me.",
+      "tr": "{{3:1:0000}}Buranın batısında {{0:3:0200}}Torin Sulak Alanı{{0:3:FFFF}}\nuzanır.{{5:2}} Orada {{0:3:0200}}Muhafızlar{{0:3:FFFF}} olduğundan\nhaberin var mı? Üstelik bir tane de değil...\n{{3:1:020E}}{{0:2:7D00}}Tam {{0:3:0000}}iki{{0:3:FFFF}} tane!!{{0:2:6400}}\n\n\n{{3:1:0B01}}Ne kadar tehlikeli olduklarını bilirsin...{{5:0}}\n\n\n{{3:1:0000}}İşte böyle evlat... {{5:0}}{{0:3:0200}}Torin Sulak Alanı'ndaki{{0:3:FFFF}}\no Muhafızların {{0:3:0000}}ikisini{{0:3:FFFF}} de bulup haklamanı\nistiyorum. Sonra gelip beni gör."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Hand!{{1:4:080009000001}}",
+      "tr": "{{3:1:0000}}Uzat elini!{{1:4:080009000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{0:2:5000}}{{3:1:0B00}}Didn't I tell you...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Sana söylememiş miydim...{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{0:3:0300}}{{0:2:5000}}{{3:1:0B01}}I suppose I must endure engaging with the\ncommon folk if I hope to get something done...{{0:2:6400}}{{0:3:FFFF}}\n\n{{3:1:0001}}You've no doubt heard of the ferocious\nHagie? That's me. But I...{{5:0}}got everything\nI wanted.\n{{3:1:0000}}Lately my days have felt so empty.{{5:0}}\nThe only things that thrill me now are\ntrue risks to life and limb.\n{{3:1:0900}}Everything else just feels...{{5:0}}hollow.",
+      "tr": "{{0:3:0300}}{{0:2:5000}}{{3:1:0B01}}Bir işin görülmesini istiyorsam sıradan halkla\nmuhatap olmaya katlanmam gerekecek sanırım...{{0:2:6400}}{{0:3:FFFF}}\n\n{{3:1:0001}}Namı dört bir yana yayılan yırtıcı Hagie'yi\nmutlaka duymuşsundur? İşte o benim. Ama ben...{{5:0}}\nistediğim her şeyi elde ettim.\n{{3:1:0000}}Son zamanlarda günlerim çok boş geçiyor.{{5:0}}\nArtık beni heyecanlandıran tek şey gerçek\nbir ölüm kalım tehlikesi.\n{{3:1:0900}}Geri kalan her şey... {{5:0}}anlamsız geliyor."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}I'm sorry? You don't want the {{0:3:0200}}100\nrupees{{0:3:FFFF}}?{{5:0}} All right, then.",
+      "tr": "{{3:1:0000}}Anlamadım? {{0:3:0200}}100 rupi{{0:3:FFFF}} istemiyor musun?{{5:0}}\nPekala öyleyse."
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:2:5000}}{{3:1:0B00}}Hmm... {{5:0}}And you are...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Hımm... {{5:0}}Sen kimdin...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0510}}Do you need something else from me?{{1:5:0A000B0001000002}}",
+      "tr": "{{3:1:0510}}Benden başka bir isteğin mi var?{{1:5:0A000B0001000002}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0019}}It's you...",
+      "tr": "{{3:1:0019}}Demek sensin..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}...If you think you can put one over on\nme, I have grave news for you, sonny.{{5:2}}\n\n{{3:1:0B00}}{{0:3:0300}}{{0:2:5000}}Just the sort of shoddy, corner-cutting job I expect\nfrom the common rabble...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0001}}...Beni kandırabileceğini sanıyorsan sana\nkötü bir haberim var evlat.{{5:2}}\n\n{{3:1:0B00}}{{0:3:0300}}{{0:2:5000}}Ayaktakımından da tam olarak böyle baştan savma,\nkaytarma dolu bir iş beklerdim zaten...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0601}}If you're clear on the deal, then go take\nout the {{0:3:0000}}two Guardians{{0:3:FFFF}} walking around\n{{0:3:0200}}Torin Wetland{{0:3:FFFF}}.",
+      "tr": "{{3:1:0601}}Anlaşmamız netse git de {{0:3:0200}}Torin Sulak Alanı'nda{{0:3:FFFF}}\ndolaşan o {{0:3:0000}}iki Muhafız{{0:3:FFFF}}ın işini bitir."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0010}}OK. OK. I saw the whole thing.{{5:0}}\nYou did splendidly. I'll give you the\nrest of the reward, as I promised.",
+      "tr": "{{3:1:0010}}Tamam, tamam. Her şeyi gördüm.{{5:0}}\nHarika iş çıkardın. Söz verdiğim gibi\nödülün geri kalanını vereceğim."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0006}}Why do you look so disappointed?\nIt can't be because the reward is lower\nthan the down payment, can it?\n{{3:1:0900}}You commoners with your notions and\nassumptions...\n\n{{3:1:0000}}The whole idea that a down payment is a\nsmall part of the final payment is an idea\nentirely unique to the common folk!\n{{3:1:0000}}In any case, our business is concluded.{{5:0}}\nGo over there. Or anywhere, really.\nAnywhere that isn't. Right. Here.",
+      "tr": "{{3:1:0006}}Neden öyle hayal kırıklığına uğramış gibi\nbakıyorsun? Ödül ön ödemeden daha düşük\ndiye olamaz, değil mi?\n{{3:1:0900}}Siz avam takımının şu tuhaf fikirleri ve\nvarsayımları yok mu...\n\n{{3:1:0000}}Ön ödemenin asıl ödemenin küçük bir kısmı\nolduğu fikri tamamen sıradan halka özgü\nbir yanılgıdır!\n{{3:1:0000}}Her halükarda işimiz bitti.{{5:0}}\nŞuraya git. Ya da herhangi bir yere.\nTam. Burası. Olmayan. Herhangi bir yere."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0010}}I...{{5:0}}got everything I wanted.\n\n\n{{3:1:0901}}But I'll tell you, there are some things\nout there... {{5:0}}Things that all the money in\nthe world can't get you...",
+      "tr": "{{3:1:0010}}Ben... {{5:0}}istediğim her şeyi elde ettim.\n\n\n{{3:1:0901}}Ama sana şunu söyleyeyim, hayatta öyle\nşeyler var ki... {{5:0}}Dünyanın bütün parası bile\nsatın almaya yetmez..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0900}}{{0:2:5000}}Haaah... {{5:0}}I've grown weak...{{0:2:6400}}",
+      "tr": "{{3:1:0900}}{{0:2:5000}}Haaah... {{5:0}}İyice güçten düştüm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:2:5000}}{{3:1:0B00}}My daughter's health has improved{{5:0}}...\nDoes that mean that we don't need this house\nanymore?{{0:2:6400}}{{5:2}}{{0:2:5000}} Hmmm...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Kızımın sağlığı düzeldi{{5:0}}...\nBu artık bu eve ihtiyacımız kalmadığı anlamına mı\ngeliyor?{{0:2:6400}}{{5:2}}{{0:2:5000}} Hımmm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0019}}I'm going sunbathing with my family.{{5:2}}\nYou're in my way—cease to be so.",
+      "tr": "{{3:1:0019}}Ailemle güneşlenmeye gidiyorum.{{5:2}}\nÖnümdesin, çekil yolumdan."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0900}}{{0:2:5000}}Haah... {{5:0}}What can I do...{{0:2:6400}}",
+      "tr": "{{3:1:0900}}{{0:2:5000}}Haah... {{5:0}}Elimden ne gelir ki...{{0:2:6400}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0600}}What a beautiful sunset...{{5:0}}\nMy soul feels cleansed.",
+      "tr": "{{3:1:0600}}Ne muhteşem bir gün batımı...{{5:0}}\nRuhum arınmış gibi hissediyorum."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0600}}I'm so glad I was able to sunbathe today.",
+      "tr": "{{3:1:0600}}Bugün güneşlenebildiğime çok sevindim."
+    }
+  ]
+}

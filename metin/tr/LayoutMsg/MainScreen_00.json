@@ -1,0 +1,1325 @@
+{
+  "file": "LayoutMsg/MainScreen_00.msbt",
+  "entries": [
+    {
+      "label": "Pa_QuestName_00-T_Complete_00",
+      "en": "Complete",
+      "tr": "Tamamlandı"
+    },
+    {
+      "label": "0001",
+      "en": "Your {{2:11:18005500690049006E0066006F0053007400720069006E0067000000}} is badly damaged.",
+      "tr": "{{2:11:18005500690049006E0066006F0053007400720069006E0067000000}} ciddi hasar gördü."
+    },
+    {
+      "label": "0002",
+      "en": "It seems {{2:3}} couldn't hear your call...",
+      "tr": "Görünüşe göre {{2:3}} çağrını duyamadı..."
+    },
+    {
+      "label": "0003",
+      "en": "It seems {{2:3}} isn't able to come...",
+      "tr": "Görünüşe göre {{2:3}} buraya gelemiyor..."
+    },
+    {
+      "label": "0004",
+      "en": "Your {{2:11:18005500690049006E0066006F0053007400720069006E0067000000}} broke!",
+      "tr": "{{2:11:18005500690049006E0066006F0053007400720069006E0067000000}} kırıldı!"
+    },
+    {
+      "label": "0005",
+      "en": "The Master Sword is running low on energy.",
+      "tr": "Usta Kılıç'ın enerjisi azalıyor."
+    },
+    {
+      "label": "0006",
+      "en": "The Master Sword has run out of energy.",
+      "tr": "Usta Kılıç'ın enerjisi tükendi."
+    },
+    {
+      "label": "0007",
+      "en": "You can't go any farther.",
+      "tr": "Daha ileri gidemezsin."
+    },
+    {
+      "label": "0009",
+      "en": "You can't place any more pins.",
+      "tr": "Daha fazla işaretçi koyamazsın."
+    },
+    {
+      "label": "0049",
+      "en": "You can't place a pin here.",
+      "tr": "Buraya işaretçi koyamazsın."
+    },
+    {
+      "label": "0010",
+      "en": "You don't have any melee weapons to display.",
+      "tr": "Sergileyecek yakın dövüş silahın yok."
+    },
+    {
+      "label": "0011",
+      "en": "You don't have any shields to display.",
+      "tr": "Sergileyecek kalkanın yok."
+    },
+    {
+      "label": "0012",
+      "en": "You don't have any bows to display.",
+      "tr": "Sergileyecek yayın yok."
+    },
+    {
+      "label": "0013",
+      "en": "You can't pass time while enemies are near.",
+      "tr": "Yakında düşman varken zaman geçiremezsin."
+    },
+    {
+      "label": "0014",
+      "en": "Not a good time!",
+      "tr": "Şimdi sırası değil!"
+    },
+    {
+      "label": "0015",
+      "en": "You can't cook while enemies are near.",
+      "tr": "Yakında düşman varken yemek pişiremezsin."
+    },
+    {
+      "label": "0025",
+      "en": "Equipped the {{2:11:18005500690049006E0066006F0053007400720069006E0067000000}}.",
+      "tr": "{{2:11:18005500690049006E0066006F0053007400720069006E0067000000}} kuşanıldı."
+    },
+    {
+      "label": "0027",
+      "en": "You don't have enough rupees.",
+      "tr": "Yeterli Rupin yok."
+    },
+    {
+      "label": "0035",
+      "en": "You don't have enough materials.",
+      "tr": "Yeterli malzemen yok."
+    },
+    {
+      "label": "0028",
+      "en": "The Master Sword has returned to the forest.",
+      "tr": "Usta Kılıç ormana geri döndü."
+    },
+    {
+      "label": "0029",
+      "en": "Finding New Objective",
+      "tr": "Yeni Hedef Aranıyor"
+    },
+    {
+      "label": "0030",
+      "en": "Shrine Nearby",
+      "tr": "Yakında Tapınak Var"
+    },
+    {
+      "label": "0053",
+      "en": "{{2:11:34004100630074006F0072004E0061006D0065005F005300650061006B00530065006E0073006F0072005F0053006C006F00740030000000}} Nearby",
+      "tr": "Yakında {{2:11:34004100630074006F0072004E0061006D0065005F005300650061006B00530065006E0073006F0072005F0053006C006F00740030000000}} Var"
+    },
+    {
+      "label": "0031",
+      "en": "You can't do that now.",
+      "tr": "Bunu şu an yapamazsın."
+    },
+    {
+      "label": "0058",
+      "en": "You can't hold that here.",
+      "tr": "Bunu burada eline alamazsın."
+    },
+    {
+      "label": "0000",
+      "en": "You can't carry any more melee weapons.",
+      "tr": "Daha fazla yakın dövüş silahı taşıyamazsın."
+    },
+    {
+      "label": "0032",
+      "en": "You can't carry any more shields.",
+      "tr": "Daha fazla kalkan taşıyamazsın."
+    },
+    {
+      "label": "0033",
+      "en": "You can't carry any more of those.",
+      "tr": "Bundan daha fazla taşıyamazsın."
+    },
+    {
+      "label": "0008",
+      "en": "You can't carry any more materials.",
+      "tr": "Daha fazla malzeme taşıyamazsın."
+    },
+    {
+      "label": "0034",
+      "en": "You can't carry any more meals.",
+      "tr": "Daha fazla yemek taşıyamazsın."
+    },
+    {
+      "label": "0045",
+      "en": "You can't carry any more armor.",
+      "tr": "Daha fazla zırh taşıyamazsın."
+    },
+    {
+      "label": "0046",
+      "en": "You can't pick up any more of this.",
+      "tr": "Bundan daha fazla alamazsın."
+    },
+    {
+      "label": "0047",
+      "en": "You can't buy any more of this.",
+      "tr": "Bundan daha fazla satın alamazsın."
+    },
+    {
+      "label": "0039",
+      "en": "This amiibo can't be used again today.",
+      "tr": "Bu amiibo bugün tekrar kullanılamaz."
+    },
+    {
+      "label": "0040",
+      "en": "You can't use that here.",
+      "tr": "Bunu burada kullanamazsın."
+    },
+    {
+      "label": "0041",
+      "en": "You have the maximum number of hearts.",
+      "tr": "Maksimum kalp sayısına ulaştın."
+    },
+    {
+      "label": "0036",
+      "en": "Scope",
+      "tr": "Dürbün"
+    },
+    {
+      "label": "0037",
+      "en": "Place pin",
+      "tr": "İşaretçi koy"
+    },
+    {
+      "label": "0038",
+      "en": "Quit",
+      "tr": "Çık"
+    },
+    {
+      "label": "0048",
+      "en": "Edit pins",
+      "tr": "İşaretçileri düzenle"
+    },
+    {
+      "label": "0042",
+      "en": "You don't have a melee weapon equipped.",
+      "tr": "Kuşandığın bir yakın dövüş silahı yok."
+    },
+    {
+      "label": "0043",
+      "en": "You don't have a bow equipped.",
+      "tr": "Kuşandığın bir yay yok."
+    },
+    {
+      "label": "0044",
+      "en": "You don't have a shield equipped.",
+      "tr": "Kuşandığın bir kalkan yok."
+    },
+    {
+      "label": "0051",
+      "en": "The Master Sword's power has been restored.",
+      "tr": "Usta Kılıç'ın gücü yenilendi."
+    },
+    {
+      "label": "0052",
+      "en": "You cannot display the Master Sword.",
+      "tr": "Usta Kılıç'ı sergileyemezsin."
+    },
+    {
+      "label": "0050",
+      "en": "You dropped the {{2:11:18005500690049006E0066006F0053007400720069006E0067000000}}.",
+      "tr": "{{2:11:18005500690049006E0066006F0053007400720069006E0067000000}} yere bırakıldı."
+    },
+    {
+      "label": "0056",
+      "en": "Yunobo couldn't hear you.",
+      "tr": "Yunobo seni duyamadı."
+    },
+    {
+      "label": "0057",
+      "en": "Yunobo can't reach your location.",
+      "tr": "Yunobo bulunduğun yere ulaşamıyor."
+    },
+    {
+      "label": "0059",
+      "en": "There's not enough room here to take a picture.",
+      "tr": "Burada fotoğraf çekmek için yeterli alan yok."
+    },
+    {
+      "label": "0060",
+      "en": "Wolf Link must have returned to his own world...",
+      "tr": "Kurt Link kendi dünyasına dönmüş olmalı..."
+    },
+    {
+      "label": "0061",
+      "en": "In this demo version, you can't advance any farther.",
+      "tr": "Bu demo sürümünde daha fazla ilerleyemezsin."
+    },
+    {
+      "label": "0062",
+      "en": "The fuel tank is full.",
+      "tr": "Yakıt deposu dolu."
+    },
+    {
+      "label": "0063",
+      "en": "Master Cycle Zero is out of fuel...",
+      "tr": "Master Cycle Zero'nun yakıtı bitti..."
+    },
+    {
+      "label": "0064",
+      "en": "You can't use that here.",
+      "tr": "Bunu burada kullanamazsın."
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonWind_00",
+      "en": "Scourge of Divine Beast Vah Medoh",
+      "tr": "İlahi Canavar Vah Medoh'un Belası"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonWind_00_R",
+      "en": "Illusory Realm",
+      "tr": "Hayal Alemi"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonWind_01",
+      "en": "Windblight Ganon",
+      "tr": "Rüzgar Laneti Ganon"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonFire_00",
+      "en": "Scourge of Divine Beast Vah Rudania",
+      "tr": "İlahi Canavar Vah Rudania'nın Belası"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonFire_00_R",
+      "en": "Illusory Realm",
+      "tr": "Hayal Alemi"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonFire_01",
+      "en": "Fireblight Ganon",
+      "tr": "Ateş Laneti Ganon"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonElectric_00",
+      "en": "Scourge of Divine Beast Vah Naboris",
+      "tr": "İlahi Canavar Vah Naboris'in Belası"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonElectric_00_R",
+      "en": "Illusory Realm",
+      "tr": "Hayal Alemi"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonElectric_01",
+      "en": "Thunderblight Ganon",
+      "tr": "Yıldırım Laneti Ganon"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonWater_00",
+      "en": "Scourge of Divine Beast Vah Ruta",
+      "tr": "İlahi Canavar Vah Ruta'nın Belası"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonWater_00_R",
+      "en": "Illusory Realm",
+      "tr": "Hayal Alemi"
+    },
+    {
+      "label": "Pa_BossGauge_FantomGanonWater_01",
+      "en": "Waterblight Ganon",
+      "tr": "Su Laneti Ganon"
+    },
+    {
+      "label": "Pa_BossGauge_Ganon_00",
+      "en": "Scourge of Hyrule Castle",
+      "tr": "Hyrule Kalesi'nin Belası"
+    },
+    {
+      "label": "Pa_BossGauge_Ganon_01",
+      "en": "Calamity Ganon",
+      "tr": "Felaket Ganon"
+    },
+    {
+      "label": "Pa_BossGauge_GanonBeast_00",
+      "en": "Hatred and Malice Incarnate",
+      "tr": "Nefret ve Kötülüğün Vücut Bulmuş Hali"
+    },
+    {
+      "label": "Pa_BossGauge_GanonBeast_01",
+      "en": "Dark Beast Ganon",
+      "tr": "Karanlık Canavar Ganon"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_A_7_0_00",
+      "en": "Toruma Dunes",
+      "tr": "Toruma Kumulları"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_A_7_0_01",
+      "en": "Molduga",
+      "tr": "Molduga"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_A_8_1_00",
+      "en": "North Dragon's Exile",
+      "tr": "Kuzey Ejderha Sürgünü"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_A_8_1_01",
+      "en": "Molduga",
+      "tr": "Molduga"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_A_8_0_00",
+      "en": "Arbiter's Grounds",
+      "tr": "Yargıç Meydanı"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_A_8_0_01",
+      "en": "Molduga",
+      "tr": "Molduga"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_B_8_0_00",
+      "en": "Southern Oasis",
+      "tr": "Güney Vahası"
+    },
+    {
+      "label": "Pa_BossGaugeSandworm_B_8_0_01",
+      "en": "Molduga",
+      "tr": "Molduga"
+    },
+    {
+      "label": "Pa_AssassinBoss_00",
+      "en": "Leader of the Yiga Clan",
+      "tr": "Yiga Klanı'nın Lideri"
+    },
+    {
+      "label": "Pa_AssassinBoss_01",
+      "en": "Master Kohga",
+      "tr": "Usta Kohga"
+    },
+    {
+      "label": "Pa_PriestBoss_00",
+      "en": "The Divine Trial",
+      "tr": "İlahi Sınav"
+    },
+    {
+      "label": "Pa_PriestBoss_01",
+      "en": "Monk Maz Koshia",
+      "tr": "Keşiş Maz Koshia"
+    },
+    {
+      "label": "Golem_[A-6]E87B1CA3_00",
+      "en": "Rutimala Hill",
+      "tr": "Rutimala Tepesi"
+    },
+    {
+      "label": "Golem_[A-6]E87B1CA3_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[B-2]646AA878_00",
+      "en": "Coldsnap Hollow",
+      "tr": "Ayaz Oyuğu"
+    },
+    {
+      "label": "Golem_[B-2]646AA878_01",
+      "en": "Frost Talus",
+      "tr": "Buz Talusu"
+    },
+    {
+      "label": "Golem_[B-2]0B518664_00",
+      "en": "West Rospro Pass",
+      "tr": "Batı Rospro Geçidi"
+    },
+    {
+      "label": "Golem_[B-2]0B518664_01",
+      "en": "Frost Talus",
+      "tr": "Buz Talusu"
+    },
+    {
+      "label": "Golem_[B-3]96DAF8CA_00",
+      "en": "Kolami Bridge South",
+      "tr": "Kolami Köprüsü Güneyi"
+    },
+    {
+      "label": "Golem_[B-3]96DAF8CA_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[B-3]1BACE734_00",
+      "en": "Gisa Crater",
+      "tr": "Gisa Krateri"
+    },
+    {
+      "label": "Golem_[B-3]1BACE734_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[B-5]A4B34A2A_00",
+      "en": "Illumeni Plateau",
+      "tr": "Illumeni Platosu"
+    },
+    {
+      "label": "Golem_[B-5]A4B34A2A_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[B-6]925DE039_00",
+      "en": "West Vatorsa Snowfield",
+      "tr": "Batı Vatorsa Kar Ovası"
+    },
+    {
+      "label": "Golem_[B-6]925DE039_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[B-6]EEE07F28_00",
+      "en": "West Sapphia's Table",
+      "tr": "Batı Sapphia Düzlüğü"
+    },
+    {
+      "label": "Golem_[B-6]EEE07F28_01",
+      "en": "Frost Talus",
+      "tr": "Buz Talusu"
+    },
+    {
+      "label": "Golem_[C-1]F3A5F88A_00",
+      "en": "Pikida Stonegrove",
+      "tr": "Pikida Taş Korusu"
+    },
+    {
+      "label": "Golem_[C-1]F3A5F88A_01",
+      "en": "Frost Talus",
+      "tr": "Buz Talusu"
+    },
+    {
+      "label": "Golem_[C-3]D6EB66AD_00",
+      "en": "Upland Lindor",
+      "tr": "Lindor Yaylası"
+    },
+    {
+      "label": "Golem_[C-3]D6EB66AD_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[C-3]132FEC6F_00",
+      "en": "Tabantha Hills",
+      "tr": "Tabantha Tepeleri"
+    },
+    {
+      "label": "Golem_[C-3]132FEC6F_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[C-6]26A1198A_00",
+      "en": "Laparoh Mesa",
+      "tr": "Laparoh Mesası"
+    },
+    {
+      "label": "Golem_[C-6]26A1198A_01",
+      "en": "Frost Talus",
+      "tr": "Buz Talusu"
+    },
+    {
+      "label": "Golem_[C-6]A88D44BF_00",
+      "en": "South Koukot Plateau",
+      "tr": "Güney Koukot Platosu"
+    },
+    {
+      "label": "Golem_[C-6]A88D44BF_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[C-7]162EE739_00",
+      "en": "South Taafei Hill",
+      "tr": "Güney Taafei Tepesi"
+    },
+    {
+      "label": "Golem_[C-7]162EE739_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[C-8]3A1F23A4_00",
+      "en": "Champion's Gate North",
+      "tr": "Şampiyon Kapısı Kuzeyi"
+    },
+    {
+      "label": "Golem_[C-8]3A1F23A4_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[D-6]D72F6746_00",
+      "en": "Great Plateau",
+      "tr": "Büyük Plato"
+    },
+    {
+      "label": "Golem_[D-6]D72F6746_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[D-7]C32368A8_00",
+      "en": "Mount Nabooru",
+      "tr": "Nabooru Dağı"
+    },
+    {
+      "label": "Golem_[D-7]C32368A8_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[D-8]1D4D9298_00",
+      "en": "East Mount Granajh",
+      "tr": "Doğu Granajh Dağı"
+    },
+    {
+      "label": "Golem_[D-8]1D4D9298_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[E-4]E6A728ED_00",
+      "en": "Hyrule Castle West",
+      "tr": "Hyrule Kalesi Batısı"
+    },
+    {
+      "label": "Golem_[E-4]E6A728ED_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[E-4]87C5D46C_CAFA97E6_00",
+      "en": "Hyrule Castle Underground",
+      "tr": "Hyrule Kalesi Yeraltı"
+    },
+    {
+      "label": "Golem_[E-4]87C5D46C_CAFA97E6_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[E-6]E33CD1FA_00",
+      "en": "Lake Kolomo",
+      "tr": "Kolomo Gölü"
+    },
+    {
+      "label": "Golem_[E-6]E33CD1FA_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[E-6]8D20D02D_00",
+      "en": "Lake Hylia North",
+      "tr": "Hylia Gölü Kuzeyi"
+    },
+    {
+      "label": "Golem_[E-6]8D20D02D_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[F-3]32DB1102_00",
+      "en": "Crenel Hills",
+      "tr": "Crenel Tepeleri"
+    },
+    {
+      "label": "Golem_[F-3]32DB1102_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[F-6]FC63C8D7_00",
+      "en": "West Nabi Lake",
+      "tr": "Batı Nabi Gölü"
+    },
+    {
+      "label": "Golem_[F-6]FC63C8D7_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[F-6]1CB621C9_00",
+      "en": "Deya Lake",
+      "tr": "Deya Gölü"
+    },
+    {
+      "label": "Golem_[F-6]1CB621C9_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[G-1]7C0089B5_00",
+      "en": "Darunia Lake",
+      "tr": "Darunia Gölü"
+    },
+    {
+      "label": "Golem_[G-1]7C0089B5_01",
+      "en": "Igneo Talus",
+      "tr": "Ateş Talusu"
+    },
+    {
+      "label": "Golem_[G-3]7DEA06F5_00",
+      "en": "Goronbi Lake North",
+      "tr": "Goronbi Gölü Kuzeyi"
+    },
+    {
+      "label": "Golem_[G-3]7DEA06F5_01",
+      "en": "Igneo Talus",
+      "tr": "Ateş Talusu"
+    },
+    {
+      "label": "Golem_[G-6]77C3F9C4_00",
+      "en": "North Mable Ridge",
+      "tr": "Kuzey Mable Sırtı"
+    },
+    {
+      "label": "Golem_[G-6]77C3F9C4_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[G-6]5679D6F9_00",
+      "en": "North Dueling Peaks",
+      "tr": "Kuzey Düello Zirveleri"
+    },
+    {
+      "label": "Golem_[G-6]5679D6F9_01",
+      "en": "Stone Talus (Senior)",
+      "tr": "Taş Talusu (Büyük)"
+    },
+    {
+      "label": "Golem_[G-6]E6DCAAB1_00",
+      "en": "Dueling Peaks South",
+      "tr": "Düello Zirveleri Güneyi"
+    },
+    {
+      "label": "Golem_[G-6]E6DCAAB1_01",
+      "en": "Stone Talus (Junior)",
+      "tr": "Taş Talusu (Küçük)"
+    },
+    {
+      "label": "Golem_[G-8]F43666AA_00",
+      "en": "Lake Floria",
+      "tr": "Floria Gölü"
+    },
+    {
+      "label": "Golem_[G-8]F43666AA_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[G-8]E39027D1_00",
+      "en": "Martha's Landing",
+      "tr": "Martha İskelesi"
+    },
+    {
+      "label": "Golem_[G-8]E39027D1_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[H-1]F6F2E033_00",
+      "en": "Lake Darman",
+      "tr": "Darman Gölü"
+    },
+    {
+      "label": "Golem_[H-1]F6F2E033_01",
+      "en": "Igneo Talus",
+      "tr": "Ateş Talusu"
+    },
+    {
+      "label": "Golem_[H-2]BD926025_00",
+      "en": "Gorko Lake",
+      "tr": "Gorko Gölü"
+    },
+    {
+      "label": "Golem_[H-2]BD926025_01",
+      "en": "Igneo Talus",
+      "tr": "Ateş Talusu"
+    },
+    {
+      "label": "Golem_[H-3]51CC8032_00",
+      "en": "Darb Pond",
+      "tr": "Darb Göleti"
+    },
+    {
+      "label": "Golem_[H-3]51CC8032_01",
+      "en": "Igneo Talus",
+      "tr": "Ateş Talusu"
+    },
+    {
+      "label": "Golem_[H-6]DBDA3E11_00",
+      "en": "Cliffs of Quince",
+      "tr": "Quince Kayalıkları"
+    },
+    {
+      "label": "Golem_[H-6]DBDA3E11_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[I-4]3F6AA056_00",
+      "en": "Southern Tal Tal Peak",
+      "tr": "Güney Tal Tal Zirvesi"
+    },
+    {
+      "label": "Golem_[I-4]3F6AA056_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[I-6]085196DD_00",
+      "en": "Ovli Plain",
+      "tr": "Ovli Ovası"
+    },
+    {
+      "label": "Golem_[I-6]085196DD_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[I-8]DCFED0B2_00",
+      "en": "Gama Cove",
+      "tr": "Gama Koyu"
+    },
+    {
+      "label": "Golem_[I-8]DCFED0B2_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "Golem_[J-7]D264C25F_00",
+      "en": "Mapla Point",
+      "tr": "Mapla Burnu"
+    },
+    {
+      "label": "Golem_[J-7]D264C25F_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "GiantBone_[A-1]FC8EAD42_00",
+      "en": "Icefall Foothills",
+      "tr": "Buz Çağlayanı Etekleri"
+    },
+    {
+      "label": "GiantBone_[A-1]FC8EAD42_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[A-2]77CB9A7E_00",
+      "en": "Hebra West Summit",
+      "tr": "Hebra Batı Zirvesi"
+    },
+    {
+      "label": "Giant_[A-2]77CB9A7E_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[B-3]AA1A9FB8_00",
+      "en": "Lake Totori South",
+      "tr": "Totori Gölü Güneyi"
+    },
+    {
+      "label": "Giant_[B-3]AA1A9FB8_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[C-4]D83D636F_00",
+      "en": "Seres Scablands",
+      "tr": "Seres Kayalıkları"
+    },
+    {
+      "label": "Giant_[C-4]D83D636F_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_[C-5]669E62A5_00",
+      "en": "Satori Mountain",
+      "tr": "Satori Dağı"
+    },
+    {
+      "label": "GiantBone_[C-5]669E62A5_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "GiantBone_[D-2]BED73911_00",
+      "en": "Rowan Plain",
+      "tr": "Rowan Ovası"
+    },
+    {
+      "label": "GiantBone_[D-2]BED73911_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[D-4]935DF7F5_00",
+      "en": "West Hyrule Plains",
+      "tr": "Batı Hyrule Ovaları"
+    },
+    {
+      "label": "Giant_[D-4]935DF7F5_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[D-5]32BBD5B2_00",
+      "en": "Giant's Forest",
+      "tr": "Dev Ormanı"
+    },
+    {
+      "label": "Giant_[D-5]32BBD5B2_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[D-6]74360820_00",
+      "en": "Digdogg Suspension Bridge",
+      "tr": "Digdogg Asma Köprüsü"
+    },
+    {
+      "label": "Giant_[D-6]74360820_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_[D-8]A7D6898C_00",
+      "en": "Eastern Daval Peak",
+      "tr": "Doğu Daval Zirvesi"
+    },
+    {
+      "label": "GiantBone_[D-8]A7D6898C_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[E-2]D8CB2BB1_00",
+      "en": "Aldor Foothills",
+      "tr": "Aldor Etekleri"
+    },
+    {
+      "label": "Giant_[E-2]D8CB2BB1_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[E-3]F338510E_00",
+      "en": "North Hyrule Castle",
+      "tr": "Kuzey Hyrule Kalesi"
+    },
+    {
+      "label": "Giant_[E-3]F338510E_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_[F-4]4CBE97B9_00",
+      "en": "East Hyrule Castle",
+      "tr": "Doğu Hyrule Kalesi"
+    },
+    {
+      "label": "GiantBone_[F-4]4CBE97B9_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "GiantBone_[E-4]69993733_CAFA97E6_00",
+      "en": "Hyrule Castle Underground",
+      "tr": "Hyrule Kalesi Yeraltı"
+    },
+    {
+      "label": "GiantBone_[E-4]69993733_CAFA97E6_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[F-1]1D113602_00",
+      "en": "Thyphlo Ruins",
+      "tr": "Thyphlo Harabeleri"
+    },
+    {
+      "label": "Giant_[F-1]1D113602_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[F-4]4B79EE4C_00",
+      "en": "Applean Forest",
+      "tr": "Applean Ormanı"
+    },
+    {
+      "label": "Giant_[F-4]4B79EE4C_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[F-5]DF2B9A50_00",
+      "en": "East Ranch Ruins",
+      "tr": "Doğu Çiftlik Harabeleri"
+    },
+    {
+      "label": "Giant_[F-5]DF2B9A50_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_[F-8]B144DDD3_00",
+      "en": "Harfin Valley",
+      "tr": "Harfin Vadisi"
+    },
+    {
+      "label": "GiantBone_[F-8]B144DDD3_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[G-5]5F8470E2_00",
+      "en": "Kincean Island",
+      "tr": "Kincean Adası"
+    },
+    {
+      "label": "Giant_[G-5]5F8470E2_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[G-7]71771F89_00",
+      "en": "Tobio's Hollow",
+      "tr": "Tobio Oyuğu"
+    },
+    {
+      "label": "Giant_[G-7]71771F89_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_[G-7]65429CAF_00",
+      "en": "Hickaly Woods",
+      "tr": "Hickaly Ormanı"
+    },
+    {
+      "label": "GiantBone_[G-7]65429CAF_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[G-8]F45E39F4_00",
+      "en": "Kamah Plateau",
+      "tr": "Kamah Platosu"
+    },
+    {
+      "label": "Giant_[G-8]F45E39F4_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[G-8]C30ECEC8_00",
+      "en": "Herin Lake",
+      "tr": "Herin Gölü"
+    },
+    {
+      "label": "Giant_[G-8]C30ECEC8_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[H-1]CB464CAD_00",
+      "en": "East Gut Check Rock",
+      "tr": "Doğu Cesaret Kayası"
+    },
+    {
+      "label": "Giant_[H-1]CB464CAD_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[H-4]DF02B9D2_00",
+      "en": "Tabahl Woods",
+      "tr": "Tabahl Ormanı"
+    },
+    {
+      "label": "Giant_[H-4]DF02B9D2_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[H-4]7C2A231D_00",
+      "en": "Ralis Pond",
+      "tr": "Ralis Göleti"
+    },
+    {
+      "label": "Giant_[H-4]7C2A231D_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[H-5]D4EBD996_00",
+      "en": "Trotter's Downfall",
+      "tr": "Trotter Uçurumu"
+    },
+    {
+      "label": "Giant_[H-5]D4EBD996_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[H-6]6D4936B2_00",
+      "en": "Phalian Highlands",
+      "tr": "Phalian Yaylaları"
+    },
+    {
+      "label": "Giant_[H-6]6D4936B2_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[H-7]37CF400F_00",
+      "en": "Mount Taran",
+      "tr": "Taran Dağı"
+    },
+    {
+      "label": "Giant_[H-7]37CF400F_01",
+      "en": "Hinox (Middle Kin)",
+      "tr": "Hinox (Ortanca Kardeş)"
+    },
+    {
+      "label": "Giant_[H-7]C6F41AEA_00",
+      "en": "Mount Taran",
+      "tr": "Taran Dağı"
+    },
+    {
+      "label": "Giant_[H-7]C6F41AEA_01",
+      "en": "Hinox (Youngest Kin)",
+      "tr": "Hinox (Küçük Kardeş)"
+    },
+    {
+      "label": "Giant_[H-7]E1A44550_00",
+      "en": "Mount Taran",
+      "tr": "Taran Dağı"
+    },
+    {
+      "label": "Giant_[H-7]E1A44550_01",
+      "en": "Hinox (Oldest Kin)",
+      "tr": "Hinox (Büyük Kardeş)"
+    },
+    {
+      "label": "GiantBone_[H-8]DC8D9024_00",
+      "en": "North Aris Beach",
+      "tr": "Kuzey Aris Sahili"
+    },
+    {
+      "label": "GiantBone_[H-8]DC8D9024_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[I-1]3D4A11F8_00",
+      "en": "Tempest Gulch",
+      "tr": "Fırtına Boğazı"
+    },
+    {
+      "label": "Giant_[I-1]3D4A11F8_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[I-3]52897F12_00",
+      "en": "South Akkala Plains",
+      "tr": "Güney Akkala Ovaları"
+    },
+    {
+      "label": "Giant_[I-3]52897F12_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[I-5]E465A74D_00",
+      "en": "Ja'Abu Ridge",
+      "tr": "Ja'Abu Sırtı"
+    },
+    {
+      "label": "Giant_[I-5]E465A74D_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[I-6]C7AD24C5_00",
+      "en": "Purifier Lake",
+      "tr": "Arınma Gölü"
+    },
+    {
+      "label": "Giant_[I-6]C7AD24C5_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[I-7]1640D6A7_00",
+      "en": "West Loshlo Harbor",
+      "tr": "Batı Loshlo Limanı"
+    },
+    {
+      "label": "Giant_[I-7]1640D6A7_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_[J-2]962D3E0D_00",
+      "en": "East Akkala Plains",
+      "tr": "Doğu Akkala Ovaları"
+    },
+    {
+      "label": "GiantBone_[J-2]962D3E0D_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Giant_[J-5]DCE95AC8_00",
+      "en": "Talus Plateau",
+      "tr": "Talus Platosu"
+    },
+    {
+      "label": "Giant_[J-5]DCE95AC8_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_[J-8]72C75295_00",
+      "en": "Eventide Island",
+      "tr": "Alacakaranlık Adası"
+    },
+    {
+      "label": "Giant_[J-8]72C75295_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "Giant_Endurance_00",
+      "en": "Trial of the",
+      "tr": "Kılıç Sınavı"
+    },
+    {
+      "label": "Giant_Endurance_01",
+      "en": "Hinox",
+      "tr": "Hinox"
+    },
+    {
+      "label": "GiantBone_Endurance_00",
+      "en": "Trial of the",
+      "tr": "Kılıç Sınavı"
+    },
+    {
+      "label": "GiantBone_Endurance_01",
+      "en": "Stalnox",
+      "tr": "Stalnox"
+    },
+    {
+      "label": "Golem_Endurance_00",
+      "en": "Trial of the",
+      "tr": "Kılıç Sınavı"
+    },
+    {
+      "label": "Golem_Endurance_01",
+      "en": "Stone Talus",
+      "tr": "Taş Talusu"
+    },
+    {
+      "label": "GolemFire_Endurance_00",
+      "en": "Trial of the",
+      "tr": "Kılıç Sınavı"
+    },
+    {
+      "label": "GolemFire_Endurance_01",
+      "en": "Igneo Talus",
+      "tr": "Ateş Talusu"
+    },
+    {
+      "label": "GolemIce_Endurance_00",
+      "en": "Trial of the",
+      "tr": "Kılıç Sınavı"
+    },
+    {
+      "label": "GolemIce_Endurance_01",
+      "en": "Frost Talus",
+      "tr": "Buz Talusu"
+    },
+    {
+      "label": "Sandworm_R_00",
+      "en": "Divine Beast Tamer's Trial",
+      "tr": "İlahi Canavar Terbiyecisi Sınavı"
+    },
+    {
+      "label": "Sandworm_R_01",
+      "en": "Molduking",
+      "tr": "Molduking"
+    },
+    {
+      "label": "GolemFire_R_00",
+      "en": "Divine Beast Tamer's Trial",
+      "tr": "İlahi Canavar Terbiyecisi Sınavı"
+    },
+    {
+      "label": "GolemFire_R_01",
+      "en": "Igneo Talus Titan",
+      "tr": "Dev Ateş Talusu"
+    },
+    {
+      "label": "Pa_BossGauge_00-T_KO_00",
+      "en": "Defeated",
+      "tr": "Yenildi"
+    },
+    {
+      "label": "Pa_CameraPointer_00-Pa_ScanningLine_00-T_DecoU_00",
+      "en": "TESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATE",
+      "tr": "TESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATE"
+    },
+    {
+      "label": "Pa_CameraPointer_00-Pa_ScanningLine_00-T_DecoD_00",
+      "en": "SHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESH",
+      "tr": "SHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESHEIKAHSLATESH"
+    },
+    {
+      "label": "Pa_CameraPointer_00-Pa_ScanningLine_00-Pa_Deco_00-T_DecoR_00",
+      "en": "\n\n\n\n\n\n\n\n\n\n\n\nab cdefg\n\n\n\nhijk lmnopqr\n\nstuv wxyz\n\nabc\n\nde\n\nfgh\n\n\n\n\n\nijk lm nopq\n\n\n\n",
+      "tr": "\n\n\n\n\n\n\n\n\n\n\n\nab cdefg\n\n\n\nhijk lmnopqr\n\nstuv wxyz\n\nabc\n\nde\n\nfgh\n\n\n\n\n\nijk lm nopq\n\n\n\n"
+    },
+    {
+      "label": "Pa_CameraPointer_00-Pa_ScanningLine_00-Pa_Deco_00-T_DecoR_01",
+      "en": "\n\n\n\n\n\n\n\n\n\n\n\n\n\nzyxw vuts\n\nrqpon mlk jihgfe\n\ndcbaz\n\nyxwv utsr\n\nq\n\npo\n\n\n\n\n\nnm lkji\n\n",
+      "tr": "\n\n\n\n\n\n\n\n\n\n\n\n\n\nzyxw vuts\n\nrqpon mlk jihgfe\n\ndcbaz\n\nyxwv utsr\n\nq\n\npo\n\n\n\n\n\nnm lkji\n\n"
+    },
+    {
+      "label": "Pa_CameraPointer_00-Pa_ScanningLine_00-Pa_Deco_00-T_DecoL_00",
+      "en": "a\n\nb\n\nc de\n\nf\n\nghi j klmn\n\nopq rstuvw xy\n\nz\n\nab cd efg\n\n hi jklmn\n\nopq\n\nrstu vw\n\nxy\n\n\n\n\n\nzab\n\n",
+      "tr": "a\n\nb\n\nc de\n\nf\n\nghi j klmn\n\nopq rstuvw xy\n\nz\n\nab cd efg\n\n hi jklmn\n\nopq\n\nrstu vw\n\nxy\n\n\n\n\n\nzab\n\n"
+    },
+    {
+      "label": "Pa_CameraPointer_00-Pa_ScanningLine_00-Pa_Deco_00-T_DecoL_01",
+      "en": "\nz\n\nyxw vu\n\n \n\n \n\nt sr\n\n q pon\n\nml k\n\njih gfedcb azyx\n\nw\n\nvu ts\n\nr\n\n\n\n\n\nq\n\npo n\n",
+      "tr": "\nz\n\nyxw vu\n\n \n\n \n\nt sr\n\n q pon\n\nml k\n\njih gfedcb azyx\n\nw\n\nvu ts\n\nr\n\n\n\n\n\nq\n\npo n\n"
+    },
+    {
+      "label": "Pa_QuestName_00-T_MapPoint_00",
+      "en": "New Objective",
+      "tr": "Yeni Hedef"
+    }
+  ]
+}

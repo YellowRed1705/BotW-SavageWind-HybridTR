@@ -1,0 +1,40 @@
+{
+  "file": "QuestMsg/QL_MinakkareMini_Dragonfly.msbt",
+  "entries": [
+    {
+      "label": "QL_MinakkareMini_Dragonfly_Name",
+      "en": "Little Sister's Big Request",
+      "tr": "Küçük Kardeşin Büyük İsteği"
+    },
+    {
+      "label": "QL_MinakkareMini_Dragonfly_Desc",
+      "en": "Jana wants to give her insect-loving little\nsister, Gleema, a birthday gift. But no matter\nhow many times Jana asks, Gleema won't tell\nher what kind of bug she wants.\n\nYou should talk to {{0:3:0000}}Gleema{{0:3:FFFF}} for the full story.",
+      "tr": "Jana, böcekleri çok seven küçük kardeşi\nGleema'ya doğum günü hediyesi almak istiyor.\nAma Jana ne kadar sorsa da Gleema hangi tür\nböcek istediğini bir türlü söylemiyor.\n\nİşin aslını öğrenmek için {{0:3:0000}}Gleema{{0:3:FFFF}} ile\nkonuşmalısın."
+    },
+    {
+      "label": "QL_MinakkareMini_Dragonfly_LittleSister",
+      "en": "Gleema told you that she loves dragonflies\nabove all other insects, but Jana can't stand\nthe sight of them. You now understand why\nGleema can't tell her sister what she wants.\n\nYou'll have to tell {{0:3:0000}}Jana{{0:3:FFFF}} so the two of you can\ndecide what to do.",
+      "tr": "Gleema tüm böcekler içinde en çok yusufçukları\nsevdiğini, ancak Jana'nın onları görmeye bile\ndayanamadığını anlattı. Gleema'nın ablasına\nne istediğini neden söyleyemediğini artık\nanlıyorsun.\n\nNe yapacağınıza karar vermek için bunu\n{{0:3:0000}}Jana'ya{{0:3:FFFF}} anlatmalısın."
+    },
+    {
+      "label": "QL_MinakkareMini_Dragonfly_Dragonfly",
+      "en": "Despite Jana's severe aversion to dragonflies,\nshe's determined to give her little sister\nthe birthday gift she wants.\n\nBring {{0:3:0000}}Jana{{0:3:FFFF}} one {{0:3:0000}}warm darner{{0:3:FFFF}}, one {{0:3:0000}}cold darner{{0:3:FFFF}},\nand one {{0:3:0000}}electric darner{{0:3:FFFF}}.",
+      "tr": "Jana yusufçuklardan ne kadar tiksinirse\ntiksinsin, küçük kardeşine istediği doğum günü\nhediyesini vermekte kararlı.\n\n{{0:3:0000}}Jana'ya{{0:3:FFFF}} bir {{0:3:0000}}sıcak yusufçuk{{0:3:FFFF}}, bir {{0:3:0000}}soğuk\nyusufçuk{{0:3:FFFF}} ve bir {{0:3:0000}}elektrikli yusufçuk{{0:3:FFFF}} götür."
+    },
+    {
+      "label": "QL_MinakkareMini_Dragonfly_Through",
+      "en": "Unsurprisingly, Jana couldn't bring herself to\ntake the dragonflies from you.\n\nGive {{0:3:0000}}Gleema{{0:3:FFFF}} the {{0:3:0000}}warm darner{{0:3:FFFF}}, {{0:3:0000}}cold darner{{0:3:FFFF}},\nand {{0:3:0000}}electric darner{{0:3:FFFF}} yourself.",
+      "tr": "Beklendiği gibi, Jana yusufçukları elinden\nalmaya cesaret edemedi.\n\n{{0:3:0000}}Sıcak yusufçuk{{0:3:FFFF}}, {{0:3:0000}}soğuk yusufçuk{{0:3:FFFF}} ve\n{{0:3:0000}}elektrikli yusufçuğu{{0:3:FFFF}} {{0:3:0000}}Gleema'ya{{0:3:FFFF}} bizzat sen ver."
+    },
+    {
+      "label": "QL_MinakkareMini_Dragonfly_Give",
+      "en": "You gave Gleema the warm darner,\ncold darner, and electric darner.\n\nIn her excitement, she forgot herself and\nrushed to show Jana. Can {{0:3:0000}}Jana{{0:3:FFFF}}'s nerves\ntake the strain?",
+      "tr": "Gleema'ya sıcak yusufçuk, soğuk yusufçuk\nve elektrikli yusufçuğu verdin.\n\nHeyecandan kendini unutup hemen Jana'ya\ngöstermeye koştu. Bakalım {{0:3:0000}}Jana'nın{{0:3:FFFF}} sinirleri\nbuna dayanabilecek mi?"
+    },
+    {
+      "label": "QL_MinakkareMini_Dragonfly_Finish",
+      "en": "You gave Gleema the warm darner,\ncold darner, and electric darner.\n\nJana gave you a reward for all your trouble.",
+      "tr": "Gleema'ya sıcak yusufçuk, soğuk yusufçuk\nve elektrikli yusufçuğu verdin.\n\nJana tüm zahmetin için sana bir ödül verdi."
+    }
+  ]
+}

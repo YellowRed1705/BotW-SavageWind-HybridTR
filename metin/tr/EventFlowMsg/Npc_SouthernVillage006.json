@@ -1,0 +1,15 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage006.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}{{0:3:0200}}Aris Beach{{0:3:FFFF}} is a great place to fish!{{5:0}}\nTons of fish, and even a couple of little\nsecrets...\nCheck this out:{{5:0}} if you see a bunch of fish\ngathered around a reef,{{5:0}} sometimes you\ncan find treasure hidden there...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Aris Kumsalı{{0:3:FFFF}} balık tutmak için harika bir yerdir!{{5:0}}\nSürüyle balık var, hatta birkaç küçük\nsırrı bile mevcut...\nBak şimdi:{{5:0}} bir resifin etrafında toplanmış\nbir sürü balık görürsen{{5:0}} bazen orada gizli\nbir hazine bulabilirsin..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}I sure know how to catch 'em!",
+      "tr": "{{3:1:0000}}Balık nasıl tutulur benden sorulur!"
+    }
+  ]
+}

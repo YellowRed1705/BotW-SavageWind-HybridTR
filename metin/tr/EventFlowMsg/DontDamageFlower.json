@@ -1,0 +1,75 @@
+{
+  "file": "EventFlowMsg/DontDamageFlower.msbt",
+  "entries": [
+    {
+      "label": "Ready_Intro",
+      "en": "{{3:1:0113}}Look! Aren't they lovely? {{5:0}}I wanted to see\nhow the shrine would look with flowers\naround it, and it's wonderful!\n{{3:1:0001}}Please, feel free to take a closer look.{{5:1}}\nJust don't step on them!",
+      "tr": "{{3:1:0113}}Baksana! Çok hoş değiller mi? {{5:0}}Tapınağın\netrafı çiçeklerle nasıl görünür diye merak\netmiştim, tek kelimeyle harika oldu!\n{{3:1:0001}}Lütfen çekinmeden yakından bak.{{5:1}}\nYeter ki üstlerine basma!"
+    },
+    {
+      "label": "Game_Intro",
+      "en": "{{3:1:0008}}Please take some time to really admire\nthe flowers. I worked so hard to plant\nthem...",
+      "tr": "{{3:1:0008}}Lütfen acele etmeden çiçeklerin güzelliğini\nseyret. Onları dikmek için o kadar çok\nemek verdim ki..."
+    },
+    {
+      "label": "Fail_1",
+      "en": "{{3:1:0B11}}No! {{0:3:0000}}You must not hurt the flowers{{0:3:FFFF}}!{{5:0}}\nThey are screaming out in pain!",
+      "tr": "{{3:1:0B11}}Hayır! {{0:3:0000}}Çiçeklere zarar vermemelisin{{0:3:FFFF}}!{{5:0}}\nAcı içinde çığlık atıyorlar!"
+    },
+    {
+      "label": "Fail_2",
+      "en": "{{3:1:080E}}How many times do I have to say it?!\n{{0:3:0000}}Please treat the flowers with care{{0:3:FFFF}}!\nThey're living things, you know!",
+      "tr": "{{3:1:080E}}Daha kaç kere söylemem gerekiyor?!\n{{0:3:0000}}Lütfen çiçeklere özenli davran{{0:3:FFFF}}!\nOnların da canı var, biliyorsun değil mi?!"
+    },
+    {
+      "label": "Fail_3",
+      "en": "{{1:1:0000003F}}I will make you understand...{{1:0:0C000000}}",
+      "tr": "{{1:1:0000003F}}Şimdi sana göstereceğim...{{1:0:0C000000}}"
+    },
+    {
+      "label": "Fail_5",
+      "en": "{{1:3:30000000}}{{4:1:24CD}}{{0:2:7D00}}the flowers' rage!!!{{0:2:6400}}",
+      "tr": "{{1:3:30000000}}{{4:1:24CD}}{{0:2:7D00}}çiçeklerin gazabını!!!{{0:2:6400}}"
+    },
+    {
+      "label": "Fail_Run_St11",
+      "en": "So many times...{{1:0:1E000000}}",
+      "tr": "Kaçıncı oldu bu...{{1:0:1E000000}}"
+    },
+    {
+      "label": "Fail_Run_St12",
+      "en": "I've lost count of how many times I've\ntold you... It's just so many now...{{1:0:1E000000}}",
+      "tr": "Sana kaç kez söylediğimi saymayı bile\nbıraktım artık... Çok fazla oldu...{{1:0:1E000000}}"
+    },
+    {
+      "label": "Fail_Run_St13",
+      "en": "How do you not understand?\nWhy don't you get it?{{1:0:1E000000}}",
+      "tr": "Nasıl anlamazsın?\nNeden kafana girmiyor?{{1:0:1E000000}}"
+    },
+    {
+      "label": "Fail_Run_St2",
+      "en": "{{4:1:1DCD}}{{0:2:7D00}}ARGGG!! NOOOOOOO!!{{0:2:6400}}",
+      "tr": "{{4:1:1DCD}}{{0:2:7D00}}AAARGH!! HAYIIIIIR!!{{0:2:6400}}"
+    },
+    {
+      "label": "Fail_Run",
+      "en": "{{1:3:96000000}}I worked day...{{1:0:0A000000}}after day...{{1:0:0A000000}}after day...{{1:0:0A000000}}to\nplant those flowers...{{1:0:0C000000}} Then you come\nand hurt them...{{1:0:0A000000}}over...{{1:0:0A000000}}and over...{{1:0:10000000}}",
+      "tr": "{{1:3:96000000}}O çiçekleri dikmek için...{{1:0:0A000000}} günlerce...{{1:0:0A000000}} ama\ngünlerce...{{1:0:0A000000}} didindim...{{1:0:0C000000}} Sonra sen gelip\nonları ezdin...{{1:0:0A000000}} defalarca...{{1:0:0A000000}} hem de defalarca...{{1:0:10000000}}"
+    },
+    {
+      "label": "Fail_4",
+      "en": "{{3:1:080E}}Hey! What do you think you're doing?!\n{{0:3:0000}}You must not harm the flowers{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}Hey! Ne yaptığını sanıyorsun sen?!\n{{0:3:0000}}Çiçeklere zarar vermemelisin{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Ready_Intro2",
+      "en": "{{3:1:0008}}I planted flowers around the shrine.\nPlease be careful where you step. You\ndon't want to hurt them, do you?",
+      "tr": "{{3:1:0008}}Tapınağın etrafına çiçekler diktim.\nLütfen bastığın yere dikkat et. Onlara\nzarar vermek istemezsin, değil mi?"
+    },
+    {
+      "label": "Near01",
+      "en": "So pretty in bloom!",
+      "tr": "Nasıl da güzel açmışlar!"
+    }
+  ]
+}

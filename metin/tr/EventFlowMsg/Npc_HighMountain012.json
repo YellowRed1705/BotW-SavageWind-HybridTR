@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain012.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hahhh...",
+      "tr": "Haaah..."
+    },
+    {
+      "label": "near01",
+      "en": "That song...",
+      "tr": "O şarkı..."
+    },
+    {
+      "label": "near02",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near03",
+      "en": "*snore*",
+      "tr": "*horultu*"
+    },
+    {
+      "label": "0000",
+      "en": "Teach it to me!",
+      "tr": "Bana da öğret!"
+    },
+    {
+      "label": "0001",
+      "en": "I have to go.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "0002",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0003",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0005",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0006",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0004}}Hello.",
+      "tr": "{{3:1:0004}}Merhaba."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0004}}Good evening.",
+      "tr": "{{3:1:0004}}İyi akşamlar."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0021}}*snore*",
+      "tr": "{{3:1:0021}}*horultu*"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}The song I've been humming is one\nthat's been passed down in this village.\n{{3:1:0B00}}Would you like me to teach it to you?{{1:4:050006000001}}",
+      "tr": "{{3:1:0000}}Mırıldandığım bu şarkı, köyümüzde nesilden\nnesile aktarılan bir şarkıdır.\n{{3:1:0B00}}Sana da öğretmemi ister misin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Good morning!",
+      "tr": "{{3:1:0004}}Günaydın!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0022}}I'm going to sleep now.{{5:0}}\nGood night.",
+      "tr": "{{3:1:0022}}Artık uyumaya gidiyorum.{{5:0}}\nİyi geceler."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}Oh... {{5:0}}Farewell.",
+      "tr": "{{3:1:0001}}Ah...{{5:0}} Hoşça kal."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0109}}It's such a haunting song...\n\n\n{{3:1:0001}}Just let me know if you'd like to hear it\nagain.",
+      "tr": "{{3:1:0109}}Öylesine etkileyici bir şarkı ki...\n\n\n{{3:1:0001}}Tekrar dinlemek istersen söylemen yeter."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}Hello.",
+      "tr": "{{3:1:0004}}Merhaba."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0B00}}The song I've been humming is one\nthat's been passed down in this village.{{5:2}}\nShall I teach it to you?{{1:4:020003000001}}",
+      "tr": "{{3:1:0B00}}Mırıldandığım bu şarkı, köyümüzde nesilden\nnesile aktarılan bir şarkıdır.{{5:2}}\nSana da öğreteyim mi?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{1:1:9A99993E}}The pride of the Rito,{{1:0:14000000}} pillar in the sky,{{1:0:14000000}}\nits heart lights up{{1:0:14000000}} when the sun is high.{{1:0:05000000}}\n\n{{1:1:9A99993E}}The heart shines upon{{1:0:14000000}} a path not whole,{{1:0:14000000}}\nbut a warming flame{{1:0:14000000}} can stir its soul{{1:0:05000000}}.",
+      "tr": "{{1:1:9A99993E}}Rito'nun gururu,{{1:0:14000000}} gökteki sütun,{{1:0:14000000}}\nyüreği ışıldar{{1:0:14000000}} güneş tepedeyken.{{1:0:05000000}}\n\n{{1:1:9A99993E}}Yüreği aydınlatır{{1:0:14000000}} yarım kalmış bir yolu,{{1:0:14000000}}\nama sıcak bir alev{{1:0:14000000}} canlandırır ruhunu{{1:0:05000000}}."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}I understand.{{5:0}} I'll hurry to it then.",
+      "tr": "{{3:1:0000}}Anladım.{{5:0}} Hemen başlıyorum öyleyse."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}Say, traveler...\n\n\nI take it you've seen\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}?{{5:2}}\nEveryone is at a loss as to what to do...\n{{3:1:090D}}I can't help but sigh every time I look\nskyward.",
+      "tr": "{{3:1:0001}}Söyle bakalım, gezgin...\n\n\n{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}} görmüşsündür,\ndeğil mi?{{5:2}} Herkes ne yapacağını şaşırmış\ndurumda...\n{{3:1:090D}}Gökyüzüne her baktığımda elimde olmadan\niç çekiyorum."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}Are you...uh...{{5:0}}naked?",
+      "tr": "{{3:1:0B00}}Sen... şey...{{5:0}} çıplak mısın?"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0011}}You're pretty energetic despite the cold\nhere...",
+      "tr": "{{3:1:0011}}Buranın soğuğuna rağmen epey enerjiksin..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0010}}Hurry up and put some clothes on.",
+      "tr": "{{3:1:0010}}Çabuk üstüne bir şeyler giy."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0900}}Shame about the weather today...{{5:2}}\nThe weather always affects my mood.",
+      "tr": "{{3:1:0900}}Bugünkü havaya bak, yazık...{{5:2}}\nHava durumu ruh halimi hep etkiler."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:090D}}There have been a lot of troubled\nfaces around here ever since\n{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}appeared.",
+      "tr": "{{3:1:090D}}{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} ortaya çıktığından\nberi buralarda çok fazla endişeli yüz var."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0301}}When will we be able to go back to living\na relaxed life here?",
+      "tr": "{{3:1:0301}}Ne zaman yeniden huzurlu hayatımıza\ndönebileceğiz acaba?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0709}}I heard that {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}\nhas been appeased. It just sends my\nheart soaring!",
+      "tr": "{{3:1:0709}}{{0:3:0200}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}} yatıştığını\nduydum. Yüreğime su serpildi, kanatlanıp\nuçasım geliyor!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:030D}}But with the weather like this,\nI'll have to put that on hold...",
+      "tr": "{{3:1:030D}}Ama hava böyleyken bunu biraz ertelemem\ngerekecek..."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}I didn't even realize I had started singing\nthis old song.\n\n{{3:1:0B01}}Did you hear me singing it?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Bu eski şarkıyı söylemeye başladığımı fark\netmemişim bile.\n\n{{3:1:0B01}}Söylerken duydun mu beni?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}I know an old song that has been passed\ndown in this village.{{5:2}} Want me to teach it\nto you?{{1:4:050006000001}}",
+      "tr": "{{3:1:0001}}Bu köyde nesilden nesile aktarılan eski bir\nşarkı biliyorum.{{5:2}} Sana da öğretmemi ister\nmisin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0001}}*ahem*",
+      "tr": "{{3:1:0001}}*öhöm*"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0001}}{{1:1:9A99993E}}The pride of the Rito, {{1:0:14000000}}pillar in the sky,{{1:0:14000000}}\nits heart lights up,{{1:0:14000000}} when the sun is high.{{1:0:05000000}}",
+      "tr": "{{3:1:0001}}{{1:1:9A99993E}}Rito'nun gururu,{{1:0:14000000}} gökteki sütun,{{1:0:14000000}}\nyüreği ışıldar,{{1:0:14000000}} güneş tepedeyken.{{1:0:05000000}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:090D}}.{{5:0}}.{{5:0}}.{{5:0}}Uhhh.{{5:1}} There's more to the song,{{5:0}} but I\nforget the rest of the words.\n\n{{3:1:0000}}You should ask {{0:3:0200}}my sister{{0:3:FFFF}}, Laissa, if you\nwant to know the rest.",
+      "tr": "{{3:1:090D}}.{{5:0}}.{{5:0}}.{{5:0}}Şeyy.{{5:1}} Şarkının devamı var{{5:0}} ama\ngerisini unuttum.\n\n{{3:1:0000}}Devamını öğrenmek istiyorsan {{0:3:0200}}kız kardeşim{{0:3:FFFF}}\nLaissa'ya sormalısın."
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0001}}So you asked {{0:3:0200}}my sister{{0:3:FFFF}}, {{0:3:0200}}Laissa{{0:3:FFFF}}, to recite\nthe rest of the song?\n\n{{3:1:070A}}I also remembered the rest of the words.{{5:2}}\nDo you want to hear them?{{1:4:050006000001}}",
+      "tr": "{{3:1:0001}}Demek {{0:3:0200}}kız kardeşim{{0:3:FFFF}} {{0:3:0200}}Laissa'dan{{0:3:FFFF}} şarkının\ndevamını okumasını istedin?\n\n{{3:1:070A}}Ben de kalan sözleri hatırladım.{{5:2}}\nDinlemek ister misin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0001}}OK...",
+      "tr": "{{3:1:0001}}Tamam..."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0B10}}But still...{{5:2}}\nWhat does it all mean?\n\n{{3:1:0001}}Not knowing bothers me...",
+      "tr": "{{3:1:0B10}}Yine de...{{5:2}}\nBütün bunlar ne anlama geliyor?\n\n{{3:1:0001}}Bilmemek aklımı kurcalıyor..."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0414}}Huh?{{5:0}} Well that's embarrassing...",
+      "tr": "{{3:1:0414}}Ha?{{5:0}} Ay, ne utanç verici..."
+    }
+  ]
+}

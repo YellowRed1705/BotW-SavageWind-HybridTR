@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/Npc_Zora027.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*grumble*",
+      "tr": "*homurdanır*"
+    },
+    {
+      "label": "near01",
+      "en": "Hmph...",
+      "tr": "Hıh..."
+    },
+    {
+      "label": "0002",
+      "en": "What's wrong?",
+      "tr": "Sorun nedir?"
+    },
+    {
+      "label": "0003",
+      "en": "Wait!",
+      "tr": "Dur bir dakika!"
+    },
+    {
+      "label": "0004",
+      "en": "I'll stop it!",
+      "tr": "Onu durduracağım!"
+    },
+    {
+      "label": "0005",
+      "en": "Ceremonial trident?",
+      "tr": "Tören Üç Dişli Mızrağı?"
+    },
+    {
+      "label": "0006",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0010",
+      "en": "Ruta?",
+      "tr": "Ruta mı?"
+    },
+    {
+      "label": "0011",
+      "en": "Trident?",
+      "tr": "Üç dişli mızrak mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0414}}Hmm... {{5:0}}That {{0:3:0000}}trident{{0:3:FFFF}}...",
+      "tr": "{{3:1:0414}}Hım... {{5:0}}Şu {{0:3:0000}}üç dişli mızrak{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{0:2:7D00}}{{3:1:020E}}HUH?!{{5:2}} A Hylian!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:020E}}NE?!{{5:2}} Bir Hylian!{{0:2:6400}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0814}}{{0:2:7D00}}And not just any Hylian!\nIsn't that you, Link?!{{0:2:6400}}\n\nHow dare you show your face here!{{5:2}}\nAfter what you did{{5:0}} to Lady Mipha!{{1:10:030001CD}}",
+      "tr": "{{3:1:0814}}{{0:2:7D00}}Hem de sıradan bir Hylian değil!\nLink değil misin sen?!{{0:2:6400}}\n\nNe cüretle buraya yüzünü gösterirsin!{{5:2}}\nLeydi Mipha'ya{{5:0}} yaptıklarından sonra hem de!{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{0:2:7D00}}{{3:1:080E}}What did you say?!{{0:2:6400}}\n\n\nI, Trello,{{5:0}} shall punish you on behalf of\nour beloved Lady Mipha!\n\n{{3:1:020C}}*ahem* That's what I'd like to do,\nanyhow.\n\nBut I'm afraid those of us in the Zora\ncouncil have our hands full trying to\nfigure out what to do next about {{0:3:0200}}Ruta{{0:3:FFFF}}.{{1:8:FFFF0000FFFF00000A000000060000000003}}",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}Ne dedin sen?!{{0:2:6400}}\n\n\nBen, Trello,{{5:0}} sevgili Leydi Mipha'mız adına\nseni cezalandıracağım!\n\n{{3:1:020C}}*öhm* En azından gönlümden geçen bu.\n\n\nAma korkarım Zora konseyi üyeleri olarak\n{{0:3:0200}}Ruta{{0:3:FFFF}} konusunda ne yapacağımızı düşünmekten\nbaşı kaşıyacak vaktimiz yok.{{1:8:FFFF0000FFFF00000A000000060000000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{0:2:7D00}}{{3:1:080E}}How can you be so shameless?!{{0:2:6400}}\n\n\n{{3:1:0201}}The nerve!{{5:2}} I can assure you that we do\nnot now, nor have we ever, needed help\nfrom the likes of you!\n{{3:1:0220}}{{0:2:5000}}*couuuugh*{{0:2:6400}}\n\n\nI do not want to see your face around\nhere again!{{5:2}} Go on, get lost!",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}Nasıl bu kadar yüzsüz olabiliyorsun?!{{0:2:6400}}\n\n\n{{3:1:0201}}Şu pişkinliğe bak!{{5:2}} Emin ol ki senin gibilerin\nyardımına ne şimdi ne de geçmişte\nihtiyacımız oldu!\n{{3:1:0220}}{{0:2:5000}}*öhöööö*{{0:2:6400}}\n\n\nBuralarda bir daha yüzünü görmek\nistemiyorum!{{5:2}} Yürü git, kaybol gözümün önünden!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:020E}}Hmph...",
+      "tr": "{{3:1:020E}}Hıh..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:020E}}Hmph... {{5:0}}Unbearable Hylian brat...",
+      "tr": "{{3:1:020E}}Hıh... {{5:0}}Çekilmez Hylian velet..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:020C}}...\n\n\nUh-oh...\n\n\nThanks to your meddling,{{5:0}} you've gone\nand made me forget about the {{0:3:0000}}trident\nI dropped{{0:3:FFFF}}.\n{{3:1:0B10}}That's that, I guess...\nBut what do I do now?",
+      "tr": "{{3:1:020C}}...\n\n\nEyvah...\n\n\nSenin yüzünden burnunu sokmanla{{5:0}}\n{{0:3:0000}}düşürdüğüm üç dişli mızrağı{{0:3:FFFF}} tamamen\nunuttum gitti.\n{{3:1:0B10}}Olan oldu artık...\nPeki şimdi ne yapacağım ben?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0201}}That is not your business!",
+      "tr": "{{3:1:0201}}Bu seni hiç ilgilendirmez!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:000B}}The rain stopped...\n\n\nI wonder if Prince Sidon was able to\nstop {{0:3:0200}}Ruta{{0:3:FFFF}}...",
+      "tr": "{{3:1:000B}}Yağmur dindi...\n\n\nAcaba Prens Sidon {{0:3:0200}}Ruta'yı{{0:3:FFFF}} durdurmayı\nbaşardı mı..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:050C}}Even so, this is very troubling...{{1:10:020001CD}}",
+      "tr": "{{3:1:050C}}Yine de bu durum çok can sıkıcı...{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:050C}}Now then...{{5:0}} I must devise a plan to find\nthe {{0:3:0000}}ceremonial trident{{0:3:FFFF}}...{{1:10:050001CD}}",
+      "tr": "{{3:1:050C}}Pekala...{{5:0}} {{0:3:0000}}Tören Üç Dişli Mızrağı'nı{{0:3:FFFF}} bulmak için\nbir plan yapmalıyım...{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0510}}The {{0:3:0000}}ceremonial trident{{0:3:FFFF}} is used in a \nfestival to honor Champion Mipha...{{5:2}}\n\nThe Champion Festival's\n{{0:3:0200}}Lightscale Trident{{0:3:FFFF}}...\nWell, it's a fake.\nI planned to have that {{0:3:0000}}ceremonial trident{{0:3:FFFF}}\nexamined by Dento, {{5:0}}but on the way\nthere, I dropped it off the bridge.\n{{3:1:0004}}It doesn't really matter. It's a fake,\nafter all...{{5:0}} I'll have to ask Dento to\nmake a new one.\nIf someone happens to pick it up,{{5:0}}\nthey can just keep it.",
+      "tr": "{{3:1:0510}}{{0:3:0000}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}, Şampiyon Mipha'yı\nonurlandırmak için düzenlenen festivalde kullanılır...{{5:2}}\n\nŞampiyon Festivali'ndeki\n{{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}}...\nAslında bir kopyadır.\nO {{0:3:0000}}Tören Üç Dişli Mızrağı'nı{{0:3:FFFF}} Dento'ya\ngösterip inceletecektim {{5:0}}ama yolda giderken\nköprüden aşağı düşürdüm.\n{{3:1:0004}}Gerçi pek önemi yok. Sonuçta sahte bir silah...{{5:0}}\nDento'dan yenisini yapmasını isteyeceğim.\n\nŞans eseri biri bulup alırsa{{5:0}}\nkendisine saklayabilir."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:000C}}It's you...",
+      "tr": "{{3:1:000C}}Yine mi sen..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0510}}Still... I wonder...{{5:0}} Where I dropped that\n{{0:3:0000}}ceremonial trident{{0:3:FFFF}}...",
+      "tr": "{{3:1:0510}}Yine de merak ediyorum...{{5:0}} O {{0:3:0000}}Tören Üç Dişli\nMızrağı'nı{{0:3:FFFF}} nereye düşürdüm acaba..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0414}}What is that you are holding?{{5:0}} It...it is\nmost certainly the {{0:3:0000}}ceremonial trident{{0:3:FFFF}}!\n\nOh, well. Go ahead and keep it.",
+      "tr": "{{3:1:0414}}Elindeki de ne öyle?{{5:0}} Bu... bu kesinlikle\n{{0:3:0000}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}!\n\nNeyse ne. Al senin olsun."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0006}}Well? {{5:0}}What do you want?{{1:8:FFFF0000FFFF000005000000060000000003}}",
+      "tr": "{{3:1:0006}}Ee? {{5:0}}Ne istiyorsun?{{1:8:FFFF0000FFFF000005000000060000000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0004}}The {{0:3:0000}}ceremonial trident {{0:3:FFFF}}is a replica of the\n{{0:3:0200}}Lightscale Trident{{0:3:FFFF}}. It is used in the\nChampion Festival.\nAt first glance, the {{0:3:0000}}metal{{0:3:FFFF}} used looks the\nsame as that of the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}.\n\nAnd that {{0:3:0000}}ceremonial trident{{0:3:FFFF}}...{{5:0}}\nwas dropped under the bridge...\n\n{{3:1:000C}}Well, it's a fake, so it doesn't matter.\n{{5:2}}If someone finds it, they can keep it.",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Tören Üç Dişli Mızrağı {{0:3:FFFF}}, {{0:3:0200}}Işık Pullu Üç Dişli\nMızrak'ın{{0:3:FFFF}} bir kopyasıdır. Şampiyon Festivali'nde\nkullanılır.\nİlk bakışta yapımında kullanılan {{0:3:0000}}metal{{0:3:FFFF}},\n{{0:3:0200}}Işık Pullu Üç Dişli Mızrak'ınkiyle{{0:3:FFFF}} birebir\naynı görünür.\nVe o {{0:3:0000}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}...{{5:0}}\nköprünün altına düştü...\n\n{{3:1:000C}}Aman, zaten kopyaydı, pek önemi yok.\n{{5:2}}Biri bulursa kendisine alabilir."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Hm...",
+      "tr": "{{3:1:0001}}Hım..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0510}}That {{0:3:0000}}ceremonial trident{{0:3:FFFF}} you're holding...{{5:0}}\nIn addition to its combat use, it has the\nsame power as the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}.\nOriginally, the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}} was\nmeant to lead the hero to a {{0:3:0000}}trial{{0:3:FFFF}}...\nAt least, according to the {{0:3:0000}}legend{{0:3:FFFF}}.\n{{3:1:0B01}}I believe the Champion Festival Song's\n{{0:3:0000}}lyrics{{0:3:FFFF}} mention this...\n\n{{3:1:0004}}If you find a child who loves songs,{{5:0}}\nhe or she might know it.",
+      "tr": "{{3:1:0510}}Elinde tuttuğun o {{0:3:0000}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}...{{5:0}}\nSavaşta kullanılmasının yanı sıra\n{{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}} ile aynı gücü taşır.\nAslında {{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}}, kahramanı\nbir {{0:3:0000}}imtihana{{0:3:FFFF}} yönlendirmek içindi...\nEn azından {{0:3:0000}}efsanede{{0:3:FFFF}} öyle anlatılır.\n{{3:1:0B01}}Sanırım Şampiyon Festivali Şarkısı'nın\n{{0:3:0000}}sözlerinde{{0:3:FFFF}} bundan bahsediliyordu...\n\n{{3:1:0004}}Şarkı söylemeyi seven bir çocuk bulursan{{5:0}}\nbelki şarkıyı biliyordur."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0004}}It looks like something is shining{{5:0}}\naround {{0:3:0200}}Veiled Falls{{0:3:FFFF}}...\n\nDid you do something with the\n{{0:3:0200}}ceremonial trident{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}Görünüşe göre {{0:3:0200}}Örtülü Şelale{{0:3:FFFF}} civarında{{5:0}}\nbir şey parlıyor...\n\nYoksa {{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}} ile bir şey mi\nyaptın?"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0010}}Oh, well...\n\n\nAfter you left,{{5:0}} I remembered the legend.\n\n\nA gift from the sky...a scale of light...\nSplits the feet...of a Veiled Falls sight...\nYour trial awaits...it's glowing bright...\n...\n\n\n{{3:1:0004}}At {{0:3:0200}}Veiled Falls{{0:3:FFFF}},{{5:0}} there is a pedestal\njust like the one Lady Mipha's statue\nrests upon.\nThe legend indicates that you must\nthrust the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}} into the\nsame place as the statue of Lady Mipha.\n{{3:1:0012}}We tried to do just that long ago, but\nnothing happened.\n\nPerhaps someone with the Champion's\ntalents might have better luck...",
+      "tr": "{{3:1:0010}}Pekala...\n\n\nSen gittikten sonra{{5:0}} efsaneyi hatırladım.\n\n\nGökten gelen armağan... ışıktan bir pul...\nÖrtülü Şelale dibini... yarar boydan boya...\nİmtihanın bekler seni... parlar doya doya...\n...\n\n\n{{3:1:0004}}{{0:3:0200}}Örtülü Şelale'de{{0:3:FFFF}},{{5:0}} tıpkı Leydi Mipha'nın\nheykelinin üzerinde durduğu kaideye benzeyen\nbir kaide vardır.\nEfsaneye göre {{0:3:0200}}Işık Pullu Üç Dişli Mızrak'ı{{0:3:FFFF}},\nLeydi Mipha heykelindekiyle aynı noktaya\nsaplamak gerekir.\n{{3:1:0012}}Çok eskiden biz de aynısını denemiştik ama\nhiçbir şey olmamıştı.\n\nBelki de Şampiyon'un yeteneklerine sahip\nbirinin şansı daha yaver gider..."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0004}}How is that {{0:3:0200}}ceremonial trident{{0:3:FFFF}} faring?\n\n\nIf the {{0:3:0200}}ceremonial trident{{0:3:FFFF}} breaks or\nis lost,{{5:0}} please let Dento at the\nworkshop know.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}} ne durumda?\n\n\nEğer {{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}} kırılır ya da\nkaybolursa,{{5:0}} lütfen atölyedeki Dento'ya\nhaber ver."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:080E}}{{0:2:7D00}}And not just any Hylian!\nYou are Link!!{{0:2:6400}}\n\nOf all the Hylians Prince Sidon could\nhave brought back... What are the odds\nit would turn out to be Link?\n{{3:1:020E}}Lady Mipha's revenge...{{5:0}} I shall enact it\nhere and now!{{1:10:030001CD}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}Hem de sıradan bir Hylian değil!\nSen Link'sin!!{{0:2:6400}}\n\nPrens Sidon'un bulup getirebileceği onca\nHylian arasından... Şansa bak ki karşımıza\nLink çıktı!\n{{3:1:020E}}Leydi Mipha'nın intikamını...{{5:0}} tam burada,\nşu anda alacağım!{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:020C}}You!{{5:0}} You were alive 100 years ago,\nso you should know all about {{0:3:0200}}Ruta{{0:3:FFFF}}!{{5:2}}\nSurely you cannot have forgotten...\nLady Mipha, our Zora Champion...{{5:0}}\nin order to help defeat Calamity Ganon,\nshe piloted the {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}.",
+      "tr": "{{3:1:020C}}Sen!{{5:0}} 100 yıl önce hayattaydın,\ndemek ki {{0:3:0200}}Ruta{{0:3:FFFF}} hakkında her şeyi biliyorsun!{{5:2}}\nUnutmuş olamazsın herhalde...\nZora Şampiyonumuz Leydi Mipha...{{5:0}}\nFelaket Ganon'u yenmeye yardım etmek için\n{{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}} yönetiyordu."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0004}}But I do not understand... {{5:2}}Why is the\nDivine Beast sending a plague of rain\nto us and making the domain suffer?!\nI think that the rain is the tears of\nLady Mipha, who was defeated without\nfulfilling her duty!",
+      "tr": "{{3:1:0004}}Fakat aklım almıyor... {{5:2}}İlahi Canavar neden\nbaşımıza bu yağmur belasını sarıp diyara\nacı çektiriyor?!\nBana kalırsa bu yağmur, vazifesini yerine\ngetiremeden yenik düşen Leydi Mipha'nın\ngözyaşlarıdır!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0204}}We of the Zora council have always been\nintent on stopping {{0:3:0200}}Ruta {{0:3:FFFF}}ourselves...{{1:8:0B0022004E00700063005F005A006F00720061003000320037005F0053007000650061007200040000000A000000060000000003}}",
+      "tr": "{{3:1:0204}}Biz Zora konseyi üyeleri, {{0:3:0200}}Ruta {{0:3:FFFF}}sorununu\nher zaman kendi başımıza çözmeye kararlıydık...{{1:8:0B0022004E00700063005F005A006F00720061003000320037005F0053007000650061007200040000000A000000060000000003}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:020E}}Hmph...{{5:0}} Link...",
+      "tr": "{{3:1:020E}}Hıh...{{5:0}} Link..."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0206}}Well?{{5:0}} What could the man who stole our\nLady Mipha away {{5:0}}possibly have to say?{{1:4:0B0006000001}}",
+      "tr": "{{3:1:0206}}Ne var?{{5:0}} Leydi Mipha'mızı bizden koparıp alan\nadamın {{5:0}}söyleyecek ne sözü olabilir ki?{{1:4:0B0006000001}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:060C}}Now then...{{5:2}} What shall we do about that\nawful {{0:3:0200}}Ruta{{0:3:FFFF}}...",
+      "tr": "{{3:1:060C}}Pekala...{{5:2}} Şu korkunç {{0:3:0200}}Ruta{{0:3:FFFF}} konusunda\nne yapacağız bakalım..."
+    },
+    {
+      "label": "talk35",
+      "en": "{{0:2:5000}}{{3:1:0601}}That one's a fake, anyway...{{5:2}} I'll just ask Dento\nto make me a new one later... {{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0601}}Zaten sahteydi...{{5:2}} Sonra Dento'dan yenisini\nyapmasını isterim olur biter... {{0:2:6400}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0510}}Well? What is the matter?",
+      "tr": "{{3:1:0510}}Evet? Sorun nedir?"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:010B}}I knew you were the same Link from 100\nyears ago...{{5:2}} You did a fine job this time.\n\nMay Lady Mipha's spirit live on within\nall of us...\n\n",
+      "tr": "{{3:1:010B}}100 yıl önceki Link olduğunu biliyordum...{{5:2}}\nBu kez gerçekten iyi iş çıkardın.\n\nLeydi Mipha'nın ruhu hepimizin kalbinde\nyaşamaya devam etsin...\n\n"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0006}}Say, Link...{{5:2}}is that the {{0:3:0000}}ceremonial trident{{0:3:FFFF}}\nyou have there?{{1:10:050001CD}}",
+      "tr": "{{3:1:0006}}Söylesene Link...{{5:2}} Elindeki şu silah\n{{0:3:0000}}Tören Üç Dişli Mızrağı{{0:3:FFFF}} mı?{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0006}}That {{0:3:0000}}trident{{0:3:FFFF}}...{{0:4}}Hmm... {{5:0}}Perhaps you stand a chance.{{5:1}}\nI advise you to listen to that {{0:3:0000}}song {{0:3:FFFF}}the\ndomain's children sometimes sing.",
+      "tr": "{{3:1:0006}}O {{0:3:0000}}üç dişli mızrak{{0:3:FFFF}}...{{0:4}}Hım... {{5:0}}Belki bir şansın olabilir.{{5:1}}\nDiyardaki çocukların ara sıra söylediği o {{0:3:0000}}şarkıya {{0:3:FFFF}}\nkulak vermeni tavsiye ederim."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0510}}Hmm... {{5:0}}I must prepare for the\nChampion Festival.{{5:0}} I do not\nhave time to talk.\n{{0:3:0300}}{{0:2:5000}}Where did I drop it... {{5:0}}Hmmm...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0510}}Hım... {{5:0}}Şampiyon Festivali için hazırlık\nyapmalıyım.{{5:0}} Konuşacak vaktim yok.\n\n{{0:3:0300}}{{0:2:5000}}Nereye düşürdüm acaba... {{5:0}}Hımmm...{{0:2:6400}}{{0:3:FFFF}}"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_StolenBook.msbt",
+  "entries": [
+    {
+      "label": "QL_StolenBook_Name",
+      "en": "The Stolen Heirloom",
+      "tr": "Çalınan Yadigar"
+    },
+    {
+      "label": "QL_StolenBook_Desc",
+      "en": "The heirloom at Impa's manor has been stolen.\nDorian and Cado, the manor's gatekeepers,\nsay that it should have been impossible to\nsteal with Paya keeping close watch over it all\nday long.\n\nYour best lead so far is the rumors circulating\nabout suspicious figures seen lately at {{0:3:0000}}night{{0:3:FFFF}}.",
+      "tr": "Impa'nın konağındaki yadigar çalındı.\nKonağın kapı muhafızları Dorian ve Cado,\nPaya gün boyu gözünü üzerinden ayırmazken\nbunun çalınmasının imkansız olduğunu söylüyor.\n\nŞimdiye kadarki en iyi ipucun, son zamanlarda\n{{0:3:0000}}geceleri{{0:3:FFFF}} görülen şüpheli tipler hakkındaki\nsöylentiler."
+    },
+    {
+      "label": "QL_StolenBook_Finish",
+      "en": "It turned out that the heirloom thieves who\nstruck Impa's manor belonged to the Yiga Clan.\nThe incident was revenge for Dorian attempting\nto leave the guild of assassins.\n\nAfter you solved the problem, you returned the\nheirloom and discovered a new ancient shrine.",
+      "tr": "Impa'nın konağına giren yadigar hırsızlarının\nYiga Klanı'ndan olduğu ortaya çıktı. Bu olay,\nDorian'ın suikastçılar loncasından ayrılmaya\nkalkışmasının intikamıymış.\n\nSorunu çözdükten sonra yadigarı geri verdin ve\nyeni bir kadim tapınak keşfettin."
+    }
+  ]
+}

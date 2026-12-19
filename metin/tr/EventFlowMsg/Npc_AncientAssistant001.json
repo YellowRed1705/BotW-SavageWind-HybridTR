@@ -1,0 +1,730 @@
+{
+  "file": "EventFlowMsg/Npc_AncientAssistant001.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmm...",
+      "tr": "Hımm..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Stop that!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Arrrgh!",
+      "tr": "Aaaaargh!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "A Remote Bomb?!",
+      "tr": "Kumandalı Bomba mı?!"
+    },
+    {
+      "label": "0001",
+      "en": "I need a picture.",
+      "tr": "Fotoğraf lazım."
+    },
+    {
+      "label": "0002",
+      "en": "Sensor targeting?",
+      "tr": "Sensör hedefleme mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Director?",
+      "tr": "Müdür mü?"
+    },
+    {
+      "label": "0004",
+      "en": "Thank you.",
+      "tr": "Teşekkürler."
+    },
+    {
+      "label": "0005",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0006",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0007",
+      "en": "You know my name?",
+      "tr": "Adımı biliyor musun?"
+    },
+    {
+      "label": "0008",
+      "en": "Pictures?",
+      "tr": "Fotoğraflar mı?"
+    },
+    {
+      "label": "0009",
+      "en": "No, I'm not.",
+      "tr": "Hayır, hiç de değil."
+    },
+    {
+      "label": "0010",
+      "en": "Sheikah Slate?",
+      "tr": "Sheikah Tableti mi?"
+    },
+    {
+      "label": "0011",
+      "en": "Ancient Tech Lab?",
+      "tr": "Kadim Teknoloji Labı mı?"
+    },
+    {
+      "label": "0012",
+      "en": "Is it hard?",
+      "tr": "Zor mu?"
+    },
+    {
+      "label": "0013",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "0014",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0015",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "0016",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0017",
+      "en": "I'm good.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "0018",
+      "en": "I want them.",
+      "tr": "İstiyorum."
+    },
+    {
+      "label": "0019",
+      "en": "You can keep them.",
+      "tr": "Sende kalsın."
+    },
+    {
+      "label": "0020",
+      "en": "Please...",
+      "tr": "Lütfen..."
+    },
+    {
+      "label": "0021",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}I imagine you've never seen so many\nbooks in one place. Pretty incredible,\nisn't it?\nWe've gathered all of Hyrule's known\nliterature on ancient civilizations here.\n\nAs for the actual number of books, {{5:0}}well...",
+      "tr": "{{3:1:0000}}Tek bir yerde bu kadar çok kitabı daha\nönce hiç görmediğini tahmin ediyorum.\nOldukça etkileyici, değil mi?\nHyrule'da kadim uygarlıklar üzerine\nbilinen tüm eserleri burada topladık.\n\nKitapların tam sayısına gelirsek, {{5:0}}şey..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A00}}Ah! Where are my manners?{{5:0}} I nearly\nforgot to introduce myself!",
+      "tr": "{{3:1:0A00}}Ah! Ne büyük kabalık!{{5:0}} Az kalsın kendimi\ntanıtmayı unutuyordum!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}So you've met with Lady Impa.\n\n\nWell then, let's take a look at that\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.{{5:0}} I'll try to restore some of\nits basic functionality.\nBut I need to tell you something first.{{5:0}}\nA lot of somethings, actually...\n\nI'll start with the history of the research\nwe're doing here,{{5:2}} as well as our findings.\n\nAfter that, I'll give you a tour of the\nHateno Ancient Tech Lab.",
+      "tr": "{{3:1:0600}}Demek Leydi Impa ile görüştün.\n\n\nÖyleyse şu {{0:3:0200}}Sheikah Tableti'ne{{0:3:FFFF}} bir göz\natalım.{{5:0}} Bazı temel işlevlerini geri\nyüklemeye çalışacağım.\nAma önce sana anlatmam gereken bir\nşey var.{{5:0}} Aslına bakarsan pek çok şey...\n\nBurada yürüttüğümüz araştırmaların\ntarihçesi{{5:2}} ve bulgularımızla başlayacağım.\n\nArdından sana Hateno Kadim Teknoloji\nLaboratuvarı'nı gezdireceğim."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0601}}My name is Symin.\n\n\nYou are...{{5:0}}\n\n\nLink, right? {{1:10:070001CD}}",
+      "tr": "{{3:1:0601}}Benim adım Symin.\n\n\nSen de...{{5:0}}\n\n\nLink olmalısın, değil mi? {{1:10:070001CD}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0109}}Lady Impa caught me up to speed.",
+      "tr": "{{3:1:0109}}Leydi Impa beni durumdan haberdar etti."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0601}}I see. I must apologize for being so\nforward, but could you please open your\n{{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}?\nI need you to select the {{0:3:0200}}picture{{0:3:FFFF}} of the\n{{0:3:0200}}sunshroom{{0:3:FFFF}}{{5:0}} and tune the sensor to it.\n\nAnd with that, the {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}} is\nset to find {{0:3:0200}}sunshrooms{{0:3:FFFF}}.",
+      "tr": "{{3:1:0601}}Anlıyorum. Aceleciliğim için bağışla ama\nlütfen {{0:3:0200}}Hyrule Ansiklopedisi'ni{{0:3:FFFF}} açabilir\nmisin?\nOradan {{0:3:0200}}güneş mantarı{{0:3:FFFF}} {{0:3:0200}}fotoğrafını{{0:3:FFFF}} seçip{{5:0}}\nsensörü ona ayarlaman gerekiyor.\n\nBöylece {{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}}, {{0:3:0200}}güneş\nmantarlarını{{0:3:FFFF}} bulacak şekilde ayarlanır."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0101}}It seems the {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}\nrecovered a picture from the past!",
+      "tr": "{{3:1:0101}}Görünüşe göre {{0:3:0200}}Hyrule Ansiklopedisi{{0:3:FFFF}}\ngeçmişten bir fotoğraf kurtardı!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:000B}}{{0:3:0000}}Director{{0:3:FFFF}}!{{5:0}} Listen, {{0:3:0000}}Ms. Director{{0:3:FFFF}}!{{5:2}}\nThis is a REAL {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}!{{1:10:030001CD}}",
+      "tr": "{{3:1:000B}}{{0:3:0000}}Müdürüm{{0:3:FFFF}}!{{5:0}} Bakar mısınız, {{0:3:0000}}Sayın Müdürüm{{0:3:FFFF}}!{{5:2}}\nBu GERÇEK bir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}}!{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:060C}}Oh, that's right...{{5:0}}\nI haven't introduced our {{0:3:0000}}director{{0:3:FFFF}}.",
+      "tr": "{{3:1:060C}}Ha, doğru ya...{{5:0}}\nSeni henüz {{0:3:0000}}müdürümüzle{{0:3:FFFF}} tanıştırmadım."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0601}}Understood.{{5:2}} Well, I'll prepare these a bit\nlater. I'm trying out a new recipe for\ntonight's dinner.",
+      "tr": "{{3:1:0601}}Anlaşıldı.{{5:2}} Pekala, bunları birazdan\nhazırlayacağım. Bu akşam yemeği için\nyeni bir tarif deniyorum da."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0600}}Ms. Purah{{0:3:0000}} {{0:3:FFFF}}happens to be right over\nthere...\n\nAs the {{0:3:0200}}Hateno Ancient Tech Lab {{0:3:FFFF}}{{0:3:0000}}director{{0:3:FFFF}},\nMs. Purah is the world's foremost\nauthority on ancient Hyrule culture.",
+      "tr": "{{3:1:0600}}Bayan Purah{{0:3:0000}} {{0:3:FFFF}}tam şurada duruyor...\n\n\n{{0:3:0200}}Hateno Kadim Teknoloji Laboratuvarı {{0:3:FFFF}}{{0:3:0000}}müdürü{{0:3:FFFF}}\nolan Bayan Purah, kadim Hyrule kültürü\nkonusunda dünyanın en yetkin ismidir."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0601}}I have the utmost respect for Ms. Purah \nand all she's accomplished. I'm honored\nto be her assistant.\nOn that note, Link...\n\n\nYou see, the {{0:3:0000}}director {{0:3:FFFF}}{{5:0}}may look like a\nyoung girl, but...\n\n{{3:1:0B00}}Well...{{5:0}}maybe it's not my place to be\ntelling you these things.\n\n{{3:1:0001}}You should talk to Ms. Purah herself.",
+      "tr": "{{3:1:0601}}Bayan Purah'a ve başardığı her şeye\nsonsuz saygı duyuyorum. Onun asistanı\nolmak benim için büyük bir onur.\nYeri gelmişken, Link...\n\n\nŞey, {{0:3:0000}}müdürümüz {{0:3:FFFF}}{{5:0}}küçük bir kız çocuğu\ngibi görünebilir ama...\n\n{{3:1:0B00}}Aslında...{{5:0}} bunları sana anlatmak bana\ndüşmez sanırım.\n\n{{3:1:0001}}En iyisi bizzat Bayan Purah ile konuş."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Good morning.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Hello.",
+      "tr": "{{3:1:0000}}Merhaba."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Good evening.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Ah...",
+      "tr": "{{3:1:0000}}Ah..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0601}}OK then...",
+      "tr": "{{3:1:0601}}Peki o halde..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0600}}The {{0:3:0200}}Sheikah Slate{{0:3:FFFF}} is a device that our\n{{0:3:0200}}Sheikah {{0:3:FFFF}}ancestors {{5:0}}developed to bring\npeace and order to Hyrule.\nThe {{0:3:0200}}runes{{0:3:FFFF}} contained in your\n{{0:3:0200}}Sheikah Slate {{0:3:FFFF}}are also {{5:0}}something we\n{{0:3:0200}}Sheikah {{0:3:FFFF}}developed.\n{{3:1:0100}}I'm so relieved to know that you'll be\nusing this device for the betterment of\nHyrule, Link.\nIf such a device fell into the hands of\nevil... I shudder to think what might\nhappen.",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Sheikah Tableti{{0:3:FFFF}}, {{0:3:0200}}Sheikah {{0:3:FFFF}}atalarımızın{{5:0}}\nHyrule'a barış ve düzen getirmek için\ngeliştirdiği bir cihazdır.\n{{0:3:0200}}Sheikah Tableti'nde {{0:3:FFFF}}yer alan {{0:3:0200}}rünler{{0:3:FFFF}} de{{5:0}}\nyine biz {{0:3:0200}}Sheikah'ların {{0:3:FFFF}}geliştirdiği bir\nteknolojidir.\n{{3:1:0100}}Bu cihazı Hyrule'un iyiliği için\nkullanacağını bilmek içimi öyle\nrahatlatıyor ki, Link.\nBöylesi bir cihaz kötülerin eline geçse...\nneler olabileceğini düşünmek bile tüylerimi\nürpertiyor."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0B01}}What do you need?{{1:8:0500320048006100740065006E006F004D0069006E0069005F00430061006D0065007200610042006F0079005F0043006800610074000A0000000B000000060000000003}}",
+      "tr": "{{3:1:0B01}}Neye ihtiyacın var?{{1:8:0500320048006100740065006E006F004D0069006E0069005F00430061006D0065007200610042006F0079005F0043006800610074000A0000000B000000060000000003}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0B01}}Is there anything else you need?{{1:8:0500320048006100740065006E006F004D0069006E0069005F00430061006D0065007200610042006F0079005F0043006800610074000A0000000B000000060000000003}}",
+      "tr": "{{3:1:0B01}}Başka bir şeye ihtiyacın var mı?{{1:8:0500320048006100740065006E006F004D0069006E0069005F00430061006D0065007200610042006F0079005F0043006800610074000A0000000B000000060000000003}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}So that's it for runes... {{5:0}}But...{{5:2}} Hmm...\n\n\n{{3:1:0B00}}Strange...{{5:2}} It doesn't seem like you\nhave the {{0:3:0000}}basic runes{{0:3:FFFF}}...\n\nI don't understand why they're missing.\nThere must be some reason...",
+      "tr": "{{3:1:0000}}Rünler bu kadar demek... {{5:0}}Fakat...{{5:2}} Hımm...\n\n\n{{3:1:0B00}}Tuhaf...{{5:2}} Görünüşe göre sende {{0:3:0000}}temel\nrünler{{0:3:FFFF}} yok...\n\nNeden eksik olduklarını anlamıyorum.\nMutlaka bir sebebi olmalı..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0600}}The Hateno Ancient Tech Lab is where\nwe Sheikah researchers study the\nscientific contributions of our ancestors.\nWe aim to apply our findings to the\nworld of today and to unravel the\nmystery of the shrines and Divine Beasts.{{5:0}}\nI'm personally interested in exploring\nthese entities from a geopolitical{{5:0}} and\nstructural-engineering point of view.\nThe potential of using modern methods\nto reconstruct{{5:0}} and iterate upon the past\nis simply too...\n{{3:1:0A00}}Oh!{{5:2}} Putting you to sleep, am I?\n\n\n{{3:1:0601}}Well, speaking in terms that may be of\ninterest to you...",
+      "tr": "{{3:1:0600}}Hateno Kadim Teknoloji Laboratuvarı, biz\nSheikah araştırmacılarının atalarımızın\nbilimsel mirasını incelediği yerdir.\nBulgularımızı günümüz dünyasına\nuygulamayı, tapınakların ve İlahi\nYaratıkların gizemini çözmeyi amaçlıyoruz.{{5:0}}\nŞahsen ben bu yapıları jeopolitik{{5:0}} ve\nyapı mühendisliği açısından incelemeye\nilgi duyuyorum.\nModern yöntemlerle geçmişi yeniden\ninşa edip{{5:0}} geliştirme potansiyeli tek\nkelimeyle...\n{{3:1:0A00}}Eyvah!{{5:2}} Uykunu getiriyorum, değil mi?\n\n\n{{3:1:0601}}Şey, senin ilgini çekebilecek şekilde\nözetlemek gerekirse..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0600}}The Hateno Ancient Tech Lab has one\nunshakable objective:",
+      "tr": "{{3:1:0600}}Hateno Kadim Teknoloji Laboratuvarı'nın\nsarsılmaz tek bir amacı vardır:"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0601}}To develop technology to effectively\nseal {{0:3:0200}}Ganon{{0:3:FFFF}}, the infinite evil that has\nplagued Hyrule throughout time.{{5:0}}\nWe believe this can be achieved by\nstudying and improving upon the\ncreations of those who came before us.",
+      "tr": "{{3:1:0601}}Çağlar boyu Hyrule'un başına bela olan\nsonsuz kötülük {{0:3:0200}}Ganon'u{{0:3:FFFF}} etkili biçimde\nmühürleyecek teknolojiyi geliştirmek.{{5:0}}\nBunu, bizden öncekilerin eserlerini\ninceleyip daha da ileri taşıyarak\nbaşarabileceğimize inanıyoruz."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0601}}You see...we were told, \"A young man\nholding a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}} will appear.{{5:0}} And\nyou must do all you can to help him.\nHe will be the hope that awakens from\nthe {{0:3:0200}}Slumber of Restoration{{0:3:FFFF}}.{{5:0}} His name will\nbe Link.\"\n{{3:1:0A00}}Oh, dear!{{5:0}} I forgot to tell you something\nvery important.",
+      "tr": "{{3:1:0601}}Bize şöyle denmişti: \"Elinde {{0:3:0200}}Sheikah\nTableti{{0:3:FFFF}} tutan genç bir adam çıkagelecek.{{5:0}}\nOna var gücünüzle yardım etmelisiniz.\n{{0:3:0200}}Yenilenme Uykusu'ndan{{0:3:FFFF}} uyanan umut o\nolacak.{{5:0}} Adı da Link olacak.\"\n\n{{3:1:0A00}}Aman Tanrım!{{5:0}} Sana çok önemli bir şeyi\nsöylemeyi unuttum."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0601}}You can use the {{0:3:0200}}Guidance Stone {{0:3:FFFF}}here to\nreboot those {{0:3:0000}}runes{{0:3:FFFF}}.{{5:0}}\n\nBut before you can do that, you'll need\napproval from {{0:3:0000}}Lady Impa {{0:3:FFFF}}in\nKakariko Village.",
+      "tr": "{{3:1:0601}}Eksik {{0:3:0000}}rünleri{{0:3:FFFF}} yeniden yüklemek için\nburadaki {{0:3:0200}}Rehber Taşı'nı {{0:3:FFFF}}kullanabilirsin.{{5:0}}\n\nAncak ondan önce Kakariko Köyü'ndeki\n{{0:3:0000}}Leydi Impa'dan {{0:3:FFFF}}onay alman gerekiyor."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}I certainly share your desire to restore\nthe {{0:3:0000}}basic runes {{0:3:FFFF}}in your {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}.{{5:0}}\n\nBut before you can do that,{{5:0}} you'll need\napproval from {{0:3:0000}}Lady Impa{{0:3:FFFF}}, the highest\nauthority in our tribe.\nShe resides west of here in\nKakariko Village. You should\ngo see her to get approval.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Sheikah Tableti'ndeki{{0:3:FFFF}} {{0:3:0000}}temel rünleri {{0:3:FFFF}}geri\nyükleme isteğini ben de yürekten\npaylaşıyorum.{{5:0}}\nAncak ondan önce,{{5:0}} kabilemizin en yüksek\notoritesi olan {{0:3:0000}}Leydi Impa'dan{{0:3:FFFF}} onay\nalman gerekiyor.\nKendisi buranın batısındaki Kakariko\nKöyü'nde yaşıyor. Onay almak için gidip\nonunla görüşmelisin."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0601}}The detailed instructions are written\ndown in the {{0:3:0200}}book {{0:3:FFFF}}on the desk there.{{5:0}}\nYou should read them.",
+      "tr": "{{3:1:0601}}Ayrıntılı kullanım talimatları şuradaki\nmasanın üzerinde duran {{0:3:0200}}kitapta {{0:3:FFFF}}yazıyor.{{5:0}}\nOkumanı tavsiye ederim."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}The detailed instructions for the\nSheikah Sensor + are written down in the\n{{0:3:0200}}book {{0:3:FFFF}}on the desk there.{{5:0}}\nYou should read them when you get a\nchance.",
+      "tr": "{{3:1:0000}}Sheikah Sensörü + için ayrıntılı kullanım\ntalimatları şuradaki masanın üzerinde\nduran {{0:3:0200}}kitapta {{0:3:FFFF}}yazıyor.{{5:0}}\nFırsat bulduğunda okumanı tavsiye\nederim."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:060B}}Thank you.",
+      "tr": "{{3:1:060B}}Teşekkür ederim."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0100}}You've acquired the {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}}!\nThat should really come in handy.\n\nWith that, you can sense things that\nyou've captured with your {{0:3:0200}}Camera{{0:3:FFFF}}.\n\n{{3:1:0001}}Explaining won't do it justice—{{5:0}}why not\nlearn by trying?{{5:2}} Let's give it a shot,\nso to speak.",
+      "tr": "{{3:1:0100}}{{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}} rününü edindin!\nGerçekten çok işine yarayacak.\n\nArtık {{0:3:0200}}Kamera{{0:3:FFFF}} ile fotoğrafını çektiğin\nşeylerin izini sürebilirsin.\n\n{{3:1:0001}}Anlatmakla hakkı verilmez - {{5:0}}deneyerek\nöğrenmeye ne dersin?{{5:2}} Gel bir deneme\nçekimi yapalım."
+    },
+    {
+      "label": "talk31",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If you want to find a {{0:3:0200}}sunshroom{{0:3:FFFF}} with\nyour sensor, you'll first need to capture\na {{0:3:0200}}sunshroom {{0:3:FFFF}}with your {{0:3:0200}}Camera{{0:3:FFFF}}.\nThen in the {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}, you can\nset your{{5:0}} {{0:3:0200}}Sheikah Sensor + {{0:3:FFFF}}to alert you\nanytime you're near a {{0:3:0200}}sunshroom{{0:3:FFFF}}!",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Sensörünle bir {{0:3:0200}}güneş mantarı{{0:3:FFFF}} bulmak\nistiyorsan önce {{0:3:0200}}Kamera{{0:3:FFFF}} ile bir {{0:3:0200}}güneş\nmantarı {{0:3:FFFF}}fotoğrafı çekmelisin.\nArdından {{0:3:0200}}Hyrule Ansiklopedisi{{0:3:FFFF}} üzerinden\n{{5:0}}{{0:3:0200}}Sheikah Sensörü + {{0:3:FFFF}}rününü yakındaki\n{{0:3:0200}}güneş mantarlarını{{0:3:FFFF}} sezecek şekilde ayarla!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:010B}}I see you've brought the {{0:3:0200}}sunshrooms{{0:3:FFFF}}.",
+      "tr": "{{3:1:010B}}Görüyorum ki {{0:3:0200}}güneş mantarlarını{{0:3:FFFF}}\ngetirmişsin."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}So?{{5:0}} Was the {{0:3:0200}}Sheikah Sensor + {{0:3:FFFF}}to your\nliking?\n\n{{3:1:0B00}}Oh, yes... {{5:0}}I just remembered there was\nsomething else I wanted to talk to you\nabout.\n{{3:1:0000}}Stop by when you have time to talk.",
+      "tr": "{{3:1:0000}}Nasıl?{{5:0}} {{0:3:0200}}Sheikah Sensörü + {{0:3:FFFF}}hoşuna gitti mi?\n\n\n{{3:1:0B00}}Ha, doğru ya... {{5:0}}Seninle konuşmak\nistediğim başka bir konu daha olduğunu\nşimdi hatırladım.\n{{3:1:0000}}Vaktin olduğunda uğra da konuşalım."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0B00}}Let's see here.",
+      "tr": "{{3:1:0B00}}Bakalım şuna."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0B00}}Huh?{{5:0}} You don't seem to have the {{0:3:0000}}three{{0:3:FFFF}}\n{{0:3:0200}}sunshrooms {{0:3:FFFF}}I requested...\n\nDo you want me to explain the sensor\nfunction to you again?{{1:4:100011000001}}",
+      "tr": "{{3:1:0B00}}Hım?{{5:0}} İstediğim {{0:3:0000}}üç{{0:3:FFFF}} {{0:3:0200}}güneş mantarı {{0:3:FFFF}}\nyanında değil gibi görünüyor...\n\nSensör işlevini sana tekrar açıklamamı\nister misin?{{1:4:100011000001}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:010B}}It seems like you got a picture of a\n{{0:3:0200}}sunshroom{{0:3:FFFF}}!{{5:2}} Excellent.",
+      "tr": "{{3:1:010B}}Görünüşe göre bir {{0:3:0200}}güneş mantarı{{0:3:FFFF}} fotoğrafı\nçekmişsin!{{5:2}} Mükemmel."
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0601}}OK, now please hand over those {{0:3:0000}}three{{0:3:FFFF}} \n{{0:3:0200}}sunshrooms{{0:3:FFFF}}.{{1:4:0D000E000001}}",
+      "tr": "{{3:1:0601}}Pekala, şimdi o {{0:3:0000}}üç{{0:3:FFFF}} {{0:3:0200}}güneş mantarını{{0:3:FFFF}} bana\nverebilir misin lütfen?{{1:4:0D000E000001}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0000}}Here you go.",
+      "tr": "{{3:1:0000}}Buyur bakalım."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0900}}Oh, that's too bad...\n\n\n{{3:1:0601}}Let's hope you change your mind.",
+      "tr": "{{3:1:0900}}Ah, ne yazık...\n\n\n{{3:1:0601}}Umarım fikrini değiştirirsin."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0601}}Very well.",
+      "tr": "{{3:1:0601}}Pekala."
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0001}}{{4:2:16004700720065006500740069006E0067005F0030003000}}And it won't be free from now on, either!{{5:2}}\nKeeping a lab like this running has\nexpenses, you know!",
+      "tr": "{{3:1:0001}}{{4:2:16004700720065006500740069006E0067005F0030003000}}Bundan sonra bedava da olmayacak ha!{{5:2}}\nBöyle bir laboratuvarı döndürmenin\nmasrafı az değil hani!"
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0000}}I'm sorry to keep you waiting, Link.{{5:2}}\nYou came to get your {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}fixed,\ncorrect? {{1:10:050001CD}}\nMy name is Symin. I work here at the\nHateno Ancient Tech Lab as Lady\nPurah's research assistant.\nIf you have a question, please don't\nhesitate to ask it.",
+      "tr": "{{3:1:0000}}Seni beklettiğim için kusura bakma, Link.{{5:2}}\n{{0:3:0200}}Sheikah Tableti'ni {{0:3:FFFF}}tamir ettirmeye\ngeldin, değil mi? {{1:10:050001CD}}\nBenim adım Symin. Hateno Kadim\nTeknoloji Laboratuvarı'nda Leydi Purah'ın\naraştırma asistanı olarak çalışıyorum.\nBir sorun olursa lütfen sormaktan\nçekinme."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0000}}{{0:3:0200}}Link{{0:3:FFFF}}...{{5:0}} I've got some news that should\nbe {{0:3:0200}}music to your ears{{0:3:FFFF}}!\n\nI've found a way to help you search for\nnew objects using the {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Link{{0:3:FFFF}}...{{5:0}} Sana {{0:3:0200}}müjdeli{{0:3:FFFF}} bir haberim var!\n\n\n{{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}} ile yeni nesneleri\naramana yardımcı olacak bir yol buldum!"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0B00}}I don't normally like to let people use my\nlittle {{0:3:0200}}Guidance Stone {{0:3:FFFF}}for free,{{5:0}} but...\n\n{{3:1:0000}}I kind of want to see what'll happen,{{5:0}} so\njust this once I'll let it pass.",
+      "tr": "{{3:1:0B00}}Normalde minik {{0:3:0200}}Rehber Taşı'mı {{0:3:FFFF}}kimseye\nbedavaya kullandırmam,{{5:0}} ama...\n\n{{3:1:0000}}Ne olacağını biraz merak ediyorum,{{5:0}} o\nyüzden bir seferliğine göz yumacağım."
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0600}}Well... You heard her. Could you go and\nuse the {{0:3:0200}}Sheikah Slate {{0:3:FFFF}}over there?{{1:4:0D0006000001}}",
+      "tr": "{{3:1:0600}}Şey... Kendisini duydun. Şuraya gidip\n{{0:3:0200}}Sheikah Tableti'ni {{0:3:FFFF}}kullanabilir misin?{{1:4:0D0006000001}}"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}Very well, then...",
+      "tr": "{{3:1:0000}}Peki öyleyse..."
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0B01}}Link, {{5:0}}as a test, could you try\ntouching the {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}{{5:0}} to\nthe {{0:3:0200}}Guidance Stone{{0:3:FFFF}}?{{1:4:0D0006000001}}",
+      "tr": "{{3:1:0B01}}Link, {{5:0}}deneme amaçlı olarak {{0:3:0200}}Sheikah\nTableti'ni{{0:3:FFFF}}{{5:0}} {{0:3:0200}}Rehber Taşı'na{{0:3:FFFF}} dokundurmayı\ndener misin?{{1:4:0D0006000001}}"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0613}}Hmm... {{5:2}}I was going to give you three \nhearty truffles in return, but it looks\nlike you can't hold any more.\nDo you want them?{{1:4:120013000002}}",
+      "tr": "{{3:1:0613}}Hımm... {{5:2}}Karşılığında sana üç doyurucu\ntrüf verecektim ama çantanda hiç yer\nkalmamış gibi görünüyor.\nOnları istiyor musun?{{1:4:120013000002}}"
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0700}}Thanks for the moola!",
+      "tr": "{{3:1:0700}}Papeller için sağ ol!"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0000}}Very well. Let's get started.",
+      "tr": "{{3:1:0000}}Pekala. Hadi başlayalım."
+    },
+    {
+      "label": "talk51",
+      "en": "{{4:2:1C0043007500730074006F006D004700720065006500740069006E006700}}{{3:1:0701}}Check it!",
+      "tr": "{{4:2:1C0043007500730074006F006D004700720065006500740069006E006700}}{{3:1:0701}}Şuna bak!"
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0A00}}Oh!{{5:0}} Wow. {{5:0}}This is...",
+      "tr": "{{3:1:0A00}}Aa!{{5:0}} Vay canına. {{5:0}}Bu..."
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0601}}Then get rid of some of the\nhearty truffles you have,\nand come back.",
+      "tr": "{{3:1:0601}}Öyleyse elindeki doyurucu trüflerden\nbirkaçını elden çıkarıp tekrar gel."
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0600}}...\n\n\nPlease feel free to show your excitement.{{5:2}}\nAnyway...\n\n{{3:1:0109}}As I was conducting my research,{{5:0}} I found\nthat there were still some {{0:3:0000}}pictures {{0:3:FFFF}}of\nthe past left on the {{0:3:0200}}Guidance Stone{{0:3:FFFF}}!\nIf you add those {{0:3:0000}}pictures{{0:3:FFFF}}{{5:0}} to your\n{{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}, {{3:1:0700}}you can search for\ntheir subjects with the {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}}.{{1:10:0C0001CD}}",
+      "tr": "{{3:1:0600}}...\n\n\nHeyecanını göstermekten çekinme lütfen.{{5:2}}\nHer neyse...\n\n{{3:1:0109}}Araştırmalarımı yürütürken{{5:0}} {{0:3:0200}}Rehber\nTaşı'nda{{0:3:FFFF}} geçmişten kalma bazı\n{{0:3:0000}}fotoğraflar {{0:3:FFFF}}olduğunu keşfettim!\nO {{0:3:0000}}fotoğrafları{{0:3:FFFF}}{{5:0}} {{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}}\neklersen, {{3:1:0700}}konularını {{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}}\nile arayabilirsin.{{1:10:0C0001CD}}"
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0601}}You know, it looks like you still have\nspace in the {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}.",
+      "tr": "{{3:1:0601}}Biliyor musun, {{0:3:0200}}Hyrule Ansiklopedisi'nde{{0:3:FFFF}}\nhala boş yerin var gibi görünüyor."
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0000}}Yes... What she said.",
+      "tr": "{{3:1:0000}}Evet... Onun dediği gibi."
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0000}}Let's go ahead and turn on the\n{{0:3:0200}}Guidance Stone{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Hadi {{0:3:0200}}Rehber Taşı'nı{{0:3:FFFF}} çalıştıralım."
+    },
+    {
+      "label": "talk58",
+      "en": "{{3:1:0000}}There should be a {{0:3:0200}}sunshroom{{0:3:FFFF}} growing\nbehind the lab. \n\nGo take a picture of it with the {{0:3:0200}}Camera{{0:3:FFFF}}{{5:0}},\nand let me know when you've done it.",
+      "tr": "{{3:1:0000}}Laboratuvarın arkasında yetişen bir\n{{0:3:0200}}güneş mantarı{{0:3:FFFF}} olmalı.\n\nGit {{0:3:0200}}Kamera{{0:3:FFFF}}{{5:0}} ile fotoğrafını çek, işin\nbitince de bana haber ver."
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0600}}I didn't think you'd be so...childish.{{5:2}}\nI'll talk to you when you come down from\nthere.",
+      "tr": "{{3:1:0600}}Bu kadar... çocukça davranacağını hiç\ndüşünmemiştim.{{5:2}} Oradan aşağı indiğinde\nseninle konuşurum."
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0600}}You realize you might break the lab\nequipment if you fall from up there,\ndon't you?{{5:2}} Come down please.",
+      "tr": "{{3:1:0600}}Oradan düşersen laboratuvar ekipmanını\nkırabileceğinin farkındasın, değil mi?{{5:2}}\nLütfen aşağı in."
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0501}}It appears the {{0:3:0200}}picture {{0:3:FFFF}}from the\n{{0:3:0200}}Guidance Stone {{0:3:FFFF}}{{5:0}}was transferred to \nyour {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}.\n{{3:1:0001}}You can't restore transferred pictures,{{5:0}}\nso be {{0:3:0000}}careful{{0:3:FFFF}} of {{0:3:0000}}overwriting{{0:3:FFFF}} it.",
+      "tr": "{{3:1:0501}}Görünüşe göre {{0:3:0200}}Rehber Taşı'ndaki{{0:3:FFFF}}\n{{0:3:0200}}fotoğraf {{0:3:FFFF}}{{5:0}}{{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}}\naktarıldı.\n{{3:1:0001}}Aktarılan fotoğrafları geri getiremezsin,{{5:0}}\no yüzden {{0:3:0000}}üzerine yazmamaya{{0:3:FFFF}} {{0:3:0000}}dikkat et{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk62",
+      "en": "{{3:1:0000}}Is that OK?{{1:4:7C157F150001}}",
+      "tr": "{{3:1:0000}}Uygun mu?{{1:4:7C157F150001}}"
+    },
+    {
+      "label": "talk63",
+      "en": "{{3:1:0601}}This seems like a nice opportunity to ask{{5:0}}\nif you'd mind bringing me {{0:3:0000}}three\nsunshrooms{{0:3:FFFF}}.\nYou can find {{0:3:0000}}sunshrooms {{0:3:FFFF}}growing\nin {{0:3:0000}}Retsam Forest{{0:3:FFFF}}, I believe... {{5:0}}The\n{{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}} should make it a snap!",
+      "tr": "{{3:1:0601}}Hazır yeri gelmişken{{5:0}} bana {{0:3:0000}}üç güneş\nmantarı{{0:3:FFFF}} getirmeni rica edebilir miyim?\n\nYanılmıyorsam {{0:3:0000}}Retsam Ormanı'nda{{0:3:FFFF}} {{0:3:0000}}güneş\nmantarı {{0:3:FFFF}}yetişiyor... {{5:0}}{{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}}\nsayesinde bulman çocuk oyuncağı olur!"
+    },
+    {
+      "label": "talk64",
+      "en": "{{3:1:0A00}}Link!{{5:2}} My goodness!{{5:1}} Have you really\ncollected EVERY picture?!\n\n{{3:1:0700}}Incredible!{{5:2}} I never dreamed that I might\nsomeday see a complete collection.\n\n{{3:1:0001}}This level of dedication to research\ndeserves a reward, but I'm not sure\nthe lab budget has room for one...\n{{0:2:5000}}{{3:1:0B00}}Although...{{5:0}} If he's that passionate about\npictures, maybe...{{0:2:6400}}\n\n{{3:1:0600}}Well, it will have to do. {{5:0}}Here. I found\nthis sandwiched in a book.{{5:0}} I have no\ninterest in it myself, so...",
+      "tr": "{{3:1:0A00}}Link!{{5:2}} Aman Tanrım!{{5:1}} Gerçekten TÜM\nfotoğrafları topladın mı?!\n\n{{3:1:0700}}İnanılmaz!{{5:2}} Günün birinde eksiksiz bir\nkoleksiyon görebileceğimi hayal bile\netmemiştim.\n{{3:1:0001}}Araştırmaya böylesi bir adanmışlık ödülü\nhak ediyor ama laboratuvar bütçesinin\nbuna yeteceğinden emin değilim...\n{{0:2:5000}}{{3:1:0B00}}Gerçi...{{5:0}} Fotoğraflara bu kadar tutkuluysa\nbelki...{{0:2:6400}}\n\n{{3:1:0600}}Neyse, bununla idare edeceğiz artık. {{5:0}}Al\nbakalım. Bunu bir kitabın arasında buldum.{{5:0}}\nBenim hiç ilgimi çekmiyor, o yüzden..."
+    },
+    {
+      "label": "talk65",
+      "en": "{{3:1:0000}}You can fill in open slots by taking\npictures with the {{0:3:0200}}Camera{{5:0}}{{0:3:FFFF}} or using\nthe {{0:3:0200}}Guidance Stone{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Boş yuvaları {{0:3:0200}}Kamera{{5:0}}{{0:3:FFFF}} ile fotoğraf çekerek\nveya {{0:3:0200}}Rehber Taşı'nı{{0:3:FFFF}} kullanarak\ndoldurabilirsin."
+    },
+    {
+      "label": "talk66",
+      "en": "{{3:1:0601}}As long as you contribute a donation, {{5:0}}\nI'll add a {{0:3:0200}}picture {{0:3:FFFF}}whenever you like.",
+      "tr": "{{3:1:0601}}Bağışta bulunduğun sürece, {{5:0}}dilediğin\nzaman senin için {{0:3:0200}}fotoğraf {{0:3:FFFF}}eklerim."
+    },
+    {
+      "label": "talk67",
+      "en": "{{3:1:0A00}}Huh?{{5:0}} Me?\n\n\n{{3:1:0601}}Sorry,{{5:0}} I've never been very good at\nintroductions...",
+      "tr": "{{3:1:0A00}}Hım?{{5:0}} Ben mi?\n\n\n{{3:1:0601}}Kusura bakma,{{5:0}} kendimi tanıtmakta hiçbir\nzaman pek iyi olamadım..."
+    },
+    {
+      "label": "talk68",
+      "en": "{{3:1:0000}}My name is Symin.\n\n\nI was lucky enough to land a position in\nthis lab as the director's assistant.\nIt's been a dream come true! {{5:2}}But...\n{{3:1:0B00}}I've been so engrossed in my research\nthat I haven't had time to find a\ngirlfriend...",
+      "tr": "{{3:1:0000}}Benim adım Symin.\n\n\nŞansım yaver gitti de bu laboratuvarda\nmüdür asistanı olarak işe girdim.\nHayallerim gerçek oldu! {{5:2}}Ama...\n{{3:1:0B00}}Araştırmalarıma öyle gömüldüm ki bir kız\narkadaş bulmaya hiç vaktim olmadı..."
+    },
+    {
+      "label": "talk69",
+      "en": "{{3:1:0600}}Hmph... Sounds like an excuse to me.",
+      "tr": "{{3:1:0600}}Hıh... Bana bahane gibi geldi."
+    },
+    {
+      "label": "talk70",
+      "en": "{{3:1:0900}}I guess I'm just not trying hard enough...{{5:0}}\nHeh...",
+      "tr": "{{3:1:0900}}Sanırım yeterince çaba göstermiyorum...{{5:0}}\nHeh..."
+    },
+    {
+      "label": "talk71",
+      "en": "{{3:1:0600}}That's an understatement...",
+      "tr": "{{3:1:0600}}Az bile söyledin..."
+    },
+    {
+      "label": "talk72",
+      "en": "{{3:1:0000}}After that, simply open your\n{{0:3:0200}}Hyrule Compendium {{0:3:FFFF}}and{{5:0}} register your\n{{0:3:0200}}sunshroom{{0:3:FFFF}} {{0:3:0200}}picture{{0:3:FFFF}} with the sensor.\n{{3:1:0700}}Once you do that, the {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}}\nwill{{5:0}} detect {{0:3:0200}}sunshrooms {{0:3:FFFF}}nearby!",
+      "tr": "{{3:1:0000}}Ondan sonra tek yapman gereken\n{{0:3:0200}}Hyrule Ansiklopedisi'ni {{0:3:FFFF}}açıp{{5:0}} {{0:3:0200}}güneş\nmantarı{{0:3:FFFF}} {{0:3:0200}}fotoğrafını{{0:3:FFFF}} sensöre kaydetmek.\n{{3:1:0700}}Bunu yaptığında {{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}}{{5:0}}\nyakındaki {{0:3:0200}}güneş mantarlarını {{0:3:FFFF}}tespit eder!"
+    },
+    {
+      "label": "talk73",
+      "en": "{{3:1:0000}}If you accidentally picked the {{0:3:0200}}sunshroom{{0:3:FFFF}}{{5:0}}\nbefore taking a picture of it, just drop it\nsomewhere and snap away.",
+      "tr": "{{3:1:0000}}Fotoğrafını çekmeden önce yanlışlıkla\n{{0:3:0200}}güneş mantarını{{0:3:FFFF}}{{5:0}} kopardıysan, yere\nbırakıp şipşak çekebilirsin."
+    },
+    {
+      "label": "talk74",
+      "en": "{{3:1:0601}}Were you able to take a {{0:3:0200}}picture {{0:3:FFFF}}of a{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n{{0:3:0200}}sunshroom{{0:3:FFFF}}?{{1:4:10000F000001}}",
+      "tr": "{{3:1:0601}}Bir {{0:3:0200}}güneş mantarı{{0:3:FFFF}} {{0:3:0200}}fotoğrafı {{0:3:FFFF}}çekebildin{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nmi?{{1:4:10000F000001}}"
+    },
+    {
+      "label": "talk75",
+      "en": "{{3:1:0000}}Let me confirm...",
+      "tr": "{{3:1:0000}}Bir kontrol edeyim..."
+    },
+    {
+      "label": "talk76",
+      "en": "{{3:1:0001}}Next,{{5:0}} open your {{0:3:0200}}Hyrule Compendium {{0:3:FFFF}}and\ntune the sensor to your {{0:3:0200}}picture{{0:3:FFFF}} of the\n{{0:3:0200}}sunshroom{{0:3:FFFF}}.\n{{3:1:0700}}The {{0:3:0200}}Sheikah Sensor + {{0:3:FFFF}}will then be able\nto sense {{0:3:0200}}sunshrooms{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Şimdi{{5:0}} {{0:3:0200}}Hyrule Ansiklopedisi'ni {{0:3:FFFF}}aç ve\nsensörü çektiğin {{0:3:0200}}güneş mantarı{{0:3:FFFF}}\n{{0:3:0200}}fotoğrafına{{0:3:FFFF}} ayarla.\n{{3:1:0700}}Böylece {{0:3:0200}}Sheikah Sensörü + {{0:3:FFFF}}artık {{0:3:0200}}güneş\nmantarlarını{{0:3:FFFF}} sezebilecek!"
+    },
+    {
+      "label": "talk77",
+      "en": "{{3:1:0000}}First, go take a picture of a {{0:3:0200}}sunshroom{{0:3:FFFF}}\nwith the {{0:3:0200}}Camera{{0:3:FFFF}}. There is one {{0:3:0000}}behind{{0:3:FFFF}} the\nlab.",
+      "tr": "{{3:1:0000}}Önce gidip {{0:3:0200}}Kamera{{0:3:FFFF}} ile bir {{0:3:0200}}güneş mantarı{{0:3:FFFF}}\nfotoğrafı çek. Laboratuvarın {{0:3:0000}}arkasında{{0:3:FFFF}}\nbir tane var."
+    },
+    {
+      "label": "talk78",
+      "en": "{{3:1:0B00}}Hmm...{{5:2}} I don't see a picture of a\nsunshroom in your album.",
+      "tr": "{{3:1:0B00}}Hımm...{{5:2}} Albümünde güneş mantarı\nfotoğrafı göremiyorum."
+    },
+    {
+      "label": "talk79",
+      "en": "{{3:1:0B00}}...Hmm?\n\n\nIs that... {{5:0}}That thing on your waist?{{5:2}}\nIs that a Sheikah...",
+      "tr": "{{3:1:0B00}}...Hımm?\n\n\nYoksa o... {{5:0}}Belindeki şu şey?{{5:2}}\nYoksa bir Sheikah..."
+    },
+    {
+      "label": "talk80",
+      "en": "{{3:1:0613}}{{4:2:18005300750072007000720069007300650053005F0030003100}}There's no mistaking it. {{5:0}}That's a real\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}}, isn't it?!\n\n{{3:1:0601}}I've never actually seen one in person!\n\n\nIf you could just show me the {{0:3:0000}}runes{{0:3:FFFF}}\non it, I'd be most appreciative.",
+      "tr": "{{3:1:0613}}{{4:2:18005300750072007000720069007300650053005F0030003100}}Hiç şüphe yok. {{5:0}}Bu gerçek bir\n{{0:3:0200}}Sheikah Tableti{{0:3:FFFF}}, değil mi?!\n\n{{3:1:0601}}Daha önce hiç yakından görmemiştim!\n\n\nİçindeki {{0:3:0000}}rünleri{{0:3:FFFF}} bana gösterebilirsen\nminnettar kalırım."
+    },
+    {
+      "label": "talk81",
+      "en": "{{3:1:0601}}{{0:3:0200}}Stasis{{0:3:FFFF}}... {{5:0}}{{0:2:5000}}Ah.{{0:2:6400}}{{5:2}}\n{{0:3:0200}}Magnesis{{0:3:FFFF}}... {{5:0}}{{0:2:5000}}Yes, yes.{{0:2:6400}}\n\nThe {{0:3:0200}}Remote Bomb {{0:3:FFFF}}and {{0:3:0200}}Cryonis{{0:3:FFFF}}...{{5:0}}\n{{0:2:5000}}And what else? Let's see...{{0:2:6400}}",
+      "tr": "{{3:1:0601}}{{0:3:0200}}Durağanlık{{0:3:FFFF}}... {{5:0}}{{0:2:5000}}Ha.{{0:2:6400}}{{5:2}}\n{{0:3:0200}}Manyetizma{{0:3:FFFF}}... {{5:0}}{{0:2:5000}}Evet, evet.{{0:2:6400}}\n\n{{0:3:0200}}Kumandalı Bomba {{0:3:FFFF}}ve {{0:3:0200}}Buzul{{0:3:FFFF}}...{{5:0}}\n{{0:2:5000}}Başka ne varmış? Bakalım...{{0:2:6400}}"
+    },
+    {
+      "label": "talk82",
+      "en": "{{3:1:0000}}Let's see how many {{0:3:0200}}pictures{{0:3:FFFF}} we can add\nto your {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}{{5:0}}. Ah, it looks\nlike you have space for {{2:15:3A00530068006F0070005F00530065006C00650063007400500069006300740075007200650042006F006F006B0056006100630061006E00630079000000}}.",
+      "tr": "{{3:1:0000}}Bakalım {{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}}{{5:0}} kaç\n{{0:3:0200}}fotoğraf{{0:3:FFFF}} ekleyebiliyoruz. Ha, görünüşe\ngöre {{2:15:3A00530068006F0070005F00530065006C00650063007400500069006300740075007200650042006F006F006B0056006100630061006E00630079000000}} boş yerin var."
+    },
+    {
+      "label": "talk83",
+      "en": "{{4:2:100041006300740069007600610074006500}}Hyrule Compendium updated.",
+      "tr": "{{4:2:100041006300740069007600610074006500}}Hyrule Ansiklopedisi güncellendi."
+    },
+    {
+      "label": "talk84",
+      "en": "{{3:1:0600}}Link, I am incredibly impressed you have\nmanaged to collect all the {{0:3:0200}}pictures{{0:3:FFFF}}!\n\nThere is nothing more I can offer you,\nbut I wouldn't mind your company\nevery now and then.",
+      "tr": "{{3:1:0600}}Link, tüm {{0:3:0200}}fotoğrafları{{0:3:FFFF}} toplamayı başarman\nbeni inanılmaz etkiledi!\n\nSana sunabileceğim başka bir şey kalmadı\nama arada bir uğrayıp sohbet edersen\nçok sevinirim."
+    },
+    {
+      "label": "talk85",
+      "en": "{{3:1:0600}}...Huh?\n\n\nI thought I could still add a picture, {{5:0}}\nbut it looks like I can't right now.",
+      "tr": "{{3:1:0600}}...Hım?\n\n\nHala fotoğraf ekleyebileceğimi\nsanıyordum, {{5:0}}ama şu an ekleyemiyorum\ngibi görünüyor."
+    },
+    {
+      "label": "talk86",
+      "en": "{{3:1:0B00}}I have a feeling some options are still\nhidden. But I'm not sure what can be \ndone to make them appear.",
+      "tr": "{{3:1:0B00}}İçimden bir ses bazı seçeneklerin hala\ngizli olduğunu söylüyor. Ama ortaya\nçıkmaları için ne gerekir emin değilim."
+    },
+    {
+      "label": "talk87",
+      "en": "{{3:1:0B00}}Hmm...{{5:0}} According to my research,{{5:0}}\nyou should still be able to add\nmore pictures...",
+      "tr": "{{3:1:0B00}}Hımm...{{5:0}} Araştırmalarıma göre{{5:0}} hala daha\nfazla fotoğraf ekleyebilmen gerekiyor..."
+    },
+    {
+      "label": "talk88",
+      "en": "{{3:1:0601}}What do you need?{{1:8:010000000200000008000000060000000003}}",
+      "tr": "{{3:1:0601}}Neye ihtiyacın var?{{1:8:010000000200000008000000060000000003}}"
+    },
+    {
+      "label": "talk89",
+      "en": "{{3:1:0600}}Hard? {{5:0}}No, no, not at all...",
+      "tr": "{{3:1:0600}}Zor mu? {{5:0}}Hayır, hayır, hiç de değil..."
+    },
+    {
+      "label": "talk90",
+      "en": "{{3:1:0601}}The {{0:3:0200}}Sheikah Sensor{{0:3:FFFF}} has been powered\nup {{5:0}}to the {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}}.\n\n{{3:1:0506}}It can now {{0:3:0000}}access{{0:3:FFFF}} a {{0:3:0200}}picture {{0:3:FFFF}}registered in\nyour {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}},{{5:0}} allowing you\nto search for the subject of the {{0:3:0200}}picture{{0:3:FFFF}}.\n{{3:1:0601}}I trust you now see the benefit of adding\n{{0:3:0200}}pictures{{0:3:FFFF}} to your {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}.\n\nIt makes it much easier to search for\nitems you need,{{5:0}} reducing one more\nburden you face in your travels.",
+      "tr": "{{3:1:0601}}{{0:3:0200}}Sheikah Sensörü{{0:3:FFFF}} güçlendirilerek{{5:0}}\n{{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}} haline geldi.\n\n{{3:1:0506}}Artık {{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}} kayıtlı bir\n{{0:3:0200}}fotoğrafa {{0:3:FFFF}}{{0:3:0000}}erişebilir{{0:3:FFFF}},{{5:0}} böylece {{0:3:0200}}fotoğraftaki{{0:3:FFFF}}\nnesneyi arayabilirsin.\n{{3:1:0601}}Sanırım artık {{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}}\n{{0:3:0200}}fotoğraf{{0:3:FFFF}} eklemenin faydasını\ngörmüşsündür.\nİhtiyaç duyduğun eşyaları aramayı çok\ndaha kolaylaştırarak{{5:0}} yolculuğundaki\nyüklerden birini hafifletir."
+    },
+    {
+      "label": "talk91",
+      "en": "{{3:1:0601}}Shall I explain it all once more?{{1:4:110014000102}}",
+      "tr": "{{3:1:0601}}Hepsini bir kez daha anlatayım mı?{{1:4:110014000102}}"
+    },
+    {
+      "label": "talk92",
+      "en": "{{3:1:0600}}Now then,{{5:0}} go ahead and place your\n{{0:3:0200}}Sheikah Slate{{0:3:FFFF}} on the {{0:3:0200}}Guidance Stone{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Öyleyse{{5:0}} buyur, {{0:3:0200}}Sheikah Tableti'ni{{0:3:FFFF}}\n{{0:3:0200}}Rehber Taşı'na{{0:3:FFFF}} yerleştir."
+    },
+    {
+      "label": "talk93",
+      "en": "{{3:1:0B00}}Do you need anything else?{{1:8:010000000200000008000000060000000003}}",
+      "tr": "{{3:1:0B00}}Başka bir şeye ihtiyacın var mı?{{1:8:010000000200000008000000060000000003}}"
+    },
+    {
+      "label": "talk94",
+      "en": "{{3:1:0600}}{{0:3:0200}}Pictures{{0:3:FFFF}} you take with the {{0:3:0200}}Camera{{0:3:FFFF}}\nare stored in the {{0:3:0200}}album{{0:3:FFFF}}.\n\nPictures of living things, monsters,\nmaterials, weapons, treasure, etc. {{5:0}}are\nalso added to the {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}.\nYou can track anything that has been\nadded to the {{0:3:0200}}Hyrule Compendium{{0:3:FFFF}}{{5:0}} with\nyour {{0:3:0200}}Sheikah Sensor +{{0:3:FFFF}}.\nSo take pictures of everything you can,{{5:0}}\nas doing so will help you tremendously!",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Kamera{{0:3:FFFF}} ile çektiğin {{0:3:0200}}fotoğraflar{{0:3:FFFF}} {{0:3:0200}}Albüm'de{{0:3:FFFF}}\nsaklanır.\n\nCanlıların, canavarların, malzemelerin,\nsilahların, hazinelerin vb. fotoğrafları {{5:0}}aynı\nzamanda {{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}} eklenir.\n{{0:3:0200}}Hyrule Ansiklopedisi'ne{{0:3:FFFF}} eklenen her şeyi{{5:0}}\n{{0:3:0200}}Sheikah Sensörü +{{0:3:FFFF}} ile takip edebilirsin.\n\nO yüzden bulabildiğin her şeyin\nfotoğrafını çek;{{5:0}} sana muazzam faydası\ndokunacaktır!"
+    },
+    {
+      "label": "talk95",
+      "en": "{{3:1:0001}}You can't add any more {{0:3:0200}}pictures{{0:3:FFFF}}.\nBut you can look at them if you'd like\nto do that. How's that sound?{{1:4:0D0015000001}}",
+      "tr": "{{3:1:0001}}Daha fazla {{0:3:0200}}fotoğraf{{0:3:FFFF}} ekleyemezsin.\nAma istersen mevcut olanlara göz\natabilirsin. Ne dersin?{{1:4:0D0015000001}}"
+    },
+    {
+      "label": "talk96",
+      "en": "Sorry, but I can't sell you any more\nof those pictures{{5:0}}.",
+      "tr": "Kusura bakma ama o fotoğraflardan{{5:0}}\ndaha fazla satamam."
+    },
+    {
+      "label": "talk97",
+      "en": "You already have all of that type\nof picture{{5:0}}...",
+      "tr": "Bu türdeki tüm fotoğraflara{{5:0}} zaten\nsahipsin..."
+    },
+    {
+      "label": "talk98",
+      "en": "Link, you already have every such\npicture we sell.",
+      "tr": "Link, sattığımız bu türdeki tüm\nfotoğraflar sende zaten var."
+    },
+    {
+      "label": "talk99",
+      "en": "Unfortunately, there are no more\npictures{{5:0}} of that sort left in the \nGuidance Stone...",
+      "tr": "Ne yazık ki Rehber Taşı'nda bu türde\nbaşka fotoğraf{{5:0}} kalmadı..."
+    },
+    {
+      "label": "talk100",
+      "en": "I am dreadfully sorry,{{5:0}} but you appear to\nbe light on rupees...",
+      "tr": "Çok üzgünüm{{5:0}} ama rupin biraz çıkışmıyor\ngibi görünüyor..."
+    },
+    {
+      "label": "talk101",
+      "en": "I am sorry to have to tell you this,{{5:0}} but it\nappears you do not have sufficient funds\non hand...",
+      "tr": "Bunu söylemek zorunda kaldığım için\nüzgünüm{{5:0}} ama üzerinde yeterli para yok\ngibi görünüyor..."
+    },
+    {
+      "label": "talk102",
+      "en": "Sorry, but we need more rupees than\nyou currently possess.{{5:2}} Only the first time\nwas free...",
+      "tr": "Üzgünüm ama şu an sahip olduğundan\ndaha fazla rupi gerekiyor.{{5:2}} Yalnızca ilk\nseferi ücretsizdi..."
+    },
+    {
+      "label": "talk103",
+      "en": "Unfortunately, you don't seem to have\nenough rupees.{{5:2}} We operate on a tight \nbudget here. You understand, I'm sure.",
+      "tr": "Maalesef yeterli rupin yok gibi\ngörünüyor.{{5:2}} Burada kısıtlı bir bütçeyle\nçalışıyoruz. Anlayışla karşılarsın eminim."
+    },
+    {
+      "label": "talk104",
+      "en": "{{3:1:0B00}}The woman in that picture...{{5:2}}\nYou don't suppose it's...",
+      "tr": "{{3:1:0B00}}Bu fotoğraftaki kadın...{{5:2}}\nYoksa bu..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "These are the {{0:3:0200}}pictures{{0:3:FFFF}} you can currently\nadd.",
+      "tr": "Şu anda ekleyebileceğin {{0:3:0200}}fotoğraflar{{0:3:FFFF}}\nbunlar."
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "{{3:1:0000}}Would you like to buy one?",
+      "tr": "{{3:1:0000}}Bir tane satın almak ister misin?"
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "{{3:1:0001}}I have to charge you {{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} {{0:3:0000}}rupees {{0:3:FFFF}}for\nthe {{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}.\nBoss's orders!{{1:4:7E157F150001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}} için senden\n{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} {{0:3:0000}}rupi {{0:3:FFFF}}almam gerekiyor.\nPatronun emri!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{3:1:0700}}Thank you for supporting our research.",
+      "tr": "{{3:1:0700}}Araştırmalarımıza verdiğin destek için\nteşekkür ederiz."
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "You want {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of the\n{{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}s{{0:3:FFFF}}?\nThat will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} {{0:3:0000}}rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} adet\n{{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}} mi istiyorsun?\nToplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} {{0:3:0000}}rupi{{0:3:FFFF}} tutuyor.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Sure, I can sell you some\n{{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}s{{0:3:FFFF}}.{{5:2}}\nHow many would you like?{{1:5:7E1583157F150002}}",
+      "tr": "Tabii, sana {{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}\nsatabilirim.{{5:2}}\nKaç adet istersin?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "You want to buy all of the \n{{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}s{{0:3:FFFF}}{{5:0}}?\nIt'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} for all {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them.{{1:4:7C157F150001}}",
+      "tr": "Mevcut tüm {{0:3:0200}}{{201:4}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{0:3:FFFF}}\npaketlerini mi almak istiyorsun{{5:0}}?\n{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} adedinin tamamı {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{1:4:7C157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll take it.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "5503",
+      "en": "I've changed my mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5504",
+      "en": "I'm here to shop.",
+      "tr": "Alışverişe geldim."
+    },
+    {
+      "label": "5505",
+      "en": "I'm here to sell.",
+      "tr": "Satış yapacağım."
+    },
+    {
+      "label": "5506",
+      "en": "Good-bye.",
+      "tr": "Güle güle."
+    },
+    {
+      "label": "5507",
+      "en": "I'd like all of them.",
+      "tr": "Hepsini alayım."
+    }
+  ]
+}

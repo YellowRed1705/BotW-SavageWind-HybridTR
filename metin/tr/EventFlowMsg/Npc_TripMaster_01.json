@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_TripMaster_01.msbt",
+  "entries": [
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0714}}Whaaa?! You came to see me again?!\nThat makes Beedle SO HAPPY!\n\n{{3:1:0301}}But don't get the wrong idea now—{{5:0}}\nBeedle's heart belongs to Hyrule.",
+      "tr": "{{3:1:0714}}Neee?! Beni görmeye yine mi geldin?!\nBeedle buna ÇOK SEVİNDİ!\n\n{{3:1:0301}}Ama yanlış anlama sakın,{{5:0}}\nBeedle'ın kalbi Hyrule'a aittir."
+    },
+    {
+      "label": "Near",
+      "en": "{{4:1:18CD}}Come take a look!",
+      "tr": "{{4:1:18CD}}Gelin bir bakın!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Owww!",
+      "tr": "Ahhh!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please stop!",
+      "tr": "Lütfen dur!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "WHOA NOW!",
+      "tr": "HOP DUR!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Haaaaeeeeee!",
+      "tr": "Haaaaaiiiii!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "AHHH!",
+      "tr": "AHHH!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Eeeeeeeeek!",
+      "tr": "İiiiiiiik!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "Hyeeeeeeehh!",
+      "tr": "Hiyeeeeeehh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Ohhh!",
+      "tr": "Ohhh!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I don't like fire!",
+      "tr": "Ateşi sevmem!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "NOT BEES! AHHHH!",
+      "tr": "ARILAR OLMAZ! AHHHH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Get back!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "{{4:1:10CD}}That was scary...",
+      "tr": "{{4:1:10CD}}Çok korkunçtu..."
+    }
+  ]
+}

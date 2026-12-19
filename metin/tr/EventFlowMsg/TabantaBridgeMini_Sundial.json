@@ -1,0 +1,105 @@
+{
+  "file": "EventFlowMsg/TabantaBridgeMini_Sundial.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0413}}Oh, {{5:0}}pardon me...{{5:1}} I was lost in thought.{{5:1}}{{0:4}}{{3:1:0001}}You've heard of the {{0:3:0200}}Great Fairy{{0:3:FFFF}}, right?{{5:0}}\nThe one from all those old stories?{{5:1}}\n\n{{3:1:0709}}Well, they're not just stories! I believe\nthe {{0:3:0200}}Great Fairy {{0:3:FFFF}}is real! And I'm on a\njourney to find her.\n{{3:1:0601}}There's a tower just beyond the\n{{0:3:0200}}Tabantha Great Bridge{{0:3:FFFF}}.\n\nThey say that if you go to the top and\nlook at the ground sometime in the\nafternoon...\n{{0:3:0000}}The tower's shadow will point {{0:3:FFFF}}to the\n{{0:3:0200}}Great Fairy{{0:3:FFFF}}'s fountain!\n\nAfter hearing that legend, I decided to\nfind out for myself. But now I'm stuck\nhere at this stable because... Well...",
+      "tr": "{{3:1:0413}}Aa, {{5:0}}kusura bakma...{{5:1}} Dalıp gitmişim.{{5:1}}{{0:4}}{{3:1:0001}}{{0:3:0200}}Büyük Peri'yi{{0:3:FFFF}} duymuşsundur, değil mi?{{5:0}}\nHani şu bütün o eski masallarda anlatılan?{{5:1}}\n\n{{3:1:0709}}İşte onlar sadece masal değil! Ben\n{{0:3:0200}}Büyük Peri'nin{{0:3:FFFF}} gerçek olduğuna inanıyorum!\nVe onu bulmak için bir yolculuğa çıktım.\n{{3:1:0601}}{{0:3:0200}}Büyük Tabantha Köprüsü'nün{{0:3:FFFF}} hemen\nötesinde bir kule var.\n\nSöylentiye göre öğleden sonra bir vakit\ntepesine çıkıp yere bakarsan...\n\n{{0:3:0000}}Kulenin gölgesi{{0:3:FFFF}} doğrudan {{0:3:0200}}Büyük Peri{{0:3:FFFF}}\npınarını gösterirmiş!\n\nBu efsaneyi duyunca kendi gözlerimle\ngörmeye karar verdim. Ama şimdi bu\nahırda mahsur kaldım çünkü... Şey..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B0C}}No matter how hard I try, I just know I'll\nnever be able to climb that tower.{{5:1}}\n\n{{3:1:0601}}And to think, I even saved up all my\nrupees as an offering for the {{0:3:0200}}Great Fairy{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B0C}}Ne kadar çabalarsam çabalayayım o\nkuleye asla tırmanamayacağımı biliyorum.{{5:1}}\n\n{{3:1:0601}}Halbuki {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} adak olarak sunmak\niçin bütün rupilerimi biriktirmiştim."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0101}}But you...{{5:1}} You look like you could climb\nthat tower without breaking a sweat!{{5:1}}{{0:4}}{{3:1:0601}}Would you be willing to make an offering\nof rupees to the {{0:3:0200}}Great Fairy{{0:3:FFFF}} on my\nbehalf?{{1:4:000001000001}}",
+      "tr": "{{3:1:0101}}Ama sen...{{5:1}} Sen ter bile dökmeden o\nkuleye tırmanabilecek birine benziyorsun!{{5:1}}{{0:4}}{{3:1:0601}}Benim adıma {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} rupi adağı\nsunmayı kabul eder misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll do it!",
+      "tr": "Yaparım!"
+    },
+    {
+      "label": "0001",
+      "en": "I'll have to pass.",
+      "tr": "Pas geçeceğim."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:070A}}Oh, thank you!{{5:0}} Here, take the {{0:3:0000}}500\nrupees {{0:3:FFFF}}I saved up. It's my life savings!",
+      "tr": "{{3:1:070A}}Ah, çok teşekkür ederim!{{5:0}} Al bakalım,\nbiriktirdiğim {{0:3:0000}}500 rupiyi{{0:3:FFFF}} al. Hayatım\nboyunca yaptığım tüm birikimim bu!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{0:2:5000}}{{3:1:0201}}{{0:3:0300}}So please don't just go running off with it, OK?{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0201}}{{0:3:0300}}O yüzden lütfen parayı alıp tüymeye kalkma, tamam mı?{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:090C}}You really won't help?{{5:0}} That's too bad,\nbut I guess I can't blame you...{{0:4}}{{3:1:0601}}I'll be here if you change your mind.\nSo come talk if you want to help me\nout later!",
+      "tr": "{{3:1:090C}}Gerçekten yardım etmeyecek misin?{{5:0}} Yazık\noldu ama seni de suçlayamam sanırım...{{0:4}}{{3:1:0601}}Fikrini değiştirirsen ben buradayım.\nDaha sonra yardım etmek istersen gel\nkonuşalım!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0100}}Ah, it's you!{{5:0}} Did you change your mind\nabout making an offering to the {{0:3:0200}}Great\nFairy {{0:3:FFFF}}on my behalf?{{1:4:000001000001}}",
+      "tr": "{{3:1:0100}}Aa, sensin!{{5:0}} Benim adıma {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}}\nadak sunma konusunda fikrini değiştirdin\nmi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0604}}{{0:3:0000}}The shadow of the tower just beyond the{{0:3:FFFF}}\n{{0:3:0200}}Tabantha Great Bridge {{0:3:FFFF}}will point to the\n{{0:3:0200}}Great Fairy{{0:3:FFFF}}'s fountain in the afternoon.\nIt'll be pretty hard to see the shadow in\nthis rain...\n\nBut still, I'm counting on you to make\nthat offering to the {{0:3:0200}}Great Fairy{{0:3:FFFF}}!",
+      "tr": "{{3:1:0604}}{{0:3:0200}}Büyük Tabantha Köprüsü'nün{{0:3:FFFF}} {{0:3:0000}}hemen\nötesindeki kulenin gölgesi{{0:3:FFFF}}, öğleden\nsonra {{0:3:0200}}Büyük Peri{{0:3:FFFF}} pınarını gösterecek.\nBu yağmurda gölgeyi seçmek epey zor\nolacak gerçi...\n\nYine de o adağı {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}}\nulaştıracağına güveniyorum!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0604}}{{0:3:0000}}The shadow of the tower just beyond the{{0:3:FFFF}}\n{{0:3:0200}}Tabantha Great Bridge {{0:3:FFFF}}will point to the\n{{0:3:0200}}Great Fairy{{0:3:FFFF}}'s fountain in the afternoon.\nThat's all the information the rumor has\nto offer.{{5:1}} I'm counting on you to make\nan offering to the {{0:3:0200}}Great Fairy{{0:3:FFFF}}!",
+      "tr": "{{3:1:0604}}{{0:3:0200}}Büyük Tabantha Köprüsü'nün{{0:3:FFFF}} {{0:3:0000}}hemen\nötesindeki kulenin gölgesi{{0:3:FFFF}}, öğleden\nsonra {{0:3:0200}}Büyük Peri{{0:3:FFFF}} pınarını gösterecek.\nSöylentide geçen bütün bilgi bundan\nibaret.{{5:1}} {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} adağımı sunman\nkonusunda sana güveniyorum!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:070B}}Hey, it's you!{{5:1}} Did you give the {{0:3:0200}}Great\nFairy {{0:3:FFFF}}an {{0:3:0000}}offering{{0:3:FFFF}}?{{1:10:020001CD}}",
+      "tr": "{{3:1:070B}}Hey, sensin!{{5:1}} {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} {{0:3:0000}}adağı{{0:3:FFFF}} verdin\nmi?{{1:10:020001CD}}"
+    },
+    {
+      "label": "0002",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:010A}}All right! Thank you! Looks like asking\nyou was a good call after all.\n\n{{3:1:0B01}}So that means you met the {{0:3:0200}}Great Fairy{{0:3:FFFF}},\nhuh? Man, I'm so jealous...\n\n{{3:1:0109}}But hey, at least you got to meet her!\nAnd that means, technically, I got to\nmake my offering to the {{0:3:0200}}Great Fairy{{0:3:FFFF}}!\nI can't thank you enough!{{1:10:030001CD}}",
+      "tr": "{{3:1:010A}}Harika! Teşekkür ederim! Görünüşe göre\nsenden istemekle çok doğru bir karar\nvermişim.\n{{3:1:0B01}}Yani {{0:3:0200}}Büyük Peri{{0:3:FFFF}} ile tanıştın, öyle mi?\nVay be, öyle kıskandım ki...\n\n{{3:1:0109}}Olsun, en azından sen onunla tanışabildin!\nBu da teknik olarak {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} kendi\nadağımı sunabildiğim anlamına gelir!\nSana ne kadar teşekkür etsem az!{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:010A}}All right! Thank you! Looks like asking\nyou was a good call after all.\n\n{{3:1:0B01}}So that means you met the {{0:3:0200}}Great Fairy{{0:3:FFFF}},\nhuh? Man, I'm so jealous...\n\n{{3:1:0109}}But hey, at least you got to meet her!\nAnd that means, technically, I got to\nmake my offering to the {{0:3:0200}}Great Fairy{{0:3:FFFF}}!\nI can't thank you enough!",
+      "tr": "{{3:1:010A}}Harika! Teşekkür ederim! Görünüşe göre\nsenden istemekle çok doğru bir karar\nvermişim.\n{{3:1:0B01}}Yani {{0:3:0200}}Büyük Peri{{0:3:FFFF}} ile tanıştın, öyle mi?\nVay be, öyle kıskandım ki...\n\n{{3:1:0109}}Olsun, en azından sen onunla tanışabildin!\nBu da teknik olarak {{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} kendi\nadağımı sunabildiğim anlamına gelir!\nSana ne kadar teşekkür etsem az!"
+    },
+    {
+      "label": "0003",
+      "en": "Forgetting something?",
+      "tr": "Bir şey unutmadın mı?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0501}}Huh? Um, no, I don't think so...{{5:2}} Wait,\nwhat?{{5:0}} You aren't trying to tell me you\nwant a reward, are you?\n{{3:1:080E}}You got to see the {{0:3:0200}}Great Fairy{{0:3:FFFF}} thanks to\nmy tip, didn't you?{{5:1}} And now you're\nasking for more?!\n{{3:1:0B01}}Ahh, {{0:3:0200}}Great Fairy{{0:3:FFFF}}...{{5:1}} Even if it's just in my\ndreams, won't you appear before me?",
+      "tr": "{{3:1:0501}}Hı? Şey, hayır, sanmıyorum...{{5:2}} Dur, ne?{{5:0}}\nYoksa benden bir de ödül istediğini mi\nsöylemeye çalışıyorsun?\n{{3:1:080E}}Benim verdiğim tüyo sayesinde {{0:3:0200}}Büyük\nPeri'yi{{0:3:FFFF}} görebildin, değil mi?{{5:1}} Üstüne\nbir de fazlasını mı istiyorsun?!\n{{3:1:0B01}}Ahh, {{0:3:0200}}Büyük Peri{{0:3:FFFF}}...{{5:1}} Sadece rüyalarımda\nbile olsa bana görünmez misin?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{0:2:5000}}{{3:1:0B00}}Ahh...{{5:0}} {{0:3:0200}}Great Fairy{{0:3:FFFF}}...{{5:1}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Ahh...{{5:0}} {{0:3:0200}}Büyük Peri{{0:3:FFFF}}...{{5:1}}{{0:2:6400}}"
+    },
+    {
+      "label": "Near00",
+      "en": "Great Fairy...",
+      "tr": "Büyük Peri..."
+    },
+    {
+      "label": "Near01",
+      "en": "The Great Fairy's fountain.",
+      "tr": "Büyük Peri pınarı."
+    }
+  ]
+}

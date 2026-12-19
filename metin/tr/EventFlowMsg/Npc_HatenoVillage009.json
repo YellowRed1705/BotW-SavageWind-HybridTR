@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage009.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Zzz... Zzzmmm...",
+      "tr": "Zzz... Zzzmmm..."
+    },
+    {
+      "label": "near01",
+      "en": "Heyyyy!",
+      "tr": "Heeey!"
+    },
+    {
+      "label": "near02",
+      "en": "Let's see...",
+      "tr": "Bakalım..."
+    },
+    {
+      "label": "near03",
+      "en": "Whew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "near04",
+      "en": "Haah...",
+      "tr": "Haah..."
+    },
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Aynen öyle."
+    },
+    {
+      "label": "0002",
+      "en": "My mistake.",
+      "tr": "Yanlış oldu."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:060C}}OK, OK, I've got this. Greeting time.\nYou're a customer, right?{{1:8:FFFF0000FFFF000000000000020000000003}}",
+      "tr": "{{3:1:060C}}Tamam, tamam, bende bu iş. Karşılama\nvakti. Müşterisin, değil mi?{{1:8:FFFF0000FFFF000000000000020000000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}I don't know about any mistake,{{5:0}} but if\nyou don't need anything, move on, OK?\nI've got greeting to do.",
+      "tr": "{{3:1:0001}}Ne yanlışlığı bilmiyorum ama{{5:0}} bir şeye ihtiyacın\nyoksa devam et, olur mu? Yapacak\nkarşılama işim var."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0903}}HON, IT'S A CUSTOMERRRR! {{5:0}}\nLooks like he's hungry to have his\nclothes {{0:3:0200}}dyed{{0:3:FFFF}}!{{5:0}} I'll leave it to you!",
+      "tr": "{{3:1:0903}}HAYATIM, MÜŞTERİ GELDİİİİ! {{5:0}}\nGörünüşe göre kıyafetlerini {{0:3:0200}}boyatmaya{{0:3:FFFF}} can\natıyor!{{5:0}} Sana bırakıyorum!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}SNRRRRHH...",
+      "tr": "{{3:1:0021}}HOOOORRRHH..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0021}}Snrrk... {{5:2}}Gotta greet better... {{5:0}}Mmmmmh...{{5:1}}\n\n\nGotta make the hubby proud... {{5:0}}\nMore enthusiasmmmmm...",
+      "tr": "{{3:1:0021}}Hırrk... {{5:2}}Daha iyi karşılamalıyım... {{5:0}}Mmmmmh...{{5:1}}\n\n\nKocacığımı gururlandırmalıyım... {{5:0}}\nDaha çok coşkuuuuu..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}Hey, that {{0:3:0200}}blue flame {{0:3:FFFF}}belongs to \n{{0:3:0200}}Grandma Purah{{0:3:FFFF}}, right?",
+      "tr": "{{3:1:0006}}Hey, o {{0:3:0200}}Mavi Alev{{0:3:FFFF}}, {{0:3:0200}}Purah Nine'ye{{0:3:FFFF}} ait,\ndeğil mi?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}Mmm, that {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} Grandma Purah\nused to carry it around all the time \nback in the day.",
+      "tr": "{{3:1:0004}}Hım, o {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}} Purah Nine eskiden\nonu hep yanında gezdirirdi."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0612}}Yeah, yeah, you're a customer. I get it.",
+      "tr": "{{3:1:0612}}Evet, evet, müşterisin. Anladım."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Yeah, yeah. OK.{{5:0}} See you later...",
+      "tr": "{{3:1:0000}}İyi, peki. Tamam.{{5:0}} Sonra görüşürüz..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}If you want to get your clothes dyed,\npop inside and talk to my husband.{{5:1}} \nTrust me, you can't miss him.",
+      "tr": "{{3:1:0000}}Kıyafetlerini boyatmak istiyorsan içeri girip\nkocamla konuş.{{5:1}} İnan bana, onu fark\netmemen imkansız."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Yup! {{5:0}}Today's greeting work is done!{{5:1}}\nAnd I've got to say—I NAILED it.\nCompletely pro greeting!",
+      "tr": "{{3:1:0000}}Evet! {{5:0}}Bugünkü karşılama mesaisi bitti!{{5:1}}\nŞunu da söylemeden geçemeyeceğim; DÖKTÜRDÜM.\nTam bir profesyonel karşılamasıydı!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}I'm done greeting for the day!{{5:1}}\nTalk to the boss.",
+      "tr": "{{3:1:0000}}Bugünlük karşılama işini kapattım!{{5:1}}\nPatronla konuş."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0612}}Job's not always easy, but do I care?{{5:1}}\nNot even weather like this can stop my\ngreetings from ringing out!",
+      "tr": "{{3:1:0612}}İşim her zaman kolay değil ama umurumda mı?{{5:1}}\nBöyle bir hava bile sesimin yankılanmasını\ndurduramaz!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0612}}I'm the hardest working greeter there is.{{5:1}}\nThough it hardly seems like work when\nthe weather's so nice...",
+      "tr": "{{3:1:0612}}Benden çalışkan karşılamacı bulamazsın.{{5:1}}\nGerçi hava böyle güzel olunca insana pek\niş gibi de gelmiyor..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0006}}That's the {{0:3:0200}}director's blue flame{{0:3:FFFF}}...\n\n\nShouldn't you take it up to the \n{{0:3:0200}}research center{{0:3:FFFF}} right away?{{5:2}}\n\nUnless you don't want to. In which case,\nwhatever, I guess.",
+      "tr": "{{3:1:0006}}Bu {{0:3:0200}}müdürün Mavi Alev'i{{0:3:FFFF}}...\n\n\nOnu hemen {{0:3:0200}}araştırma merkezine{{0:3:FFFF}}\ngötürmen gerekmiyor mu?{{5:2}}\n\nTabii canın istemiyorsa ayrı. O zaman da\nne halin varsa gör derim."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0004}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} The {{0:3:0200}}director {{0:3:FFFF}}used\nto carry it around all the time.",
+      "tr": "{{3:1:0004}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}} {{0:3:0200}}Müdür{{0:3:FFFF}} eskiden onu hep\nyanında taşırdı."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0601}}You know, I haven't seen the director\ncome down to the village recently.{{5:0}}\nI wonder what that's all about.",
+      "tr": "{{3:1:0601}}Biliyor musun, son zamanlarda müdürün\nköye indiğini hiç görmedim.{{5:0}}\nAcaba ne işler dönüyor."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/NPC_artist_000.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0013}}Oh! You're the guy who found the\n{{0:3:0200}}Great Fairy Fountain{{0:3:FFFF}}!{{5:1}} Funny running\ninto you here. Are you traveling too?\nI've traveled all over the world,\nso I'm happy to tell you about\nnew places, if you want.",
+      "tr": "{{3:1:0013}}Ah! Sen {{0:3:0200}}Büyük Peri Pınarı'nı{{0:3:FFFF}} bulan\nkişisin!{{5:1}} Burada karşılaşmamız ne hoş.\nSen de mi seyahat ediyorsun?\nDünyanın dört bir yanını gezdim, istersen\nsana yeni yerler hakkında bilgi\nverebilirim."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0102}}Hey! We meet again. Are you out\ntraveling as well?\n\nI've traveled all over the world,\nso I'm happy to tell you about\nnew places, if you want.",
+      "tr": "{{3:1:0102}}Hey! Yine karşılaştık. Sen de mi\nyolculuğa çıktın?\n\nDünyanın dört bir yanını gezdim, istersen\nsana yeni yerler hakkında bilgi\nverebilirim."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}If you have a picture to show me,\nlet's see it already!{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Bana göstereceğin bir resim varsa\nhadi çıkar da görelim!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Check out my album.",
+      "tr": "Albümüme bir bak."
+    },
+    {
+      "label": "0001",
+      "en": "Nope.",
+      "tr": "Yok."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0001}}I see.{{5:0}} Well, if you ever need my help,\nthe offer stands. After all, you helped\nme out a great deal!",
+      "tr": "{{3:1:0001}}Anlıyorum.{{5:0}} Ne zaman yardıma ihtiyacın\nolursa teklifim hep geçerli. Ne de olsa\nbana çok büyük iyilik yaptın!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}Hey! It's you! Did you come by to show\nme that fabulous picture again?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Hey! Sensin! Bana o harika resmi\ntekrar göstermeye mi geldin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0013}}Hm? And you are?{{5:1}} Sorry, but...\nare you traveling too?\n\nI'm a painter, you see. I'm traveling the\nworld in search of beautiful scenery.\n\n{{4:1:02CD}}They say the most beautiful spots in\nthe world are these places called\n{{0:3:0000}}Great Fairy Fountains{{0:3:FFFF}}.\nNot only are they incredibly beautiful,\nbut they supposedly can grant people\nsome kind of strange power...\n{{3:1:0510}}Sadly, I've yet to find one.{{0:4}}{{3:1:0001}}But I heard a rumor recently that there's\none near Kakariko Village!\n\n{{3:1:0B01}}Kakariko Village is my hometown.\nPerhaps it's time for a visit...",
+      "tr": "{{3:1:0013}}Hım? Ya sen kimsin?{{5:1}} Kusura bakma ama...\nsen de mi gezginsin?\n\nBen bir ressamım. Güzel manzaralar\narayarak dünyayı dolaşıyorum.\n\n{{4:1:02CD}}Dünyadaki en güzel yerlerin {{0:3:0000}}Büyük Peri\nPınarları{{0:3:FFFF}} olduğunu söylüyorlar.\n\nSadece akıl almaz derecede güzel olmakla\nkalmıyor, insanlara tuhaf bir güç de\nbahşedebiliyorlarmış...\n{{3:1:0510}}Ne yazık ki henüz birini bulamadım.{{0:4}}{{3:1:0001}}Ama geçenlerde Kakariko Köyü yakınlarında\nbir tane olduğuna dair bir söylenti duydum!\n\n{{3:1:0B01}}Kakariko Köyü benim memleketim.\nBelki de uğrama vakti gelmiştir..."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0B00}}A {{0:3:0000}}Great Fairy Fountain {{0:3:FFFF}}near\nKakariko Village...{{5:1}} Could the rumor\nbe true?",
+      "tr": "{{3:1:0B00}}Kakariko Köyü yakınlarında bir {{0:3:0000}}Büyük\nPeri Pınarı{{0:3:FFFF}}...{{5:1}} Acaba bu söylenti\ndoğru olabilir mi?"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0013}}Hm? {{5:0}}You...{{5:1}} I'm sorry, but have we met\nsomewhere before?\n\nWell, it's not important. {{5:0}}Have you ever\nheard of a {{0:3:0000}}Great Fairy Fountain{{0:3:FFFF}}?\n\n{{4:1:02CD}}They say {{0:3:0000}}Great Fairy Fountains{{0:3:FFFF}} are\nsome of the most beautiful places\nin the world!\nNot only are they incredibly gorgeous,\nbut they can supposedly grant people\nsome kind of strange power...\n{{3:1:0510}}Sadly, I've yet to find one.{{0:4}}{{3:1:0001}}But I heard a rumor recently that there's\none near Kakariko Village!\n\n{{3:1:0B01}}Kakariko Village is my hometown.\nPerhaps it's time for a visit...",
+      "tr": "{{3:1:0013}}Hım? {{5:0}}Sen...{{5:1}} Kusura bakma ama daha\nönce bir yerde karşılaşmış mıydık?\n\nNeyse, önemi yok. {{5:0}}Hiç {{0:3:0000}}Büyük Peri\nPınarı{{0:3:FFFF}} diye bir yer duydun mu?\n\n{{4:1:02CD}}{{0:3:0000}}Büyük Peri Pınarları'nın{{0:3:FFFF}} dünyadaki\nen güzel yerlerden bazıları olduğunu\nsöylüyorlar!\nSadece inanılmaz derecede görkemli\nolmakla kalmıyor, insanlara tuhaf bir\ngüç de bahşedebiliyorlarmış...\n{{3:1:0510}}Ne yazık ki henüz birini bulamadım.{{0:4}}{{3:1:0001}}Ama geçenlerde Kakariko Köyü yakınlarında\nbir tane olduğuna dair bir söylenti duydum!\n\n{{3:1:0B01}}Kakariko Köyü benim memleketim.\nBelki de uğrama vakti gelmiştir..."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B04}}Wow... What a dignified structure!{{5:1}}\nHow does nature create such\nmagnificence?",
+      "tr": "{{3:1:0B04}}Vay canına... Ne heybetli bir yapı!{{5:1}}\nDoğa böylesine bir ihtişamı nasıl\nyaratabiliyor?"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B06}}Hmm... This picture shows {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}\nin the distance.\n\n{{3:1:0001}}They say there used to be a stage where\nknighting ceremonies were performed,\njust south of {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.\nIt's in ruins now, but...{{5:0}}I'm pretty certain\nthat's what's in this picture.",
+      "tr": "{{3:1:0B06}}Hım... Bu resimde uzakta {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}}\ngörünüyor.\n\n{{3:1:0001}}{{0:3:0200}}Hyrule Kalesi'nin{{0:3:FFFF}} hemen güneyinde,\neskiden şövalyelik törenlerinin yapıldığı\nbir sahne varmış.\nŞimdi harabeye dönmüş ama...{{5:0}} resimdeki\nyerin orası olduğundan neredeyse eminim."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B10}}However...{{5:0}}that area is extremely\ndangerous. If you're planning on\ngoing there, please be careful.",
+      "tr": "{{3:1:0B10}}Ancak...{{5:0}} o bölge son derece tehlikeli.\nOraya gitmeyi planlıyorsan lütfen çok\ndikkatli ol."
+    }
+  ]
+}

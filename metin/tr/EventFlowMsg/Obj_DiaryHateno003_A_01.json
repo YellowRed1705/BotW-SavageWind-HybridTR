@@ -1,0 +1,45 @@
+{
+  "file": "EventFlowMsg/Obj_DiaryHateno003_A_01.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Mushroom risotto.",
+      "tr": "Mantarlı risotto."
+    },
+    {
+      "label": "0001",
+      "en": "Poultry pilaf.",
+      "tr": "Kümes hayvanlı pilav."
+    },
+    {
+      "label": "0002",
+      "en": "Egg pudding.",
+      "tr": "Yumurtalı puding."
+    },
+    {
+      "label": "0003",
+      "en": "Close book.",
+      "tr": "Kitabı kapat."
+    },
+    {
+      "label": "talk00",
+      "en": "Ivee's Recipe Book{{1:6:00000100020003000003}}",
+      "tr": "Ivee'nin Tarif Defteri{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "Today's Recipe:\n{{0:3:0200}}Mushroom Risotto{{0:3:FFFF}}\nIngredients:\n{{0:3:0200}}Hylian Rice{{0:3:FFFF}} (one bundle)\n{{0:3:0200}}Goat Butter{{0:3:FFFF}} (one serving)\n{{0:3:0200}}Hylian Shrooms{{0:3:FFFF}} (approximately a few)\n{{0:3:0200}}Rock Salt {{0:3:FFFF}}(exactly \"a little\")\nNote: Use a {{0:3:0200}}hearty salmon{{0:3:FFFF}} instead of\n{{0:3:0200}}Hylian shrooms {{0:3:FFFF}}for a fish-lover's dish!{{1:6:00000100020003000003}}",
+      "tr": "Günün Tarifi:\n{{0:3:0200}}Mantarlı Risotto{{0:3:FFFF}}\nMalzemeler:\n{{0:3:0200}}Hylian Pirinci{{0:3:FFFF}} (bir demet)\n{{0:3:0200}}Keçi Tereyağı{{0:3:FFFF}} (bir porsiyon)\n{{0:3:0200}}Hylian Mantarı{{0:3:FFFF}} (yaklaşık birkaç adet)\n{{0:3:0200}}Kaya Tuzu{{0:3:FFFF}} (tam olarak \"bir tutam\")\nNot: Balık severlere özel bir yemek için\n{{0:3:0200}}Hylian mantarı{{0:3:FFFF}} yerine {{0:3:0200}}doyurucu somon{{0:3:FFFF}} kullanın!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "Today's Recipe:\n{{0:3:0200}}Poultry Pilaf{{0:3:FFFF}}\nIngredients:\n{{0:3:0200}}Raw Bird Drumstick {{0:3:FFFF}}(just toss a few in)\n{{0:3:0200}}Raw Bird Drumstick {{0:3:FFFF}}(actually, a few more)\n{{0:3:0200}}Goat Butter {{0:3:FFFF}}(measure out \"a little\")\n{{0:3:0200}}Hylian Rice {{0:3:FFFF}}(one \"suitable amount\")\n{{0:3:0200}}Bird Eggs {{0:3:FFFF}}(a few should be fine)\n\nNote: Inaccurate measurements only\nmake the dish more de-lish!{{1:6:00000100020003000003}}",
+      "tr": "Günün Tarifi:\n{{0:3:0200}}Kümes Hayvanlı Pilav{{0:3:FFFF}}\nMalzemeler:\n{{0:3:0200}}Çiğ Kuş Budu{{0:3:FFFF}} (içine birkaç tane atıverin)\n{{0:3:0200}}Çiğ Kuş Budu{{0:3:FFFF}} (hatta birkaç tane daha)\n{{0:3:0200}}Keçi Tereyağı{{0:3:FFFF}} (\"birazcık\" ölçüp koyun)\n{{0:3:0200}}Hylian Pirinci{{0:3:FFFF}} (\"yeteri kadar\")\n{{0:3:0200}}Kuş Yumurtası{{0:3:FFFF}} (birkaç tane iş görür)\n\nNot: Göz kararı ölçüler yemeğin lezzetine\nlezzet katar!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk03",
+      "en": "Today's Recipe:\n{{0:3:0200}}Egg Pudding{{0:3:FFFF}}\nIngredients:\n{{0:3:0200}}Bird Eggs{{0:3:FFFF}} (a few should do)\n{{0:3:0200}}Fresh Milk{{0:3:FFFF}} (a few bottles)\n{{0:3:0200}}Cane Sugar {{0:3:FFFF}}(let's say...several servings)\nNote: {{0:3:0200}}Cane sugar {{0:3:FFFF}}can be tough to come\nby, but the dish will fail without it.{{1:6:00000100020003000003}}",
+      "tr": "Günün Tarifi:\n{{0:3:0200}}Yumurtalı Puding{{0:3:FFFF}}\nMalzemeler:\n{{0:3:0200}}Kuş Yumurtası{{0:3:FFFF}} (birkaç tane yeterli)\n{{0:3:0200}}Taze Süt{{0:3:FFFF}} (birkaç şişe)\n{{0:3:0200}}Kamış Şekeri{{0:3:FFFF}} (diyelim ki... birkaç porsiyon)\nNot: {{0:3:0200}}Kamış şekeri{{0:3:FFFF}} bulmak zor olabilir\nama onsuz bu tatlı asla tutmaz.{{1:6:00000100020003000003}}"
+    }
+  ]
+}

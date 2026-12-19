@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Obj_DiaryRito001_A_01.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Apple pie.",
+      "tr": "Elmalı turta."
+    },
+    {
+      "label": "0001",
+      "en": "Nutcake.",
+      "tr": "Kuruyemişli kek."
+    },
+    {
+      "label": "0002",
+      "en": "Fried bananas.",
+      "tr": "Kızarmış muz."
+    },
+    {
+      "label": "0003",
+      "en": "Close book.",
+      "tr": "Kitabı kapat."
+    },
+    {
+      "label": "talk00",
+      "en": "Misa's Recipe Book{{1:6:00000100020003000003}}",
+      "tr": "Misa'nın Tarif Kitabı{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "First, you'll want to buy {{0:3:0200}}Tabantha wheat{{0:3:FFFF}},\n{{0:3:0200}}goat butter{{0:3:FFFF}}, and {{0:3:0200}}cane sugar{{0:3:FFFF}} here at the\n{{0:3:0200}}Slippery Falcon{{0:3:FFFF}}.",
+      "tr": "Öncelikle burada, {{0:3:0200}}Kıvrak Şahin'de{{0:3:FFFF}}\n{{0:3:0200}}Tabantha buğdayı{{0:3:FFFF}}, {{0:3:0200}}keçi tereyağı{{0:3:FFFF}} ve\n{{0:3:0200}}kamış şekeri{{0:3:FFFF}} almalısın."
+    },
+    {
+      "label": "talk02",
+      "en": "Cook those ingredients with an {{0:3:0200}}apple{{0:3:FFFF}}\nuntil the crust is a flaky golden brown\nand the insides are gooey and delicious.\nAnd for an added kick, try substituting\nthe apple with something else!",
+      "tr": "Bu malzemeleri bir {{0:3:0200}}elmayla{{0:3:FFFF}} birlikte,\nhamuru çıtır çıtır kızarıp içi akışkan ve\nlezzetli olana kadar pişir.\nFarklı bir tat ararsan elma yerine başka\nbir şey koymayı da dene!"
+    },
+    {
+      "label": "talk04",
+      "en": "Toss these ingredients in a pot alongside\nthe nuts of your choice to make a tasty\n{{0:3:0200}}nutcake{{0:3:FFFF}}! I prefer {{0:3:0200}}acorns {{0:3:FFFF}}myself.",
+      "tr": "Lezzetli bir {{0:3:0200}}kuruyemişli kek{{0:3:FFFF}} için bu\nmalzemeleri seçtiğin kuruyemişlerle\nkazana at! Ben {{0:3:0200}}meşe palamudu{{0:3:FFFF}} severim."
+    },
+    {
+      "label": "talk05",
+      "en": "First, you'll want to buy {{0:3:0200}}Tabantha wheat{{0:3:FFFF}}\nand {{0:3:0200}}cane sugar{{0:3:FFFF}} here at the\n{{0:3:0200}}Slippery Falcon{{0:3:FFFF}}!",
+      "tr": "Öncelikle burada, {{0:3:0200}}Kıvrak Şahin'de{{0:3:FFFF}}\n{{0:3:0200}}Tabantha buğdayı{{0:3:FFFF}} ve {{0:3:0200}}kamış şekeri{{0:3:FFFF}}\nalmalısın!"
+    },
+    {
+      "label": "talk06",
+      "en": "Then, just fry those up alongside some\n{{0:3:0200}}mighty bananas{{0:3:FFFF}}! {{0:3:0200}}Mighty bananas {{0:3:FFFF}}are rare\nin these parts, but this dish is worth it!",
+      "tr": "Sonra bunları biraz {{0:3:0200}}güçlü muzla{{0:3:FFFF}} birlikte\nkızart! {{0:3:0200}}Güçlü muz{{0:3:FFFF}} buralarda nadir bulunur\nama bu tatlıya kesinlikle değer!"
+    }
+  ]
+}

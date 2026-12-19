@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_oasis042.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis042_003",
+      "en": "{{3:1:001B}}Sav'otta!{{5:2}}",
+      "tr": "{{3:1:001B}}Sav'otta!{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis042_004",
+      "en": "{{3:1:001C}}Sav'aaq!{{5:2}}",
+      "tr": "{{3:1:001C}}Sav'aaq!{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis042_005",
+      "en": "{{3:1:001D}}Sav'saaba!{{5:2}}",
+      "tr": "{{3:1:001D}}Sav'saaba!{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis042_001",
+      "en": "{{3:1:0006}}What are you doing here, outsider?!\nThis is the barracks for Gerudo soldiers!\n\nWe're on high alert right now. If you\nwant to do some sightseeing, go\ncheck out the market instead!{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Burada ne işin var, yabancı?!\nBurası Gerudo askerlerinin kışlası!\n\nŞu an yüksek alarmdayız. Gezip tozmak\nistiyorsan bunun yerine pazara git!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What happened?",
+      "tr": "Ne oldu?"
+    },
+    {
+      "label": "0001",
+      "en": "Understood.",
+      "tr": "Anlaşıldı."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0004}}Well, you see...\n\n\n{{3:1:0800}}Wait, why would I tell an outsider like\nyou about important matters involving\nthe security of our people?!\n{{3:1:0000}}If you had permission from {{0:3:0200}}Captain\nTeake{{0:3:FFFF}}, that'd be a different story...",
+      "tr": "{{3:1:0004}}Şey, şöyle ki...\n\n\n{{3:1:0800}}Dur bir dakika, halkımızın güvenliğini\nilgilendiren önemli meseleleri senin gibi\nbir yabancıya niye anlatayım?!\n{{3:1:0000}}{{0:3:0200}}Yüzbaşı Teake'nin{{0:3:FFFF}} izni olsaydı başka..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}If you understood, then hurry on up\nand get a move on!",
+      "tr": "{{3:1:0004}}Anladıysan oyalanma da yoluna devam et!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}You should use your reward from earlier\nand enjoy what our town has to offer.",
+      "tr": "{{3:1:0700}}Az önceki ödülünü harca da kasabamızın\nsunduğu güzelliklerin tadını çıkar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0709}}I may have dismissed you too hastily\nbefore. You have many promising\nqualities...",
+      "tr": "{{3:1:0709}}Seni daha önce fazla çabuk küçümsemiş\nolabilirim. Çok umut vadeden yönlerin\nvar..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0700}}Barta let me know how helpful you've\nbeen.\n\nHowever... Despite the thieves having\nbeen defeated, we can't afford to let our\nguard down, even for a moment.\nWe've got to make sure that something\nlike that theft never, ever happens again!",
+      "tr": "{{3:1:0700}}Barta ne kadar yardımcı olduğunu anlattı.\n\n\nFakat... Hırsızlar alt edilmiş olsa da\nbir an olsun gardımızı indiremeyiz.\n\nBöyle bir hırsızlığın bir daha asla\nyaşanmaması için gözümüzü dört açmalıyız!"
+    },
+    {
+      "label": "Raimei_CK_001",
+      "en": "{{3:1:0A00}}Whoa!{{5:2}} Isn't that the {{0:3:0200}}Thunder Helm{{0:3:FFFF}}?!\nI thought that was only for the chief...\n\n{{3:1:0900}}Hrmph...{{5:2}} If it weren't for the others, I\nwould have been the one to track down\nthe thieves and hang out with the chief.\n{{3:1:0000}}Although...{{5:1}} I've been working with\neveryone for quite a while, and I only\njust realized...\nThe worse I am at my job, the more the\nothers will take care of me. And I kind of\nlike that.\n{{3:1:0510}}But that doesn't make me look all that\ngood, so I can kiss any hope of a\npromotion sav'orq while they're around.",
+      "tr": "{{3:1:0A00}}Vay canına!{{5:2}} O {{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}}\ndeğil mi?! Ben onu sadece şef takar\nsanıyordum...\n{{3:1:0900}}Hıh...{{5:2}} Diğerleri olmasaydı hırsızların\nizini süren ve şefle vakit geçiren ben\nolurdum.\n{{3:1:0000}}Gerçi...{{5:1}} Epeydir herkesle birlikte\nçalışıyorum ve yeni fark ettim ki...\n\nİşimde ne kadar kötüysem diğerleri\nbenimle o kadar çok ilgileniyor.\nBu da hoşuma gitmiyor değil.\n{{3:1:0510}}Ama pek iyi bir izlenim bırakmıyor,\nyani onlar buradayken terfi umuduma\nsav'orq diyebilirim."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Calm down!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Ack! What?!",
+      "tr": "Aaa! Ne?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "C-cut it out!",
+      "tr": "K-kes şunu!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Nwaaaah!",
+      "tr": "Vaaay!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "S-stop it!",
+      "tr": "D-dur!"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "file": "EventFlowMsg/Npc_Road_037.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:010B}}Wow, you're strong!",
+      "tr": "{{3:1:010B}}Vay canına, çok güçlüsün!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}Thanks, fella!{{5:1}} I'm saved!",
+      "tr": "{{3:1:010B}}Sağ ol delikanlı!{{5:1}} Kurtuldum!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}Wow, you're really strong!{{5:1}}\nI'm saved!",
+      "tr": "{{3:1:010B}}Vay, gerçekten çok güçlüsün!{{5:1}}\nKurtuldum!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}I'm saved, all thanks to you!{{5:1}}\nReally, fella! Thanks!",
+      "tr": "{{3:1:010B}}Senin sayende kurtuldum!{{5:1}}\nGerçekten, delikanlı! Sağ ol!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:010B}}I owe you my life!",
+      "tr": "{{3:1:010B}}Sana hayatımı borçluyum!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:010B}}Wow, you're really strong!",
+      "tr": "{{3:1:010B}}Vay, gerçekten çok güçlüsün!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0311}}If you were tryin' to save me,\nyou're a little late...",
+      "tr": "{{3:1:0311}}Beni kurtarmaya çalışıyorduysan biraz\ngeç kaldın..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0311}}I've only ever used a shield for\n{{0:3:0000}}shield surfing{{0:3:FFFF}}...",
+      "tr": "{{3:1:0311}}Ben kalkanı sadece {{0:3:0000}}kalkan sörfü{{0:3:FFFF}}\niçin kullandım..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030C}}This is really gonna mess up my plans\nfor today.",
+      "tr": "{{3:1:030C}}Bugünkü planlarımı fena bozacak bu."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:030C}}I wish someone would take care of this\nfor me...",
+      "tr": "{{3:1:030C}}Keşke biri benim yerime şunu halletse..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}This is BAD! {{5:1}}A Guardian's comin'!",
+      "tr": "{{3:1:041F}}Bu KÖTÜ! {{5:1}}Bir Muhafız geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0109}}Here, take this. Really, it's yours!",
+      "tr": "{{3:1:0109}}Al, bu senin. Gerçekten, senin olsun!"
+    },
+    {
+      "label": "Near00",
+      "en": "Shield surfing...",
+      "tr": "Kalkan sörfü..."
+    },
+    {
+      "label": "Near02",
+      "en": "The Hebra Mountains...",
+      "tr": "Hebra Dağları..."
+    },
+    {
+      "label": "Near03",
+      "en": "Rito Village... The Rito...",
+      "tr": "Rito Köyü... Ritolar..."
+    },
+    {
+      "label": "Near04",
+      "en": "It's really comin' down...",
+      "tr": "Fena yağıyor..."
+    },
+    {
+      "label": "MSG_Taba_00",
+      "en": "{{3:1:0002}}Hey there, young fella!{{5:0}} A fan of shield\nsurfing, I take it? {{5:1}}As for me, I come to\n{{0:3:0200}}Snowfield Stable {{0:3:FFFF}}all the time.\nThe world of shield surfing is crazy,\nbut I can always count on this place\nto be...{{5:1}}stable.\n...Nothin'? {{5:1}}Not even a giggle?\n\n\n{{3:1:0106}}I guess that one fell flat.",
+      "tr": "{{3:1:0002}}Hey genç delikanlı!{{5:0}} Kalkan sörfü\nhayranısın sanırım? {{5:1}}Ben {{0:3:0200}}Kar Alanı\nAhırı'na{{0:3:FFFF}} hep gelirim.\nKalkan sörfü dünyası çılgındır ama bu\nyerin her zaman...{{5:1}} sağlam duracağına\ngüvenebilirim.\n...Hiç mi? {{5:1}}Ufak bir kıkırdama bile yok?\n\n\n{{3:1:0106}}Bu şaka tutmadı galiba."
+    },
+    {
+      "label": "MSG_Taba_00_1",
+      "en": "{{3:1:0004}}{{0:3:0000}}Shield surfing {{0:3:FFFF}}is a great sport, isn't it?{{5:1}}\nIt never minds losin'!\n\n{{3:1:0101}}...Don't tell me. {{5:1}}Was that one no\ngood either?",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Kalkan sörfü{{0:3:FFFF}} harika spor, değil mi?{{5:1}}\nKaymaya hiç itirazı olmaz!\n\n{{3:1:0101}}...Söyleme. {{5:1}}Bu da mı olmadı?"
+    },
+    {
+      "label": "MSG_Taba_01",
+      "en": "{{3:1:0006}}Oh, you're a swordsman, aren't ya?{{5:1}}\nThat must mean you use shields too.\n\n{{3:1:0101}}Heh.{{5:1}} I may not look the part, but I'm a\nfairly well-known {{0:3:0000}}shield surfer{{0:3:FFFF}}.\n\n{{3:1:0004}}Ah, that reminds me...{{5:0}} When I was about\nyour age, I saved a child who was lost\nin the {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.\nI tell ya what, fella. {{0:3:0000}}Shield surfing {{0:3:FFFF}}down\nthe mountain with that kid on my back\nwas tougher than I expected!",
+      "tr": "{{3:1:0006}}Aa, kılıç ustasısın demek?{{5:1}}\nO zaman kalkan da kullanıyorsundur.\n\n{{3:1:0101}}Heh.{{5:1}} Öyle görünmeyebilirim ama epey\ntanınmış bir {{0:3:0000}}kalkan sörfçüsüyüm{{0:3:FFFF}}.\n\n{{3:1:0004}}Ah, aklıma geldi...{{5:0}} Senin yaşlarındayken\n{{0:3:0200}}Hebra Dağları'nda{{0:3:FFFF}} kaybolmuş bir çocuğu\nkurtarmıştım.\nSana söyleyeyim delikanlı, sırtımda o\nçocukla dağdan {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} yaparak\ninmek sandığımdan zordu!"
+    },
+    {
+      "label": "MSG_Taba_01_1",
+      "en": "{{3:1:0004}}When I was about your age, I saved a\nchild lost in the {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.\n\nI tell ya what, fella. {{0:3:0000}}Shield surfing {{0:3:FFFF}}down\nthe mountain with that kid on my back\nwas tougher than I expected!",
+      "tr": "{{3:1:0004}}Senin yaşlarındayken {{0:3:0200}}Hebra Dağları'nda{{0:3:FFFF}}\nkaybolmuş bir çocuğu kurtarmıştım.\n\nSana söyleyeyim delikanlı, sırtımda o\nçocukla dağdan {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} yaparak\ninmek sandığımdan zordu!"
+    },
+    {
+      "label": "MSG_Taba_02",
+      "en": "{{3:1:0002}}Hey, fella!{{5:0}} Have you been {{0:3:0000}}shield surfing{{0:3:FFFF}}?\nI'm headin' to {{0:3:0200}}Snowfield Stable{{0:3:FFFF}} to do\nsumma that myself. \n{{3:1:0004}}This time I'd like to take a look at those\nbones on the {{0:3:0200}}Hebra North Summit{{0:3:FFFF}}.\n\nI really believe that any shield surfer who\ncatches a glimpse of those can't help\nbut be happy.",
+      "tr": "{{3:1:0002}}Hey delikanlı!{{5:0}} Hiç {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} yaptın\nmı? Ben de biraz yapmak için {{0:3:0200}}Kar Alanı\nAhırı'na{{0:3:FFFF}} gidiyorum.\n{{3:1:0004}}Bu sefer {{0:3:0200}}Hebra Kuzey Zirvesi'ndeki{{0:3:FFFF}} o\nkemiklere bir bakmak istiyorum.\n\nOnları göz ucuyla bile gören her kalkan\nsörfçüsünün mutlu olacağına inanıyorum."
+    },
+    {
+      "label": "MSG_Taba_02_1",
+      "en": "{{3:1:0004}}I wanna catch a glimpse of those\nbones rumored to be somewhere\nup on {{0:3:0200}}Hebra North Summit{{0:3:FFFF}}.\nAmong shield surfers, they're believed to\nbring happiness to anyone who sees 'em.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Hebra Kuzey Zirvesi'nde{{0:3:FFFF}} bir yerde olduğu\nsöylenen o kemikleri görmek istiyorum.\n\nKalkan sörfçüleri arasında onları görenin\nmutluluk bulacağına inanılır."
+    },
+    {
+      "label": "MSG_Taba_03",
+      "en": "{{3:1:0002}}What's the matter, fella?{{5:1}} Are ya worried\nabout me?\n\nWell, I'll be stayin' at {{0:3:0200}}Snowfield Stable{{0:3:FFFF}}\nthen headin' up the {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}\nfor some {{0:3:0000}}shield surfing{{0:3:FFFF}}.\n{{3:1:0104}}So how about it?{{5:1}} Care to hear stories\nof my glory days while we walk to the\nstables? {{5:2}}Heh, ya know ya do!",
+      "tr": "{{3:1:0002}}Ne oldu delikanlı?{{5:1}} Benim için mi\nendişelendin?\n\n{{0:3:0200}}Kar Alanı Ahırı'nda{{0:3:FFFF}} kalıp sonra biraz\n{{0:3:0000}}kalkan sörfü{{0:3:FFFF}} için {{0:3:0200}}Hebra Dağları'na{{0:3:FFFF}}\nçıkacağım.\n{{3:1:0104}}Ne dersin?{{5:1}} Ahıra yürürken eski şanlı\ngünlerimin hikayelerini dinlemek ister\nmisin? {{5:2}}Heh, istediğini biliyorum!"
+    },
+    {
+      "label": "MSG_Taba_03_1",
+      "en": "{{3:1:0004}}I like to stay at {{0:3:0200}}Snowfield Stable{{0:3:FFFF}} before\nI head up the {{0:3:0200}}Hebra Mountains {{0:3:FFFF}}for some\n{{0:3:0000}}shield surfing{{0:3:FFFF}}.\n{{3:1:0101}}So how about it? Care to take a\nwhack at shield surfing with me?{{5:2}}\nHeh, ya know ya do!",
+      "tr": "{{3:1:0004}}Biraz {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} için {{0:3:0200}}Hebra\nDağları'na{{0:3:FFFF}} çıkmadan önce {{0:3:0200}}Kar Alanı\nAhırı'nda{{0:3:FFFF}} kalmayı severim.\n{{3:1:0101}}Ne dersin? Benimle biraz kalkan sörfü\ndenemek ister misin?{{5:2}} Heh, istediğini\nbiliyorum!"
+    },
+    {
+      "label": "MSG_Taba_04",
+      "en": "{{3:1:0002}}Lemme guess, fella.{{5:1}} You're wonderin'\nwhat an attractive old guy like me is\ndoin' around these parts.\nWell, I'm stayin' at the {{0:3:0200}}Snowfield Stable{{0:3:FFFF}}\nand makin' preparations to head up to\nthe {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.\n{{3:1:0004}}I was told not to make light of the snowy\nmountains by a former {{0:3:0000}}shield-surfing{{0:3:FFFF}}\nchampion who lives up there.\nBehind all that flashy ridin' is lots of\nboring preparation... {{5:2}}She said somethin'\nalong those lines.\nIn any case, for now I guess I need to\nmake preparations for the cold.",
+      "tr": "{{3:1:0002}}Tahmin edeyim delikanlı.{{5:1}} Benim gibi\nyakışıklı bir ihtiyarın buralarda ne işi\nvar diye merak ediyorsun.\n{{0:3:0200}}Kar Alanı Ahırı'nda{{0:3:FFFF}} kalıp {{0:3:0200}}Hebra\nDağları'na{{0:3:FFFF}} çıkmak için hazırlık\nyapıyorum.\n{{3:1:0004}}Yukarıda yaşayan eski bir {{0:3:0000}}kalkan sörfü{{0:3:FFFF}}\nşampiyonu karlı dağları hafife almamamı\nsöyledi.\nO gösterişli kayışların ardında bir sürü\nsıkıcı hazırlık varmış... {{5:2}}Buna benzer\nbir şey dedi.\nHer neyse, şimdilik soğuğa karşı\nhazırlanmam gerek galiba."
+    },
+    {
+      "label": "MSG_Taba_04_1",
+      "en": "{{3:1:0004}}I'm stayin' at the {{0:3:0200}}Snowfield Stable {{0:3:FFFF}}here\nand makin' preparations to head up\nthe {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.\nI was told not to make light of the snowy\nmountains by a former {{0:3:0000}}shield-surfing{{0:3:FFFF}}\nchampion who lives somewhere up there.\nAnyway, for now I suppose I need to\nmake preparations for the cold.",
+      "tr": "{{3:1:0004}}Burada {{0:3:0200}}Kar Alanı Ahırı'nda{{0:3:FFFF}} kalıp\n{{0:3:0200}}Hebra Dağları'na{{0:3:FFFF}} çıkmak için hazırlık\nyapıyorum.\nYukarıda bir yerde yaşayan eski bir\n{{0:3:0000}}kalkan sörfü{{0:3:FFFF}} şampiyonu karlı dağları\nhafife almamamı söyledi.\nNeyse, şimdilik soğuğa karşı hazırlanmam\ngerek galiba."
+    },
+    {
+      "label": "RetMSG_Taba_00",
+      "en": "{{3:1:0002}}Hey, fella!{{5:1}} Sorry for askin' such a\nstrange question, but how do ya\nfeel about heights?\nDo ya happen to have experience using{{5:1}}\na paraglider?\n\nIf so, you should be fine headin' to\n{{0:3:0200}}Rito Village{{0:3:FFFF}}.\n\n{{3:1:0004}}I hear the Rito live somewhere high up.{{5:0}}\nSince I'm terrified of heights, there's no\nway I'll ever be able to visit 'em.\nI'm fine if it's a mountain I can slide\ndown by {{0:3:0000}}shield surfing{{0:3:FFFF}},{{5:0}} but I hear it's\nnot that kinda place at all.",
+      "tr": "{{3:1:0002}}Hey delikanlı!{{5:1}} Böyle tuhaf bir soru\nsorduğum için kusura bakma ama\nyükseklikle aran nasıl?\nHiç planör kullanmışlığın{{5:1}} var mı?\n\n\nVarsa {{0:3:0200}}Rito Köyü'ne{{0:3:FFFF}} gitmekte zorlanmazsın.\n\n\n{{3:1:0004}}Ritolar çok yüksek bir yerde yaşıyormuş.{{5:0}}\nYükseklikten ödüm koptuğu için onları\nasla ziyaret edemem.\n{{0:3:0000}}Kalkan sörfüyle{{0:3:FFFF}} inebileceğim bir dağ\nolsa sorun değil ama{{5:0}} orası hiç öyle bir\nyer değilmiş."
+    },
+    {
+      "label": "RetMSG_Taba_00_1",
+      "en": "{{3:1:0004}}{{0:3:0200}}Rito Village {{0:3:FFFF}}is a bit too much for me,\nseeing as how I'm terrified of heights.\n\nI'm fine if it's a mountain I can slide\ndown by {{0:3:0000}}shield surfing{{0:3:FFFF}},{{5:0}} but I hear it's\nnot that kinda place at all.",
+      "tr": "{{3:1:0004}}Yükseklikten ödüm koptuğu için {{0:3:0200}}Rito\nKöyü{{0:3:FFFF}} bana biraz fazla gelir.\n\n{{0:3:0000}}Kalkan sörfüyle{{0:3:FFFF}} inebileceğim bir dağ\nolsa sorun değil ama{{5:0}} orası hiç öyle bir\nyer değilmiş."
+    },
+    {
+      "label": "RetMSG_Taba_01",
+      "en": "{{3:1:0002}}Fella, you may take one look at me and\nthink I'm just some boring old guy,\nbut I'm really a world-class shield surfer!\nSince ya went through the trouble of\ntalkin' to me,{{5:0}} I'll go ahead and teach\nya a thing or two about {{0:3:0000}}shield surfing{{0:3:FFFF}}.\n{{3:1:0004}}No matter how much ya ride on top of\nsnow or sand, your shield won't break!\n\nOn the other hand, {{5:1}}if ya ride on a surface\nthat isn't sand or snow, your shield will\nbreak down. It's common sense, really.",
+      "tr": "{{3:1:0002}}Delikanlı, bana bir bakıp sıradan bir\nihtiyar sanabilirsin ama ben dünya\nçapında bir kalkan sörfçüsüyüm!\nMadem zahmet edip benimle konuştun,{{5:0}}\nsana {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} hakkında bir iki\nşey öğreteyim.\n{{3:1:0004}}Kar ya da kum üstünde ne kadar kayarsan\nkay, kalkanın kırılmaz!\n\nÖte yandan,{{5:1}} kum ya da kar olmayan bir\nyüzeyde kayarsan kalkanın aşınır.\nMantıklı aslında."
+    },
+    {
+      "label": "RetMSG_Taba_01_1",
+      "en": "{{3:1:0004}}If ya ride on a surface that isn't sand\nor snow, your shield will break down.\nIt's common sense, really.",
+      "tr": "{{3:1:0004}}Kum ya da kar olmayan bir yüzeyde\nkayarsan kalkanın aşınır. Mantıklı\naslında."
+    },
+    {
+      "label": "RetMSG_Taba_02",
+      "en": "{{3:1:0002}}Hey, fella!{{5:1}} Are ya climbin' up the\n{{0:3:0200}}Hebra Mountains{{0:3:FFFF}}?\n\nIf so, allow this famous {{0:3:0000}}shield surfer {{0:3:FFFF}}to\nteach you a trick for mountain climbin'.\n\n{{3:1:0004}}If you imagine the feeling of slidin'\ndownhill while climbin' uphill, it's easy!{{5:0}}\nIn fact, it becomes downright exciting!\n{{3:1:0101}}That's because the tougher the going is,{{5:0}}\nthe better {{0:3:0000}}surfing {{0:3:FFFF}}back down will be!",
+      "tr": "{{3:1:0002}}Hey delikanlı!{{5:1}} {{0:3:0200}}Hebra Dağları'na{{0:3:FFFF}} mı\ntırmanıyorsun?\n\nÖyleyse bu ünlü {{0:3:0000}}kalkan sörfçüsü{{0:3:FFFF}} sana\ndağa tırmanmanın sırrını öğretsin.\n\n{{3:1:0004}}Yukarı tırmanırken aşağı kaymanın\nvereceği hissi hayal edersen kolaylaşır!{{5:0}}\nHatta bayağı heyecan verici olur!\n{{3:1:0101}}Çünkü çıkış ne kadar zor olursa,{{5:0}}\naşağı {{0:3:0000}}sörf{{0:3:FFFF}} yapmak o kadar keyifli olur!"
+    },
+    {
+      "label": "RetMSG_Taba_02_1",
+      "en": "{{3:1:0004}}If you're climbin' the {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}\nto do some {{0:3:0000}}shield surfing{{0:3:FFFF}},{{5:0}} imagine the\nfeeling of slidin' down while climbin' up.\n{{3:1:0101}}Remember that the tougher the going is,{{5:0}}\nthe better {{0:3:0000}}surfing {{0:3:FFFF}}back down will be!",
+      "tr": "{{3:1:0004}}Biraz {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} için {{0:3:0200}}Hebra\nDağları'na{{0:3:FFFF}} tırmanıyorsan{{5:0}} çıkarken\naşağı kaymayı hayal et.\n{{3:1:0101}}Unutma, çıkış ne kadar zor olursa,{{5:0}}\naşağı {{0:3:0000}}sörf{{0:3:FFFF}} yapmak o kadar keyifli olur!"
+    },
+    {
+      "label": "RetMSG_Taba_03",
+      "en": "{{3:1:0002}}Hey, fella! Do ya like {{0:3:0000}}shield surfing{{0:3:FFFF}}?\nThe truth is{{5:0}} I started {{0:3:0000}}shield surfing {{0:3:FFFF}}to\nbecome popular with the ladies.\n{{3:1:0004}}Before I knew it, I was obsessed! {{5:0}}I'd like\nto try competin' in the shield-surfing\ncompetition at {{0:3:0200}}Hebra East Summit{{0:3:FFFF}}.",
+      "tr": "{{3:1:0002}}Hey delikanlı! {{0:3:0000}}Kalkan sörfünü{{0:3:FFFF}} sever\nmisin? Aslında{{5:0}} {{0:3:0000}}kalkan sörfüne{{0:3:FFFF}}\nhanımların ilgisini çekmek için başladım.\n{{3:1:0004}}Farkına varmadan tutkunu oldum! {{5:0}}\n{{0:3:0200}}Hebra Doğu Zirvesi'ndeki{{0:3:FFFF}} kalkan sörfü\nyarışmasına katılmak istiyorum."
+    },
+    {
+      "label": "RetMSG_Taba_03_1",
+      "en": "{{3:1:0004}}I'd like to try competin' in the {{0:3:0000}}shield-\nsurfing {{0:3:FFFF}}competition they hold at\n{{0:3:0200}}Hebra East Summit{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Hebra Doğu Zirvesi'nde{{0:3:FFFF}} düzenlenen\n{{0:3:0000}}kalkan sörfü{{0:3:FFFF}} yarışmasına katılmak\nistiyorum."
+    },
+    {
+      "label": "RetMSG_Taba_04",
+      "en": "{{3:1:040E}}{{0:2:7D00}}Ah!{{0:2:6400}}\n\n\nI was thinkin' only of {{0:3:0000}}shield surfing{{0:3:FFFF}},\nso I forgot...\n\n{{3:1:0004}}Somewhere in the Hebra region,\nthey hold some sort of competition.\nI'd like to try entering it sometime.",
+      "tr": "{{3:1:040E}}{{0:2:7D00}}Ah!{{0:2:6400}}\n\n\nSadece {{0:3:0000}}kalkan sörfünü{{0:3:FFFF}} düşünmekten\nunuttum...\n\n{{3:1:0004}}Hebra bölgesinde bir yerde bir çeşit\nyarışma düzenliyorlarmış. Bir ara\nkatılmayı denemek istiyorum."
+    },
+    {
+      "label": "RetMSG_Taba_04_1",
+      "en": "{{3:1:0004}}Somewhere in the Hebra region,\nthey hold some sort of competition.{{5:0}}\nI'd like to try entering it sometime.",
+      "tr": "{{3:1:0004}}Hebra bölgesinde bir yerde bir çeşit\nyarışma düzenliyorlarmış.{{5:0}} Bir ara\nkatılmayı denemek istiyorum."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}I took a crack at the {{0:3:0000}}shield-surfing{{0:3:FFFF}}\ncompetition they hold on the\n{{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.\n{{3:1:0301}}How did I do? {{5:1}}Well...{{5:2}} What's important is\nthat I tried my hardest!",
+      "tr": "{{3:1:0002}}{{0:3:0200}}Hebra Dağları'nda{{0:3:FFFF}} düzenlenen {{0:3:0000}}kalkan\nsörfü{{0:3:FFFF}} yarışmasında şansımı denedim.\n\n{{3:1:0301}}Nasıl mı geçti? {{5:1}}Şey...{{5:2}} Önemli olan\nelimden geleni yapmış olmam!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}It's dangerous to go {{0:3:0000}}shield surfing {{0:3:FFFF}}in\nbad weather.{{5:1}} {{3:1:0001}}Trust me—it's more fun\nwhen the weather's nice!",
+      "tr": "{{3:1:0510}}Kötü havada {{0:3:0000}}kalkan sörfü{{0:3:FFFF}} yapmak\ntehlikelidir.{{5:1}} {{3:1:0001}}Güven bana, hava\ngüzelken çok daha eğlenceli!"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}On days like this, should I look for a new\nshield?{{5:2}} Or take a break since my body's\nexhausted from {{0:3:0000}}shield surfing{{0:3:FFFF}}?\nI really can't decide...",
+      "tr": "{{3:1:0510}}Böyle günlerde yeni bir kalkan mı\narasam?{{5:2}} Yoksa {{0:3:0000}}kalkan sörfünden{{0:3:FFFF}}\nbitkin düşen vücudumu mu dinlendirsem?\nGerçekten karar veremiyorum..."
+    }
+  ]
+}

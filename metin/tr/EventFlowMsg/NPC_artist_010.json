@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_010.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B06}}They say the castle was destroyed\n100 years ago. {{5:1}}Somehow it looks\neven more majestic in ruins...",
+      "tr": "{{3:1:0B06}}Kalenin yüz yıl önce yıkıldığını\nsöylüyorlar. {{5:1}}Harabe halindeyken bile\nsanki daha da görkemli görünüyor..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B10}}That forest...{{5:1}} I get the feeling I've seen\nit before.\n\n{{3:1:0001}}I can't say for certain, {{5:1}}but I believe\nthis may depict the forest just south\nof here.\nNo... Wait... Maybe it's the forest on the\nother side of the river, northeast of\nthe {{0:3:0200}}Bottomless Swamp{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B10}}Şu orman...{{5:1}} Sanki burayı daha önce\ngörmüş gibiyim.\n\n{{3:1:0001}}Kesin konuşamam {{5:1}}ama bence burası\nhemen güneyimizdeki ormanı gösteriyor.\n\nYok... Dur bir dakika... Belki de nehrin\nkarşı yakasında, {{0:3:0200}}Dipsiz Bataklık'ın{{0:3:FFFF}}\nkuzeydoğusundaki ormandır?"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B10}}I went for a stroll around there recently,\nand I feel like I may have seen a view\nlike that.",
+      "tr": "{{3:1:0B10}}Geçenlerde oralarda bir yürüyüşe\nçıkmıştım, buna benzer bir manzara\ngörmüş gibiyim."
+    }
+  ]
+}

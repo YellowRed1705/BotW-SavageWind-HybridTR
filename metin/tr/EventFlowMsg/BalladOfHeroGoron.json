@@ -1,0 +1,425 @@
+{
+  "file": "EventFlowMsg/BalladOfHeroGoron.msbt",
+  "entries": [
+    {
+      "label": "Npc_Goron022_Talk16",
+      "en": "{{3:1:0000}}A Hylian? Here?{{5:1}} Does this mean...\nAre ya goin' to visit {{0:3:0200}}Lord Daruk{{0:3:FFFF}}'s turf?{{1:10:140001CD}}",
+      "tr": "{{3:1:0000}}Bir Hylialı mı? Burada ha?{{5:1}} Yoksa...\n{{0:3:0200}}Efendi Daruk'un{{0:3:FFFF}} mekanını mı gezmeye\ngeldin?{{1:10:140001CD}}"
+    },
+    {
+      "label": "Npc_Goron022_Talk00",
+      "en": "{{3:1:0700}}That's right. I'm followin' the\nGreat {{0:3:0200}}Daruk{{0:3:FFFF}}'s footsteps too!\n\nIn fact, I hear {{0:3:0200}}Lord Daruk{{0:3:FFFF}} {{5:0}}defeated a\n{{0:3:0000}}huge monster{{0:3:FFFF}} at {{0:3:0200}}Lake Darman{{0:3:FFFF}}.\n\n{{3:1:0B00}}I wonder{{5:0}} what the {{0:3:0000}}monster {{0:3:FFFF}}looked like...",
+      "tr": "{{3:1:0700}}Aynen öyle. Ben de Büyük {{0:3:0200}}Daruk'un{{0:3:FFFF}}\nizinden gidiyorum!\n\nDuyduğuma göre {{0:3:0200}}Efendi Daruk{{0:3:FFFF}}, {{5:0}}{{0:3:0200}}Darman Gölü'nde{{0:3:FFFF}}\n{{0:3:0000}}devasa bir canavarı{{0:3:FFFF}} alt etmiş.\n\n{{3:1:0B00}}Acaba{{5:0}} o {{0:3:0000}}canavar {{0:3:FFFF}}neye benziyordu..."
+    },
+    {
+      "label": "Npc_Goron022_Talk01",
+      "en": "{{3:1:0000}}They say {{0:3:0200}}Lord Daruk{{0:3:FFFF}} defeated a\n{{0:3:0000}}huge monster{{0:3:FFFF}} somewhere nearby!\n\n{{3:1:0700}}Apparently {{0:3:0200}}Daruk{{0:3:FFFF}}'s battle cry was\nso fierce{{5:0}}, no one could tell if it was\nhim or the monster howling!",
+      "tr": "{{3:1:0000}}Söylenenlere göre {{0:3:0200}}Efendi Daruk{{0:3:FFFF}} buralarda\nbir yerde {{0:3:0000}}devasa bir canavarı{{0:3:FFFF}} yenmiş!\n\n{{3:1:0700}}Görünüşe göre {{0:3:0200}}Daruk'un{{0:3:FFFF}} savaş narası\nöylesine gürlemiş ki{{5:0}}, kükreyen o mu\nyoksa canavar mı kimse anlayamamış!"
+    },
+    {
+      "label": "Npc_Goron022_Talk02",
+      "en": "{{3:1:0002}}Hey there!",
+      "tr": "{{3:1:0002}}Selam!"
+    },
+    {
+      "label": "Npc_Goron022_Talk03",
+      "en": "{{3:1:0002}}Hey there. {{5:1}}Nice morning, eh?",
+      "tr": "{{3:1:0002}}Selam. {{5:1}}Güzel bir sabah, değil mi?"
+    },
+    {
+      "label": "Npc_Goron022_Talk04",
+      "en": "{{3:1:0002}}Hey there. {{5:1}}It's hot today. {{5:0}}How great!",
+      "tr": "{{3:1:0002}}Selam. {{5:1}}Bugün hava yakıyor. {{5:0}}Ne harika!"
+    },
+    {
+      "label": "Npc_Goron022_Talk05",
+      "en": "{{3:1:0002}}Hey there. {{5:1}}How are ya handlin' the heat,\nlittle guy? Don't expect it to cool off\neven when the sun sets.",
+      "tr": "{{3:1:0002}}Selam. {{5:1}}Sıcakla aran nasıl bakalım\nufaklık? Güneş batınca bile havanın\nserinlemesini bekleme sakın."
+    },
+    {
+      "label": "Npc_Goron022_Talk06",
+      "en": "{{3:1:0700}}I'm thinkin' of leavin' {{0:3:0200}}Champion Daruk{{0:3:FFFF}}'s\nturf for a spell.\n\nMaybe I'll bring home some tasty rocks\nto keep for souvenirs... Mmm...",
+      "tr": "{{3:1:0700}}Bir süreliğine {{0:3:0200}}Şampiyon Daruk'un{{0:3:FFFF}}\nmekanından ayrılmayı düşünüyorum.\n\nBelki eve hatıra niyetine birkaç lezzetli\nkaya götürürüm... Mmm..."
+    },
+    {
+      "label": "Npc_Goron022_Near00",
+      "en": "Lord Daruk...",
+      "tr": "Efendi Daruk..."
+    },
+    {
+      "label": "0020",
+      "en": "Daruk's turf?",
+      "tr": "Daruk'un mekanı mı?"
+    },
+    {
+      "label": "Npc_Goron022_Talk08",
+      "en": "{{3:1:0002}}Hey! {{5:1}}You're the little one I met at\n{{0:3:0200}}Lord Daruk{{0:3:FFFF}}'s turf!{{0:4}}Since then, I've been wanderin' around\na bunch {{5:0}}and thinkin' about how brave\n{{0:3:0200}}Lord Daruk{{0:3:FFFF}} was.",
+      "tr": "{{3:1:0002}}Hey! {{5:1}}Sen {{0:3:0200}}Efendi Daruk'un{{0:3:FFFF}} mekanında\nkarşılaştığım ufaklıksın!{{0:4}}O zamandan beri buralarda epey dolaştım{{5:0}}\nve {{0:3:0200}}Efendi Daruk'un{{0:3:FFFF}} ne kadar cesur\nolduğunu düşündüm durdum."
+    },
+    {
+      "label": "Npc_Goron022_Talk09",
+      "en": "{{3:1:0000}}I recently spent some time near\n{{0:3:0200}}Champion Daruk{{0:3:FFFF}}'s turf.\n\nApparently it's where {{0:3:0200}}Lord Daruk{{0:3:FFFF}} \ndefeated a huge monster. He's a\nGoron among Gorons!",
+      "tr": "{{3:1:0000}}Geçenlerde {{0:3:0200}}Şampiyon Daruk'un{{0:3:FFFF}} mekanının\nyakınlarında biraz vakit geçirdim.\n\nMeğer {{0:3:0200}}Efendi Daruk'un{{0:3:FFFF}} devasa bir\ncanavarı alt ettiği yermiş. O gerçekten\nGoronların hası!"
+    },
+    {
+      "label": "Npc_Goron022_Talk10",
+      "en": "{{3:1:0000}}Truth is...{{5:0}}I've had this strange feelin'\nin my gut since I returned.\n\n{{3:1:0B00}}It sounds nuts, but...{{5:1}}ever since I've been\nexplorin' the Champ's turf...{{5:0}}{{0:4}}{{3:1:0700}}I feel reinvigorated! Like I could take\non the whole world!{{0:4}}Do ya think maybe {{0:3:0200}}Lord Daruk{{0:3:FFFF}} shared\nsome of his secret Champion\nmojo with me?\n{{3:1:0600}}Oh! Speakin' of gifts...{{5:0}} I picked this up as\na souvenir of sorts. Go ahead and take it!\nThink of it as a keepsake.",
+      "tr": "{{3:1:0000}}Doğrusu...{{5:0}} Döndüğümden beri içimde\ntuhaf bir his var.\n\n{{3:1:0B00}}Delice gelebilir ama...{{5:1}} Şampiyon'un\nmekanını keşfe çıktığımdan beri...{{5:0}}{{0:4}}{{3:1:0700}}Kendimi dipdiri hissediyorum! Sanki tüm\ndünyaya meydan okuyabilirim!{{0:4}}Acaba {{0:3:0200}}Efendi Daruk{{0:3:FFFF}} gizli Şampiyon\nenerjisinden biraz da bana mı verdi dersin?\n\n{{3:1:0600}}Aa! Hediyeden söz açılmışken...{{5:0}} Bunu\nhatıra niyetine almıştım. Al senin olsun!\nYadigar olarak saklarsın."
+    },
+    {
+      "label": "Npc_Goron022_Talk11",
+      "en": "{{3:1:0000}}That souvenir's all yours, little guy.\nMy tastes're too refined to eat that junk.\nMaybe it'll remind you of your travels!",
+      "tr": "{{3:1:0000}}O hatıra tamamen senindir ufaklık.\nDamak tadım öyle ıvır zıvırı yemeye fazla\nseçkindir. Belki yolculuğunu hatırlatır!"
+    },
+    {
+      "label": "Npc_Goron022_Talk12",
+      "en": "{{3:1:0606}}Huh.{{5:1}} Your pouch is full, so I can't give ya\nthis {{0:3:0200}}amber{{0:3:FFFF}}. Some other time!",
+      "tr": "{{3:1:0606}}Hımm.{{5:1}} Çantan dolu olduğu için bu\n{{0:3:0200}}kehribarı{{0:3:FFFF}} sana veremiyorum. Başka sefere!"
+    },
+    {
+      "label": "Npc_Goron022_Talk13",
+      "en": "{{3:1:0000}}I found this in the far reaches of\n{{0:3:0200}}Champion Daruk{{0:3:FFFF}}'s turf. Take it!\nIt's a foul snack but a nice keepsake.",
+      "tr": "{{3:1:0000}}Bunu {{0:3:0200}}Şampiyon Daruk'un{{0:3:FFFF}} mekanının en ücra\nköşesinde buldum. Al bakalım!\nTadı berbattır ama güzel bir hatıradır."
+    },
+    {
+      "label": "Npc_Goron022_Talk14",
+      "en": "{{3:1:0701}}By the way...{{5:0}} You came at\na good time!\n\n{{3:1:0000}}Ever since that lizard monster lurking on\n{{0:3:0200}}Death Mountain {{0:3:FFFF}}was tamed, it's safe\nagain. That means you can take it easy!\n{{3:1:0601}}Then again, it may be safe, but it's still\npretty darn hot...",
+      "tr": "{{3:1:0701}}Bu arada...{{5:0}} Tam zamanında geldin!\n\n\n{{3:1:0000}}{{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} kol gezen o kertenkele\ncanavar dizginlendiğinden beri ortalık yine\ngüvenli. Yani rahatına bakabilirsin!\n{{3:1:0601}}Gerçi güvenli olmasına güvenli ama hala\ncehennem gibi sıcak..."
+    },
+    {
+      "label": "Npc_Goron022_Talk15",
+      "en": "{{3:1:0000}}Anyway...{{5:1}}",
+      "tr": "{{3:1:0000}}Neyse...{{5:1}}"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk00",
+      "en": "{{3:1:0801}}Do ya know why {{0:3:0200}}Champion{{0:3:FFFF}} {{0:3:0200}}Daruk{{0:3:FFFF}}\nchose this place to train, brother?\n\n...Neither do we! But us Goron Blood\nBrothers are gonna find out by\ncompleting the training ourselves!\n{{3:1:0201}}I'm sure this is some part of {{0:3:0200}}Lord{{0:3:FFFF}} {{0:3:0200}}Daruk{{0:3:FFFF}}'s\nsecret Goron champ training. Intense!\n\nWe're gonna do all we can to be mighty\nGorons just like {{0:3:0200}}Lord{{0:3:FFFF}} {{0:3:0200}}Daruk{{0:3:FFFF}}!\n\nIt's the only possible path for the\nGoron Blood Brothers!",
+      "tr": "{{3:1:0801}}{{0:3:0200}}Şampiyon{{0:3:FFFF}} {{0:3:0200}}Daruk{{0:3:FFFF}} antrenman yapmak için\nneden burayı seçmiş biliyor musun kardeşim?\n\n...Biz de bilmiyoruz! Ama biz Goron Kan\nKardeşleri bu antrenmanı bizzat tamamlayıp\nbunun sırrını çözeceğiz!\n{{3:1:0201}}Eminim bu, {{0:3:0200}}Efendi{{0:3:FFFF}} {{0:3:0200}}Daruk'un{{0:3:FFFF}} gizli Goron\nşampiyon antrenmanının bir parçasıdır. Sert!\n\nTıpkı {{0:3:0200}}Efendi{{0:3:FFFF}} {{0:3:0200}}Daruk{{0:3:FFFF}} gibi kudretli Goronlar\nolmak için elimizden geleni yapacağız!\n\nGoron Kan Kardeşleri için tek yol budur!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk01",
+      "en": "{{3:1:080E}}PUMP IT UP, BROTHER!",
+      "tr": "{{3:1:080E}}KASLARA KUVVET, KARDEŞİM!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk12",
+      "en": "{{3:1:0201}}No wonder {{0:3:0200}}Lord Daruk{{0:3:FFFF}} chose\nthis spot. It's hard-core, brother!\n\nThis training is gonna be rough.{{5:0}}\nI can almost taste the gains!{{0:4}}Time to strategize, brothers!",
+      "tr": "{{3:1:0201}}{{0:3:0200}}Efendi Daruk'un{{0:3:FFFF}} burayı seçmesine\nşaşmamalı. Burası taş gibi sert kardeşim!\n\nBu antrenman çok çetin geçecek.{{5:0}}\nŞimdiden gelişen kasların tadını alıyorum!{{0:4}}Strateji kurma vakti kardeşlerim!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk08",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}Some say {{0:3:0200}}Lord{{0:3:FFFF}} {{0:3:0200}}Daruk {{0:3:FFFF}}would howl while\n{{0:3:0000}}standing on lava{{0:3:FFFF}}. It somehow helped\nsharpen his skills.",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Derler ki {{0:3:0200}}Efendi{{0:3:FFFF}} {{0:3:0200}}Daruk {{0:3:FFFF}}{{0:3:0000}}lavın üstünde\ndururken{{0:3:FFFF}} kükrermiş. Bu da becerilerini\nkeskinleştirirmiş."
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk10",
+      "en": "{{3:1:0801}}Do ya know why Champion {{0:3:0200}}Daruk{{0:3:FFFF}}\nchose this place to train, brother?",
+      "tr": "{{3:1:0801}}Şampiyon {{0:3:0200}}Daruk{{0:3:FFFF}} antrenman için neden\nburayı seçmiş biliyor musun kardeşim?"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk13",
+      "en": "...Neither do we! But us Goron Blood\nBrothers are gonna find out by\ncompletin' the training...{{5:1}}ourselves...",
+      "tr": "...Biz de bilmiyoruz! Ama biz Goron Kan\nKardeşleri bu antrenmanı tamamlayıp\nbizzat...{{5:1}} öğreneceğiz..."
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk14",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}What happened, brother?!{{0:4}}{{0:2:6400}}I look away for one blasted second,\nand the {{0:3:0000}}glowing ring{{0:3:FFFF}} disappears!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Ne oldu kardeşim?!{{0:4}}{{0:2:6400}}Bir saniyeliğine kafamı çevirdim ve\n{{0:3:0000}}parlayan halka{{0:3:FFFF}} ortadan kayboldu!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk09",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}What happened here?!{{0:4}}I look away for one blasted second,\nand the {{0:3:0000}}glowing ring{{0:3:FFFF}} disappears!\n\nNow I can't try that epic training!\nWoe is me, brother.",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Neler oldu burada?!{{0:4}}Bir saniyeliğine kafamı çevirdim ve\n{{0:3:0000}}parlayan halka{{0:3:FFFF}} ortadan kayboldu!\n\nŞimdi o destansı antrenmanı deneyemeyeceğim!\nVah başıma gelenler kardeşim."
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk02",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}Oh! It's the fourth Goron Blood Brother!\nThe one who beat both the {{0:3:0000}}contest of\nendurance{{0:3:FFFF}} and our {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Oo! Dördüncü Goron Kan Kardeşi gelmiş!\nHem {{0:3:0000}}dayanıklılık yarışmasını{{0:3:FFFF}} hem de\n{{0:3:0000}}Yürek Sınamamızı{{0:3:FFFF}} geçen yiğit!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk03",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}Hey there! It's the little man who\nsurvived the {{0:3:0000}}contest of endurance{{0:3:FFFF}}!\nWelcome back!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Hey selam! {{0:3:0000}}Dayanıklılık yarışmasından{{0:3:FFFF}}\nsağ çıkan ufaklık gelmiş!\nTekrar hoş geldin!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk04",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}Ah! It's the fourth Goron Blood Brother!\nHe who somehow survived our famous\n{{0:3:0000}}Gut Check Challenge{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Aa! Dördüncü Goron Kan Kardeşi!\nMeşhur {{0:3:0000}}Yürek Sınamamızdan{{0:3:FFFF}} sağ salim\nçıkmayı başaran kişi!"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk05",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}Hm? Aren't you the little man who's\ntraining for the {{0:3:0000}}contest of endurance{{0:3:FFFF}}\nand {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}}?",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Hım? Sen {{0:3:0000}}dayanıklılık yarışması{{0:3:FFFF}} ve\n{{0:3:0000}}Yürek Sınaması{{0:3:FFFF}} için çalışan o ufaklık\ndeğil misin?"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk06",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}Hey, you're the little man that gave up in\nthe middle of the {{0:3:0000}}contest of endurance{{0:3:FFFF}}!{{5:0}}\nDidn't think I'd see YOUR tiny face again.",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}Hey, sen {{0:3:0000}}dayanıklılık yarışmasının{{0:3:FFFF}}\nortasında pes eden ufaklıksın!{{5:0}} Senin o\nminik suratını bir daha göreceğimi sanmazdım."
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Talk07",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{0:2:6400}}{{3:1:0201}}Aren't you the little man who's in the\nmiddle of training for our {{0:3:0000}}Gut Check\nChallenge{{0:3:FFFF}}? This an off day, or what?",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{0:2:6400}}{{3:1:0201}}Sen bizim {{0:3:0000}}Yürek Sınamamız{{0:3:FFFF}} için antrenman\nyapan o ufaklık değil misin? Bugün izin\ngünün falan mı yoksa?"
+    },
+    {
+      "label": "Npc_Gaman01_DLC2nd_Near00",
+      "en": "Lord Daruk trained here...",
+      "tr": "Efendi Daruk burada çalışmış..."
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Talk00",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:2:6400}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Talk05",
+      "en": "{{0:2:7D00}}{{3:1:0201}}{{0:2:6400}}You see that {{0:3:0000}}glowing ring{{0:3:FFFF}} in the lava?{{5:0}}\nThink of it as a target, and...{{5:1}}\n\n{{3:1:080E}}{{0:2:7D00}}{{0:3:0000}}stand on the lava, brother{{0:3:FFFF}}!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0201}}{{0:2:6400}}Lavın içindeki şu {{0:3:0000}}parlayan halkayı{{0:3:FFFF}} görüyor\nmusun?{{5:0}} Onu hedef olarak düşün ve...{{5:1}}\n\n{{3:1:080E}}{{0:2:7D00}}{{0:3:0000}}lavın üstünde dur kardeşim{{0:3:FFFF}}!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Talk01",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:2:6400}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Talk02",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}There's a {{0:3:0000}}glowing ring{{0:3:FFFF}} in that boiling\nhot lava. Standing there is...intense\ntraining. Only for the hardest of core!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Şu fokurdayan kızgın lavın içinde {{0:3:0000}}parlayan\nbir halka{{0:3:FFFF}} var. Orada durmak... çok çetin bir\nantrenmandır. Sadece en sıkı yiğitlere göre!"
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Talk04",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey! The {{0:3:0000}}glowing ring{{0:3:FFFF}} is gone!\nI wasn't done trainin' with it...",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey! {{0:3:0000}}Parlayan halka{{0:3:FFFF}} kaybolmuş!\nDaha antrenmanım bitmemişti onunla..."
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Talk03",
+      "en": "{{0:2:7D00}}{{3:1:080E}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}The {{0:3:0000}}glowing ring{{0:3:FFFF}} is gone.{{5:0}} Does that\nmean...{{5:1}} Has someone completed\nthe training?!\n{{3:1:0201}}N-no...{{5:0}} Not possible.{{0:4}}The only one who could complete\ntraining like that is {{0:3:0200}}Lord Daruk{{0:3:FFFF}}...\nor one of us brothers!",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}{{0:3:0000}}Parlayan halka{{0:3:FFFF}} kaybolmuş.{{5:0}} Yoksa bu...{{5:1}}\nBirinin antrenmanı tamamladığı anlamına mı\ngeliyor?!\n{{3:1:0201}}Y-yok artık...{{5:0}} İmkansız.{{0:4}}Böylesi bir antrenmanı tamamlayabilecek\ntek kişi {{0:3:0200}}Efendi Daruk'tur{{0:3:FFFF}}... ya da biz\nkardeşlerden biri!"
+    },
+    {
+      "label": "Npc_Gaman02_DLC2nd_Near00",
+      "en": "Intense training...",
+      "tr": "Çetin antrenman..."
+    },
+    {
+      "label": "Npc_Gaman03_DLC2nd_Talk00",
+      "en": "{{3:1:062B}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:4}}{{0:2:6400}}Even Gorons can't walk on lava...{{0:4}}I wonder if {{0:3:0200}}Lord Daruk {{0:3:FFFF}}really\ndid this training... {{5:0}}Not that I\ndoubt him, brother!",
+      "tr": "{{3:1:062B}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:4}}{{0:2:6400}}Goronlar bile lavın üstünde yürüyemez...{{0:4}}Acaba {{0:3:0200}}Efendi Daruk {{0:3:FFFF}}gerçekten bu\nantrenmanı yaptı mı... {{5:0}}Ondan şüphe\nettiğimden değil ha kardeşim!"
+    },
+    {
+      "label": "Npc_Gaman03_DLC2nd_Talk01",
+      "en": "{{3:1:0610}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:2:6400}}",
+      "tr": "{{3:1:0610}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Gaman03_DLC2nd_Talk02",
+      "en": "{{3:1:062B}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:2:6400}}{{0:4}}{{0:3:0000}}Standing on lava{{0:3:FFFF}} is impossible!\nNo one could train THAT intensely...",
+      "tr": "{{3:1:062B}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:2:6400}}{{0:4}}{{0:3:0000}}Lavın üstünde durmak{{0:3:FFFF}} imkansız!\nKimse O KADAR çetin antrenman yapamaz..."
+    },
+    {
+      "label": "Npc_Gaman03_DLC2nd_Talk04",
+      "en": "{{3:1:062B}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:4}}{{0:2:6400}}I'm OK with how things turned out...{{0:4}}I'm not quite ready for {{0:3:0000}}lava training{{0:3:FFFF}}...\nBrother...",
+      "tr": "{{3:1:062B}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:4}}{{0:2:6400}}Böyle sonuçlanması işime geldi doğrusu...{{0:4}}{{0:3:0000}}Lav antrenmanına{{0:3:FFFF}} henüz pek hazır\ndeğilim... Kardeşim..."
+    },
+    {
+      "label": "Npc_Gaman03_DLC2nd_Talk03",
+      "en": "{{3:1:062B}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:2:6400}}{{0:4}}The {{0:3:0000}}glowing ring{{0:3:FFFF}} is gone. Now I don't\nhave to do that crazy training.\nThank goodness...",
+      "tr": "{{3:1:062B}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:2:6400}}{{0:4}}{{0:3:0000}}Parlayan halka{{0:3:FFFF}} gitmiş. Artık o çılgın\nantrenmanı yapmama gerek kalmadı.\nÇok şükür..."
+    },
+    {
+      "label": "Npc_Gaman03_DLC2nd_Near00",
+      "en": "That fire in your eyes...",
+      "tr": "Gözlerindeki o ateş..."
+    },
+    {
+      "label": "0000",
+      "en": "Tell me about Daruk.",
+      "tr": "Daruk'tan bahset."
+    },
+    {
+      "label": "0001",
+      "en": "Where's Yunobo?",
+      "tr": "Yunobo nerede?"
+    },
+    {
+      "label": "0002",
+      "en": "See ya.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0003",
+      "en": "Tell me somethin'.",
+      "tr": "Bir şey soracağım."
+    },
+    {
+      "label": "0004",
+      "en": "Legendary sword?",
+      "tr": "Efsanevi kılıç mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Boulder Breaker?",
+      "tr": "Kaya Kırıcı mı?"
+    },
+    {
+      "label": "0006",
+      "en": "Where's Rudania?",
+      "tr": "Rudania nerede?"
+    },
+    {
+      "label": "Npc_Goron006_Talk00",
+      "en": "{{3:1:0000}}So... {{5:1}}Did ya need somethin'?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Ee... {{5:1}}Bir şey mi lazımdı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Npc_Goron006_Talk01",
+      "en": "{{3:1:0B00}}Ya wanna know about {{0:3:0200}}Daruk{{0:3:FFFF}}?{{5:0}}\nHuh. {{5:0}}Popular subject these days.\n\nNot too long ago, a Rito bard came by\nwantin' to know all about him. I told him\nabout all kinds of things.{{5:0}} For example...\n{{3:1:0601}}About the {{0:3:0200}}Boulder Breaker{{0:3:FFFF}}, {{0:3:0200}}Daruk{{0:3:FFFF}}'s\nweapon of choice. I told him how heavy\nit is and how its power is unmatched.\nYou know the valley at {{0:3:0200}}Gortram Cliff{{0:3:FFFF}},\nsouthwest of {{0:3:0200}}Gorko Tunnel{{0:3:FFFF}}?\n\nIt was made by {{0:3:0200}}Daruk {{5:0}}{{0:3:FFFF}}with his\n{{0:3:0200}}Boulder Breaker{{0:3:FFFF}} {{0:3:0200}}{{5:0}}{{0:3:FFFF}}in one night!{{1:10:0F0001CD}}",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Daruk'u{{0:3:FFFF}} mu öğrenmek istiyorsun?{{5:0}}\nHeh. {{5:0}}Bugünlerde pek gözde bir konu.\n\nÇok geçmedi, Rito bir ozan uğradı ve onun\nhakkında her şeyi öğrenmek istedi. Ona bir\nsürü şey anlattım.{{5:0}} Mesela...\n{{3:1:0601}}{{0:3:0200}}Daruk'un{{0:3:FFFF}} gözde silahı {{0:3:0200}}Kaya Kırıcı'dan{{0:3:FFFF}}\nbahsettim. Ne kadar ağır olduğunu ve\ngücünün eşsizliğini anlattım.\n{{0:3:0200}}Gorko Tüneli'nin{{0:3:FFFF}} güneybatısındaki\n{{0:3:0200}}Gortram Yamacı'nda{{0:3:FFFF}} yer alan vadiyi\nbiliyorsun değil mi?\nOrayı {{0:3:0200}}Daruk {{5:0}}{{0:3:FFFF}}kendi {{0:3:0200}}Kaya Kırıcı'sıyla{{0:3:FFFF}} {{0:3:0200}}{{5:0}}{{0:3:FFFF}}tek\ngecede açmış!{{1:10:0F0001CD}}"
+    },
+    {
+      "label": "Npc_Goron006_Talk11",
+      "en": "{{3:1:070A}}Why?! Why do ya think?{{5:0}} To make it\neasier for us Gorons to get all that\ntasty rock roast!\n{{3:1:0001}}That Rito fella seemed to like the other\nstory I told him better, though.\n\n{{3:1:0101}}{{4:2:12004C00610075006700680053005F0030003000}}...I'm not a big fan of that one.{{5:0}}\nThe heroic and exciting stories of\n{{0:3:0200}}Daruk {{0:3:FFFF}}capture him much better!",
+      "tr": "{{3:1:070A}}Neden mi?! Neden olacak?{{5:0}} Biz Goronlar\no nefis kaya rostolarına daha kolay\nulaşabilelim diye tabii!\n{{3:1:0001}}Gerçi o Rito ahbap, anlattığım diğer\nhikayeyi daha çok beğenmiş gibiydi.\n\n{{3:1:0101}}{{4:2:12004C00610075006700680053005F0030003000}}...Ben o hikayeyi pek tutmuyorum.{{5:0}}\n{{0:3:0200}}Daruk'un{{0:3:FFFF}} kahramanca ve heyecan dolu\nhikayeleri onu çok daha iyi anlatıyor!"
+    },
+    {
+      "label": "0015",
+      "en": "...Why?",
+      "tr": "...Neden?"
+    },
+    {
+      "label": "Npc_Goron006_Talk02",
+      "en": "{{3:1:0606}}{{0:3:0200}}Yunobo{{0:3:FFFF}}?{{5:0}} I saw him starin' off\ninto the distance on top of the\nentrance gate. Typical.\n{{3:1:0B00}}Actually, it seems to me that {{0:3:0200}}Yunobo{{0:3:FFFF}}{{5:0}}\nis actin' more accomplished and\nconfident these days.\n{{3:1:0000}}Maybe he's finally realized what it means\nto be a descendant of the Great {{0:3:0200}}Daruk{{0:3:FFFF}}.",
+      "tr": "{{3:1:0606}}{{0:3:0200}}Yunobo{{0:3:FFFF}} mu?{{5:0}} Onu giriş kapısının tepesinde\nuzaklara dalıp gitmiş halde gördüm.\nHer zamanki hali.\n{{3:1:0B00}}Aslında bana kalırsa {{0:3:0200}}Yunobo{{0:3:FFFF}}{{5:0}} bugünlerde\nçok daha olgun ve özgüvenli davranıyor.\n\n{{3:1:0000}}Belki de Büyük {{0:3:0200}}Daruk'un{{0:3:FFFF}} soyundan gelmenin\nne demek olduğunu nihayet kavramıştır."
+    },
+    {
+      "label": "Npc_Goron006_Talk10",
+      "en": "{{3:1:0606}}{{0:3:0200}}Yunobo{{0:3:FFFF}}?{{5:0}} I saw him starin' off into the\ndistance on top of the entrance gate\nearlier. He's probably in bed by now.\n{{3:1:0B00}}Actually, it seems to me that {{0:3:0200}}Yunobo{{0:3:FFFF}}{{5:0}}\nis actin' more accomplished and\nconfident these days.\n{{3:1:0000}}Maybe he's finally realized what it means\nto be a descendant of the Great {{0:3:0200}}Daruk{{0:3:FFFF}}.",
+      "tr": "{{3:1:0606}}{{0:3:0200}}Yunobo{{0:3:FFFF}} mu?{{5:0}} Onu daha önce giriş kapısının\ntepesinde uzaklara dalmış halde görmüştüm.\nŞimdiye çoktan yatmıştır herhalde.\n{{3:1:0B00}}Aslında bana kalırsa {{0:3:0200}}Yunobo{{0:3:FFFF}}{{5:0}} bugünlerde\nçok daha olgun ve özgüvenli davranıyor.\n\n{{3:1:0000}}Belki de Büyük {{0:3:0200}}Daruk'un{{0:3:FFFF}} soyundan gelmenin\nne demek olduğunu nihayet kavramıştır."
+    },
+    {
+      "label": "Npc_Goron006_Talk03",
+      "en": "{{3:1:0002}}It's another scorcher today.",
+      "tr": "{{3:1:0002}}Bugün de hava kavuruyor."
+    },
+    {
+      "label": "Npc_Goron006_Talk04",
+      "en": "{{3:1:0000}}Was there somethin' else ya needed?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Başka bir isteğin var mıydı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Npc_Goron006_Talk06",
+      "en": "{{3:1:0000}}Do ya need somethin'?{{1:6:00000100030002000003}}",
+      "tr": "{{3:1:0000}}Bir şey mi lazımdı?{{1:6:00000100030002000003}}"
+    },
+    {
+      "label": "Npc_Goron006_Talk08",
+      "en": "{{3:1:0602}}What do ya wanna hear about?{{1:6:04000500060002000003}}",
+      "tr": "{{3:1:0602}}Ne hakkında konuşmak istiyorsun?{{1:6:04000500060002000003}}"
+    },
+    {
+      "label": "Npc_Goron006_Talk07",
+      "en": "{{3:1:0000}}Was there somethin' else ya needed?{{1:6:00000100030002000003}}",
+      "tr": "{{3:1:0000}}Başka bir isteğin var mıydı?{{1:6:00000100030002000003}}"
+    },
+    {
+      "label": "Npc_Goron006_Near00",
+      "en": "*grumble*",
+      "tr": "*homurdanır*"
+    },
+    {
+      "label": "0007",
+      "en": "Tell me about Daruk.",
+      "tr": "Daruk'tan bahset."
+    },
+    {
+      "label": "0013",
+      "en": "Where's Bludo?",
+      "tr": "Bludo nerede?"
+    },
+    {
+      "label": "0014",
+      "en": "Training journal?",
+      "tr": "Antrenman günlüğü mü?"
+    },
+    {
+      "label": "0008",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0009",
+      "en": "Tell me somethin'.",
+      "tr": "Bir şey soracağım."
+    },
+    {
+      "label": "0010",
+      "en": "Umm...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0011",
+      "en": "Rudania?",
+      "tr": "Rudania mı?"
+    },
+    {
+      "label": "0012",
+      "en": "Daruk's Protection?",
+      "tr": "Daruk'un Koruması mı?"
+    },
+    {
+      "label": "Npc_Goron020_2_Talk01",
+      "en": "{{3:1:0000}}Oh! {{5:1}}Did ya need somethin', goro?{{1:5:07000D0008000002}}",
+      "tr": "{{3:1:0000}}Aa! {{5:1}}Bir şey mi lazımdı, goro?{{1:5:07000D0008000002}}"
+    },
+    {
+      "label": "Npc_Goron020_2_Talk02",
+      "en": "{{3:1:0B00}}About {{0:3:0200}}Lord Daruk{{0:3:FFFF}}, goro?{{5:2}}\n\n\n{{3:1:0013}}...Oh!{{5:0}} That reminds me of somethin'!\nI found {{0:3:0200}}Lord Daruk's training journal{{0:3:FFFF}}!\n\n{{3:1:0700}}He must have been a big eater.\nHe sure talks about delicious rocks\na bunch.\nWhat else...{{5:0}} Oh, {{0:3:0200}}Lord Daruk{{0:3:FFFF}} also had a\ngood friend who liked to eat as much\nas he did.\n{{3:1:0000}}I don't have much of an appetite myself,\nso I'm pretty scrawny, goro...\n\nI'm gonna have to start eatin' lots so\nI can become as strong as those two!{{1:10:0E0001CD}}",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Efendi Daruk{{0:3:FFFF}} hakkında mı, goro?{{5:2}}\n\n\n{{3:1:0013}}...Aa!{{5:0}} Şimdi aklıma geldi!\n{{0:3:0200}}Efendi Daruk'un antrenman günlüğünü{{0:3:FFFF}} buldum!\n\n{{3:1:0700}}Çok boğazına düşkün biriymiş anlaşılan.\nSürekli lezzetli kayalardan bahsedip\ndurmuş.\nBaşka ne vardı...{{5:0}} Ha, {{0:3:0200}}Efendi Daruk'un{{0:3:FFFF}} da\ntıpkı kendisi gibi yemek yemeyi çok seven\niyi bir dostu varmış.\n{{3:1:0000}}Benim pek iştahım yoktur, o yüzden böyle\nçelimsizim, goro...\n\nO ikisi kadar güçlü olabilmek için bol bol\nyemeye başlamam lazım!{{1:10:0E0001CD}}"
+    },
+    {
+      "label": "Npc_Goron020_2_Talk10",
+      "en": "{{3:1:0104}}That's right!{{5:0}} I found it when I was\ncleanin' out the {{0:3:0200}}Abandoned North\nMine {{0:3:FFFF}}where we met.\n{{0:3:0200}}Lord{{0:3:FFFF}} {{0:3:0200}}Daruk's{{0:3:FFFF}} {{0:3:0200}}training journal{{0:3:FFFF}} is at\n{{0:3:0200}}my house {{0:3:FFFF}}now, goro.",
+      "tr": "{{3:1:0104}}Evet!{{5:0}} Karşılaştığımız {{0:3:0200}}Terk Edilmiş Kuzey\nMadeni'ni{{0:3:FFFF}} temizlerken buldum onu.\n\n{{0:3:0200}}Efendi{{0:3:FFFF}} {{0:3:0200}}Daruk'un{{0:3:FFFF}} {{0:3:0200}}antrenman günlüğü{{0:3:FFFF}} şimdi\n{{0:3:0200}}evimde{{0:3:FFFF}}, goro."
+    },
+    {
+      "label": "Npc_Goron020_2_Talk11",
+      "en": "{{3:1:0104}}That's right!{{5:0}} I found it when I was\ncleanin' out the {{0:3:0200}}Abandoned North\nMine {{0:3:FFFF}}where we met.\nI left {{0:3:0200}}Lord Daruk's training journal{{0:3:FFFF}}\non the {{0:3:0200}}desk {{0:3:FFFF}}over there, goro.",
+      "tr": "{{3:1:0104}}Evet!{{5:0}} Karşılaştığımız {{0:3:0200}}Terk Edilmiş Kuzey\nMadeni'ni{{0:3:FFFF}} temizlerken buldum onu.\n\n{{0:3:0200}}Efendi Daruk'un antrenman günlüğünü{{0:3:FFFF}} şuradaki\n{{0:3:0200}}masanın{{0:3:FFFF}} üstüne bıraktım, goro."
+    },
+    {
+      "label": "Npc_Goron020_2_Talk07",
+      "en": "{{3:1:0600}}I think the {{0:3:0200}}Boss {{0:3:FFFF}}is at his home, goro.\nJust go down the road down below\nand you'll find it.\n{{3:1:0100}}The {{0:3:0200}}Boss {{0:3:FFFF}}sure knows a lot about my\nancestors. I'd love to have him tell\nme all about 'em sometime, goro.",
+      "tr": "{{3:1:0600}}Sanırım {{0:3:0200}}Patron {{0:3:FFFF}}evindedir, goro.\nAşağıdaki yoldan inersen hemen\nbulursun.\n{{3:1:0100}}{{0:3:0200}}Patron {{0:3:FFFF}}atalarım hakkında gerçekten çok şey\nbiliyor. Bir ara bana hepsini anlatmasını\nçok isterim doğrusu, goro."
+    },
+    {
+      "label": "Npc_Goron020_2_Talk03",
+      "en": "{{3:1:0004}}See ya later, goro.",
+      "tr": "{{3:1:0004}}Sonra görüşürüz, goro."
+    },
+    {
+      "label": "Npc_Goron020_2_Talk08",
+      "en": "{{3:1:0106}}Do ya need anything, goro?{{1:5:07000D0008000002}}",
+      "tr": "{{3:1:0106}}Bir isteğin var mı, goro?{{1:5:07000D0008000002}}"
+    },
+    {
+      "label": "Npc_Goron020_2_Talk04",
+      "en": "{{3:1:0106}}You need somethin', goro?{{1:6:07000D00090008000003}}",
+      "tr": "{{3:1:0106}}Bir şey mi lazımdı, goro?{{1:6:07000D00090008000003}}"
+    },
+    {
+      "label": "Npc_Goron020_2_Talk05",
+      "en": "{{3:1:0106}}What do ya wanna know about, goro?{{1:6:0A000B000C0008000003}}",
+      "tr": "{{3:1:0106}}Neyi merak ediyorsun, goro?{{1:6:0A000B000C0008000003}}"
+    },
+    {
+      "label": "Npc_Goron020_2_Talk06",
+      "en": "{{3:1:0106}}Anything else you wanna know, goro?{{1:6:07000D00090008000003}}",
+      "tr": "{{3:1:0106}}Merak ettiğin başka bir şey var mı, goro?{{1:6:07000D00090008000003}}"
+    },
+    {
+      "label": "Npc_Goron020_2_Near00",
+      "en": "Beautiful view, goro...",
+      "tr": "Manzara harika, goro..."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "file": "EventFlowMsg/Npc_Zora005.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*sigh*",
+      "tr": "*iç çeker*"
+    },
+    {
+      "label": "near01",
+      "en": "*cough*",
+      "tr": "*öksürür*"
+    },
+    {
+      "label": "0000",
+      "en": "Get a load of this...",
+      "tr": "Şuna bir bak..."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "By yourself?",
+      "tr": "Tek başına mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Yes, please!",
+      "tr": "Evet, lütfen!"
+    },
+    {
+      "label": "0006",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0007",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "0011",
+      "en": "Morning.",
+      "tr": "Sabah."
+    },
+    {
+      "label": "0012",
+      "en": "Afternoon.",
+      "tr": "Öğle."
+    },
+    {
+      "label": "0013",
+      "en": "Night.",
+      "tr": "Gece."
+    },
+    {
+      "label": "0014",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Well, well! It is always nice to have a\nvisitor here.{{5:2}} Thank you for journeying\nto our fair {{0:3:0200}}Zora's Domain{{0:3:FFFF}}...\n...\n\n\n{{3:1:0A00}}Wait a moment... You...{{5:2}}\nYou're Link!\n\n{{3:1:0601}}The perpetrator who forced Lady Mipha\nto join his crusade 100 years ago,{{5:0}}\nonly to be destroyed by {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}!\nAs though I could ever forget that face.\n\n\nYou should know that the elderly here\nwho loved Lady Mipha still remember...{{5:0}}\nand they still resent you.\n{{3:1:0010}}I, however, resent the deed and not\nthe person.{{5:2}} I also believe in allowing\nthe mistakes of the past to wash away.\nLink...\n\n\nI have retired from my role as a priest.{{5:0}}\nI am now living my life free from the\nmaterial concerns of this world.",
+      "tr": "{{3:1:0000}}Vay, vay! Burada ziyaretçi görmek her\nzaman güzeldir.{{5:2}} Güzel {{0:3:0200}}Zora Diyarı'mıza{{0:3:FFFF}}\nkadar yürüdüğün için teşekkürler...\n...\n\n\n{{3:1:0A00}}Dur bir dakika... Sen...{{5:2}}\nSen Link'sin!\n\n{{3:1:0601}}100 yıl önce Leydi Mipha'yı kendi\nseferine katılmaya zorlayıp,{{5:0}} sonunda\n{{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} yenik düşmesine yol açan!\nBu yüzü unutabilir miyim hiç.\n\n\nBilmelisin ki burada Leydi Mipha'yı seven\nyaşlılar hala her şeyi hatırlıyor...{{5:0}} ve hala\nsana içerliyorlar.\n{{3:1:0010}}Ancak ben kişiye değil, yapılan hataya\nkızarım.{{5:2}} Ayrıca geçmişteki hataların\nsularla akıp gitmesi gerektiğine inanırım.\nLink...\n\n\nRahiplik görevimden emekliye ayrıldım.{{5:0}}\nArtık bu dünyanın maddi kaygılarından\nuzak bir hayat sürüyorum."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}As for the location... {{5:0}}Hmmm...\n\n\n{{0:3:0200}}Tarrey Town {{0:3:FFFF}}in {{0:3:0200}}Akkala{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Yere gelince... {{5:0}}Hmmm...\n\n\n{{0:3:0200}}Akkala'daki{{0:3:FFFF}} {{0:3:0200}}Tarrey Kasabası{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0100}}I have been waiting to hear those words.{{5:2}}\nNow, please tell me the specifics...",
+      "tr": "{{3:1:0100}}Bu sözleri duymayı bekliyordum.{{5:2}}\nŞimdi lütfen bana ayrıntıları anlat..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}{{0:3:0200}}Akkala {{0:3:FFFF}}isn't too far from here.{{5:1}} It would\nplease me to hurry there right away.{{1:4:020003000002}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Akkala {{0:3:FFFF}}buradan pek uzak sayılmaz.{{5:1}} Vakit\nkaybetmeden oraya gitmek beni çok\nmemnun eder.{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0009}}No need to worry about me.{{5:2}}\nI have always had confidence\nin my fins and feet!",
+      "tr": "{{3:1:0009}}Benim için endişelenmene gerek yok.{{5:2}}\nYüzgeçlerime ve ayaklarıma her zaman\ngüvenmişimdir!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0701}}It has been a long while since I have\nhad work.{{5:0}} I am eager to put my skills\nto good use!\n{{3:1:0000}}You should come as well.{{5:0}} I will start\nmy preparations in {{0:3:0200}}Tarrey Town{{0:3:FFFF}}\nin the meantime.",
+      "tr": "{{3:1:0701}}İş almayalı uzun zaman olmuştu.{{5:0}}\nHünerlerimi yeniden sergilemek için\nsabırsızlanıyorum!\n{{3:1:0000}}Sen de gelmelisin.{{5:0}} Ben o sırada\n{{0:3:0200}}Tarrey Kasabası'ndaki{{0:3:FFFF}} hazırlıklarıma\nbaşlayacağım."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Joining two souls is a true honor, one I\nshall stake my life on.{{5:0}} Just one more\nwedding...and I shall be fulfilled.",
+      "tr": "{{3:1:0000}}İki ruhu birleştirmek uğruna canımı\nkoyacağım gerçek bir onurdur.{{5:0}} Tek bir\ndüğün daha... ve gözüm arkada kalmayacak."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Joining two souls is a true honor, one I\nshall stake my life on.{{5:0}} Just one more\nwedding...and I shall be fulfilled.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}İki ruhu birleştirmek uğruna canımı\nkoyacağım gerçek bir onurdur.{{5:0}} Tek bir\ndüğün daha... ve gözüm arkada kalmayacak.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}However... {{5:0}}Ever since I retired, each day\nis more boring than the last...\n\nSpending day after day in idleness,{{5:0}}\nonly to pass from this world soon...\n\nLink...{{5:0}} As I'm sure you are well aware,\nthe afterlife lays claim to all. We never\nknow when it will beckon.",
+      "tr": "{{3:1:0000}}Gelgelelim... {{5:0}}Emekli olduğumdan beri her\ngün bir öncekinden daha sıkıcı geçiyor...\n\nGün üstüne günü boş boş geçirip{{5:0}}\nyakında bu dünyadan göçüp gitmek...\n\nLink...{{5:0}} Senin de çok iyi bildiğinden\neminim ki öteki dünya er geç herkesi\nçağırır. Ne zaman sesleneceği hiç bilinmez."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:070A}}Bah ha ha!{{5:0}} Leave it to me!",
+      "tr": "{{3:1:070A}}Bah ha ha!{{5:0}} Sen bana bırak!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}May the kindness of Goddess Hylia{{5:0}}\nbe ever with you...",
+      "tr": "{{3:1:0000}}Tanrıça Hylia'nın merhameti{{5:0}}\ndaima seninle olsun..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}If during your travels you meet any\n{{0:3:0000}}engaged couples{{0:3:FFFF}},{{5:0}} I would like you to\nintroduce them to me.",
+      "tr": "{{3:1:0000}}Yolculuğun sırasında {{0:3:0000}}nişanlı çiftlerle{{0:3:FFFF}}\nkarşılaşırsan{{5:0}} onları benimle tanıştırmanı\nisterim."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Link...{{5:1}} Are you in need of a good sleep\nand a hearty meal?{{1:4:060001000001}}",
+      "tr": "{{3:1:0000}}Link...{{5:1}} Güzel bir uykuya ve doyurucu bir\nyemeğe ihtiyacın var mı?{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}I thought so.{{5:1}} Thanks to the benevolence\nof the Goddess Hylia,{{5:0}} I can offer you a\nplace to stay.\nWhen would you like me to wake you?{{1:6:0B000C000D000E000003}}",
+      "tr": "{{3:1:0000}}Tahmin etmiştim.{{5:1}} Tanrıça Hylia'nın inayeti\nsayesinde{{5:0}} sana kalacak bir yer\nsunabilirim.\nSeni ne zaman uyandırmamı istersin?{{1:6:0B000C000D000E000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}It shall be done.{{5:0}} Now then, time for a\nshort rest...",
+      "tr": "{{3:1:0000}}Başüstüne.{{5:0}} Öyleyse kısa bir dinlenme\nvakti..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Did you sleep well?",
+      "tr": "{{3:1:0000}}İyi uyudun mu?"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0900}}Ohmmm... {{5:0}}Goddess Hyliaaaa...\n\n\nPlease cast your divine judgment down\nupon the humble servant {{5:0}}who speaks to\nme from atop my furniture...",
+      "tr": "{{3:1:0900}}Ohmmm... {{5:0}}Ey Tanrıça Hyliaaaa...\n\n\nLütfen eşyalarımın tepesine çıkıp{{5:0}} benimle\nkonuşan şu aciz kuluna ilahi hükmünü\nindir..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}I have heard...\n\n\nHudson and Rhondson are planning on\nhaving a ceremony, correct?",
+      "tr": "{{3:1:0000}}Duyduğuma göre...\n\n\nHudson ile Rhondson bir düğün töreni\nyapmayı planlıyormuş, değil mi?"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Hudson and Rhondson's ceremony...{{5:0}}\nI have agreed to preside over it.",
+      "tr": "{{3:1:0000}}Hudson ile Rhondson'ın nikah töreni...{{5:0}}\nTözeni yönetmeyi kabul ettim."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}But it would seem that an important\nguest has yet to arrive...{{5:1}} You should\nask Hudson for the details.",
+      "tr": "{{3:1:0000}}Fakat görünüşe göre önemli bir davetli\nhenüz teşrif etmemiş...{{5:1}} Ayrıntıları\nHudson'a sormalısın."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}It was a beautiful ceremony.\n\n\nIt has been a long while since I last\nperformed rites like that,{{5:0}} so my voice\nwas a little shrill and nervous.\nHudson and Rhondson are lucky to have\nfound each other. Clearly they were\nguided by Goddess Hylia.\nMarriages are made in heaven...{{5:2}}\nPerhaps you will find your own\npartner one day...",
+      "tr": "{{3:1:0000}}Çok güzel bir törendi.\n\n\nBöyle bir nikah kıymayalı uzun zaman\nolmuştu;{{5:0}} bu yüzden sesim biraz titrek\nve heyecanlı çıktı.\nHudson ve Rhondson birbirlerini buldukları\niçin çok şanslılar. Tanrıça Hylia'nın onlara\nyol gösterdiği aşikar.\nEvlilikler göklerde yazılır...{{5:2}}\nBelki bir gün sen de kendi hayat\narkadaşını bulursun..."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}Oh, by the way... {{5:0}}Hudson mentioned\nthat he wanted to speak with you.\n\nGo and find him, hm?",
+      "tr": "{{3:1:0000}}Ha, bu arada... {{5:0}}Hudson seninle konuşmak\nistediğinden bahsetmişti.\n\nGidip onu bir bulsan iyi olur, ha?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}Hmm. Link...",
+      "tr": "{{3:1:0000}}Hmm. Link..."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}We can start the ceremony anytime.{{5:0}}\nTalk to Hudson when you are ready\nto begin.\nOr...{{5:0}}if you are looking for a place to\nstay the night,{{5:0}} please speak with me\nat the counter.",
+      "tr": "{{3:1:0000}}Törene istediğimiz an başlayabiliriz.{{5:0}}\nBaşlamaya hazır olduğunda Hudson ile\nkonuş.\nYa da...{{5:0}} geceyi geçirecek bir yer\narıyorsan{{5:0}} lütfen tezgahın orada benimle\nkonuş."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}The preparations for the ceremony have\nbeen taken care of.{{5:1}} Speak to Hudson\nwhen you are ready to begin.",
+      "tr": "{{3:1:0000}}Tören hazırlıkları tamamlandı.{{5:1}} Başlamaya\nhazır olduğunda Hudson ile konuş."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0000}}Oh, humble servant led here by destiny...{{5:1}}\nI can provide you with one meal and\nsome lodging.\nCome and speak with me at the counter.",
+      "tr": "{{3:1:0000}}Ey kaderin buraya sürüklediği mütevazı\nyolcu...{{5:1}} Sana bir öğün yemek ve kalacak\nyer sağlayabilirim.\nGelip tezgahın orada benimle konuş."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0000}}Need a place to stay?{{5:1}} If so, come speak\nwith me at the counter.",
+      "tr": "{{3:1:0000}}Kalacak bir yer mi lazım?{{5:1}} Öyleyse gelip\ntezgahın orada benimle konuş."
+    }
+  ]
+}

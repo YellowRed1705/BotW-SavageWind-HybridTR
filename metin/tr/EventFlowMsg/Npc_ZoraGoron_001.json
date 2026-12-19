@@ -1,0 +1,95 @@
+{
+  "file": "EventFlowMsg/Npc_ZoraGoron_001.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Where are you from?",
+      "tr": "Nerelisin?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Death Mountain?",
+      "tr": "Ölüm Dağı mı?"
+    },
+    {
+      "label": "0003",
+      "en": "You eat rocks?",
+      "tr": "Kaya mı yiyorsunuz?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Hey.",
+      "tr": "{{3:1:0002}}Selam."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0001}}That's cuz I can touch {{0:3:0200}}shock arrows{{0:3:FFFF}}.\nBut I also weigh...well, a lot.\n\n\"There's no way I'll be able to carry you\non my back!\"\n\n{{3:1:090C}}...That's what Prince Sidon said to me.\n\n\n{{3:1:0009}}That was kinda rude of him, wasn't it?",
+      "tr": "{{3:1:0001}}Çünkü ben {{0:3:0200}}Elektrik Oklarına{{0:3:FFFF}} dokunabiliyorum.\nAma ağırlığım da... eh, epey fazladır.\n\n\"Seni sırtımda taşımamın imkanı yok!\"\n\n\n{{3:1:090C}}...Prens Sidon bana aynen böyle dedi.\n\n\n{{3:1:0009}}Biraz kabalık etti sanki, değil mi?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}You're a Hylian, aren't you?{{5:1}} It's rare to\nsee your kind around here.",
+      "tr": "{{3:1:0001}}Hyliansın, değil mi?{{5:1}} Buralarda sizinkilere\npek rastlanmaz."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0009}}As for me, I was roamin' nearby during\nmy travels{{5:0}} when Prince Sidon recruited\nme and brought me here.",
+      "tr": "{{3:1:0009}}Bana gelince, yolculuğum sırasında yakınlarda\ndolaşıyordum ki{{5:0}} Prens Sidon beni seçip\nburaya getirdi."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0006}}If you're free, would ya like to chat?{{1:8:03002C004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00530074006F006E006500020030004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00440065006100740068004D00740000000000010000000003}}",
+      "tr": "{{3:1:0006}}Vaktin varsa biraz laflayalım mı?{{1:8:03002C004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00530074006F006E006500020030004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00440065006100740068004D00740000000000010000000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}See ya!",
+      "tr": "{{3:1:0004}}Görüşürüz!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}I'm from Goron City!{{5:1}}\nIt's near {{0:3:0200}}Death Mountain{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Goron Şehri'ndenim!{{5:1}}\n{{0:3:0200}}Ölüm Dağı'nın{{0:3:FFFF}} yakınlarındadır."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0510}}But Zora's Domain is pretty amazing, too.{{5:2}}\nWater is fallin' down from the sky...\nImagine that!",
+      "tr": "{{3:1:0510}}Ama Zora Diyarı da bayağı harikaymış.{{5:2}}\nGökten aşağı şırıl şırıl su yağıyor...\nDüşünebiliyor musun!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:080E}}It's super hot there. Unlike here.",
+      "tr": "{{3:1:080E}}Orası buranın aksine kavurucu sıcaktır."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0A16}}What? You don't know about\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}?!\n\n{{3:1:0001}}On a sunny day, you can see the volcano\nfrom anywhere in Hyrule!\n\n{{3:1:0004}}Us Gorons eat rocks, ya know.{{5:1}} So it's\nreally comfortable for us to live around\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}.",
+      "tr": "{{3:1:0A16}}Ne? {{0:3:0200}}Ölüm Dağı'nı{{0:3:FFFF}} bilmiyor musun?!\n\n\n{{3:1:0001}}Güneşli bir günde o yanardağı Hyrule'un\nher yerinden görebilirsin!\n\n{{3:1:0004}}Biz Goronlar kaya yeriz bilirsin.{{5:1}} Bu yüzden\n{{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} çevresinde yaşamak bizim için\nçok rahattır."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:070B}}That's right! {{5:1}}They're the best!\n\n\n{{3:1:0013}}Rocks are great, but the ones called\ngems...{{5:0}} Ya know, the sparkly ones?\nThose taste terrible!\n{{3:1:0B0C}}Nothin' to do with those but sell 'em...{{5:0}}\nor use 'em as craftin' materials in the\nol' workshop.",
+      "tr": "{{3:1:070B}}Aynen öyle! {{5:1}}Kayadan güzeli yoktur!\n\n\n{{3:1:0013}}Kayalar şahanedir ama şu cevher denen\ntaşlar...{{5:0}} Hani şu parıl parıl parlayanlar?\nTadı berbattır!\n{{3:1:0B0C}}Onları satmaktan{{5:0}} ya da emektar atölyede\nmalzeme olarak kullanmaktan başka yapılacak\nbir şey yok."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0006}}Is there somethin' else ya wanna ask?{{1:8:03002C004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00530074006F006E006500020030004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00440065006100740068004D00740000000000010000000003}}",
+      "tr": "{{3:1:0006}}Sormak istediğin başka bi' şey var mı?{{1:8:03002C004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00530074006F006E006500020030004E00700063005F005A006F007200610047006F0072006F006E003000300031005F00440065006100740068004D00740000000000010000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0002}}Nice weather today, isn't it?",
+      "tr": "{{3:1:0002}}Bugün hava ne güzel, değil mi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0002}}Hey there! {{5:0}}The water feels nice,\ndoesn't it?",
+      "tr": "{{3:1:0002}}Selam! {{5:0}}Su çok ferahlatıcı geliyor,\ndeğil mi?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/Npc_GerudoDesert001.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0004}}A Hylian?{{5:0}} That's a rare sight so far\nfrom your homeland.{{0:4}}My orders from the {{0:3:0200}}chief{{0:3:FFFF}} are to\nmonitor the {{0:3:0200}}Divine Beast{{0:3:FFFF}} from here.{{0:4}}The {{0:3:0000}}sandstorms and lightning are fierce{{0:3:FFFF}}\naround that thing.{{5:0}} You're as mortal as\nanyone, so don't get too close.",
+      "tr": "{{3:1:0004}}Bir Hylian mı?{{5:0}} Yurdundan bu kadar\nuzakta nadir görülen bir manzara.{{0:4}}{{0:3:0200}}Şeften{{0:3:FFFF}} aldığım emir, {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}}\nburadan gözetlemek.{{0:4}}Onun etrafında {{0:3:0000}}kum fırtınaları ve\nyıldırımlar çok şiddetli{{0:3:FFFF}}.{{5:0}} Sen de herkes\ngibi ölümlüsün, fazla yaklaşma."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0000}}The {{0:3:0000}}sandstorms and lightning are fierce{{0:3:FFFF}}\naround that thing.{{5:0}} You're as mortal as\nanyone, so don't get too close.",
+      "tr": "{{3:1:0000}}Onun etrafında {{0:3:0000}}kum fırtınaları ve\nyıldırımlar çok şiddetli{{0:3:FFFF}}.{{5:0}} Sen de herkes\ngibi ölümlüsün, fazla yaklaşma."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Divine Beast{{0:3:FFFF}} has calmed down,\nbut the monsters around here haven't.{{0:4}}I'll patrol the {{0:3:0200}}Gerudo Desert {{0:3:FFFF}}for a while\nmore and keep an eye on things here.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşti ama buralardaki\ncanavarlar hala rahat durmuyor.{{0:4}}Bir süre daha {{0:3:0200}}Gerudo Çölü'nde{{0:3:FFFF}} devriye\ngezip etrafa göz kulak olacağım."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}I'll patrol the {{0:3:0200}}Gerudo Desert {{0:3:FFFF}}for a while\nmore and keep an eye on things here.",
+      "tr": "{{3:1:0000}}Bir süre daha {{0:3:0200}}Gerudo Çölü'nde{{0:3:FFFF}} devriye\ngezip etrafa göz kulak olacağım."
+    }
+  ]
+}

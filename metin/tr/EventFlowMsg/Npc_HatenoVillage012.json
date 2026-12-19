@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage012.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Time for a breather...",
+      "tr": "Soluklanma vakti..."
+    },
+    {
+      "label": "near02",
+      "en": "Phew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "near03",
+      "en": "Gotta get workin'...",
+      "tr": "İşe koyulmalı..."
+    },
+    {
+      "label": "near04",
+      "en": "Hup! There we go.",
+      "tr": "Hop! İşte oldu."
+    },
+    {
+      "label": "near05",
+      "en": "Zzzrrnnngh...",
+      "tr": "Zzzrrnnnğh..."
+    },
+    {
+      "label": "near06",
+      "en": "♪At Mount Lanayru...♪",
+      "tr": "♪Lanayru Dağı'nda...♪"
+    },
+    {
+      "label": "near07",
+      "en": "♪Spring of Wisdom...♪",
+      "tr": "♪Bilgelik Pınarı...♪"
+    },
+    {
+      "label": "near08",
+      "en": "♪Goddess attendants...♪",
+      "tr": "♪Tanrıçanın hizmetkarları...♪"
+    },
+    {
+      "label": "0000",
+      "en": "Nothing of interest?",
+      "tr": "İlginç bir şey yok mu?"
+    },
+    {
+      "label": "0001",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0002",
+      "en": "Mount Lanayru?",
+      "tr": "Lanayru Dağı mı?"
+    },
+    {
+      "label": "0004",
+      "en": "Sorry.",
+      "tr": "Kusura bakma."
+    },
+    {
+      "label": "0005",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0006",
+      "en": "Spring of Wisdom?",
+      "tr": "Bilgelik Pınarı mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0604}}Hey! {{5:0}}Traveler, right? I could tell.\n\n\nWell, there's not a whole lot to see\nin this village, but knock yourself out.{{1:10:000001CD}}",
+      "tr": "{{3:1:0604}}Hey! {{5:0}}Gezginsin, değil mi? Gözünden anladım.\n\n\nŞey, bu köyde görülecek pek bir şey yoktur\nama keyfine bak yine de.{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0500}}Well... {{5:0}}\"Nothing\" might be going a little\nbit overboard...\n\nWe do have a {{0:3:0200}}dye shop{{0:3:FFFF}}. I don't think \nthey have one of those in other towns.",
+      "tr": "{{3:1:0500}}Şey... {{5:0}}\"Hiçbir şey yok\" demek biraz abartı\nkaçmış olabilir...\n\nBir {{0:3:0200}}boya dükkanımız{{0:3:FFFF}} var mesela. Başka\nkasabalarda bir benzeri olduğunu sanmam."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0606}}Say, isn't that {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} \nIsn't that Grandma Purah's?\n\n{{3:1:0001}}{{0:3:0200}}Her house {{0:3:FFFF}}isn't near here.{{5:0}} It's way on\nthe eastern edge of the village.",
+      "tr": "{{3:1:0606}}Baksana, şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}}\nPurah Nine'ninki değil mi o?\n\n{{3:1:0001}}{{0:3:0200}}Onun evi{{0:3:FFFF}} buralarda değil.{{5:0}} Köyün ta doğu\nucunda kalıyor."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Well, see ya.",
+      "tr": "{{3:1:0000}}Neyse, görüşürüz."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Yeah, {{0:3:0200}}Mount Lanayru{{0:3:FFFF}}'s interesting...{{5:0}}\n\n\nThe {{0:3:0200}}{{0:3:0000}}Spring of Wisdom{{0:3:0200}} {{0:3:FFFF}}the princess of \n{{0:3:0200}}Hyrule{{0:3:FFFF}} used for{{5:0}} purification is said to\nbe somewhere on that mountain.\nA special fountain? {{5:0}}That the princess\nhad to endure hardship to visit?{{5:1}} I bet \nthe royal family left a treasure there!\n{{3:1:0012}}...Well,{{5:0}} at least maybe they could've.\nI would've if I was royal.\n\nAnyway, {{0:3:0200}}Mount Lanayru{{0:3:FFFF}} is a mysterious\nplace, and it's engulfed in ice.{{5:2}}\nIf there IS treasure, no one's getting it.",
+      "tr": "{{3:1:0000}}Evet, {{0:3:0200}}Lanayru Dağı{{0:3:FFFF}} ilginç bir yerdir...{{5:0}}\n\n\n{{0:3:0200}}Hyrule{{0:3:FFFF}} prensesinin arınmak için{{5:0}} kullandığı\n{{0:3:0200}}{{0:3:0000}}Bilgelik Pınarı{{0:3:0200}}'nın{{0:3:FFFF}} o dağda bir yerde\nolduğu söylenir.\nÖzel bir pınar ha? {{5:0}}Prensesin ulaşmak için\nbüyük zorluklara katlandığı bir yer?{{5:1}} Kraliyet\nailesi oraya kesin bir hazine bırakmıştır!\n{{3:1:0012}}...Yani,{{5:0}} en azından bırakmış olabilirler.\nKraliyetten olsam ben bırakırdım.\n\nHer neyse, {{0:3:0200}}Lanayru Dağı{{0:3:FFFF}} gizemli bir yerdir\nve tamamen buzlarla kaplıdır.{{5:2}}\nOrada hazine VARSA bile kimse alamaz."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0606}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{0:3:0200}}{{5:0}} {{0:3:FFFF}}It belongs to the \n{{0:3:0200}}director {{0:3:FFFF}}at the research center, right?\n\n{{3:1:0001}}The {{0:3:0200}}research center{{0:3:FFFF}} isn't near here.{{5:0}}\nIt's way on the east side of the village.",
+      "tr": "{{3:1:0606}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{0:3:0200}}{{5:0}}{{0:3:FFFF}} Araştırma merkezindeki\n{{0:3:0200}}müdüre{{0:3:FFFF}} ait, değil mi?\n\n{{3:1:0001}}{{0:3:0200}}Araştırma merkezi{{0:3:FFFF}} buraya yakın değil.{{5:0}}\nKöyün ta doğu yakasında kalıyor."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}We also have {{0:3:0200}}Mount Lanayru{{5:0}}{{0:3:FFFF}} way up to\nthe north. See it?{{1:10:020001CD}}\n",
+      "tr": "{{3:1:0000}}Ayrıca ta kuzeyde yükselen {{0:3:0200}}Lanayru Dağı{{5:0}}{{0:3:FFFF}}\nvar. Görüyor musun?{{1:10:020001CD}}\n"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Well...{{5:0}}if you have some time to kill,{{5:0}}\nfeel free to have a look around up there.",
+      "tr": "{{3:1:0000}}Eh... {{5:0}}öldürecek vaktin varsa{{5:0}} yukarı çıkıp\netrafa bir göz atabilirsin."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0900}}*yawn* {{5:0}}Hm...",
+      "tr": "{{3:1:0900}}*esner* {{5:0}}Hım..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0013}}Hm?",
+      "tr": "{{3:1:0013}}Hım?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0002}}Hey, you're out early.",
+      "tr": "{{3:1:0002}}Hey, erkencisin."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0002}}Hey, how are you?",
+      "tr": "{{3:1:0002}}Selam, nasılsın?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0002}}Good evenin' there.",
+      "tr": "{{3:1:0002}}İyi akşamlar bakalım."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0600}}You need something?{{1:8:060000000200000005000000010000000003}}",
+      "tr": "{{3:1:0600}}Bir şey mi lazımdı?{{1:8:060000000200000005000000010000000003}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:000B}}Ask anyone what the most famous\nmountain visible{{5:0}} from Hateno Village is,{{5:1}}\nand they'll tell you {{0:3:0200}}Mount Lanayru{{0:3:FFFF}}.",
+      "tr": "{{3:1:000B}}Hateno Köyü'nden görünen{{5:0}} en meşhur dağ\nhangisi diye kime sorsan{{5:1}} sana {{0:3:0200}}Lanayru Dağı{{0:3:FFFF}}\nder."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}So, yeah...{{5:0}} Not sure if any of that\ninformation was actually useful...",
+      "tr": "{{3:1:0000}}İşte öyle...{{5:0}} Bu anlattıklarımın herhangi\nbiri işine yarar mı emin değilim gerçi..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0004}}Oh, hey!{{5:0}} Traveler, right?\n\n\nWelcome! {{5:1}}Or that's what I WOULD say...{{5:0}}\nThis is a pretty abnormal hour for\nofficial welcoming, though.{{1:10:040001CD}}",
+      "tr": "{{3:1:0004}}Aa, selam!{{5:0}} Gezginsin, değil mi?\n\n\nHoş geldin! {{5:1}}Yani normalde öyle derdim...{{5:0}}\nAma resmi karşılama için epey tuhaf bir\nsaatteyiz.{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:050C}}Well...{{5:0}} I guess it's OK this time, but...{{5:0}}\nI don't really have any welcome gossip...{{5:0}}\n\n{{3:1:0001}}No real \"talk of the town,\" per se...{{5:0}}\nI guess I could give my personal \nhighlights?{{1:10:070001CD}}\nI guess if I had to name attractions...{{5:0}}\nI'm partial to the funny-talking guy at the\n{{0:3:0200}}dye shop{{0:3:FFFF}}{{5:0}} or {{5:0}}Mr. Seldon's running...\n{{3:1:010B}}Guess a running man isn't an attraction...{{5:0}}\nOh, but we have a view of that famous\nmountain to the north, {{0:3:0200}}Mount Lanayru{{0:3:FFFF}}.{{1:10:020001CD}}",
+      "tr": "{{3:1:050C}}Şey...{{5:0}} Bu seferlik sorun değil ama...{{5:0}}\nhoş geldin sohbeti edecek pek dedikodum yok...{{5:0}}\n\n{{3:1:0001}}Öyle \"kasabanın diline düşmüş\" bir olay yok...{{5:0}}\nİstersen kendi favorilerimi sayabilirim?{{1:10:070001CD}}\nGezilecek yer saymam gerekirse...{{5:0}}\n{{0:3:0200}}boya dükkanındaki{{0:3:FFFF}} komik konuşan adamı{{5:0}}\nya da {{5:0}}Bay Seldon'ın koşuşturmasını severim...\n{{3:1:010B}}Gerçi koşan bir adam turistik sayılmaz...{{5:0}}\nHa, ama kuzeydeki o meşhur {{0:3:0200}}Lanayru Dağı{{0:3:FFFF}}\nmanzaramız vardır.{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}The {{0:3:0200}}{{0:3:0000}}Spring of Wisdom{{0:3:0200}} {{0:3:FFFF}}is a place where\nthe princesses of {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}used to\ngo to do {{5:0}}some kind of ceremony. \nNo idea exactly what kind of ceremony, \nbut{{5:0}} anyway, it's not a place where us\nordinary folk go. No princesses here.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0200}}{{0:3:0000}}Bilgelik Pınarı{{0:3:0200}}{{0:3:FFFF}}, eskiden {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}}\nprenseslerinin bir çeşit tören yapmak{{5:0}} için\ngittikleri bir yermiş.\nNe tür bir tören olduğuna dair hiçbir fikrim\nyok ama{{5:0}} biz sıradan halkın gideceği bir\nyer değil sonuçta. Buralarda prenses ne gezer."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}I'm the guy that works the field,\nobviously. Sometimes, the crops yield\nmore than I need to feed myself.\nWhen that happens, I harvest all the\nproduce{{5:0}} and send it over to Mr. Pruce's\nplace, East Wind.",
+      "tr": "{{3:1:0000}}Gördüğün gibi tarlayı ekip biçen kişiyim.\nBazen ekinler kendi boğazıma yetenden\nfazla mahsul veriyor.\nÖyle olduğunda tüm mahsulü hasat edip{{5:0}}\nBay Pruce'un dükkanına, Doğu Rüzgarı'na\ngönderiyorum."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0004}}You can probably tell, but I'm checking\nthe reservoir... Irrigation, you know?\n\nIf you don't keep an eye on the water\nflow,{{5:0}} the crops can drown.",
+      "tr": "{{3:1:0004}}Anlamışsındır herhalde, su haznesini kontrol\nediyorum... Sulama işleri işte, bilirsin.\n\nSuyun akışına göz kulak olmazsan{{5:0}} ekinleri\nsu basabilir."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0109}}Sometimes, I can't help but watch my\nsweet little daughter sleep at night.\nDreaming her dreams...\nGuess you'd have to be a parent to\nunderstand. {{5:0}}{{3:1:0301}}But lemme tell you, it sure\nleaves me sleepy in the morning!",
+      "tr": "{{3:1:0109}}Bazen geceleri tatlı küçük kızımın uyuyuşunu\nizlemekten kendimi alamıyorum.\nRüyalara dalışını...\nAnlamak için anne baba olmak lazım sanırım.{{5:0}}\n{{3:1:0301}}Ama şunu söyleyeyim, sabahları insanı\nacayip uykusuz bırakıyor!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Anything else you want to ask me?{{1:8:060000000200000005000000010000000003}}",
+      "tr": "{{3:1:0000}}Bana sormak istediğin başka bir şey var mı?{{1:8:060000000200000005000000010000000003}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0900}}Awwwww...",
+      "tr": "{{3:1:0900}}Yaaaa..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{0:2:5000}}{{3:1:0300}}I'll stay up and watch my daughter sleep...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0300}}Uyumayıp kızımın uyuyuşunu izleyeceğim...{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{0:2:5000}}{{3:1:0300}}Guess it's time to knock off for the day...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0300}}Sanırım bugünlük paydos etme vakti geldi...{{0:2:6400}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{0:2:5000}}{{3:1:011A}}♪Another day of work!♪ {{5:2}}Yup...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:011A}}♪Yeni bir iş günü daha!♪ {{5:2}}Evet...{{0:2:6400}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{0:2:5000}}{{3:1:011A}}♪Rain or shine, do that work for my daughter.♪\n{{5:2}}Guess that's life, and not a bad one.{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:011A}}♪Yağmur çamur demeden kızım için çalışırım.♪\n{{5:2}}Hayat bu işte, hiç de fena sayılmaz.{{0:2:6400}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{0:2:5000}}{{3:1:011A}}♪If it rains, I'll go to the reservoir.♪ {{5:2}}I guess...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:011A}}♪Yağmur yağarsa su haznesine giderim.♪ {{5:2}}Sanırım...{{0:2:6400}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0600}}...Uh-oh.{{5:2}} Someone heard me talking to\nmyself. Oh, well.",
+      "tr": "{{3:1:0600}}...Eyvah.{{5:2}} Kendi kendime konuştuğumu bir\nduyan oldu. Neyse ne."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0600}}If you want to talk,{{5:0}} come find me when\nI get settled. Not a good walk-and-talker.",
+      "tr": "{{3:1:0600}}Konuşmak istiyorsan{{5:0}} bir yere yerleştiğimde\nyanıma gel. Yürürken konuşmakta pek iyi değilimdir."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0600}}If you need to talk to me,{{5:0}} just give me\na chance to park myself, OK?{{5:0}}\nI think better when I'm not moving.",
+      "tr": "{{3:1:0600}}Benimle konuşman lazımsa{{5:0}} soluklanıp bir yere\noturmama fırsat ver, olur mu?{{5:0}}\nHareket etmezken kafam daha iyi çalışıyor."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0600}}...Oops, {{5:2}}someone heard me singing...\nbadly.",
+      "tr": "{{3:1:0600}}...Tüh, {{5:2}}biri şarkı söylediğimi duydu...\nhem de bu detone sesimle."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0600}}Uh-oh,{{5:2}} you again.",
+      "tr": "{{3:1:0600}}Eyvah,{{5:2}} yine sen."
+    }
+  ]
+}

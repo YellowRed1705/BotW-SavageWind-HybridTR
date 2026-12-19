@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/RiversideMini_RoyalRecipe.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "Ah, a customer. Are you traveling alone?\nThis inn gets full marks for beauty, so I\nhighly recommend taking a rest here.",
+      "tr": "Aa, bir müşteri. Yalnız mı seyahat\nediyorsun? Bu han güzellikten tam not\nalır, burada dinlenmeni şiddetle öneririm."
+    },
+    {
+      "label": "Talk01",
+      "en": "Traveling alone—and in the rain no less?\nThis inn is a thing of beauty, rain or\nshine, so it's a fine place to take a break.",
+      "tr": "Yalnız seyahat ediyorsun - hem de bu\nyağmurda ha? Yağmur çamur demeden bu\nhan tam bir güzellik abidesidir, mola ver."
+    },
+    {
+      "label": "Talk02",
+      "en": "The river here makes for some lovely\nscenery, and if you head northeast from\nhere, you'll find the Millennio Sandbar.\nThe scenery there is every bit as lovely\nas the scenery here!\n\nI'm something of a connoisseur of\nbeauty, you see—I simply cannot\nresist a beautiful sight!\n{{4:1:08CD}}I try to exude this in all things, not least\nof all my own beautiful appearance.",
+      "tr": "Buradaki nehir harika bir manzara sunar;\nburadan kuzeydoğuya ilerlersen Millennio\nKum Sığlığı'na ulaşırsın.\nOranın manzarası da buranınki kadar\nlâtif ve büyüleyicidir!\n\nAnlayacağın ben bir güzellik erbabıyım -\ngüzel bir manzaraya asla karşı koyamam!\n\n{{4:1:08CD}}Başta kendi göz alıcı görünümüm olmak\nüzere bu zarafeti her şeyime yansıtmaya\nözen gösteririm."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B01}}Speaking of, has anyone ever told you...\nYou have the most beautiful features!",
+      "tr": "{{3:1:0B01}}Lafı açılmışken, daha önce söyleyen\noldu mu bilmem ama... Yüz hatların\nson derece güzel!"
+    },
+    {
+      "label": "Talk04",
+      "en": "Ahh, I do have many fond memories of\nthis beautiful land... If you have the\ntime, would you indulge me?{{1:4:000001000001}}",
+      "tr": "Ahh, bu güzel topraklara dair pek çok\nhoş hatıram var... Vaktin varsa beni\ndinleme inceliğini gösterir misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll listen.",
+      "tr": "Dinlerim."
+    },
+    {
+      "label": "0001",
+      "en": "Not now.",
+      "tr": "Şimdi olmaz."
+    },
+    {
+      "label": "Talk_Yes",
+      "en": "{{3:1:070B}}Oh, you would?\nEven more beautiful on the inside!\nNow, let's see...{{3:1:0000}}",
+      "tr": "{{3:1:070B}}Aa, dinler misin gerçekten?\nİçin dışından da güzelmiş!\nPekala, bakalım...{{3:1:0000}}"
+    },
+    {
+      "label": "Talk_No",
+      "en": "{{3:1:090C}}Oh, I see...\nVery well. I'll be here if you change\nyour mind.",
+      "tr": "{{3:1:090C}}Aa, anlıyorum...\nPekala. Fikrini değiştirirsen ben\nburadayım."
+    },
+    {
+      "label": "Talk_Challenge00",
+      "en": "If you head north through Hyrule Field,\nyou'll see the castle surrounded by that\nfoul aura.\nIt has long been a den of monsters, but\nin its glory days it was surely a thing of\nwondrous beauty.\nIt was in that very castle in those very\ndays that my ancestor... Hmm, my\ngrandfather's grandfather, I believe...\nAnyway, he worked as the castle's\nappointed chef! I couldn't believe\nit myself!\nOh, how I wonder what sorts of cuisine \nmembers of the royal court enjoyed in\nthose good ol' days...{{3:1:0B10}}\nAs a child, I would often suffer meager\nmeals, all while dreaming of the beautiful\ndishes that might have graced my plate.\nOh, if only things had been different!{{3:1:0601}}\nGourmet spiced meat, seafood curry,\nmushroom risotto, egg pudding...\nOh, my, I think I'm salivating.{{3:1:070A}} And it's my\npursuit of those childhood dreams that\nexplains the fabulous body you see here!\nThese days, I enjoy my time working at\nthese stables, sharing my tales of beauty\nwith any traveler willing to listen.{{3:1:0601}}\nBut I still wonder what could have been.\nAnyway, excuse me... I seem to have\ncaught myself prattling on.\nBut looking upon your perfectly\nsymmetrical face and discussing meals of\nbeauty has rekindled my desire.\nIf you should happen to set foot inside\nHyrule Castle, could you find it in you to\nkeep an eye out for a cookbook?\nThere must be one lying around\nsomewhere in there! I'm simply dying to\nfinally sample the food of the royal court.",
+      "tr": "Hyrule Ovası boyunca kuzeye gidersen,\no uğursuz aurayla çevrili kaleyi\ngörürsün.\nUzun zamandır canavar yuvası olsa da\nşaşaalı günlerinde şüphesiz hayranlık\nuyandıran bir güzelliğe sahipti.\nİşte o eski günlerde, tam da o kalede\nbenim atam... Hımm, büyükbabamın\nbüyükbabasıydı sanırım...\nHer neyse, kalenin başaşçısı olarak\ngörev yapmış! Duyduğumda ben bile\ninanamamıştım!\nAh, o güzelim eski günlerde kraliyet\nsarayı mensupları kim bilir ne leziz\nyemeklerin tadını çıkarıyordu...{{3:1:0B10}}\nÇocukken tabağıma yakışacak o güzelim\nyemeklerin hayalini kurarak çoğu zaman\nkıt kanaat sofralara katlanırdım.\nAh, keşke her şey daha farklı olsaydı!{{3:1:0601}}\nGurme baharatlı et, deniz ürünlü köri,\nmantarlı risotto, yumurtalı puding...\nAman tanrım, ağzım sulandı.{{3:1:070A}} Karşında\nduran bu muhteşem vücudun sırrı da\nişte o çocukluk hayallerimin peşinden koşmamdır!\nBugünlerde bu ahırda çalışmaktan ve\ndinlemeye istekli her gezginle güzellik\nöykülerimi paylaşmaktan keyif alıyorum.{{3:1:0601}}\nYine de nasıl olabilirdi diye merak\netmeden duramıyorum. Neyse, afedersin...\nÇenem düştü yine.\nAma kusursuz simetrideki yüzüne bakıp\ngüzel yemeklerden bahsetmek içimdeki\narzuyu yeniden alevlendirdi.\nOlur da yolun Hyrule Kalesi'nin içine\ndüşerse, gözün bir yemek kitabı arar\nmı dersin?\nİçeride bir yerlerde mutlaka bir tane\nduruyordur! Kraliyet sarayının yemeklerini\nsonunda tatmak için yanıp tutuşuyorum."
+    },
+    {
+      "label": "Talk_Challenge01",
+      "en": "A cuisine lovely enough to be favored by\nthe Hyrulean royal family... If the recipe\nstill exists, I'd love to try it!",
+      "tr": "Hyrule kraliyet ailesinin beğenisini\nkazanacak kadar zarif bir mutfak...\nTarifi hala duruyorsa tatmayı çok isterim!"
+    },
+    {
+      "label": "Talk_Challenge02",
+      "en": "{{3:1:0A14}}You what?! You really discovered a royal\ncookbook?",
+      "tr": "{{3:1:0A14}}Ne dedin?! Gerçekten bir kraliyet yemek\nkitabı mı keşfettin?"
+    },
+    {
+      "label": "Talk_Challenge03",
+      "en": "Could I bother you further to prepare the\ndish for me? I must sample it!{{1:4:020004000001}}",
+      "tr": "Sana bir zahmet daha verip o yemeği\nbenim için hazırlamanı isteyebilir miyim?\nMutlaka tatmalıyım!{{1:4:020004000001}}"
+    },
+    {
+      "label": "Talk_Challenge04",
+      "en": "Could I bother you further to prepare the\ndish for me? I must sample it!{{1:4:030004000001}}",
+      "tr": "Sana bir zahmet daha verip o yemeği\nbenim için hazırlamanı isteyebilir miyim?\nMutlaka tatmalıyım!{{1:4:030004000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Give him fruitcake.",
+      "tr": "Meyveli pasta ver."
+    },
+    {
+      "label": "0003",
+      "en": "Give him monster cake.",
+      "tr": "Canavar pastası ver."
+    },
+    {
+      "label": "0004",
+      "en": "Not right now.",
+      "tr": "Şimdi olmaz."
+    },
+    {
+      "label": "Talk_Challenge05",
+      "en": "{{3:1:090C}}To taunt me with such a delectable and\nbeautiful aroma yet not share...\nSo cruel...",
+      "tr": "{{3:1:090C}}Böylesine nefis ve güzel bir kokuyla\naklımı çelip de paylaşmamak ha...\nNe kadar acımasızca..."
+    },
+    {
+      "label": "Talk_Challenge06",
+      "en": "This... This is the fruitcake said to be\neaten by the princess of Hyrule...",
+      "tr": "Bu... Bu, Hyrule prensesinin yediği\nsöylenen o meyveli pasta..."
+    },
+    {
+      "label": "Talk_Challenge07",
+      "en": "*crunch* *munch...munch*\n*gulp*",
+      "tr": "*kıtır* *şapır... şupur*\n*gulp*"
+    },
+    {
+      "label": "Talk_Challenge08",
+      "en": "{{4:1:04CD}}Simply...{{5:1}}delicious...{{5:0}} How could I possibly\ndescribe this experience?\n\n{{3:1:0B01}}A refreshing aroma reminiscent of\ngalloping across these majestic planes\non horseback...\nNo, that undersells the dish's complexity.\n\n\nIt fills me with that heart-thumping\nintensity that seizes your very soul\nwhen you're spotted by a Guardian!",
+      "tr": "{{4:1:04CD}}Tek kelimeyle... {{5:1}}enfes...{{5:0}} Bu deneyimi\nkelimelere nasıl dökebilirim ki?\n\n{{3:1:0B01}}Bu görkemli ovalarda at sırtında\ndörtnala koşmayı andıran ferahlatıcı\nbir rayiha...\nHayır, bu benzetme yemeğin derinliğini\nhafife almak olur.\n\nBir Muhafız tarafından fark edildiğinde\ninsanın ruhunu pençesine alan o kalp\nhoplatıcı yoğunlukla içimi dolduruyor!"
+    },
+    {
+      "label": "Talk_Challenge09",
+      "en": "A truly elegant dish!{{3:1:070B}} I never thought I\nwould taste something quite so thrilling.\n\nI really must thank you for giving me\nsuch a beautiful meal!{{3:1:070B}} Here, take this.\nFor your trouble.",
+      "tr": "Gerçekten asil bir yemek!{{3:1:070B}} Böylesine\nheyecan verici bir lezzet tadacağımı\nhiç düşünmemiştim.\nBana bu kadar güzel bir ziyafet sunduğun\niçin sana ne kadar teşekkür etsem az!{{3:1:070B}}\nAl bakalım, zahmetinin karşılığı."
+    },
+    {
+      "label": "Talk_Challenge10",
+      "en": "This monster cake is said to have been a\nfavorite of the minister of Hyrule.",
+      "tr": "Bu canavar pastasının Hyrule bakanının\nen sevdiği tatlı olduğu söylenir."
+    },
+    {
+      "label": "Talk_Challenge11",
+      "en": "{{4:1:04CD}}It tastes...beautiful...\nHow can I put it into words?{{3:1:0B01}}\n\nIt's like biting into a Chuchu...\n\n\nNo, no, that would be disgusting and\ndangerous. It stimulates the brain, much\nlike being pummeled by a Hinox!",
+      "tr": "{{4:1:04CD}}Tadı... öyle güzel ki...\nBunu nasıl kelimelere dökebilirim?{{3:1:0B01}}\n\nTıpkı bir Chuchu'yu ısırmak gibi...\n\n\nYok, hayır, o iğrenç ve tehlikeli olurdu.\nTıpkı bir Hinox'tan dayak yemek gibi\nbeyni uyarıyor!"
+    },
+    {
+      "label": "Talk_near00",
+      "en": "I could go for a bite...",
+      "tr": "Bir iki lokma iyi giderdi..."
+    },
+    {
+      "label": "Talk_near01",
+      "en": "Mm, royal cuisine...",
+      "tr": "Mmm, saray mutfağı..."
+    }
+  ]
+}

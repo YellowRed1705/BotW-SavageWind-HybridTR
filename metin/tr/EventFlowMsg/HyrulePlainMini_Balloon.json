@@ -1,0 +1,95 @@
+{
+  "file": "EventFlowMsg/HyrulePlainMini_Balloon.msbt",
+  "entries": [
+    {
+      "label": "Talk_0000",
+      "en": "{{3:1:0021}}{{0:2:5000}}Zzz...{{5:0}}zzz...{{0:2:6400}}{{5:1}}\n\n\n{{0:3:0000}}Balloons{{0:3:FFFF}}... Floaty, floaty...{{0:2:5000}}{{5:1}}{{0:2:6400}}\n\n\nZzz...{{0:2:5000}}{{5:1}}{{0:2:6400}}zzz...",
+      "tr": "{{3:1:0021}}{{0:2:5000}}Zzz...{{5:0}}zzz...{{0:2:6400}}{{5:1}}\n\n\n{{0:3:0000}}Balonlar{{0:3:FFFF}}... Uçuyor, süzülüyor...{{0:2:5000}}{{5:1}}{{0:2:6400}}\n\n\nZzz...{{0:2:5000}}{{5:1}}{{0:2:6400}}zzz..."
+    },
+    {
+      "label": "Talk_0001",
+      "en": "{{3:1:0004}}You brought me {{0:3:0000}}balloons{{0:3:FFFF}} even though\nthe weather is bad?{{5:1}}\n\nI wonder if the {{0:3:0000}}balloons {{0:3:FFFF}}will break\nthrough the clouds and soar in the\nclear skies.",
+      "tr": "{{3:1:0004}}Hava bu kadar kötüyken bile bana\n{{0:3:0000}}balon{{0:3:FFFF}} mu getirdin?{{5:1}}\n\nAcaba {{0:3:0000}}balonlar{{0:3:FFFF}} bulutları yarıp masmavi\ngökyüzünde süzülebilir mi?"
+    },
+    {
+      "label": "Talk_0006",
+      "en": "{{3:1:0B00}}The weather's so bad you can't even\nsee the sky!{{5:1}} Hey, listen to me, mister!",
+      "tr": "{{3:1:0B00}}Hava o kadar bozuk ki gökyüzü bile\ngörünmüyor!{{5:1}} Hey abi, beni dinlesene!"
+    },
+    {
+      "label": "Talk_0002",
+      "en": "{{3:1:0022}}Good kid,{{5:0}} good kid!{{5:0}} Goes to bed early!{{5:0}}\nIt's already sleepy time.{{0:2:5000}}{{5:0}}{{0:2:6400}}\nSee you tomorrow!",
+      "tr": "{{3:1:0022}}Uslu çocuk,{{5:0}} uslu çocuk!{{5:0}} Erken yatar!{{5:0}}\nUyku vakti geldi bile.{{0:2:5000}}{{5:0}}{{0:2:6400}}\nYarın görüşürüz!"
+    },
+    {
+      "label": "Talk_0003",
+      "en": "{{3:1:0702}}Good kid!{{5:0}} Good kid!{{5:0}} Gets up early!{{5:0}}\nI have a favor to ask you! {{5:0}}Come with me!",
+      "tr": "{{3:1:0702}}Uslu çocuk!{{5:0}} Uslu çocuk!{{5:0}} Erken kalkar!{{5:0}}\nSenden bir ricam var! {{5:0}}Benimle gel!"
+    },
+    {
+      "label": "Talk_0004",
+      "en": "{{3:1:0702}}I sometimes see it in my dreams. {{5:0}}\nDo you think that a long time ago people\nused to live in the sky?{{5:0}} I think so...",
+      "tr": "{{3:1:0702}}Bazen rüyalarımda görüyorum. {{5:0}}\nSence çok eskiden insanlar gökyüzünde\nyaşamış mıdır?{{5:0}} Bence yaşamıştır..."
+    },
+    {
+      "label": "Talk_0005",
+      "en": "{{3:1:0001}}Hey, mister!{{5:1}} Just once in my life, I want\nto see {{0:3:0000}}balloons{{0:3:FFFF}} float right up into the\nsky!\nIf you'll help me realize my {{0:3:0000}}balloon{{0:3:FFFF}}\ndream,{{5:1}} I'll give you a treasure I got\nfrom the sky as thanks!{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Hey, abi!{{5:1}} Hayatımda bir kerecik olsun\n{{0:3:0000}}balonların{{0:3:FFFF}} gökyüzüne doğru süzülüşünü\nizlemek istiyorum!\n{{0:3:0000}}Balon{{0:3:FFFF}} hayalimi gerçekleştirmeme yardım\nedersen,{{5:1}} teşekkür olarak sana gökten\ndüşen bir hazine vereceğim!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Leave it to me.",
+      "tr": "Bana bırak."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Olmaz."
+    },
+    {
+      "label": "Talk_0007",
+      "en": "{{3:1:070A}}Thank you!{{5:0}} Now put some {{0:3:0200}}{{0:3:0000}}balloons{{0:3:0200}} {{0:3:FFFF}}onto\na barrel{{0:3:0200}} {{0:3:FFFF}}and make it float up high!",
+      "tr": "{{3:1:070A}}Yaşasın, sağ ol!{{5:0}} Şimdi bir fıçıya birkaç\n{{0:3:0200}}{{0:3:0000}}balon{{0:3:0200}} {{0:3:FFFF}}bağla{{0:3:0200}} {{0:3:FFFF}}ve yükseklere uçur!"
+    },
+    {
+      "label": "Talk_0009",
+      "en": "{{3:1:0004}}You brought me {{0:3:0200}}{{0:3:0000}}balloons{{0:3:0200}} {{0:3:FFFF}}in this rain?{{5:0}}\nWhat a nice guy!",
+      "tr": "{{3:1:0004}}Bu yağmurda bana {{0:3:0200}}{{0:3:0000}}balon{{0:3:0200}} {{0:3:FFFF}}mu getirdin?{{5:0}}\nNe iyi bir abisin sen!"
+    },
+    {
+      "label": "Talk_0010",
+      "en": "{{3:1:0709}}Yaaaaay!{{5:0}} You brought me {{0:3:0000}}balloons{{0:3:FFFF}}!\n{{5:0}}What a guy!\n\nYou should tie those {{0:3:0000}}balloons{{0:3:FFFF}} on to that\nbarrel and make it soar into the sky!",
+      "tr": "{{3:1:0709}}Yaşasıııın!{{5:0}} Bana {{0:3:0000}}balon{{0:3:FFFF}} getirmişsin!\n{{5:0}}Adamsın be!\n\nHadi o {{0:3:0000}}balonları{{0:3:FFFF}} şu fıçıya bağla da\ngökyüzüne uçur!"
+    },
+    {
+      "label": "Talk_0012",
+      "en": "{{3:1:0601}}I want to visit the land in the sky by\n{{0:3:0000}}balloon{{0:3:FFFF}}.{{5:1}} Then, I'm going to ride a really\nbig bird. Yep, that's my dream!\n{{3:1:0109}}Thank you, mister!{{5:1}} This is a {{0:3:0000}}treasure{{0:3:FFFF}}\nfrom the sky! {{5:1}}Here, take it!",
+      "tr": "{{3:1:0601}}{{0:3:0000}}Balonla{{0:3:FFFF}} gökyüzündeki diyara gitmek\nistiyorum.{{5:1}} Sonra da kocaman bir kuşa\nbineceğim. Evet, hayalim bu!\n{{3:1:0109}}Teşekkürler abi!{{5:1}} Bu gökyüzünden gelen\nbir {{0:3:0000}}hazine{{0:3:FFFF}}! {{5:1}}Al bakalım, senin olsun!"
+    },
+    {
+      "label": "Talk_0013",
+      "en": "{{3:1:070B}}Floaty!{{5:1}} {{0:3:0000}}Balloons{{0:3:FFFF}} soaring high in the sky!{{5:0}}\nFly up and away to the land in the\nclouds!",
+      "tr": "{{3:1:070B}}Uçuyor!{{5:1}} {{0:3:0000}}Balonlar{{0:3:FFFF}} göklerde süzülüyor!{{5:0}}\nUçun bakalım, bulutların arasındaki\ndiyara kadar yükselin!"
+    },
+    {
+      "label": "Talk_0014",
+      "en": "{{3:1:0900}}Aww... {{5:1}}You've popped the{{0:3:0000}} balloon {{0:3:FFFF}}of my\ndreams.",
+      "tr": "{{3:1:0900}}Öf ya... {{5:1}}Hayallerimin {{0:3:0000}}balonunu{{0:3:FFFF}}\npatlattın."
+    },
+    {
+      "label": "Near_00",
+      "en": "Balloons. Floaty balloons.",
+      "tr": "Balonlar. Uçan balonlar."
+    },
+    {
+      "label": "Near_01",
+      "en": "In the sky...",
+      "tr": "Gökyüzünde..."
+    },
+    {
+      "label": "Talk_0018",
+      "en": "The barrel is quite heavy!{{5:0}} If you don't\nhave at least a few {{0:3:0000}}balloons{{0:3:FFFF}}, it might be\nhard to make it soar into the sky...",
+      "tr": "Fıçı epey ağırdır!{{5:0}} En azından birkaç tane\n{{0:3:0000}}balon{{0:3:FFFF}} bağlamazsan gökyüzüne uçurmak\nzor olabilir..."
+    }
+  ]
+}

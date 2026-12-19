@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_oasis006.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0001}}{{4:1:1CCD}}Vasaaq!{{5:2}} Come on in and rest for a while!",
+      "tr": "{{3:1:0001}}{{4:1:1CCD}}Vasaaq!{{5:2}} İçeri gel de biraz dinlen!"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0001}}{{4:1:1CCD}}Vasaaq!{{5:2}}\n\n\nThe Divine Beast has stopped its\nrampage, so I'm hoping business will\npick up again!\nIt's all thanks to {{0:3:0200}}Lady{{0:3:FFFF}} {{0:3:0200}}Riju{{0:3:FFFF}}, isn't it?",
+      "tr": "{{3:1:0001}}{{4:1:1CCD}}Vasaaq!{{5:2}}\n\n\nİlahi Canavar'ın öfkesi dindi, umarım\nişler yeniden açılır!\n\nHepsi {{0:3:0200}}Leydi{{0:3:FFFF}} {{0:3:0200}}Riju{{0:3:FFFF}} sayesinde, değil mi?"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0101}}{{4:1:1CCD}}Vasaaq!{{5:2}}\n\n\n{{3:1:0004}}Oh, look at this cute little vai... I bet you\nwould absolutely love what we have to\noffer, little one!\nWe're an inn, of course, but we also have\na special {{0:3:0200}}spa plan{{0:3:FFFF}}! A vacation for mind\nand body!\nIt's really, really popular. {{5:1}}So popular,\nin fact, that we always have a long line of\npeople waiting to get in!\n{{3:1:0B00}}Although... I don't know what it is, but\nI just feel something special from you.{{5:2}}\nYou can cut to the front of the line!\n{{3:1:0000}}Oh! I'm just going on and on.\nWhat can I do for you?",
+      "tr": "{{3:1:0101}}{{4:1:1CCD}}Vasaaq!{{5:2}}\n\n\n{{3:1:0004}}Ay, şu tatlı küçük vai'ye de bak...\nBizim sunduğumuz hizmete bayılacağına\nbahse girerim, ufaklık!\nElbette bir hanız ama özel bir\n{{0:3:0200}}spa paketimiz{{0:3:FFFF}} de var! Zihin ve beden\niçin gerçek bir tatil!\nÇok ama çok popüler. {{5:1}}Öyle popüler ki\nkapıda hep uzun bir kuyruk olur!\n\n{{3:1:0B00}}Gerçi... nedendir bilmem ama sende özel\nbir ışık hissediyorum.{{5:2}} Seni sıranın en\nbaşına alabilirim!\n{{3:1:0000}}Ay, çenem düştü yine.\nSenin için ne yapabilirim?"
+    },
+    {
+      "label": "0000",
+      "en": "Standard, please.",
+      "tr": "Standart oda, lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "Spa plan, please!",
+      "tr": "Spa paketi, lütfen!"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0007",
+      "en": "Spa plan?",
+      "tr": "Spa paketi mi?"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0018}}Sav'orq!",
+      "tr": "{{3:1:0018}}Sav'orq!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0213}}What's this... You don't have enough\nmoney!{{5:2}} You can't stay if you can't pay\nfor it!",
+      "tr": "{{3:1:0213}}Bu da ne... Yeterli paran yok!{{5:2}}\nParan yoksa kalamazsın!"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0419}}You've...never heard of the spa plan\nat Hotel Oasis?\n\n{{3:1:0B00}}{{0:2:5000}}I was sure it was known the world over...{{0:2:6400}}\n\n\n{{3:1:0000}}The spa plan we offer will fill you with\nenergy and a truly unique feeling of\nresilience to great dangers.\nAnd as an extra bonus, it'll feel like years\nof worry have been washed away, leaving\nyour skin bright and smooth.",
+      "tr": "{{3:1:0419}}Vaha Oteli'nin spa paketini... hiç\nduymadın mı?\n\n{{3:1:0B00}}{{0:2:5000}}Dünyanın dört bir yanında bilinir sanıyordum...{{0:2:6400}}\n\n\n{{3:1:0000}}Sunduğumuz spa paketi seni enerjiyle\ndoldurur ve büyük tehlikelere karşı\neşsiz bir direnç hissi verir.\nÜstelik yılların yorgunluğunu silip\ngötürür, cildini ışıl ışıl ve yumuşacık\nyapar."
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0004}}Intriguing, right? What do you think?\nThe standard stay is {{0:3:0000}}20 rupees{{0:3:FFFF}}, and the\nspa plan is {{0:3:0000}}80 rupees{{0:3:FFFF}}!{{1:6:00000100070002000003}}",
+      "tr": "{{3:1:0004}}İlgi çekici, değil mi? Ne diyorsun?\nStandart konaklama {{0:3:0000}}20 rupi{{0:3:FFFF}}, spa\npaketi ise {{0:3:0000}}80 rupi{{0:3:FFFF}}!{{1:6:00000100070002000003}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0004}}Did you want to try a different option?\n\n\nThe standard stay is {{0:3:0000}}20 rupees{{0:3:FFFF}}, and the\nspa plan is {{0:3:0000}}80 rupees{{0:3:FFFF}}!{{1:6:00000100070002000003}}",
+      "tr": "{{3:1:0004}}Başka bir seçenek mi denemek istersin?\n\n\nStandart konaklama {{0:3:0000}}20 rupi{{0:3:FFFF}}, spa\npaketi ise {{0:3:0000}}80 rupi{{0:3:FFFF}}!{{1:6:00000100070002000003}}"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0013}}Oh...just the standard stay, huh?\nThe spa plan is sure to bleed away all\nthe worry and wrinkles of life, but OK...\nWell, when would you like to be woken?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0013}}Ah... sadece standart konaklama mı?\nSpa paketi hayatın tüm derdini ve\nkırışıklığını siler götürür ama pekala...\nPeki, ne zaman uyanmak istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0109}}The spa plan it is!\nHeehee, I'm so excited to get to work...\n\nAnyway, when would you like to be\nwoken?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0109}}Spa paketi demek!\nHihi, işe koyulmak için sabırsızlanıyorum...\n\nNeyse, ne zaman uyanmak istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "0003",
+      "en": "In the morning!",
+      "tr": "Sabah!"
+    },
+    {
+      "label": "0004",
+      "en": "Around noon, please.",
+      "tr": "Öğlen gibi, lütfen."
+    },
+    {
+      "label": "0005",
+      "en": "After sunset.",
+      "tr": "Gün batımından sonra."
+    },
+    {
+      "label": "0006",
+      "en": "Actually...never mind.",
+      "tr": "Aslında... boş ver."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0017}}Sav'orr!",
+      "tr": "{{3:1:0017}}Sav'orr!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0017}}Sav'orr!",
+      "tr": "{{3:1:0017}}Sav'orr!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0101}}{{4:1:19CD}}Sav'otta! Did you sleep well?{{5:2}} The desert\nis a dangerous place, but you should be\nup for anything after resting!",
+      "tr": "{{3:1:0101}}{{4:1:19CD}}Sav'otta! İyi uyudun mu?{{5:2}} Çöl tehlikeli\nbir yerdir ama bu dinlenmeden sonra\nher şeye hazırsın!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0101}}{{4:1:1ACD}}Sav'aaq! Did you sleep well?{{5:2}} The desert\nis a dangerous place, but you should be\nup for anything after resting!",
+      "tr": "{{3:1:0101}}{{4:1:1ACD}}Sav'aaq! İyi uyudun mu?{{5:2}} Çöl tehlikeli\nbir yerdir ama bu dinlenmeden sonra\nher şeye hazırsın!"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0101}}{{4:1:1BCD}}Sav'saaba!{{5:2}}\nI hope you slept well!\n\nBut... Are you really planning to head\nout at this hour?{{5:2}} The desert is quite\ndangerous at night, you know.",
+      "tr": "{{3:1:0101}}{{4:1:1BCD}}Sav'saaba!{{5:2}}\nUmarım iyi uyumuşsundur!\n\nAma... Bu saatte gerçekten yola mı\nçıkacaksın?{{5:2}} Çöl geceleri epey\ntehlikelidir, haberin olsun."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0101}}{{4:1:19CD}}Sav'otta! You look like the very image of\nrelaxation!{{5:2}} Please be careful on your\njourney... The desert is dangerous!",
+      "tr": "{{3:1:0101}}{{4:1:19CD}}Sav'otta! Huzurun ta kendisi gibi\ngörünüyorsun!{{5:2}} Yolculuğunda dikkatli ol...\nÇöl tehlikelidir!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0101}}{{4:1:1ACD}}Sav'aaq! You look like the very image of\nrelaxation!{{5:2}} Please be careful on your\njourney... The desert is dangerous!",
+      "tr": "{{3:1:0101}}{{4:1:1ACD}}Sav'aaq! Huzurun ta kendisi gibi\ngörünüyorsun!{{5:2}} Yolculuğunda dikkatli ol...\nÇöl tehlikelidir!"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0101}}{{4:1:1BCD}}Sav'saaba! You look like the very image\nof relaxation!\n\nBut... Are you really planning to head out\nat this hour?{{5:2}} The desert is quite\ndangerous at night, you know.",
+      "tr": "{{3:1:0101}}{{4:1:1BCD}}Sav'saaba! Huzurun ta kendisi gibi\ngörünüyorsun!\n\nAma... Bu saatte gerçekten yola mı\nçıkacaksın?{{5:2}} Çöl geceleri epey\ntehlikelidir, haberin olsun."
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0000}}The nightly rate is {{0:3:0000}}20 rupees{{0:3:FFFF}}, but we\nalso offer a special spa plan that would\nbring the total to {{0:3:0000}}80 rupees{{0:3:FFFF}}!{{1:6:00000100070002000003}}",
+      "tr": "{{3:1:0000}}Gecelik ücret {{0:3:0000}}20 rupi{{0:3:FFFF}} ama özel bir\nspa paketimiz de var, onunla toplam\n{{0:3:0000}}80 rupi{{0:3:FFFF}} tutar!{{1:6:00000100070002000003}}"
+    },
+    {
+      "label": "Near01",
+      "en": "Time to relax?",
+      "tr": "Dinlenme vakti mi?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/FindDungeon.msbt",
+  "entries": [
+    {
+      "label": "Npc_King001_00",
+      "en": "{{3:1:0018}}Go on...{{5:1}} Here is the {{0:3:0200}}paraglider{{0:3:FFFF}}, just as\nI promised.",
+      "tr": "{{3:1:0018}}Al bakalım...{{5:1}} İşte söz verdiğim gibi\n{{0:3:0200}}planör{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_King001_01",
+      "en": "{{3:1:0001}}With that, you should be able to safely\nfly off the cliffs surrounding this area.",
+      "tr": "{{3:1:0001}}Bununla burayı çevreleyen yamaçlardan\naşağı güvenle süzülebilirsin."
+    },
+    {
+      "label": "Npc_King001_02",
+      "en": "{{3:1:0001}}And...{{5:0}}I think that's it.\n\n\n{{4:1:07CD}}I've told you everything I can...",
+      "tr": "{{3:1:0001}}Ve...{{5:0}} sanırım hepsi bu kadar.\n\n\n{{4:1:07CD}}Elimden geldiğince her şeyi anlattım..."
+    },
+    {
+      "label": "Npc_King001_03",
+      "en": "Link...{{5:2}} You must save...{{5:1}}Hyrule...{{5:0}}{{1:3:3C000000}}",
+      "tr": "Link...{{5:2}} Hyrule'u...{{5:1}} kurtarmalısın...{{5:0}}{{1:3:3C000000}}"
+    }
+  ]
+}

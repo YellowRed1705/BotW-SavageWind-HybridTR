@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage012.msbt",
+  "entries": [
+    {
+      "label": "talk_00",
+      "en": "{{3:1:0000}}Mmm, the weather here is nice and\nwarm. It's not at all like that blazing\nheat in the desert!\nAre you here on vacation?{{1:4:000001000002}}",
+      "tr": "{{3:1:0000}}Mmm, buranın havası ne hoş ve ılık.\nÇöldeki o kavurucu sıcağa hiç benzemiyor!\n\nBuraya tatile mi geldin?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk_10",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta."
+    },
+    {
+      "label": "talk_11",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "talk_12",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba."
+    },
+    {
+      "label": "talk_06",
+      "en": "{{3:1:0604}}I see. As for me...{{5:0}}",
+      "tr": "{{3:1:0604}}Anlıyorum. Bana gelince...{{5:0}}"
+    },
+    {
+      "label": "talk_07",
+      "en": "{{3:1:0604}}I came here from Gerudo Town.\nIt's a place surrounded by an expansive\ndesert.",
+      "tr": "{{3:1:0604}}Buraya Gerudo Kasabası'ndan geldim.\nUçsuz bucaksız bir çölle çevrili bir yerdir."
+    },
+    {
+      "label": "talk_01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "talk_02",
+      "en": "{{3:1:0000}}You see that island over there? That's\n{{0:3:0200}}Eventide Island{{0:3:FFFF}}.{{5:0}} I came all the way here\nso that I could go there.",
+      "tr": "{{3:1:0000}}Karşıdaki adayı görüyor musun? Orası\n{{0:3:0200}}Eventide Adası{{0:3:FFFF}}.{{5:0}} Oraya gidebilmek için\nta buralara kadar geldim."
+    },
+    {
+      "label": "talk_13",
+      "en": "{{3:1:0000}}The isle far off the shore to the east is\ncalled {{0:3:0200}}Eventide Island{{0:3:FFFF}}.\n\nIt was tales of that island that brought\nme all the way out here.",
+      "tr": "{{3:1:0000}}Doğu kıyısının çok açıklarındaki o adaya\n{{0:3:0200}}Eventide Adası{{0:3:FFFF}} denir.\n\nBeni ta buralara kadar getiren şey o ada\nhakkında anlatılan hikayelerdi."
+    },
+    {
+      "label": "talk_04",
+      "en": "{{3:1:0B00}}However, it's actually hard to get there\nby sea.{{5:0}} It feels like you'd need to grow\n{{0:3:0000}}wings{{0:3:FFFF}} to go there...",
+      "tr": "{{3:1:0B00}}Ancak deniz yoluyla oraya ulaşmak aslında\nepey zor.{{5:0}} Sanki oraya gitmek için insanın\n{{0:3:0000}}kanat{{0:3:FFFF}} çıkarması gerekiyor gibi..."
+    },
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0B00}}If only I had some {{0:3:0000}}wings{{0:3:FFFF}}...{{5:0}}",
+      "tr": "{{3:1:0B00}}Keşke {{0:3:0000}}kanatlarım{{0:3:FFFF}} olsaydı...{{5:0}}"
+    },
+    {
+      "label": "talk_05",
+      "en": "{{3:1:0900}}Oof... Rain is the worst.\nIt really makes me miss home.{{1:4:020003000002}}",
+      "tr": "{{3:1:0900}}Uf... Yağmurdan nefret ediyorum.\nBana memleketimi fena özletiyor.{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk_08",
+      "en": "{{3:1:0000}}I grew up in Gerudo Town.\nIt's completely surrounded by a desert.{{5:1}}\nIt never rains in the desert.\nI thought it was neat at first, but now I'm\npretty sick of the frequent rain.",
+      "tr": "{{3:1:0000}}Gerudo Kasabası'nda büyüdüm.\nDört bir yanı çölle çevrilidir.{{5:1}}\nÇölde asla yağmur yağmaz.\nİlk başta ilginç gelmişti ama artık sürekli\nyağan yağmurdan gına geldi."
+    },
+    {
+      "label": "talk_09",
+      "en": "{{3:1:0000}}What a weirdo.",
+      "tr": "{{3:1:0000}}Amma tuhaf birisin."
+    },
+    {
+      "label": "Near00",
+      "en": "So far...",
+      "tr": "Çok uzak..."
+    },
+    {
+      "label": "Near01",
+      "en": "It's starting to rain...",
+      "tr": "Yağmur başlıyor..."
+    },
+    {
+      "label": "Near02",
+      "en": "Urmm...",
+      "tr": "Hımm..."
+    },
+    {
+      "label": "0000",
+      "en": "I am.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "Desert?",
+      "tr": "Çöl mü?"
+    },
+    {
+      "label": "0002",
+      "en": "I like rain!",
+      "tr": "Yağmuru severim!"
+    },
+    {
+      "label": "0003",
+      "en": "Where's home?",
+      "tr": "Memleketin neresi?"
+    }
+  ]
+}

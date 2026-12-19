@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/subchallnpc000.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B01}}Almost there...{{5:1}} Just a little bit more, and\nI'll have the whole thing worked out.",
+      "tr": "{{3:1:0B01}}Az kaldı...{{5:1}} Biraz daha uğraşsam\ntamamını çözeceğim."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0700}}Get out of here, man! That's amazing!\nYou've almost got it figured out!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Hadi oradan, dostum! Bu harika!\nNeredeyse çözmüşsün!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I already solved it.",
+      "tr": "Ben çoktan çözdüm."
+    },
+    {
+      "label": "0001",
+      "en": "Keep at it.",
+      "tr": "Devam et."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0800}}Pfft, yeah. Definitely lying!",
+      "tr": "{{3:1:0800}}Peh, kesin öyledir. Yalan söylüyorsun!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0414}}Hmph. You're lying.",
+      "tr": "{{3:1:0414}}Hıh. Yalan söylüyorsun."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0800}}There's just no way a rookie like you\ncould solve that puzzle before Dak!\n{{5:1}}Not a chance!",
+      "tr": "{{3:1:0800}}Senin gibi bir çaylağın bu bilmeceyi\nDak'tan önce çözmesine imkan yok!\n{{5:1}}Mümkün değil!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:020E}}We don't need your help OR your\nencouragement. We're so close to the\nanswer, I can almost smell it!",
+      "tr": "{{3:1:020E}}Ne yardımına NE de gazına ihtiyacımız\nvar. Cevaba o kadar yaklaştık ki\nkokusunu alıyorum!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0000}}Tell this guy to beat it,{{5:0}} Dak!",
+      "tr": "{{3:1:0000}}Şu adama gitmesini söyle,{{5:0}} Dak!"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0B01}}Quiet, Prissen.{{5:1}} I'm trying to think.{{5:2}}\n{{0:2:5000}}Ugh... I just need a bit more time to solve this...{{0:2:6400}}",
+      "tr": "{{3:1:0B01}}Sessiz ol, Prissen.{{5:1}} Düşünmeye\nçalışıyorum.{{5:2}}\n{{0:2:5000}}Of... Bunu çözmek için biraz daha zamana ihtiyacım var...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0B01}}Quiet, Prissen.{{5:1}} I'm trying to think.{{5:2}}\n{{0:2:5000}}Ugh... I just need a bit more time to solve this...{{0:2:6400}}",
+      "tr": "{{3:1:0B01}}Sessiz ol, Prissen.{{5:1}} Düşünmeye\nçalışıyorum.{{5:2}}\n{{0:2:5000}}Of... Bunu çözmek için biraz daha zamana ihtiyacım var...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0B00}}\"The little twin steps over the little river.\nMy cave rests above that river's source.\"",
+      "tr": "{{3:1:0B00}}\"Küçük ikiz, küçük nehrin üzerinden\nadım atar. Mağaram o nehrin\nkaynağının yukarısında yatar.\""
+    }
+  ]
+}

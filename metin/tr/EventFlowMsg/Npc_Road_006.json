@@ -1,0 +1,225 @@
+{
+  "file": "EventFlowMsg/Npc_Road_006.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0311}}Why do monsters attack people?{{5:1}}\nBecause...we're there?",
+      "tr": "{{3:1:0311}}Canavarlar insanlara neden saldırır?{{5:1}}\nSırf... orada olduğumuz için mi?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0311}}Out of all the innocent people in the\nworld to attack, why pick me? {{5:1}}I'll never\nunderstand these monsters.",
+      "tr": "{{3:1:0311}}Dünyada o kadar masum insan varken\nneden beni seçtiler? {{5:1}}Bu canavarlara\nhiç akıl sır erdiremiyorum."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:020E}}I... {{5:0}}I'm a mystery buff.{{5:1}} In my line of work,\nyou h-have to expect some danger!",
+      "tr": "{{3:1:020E}}Ben... {{5:0}}Ben gizem tutkunuyum.{{5:1}} Benim\nişimde biraz tehlikeyi g-göze almak\ngerekir!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:020E}}I'm a mystery buff.{{5:1}} You think this is\ndangerous? {{5:0}}You should have seen me\nLAST week!",
+      "tr": "{{3:1:020E}}Ben gizem tutkunuyum.{{5:1}} Buna tehlike mi\ndiyorsun? {{5:0}}GEÇEN hafta başıma gelenleri\ngörseydin!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:030C}}I'm a mystery buff...{{5:1}}and I was worried\nthat the trail ended permanently here\nfor me!",
+      "tr": "{{3:1:030C}}Ben gizem tutkunuyum...{{5:1}} ama az kalsın\nbenim izim burada temelli silinecekti!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:030C}}I'm a mystery buff...{{5:1}}and no lie, I got\ngoosebumps just now!",
+      "tr": "{{3:1:030C}}Ben gizem tutkunuyum...{{5:1}} yalan yok,\naz önce tüylerim diken diken oldu!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}I didn't sign up to be monster chow!",
+      "tr": "{{3:1:030C}}Canavarlara yem olmaya niyetim yoktu!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}My strengths...{{5:1}} Well, they don't lie in\nbrawn as much as brains.",
+      "tr": "{{3:1:030C}}Güçlü yanım...{{5:1}} Şey, bilek gücünden çok\nakıl gücüdür."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0316}}I'm a mystery buff. {{5:0}}Now, you might hear\nthat and shrug your shoulders, and let\nme tell you...{{5:2}} That's only fair.",
+      "tr": "{{3:1:0316}}Ben gizem tutkunuyum. {{5:0}}Bunu duyunca\nomuz silkip geçebilirsin, bak sana\nsöyleyeyim...{{5:2}} Haklısın da."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:0316}}I'm a mystery buff, not a buff mercenary.",
+      "tr": "{{3:1:0316}}Ben gizem tutkunuyum, kaslı bir paralı\nasker değil."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}Look sharp! {{5:0}}A {{0:3:0200}}Guardian{{0:3:FFFF}}'s on its way!",
+      "tr": "{{3:1:0416}}Dikkat et! {{5:0}}Bir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010A}}Anyway, here's a gift for your services.",
+      "tr": "{{3:1:010A}}Neyse, hizmetlerin için küçük bir hediye."
+    },
+    {
+      "label": "Near00",
+      "en": "There's a mystery afoot...",
+      "tr": "Ortada bir gizem var..."
+    },
+    {
+      "label": "Near01",
+      "en": "That skull-shaped pond...",
+      "tr": "O kafatası şeklindeki gölet..."
+    },
+    {
+      "label": "Near02",
+      "en": "What's in the castle?",
+      "tr": "Kalede ne var acaba?"
+    },
+    {
+      "label": "Near03",
+      "en": "Hm... Fang and Bone, eh?",
+      "tr": "Hım... Diş ve Kemik, ha?"
+    },
+    {
+      "label": "Near04",
+      "en": "My map's gonna get wet...",
+      "tr": "Haritam ıslanacak..."
+    },
+    {
+      "label": "MSG_Orud_00",
+      "en": "{{3:1:0023}}Nice meeting you! I'm Zorona, and I live\nfor mystery.{{0:4}}Is there mystery afoot in {{0:3:0200}}Eldin{{0:3:FFFF}}, you ask?{{5:1}}\nWho knows? That's the mystery!",
+      "tr": "{{3:1:0023}}Tanıştığımıza memnun oldum! Ben Zorona,\ngizemler için yaşarım.{{0:4}}{{0:3:0200}}Eldin'de{{0:3:FFFF}} gizem var mı diye soruyorsan...{{5:1}}\nKim bilir? Gizem de orada zaten!"
+    },
+    {
+      "label": "MSG_Orud_00_1",
+      "en": "{{3:1:0010}}Is there mystery afoot in {{0:3:0200}}Eldin{{0:3:FFFF}}, you ask?{{5:1}}\nWho knows? That's the mystery!",
+      "tr": "{{3:1:0010}}{{0:3:0200}}Eldin'de{{0:3:FFFF}} gizem var mı diye soruyorsan...{{5:1}}\nKim bilir? Gizem de orada zaten!"
+    },
+    {
+      "label": "MSG_Orud_01",
+      "en": "{{3:1:0023}}Nice meeting you! I'm Zorona, and I live\nfor mystery. {{5:1}}These days, I'm trying to get\nto the bottom of {{0:3:0000}}Fang and Bone{{0:3:FFFF}}.\nThe clues so far:{{5:0}} it always appears at\nnight, and some people say they've\nseen it near a skull-shaped lake.\nTo my mind, though, the biggest mystery\nabout {{0:3:0000}}Fang and Bone{{0:3:FFFF}} is, who in the\nworld would run such a place?",
+      "tr": "{{3:1:0023}}Tanıştığımıza memnun oldum! Ben Zorona,\ngizemler için yaşarım. {{5:1}}Bu aralar {{0:3:0000}}Diş ve\nKemik'in{{0:3:FFFF}} sırrını çözmeye çalışıyorum.\nŞimdilik ipuçları şunlar:{{5:0}} hep geceleri\nortaya çıkıyor ve bazıları onu kafatası\nşeklindeki bir gölün yanında görmüş.\nAma bence {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} hakkındaki en\nbüyük gizem, böyle bir yeri kimin\nişlettiği!"
+    },
+    {
+      "label": "MSG_Orud_01_1",
+      "en": "{{3:1:0010}}{{0:3:0000}}Fang and Bone {{0:3:FFFF}}always appears at night\nnear a skull-shaped pond... {{5:1}}Who's the\nmastermind behind the mystery?",
+      "tr": "{{3:1:0010}}{{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} hep geceleri kafatası\nşeklindeki bir göletin yanında ortaya\nçıkıyor... {{5:1}}Bu gizemin ardında kim var?"
+    },
+    {
+      "label": "MSG_Orud_0100",
+      "en": "{{3:1:0023}}Well, hello there! I'm Zorona, and I live\nfor mystery.{{5:1}} I've got a doozy for you...\nEver heard of {{0:3:0000}}Fang and Bone{{0:3:FFFF}}?\nI've heard tips that it's not just showing\nup by Skull Lake at {{0:3:0200}}Death Mountain {{0:3:FFFF}}in \nthe north, but other places too!\nAll that, and I still don't even know what\nthis {{0:3:0000}}Fang and Bone{{0:3:FFFF}} sells! {{5:0}}Mystery upon\nmystery!",
+      "tr": "{{3:1:0023}}Ooo, merhaba! Ben Zorona, gizemler için\nyaşarım.{{5:1}} Sana bomba gibi bir haberim\nvar... {{0:3:0000}}Diş ve Kemik'i{{0:3:FFFF}} duydun mu?\nSadece kuzeydeki {{0:3:0200}}Ölüm Dağı'ndaki{{0:3:FFFF}}\nKafatası Gölü'nde değil, başka yerlerde\nde göründüğüne dair duyumlar aldım!\nÜstelik bu {{0:3:0000}}Diş ve Kemik'in{{0:3:FFFF}} ne sattığını\nhala bilmiyorum! {{5:0}}Gizem üstüne gizem!"
+    },
+    {
+      "label": "MSG_Orud_0100_1",
+      "en": "{{3:1:0010}}Here's a mystery for you: {{5:0}}what do you\nsuppose they sell in {{0:3:0000}}Fang and Bone{{0:3:FFFF}}?{{0:4}}I've heard tips that it's not just showing\nup by Skull Lake at {{0:3:0200}}Death Mountain {{0:3:FFFF}}in \nthe north, but other places too!",
+      "tr": "{{3:1:0010}}Al sana bir gizem: {{5:0}}{{0:3:0000}}Diş ve Kemik'te{{0:3:FFFF}}\nsence ne satıyorlar?{{0:4}}Sadece kuzeydeki {{0:3:0200}}Ölüm Dağı'ndaki{{0:3:FFFF}}\nKafatası Gölü'nde değil, başka yerlerde\nde göründüğüne dair duyumlar aldım!"
+    },
+    {
+      "label": "MSG_Orud_02",
+      "en": "{{3:1:0023}}Good to see you! {{5:0}}I'm Zorona, and I live\nfor mystery.{{0:4}}Lotta people nowadays wondering if\nthere's any truth to the legendary sword\nsupposedly sleeping in {{0:3:0200}}Korok Forest{{0:3:FFFF}}...\nBut I say the legendary sword can go\nhang! {{5:1}}I'm burning to find out more about\nthat {{0:3:0000}}Fang and Bone{{0:3:FFFF}}!",
+      "tr": "{{3:1:0023}}Seni gördüğüme sevindim! {{5:0}}Ben Zorona,\ngizemler için yaşarım.{{0:4}}Şu sıralar bir sürü kişi {{0:3:0200}}Korok Ormanı'nda{{0:3:FFFF}}\nuyuduğu söylenen efsanevi kılıç gerçek\nmi diye merak ediyor...\nAma bence efsanevi kılıcı boş ver! {{5:1}}\nBen şu {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} hakkında daha çok\nşey öğrenmek için yanıp tutuşuyorum!"
+    },
+    {
+      "label": "MSG_Orud_02_1",
+      "en": "{{3:1:0009}}Lotta people think there's a place called\n{{0:3:0200}}Korok Forest {{0:3:FFFF}}somewhere, and deep\ninside it sleeps a legendary sword.\nIs it true? Who knows? {{5:0}}That's the\nmystery! {{5:1}}Maybe you'll be the one to\nsolve it, eh?",
+      "tr": "{{3:1:0009}}Bir sürü kişi {{0:3:0200}}Korok Ormanı{{0:3:FFFF}} diye bir yer\nolduğuna ve derinliklerinde efsanevi bir\nkılıcın uyuduğuna inanıyor.\nDoğru mu? Kim bilir? {{5:0}}Gizem burada! {{5:1}}\nBelki de onu çözen sen olursun, ha?"
+    },
+    {
+      "label": "MSG_Orud_03",
+      "en": "{{3:1:0023}}Nice to see you! I'm Zorona, and I live\nfor mystery.{{0:4}}One mystery lately has kept me sleepless\nlike no other... It's that danged\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}!\nWho runs it? {{5:0}}What do they sell? {{5:0}}And is\nit really true you can find it at night\nout by Skull Lake?!",
+      "tr": "{{3:1:0023}}Seni gördüğüme sevindim! Ben Zorona,\ngizemler için yaşarım.{{0:4}}Son zamanlarda bir gizem uykularımı\nkaçırıyor... Şu lanet olası {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}!\n\nKim işletiyor? {{5:0}}Ne satıyorlar? {{5:0}}Ve gece\nKafatası Gölü'nde gerçekten bulunabiliyor\nmu?!"
+    },
+    {
+      "label": "MSG_Orud_03_1",
+      "en": "{{3:1:0010}}One mystery lately has kept me sleepless\nlike no other... It's that danged\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}!\nWho runs it? {{5:0}}What do they sell? {{5:0}}And is\nit really true you can find it at night\nout by Skull Lake?!",
+      "tr": "{{3:1:0010}}Son zamanlarda bir gizem uykularımı\nkaçırıyor... Şu lanet olası {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}!\n\nKim işletiyor? {{5:0}}Ne satıyorlar? {{5:0}}Ve gece\nKafatası Gölü'nde gerçekten bulunabiliyor\nmu?!"
+    },
+    {
+      "label": "MSG_Orud_0300",
+      "en": "{{3:1:0023}}Good seeing you! I'm Zorona, and I live\nfor mystery.{{0:4}}One mystery lately has kept me sleepless\nlike no other... It's that danged\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}!\nIt's not just at {{0:3:0200}}Skull Lake{{0:3:FFFF}} after dark\nanymore, you know. {{5:0}}People have seen\nit all over the place lately!",
+      "tr": "{{3:1:0023}}Seni gördüğüme sevindim! Ben Zorona,\ngizemler için yaşarım.{{0:4}}Son zamanlarda bir gizem uykularımı\nkaçırıyor... Şu lanet olası {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}!\n\nArtık sadece karanlık çökünce {{0:3:0200}}Kafatası\nGölü'nde{{0:3:FFFF}} çıkmıyormuş. {{5:0}}İnsanlar onu\nson zamanlarda her yerde görmüş!"
+    },
+    {
+      "label": "MSG_Orud_0300_1",
+      "en": "{{3:1:0010}}One mystery lately has kept me sleepless\nlike no other... It's that danged\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}!\nIt's not just at {{0:3:0200}}Skull Lake{{0:3:FFFF}} after dark\nanymore, you know. {{5:0}}People have seen\nit all over the place lately!",
+      "tr": "{{3:1:0010}}Son zamanlarda bir gizem uykularımı\nkaçırıyor... Şu lanet olası {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}!\n\nArtık sadece karanlık çökünce {{0:3:0200}}Kafatası\nGölü'nde{{0:3:FFFF}} çıkmıyormuş. {{5:0}}İnsanlar onu\nson zamanlarda her yerde görmüş!"
+    },
+    {
+      "label": "MSG_Orud_04",
+      "en": "{{3:1:0023}}How are you? I'm Zorona, and I live\nfor mystery!{{0:4}}They say there's all sorts of treasure\nstill waiting to be had in {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}...{{0:4}}But never mind all that! {{5:0}}I HAVE to know\nmore about {{0:3:0000}}Fang and Bone{{0:3:FFFF}}!{{5:1}} The castle\nstuff is all yours, as far as I care.",
+      "tr": "{{3:1:0023}}Nasılsın? Ben Zorona, gizemler için\nyaşarım!{{0:4}}{{0:3:0200}}Hyrule Kalesi'nde{{0:3:FFFF}} hala bulunmayı\nbekleyen bir sürü hazine varmış...{{0:4}}Ama boş ver onları! {{5:0}}{{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}\nhakkında daha çok şey öğrenmeliyim!{{5:1}}\nKaledekilerin hepsi senin olsun."
+    },
+    {
+      "label": "MSG_Orud_04_1",
+      "en": "{{3:1:0009}}They say there's all sorts of treasure\nstill waiting to be had in {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}...{{0:4}}But never mind all that! {{5:0}}I HAVE to know\nmore about {{0:3:0000}}Fang and Bone{{0:3:FFFF}}!{{5:1}} The castle\nstuff is all yours, as far as I care.",
+      "tr": "{{3:1:0009}}{{0:3:0200}}Hyrule Kalesi'nde{{0:3:FFFF}} hala bulunmayı\nbekleyen bir sürü hazine varmış...{{0:4}}Ama boş ver onları! {{5:0}}{{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}\nhakkında daha çok şey öğrenmeliyim!{{5:1}}\nKaledekilerin hepsi senin olsun."
+    },
+    {
+      "label": "RetMSG_Orud_00",
+      "en": "{{3:1:0023}}Hello there! I'm Zorona, and I live for\nmystery!{{0:4}}One popular mystery lately is whether or\nnot there really is legendary equipment\nat {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}and {{0:3:0200}}Korok Forest{{0:3:FFFF}}.",
+      "tr": "{{3:1:0023}}Merhaba! Ben Zorona, gizemler için\nyaşarım!{{0:4}}Bu aralar popüler olan bir gizem de\n{{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ve {{0:3:0200}}Korok Ormanı'nda{{0:3:FFFF}}\ngerçekten efsanevi teçhizat olup olmadığı."
+    },
+    {
+      "label": "RetMSG_Orud_00_1",
+      "en": "{{3:1:0009}}The world is full of mystery!{{0:4}}One popular mystery lately is whether or\nnot there really is legendary equipment\nat {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}and {{0:3:0200}}Korok Forest{{0:3:FFFF}}.",
+      "tr": "{{3:1:0009}}Dünya gizemlerle dolu!{{0:4}}Bu aralar popüler olan bir gizem de\n{{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ve {{0:3:0200}}Korok Ormanı'nda{{0:3:FFFF}}\ngerçekten efsanevi teçhizat olup olmadığı."
+    },
+    {
+      "label": "RetMSG_Orud_01",
+      "en": "{{3:1:0023}}Why, hello! My name's Zorona, and I live\nfor mystery. {{5:1}}Care to hear about one of\nthe mysteries I solved recently?\nThis was the case of the grass that\nblew even when the winds were still...{{5:1}}\nThe culprits were the hidden Koroks!",
+      "tr": "{{3:1:0023}}Ooo, merhaba! Adım Zorona, gizemler\niçin yaşarım. {{5:1}}Yakın zamanda çözdüğüm\nbir gizemi dinlemek ister misin?\nRüzgar esmediği halde dalgalanan otlar\nvakasıydı...{{5:1}} Meğer suçlu saklanan\nKoroklarmış!"
+    },
+    {
+      "label": "RetMSG_Orud_01_1",
+      "en": "{{3:1:0009}}Care to hear about one of the mysteries\nI solved recently?{{0:4}}This was the case of the grass that\nblew even when the winds were still...{{5:1}}\nThe culprits were the hidden Koroks!",
+      "tr": "{{3:1:0009}}Yakın zamanda çözdüğüm bir gizemi\ndinlemek ister misin?{{0:4}}Rüzgar esmediği halde dalgalanan otlar\nvakasıydı...{{5:1}} Meğer suçlu saklanan\nKoroklarmış!"
+    },
+    {
+      "label": "RetMSG_Orud_02",
+      "en": "{{3:1:0023}}Oh, didn't see you there! My name's\nZorona, and I live for mystery! {{5:1}}Let me\ntell you about one I solved recently.\nEver wonder why Lizalfos bones come \nback when you throw them? {{5:1}}It's because\nthey're curved just like a boomerang!",
+      "tr": "{{3:1:0023}}Aa, seni görmedim! Adım Zorona, gizemler\niçin yaşarım! {{5:1}}Yakın zamanda çözdüğüm\nbir gizemi anlatayım.\nLizalfos kemiklerinin fırlatınca neden\ngeri döndüğünü hiç merak ettin mi? {{5:1}}\nTıpkı bumerang gibi kıvrımlılar da ondan!"
+    },
+    {
+      "label": "RetMSG_Orud_02_1",
+      "en": "{{3:1:0009}}Care to hear about one of the mysteries\nI solved recently?{{0:4}}Ever wonder why Lizalfos bones come \nback when you throw them? {{5:1}}It's because\nthey're curved just like a boomerang!",
+      "tr": "{{3:1:0009}}Yakın zamanda çözdüğüm bir gizemi\ndinlemek ister misin?{{0:4}}Lizalfos kemiklerinin fırlatınca neden\ngeri döndüğünü hiç merak ettin mi? {{5:1}}\nTıpkı bumerang gibi kıvrımlılar da ondan!"
+    },
+    {
+      "label": "RetMSG_Orud_03",
+      "en": "{{3:1:0023}}Greetings! My name's Zorona, and I live\nfor mystery! {{5:1}}I bet you'd like to hear\nabout one I solved just recently, huh?\nYou'll never guess the secret of why it\nsometimes hurts to kick a treasure chest.{{5:1}}\nBrace yourself...\n{{3:1:010A}}It's because you're barefoot!",
+      "tr": "{{3:1:0023}}Selamlar! Adım Zorona, gizemler için\nyaşarım! {{5:1}}Yakın zamanda çözdüğüm bir\ngizemi duymak istersin herhalde, ha?\nHazine sandığını tekmeleyince bazen\nneden canının yandığını asla bilemezsin.{{5:1}}\nSıkı dur...\n{{3:1:010A}}Yalınayak olduğun için!"
+    },
+    {
+      "label": "RetMSG_Orud_03_1",
+      "en": "{{3:1:0009}}I bet you'd like to hear about a mystery\nI solved just recently, huh?{{0:4}}You'll never guess the secret of why it\nsometimes hurts to kick a treasure chest.{{5:1}}\nBrace yourself...\nIt's because you're barefoot!",
+      "tr": "{{3:1:0009}}Yakın zamanda çözdüğüm bir gizemi\nduymak istersin herhalde, ha?{{0:4}}Hazine sandığını tekmeleyince bazen\nneden canının yandığını asla bilemezsin.{{5:1}}\nSıkı dur...\nYalınayak olduğun için!"
+    },
+    {
+      "label": "RetMSG_Orud_04",
+      "en": "{{3:1:0023}}Well met.{{5:0}} My name's Zorona, and I live\nfor mystery!{{0:4}}The greatest mystery of all, if you ask\nme, is who runs {{0:3:0000}}Fang and Bone{{5:1}}{{0:3:FFFF}}.\nSomeday I'll find it and crack the case!",
+      "tr": "{{3:1:0023}}Hoş bulduk.{{5:0}} Adım Zorona, gizemler\niçin yaşarım!{{0:4}}Bana sorarsan en büyük gizem, {{0:3:0000}}Diş ve\nKemik'i{{5:1}}{{0:3:FFFF}} kimin işlettiği.\nBir gün bulup bu sırrı çözeceğim!"
+    },
+    {
+      "label": "RetMSG_Orud_04_1",
+      "en": "{{3:1:0009}}It's a mysterious world we live in.{{0:4}}And the greatest mystery of all, if you\nask me, is who runs {{0:3:0000}}Fang and Bone{{5:1}}{{0:3:FFFF}}.\nSomeday I'll find out and crack the case!",
+      "tr": "{{3:1:0009}}Gizemli bir dünyada yaşıyoruz.{{0:4}}Ve bana sorarsan en büyük gizem, {{0:3:0000}}Diş ve\nKemik'i{{5:1}}{{0:3:FFFF}} kimin işlettiği.\nBir gün bulup bu sırrı çözeceğim!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0023}}The name's Zorona, and I live for\nmystery!{{0:4}}A good mystery buff has three essential\ntools of the trade: {{5:0}}an inquisitive mind,\nalert eyes, and a map.",
+      "tr": "{{3:1:0023}}Adım Zorona, gizemler için yaşarım!{{0:4}}İyi bir gizem tutkununda üç temel araç\nolmalıdır: {{5:0}}meraklı bir zihin, keskin\ngözler ve bir harita."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0023}}The name's Zorona, and I live for\nmystery!{{0:4}}That's an interesting map you have\nthere. {{5:0}}What's it drawn on?",
+      "tr": "{{3:1:0023}}Adım Zorona, gizemler için yaşarım!{{0:4}}Elindeki ilginç bir haritaymış. {{5:0}}\nNeyin üzerine çizilmiş o?"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0023}}The name's Zorona, and I live for\nmystery!{{0:4}}How about you? {{5:0}}What do you live for?{{5:2}}\nIs it anywhere near as cool as mystery?",
+      "tr": "{{3:1:0023}}Adım Zorona, gizemler için yaşarım!{{0:4}}Ya sen? {{5:0}}Sen ne için yaşıyorsun?{{5:2}}\nGizem kadar havalı bir şey mi bari?"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage020.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Wow, really?!",
+      "tr": "Vay be, gerçekten mi?!"
+    },
+    {
+      "label": "near01",
+      "en": "...No clothes? {{5:0}}Really?",
+      "tr": "...Çıplak mı? {{5:0}}Cidden mi?"
+    },
+    {
+      "label": "near03",
+      "en": "Zzzzz...",
+      "tr": "Zzzzz..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0205}}What do you have there?{{5:0}}\nUm, that's really dangerous.\nYou shouldn't run around with that.",
+      "tr": "{{3:1:0205}}Elindeki ne öyle?{{5:0}}\nŞey, o çok tehlikeli bir şey.\nOnunla ortalıkta koşturmamalısın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0207}}That thing you're holding...{{5:0}}\nIt's dangerous! So put it away!",
+      "tr": "{{3:1:0207}}Elinde tuttuğun o şey...{{5:0}}\nÇok tehlikeli! Hemen kaldır onu!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}...Whozat? {{0:2:5000}}Zzzzzrrmblle...{{0:2:6400}}",
+      "tr": "{{3:1:0000}}...Kim o? {{0:2:5000}}Zzzzzrrmmırıl...{{0:2:6400}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0006}}I'm waiting for someone. {{5:0}}\nAnd it's not you. Can you go away?",
+      "tr": "{{3:1:0006}}Birini bekliyorum. {{5:0}}\nVe o kişi sen değilsin. Gider misin?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0007}}Um...{{5:0}} Would you mind not following me?",
+      "tr": "{{3:1:0007}}Şey...{{5:0}} Beni takip etmeyi bırakır mısın?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:020E}}Hey! Captain Snoop!{{5:0}} You want to get out\nof my personal space or what?{{5:0}}\n\nEver heard of the concept of a PRIVATE\nconversation?",
+      "tr": "{{3:1:020E}}Hey! Bay Meraklı!{{5:0}} Kişisel alanımdan çıkacak\nmısın artık?{{5:0}}\n\nÖZEL sohbet diye bir kavramı hiç\nduymadın mı sen?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0800}}I'm trying to have a decent gossip here!{{5:1}}\nAnd I don't need you! Now go away!",
+      "tr": "{{3:1:0800}}Şurada ağız tadıyla iki çift dedikodu\nyapmaya çalışıyorum!{{5:1}} Sana ihtiyacım yok!\nHadi git buradan!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B06}}Hm?{{5:2}} I could've sworn someone just\ncalled out to me...",
+      "tr": "{{3:1:0B06}}Hım?{{5:2}} Az önce birinin bana seslendiğine\nyemin edebilirdim..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:2:5000}}{{3:1:0000}}Urk...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}Hık...{{0:2:6400}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:000F}}Excuse me, but I'm going to bed.{{5:2}}\nCan you please get out of my way?",
+      "tr": "{{3:1:000F}}Affedersin ama yatmaya gidiyorum.{{5:2}}\nLütfen önümden çekilir misin?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0007}}Some of us have things to do, y'know?{{5:2}}\nWould you mind leaving me alone?",
+      "tr": "{{3:1:0007}}Bazılarımızın işi gücü var, biliyorsun değil mi?{{5:2}}\nBeni yalnız bırakır mısın?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:000D}}...What?{{5:2}} Go hassle someone else.",
+      "tr": "{{3:1:000D}}...Ne var?{{5:2}} Git başkasının başını ağrıt."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0011}}I have stuff I need to do now.{{5:2}} \nCould you stop following me?",
+      "tr": "{{3:1:0011}}Şu an halletmem gereken işler var.{{5:2}}\nPeşimden gelmeyi keser misin?"
+    }
+  ]
+}

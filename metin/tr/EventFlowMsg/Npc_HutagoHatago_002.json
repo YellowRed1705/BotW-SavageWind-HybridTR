@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/Npc_HutagoHatago_002.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}Today, I'm going to see if I can get to\nthe horses before Shibo does!",
+      "tr": "{{3:1:0000}}Bugün atların yanına Shibo'dan önce\nvarabilecek miyim bakalım!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0700}}Yeah! I beat Shibo here today!",
+      "tr": "{{3:1:0700}}Yaşasın! Bugün Shibo'yu geçtim!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0922}}{{0:2:5000}}I'm feeling so sleepy all of a sudden...{{0:2:6400}}",
+      "tr": "{{3:1:0922}}{{0:2:5000}}Birden çok uykum geldi...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{0:2:5000}}{{3:1:0021}}One one-color horsey...{{5:2}}\nTwo one-color horsies...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Bir tek renkli atçık...{{5:2}}\nİki tek renkli atçık...{{0:2:6400}}"
+    },
+    {
+      "label": "Near_01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near_02",
+      "en": "It's neigh...",
+      "tr": "İşte bu..."
+    },
+    {
+      "label": "Near_03",
+      "en": "It's neigh...",
+      "tr": "İşte bu..."
+    }
+  ]
+}

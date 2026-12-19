@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_DeathEastHatago_002.msbt",
+  "entries": [
+    {
+      "label": "NewText_01",
+      "en": "{{3:1:0320}}Whew... Another scorcher.",
+      "tr": "{{3:1:0320}}Uf... Bugün de kavuruyor."
+    },
+    {
+      "label": "NewText_02",
+      "en": "{{3:1:0320}}Good evening...{{5:0}} It stays hot around here,\neven at night.\n\nI've got to hand it to those Gorons.{{5:0}}\nEating hot soup in this heat...",
+      "tr": "{{3:1:0320}}İyi akşamlar...{{5:0}} Buralar gece bile sıcak\nkalıyor.\n\nŞu Goronların hakkını vermek lazım.{{5:0}}\nBu sıcakta sıcak çorba içiyorlar..."
+    },
+    {
+      "label": "NewText_04",
+      "en": "{{3:1:0704}}Ah, hey.",
+      "tr": "{{3:1:0704}}Ha, selam."
+    },
+    {
+      "label": "NewText_05",
+      "en": "{{3:1:0000}}Have you caught any more\n{{0:3:0200}}fireproof lizards{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Başka {{0:3:0200}}yanmaz kertenkele{{0:3:FFFF}} yakaladın mı?"
+    },
+    {
+      "label": "NewText_06",
+      "en": "{{3:1:0000}}...One...two...{{0:3:0000}}three {{0:3:0200}}fireproof lizards{{0:3:0000}}{{0:3:FFFF}}.{{5:2}}\nVery nice.\n\n{{3:1:0101}}I'll buy these {{0:3:0000}}three{{0:3:FFFF}} for {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{5:1}}\nDo we have a deal?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}...Bir... iki... {{0:3:0000}}üç {{0:3:0200}}yanmaz kertenkele{{0:3:0000}}{{0:3:FFFF}}.{{5:2}}\nÇok güzel.\n\n{{3:1:0101}}Bu {{0:3:0000}}üçünü{{0:3:FFFF}} {{0:3:0000}}20 rupiye{{0:3:FFFF}} alırım.{{5:1}}\nAnlaştık mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "0001",
+      "en": "They're not for sale.",
+      "tr": "Satılık değiller."
+    },
+    {
+      "label": "NewText_07",
+      "en": "{{3:1:0000}}If you manage to catch {{0:3:0000}}three{{0:3:FFFF}}\n{{0:3:0200}}fireproof lizards{{0:3:FFFF}},{{5:0}} bring 'em on by.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Üç{{0:3:FFFF}} tane {{0:3:0200}}yanmaz kertenkele{{0:3:FFFF}} yakalamayı\nbaşarırsan{{5:0}} bana getiriver."
+    },
+    {
+      "label": "NewText_08",
+      "en": "{{3:1:0700}}Thank you!{{5:0}}\nAnd here you go...",
+      "tr": "{{3:1:0700}}Teşekkürler!{{5:0}}\nBuyur bakalım..."
+    },
+    {
+      "label": "NewText_09",
+      "en": "{{3:1:0900}}You don't want to sell them to me?{{5:0}}\nThat's too bad...\n\n{{3:1:0000}}If you change your mind, come on back.",
+      "tr": "{{3:1:0900}}Bana satmak istemiyor musun?{{5:0}}\nYazık oldu...\n\n{{3:1:0000}}Fikrini değiştirirsen tekrar uğra."
+    },
+    {
+      "label": "NewText_10",
+      "en": "{{3:1:0101}}I'll pay you {{0:3:0000}}20 rupees {{0:3:FFFF}}for every {{0:3:0000}}three{{0:3:FFFF}}\n{{0:3:0200}}fireproof lizards{{0:3:FFFF}} you bring me.\nYou can never have too many.\nIf you mix {{0:3:0200}}fireproof lizards {{0:3:FFFF}}with\n{{0:3:0200}}monster parts{{0:3:FFFF}}, you can make\n{{0:3:0200}}fireproof elixir{{0:3:FFFF}}!",
+      "tr": "{{3:1:0101}}Bana getirdiğin her {{0:3:0000}}üç{{0:3:FFFF}} {{0:3:0200}}yanmaz kertenkele{{0:3:FFFF}}\niçin sana {{0:3:0000}}20 rupi {{0:3:FFFF}}öderim.\nNe kadar çok olursa o kadar iyidir.\n{{0:3:0200}}Yanmaz kertenkeleleri {{0:3:FFFF}}{{0:3:0200}}canavar parçalarıyla{{0:3:FFFF}}\nkarıştırırsan {{0:3:0200}}yanmaz iksir{{0:3:FFFF}} yapabilirsin!"
+    },
+    {
+      "label": "NewText_11",
+      "en": "{{3:1:0101}}I'll pay you {{0:3:0000}}20 rupees {{0:3:FFFF}}for every {{0:3:0000}}three{{0:3:FFFF}}\n{{0:3:0200}}fireproof lizards{{0:3:FFFF}} you bring me.\nYou can never have too many.",
+      "tr": "{{3:1:0101}}Bana getirdiğin her {{0:3:0000}}üç{{0:3:FFFF}} {{0:3:0200}}yanmaz kertenkele{{0:3:FFFF}}\niçin sana {{0:3:0000}}20 rupi {{0:3:FFFF}}öderim.\nNe kadar çok olursa o kadar iyidir."
+    },
+    {
+      "label": "Near_00",
+      "en": "Nothin'...",
+      "tr": "Tık yok..."
+    },
+    {
+      "label": "Near_02",
+      "en": "Heeeere, li'l lizards...",
+      "tr": "Geeel küçük kertenkele..."
+    },
+    {
+      "label": "Near_03",
+      "en": "Phew...",
+      "tr": "Uf..."
+    }
+  ]
+}

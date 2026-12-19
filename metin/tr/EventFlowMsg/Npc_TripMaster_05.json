@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_TripMaster_05.msbt",
+  "entries": [
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0A14}}Wow, never thought I'd see you here!{{0:4}}{{3:1:0101}}You must really enjoy my company.",
+      "tr": "{{3:1:0A14}}Vay, seni burada göreceğim hiç aklıma\ngelmezdi!{{0:4}}{{3:1:0101}}Sohbetimi sahiden çok seviyorsun."
+    },
+    {
+      "label": "Near",
+      "en": "{{4:1:18CD}}I'm Beedle!",
+      "tr": "{{4:1:18CD}}Ben Beedle!"
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "{{4:1:11CD}}Lookin' good!",
+      "tr": "{{4:1:11CD}}Harika görünüyorsun!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Owww!",
+      "tr": "Ahhh!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please stop!",
+      "tr": "Lütfen dur!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "WHOA NOW!",
+      "tr": "HOP DUR!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Haaaaeeeeee!",
+      "tr": "Haaaaaiiiii!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "AHHH!",
+      "tr": "AHHH!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Eeeeeeeeek!",
+      "tr": "İiiiiiiik!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "Hyeeeeeeehh!",
+      "tr": "Hiyeeeeeehh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Ohhh!",
+      "tr": "Ohhh!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I don't like fire!",
+      "tr": "Ateşi sevmem!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "NOT BEES! AHHHH!",
+      "tr": "ARILAR OLMAZ! AHHHH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Get back!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "{{4:1:10CD}}That was scary...",
+      "tr": "{{4:1:10CD}}Çok korkunçtu..."
+    }
+  ]
+}

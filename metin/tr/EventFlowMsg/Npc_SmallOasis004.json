@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis004.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B0C}}Grrr... We've lost a lot of business ever\nsince that {{0:3:0200}}Divine Beast {{0:3:FFFF}}started\nstomping out in the desert.\n{{3:1:0000}}The sound of the Divine Beast walking\nmight be loud, but the beds are still\ncomfy. Do you want to stay?",
+      "tr": "{{3:1:0B0C}}Grrr... O {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} çölde tepinmeye\nbaşladığından beri epey müşteri kaybettik.\n\n{{3:1:0000}}İlahi Canavar'ın ayak sesleri biraz\ngürültülü olabilir ama yataklar hala\nrahat. Kalmak ister misin?"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0000}}The Divine Beast's footsteps can be a\nlittle loud, but the beds are comfortable.\nWould you like to take a rest?",
+      "tr": "{{3:1:0000}}İlahi Canavar'ın ayak sesleri biraz\ngürültülü olabilir ama yataklar rahat.\nBiraz dinlenmek ister misin?"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}With the Divine Beast gone, you can\nsleep soundly without being woken\nup by constant stomping. Want to stay?",
+      "tr": "{{3:1:0000}}İlahi Canavar gittiğine göre sürekli\nsarsıntıyla uyanmadan mışıl mışıl\nuyuyabilirsin. Kalmak ister misin?"
+    },
+    {
+      "label": "0000",
+      "en": "I'll take the regular.",
+      "tr": "Standart olsun."
+    },
+    {
+      "label": "0001",
+      "en": "Soft, please!",
+      "tr": "Yumuşak olsun, lütfen!"
+    },
+    {
+      "label": "0002",
+      "en": "What makes it soft?",
+      "tr": "Yumuşak olanın farkı ne?"
+    },
+    {
+      "label": "0007",
+      "en": "Actually, never mind.",
+      "tr": "Aslında, boş ver."
+    },
+    {
+      "label": "Talk02",
+      "en": "Sav'orq!",
+      "tr": "Sav'orq!"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0700}}You know, those clothes look quite nice\non you. Even on close examination, you\nlook every bit the fine vai.",
+      "tr": "{{3:1:0700}}Biliyor musun, o kıyafetler sana çok\nyakışmış. Yakından bakınca bile harika\nbir vai gibi görünüyorsun."
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0004}}The {{0:3:0200}}soft bed {{0:3:FFFF}}has been carefully crafted\nfrom Cucco feathers. It's designed to\nleave you full of energy when you wake.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Yumuşak yatak{{0:3:FFFF}}, Cucco tüyleriyle özenle\nhazırlanmıştır. Uyandığında seni enerjiyle\ndoldurmak için tasarlandı."
+    },
+    {
+      "label": "Talk16",
+      "en": "So? What do you think?{{1:6:00000100020007000003}}",
+      "tr": "Ee? Ne diyorsun?{{1:6:00000100020007000003}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0006}}OK then, we'll just...{{5:0}} Hey! You haven't\ngot enough money!{{5:2}} You can't stay if\nyou can't pay...",
+      "tr": "{{3:1:0006}}Tamam o zaman, hemen...{{5:0}} Hey! Yeterli\nparan yok!{{5:2}} Ödeyemiyorsan kalamazsın..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0004}}A {{0:3:0200}}regular bed {{0:3:FFFF}}it is. We offer a mandatory\nwake-up shout. When would you like it?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0004}}Bir {{0:3:0200}}standart yatak{{0:3:FFFF}} demek. Zorunlu\nuyandırma bağırışımız var. Ne zaman\nistersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0004}}One {{0:3:0200}}soft bed {{0:3:FFFF}}coming up! We offer a\nmandatory wake-up shout. When would\nyou like it?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0004}}Bir {{0:3:0200}}yumuşak yatak{{0:3:FFFF}} geliyor! Zorunlu\nuyandırma bağırışımız var. Ne zaman\nistersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "0003",
+      "en": "In the morning!",
+      "tr": "Sabah!"
+    },
+    {
+      "label": "0004",
+      "en": "Around noon, please.",
+      "tr": "Öğlen gibi, lütfen."
+    },
+    {
+      "label": "0005",
+      "en": "After sunset.",
+      "tr": "Gün batımından sonra."
+    },
+    {
+      "label": "0006",
+      "en": "Actually...never mind.",
+      "tr": "Aslında... boş ver."
+    },
+    {
+      "label": "Talk06",
+      "en": "OK. Don't oversleep. Sav'orr!",
+      "tr": "Tamam. Uyuyakalma. Sav'orr!"
+    },
+    {
+      "label": "Talk07",
+      "en": "Sleep well. Sav'orr!",
+      "tr": "İyi uykular. Sav'orr!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{4:1:19CD}}{{0:2:7D00}}Sav'otta!{{0:2:6400}}\n\n\nI hope you slept well. {{5:0}}\nTake care and safe travels to you!",
+      "tr": "{{4:1:19CD}}{{0:2:7D00}}Sav'otta!{{0:2:6400}}\n\n\nUmarım iyi uyumuşsundur. {{5:0}}\nKendine iyi bak, hayırlı yolculuklar!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{4:1:1ACD}}{{0:2:7D00}}Sav'aaq!{{0:2:6400}}\n\n\nI hope you slept well. {{5:0}}\nTake care and safe travels to you!",
+      "tr": "{{4:1:1ACD}}{{0:2:7D00}}Sav'aaq!{{0:2:6400}}\n\n\nUmarım iyi uyumuşsundur. {{5:0}}\nKendine iyi bak, hayırlı yolculuklar!"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{4:1:1BCD}}{{0:2:7D00}}Sav'saaba!{{0:2:6400}}\n\n\nI hope you slept well.{{5:0}}\nIt's cold outside, so travel safe!",
+      "tr": "{{4:1:1BCD}}{{0:2:7D00}}Sav'saaba!{{0:2:6400}}\n\n\nUmarım iyi uyumuşsundur.{{5:0}}\nDışarısı soğuk, yolda dikkatli ol!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{0:2:7D00}}Sav'otta!{{0:2:6400}}\n\n\nWasn't that bed the softest?{{5:0}}\nTake care and safe travels to you!",
+      "tr": "{{0:2:7D00}}Sav'otta!{{0:2:6400}}\n\n\nO yatak pamuk gibi değil miydi?{{5:0}}\nKendine iyi bak, hayırlı yolculuklar!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{4:1:1ACD}}{{0:2:7D00}}Sav'aaq!{{0:2:6400}}\n\n\nWasn't that bed the softest?{{5:0}}\nTake care and safe travels to you!",
+      "tr": "{{4:1:1ACD}}{{0:2:7D00}}Sav'aaq!{{0:2:6400}}\n\n\nO yatak pamuk gibi değil miydi?{{5:0}}\nKendine iyi bak, hayırlı yolculuklar!"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{4:1:1BCD}}{{0:2:7D00}}Sav'saaba!{{0:2:6400}}\n\n\nWasn't that bed the softest?{{5:0}}\nIt's cold outside, so travel safe!",
+      "tr": "{{4:1:1BCD}}{{0:2:7D00}}Sav'saaba!{{0:2:6400}}\n\n\nO yatak pamuk gibi değil miydi?{{5:0}}\nDışarısı soğuk, yolda dikkatli ol!"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0000}}A {{0:3:0200}}regular bed{{0:3:FFFF}} is {{0:3:0000}}20 rupees{{0:3:FFFF}}.\nA {{0:3:0200}}soft bed{{0:3:FFFF}} is {{0:3:0000}}40 rupees{{0:3:FFFF}}.{{1:6:00000100020007000003}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Standart yatak{{0:3:FFFF}} {{0:3:0000}}20 rupi{{0:3:FFFF}}.\n{{0:3:0200}}Yumuşak yatak{{0:3:FFFF}} {{0:3:0000}}40 rupi{{0:3:FFFF}}.{{1:6:00000100020007000003}}"
+    },
+    {
+      "label": "near00",
+      "en": "*SIGH*",
+      "tr": "*OF*"
+    },
+    {
+      "label": "near01",
+      "en": "It's finally quiet...",
+      "tr": "Sonunda sessizlik..."
+    }
+  ]
+}

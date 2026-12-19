@@ -1,0 +1,285 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain004.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmmm...",
+      "tr": "Hımmm..."
+    },
+    {
+      "label": "near01",
+      "en": "Ah!",
+      "tr": "Ah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Hoohoo?!",
+      "tr": "Hu-huu?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Hoohoo!",
+      "tr": "Hu-huu!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Hoo?",
+      "tr": "Huu?"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Hoohooh!",
+      "tr": "Hu-huuu!"
+    },
+    {
+      "label": "0000",
+      "en": "That's right.",
+      "tr": "Doğrudur."
+    },
+    {
+      "label": "0001",
+      "en": "No, it's not.",
+      "tr": "Hayır, değil."
+    },
+    {
+      "label": "0002",
+      "en": "I'll listen.",
+      "tr": "Dinliyorum."
+    },
+    {
+      "label": "0003",
+      "en": "Maybe later...",
+      "tr": "Belki sonra..."
+    },
+    {
+      "label": "0004",
+      "en": "Who's Teba?",
+      "tr": "Teba kim?"
+    },
+    {
+      "label": "0005",
+      "en": "Who's Master Revali?",
+      "tr": "Usta Revali kim?"
+    },
+    {
+      "label": "0006",
+      "en": "Medoh?",
+      "tr": "Medoh mu?"
+    },
+    {
+      "label": "0007",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0008",
+      "en": "Sword?",
+      "tr": "Kılıç mı?"
+    },
+    {
+      "label": "0009",
+      "en": "Great Eagle Bow?",
+      "tr": "Büyük Kartal Yayı mı?"
+    },
+    {
+      "label": "0011",
+      "en": "How's Medoh?",
+      "tr": "Medoh nasıl?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Ah, a visitor.\nWelcome to...\n\n...\n\n\n{{3:1:0A00}}Oh. {{5:0}}OH!\n\n\n{{3:1:0B00}}That object on your hip...\nCould it be...\n\n{{3:1:0000}}Forgive me. Where are my manners?{{5:2}}\nI am Kaneli, elder of Rito Village.",
+      "tr": "{{3:1:0002}}Ah, bir ziyaretçi.\nHoş geldin...\n\n...\n\n\n{{3:1:0A00}}Oh.{{5:0}} OH!\n\n\n{{3:1:0B00}}Belindeki o nesne...\nYoksa...\n\n{{3:1:0000}}Bağışla beni. Ne düşüncesizlik ettim.{{5:2}}\nBen Kaneli, Rito Köyü'nün bilgesiyim."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A0B}}Oh, my!{{5:0}} So it is true!\n\n\n{{3:1:0000}}That means you must be a {{0:3:0200}}Champion{{0:3:FFFF}}\nlike Master Revali—one of the few able to\nboard {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}!\n{{0:2:5000}}{{3:1:0B00}}{{0:3:0300}}No... What am I thinking?{{5:0}} The {{0:3:0200}}Champions {{0:3:0300}}have all\nbeen dead for 100 years.{{5:2}} This boy must be a mere\ndescendant...an inheritor of the {{0:3:0200}}Sheikah Slate{{0:3:0300}}.{{0:3:FFFF}}\n{{3:1:0600}}{{0:2:6400}}Ah, forgive me...",
+      "tr": "{{3:1:0A0B}}Aman Tanrıçam!{{5:0}} Demek doğruymuş!\n\n\n{{3:1:0000}}Bu durumda sen de Usta Revali gibi bir\n{{0:3:0200}}Şampiyon{{0:3:FFFF}} olmalısın... {{0:3:0200}}İlahi Canavar Vah Medoh'ya{{0:3:FFFF}}\nbinebilen birkaç kişiden biri!\n{{0:2:5000}}{{3:1:0B00}}{{0:3:0300}}Yok... Neler düşünüyorum ben?{{5:0}} {{0:3:0200}}Şampiyonlar{{0:3:0300}}\n100 yıl önce öldüler.{{5:2}} Bu genç olsa olsa bir torun...\n{{0:3:0200}}Sheikah Tableti'nin{{0:3:0300}} varisi olabilir.{{0:3:FFFF}}\n{{3:1:0600}}{{0:2:6400}}Ah, bağışla beni..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0900}}Hoo hoo...\nSo I was mistaken...",
+      "tr": "{{3:1:0900}}Hu huu...\nDemek yanılmışım..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0900}}Hoo hoo...",
+      "tr": "{{3:1:0900}}Hu huu..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0700}}Thank you. Truly.\n\n\n{{3:1:0000}}Now that I know you have the blood of a\n{{0:3:0200}}Champion{{0:3:FFFF}}, there is something I must ask\nof you.\nHow shall I put this...\n\n\nI would like you to deal with\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\nThe giant beast circling above us.\nOnly a chosen one, a {{0:3:0200}}Champion{{0:3:FFFF}}, can stop\na {{0:3:0200}}Divine Beast{{0:3:FFFF}}. You must enter the beast\nand bend it to your will.\nI tried explaining this to the more\nheadstrong Rito warriors, but they\nwouldn't listen to reason.\n{{0:3:0200}}{{3:1:0900}}Teba{{0:3:FFFF}} and {{0:3:0200}}Harth{{0:3:FFFF}} tried to confront {{0:3:0200}}Medoh{{0:3:FFFF}},{{5:0}}\nbut it did not go well, and {{0:3:0200}}Harth {{0:3:FFFF}}was\ninjured.\n{{3:1:0000}}Teba escaped unscathed, but I fear he\nnow plans to face {{0:3:0200}}Medoh{{0:3:FFFF}} alone. \n\nAs a descendant of the {{0:3:0200}}Champions{{0:3:FFFF}},{{5:0}}\nperhaps you can help us.\n\nPlease. Find Teba. If you work together,\nyou may be able to stop\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.",
+      "tr": "{{3:1:0700}}Teşekkür ederim. Gerçekten.\n\n\n{{3:1:0000}}Damarlarında bir {{0:3:0200}}Şampiyon{{0:3:FFFF}} kanı aktığını\nbildiğime göre senden bir ricam olacak.\n\nNasıl desem...\n\n\n{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} ile ilgilenmeni\nistiyorum. Tepemizde dönüp duran o dev canavar.\n\nBir {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} yalnızca seçilmiş bir\n{{0:3:0200}}Şampiyon{{0:3:FFFF}} durdurabilir. İçine girip onu kendi\niradene boyun eğdirmelisin.\nBunu bizim dik başlı Rito savaşçılarına\nanlatmaya çalıştım ama söz dinlemediler.\n\n{{0:3:0200}}{{3:1:0900}}Teba{{0:3:FFFF}} ile {{0:3:0200}}Harth{{0:3:FFFF}}, {{0:3:0200}}Medoh'nun{{0:3:FFFF}} karşısına çıkmaya\nkalktı,{{5:0}} ancak işler iyi gitmedi ve {{0:3:0200}}Harth{{0:3:FFFF}}\nyaralandı.\n{{3:1:0000}}Teba yara almadan kurtuldu ama korkarım\nşimdi {{0:3:0200}}Medoh'ya{{0:3:FFFF}} tek başına saldırmayı planlıyor.\n\n{{0:3:0200}}Şampiyonların{{0:3:FFFF}} soyundan gelen biri olarak{{5:0}}\nbelki bize yardım edebilirsin.\n\nLütfen. Teba'yı bul. Birlikte çalışırsanız\n{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}} durdurabilirsiniz."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B01}}Is there something else you wish to\nknow?{{1:6:04000500060007000003}}",
+      "tr": "{{3:1:0B01}}Bilmek istediğin başka bir şey\nvar mı?{{1:6:04000500060007000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0600}}Did you perchance see that {{0:3:0200}}giant bird{{0:3:FFFF}} up\nthere? Soaring high above our village?\n\nThat...is {{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\n\n\n{{3:1:0B00}}The Divine Beasts.{{5:0}} Our misbegotten\ninheritance from the ancient Sheikah.{{5:0}}\nCreated eons ago to defeat {{0:3:0000}}Ganon{{0:3:FFFF}}.\n{{3:1:0000}}In an ironic turn of events, the Divine\nBeasts were taken over by the same evil\nforce they were created to defeat.\n{{3:1:0900}}But that was 100 years ago. To think the\nDivine Beasts would suddenly reappear{{5:0}}\nand begin attacking innocent people...\n{{3:1:0000}}Could this foretell the return of Ganon?",
+      "tr": "{{3:1:0600}}Yukarıdaki o {{0:3:0200}}dev kuşu{{0:3:FFFF}} gördün mü?\nKöyümüzün tepesinde süzülüp duran...\n\nİşte o, {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}.\n\n\n{{3:1:0B00}}İlahi Canavarlar.{{5:0}} Kadim Sheikah halkından\nbize kalan talihsiz miras.{{5:0}} Çağlar önce\n{{0:3:0000}}Ganon'u{{0:3:FFFF}} yenmek için yaratıldılar.\n{{3:1:0000}}Kaderin cilvesine bak ki İlahi Canavarlar,\nyok etmek için yaratıldıkları o karanlık güç\ntarafından ele geçirildi.\n{{3:1:0900}}Ama bu 100 yıl önceydi. İlahi Canavarların\nbirdenbire yeniden ortaya çıkıp{{5:0}} masum\ninsanlara saldırması...\n{{3:1:0000}}Yoksa Ganon'un dönüşünü mü haber veriyor?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}If you mean to help us, then allow me\nto fill you in on the particulars.{{1:6:04000500060007000003}}",
+      "tr": "{{3:1:0000}}Bize yardım etmeye niyetliysen izin ver de\nsana ayrıntıları aktarayım.{{1:6:04000500060007000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0500}}That there on your hip.\nIs that not a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0500}}Belindeki şu şey...\nBir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} değil mi o?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{0:3:0200}}{{3:1:0A00}}{{0:3:FFFF}}So you've met Teba.\n\n\n{{3:1:0B01}}Hmm...{{0:3:0200}}{{5:0}} {{0:3:FFFF}}He says he will not come back\nuntil he has destroyed\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}?{{5:2}}\n{{3:1:0900}}There is not a reasonable bone in that\nboy's body. Facing Medoh alone is\nunthinkably reckless...",
+      "tr": "{{0:3:0200}}{{3:1:0A00}}{{0:3:FFFF}}Demek Teba ile tanıştın.\n\n\n{{3:1:0B01}}Hımm...{{0:3:0200}}{{5:0}} {{0:3:FFFF}}{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}}\nyok etmeden geri dönmeyeceğini mi söyledi?{{5:2}}\n\n{{3:1:0900}}O çocukta akıl mantık aramak nafile.\nMedoh'ya tek başına kafa tutmak akıl almaz\nbir pervasızlık..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Facing {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}alone\nis unthinkably reckless...\n\nIf you could help Teba,{{5:1}} or at least talk\nsome sense into him,{{5:1}} I'm sure his family\nwould be very grateful.",
+      "tr": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}{{0:3:0200}}İlahi Canavar Vah Medoh'ya{{0:3:FFFF}} tek başına kafa\ntutmak akıl almaz bir pervasızlık...\n\nTeba'ya yardım edebilir,{{5:1}} ya da en azından\nonu biraz olsun aklıselime davet edebilirsen{{5:1}}\nailesi sana minnettar kalacaktır."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0A0B}}You have done it!{{5:0}} And you survived,\nat that!{{5:2}} You conquered\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}!\n{{3:1:0000}}To think the beast has taken up\nroost at the top of the village!{{5:2}}\nIt looks simply...divine.",
+      "tr": "{{3:1:0A0B}}Başardın!{{5:0}} Hem de sağ salim döndün!{{5:2}}\n{{0:3:0200}}İlahi Canavar Vah Medoh'ya{{0:3:FFFF}} boyun eğdirdin!\n\n{{3:1:0000}}Canavarın köyümüzün tepesine tünemesine\nbak!{{5:2}} Gerçekten... ilahi görünüyor."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0600}}That bow I gave you is the finest in the\nland, crafted in the Rito tradition. The\n{{0:3:0200}}Champion{{0:3:FFFF}} Revali once called it his own.\nI will not lie—the bow is difficult to\nhandle.{{5:0}} No Rito alive is capable of using\nit to its full potential.\nFortunately, our bowyer, Harth, knows\nthe bow well. You should talk to him for\ndetails.",
+      "tr": "{{3:1:0600}}Sana verdiğim o yay, Rito geleneğiyle yapılmış\nbu diyarın en seçkin yayıdır. Bir zamanlar\n{{0:3:0200}}Şampiyon{{0:3:FFFF}} Revali'ye aitti.\nYalan söylemeyeceğim, kullanımı zordur.{{5:0}}\nYaşayan hiçbir Rito onun gerçek gücünü tam\nanlamıyla ortaya çıkaramıyor.\nNeyse ki yay ustamız Harth bu yayı iyi tanır.\nAyrıntılar için onunla konuşmalısın."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0600}}Teba is a warrior of Rito Village.\nHe lives right next door to my humble\nabode.\nHe's the one who decided to confront\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}. He set off\nalongside another villager named Harth.\n{{3:1:0900}}Unfortunately, Harth was shot down by\n{{0:3:0200}}Medoh {{0:3:FFFF}}and had to retreat.{{5:0}}\n\nThis defeat only made Teba more\ndetermined. I fear he has set out to face\n{{0:3:0200}}Medoh{{0:3:FFFF}} by himself.\n{{3:1:0B00}}As you can see, {{0:3:0200}}Medoh {{0:3:FFFF}}is still flying\nabout up there. I hope Teba is OK.\n\n{{3:1:0000}}Teba's wife Saki may be able to tell you\nmore about his whereabouts.",
+      "tr": "{{3:1:0600}}Teba, Rito Köyü'nün bir savaşçısıdır.\nBenim mütevazı yuvamın hemen yanında oturur.\n\n{{0:3:0200}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}} karşısına\nçıkmaya karar veren odur. Harth adlı bir\nköylüyle birlikte yola koyuldular.\n{{3:1:0900}}Ne yazık ki Harth, {{0:3:0200}}Medoh{{0:3:FFFF}} tarafından vuruldu\nve geri çekilmek zorunda kaldılar.{{5:0}}\n\nBu yenilgi Teba'yı daha da hırslandırdı.\nKorkarım {{0:3:0200}}Medoh'ya{{0:3:FFFF}} tek başına saldırmak için\nyola çıktı.\n{{3:1:0B00}}Gördüğün gibi {{0:3:0200}}Medoh{{0:3:FFFF}} hala tepemizde uçuyor.\nUmarım Teba iyidir.\n\n{{3:1:0000}}Teba'nın eşi Saki, onun nerede olduğunu\ndaha iyi bilebilir."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0600}}Master Revali was a fierce warrior from\nRito Village who died 100 years ago.\n\nAccording to the stories, he flew like the\nwind itself{{5:0}} and wielded a bow twice his\nown size with ease.\nHis skill was recognized by {{0:3:0200}}King Rhoam{{0:3:FFFF}},{{5:0}}\nand he was entrusted to control\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.\n{{3:1:0B00}}Master Revali lost his life while piloting\nthe Divine Beast during the great battle\nwith {{0:3:0000}}Calamity{{0:3:FFFF}} {{0:3:0000}}Ganon{{0:3:FFFF}}.\n{{3:1:0000}}What could have happened inside \n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}{{5:0}} 100 years ago\nto kill such a celebrated warrior?",
+      "tr": "{{3:1:0600}}Usta Revali, 100 yıl önce yaşamını yitiren\nRito Köyü'nün yiğit bir savaşçısıydı.\n\nAnlatılanlara göre rüzgarın ta kendisi gibi\nuçar,{{5:0}} kendi boyunun iki katı bir yayı\nkolaylıkla kullanırmış.\nYeteneği {{0:3:0200}}Kral Rhoam{{0:3:FFFF}} tarafından takdir\nedilince{{5:0}} {{0:3:0200}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}} kontrolü\nona emanet edilmiş.\n{{3:1:0B00}}Usta Revali, {{0:3:0000}}Felaket{{0:3:FFFF}} {{0:3:0000}}Ganon{{0:3:FFFF}} ile yapılan\nbüyük savaşta İlahi Canavar'ı yönetirken\ncan vermiş.\n{{3:1:0000}}100 yıl önce {{0:3:0200}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}}{{5:0}}\niçinde böylesine şanlı bir savaşçıyı öldürecek\nne yaşanmış olabilir ki?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0600}}You, descendant of the {{0:3:0200}}Champions{{0:3:FFFF}}...\nPlease stop {{0:3:0200}}Medoh{{0:3:FFFF}}...{{5:0}}and help Teba.",
+      "tr": "{{3:1:0600}}Ey {{0:3:0200}}Şampiyonların{{0:3:FFFF}} soyundan gelen...\nLütfen {{0:3:0200}}Medoh'yu{{0:3:FFFF}} durdur...{{5:0}} ve Teba'ya yardım et."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Champion descendant, {{5:0}}it pains me to ask\nagain but...{{5:2}} Please, help Teba and stop\n{{0:3:0200}}Medoh{{0:3:FFFF}}.{{5:0}} I beg of you.",
+      "tr": "{{3:1:0000}}Şampiyon'un torunu,{{5:0}} tekrar istemek bana ağır\ngeliyor ama...{{5:2}} Lütfen, Teba'ya yardım et ve\n{{0:3:0200}}Medoh'yu{{0:3:FFFF}} durdur.{{5:0}} Sana yalvarıyorum."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}But never mind that now...",
+      "tr": "{{3:1:0000}}Ama şimdi bunu boş verelim..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0600}}{{0:3:0200}}Champion {{0:3:FFFF}}descendant...\nThe Rito you met at the {{0:3:0200}}Flight Range {{0:3:FFFF}}was\nin fact none other than Teba...\nHe is the fiercest of warriors,{{5:0}} but I\ncannot say he was ever one to listen...",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Şampiyon'un{{0:3:FFFF}} torunu...\n{{0:3:0200}}Uçuş Alanı'nda{{0:3:FFFF}} karşılaştığın o Rito,\nTeba'nın ta kendisiydi...\nEn yaman savaşçılarımızdandır{{5:0}} ama söz\ndinlediği pek görülmemiştir..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0500}}Now then...{{5:0}}is that not a {{0:3:0200}}Sheikah Slate{{0:3:FFFF}}\ndangling from your hip?{{1:4:000001000001}}",
+      "tr": "{{3:1:0500}}Ee...{{5:0}} Belinden sarkan şu şey\nbir {{0:3:0200}}Sheikah Tableti{{0:3:FFFF}} değil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:060B}}Champion descendant...",
+      "tr": "{{3:1:060B}}Şampiyon'un torunu..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}A thousand times, thank you.",
+      "tr": "{{3:1:0000}}Binlerce kez teşekkür ederim."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}{{0:3:0200}}Champion {{0:3:FFFF}}descendant...{{5:0}} If you would\nlisten to this old man's request, you\nwould have my eternal gratitude.{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şampiyon'un{{0:3:FFFF}} torunu...{{5:0}} Bu yaşlı adamın\nricasını dinlersen sana sonsuza dek\nminnettar kalırım.{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0B00}}{{0:3:0200}}Champion {{0:3:FFFF}}descendant...{{5:2}} I have only just\nrealized. That sword you have in your\npossession...\nCould it be the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}?{{0:4}}{{3:1:0000}}The {{0:3:0200}}Hylian Champion {{0:3:FFFF}}who fought\nalongside Master Revali 100 years ago...\n\nCould...that be you?",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Şampiyon'un{{0:3:FFFF}} torunu...{{5:2}} Daha yeni fark\nettim. Taşıdığın o kılıç...\n\nYoksa {{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}} mı?{{0:4}}{{3:1:0000}}100 yıl önce Usta Revali ile omuz omuza\nsavaşan {{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}}...\n\nYoksa... o sen misin?"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0600}}What you did was miraculous.{{5:1}} Though I\nshould expect nothing less of one from\nthe bloodline of a Champion.\nWhy...{{5:1}}you are almost the equal of the\nvery {{0:3:0200}}Hylian Champion {{0:3:FFFF}}who fought with\nMaster Revali 100 years ago...\n{{3:1:0B00}}All you lack is the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Yaptığın şey tam bir mucizeydi.{{5:1}} Gerçi bir\nŞampiyon'un soyundan gelenden de aşağısı\nbeklenmezdi.\nDoğrusu...{{5:1}} 100 yıl önce Usta Revali ile\nsavaşan {{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}} ile neredeyse\ndenksin...\n{{3:1:0B00}}Tek eksiğin {{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}If you had the {{0:3:0000}}sword that seals the\ndarkness {{0:3:FFFF}}in your possession, you would\nbe the spitting image...",
+      "tr": "{{3:1:0000}}Bir de elinde {{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}}\nolsaydı, tıpatıp aynısı olurdun..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}They say the {{0:3:0200}}Hylian Champion {{0:3:FFFF}}wielded\nthe {{0:3:0000}}sword that seals the darkness{{0:3:FFFF}} that\nnow sleeps deep within the forest.",
+      "tr": "{{3:1:0000}}Anlatılanlara göre {{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}},\nşimdi ormanın derinliklerinde uyuyan\n{{0:3:0000}}karanlığı mühürleyen kılıcı{{0:3:FFFF}} taşırmış."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}They say the {{0:3:0200}}Hylian Champion {{0:3:FFFF}}wielded\nthe {{0:3:0000}}sword that seals the darkness {{0:3:FFFF}}that\nnow sleeps in the {{0:3:0200}}Lost Woods{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Anlatılanlara göre {{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}},\nşimdi {{0:3:0200}}Kayıp Orman'da{{0:3:FFFF}} uyuyan {{0:3:0000}}karanlığı\nmühürleyen kılıcı{{0:3:FFFF}} taşırmış."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}They say the {{0:3:0200}}Hylian Champion {{0:3:FFFF}}wielded\nthe {{0:3:0000}}sword that seals the darkness {{0:3:FFFF}}that\nsleeps in the {{0:3:0200}}Lost Woods {{0:3:FFFF}}{{0:3:0000}}east{{0:3:FFFF}} of here.",
+      "tr": "{{3:1:0000}}Anlatılanlara göre {{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}},\nburanın {{0:3:0000}}doğusundaki{{0:3:FFFF}} {{0:3:0200}}Kayıp Orman'da{{0:3:FFFF}} uyuyan\n{{0:3:0000}}karanlığı mühürleyen kılıcı{{0:3:FFFF}} taşırmış."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0000}}I am happy to answer anything I can.{{1:6:080009000B0007000003}}",
+      "tr": "{{3:1:0000}}Elimden geldiğince yanıtlamaktan\nmutluluk duyarım.{{1:6:080009000B0007000003}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0700}}No, no, I was only joking...\n\n\n{{3:1:0601}}That sword you have there.{{5:2}}\nThat is indeed the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}, is it not?\nLegend has it that the {{0:3:0200}}Hylian Champion{{0:3:FFFF}}\nfought against {{0:3:0000}}Ganon {{0:3:FFFF}}with that very\nsword.\nChampion descendant...{{5:0}} That {{0:3:0000}}sword{{0:3:FFFF}} is a\nprecious gift from your ancestors...{{5:2}}\nYou must never let it go.",
+      "tr": "{{3:1:0700}}Yok, yok, şaka yapıyordum...\n\n\n{{3:1:0601}}Yanındaki o kılıç.{{5:2}}\nGerçekten de {{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}},\ndeğil mi?\nEfsaneye göre {{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}},\n{{0:3:0000}}Ganon'a{{0:3:FFFF}} karşı tam da o kılıçla savaşmış.\n\nŞampiyon'un torunu...{{5:0}} O {{0:3:0000}}kılıç{{0:3:FFFF}} atalarından\nkalan kıymetli bir yadigar...{{5:2}}\nOnu elinden asla bırakma."
+    },
+    {
+      "label": "talk37",
+      "en": "{{0:3:0200}}{{3:1:0B00}}Divine Beast Vah Medoh{{0:3:FFFF}}...\n\n\nAn ancient Sheikah weapon with the\npower to seal evil. {{5:0}}It was once piloted by\nthe Rito Champion, Revali...",
+      "tr": "{{0:3:0200}}{{3:1:0B00}}İlahi Canavar Vah Medoh{{0:3:FFFF}}...\n\n\nKötülüğü mühürleme gücüne sahip kadim bir\nSheikah silahı.{{5:0}} Bir zamanlar Rito Şampiyonu\nRevali tarafından yönetilirdi..."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0000}}If the legends are true, \"the light from\nthe Divine Beasts will ravage the\nCalamity.\"\nFor now, {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}will\nbecome the protector of this village\nand live on in legend...{{5:1}}alongside you.\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Hoo hoo hoo...",
+      "tr": "{{3:1:0000}}Efsaneler doğruysa, \"İlahi Canavarların ışığı\nFelaket'i yerle bir edecek.\"\n\nŞimdilik {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} bu köyün\nkoruyucusu olacak ve seninle birlikte...{{5:1}}\nefsanelerde yaşayacak.\n{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Hu hu huu..."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0A0B}}...Oh, yes! Of course!{{5:0}}\nI must reward you properly!",
+      "tr": "{{3:1:0A0B}}...Ah, evet! Elbette!{{5:0}}\nSeni hakkıyla ödüllendirmeliyim!"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0001}}Was there anything else?{{1:6:08000900060007000003}}",
+      "tr": "{{3:1:0001}}Başka bir şey var mıydı?{{1:6:08000900060007000003}}"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0002}}A guest...",
+      "tr": "{{3:1:0002}}Bir misafir..."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0000}}Feel free to take what you find in that\ntreasure chest.{{5:0}} You will get more use out\nof it than I.",
+      "tr": "{{3:1:0000}}Şu hazine sandığından ne çıkarsa çekinmeden\nal.{{5:0}} Benden çok senin işine yarayacaktır."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0600}}Hoo hoo hoo...",
+      "tr": "{{3:1:0600}}Hu hu huu..."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0600}}Your skills rival those of the {{0:3:0200}}Hylian\nChampion {{0:3:FFFF}}who lived 100 years ago.\n\n{{3:1:0B00}}All you lack is the {{0:3:0000}}sword that seals the \ndarkness{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Yeteneklerin 100 yıl önce yaşamış\n{{0:3:0200}}Hylian Şampiyonu{{0:3:FFFF}} ile boy ölçüşür.\n\n{{3:1:0B00}}Tek eksiğin {{0:3:0000}}karanlığı mühürleyen kılıç{{0:3:FFFF}}."
+    }
+  ]
+}

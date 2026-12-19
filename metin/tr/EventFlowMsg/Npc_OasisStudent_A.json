@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/Npc_OasisStudent_A.msbt",
+  "entries": [
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0019}}People really crave home cooking...{{5:2}} Huh.{{5:1}}\n\n\nRather than designing an elaborate meal,\nit's sometimes better to make something\nquick using a few homemade ingredients.\nHuh...{{5:1}} I should really write that down...",
+      "tr": "{{3:1:0019}}İnsanlar gerçekten ev yemeği özlüyor...\n{{5:2}}Hım.{{5:1}}\n\nGösterişli bir yemek hazırlamaktansa,\nbazen birkaç ev malzemesiyle hızlı bir\nşey yapmak daha iyiymiş.\nHım...{{5:1}} Bunu mutlaka not almalıyım..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0414}}I wasn't sleeping! I was just thinking!\n\n\n{{3:1:0900}}Wait, what? {{5:1}}I thought you were the\nteacher!{{5:1}} Don't scare me like that!",
+      "tr": "{{3:1:0414}}Uyumuyordum! Sadece düşünüyordum!\n\n\n{{3:1:0900}}Dur, ne? {{5:1}}Seni öğretmen sandım!{{5:1}}\nÖyle korkutma beni!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0413}}I wasn't sleeping...\nReally, I swear I wasn't sleeping!\n\nI've always dreamed of going out into\nthe wide world, living a life of adventure,\nand then settling down with my true love.\nWe'd have a wonderful little vehvi and\nlive happily ever after. I'm sure of it.\n\n{{3:1:0200}}But these lessons are critical if I want to\npull all of that off, so I can't afford to\nsleep through them!",
+      "tr": "{{3:1:0413}}Uyumuyordum...\nGerçekten, yemin ederim uyumuyordum!\n\nHep uçsuz bucaksız dünyaya açılıp\nmacera dolu bir hayat yaşamayı, sonra\ngerçek aşkımla yuva kurmayı hayal ettim.\nHarika bir küçük vehvi'miz olur, sonsuza\nkadar mutlu yaşardık. Eminim.\n\n{{3:1:0200}}Ama bütün bunları başarabilmek için bu\ndersler şart, yani uyuyakalamam!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0900}}The relationship class in the afternoon\nand the cooking class at night...{{5:1}} And\nthen all the studying, too...\nI'm so tired...{{5:1}} Please, could you talk with\nsomeone else?",
+      "tr": "{{3:1:0900}}Öğleden sonra ilişki dersi, akşam yemek\ndersi...{{5:1}} Üstüne bir de etütler...\n\nÇok yorgunum...{{5:1}} Lütfen başka biriyle\nkonuşur musun?"
+    },
+    {
+      "label": "near00",
+      "en": "So...sleepy...",
+      "tr": "Çok... uykum var..."
+    },
+    {
+      "label": "near01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    }
+  ]
+}

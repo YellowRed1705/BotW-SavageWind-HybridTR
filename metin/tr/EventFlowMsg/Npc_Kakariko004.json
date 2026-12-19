@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko004.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0700}}Mommy! You're too good at hide-\nand-seek! I can't fiiiind you!",
+      "tr": "{{3:1:0700}}Anneciğim! Saklambaçta çok iyisin!\nSeni bir türlü bulamıyoruuum!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0700}}Yay, a race!",
+      "tr": "{{3:1:0700}}Yaşasın, yarışıyoruz!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0700}}I love the rain...but I love my mommy\neven more!",
+      "tr": "{{3:1:0700}}Yağmuru çok seviyorum... ama anneciğimi\ndaha da çok seviyorum!"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0700}}I love the rain...{{5:2}}but I love my mommy\neven more!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Yağmuru çok seviyorum...{{5:2}} ama anneciğimi\ndaha da çok seviyorum!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0700}}Mommy's hiding, but I'll find her!",
+      "tr": "{{3:1:0700}}Anneciğim saklanıyor ama onu bulacağım!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0700}}I looove the rain!\nYay, a race!",
+      "tr": "{{3:1:0700}}Yağmuru çooook seviyorum!\nYaşasın, yarışıyoruz!"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0700}}Daddy! Big Sis! I'm waaaiiiting!",
+      "tr": "{{3:1:0700}}Babacığım! Abla! Sizi bekliyoruuum!"
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0700}}Daddy! Big Sis! {{5:2}}I'm waaaiiiting!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Babacığım! Abla! {{5:2}}Sizi bekliyoruuum!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0004}}I wonder...{{5:1}}if they'll be here soon...",
+      "tr": "{{3:1:0004}}Acaba...{{5:1}} yakında gelirler mi..."
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0004}}Dinner!{{5:2}} DINNER!{{1:4:000001000001}}",
+      "tr": "{{3:1:0004}}Yemek!{{5:2}} YEMEK!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0004}}So hungry!",
+      "tr": "{{3:1:0004}}Çok acıktım!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0004}}Dinnertime! Dinnertime!",
+      "tr": "{{3:1:0004}}Yemek vakti! Yemek vakti!"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0900}}Dinner...",
+      "tr": "{{3:1:0900}}Yemek..."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0000}}I'm going home...",
+      "tr": "{{3:1:0000}}Eve gidiyorum..."
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0000}}I'm hooome!",
+      "tr": "{{3:1:0000}}Ben geldiiim!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{4:1:10CD}}{{0:2:5000}}Big Sis...{{0:2:6400}}",
+      "tr": "{{4:1:10CD}}{{0:2:5000}}Abla...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{4:1:10CD}}{{0:2:5000}}Daddy...{{0:2:6400}}",
+      "tr": "{{4:1:10CD}}{{0:2:5000}}Babacığım...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk31",
+      "en": "{{4:1:10CD}}{{0:2:5000}}Mommy...{{0:2:6400}}",
+      "tr": "{{4:1:10CD}}{{0:2:5000}}Anneciğim...{{0:2:6400}}"
+    },
+    {
+      "label": "0000",
+      "en": "Wanna play?",
+      "tr": "Oyun oynayalım mı?"
+    },
+    {
+      "label": "0001",
+      "en": "See ya!",
+      "tr": "Görüşürüz!"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0700}}Bye-bye!",
+      "tr": "{{3:1:0700}}Güle güle!"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0700}}Mommy's hiding...but I'll find her!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Anneciğim saklanıyor... ama onu bulacağım!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0700}}Mommy's hiding!{{5:0}} Hmmm, maybe she's\nover there!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Anneciğim saklanıyor!{{5:0}} Hımmm, belki de\nşuradadır!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0800}}{{0:2:7D00}}NO!!{{0:2:6400}}\n\n\n{{3:1:0000}}I'm playing with Mommy right now.\nYou'll just have to wait your turn!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}OLMAZ!!{{0:2:6400}}\n\n\n{{3:1:0000}}Şu an anneciğimle oynuyorum.\nSıranı beklemen lazım!"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0800}}NO!!\n\n\n{{3:1:0000}}I'm playing with Daddy right now.\nYou'll just have to wait your turn!",
+      "tr": "{{3:1:0800}}OLMAZ!!\n\n\n{{3:1:0000}}Şu an babacığımla oynuyorum.\nSıranı beklemen lazım!"
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0800}}{{0:2:7D00}}NO!!{{0:2:6400}}\n\n\n{{3:1:0000}}I've gotta chow down with Big Sis now!{{5:0}}\nYou're just gonna have to wait!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}OLMAZ!!{{0:2:6400}}\n\n\n{{3:1:0000}}Şimdi ablamla karnımızı doyuracağız!{{5:0}}\nBiraz beklemen gerekecek!"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0413}}Huh? {{5:1}}You don't have enough space?\n\n\n{{3:1:0900}}But...that means I can't give you my\nsalty cruncher...",
+      "tr": "{{3:1:0413}}Hı? {{5:1}}Yeterince yerin yok mu?\n\n\n{{3:1:0900}}Ama... o zaman sana tuzlu kıtırımı\nveremem ki..."
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0000}}Did you make space?\n\n\n{{3:1:0700}}Yay! That means I can give you\nthis rocky salty thing!",
+      "tr": "{{3:1:0000}}Yer açtın mı?\n\n\n{{3:1:0700}}Yaşasın! Öyleyse sana bu taş gibi\ntuzlu şeyi verebilirim!"
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0700}}Let's play again sometime!",
+      "tr": "{{3:1:0700}}Yine beraber oynayalım!"
+    }
+  ]
+}

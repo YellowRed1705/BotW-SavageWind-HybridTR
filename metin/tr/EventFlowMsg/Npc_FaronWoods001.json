@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_FaronWoods001.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Thank you so much for your help!\nIn return, I'll happily tell you about\nthis area. \n{{4:3}}Are you, perchance, interested in a giant\nhorse? {{5:0}}Or in...{{5:0}}resurrecting horses?{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0102}}Yardımın için çok teşekkürler!\nKarşılığında sana bu bölge hakkında\nmemnuniyetle bilgi verebilirim.\n{{4:3}}Acaba dev bir atla ilgilenir misin? {{5:0}}\nYa da...{{5:0}} atları diriltmekle?{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "talk06",
+      "en": "Hrnghhh...",
+      "tr": "Hıııng..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Not far from here lives the mysterious\n{{0:3:0000}}god of horses{{0:3:FFFF}}. If a horse dies, he can\nbring it back to life.\nSounds crazy, right? But it's true.",
+      "tr": "{{3:1:0000}}Buradan pek uzak olmayan bir yerde\ngizemli {{0:3:0000}}at tanrısı{{0:3:FFFF}} yaşar. Bir at ölürse\nonu yeniden hayata döndürebilir.\nKulağa çılgınca geliyor, değil mi?\nAma gerçek."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}If you head west of here, you'll reach a\nplace called {{0:3:0200}}Taobab Grassland{{0:3:FFFF}}.\n\nA {{0:3:0000}}really big horse{{0:3:FFFF}} lives there.\nAnd by big...I mean REALLY big.",
+      "tr": "{{3:1:0000}}Buradan batıya gidersen {{0:3:0200}}Taobab Ovası{{0:3:FFFF}}\ndenen yere ulaşırsın.\n\nOrada {{0:3:0000}}gerçekten kocaman bir at{{0:3:FFFF}} yaşar.\nKocaman derken... GERÇEKTEN kocaman."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Feel free to ask me anything whenever\nyou like!",
+      "tr": "{{3:1:0000}}Ne zaman istersen gelip sorabilirsin!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Anything else you want to ask about?{{1:5:0100000002000002}}",
+      "tr": "{{3:1:0001}}Sormak istediğin başka bir şey var mı?{{1:5:0100000002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Resurrecting horses?",
+      "tr": "Atları diriltmek mi?"
+    },
+    {
+      "label": "0001",
+      "en": "A giant horse? Hm...",
+      "tr": "Dev bir at mı? Hım..."
+    },
+    {
+      "label": "0002",
+      "en": "I'm good.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "Near00",
+      "en": "Hmm, looks like rain...",
+      "tr": "Hım, yağmur yağacak gibi..."
+    },
+    {
+      "label": "Near01",
+      "en": "All right, all right!",
+      "tr": "Tamam, tamam!"
+    },
+    {
+      "label": "Near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near03",
+      "en": "Phew!",
+      "tr": "Oh!"
+    },
+    {
+      "label": "Near04",
+      "en": "Time for bed...",
+      "tr": "Yatma vakti..."
+    }
+  ]
+}

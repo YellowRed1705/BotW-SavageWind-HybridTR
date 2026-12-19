@@ -1,0 +1,60 @@
+{
+  "file": "EventFlowMsg/Obj_DiaryTamul_A_02.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Check cover.",
+      "tr": "Kapağa bak."
+    },
+    {
+      "label": "0001",
+      "en": "Stop reading.",
+      "tr": "Okumayı bırak."
+    },
+    {
+      "label": "0002",
+      "en": "Cute Stamps.",
+      "tr": "Şirin Damgalar."
+    },
+    {
+      "label": "0003",
+      "en": "Stasis Stuff.",
+      "tr": "Durağanlık İşleri."
+    },
+    {
+      "label": "0004",
+      "en": "Crazy for Cryonis.",
+      "tr": "Buzul Çılgınlığı."
+    },
+    {
+      "label": "0005",
+      "en": "Next page.",
+      "tr": "Sonraki sayfa."
+    },
+    {
+      "label": "0006",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "talk00",
+      "en": "Sheikah Slate Manual\nWritten by: Purah!{{1:8:020000000300000004000000010000000003}}",
+      "tr": "Sheikah Tableti Kullanım Kılavuzu\nYazan: Purah!{{1:8:020000000300000004000000010000000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "Cute Stamps\n\n\nStamps are simply a mark that you can\nplace on your map. They are incredibly\neasy to use and cute to boot!\nFirst, open the map on your\nSheikah Slate.\n\nLook around it, and if you find a spot\nyou're curious about, you can place a\nstamp there with the press of a button.\nYou can also use {{0:3:0000}}pins{{0:3:FFFF}} instead of stamps\nif you want to create an actual beam of\nlight at that spot to show you the way.\nIt's all super handy!",
+      "tr": "Şirin Damgalar\n\n\nDamgalar, haritana yerleştirebileceğin\nbasit işaretlerdir. Kullanımları inanılmaz\nkolaydır, üstelik çok da şirindirler!\nÖnce Sheikah Tableti'ndeki haritayı aç.\n\n\nHaritaya göz gezdir; merak ettiğin bir\nnokta bulursan tek bir düğmeye basarak\noraya damga koyabilirsin.\nSana yolu gösterecek gerçek bir ışık\nsütunu oluşturmak istersen damga yerine\n{{0:3:0000}}işaret iğneleri{{0:3:FFFF}} de kullanabilirsin.\nHepsi süper kullanışlıdır!"
+    },
+    {
+      "label": "talk02",
+      "en": "Stasis Stuff\n\n\nNot only does Stasis stop objects from\nmoving...it also {{0:3:0000}}stores concussive force{{0:3:FFFF}}\nwithin the stopped {{0:3:0000}}matter{{0:3:FFFF}}!\nSo if you freeze an object with this rune,\ntry hitting it while it's frozen.\n\nThen, when the Stasis effect has ended...\nHeh, you'll see!",
+      "tr": "Durağanlık İşleri\n\n\nDurağanlık rünü nesnelerin hareketini\ndurdurmakla kalmaz... aynı zamanda\ndurdurulan {{0:3:0000}}maddede{{0:3:FFFF}} {{0:3:0000}}darbe gücü biriktirir{{0:3:FFFF}}!\nBu rünle bir nesneyi dondurduğunda,\ndonmuş haldeyken ona vurmayı dene.\n\nDurağanlık etkisi sona erdiğinde...\nHeh, neler olacağını kendin görürsün!"
+    },
+    {
+      "label": "talk03",
+      "en": "Crazy for Cryonis\n\n\nCryonis isn't only for making ice pillars\nyou can climb on...\n\nYou can also use it to {{0:3:0000}}cut the line of\nsight{{0:3:FFFF}} of a Guardian's {{0:3:0000}}search beam{{0:3:FFFF}}!\n\nIf you hear a Guardian go BEEP BEEP,\nquickly make some ice to hide behind.\nIt's just common sense!",
+      "tr": "Buzul Çılgınlığı\n\n\nBuzul rünü yalnızca üzerine\ntırmanabileceğin buz sütunları oluşturmak\niçin değildir...\nOnu bir Muhafız'ın {{0:3:0000}}tarama ışınıyla{{0:3:FFFF}} arandaki\n{{0:3:0000}}görüş hattını kesmek{{0:3:FFFF}} için de kullanabilirsin!\n\nBir Muhafız'ın BİP BİP öttüğünü duyarsan\nhemen arkasına saklanacağın bir buz\nsütunu oluştur. Aklın yolu bir!"
+    }
+  ]
+}

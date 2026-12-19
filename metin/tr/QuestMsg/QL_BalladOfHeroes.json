@@ -1,0 +1,80 @@
+{
+  "file": "QuestMsg/QL_BalladOfHeroes.msbt",
+  "entries": [
+    {
+      "label": "QL_BalladOfHeroes_Name",
+      "en": "EX The Champions' Ballad",
+      "tr": "EX Şampiyonların Destanı"
+    },
+    {
+      "label": "QL_BalladOfHeroes_Desc",
+      "en": "Zelda's voice spoke to you...\n\nShe said that because you have tamed all\nfour Divine Beasts, you can now unlock\nthe powerful force hidden within.\n\nHead to the {{0:3:0000}}Shrine of Resurrection{{0:3:FFFF}} and\nreturn the Sheikah Slate to its terminal.",
+      "tr": "Zelda'nın sesi sana seslendi...\n\nDört İlahi Canavar'ın tümünü yatıştırdığın\niçin artık içlerindeki gizli ve kudretli gücü\naçığa çıkarabileceğini söyledi.\n\n{{0:3:0000}}Diriliş Tapınağı'na{{0:3:FFFF}} git ve Sheikah Tabletini\nterminaline geri yerleştir."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step01",
+      "en": "After returning the Sheikah Slate to the terminal\nin the Shrine of Resurrection, a {{0:3:0000}}mysterious\nweapon{{0:3:FFFF}} appeared out of nowhere.\n\nYou must use it to defeat all monsters at\nfour locations within the Great Plateau.\n\nThe trial will begin once you take hold\nof the {{0:3:0000}}weapon{{0:3:FFFF}}.",
+      "tr": "Sheikah Tabletini Diriliş Tapınağı'ndaki\nterminale yerleştirdikten sonra yoktan yere\n{{0:3:0000}}gizemli bir silah{{0:3:FFFF}} ortaya çıktı.\n\nOnu kullanarak Büyük Plato'daki dört farklı\nbölgede bulunan tüm canavarları yenmelisin.\n\n{{0:3:0000}}Silahı{{0:3:FFFF}} eline aldığın anda sınav başlayacak."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Retire",
+      "en": "After returning the Sheikah Slate to the terminal\nin the Shrine of Resurrection, a mysterious\nweapon appeared out of nowhere.\n\nYou must use it to defeat all monsters at\nfour locations within the Great Plateau.\n\nThe trial will begin again once you take hold\nof the weapon that has returned to the\n{{0:3:0000}}Shrine of Resurrection{{0:3:FFFF}}.",
+      "tr": "Sheikah Tabletini Diriliş Tapınağı'ndaki\nterminale yerleştirdikten sonra yoktan yere\ngizemli bir silah ortaya çıktı.\n\nOnu kullanarak Büyük Plato'daki dört farklı\nbölgede bulunan tüm canavarları yenmelisin.\n\n{{0:3:0000}}Diriliş Tapınağı'na{{0:3:FFFF}} geri dönen silahı tekrar\neline aldığında sınav yeniden başlayacak."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Retire_Dungeon04",
+      "en": "After returning the Sheikah Slate to the terminal\nin the Shrine of Resurrection, a mysterious\nweapon appeared out of nowhere.\n\nUsing it, you were able to defeat all monsters at\nfour locations within the Great Plateau. Now you\nmust also conquer the Shrines that appeared.\n\nThe trial will begin again once you take hold\nof the weapon that has returned to the\n{{0:3:0000}}Shrine of Resurrection{{0:3:FFFF}}.",
+      "tr": "Sheikah Tabletini Diriliş Tapınağı'ndaki\nterminale yerleştirdikten sonra yoktan yere\ngizemli bir silah ortaya çıktı.\n\nOnunla Büyük Plato'daki dört bölgenin tüm\ncanavarlarını alt etmeyi başardın. Şimdi de\nortaya çıkan tapınakları fethetmelisin.\n\n{{0:3:0000}}Diriliş Tapınağı'na{{0:3:FFFF}} geri dönen silahı tekrar\neline aldığında sınav yeniden başlayacak."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step02",
+      "en": "The One-Hit Obliterator, as the name suggests,\ncan defeat enemies in one-hit. However,\nthe wielder will also be defeated in one hit.\nDefeat the monsters at the locations marked\non the map within the Great Plateau.\n\nIf you wish to quit this trial, simply leave the\nGreat Plateau. The weapon will leave your\nhands and return to the Shrine of Resurrection.\n\nThere are {{0:3:0000}}four{{0:3:FFFF}} monster bases remaining.",
+      "tr": "Tek Vuruşta Yok Edici, adından da anlaşılacağı\ngibi düşmanları tek darbede alt eder. Ancak\nonu kullanan kişi de tek darbede yenilir.\nBüyük Plato'da haritada işaretli yerlerdeki\ncanavarları alt et.\n\nSınavdan vazgeçmek istersen Büyük Plato'dan\nayrılman yeterli. Silah elinden ayrılıp Diriliş\nTapınağı'na dönecektir.\n\nKalan canavar kampı sayısı: {{0:3:0000}}dört{{0:3:FFFF}}."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step02_Dungeon01",
+      "en": "The One-Hit Obliterator, as the name suggests,\ncan defeat enemies in one hit. However,\nthe wielder will also be defeated in one hit.\nDefeat the monsters at the locations marked\non the map. If you wish to quit this trial,\nsimply leave the Great Plateau. The weapon\nwill leave your hands and return to the\nShrine of Resurrection.\n\nThere are {{0:3:0000}}three{{0:3:FFFF}} monster bases remaining.\nConquer each Shrine that appears.",
+      "tr": "Tek Vuruşta Yok Edici, adından da anlaşılacağı\ngibi düşmanları tek darbede alt eder. Ancak\nonu kullanan kişi de tek darbede yenilir.\nHaritada işaretli yerlerdeki canavarları yen.\nSınavdan vazgeçmek istersen Büyük Plato'dan\nayrılman yeterli. Silah elinden ayrılıp Diriliş\nTapınağı'na dönecektir.\n\nKalan canavar kampı sayısı: {{0:3:0000}}üç{{0:3:FFFF}}.\nOrtaya çıkan her tapınağı fethet."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step02_Dungeon02",
+      "en": "The One-Hit Obliterator, as the name suggests,\ncan defeat enemies in one hit. However,\nthe wielder will also be defeated in one hit.\nDefeat the monsters at the locations marked\non the map. If you wish to quit this trial,\nsimply leave the Great Plateau. The weapon\nwill leave your hands and return to the\nShrine of Resurrection.\n\nThere are {{0:3:0000}}two{{0:3:FFFF}} monster bases remaining.\nConquer each Shrine that appears.",
+      "tr": "Tek Vuruşta Yok Edici, adından da anlaşılacağı\ngibi düşmanları tek darbede alt eder. Ancak\nonu kullanan kişi de tek darbede yenilir.\nHaritada işaretli yerlerdeki canavarları yen.\nSınavdan vazgeçmek istersen Büyük Plato'dan\nayrılman yeterli. Silah elinden ayrılıp Diriliş\nTapınağı'na dönecektir.\n\nKalan canavar kampı sayısı: {{0:3:0000}}iki{{0:3:FFFF}}.\nOrtaya çıkan her tapınağı fethet."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step02_Dungeon03",
+      "en": "The One-Hit Obliterator, as the name suggests,\ncan defeat enemies in one hit. However,\nthe wielder will also be defeated in one hit.\nDefeat the monsters at the locations marked\non the map. If you wish to quit this trial,\nsimply leave the Great Plateau. The weapon\nwill leave your hands and return to the\nShrine of Resurrection.\n\nThere is {{0:3:0000}}one{{0:3:FFFF}} monster base remaining.\nConquer each Shrine that appears.",
+      "tr": "Tek Vuruşta Yok Edici, adından da anlaşılacağı\ngibi düşmanları tek darbede alt eder. Ancak\nonu kullanan kişi de tek darbede yenilir.\nHaritada işaretli yerlerdeki canavarları yen.\nSınavdan vazgeçmek istersen Büyük Plato'dan\nayrılman yeterli. Silah elinden ayrılıp Diriliş\nTapınağı'na dönecektir.\n\nKalan canavar kampı sayısı: {{0:3:0000}}bir{{0:3:FFFF}}.\nOrtaya çıkan her tapınağı fethet."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step2_Dungeon4",
+      "en": "The One-Hit Obliterator, as the name suggests,\ncan defeat enemies in one hit. However,\nthe wielder will also be defeated in one hit.\n\nIf you wish to quit this trial, simply leave the\nGreat Plateau. The weapon will leave your\nhands and return to the Shrine of Resurrection.\n\nYou have defeated all of the monster bases.\nConquer each Shrine that appears.",
+      "tr": "Tek Vuruşta Yok Edici, adından da anlaşılacağı\ngibi düşmanları tek darbede alt eder. Ancak\nonu kullanan kişi de tek darbede yenilir.\n\nSınavdan vazgeçmek istersen Büyük Plato'dan\nayrılman yeterli. Silah elinden ayrılıp Diriliş\nTapınağı'na dönecektir.\n\nTüm canavar kamplarını temizledin.\nOrtaya çıkan her tapınağı fethet."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step03",
+      "en": "You completed the trials of the Great Plateau!\nAfter conquering the last shrine, the One-Hit\nObliterator split into four glowing orbs and\nscattered to different parts of Hyrule.\n\nThere seems to be more to this trial...\nWhat challenges await?\n\nGo to the areas marked on the map.\nLocations remaining: {{0:3:0000}}{{2:14:3E00420061006C006C00610064004F0066004800650072006F005F004300680061006C006C0065006E00670043006C0065006100720043006F0075006E0074000000}}{{0:3:FFFF}}",
+      "tr": "Büyük Plato'daki sınavları tamamladın!\nSon tapınağı da fethettikten sonra Tek Vuruşta\nYok Edici dört parlak küreye bölünüp Hyrule'un\ndört bir yanına dağıldı.\n\nGörünüşe göre bu sınav henüz bitmedi...\nSeni ne gibi zorluklar bekliyor acaba?\n\nHaritada işaretli bölgelere git.\nKalan yer sayısı: {{0:3:0000}}{{2:14:3E00420061006C006C00610064004F0066004800650072006F005F004300680061006C006C0065006E00670043006C0065006100720043006F0075006E0074000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step04",
+      "en": "In a realm of memory, you defeated the powerful\nPhantom Ganons of the four Divine Beasts.\nYou have also completed the four trials\ninscribed on the stone monument.\n\nBut this trial is far from over.\n\nThe door to the final trial in the {{0:3:0000}}Shrine of \nResurrection{{0:3:FFFF}} has opened. Return there\nonce more.",
+      "tr": "Bir anı aleminde dört İlahi Canavar'ın güçlü\nGanon Hayaletlerini yendin.\nTaş anıtlara kazınmış dört sınavı da\ntamamladın.\n\nFakat bu sınav henüz son bulmadı.\n\n{{0:3:0000}}Diriliş Tapınağı'nda{{0:3:FFFF}} son sınava açılan kapı\naralandı. Oraya bir kez daha dön."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step05",
+      "en": "When you returned the Sheikah Slate to the\nterminal at the Shrine of Resurrection,\nthe room shook and descended.\n\nThe shrine itself must have been designed to\nplay a part in the trial... Once you reached the\nunderground, an enormous space was revealed.\n\nConquer the labyrinth.",
+      "tr": "Sheikah Tabletini Diriliş Tapınağı'ndaki\nterminale geri yerleştirdiğinde oda sarsıldı\nve aşağı doğru indi.\n\nTapınağın kendisi de bu sınavın bir parçası\nolacak şekilde tasarlanmış olmalı... Yer\naltına indiğinde devasa bir mekan ortaya çıktı.\n\nLabirenti fethet."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Step06",
+      "en": "You reached the deepest area of the\ntrial's labyrinth!\n\nBefore you could report your completion of the\ntrial to Monk Maz Koshia, he rose before you\nand the final trial started.\n\nDisplay your power by fighting Monk Maz Koshia\nand proving you are worthy of mastering\na Divine Beast.",
+      "tr": "Sınav labirentinin en derin noktasına ulaştın!\n\nSınavı tamamladığını Keşiş Maz Koshia'ya\nbildiremeden keşiş önünde ayağa kalktı ve\nson sınav başladı.\n\nKeşiş Maz Koshia ile çarpışarak gücünü göster\nve bir İlahi Canavar'a hükmetmeye layık\nolduğunu kanıtla."
+    },
+    {
+      "label": "QL_BalladOfHeroes_Finish",
+      "en": "The power within prevailed! You proved your\nworthiness to Monk Maz Koshia by completing\nall of the Divine Beast Tamer's Trials. Your gift,\nthe {{0:3:0000}}Master Cycle Zero{{0:3:FFFF}}, can be found with your\nRunes. After the trial, you met with Kass,\nwho sang the completed {{0:3:0000}}Champions' Ballad{{0:3:FFFF}}\nfor you. The song helped you recall the distant\nday you were appointed as a Champion...",
+      "tr": "İçindeki güç galip geldi! İlahi Canavar Hakimi\nSınavları'nın tümünü tamamlayarak kendini Keşiş\nMaz Koshia'ya kanıtladın. Ödülün olan\n{{0:3:0000}}Master Cycle Zero{{0:3:FFFF}}, Rünlerinin arasında yerini\naldı. Sınavın ardından Kass ile buluştun ve o da\nsana tamamlanmış {{0:3:0000}}Şampiyonların Destanı'nı{{0:3:FFFF}}\nsöyledi. Bu ezgi, Şampiyon ilan edildiğin o\nuzak günü yeniden hatırlamanı sağladı..."
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "file": "EventFlowMsg/Npc_Zora013.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:0024}}Hmph... Hmph...",
+      "tr": "{{3:1:0024}}Hıh... Hıh..."
+    },
+    {
+      "label": "near01",
+      "en": "{{3:1:0022}}*yawn*",
+      "tr": "{{3:1:0022}}*esner*"
+    },
+    {
+      "label": "near02",
+      "en": "*grumble*",
+      "tr": "*homurdanır*"
+    },
+    {
+      "label": "0008",
+      "en": "Materials?",
+      "tr": "Malzemeler mi?"
+    },
+    {
+      "label": "0009",
+      "en": "Here are the stones.",
+      "tr": "İşte taşlar."
+    },
+    {
+      "label": "0010",
+      "en": "Luminous stones?",
+      "tr": "Işıldayan taşlar mı?"
+    },
+    {
+      "label": "0011",
+      "en": "Fronk?",
+      "tr": "Fronk mu?"
+    },
+    {
+      "label": "0012",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0013",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0014",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0021}}*snore* {{5:0}}*gurgle*",
+      "tr": "{{3:1:0021}}*horlar* {{5:0}}*fokurdar*"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0021}}*gurgle* {{5:0}}*snore*",
+      "tr": "{{3:1:0021}}*fokurdar* {{5:0}}*horlar*"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0A14}}Oh! {{5:0}}It's you!{{5:0}} We met at {{0:3:0200}}Zora River{{0:3:FFFF}}...\nIt's me, Ledo!\n\n{{3:1:0101}}Thank you for coming so quickly!",
+      "tr": "{{3:1:0A14}}Aa! {{5:0}}Sensin!{{5:0}} {{0:3:0200}}Zora Nehri'nde{{0:3:FFFF}} karşılaşmıştık...\nBenim, Ledo!\n\n{{3:1:0101}}Bu kadar çabuk geldiğin için teşekkürler!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0A0B}}Oy! Hylian!",
+      "tr": "{{3:1:0A0B}}Hey! Hylian!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}But enough about me...\n\n\n{{3:1:0004}}Could I possibly ask you...{{5:0}}to go and\nmeet with {{0:3:0000}}King Dorephan{{0:3:FFFF}}?",
+      "tr": "{{3:1:0001}}Neyse, benden bu kadar yeter...\n\n\n{{3:1:0004}}Senden...{{5:0}} gidip {{0:3:0000}}Kral Dorephan{{0:3:FFFF}} ile\ngörüşmeni rica edebilir miyim?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0109}}Yes!{{5:0}} I've been waiting for a Hylian\nlike you!",
+      "tr": "{{3:1:0109}}Evet!{{5:0}} Senin gibi bir Hylianyı bekliyordum!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}Right... {{5:0}}I really shouldn't be the one to\ntell you...",
+      "tr": "{{3:1:0001}}Gerçi... {{5:0}}bunu sana anlatmak bana düşmez..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}So that's why I'd like to ask you to\nplease meet with {{0:3:0000}}King Dorephan{{0:3:FFFF}}.{{5:0}}\nYou will, won't you?",
+      "tr": "{{3:1:0001}}İşte bu yüzden gidip {{0:3:0000}}Kral Dorephan{{0:3:FFFF}} ile\ngörüşmeni rica ediyorum.{{5:0}}\nGörüşürsün, değil mi?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:010B}}You listened to what King Dorephan had\nto say!\n\nYes, so that is the cause of our suffering\nin {{0:3:0200}}Zora's Domain{{0:3:FFFF}}. {{5:0}}It is all because of\nthat beast, {{0:3:0200}}Ruta{{0:3:FFFF}}.",
+      "tr": "{{3:1:010B}}Kral Dorephan'ın anlatacaklarını dinledin\ndemek!\n\nEvet, {{0:3:0200}}Zora Diyarı'nda{{0:3:FFFF}} çektiğimiz acıların\nsebebi işte bu. {{5:0}}Hepsi o canavar {{0:3:0200}}Ruta'nın{{0:3:FFFF}}\nyüzünden."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0511}}Yes... {{5:0}}Repairs require a large number\nof {{0:3:0200}}luminous stones{{0:3:FFFF}}.\n\n{{3:1:0B01}}You can find plenty of them{{5:0}} around\n{{0:3:0200}}Upland Zorana{{0:3:FFFF}}.\n\nHave you, by chance, already stumbled\nacross some {{0:3:0200}}luminous stones{{0:3:FFFF}} during\nyour travels?\n{{3:1:0009}}For instance, if you have {{0:3:0000}}10 of them{{0:3:FFFF}},\nthat would be a big help...",
+      "tr": "{{3:1:0511}}Evet... {{5:0}}Onarım işleri için bol miktarda\n{{0:3:0200}}ışıldayan taş{{0:3:FFFF}} gerekiyor.\n\n{{3:1:0B01}}{{0:3:0200}}Zorana Yaylası{{0:3:FFFF}} civarında{{5:0}} onlardan bolca\nbulabilirsin.\n\nYolculuğun sırasında tesadüfen birkaç\n{{0:3:0200}}ışıldayan taşa{{0:3:FFFF}} rastladığın oldu mu?\n\n{{3:1:0009}}Mesela elinde {{0:3:0000}}10 tane{{0:3:FFFF}} varsa çok büyük\nyardımın dokunur..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0109}}You have appeased {{0:3:0200}}Ruta{{0:3:FFFF}}!{{5:0}} I cannot\nexpress how grateful I am!\n\n{{3:1:0901}}However, those of us in {{0:3:0200}}Zora's Domain{{0:3:FFFF}}\nare still feeling the ramifications of the\nchaos that {{0:3:0200}}Ruta {{0:3:FFFF}}wrought...",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Ruta'yı{{0:3:FFFF}} yatıştırdın demek!{{5:0}} Sana ne kadar\nminnettar olduğumu kelimelerle anlatamam!\n\n{{3:1:0901}}Gelgelelim {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} sakinleri olarak\nhala {{0:3:0200}}Ruta'nın{{0:3:FFFF}} yol açtığı kargaşanın\netkileriyle boğuşuyoruz..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:010B}}Oh, if it isn't the Hylian!",
+      "tr": "{{3:1:010B}}Aa, bizim Hylian gelmiş!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0511}}That's why my senior apprentice, Fronk,\nand I are repairing the domain. However,\nour materials are a bit depleted...{{1:10:080001CD}}",
+      "tr": "{{3:1:0511}}Bu yüzden kıdemli çırak arkadaşım Fronk\nile diyarı onarıyoruz. Fakat malzemelerimiz\nbiraz suyunu çekti...{{1:10:080001CD}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0104}}Yes! {{5:0}}Hello!",
+      "tr": "{{3:1:0104}}Evet! {{5:0}}Merhaba!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0506}}Did you need something from me?{{1:8:090000000A0000000B0000000C0000000003}}",
+      "tr": "{{3:1:0506}}Benden bir isteğin mi vardı?{{1:8:090000000A0000000B0000000C0000000003}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{0:3:0200}}{{3:1:0117}}Luminous stones{{0:3:FFFF}} were part of the raw\nmaterials used to build {{0:3:0200}}Zora's Domain{{0:3:FFFF}}.\n\nIn the past, {{0:3:0200}}luminous stones{{0:3:FFFF}} were often\nmined from {{0:3:0200}}Upland Zorana{{0:3:FFFF}}...{{5:0}}which is why\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}} was built here.\nThat's the story, anyway.",
+      "tr": "{{0:3:0200}}{{3:1:0117}}Işıldayan taşlar{{0:3:FFFF}}, {{0:3:0200}}Zora Diyarı'nın{{0:3:FFFF}} inşasında\nkullanılan ham maddelerden biriydi.\n\nGeçmişte {{0:3:0200}}Zorana Yaylası'ndan{{0:3:FFFF}} sıkça\n{{0:3:0200}}ışıldayan taş{{0:3:FFFF}} çıkarılırmış...{{5:0}} {{0:3:0200}}Zora Diyarı{{0:3:FFFF}}\nda bu yüzden buraya kurulmuş.\nEn azından anlatılan hikaye böyle."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0004}}Fronk and I are Master Dento's\nfaithful apprentices.\n\nFronk and I are always striving to better\nourselves in the workshop.\n\nMaster always tells us, \"Repairing the\ndomain is part of your training.\"{{5:0}}\nSo that's what we're doing now.",
+      "tr": "{{3:1:0004}}Fronk ile ben Usta Dento'nun sadık\nçıraklarıyız.\n\nİkimiz de atölyede kendimizi geliştirmek\niçin durmadan çabalıyoruz.\n\nUstamız bize her zaman, \"Diyarı onarmak\neğitiminizin bir parçasıdır,\" der.{{5:0}}\nBiz de şimdi tam olarak bunu yapıyoruz."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0006}}Do you have any more questions?{{1:8:090000000A0000000B0000000C0000000003}}",
+      "tr": "{{3:1:0006}}Başka sorun var mı?{{1:8:090000000A0000000B0000000C0000000003}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:010B}}Thank you!{{5:0}} You're really giving me\n{{0:3:0000}}10 {{0:3:FFFF}}{{0:3:0200}}luminous stones{{0:3:FFFF}}?!\n\nIn that case, please excuse me while\nI count them!",
+      "tr": "{{3:1:010B}}Teşekkür ederim!{{5:0}} Bana gerçekten\n{{0:3:0000}}10 tane {{0:3:FFFF}}{{0:3:0200}}ışıldayan taş{{0:3:FFFF}} mı veriyorsun?!\n\nÖyleyse izninle hemen sayayım!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0109}}OK then! Back to work I go!",
+      "tr": "{{3:1:0109}}Pekala o zaman! İşimin başına döneyim!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{0:2:7D00}}{{3:1:0118}}And a oooone!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0118}}Veee biiiir!{{0:2:6400}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{0:2:7D00}}{{3:1:0117}}And a twooooo!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0117}}Veee ikiiiii!{{0:2:6400}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{0:2:7D00}}{{3:1:0118}}And a threeeeee!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0118}}Veee üüüüüç!{{0:2:6400}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{0:2:7D00}}{{3:1:0117}}Foooooour!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0117}}Döööööört!{{0:2:6400}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{0:2:7D00}}{{3:1:0118}}Fiiiiiive!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0118}}Beeeeeş!{{0:2:6400}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{0:2:7D00}}{{3:1:0117}}Siiiiiiix!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0117}}Altıııııı!{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{0:2:7D00}}{{3:1:0118}}Seveeeeeeen!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0118}}Yediiiiiii!{{0:2:6400}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{0:2:7D00}}{{3:1:0117}}Eeeeeeeeeeight!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0117}}Sekiiiiiiiiiz!{{0:2:6400}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{0:2:7D00}}{{3:1:0118}}Niiiiiiiiine!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0118}}Dokuuuuuuuuuz!{{0:2:6400}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{0:2:7D00}}{{3:1:0117}}Aaaand...TEN!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0117}}Veee... ON!{{0:2:6400}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}...\n\n\n...",
+      "tr": "{{3:1:0000}}...\n\n\n..."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0311}}I'm terribly sorry to have to say this,\nbut it seems you don't currently have\nany {{0:3:0200}}luminous stones{{0:3:FFFF}}.",
+      "tr": "{{3:1:0311}}Bunu söylemek zorunda kaldığım için çok\nüzgünüm ama görünüşe göre şu anda hiç\n{{0:3:0200}}ışıldayan taşın{{0:3:FFFF}} yok."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0109}}You see, I specialize in counting things...\n\n\nAnd I'm sorry, but the {{0:3:0200}}luminous stones{{0:3:FFFF}}\nin your possession number less than {{0:3:0000}}10{{0:3:FFFF}}.",
+      "tr": "{{3:1:0109}}Biliyorsun, sayma konusunda uzmanım...\n\n\nÜzgünüm ama elindeki {{0:3:0200}}ışıldayan taşların{{0:3:FFFF}}\nsayısı {{0:3:0000}}10{{0:3:FFFF}} taneden az."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0006}}I believe I counted them already and\nthere weren't enough.{{5:0}} Do you...\nwant me to count them again?{{1:4:0D000E000001}}",
+      "tr": "{{3:1:0006}}Sanırım daha önce saymıştım ve yeterli\ndeğildi.{{5:0}} Yoksa... tekrar saymamı mı\nistiyorsun?{{1:4:0D000E000001}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0101}}When you have collected\n{{0:3:0000}}10 {{0:3:FFFF}}{{0:3:0200}}luminous stones{{0:3:FFFF}},\nplease bring them to me!",
+      "tr": "{{3:1:0101}}{{0:3:0000}}10 tane {{0:3:FFFF}}{{0:3:0200}}ışıldayan taş{{0:3:FFFF}} topladığında\nlütfen bana getir!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0109}}Very well!",
+      "tr": "{{3:1:0109}}Pekala!"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0101}}All right, then...{{5:0}} Allow me to count\nthem again!",
+      "tr": "{{3:1:0101}}Tamam öyleyse...{{5:0}} İzninle bir kez daha\nsayayım!"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:010B}}Oh, my! You really brought all 10!\nThank you! {{5:0}}Yes, I will happily take\nthose {{0:3:0200}}luminous stones {{0:3:FFFF}}from you!",
+      "tr": "{{3:1:010B}}Aman Tanrım! Gerçekten 10 tanesini de\ngetirmişsin! Teşekkürler! {{5:0}}O {{0:3:0200}}ışıldayan taşları {{0:3:FFFF}}\nsenden memnuniyetle alıyorum!"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0113}}Oh, that's right... {{5:0}}I must reward you!",
+      "tr": "{{3:1:0113}}Ha, doğru ya... {{5:0}}Seni ödüllendirmeliyim!"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0109}}And what's more, I'll give you {{0:3:0000}}one {{0:3:FFFF}}extra\nas a bonus!",
+      "tr": "{{3:1:0109}}Üstelik ikramiye olarak sana fazladan\n{{0:3:0000}}bir tane {{0:3:FFFF}}daha vereceğim!"
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0001}}Or...I'd like to, {{5:0}}but you currently don't\nhave room for {{0:3:0000}}two more{{0:3:FFFF}} {{0:3:0200}}diamonds{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Yani... vermek isterdim {{5:0}}ama şu anda\n{{0:3:0000}}iki{{0:3:FFFF}} {{0:3:0200}}elmas{{0:3:FFFF}} daha alacak yerin yok."
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:010B}}I've been waiting for you.{{5:0}} Please accept\nthese as a token of gratitude for bringing\nme those {{0:3:0200}}luminous stones{{0:3:FFFF}}!",
+      "tr": "{{3:1:010B}}Seni bekliyordum.{{5:0}} Getirdiğin {{0:3:0200}}ışıldayan\ntaşlar{{0:3:FFFF}} için minnetimin bir nişanesi olarak\nlütfen bunları kabul et!"
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0101}}You're a lifesaver! Truly!\n\n\n{{3:1:0118}}If you ever find yourself in possession\nof {{0:3:0000}}10 {{0:3:FFFF}}{{0:3:0200}}luminous stones{{0:3:FFFF}} in the future,\nI hope you will bring them to me.",
+      "tr": "{{3:1:0101}}Hızır gibi yetiştin! Gerçekten!\n\n\n{{3:1:0118}}İleride yine eline {{0:3:0000}}10 tane {{0:3:FFFF}}{{0:3:0200}}ışıldayan taş{{0:3:FFFF}}\ngeçerse bana getirirsin umarım."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0001}}If you don't mind, please sell those\nsomewhere to make some space\nfor these.",
+      "tr": "{{3:1:0001}}Sakıncası yoksa bunlara yer açmak için\nlütfen çantandakilerin bir kısmını bir yerde\nsat."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0001}}Well... I'd like to, anyway, but you don't\ncurrently have room for {{0:3:0000}}one more{{0:3:FFFF}}\n{{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Şey... Vermek isterdim ama şu anda\n{{0:3:0000}}bir{{0:3:FFFF}} {{0:3:0200}}elmas{{0:3:FFFF}} daha taşıyacak yerin yok."
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0001}}But if that happens, know that I'll only be\nable to give you {{0:3:0000}}one {{0:3:FFFF}}{{0:3:0200}}diamond{{0:3:FFFF}} for them.\n\n{{3:1:0109}}I would be honored if you would\naccept it when the time comes!",
+      "tr": "{{3:1:0001}}Ancak öyle bir durumda karşılığında sana\nyalnızca {{0:3:0000}}bir {{0:3:FFFF}}{{0:3:0200}}elmas{{0:3:FFFF}} verebileceğimi bil.\n\n{{3:1:0109}}Zamanı geldiğinde kabul edersen onur\nduyarım!"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0022}}I'm going to bed soon...{{5:0}}\nPerhaps we can talk another time.",
+      "tr": "{{3:1:0022}}Birazdan yatacağım...{{5:0}}\nBelki başka zaman konuşuruz."
+    },
+    {
+      "label": "talk47",
+      "en": "{{0:2:5000}}{{3:1:0001}}First, I should try chiseling like this...then I might\ntry chiseling like that...{{0:2:6400}}\n\n{{3:1:0A14}}Oh!{{5:0}} My apologies!{{5:0}} I'm just a little\npreoccupied with today's work...",
+      "tr": "{{0:2:5000}}{{3:1:0001}}Önce şöyle yontmayı denemeliyim... sonra da\nbelki böyle yontmayı denerim...{{0:2:6400}}\n\n{{3:1:0A14}}Aa!{{5:0}} Çok özür dilerim!{{5:0}} Kafam bugünkü\nişle biraz meşgul de..."
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:010B}}Oh!{{5:0}} I've heard the news!\n\n\n{{3:1:0701}}You're the Hylian...{{5:0}}who was invited here\nby {{0:3:0000}}Prince Sidon{{0:3:FFFF}}!",
+      "tr": "{{3:1:010B}}Aa!{{5:0}} Haberi duydum!\n\n\n{{3:1:0701}}Sen...{{5:0}} {{0:3:0000}}Prens Sidon'un{{0:3:FFFF}} buraya davet\nettiği o Hyliansın!"
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0101}}You must be exhausted after your long\njourney!{{5:0}} Oh, and as for me, I am\ncalled Ledo.",
+      "tr": "{{3:1:0101}}Uzun yolculuğunun ardından bitkin düşmüş\nolmalısın!{{5:0}} Ha, bana gelince, adım Ledo."
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0118}}He's in the throne room.\nPlease, go ahead!",
+      "tr": "{{3:1:0118}}Kendisi taht odasında.\nLütfen buyur, geç!"
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0022}}I'm sleepy... {{5:0}}Can we talk another time?",
+      "tr": "{{3:1:0022}}Uykum var... {{5:0}}Başka zaman konuşsak\nolur mu?"
+    }
+  ]
+}

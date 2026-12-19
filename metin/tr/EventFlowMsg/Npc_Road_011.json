@@ -1,0 +1,270 @@
+{
+  "file": "EventFlowMsg/Npc_Road_011.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0001}}{{4:1:10CD}}Hmm... {{5:0}}That was trouble, no mistake.{{5:1}}\nIt's over now, right?",
+      "tr": "{{3:1:0001}}{{4:1:10CD}}Hım... {{5:0}}Bela buydu işte, hiç şüphe yok.{{5:1}}\nBitti artık, değil mi?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0001}}{{4:1:10CD}}Sa...{{5:0}}Sarqso.{{5:0}} That looked like the last of\nthe monsters.",
+      "tr": "{{3:1:0001}}{{4:1:10CD}}Sa...{{5:0}} Sarqso.{{5:0}} Canavarların sonuncusu\nbuydu galiba."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0001}}{{4:1:02CD}}Sa'oten!{{5:1}} You're stronger than I gave you\ncredit for.",
+      "tr": "{{3:1:0001}}{{4:1:02CD}}Sa'oten!{{5:1}} Sandığımdan daha güçlü\nçıktın."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0001}}{{4:1:02CD}}Sarqso, traveler. {{5:1}}I really should be able\nto handle myself... {{5:0}}Need to work on that.",
+      "tr": "{{3:1:0001}}{{4:1:02CD}}Sarqso, gezgin. {{5:1}}Aslında kendimi\nsavunabilmem gerek... {{5:0}}Bunun üstüne\nçalışmalıyım."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0B00}}There've been monsters swarming these\nsands ever since I can remember.{{0:4}}I swear they've gotten more\naggressive lately, though.",
+      "tr": "{{3:1:0B00}}Kendimi bildim bileli bu kumlarda\ncanavarlar kol gezer.{{0:4}}Ama yemin ederim son zamanlarda daha\nsaldırganlaştılar."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0001}}{{4:1:02CD}}Sarqso, traveler. {{5:1}}But that thing's friends\ncould show up any second. {{5:0}}Let's run\nwhile we still can!",
+      "tr": "{{3:1:0001}}{{4:1:02CD}}Sarqso, gezgin. {{5:1}}Ama bunun arkadaşları\nher an çıkabilir. {{5:0}}Fırsatımız varken\nkaçalım!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0901}}{{4:1:2ACD}}Urgh... {{5:0}}I think my hourglass is running\nout.{{5:2}} I had so much left to do...",
+      "tr": "{{3:1:0901}}{{4:1:2ACD}}Ögh... {{5:0}}Kum saatim doluyor galiba.{{5:2}}\nDaha yapacak çok şeyim vardı..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:092C}}Urgh... {{5:1}}Looks like this is the end...",
+      "tr": "{{3:1:092C}}Ögh... {{5:1}}Sonum geldi galiba..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:002A}}Hey!{{5:0}} Personal space!",
+      "tr": "{{3:1:002A}}Hey!{{5:0}} Kişisel alan!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:002A}}This is why I hate leaving town...",
+      "tr": "{{3:1:002A}}Kasabadan çıkmaktan bu yüzden nefret\nediyorum..."
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0001}}{{4:1:02CD}}Oh, right... {{5:0}}You should have this.{{5:0}}\nYou fought well.",
+      "tr": "{{3:1:0001}}{{4:1:02CD}}Ah, doğru... {{5:0}}Bunu sen almalısın.{{5:0}}\nİyi dövüştün."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:0:0800430061006C006C00}}I'm bushed...",
+      "tr": "{{4:0:0800430061006C006C00}}Tükendim..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:0:0800430061006C006C00}}I'm baking in this sun...",
+      "tr": "{{4:0:0800430061006C006C00}}Bu güneşte pişiyorum..."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:0:0800430061006C006C00}}Oh, to live my dreams...",
+      "tr": "{{4:0:0800430061006C006C00}}Ah, hayallerimi yaşasam..."
+    },
+    {
+      "label": "hello",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "hello_00",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "hello_01",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "first",
+      "en": "{{3:1:0A13}}{{0:2:5000}}OK...{{5:0}} It's a voe. {{5:1}}You can handle this.{{5:2}}\nDeep breaths, Kyra.{{5:0}} Remember your training.{{0:4}}First...{{5:0}} You greet the voe like anyone else.{{0:2:6400}}",
+      "tr": "{{3:1:0A13}}{{0:2:5000}}Tamam...{{5:0}} Bir voe. {{5:1}}Bunu halledebilirsin.{{5:2}}\nDerin nefes al, Kyra.{{5:0}} Eğitimini hatırla.{{0:4}}İlk olarak...{{5:0}} Voe'yu herkes gibi selamla.{{0:2:6400}}"
+    },
+    {
+      "label": "first_00",
+      "en": "{{3:1:0B01}}N...{{5:0}}nice to meet you! {{5:2}}I'm Kyra.{{5:0}}\nFrom the...{{5:1}}the... {{5:2}}From the Gerudo!{{0:4}}I'm wandering the world, learning what\nI can and seeking my dreams...\n\n{{3:1:0701}}And I can tell, just from looking at you...\nYou have a place in my dreams, don't\nyou? Did we meet for a reason?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B01}}T...{{5:0}} tanıştığımıza memnun oldum! {{5:2}}Ben\nKyra.{{5:0}} Şeyden...{{5:1}} şeyden... {{5:2}}Gerudolardan!{{0:4}}Dünyayı geziyor, öğrenebildiğimi öğrenip\nhayallerimin peşinden gidiyorum...\n\n{{3:1:0701}}Ve sana bakınca anlıyorum ki...\nHayallerimde senin de bir yerin var,\ndeğil mi? Bir sebeple mi karşılaştık?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "You're my dream girl!",
+      "tr": "Hayallerimin kızısın!"
+    },
+    {
+      "label": "0001",
+      "en": "Just a guy takin' a walk.",
+      "tr": "Sadece yürüyüşe çıkmış biriyim."
+    },
+    {
+      "label": "first_01",
+      "en": "{{3:1:020E}}Oh, is that how it's going to be?{{5:2}}\nThen I can stop wasting my time\nwith you.\nSav'orq, traveler.",
+      "tr": "{{3:1:020E}}Ha, öyle mi olacak?{{5:2}}\nO zaman seninle vaktimi boşa harcamayı\nbırakabilirim.\nSav'orq, gezgin."
+    },
+    {
+      "label": "first_01_1",
+      "en": "{{3:1:020E}}I hate to be rude, but... {{5:0}}What's the point\nin talking to you anymore?",
+      "tr": "{{3:1:020E}}Kaba olmak istemem ama... {{5:0}}Seninle\ndaha fazla konuşmanın ne anlamı var?"
+    },
+    {
+      "label": "first_02",
+      "en": "{{3:1:0900}}Hmm... {{5:2}}No. {{5:0}}I know this one.{{0:4}}My vaba warned me about voe who throw\nwords like \"dream girl\" around.{{5:0}}\nLet's just forget we ever spoke.\nSav'orq, traveler.",
+      "tr": "{{3:1:0900}}Hım... {{5:2}}Hayır. {{5:0}}Bunu biliyorum.{{0:4}}Vaba'm beni \"hayallerimin kızı\" gibi\nlafları savuran voe'lara karşı uyarmıştı.{{5:0}}\nHiç konuşmamışız gibi yapalım.\nSav'orq, gezgin."
+    },
+    {
+      "label": "first_03",
+      "en": "{{3:1:020E}}You again?{{0:4}}I'm on my personal journey of learning\nand discovery,{{5:0}} so it would be great if you\ncould not disrupt it...\n{{3:1:0101}}{{4:1:07CD}}Unless... Do you think you're part of my\ndestiny?{{5:0}} My dream life?{{1:4:000001000001}}",
+      "tr": "{{3:1:020E}}Yine mi sen?{{0:4}}Kişisel öğrenme ve keşif yolculuğumdayım,{{5:0}}\no yüzden bunu bozmazsan harika olur...\n\n{{3:1:0101}}{{4:1:07CD}}Tabii... Kaderimin bir parçası olduğunu\ndüşünmüyorsan?{{5:0}} Hayalimdeki hayatın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "first_04",
+      "en": "{{3:1:0500}}{{4:1:0ECD}}My vaba always said nothing's so shady\nas a voe who talks about dream this\nand dream that.{{5:0}} I guess she was right.\n{{3:1:0000}}Run along, voe.{{5:0}} I'm busy.",
+      "tr": "{{3:1:0500}}{{4:1:0ECD}}Vaba'm hep hayal de hayal diye konuşan\nvoe kadar güvenilmez bir şey yoktur\nderdi.{{5:0}} Haklıymış demek.\n{{3:1:0000}}Hadi yoluna, voe.{{5:0}} İşim var."
+    },
+    {
+      "label": "first_04_1",
+      "en": "{{3:1:0501}}{{4:1:0ECD}}Hmm...{{5:2}} My vaba was right about you voe.{{0:4}}\"Dream girl...\" Nah, I don't have time to\nwaste on you. {{5:1}}Get out of here.",
+      "tr": "{{3:1:0501}}{{4:1:0ECD}}Hım...{{5:2}} Vaba'm siz voe'lar konusunda\nhaklıymış.{{0:4}}\"Hayallerimin kızı...\" Yok, sana ayıracak\nvaktim yok. {{5:1}}Git buradan."
+    },
+    {
+      "label": "first_05",
+      "en": "{{3:1:0700}}Pretty clothes. {{5:0}}You don't see my\nkinswomen wearing that style often.{{5:1}}\nI bet it drives voe out in the world wild.\n{{3:1:0000}}I'm at the perfect age to travel and see\nwhat the world holds, myself, but I've\nbarely explored this desert...\n{{3:1:0501}}{{4:1:0ECD}}Adventures won't come and find me, I\nknow. I have to put myself out there...{{5:1}}\nI like staying around the familiar, I guess.\n{{3:1:0000}}You, though...{{5:0}} You should see the\nworld. {{5:0}}Meet new people. {{5:1}}Maybe you'll\nmeet a nice voe!\nSav'orq, traveler!",
+      "tr": "{{3:1:0700}}Güzel kıyafet. {{5:0}}Bizimkilerin bu tarz\ngiyindiğini pek görmezsin.{{5:1}}\nDışarıdaki voe'ları çıldırtıyordur kesin.\n{{3:1:0000}}Ben de dünyayı gezip görecek en güzel\nyaştayım ama daha bu çölü bile doğru\ndürüst keşfetmedim...\n{{3:1:0501}}{{4:1:0ECD}}Maceralar gelip beni bulmaz, biliyorum.\nKendimi dışarı atmalıyım...{{5:1}} Tanıdık\nyerlerde kalmayı seviyorum galiba.\n{{3:1:0000}}Ama sen...{{5:0}} Sen dünyayı görmelisin. {{5:0}}\nYeni insanlarla tanış. {{5:1}}Belki hoş bir\nvoe ile tanışırsın!\nSav'orq, gezgin!"
+    },
+    {
+      "label": "MSG_Gerud_00",
+      "en": "{{3:1:0001}}{{4:1:10CD}}I hate wandering the wastelands.\n{{5:0}}Give me the bustling streets of\nGerudo Town any day.\nBut the outside world is where the\nadventure is,{{5:1}} so this is where I have\nto be, too.",
+      "tr": "{{3:1:0001}}{{4:1:10CD}}Çorak arazilerde dolaşmaktan nefret\nediyorum.{{5:0}} Bana her zaman Gerudo\nKasabası'nın cıvıl cıvıl sokakları yeter.\nAma macera dış dünyada,{{5:1}} o yüzden\nbenim de burada olmam gerek."
+    },
+    {
+      "label": "MSG_Gerud_00_1",
+      "en": "{{3:1:0B00}}I hope to someday be able to talk to voe\nwithout a stomach full of butterflies.",
+      "tr": "{{3:1:0B00}}Umarım bir gün karnımda kelebekler\nuçuşmadan voe'larla konuşabilirim."
+    },
+    {
+      "label": "MSG_Gerud_01",
+      "en": "{{3:1:0000}}Dorrah and Merina are always a sight for\nsore eyes. {{5:0}}When I catch a glimpse of\nthem, I know I've made it back home.\nThey're pretty tough on voe, and you\nwouldn't want to get on their bad side,\nbut they're nice vai deep down.",
+      "tr": "{{3:1:0000}}Dorrah ve Merina'yı görmek hep içimi\naçar. {{5:0}}Onları gördüğümde eve döndüğümü\nanlarım.\nVoe'lara karşı epey serttirler, terslerine\ndenk gelmek istemezsin ama içten içe\niyi vai'lerdir."
+    },
+    {
+      "label": "MSG_Gerud_01_1",
+      "en": "{{3:1:0000}}I haven't been out in these sands long,\nbut it's still such a relief to see the face\nof my fellow vai whenever I come home.",
+      "tr": "{{3:1:0000}}Bu kumlarda çok uzun süre kalmadım\nama eve her döndüğümde diğer vai'lerin\nyüzünü görmek yine de büyük rahatlık."
+    },
+    {
+      "label": "MSG_Gerud_05",
+      "en": "{{3:1:0000}}{{4:1:11CD}}You're...{{5:0}}not trying to sneak into\nGerudo Town in my shadow, are you?{{0:4}}It won't work. And if Dorrah and Merina\nat the gates catch you, you'll wish you\nhadn't even thought of trying.",
+      "tr": "{{3:1:0000}}{{4:1:11CD}}Sen...{{5:0}} benim gölgemde Gerudo Kasabası'na\nsızmaya çalışmıyorsun, değil mi?{{0:4}}İşe yaramaz. Kapıdaki Dorrah ve Merina\nseni yakalarsa, denemeyi aklından bile\ngeçirmediğine pişman olursun."
+    },
+    {
+      "label": "MSG_Gerud_05_1",
+      "en": "{{3:1:0000}}You're...{{5:0}}not actually trying to sneak into\nGerudo Town in my shadow, are you?",
+      "tr": "{{3:1:0000}}Sen...{{5:0}} gerçekten benim gölgemde Gerudo\nKasabası'na sızmaya çalışmıyorsun, değil mi?"
+    },
+    {
+      "label": "MSG_Gerud_02",
+      "en": "{{3:1:0000}}The desert sands are hard on my feet.\nI'd love to use a sand seal, but...{{0:4}}{{3:1:0900}}I never actually learned the trick to\nsand-seal surfing.{{0:4}}Maybe one day I'll meet someone who\nreally knows how to do it. Then I can\ncatch a ride and travel with ease!",
+      "tr": "{{3:1:0000}}Çöl kumları ayaklarımı mahvediyor.\nKum foku kullanmayı çok isterdim ama...{{0:4}}{{3:1:0900}}Kum foku sörfünün inceliğini hiç\nöğrenemedim.{{0:4}}Belki bir gün bunu gerçekten iyi bilen\nbiriyle tanışırım. O zaman arkasına\ntakılıp rahat rahat gezerim!"
+    },
+    {
+      "label": "MSG_Gerud_02_1",
+      "en": "{{3:1:0900}}The desert sands are hard on my feet.{{5:0}}\nMaybe one day someone who can\nsand-seal surf will carry me about...",
+      "tr": "{{3:1:0900}}Çöl kumları ayaklarımı mahvediyor.{{5:0}}\nBelki bir gün kum foku sörfü bilen biri\nbeni gezdirir..."
+    },
+    {
+      "label": "MSG_Gerud_06",
+      "en": "{{3:1:0000}}Are you sure you want to be here?{{5:0}} It's\nnot safe with {{0:3:0200}}Naboris {{0:3:FFFF}}roaming around.{{0:4}}I'd rather be anywhere else, personally.{{5:0}}\nI do love the desert, but {{0:3:0200}}Naboris {{0:3:FFFF}}makes\nit tough...",
+      "tr": "{{3:1:0000}}Burada olmak istediğine emin misin?{{5:0}}\n{{0:3:0200}}Naboris{{0:3:FFFF}} etrafta dolaşırken hiç güvenli\ndeğil.{{0:4}}Şahsen başka herhangi bir yerde olmayı\ntercih ederdim.{{5:0}} Çölü severim ama\n{{0:3:0200}}Naboris{{0:3:FFFF}} işi zorlaştırıyor..."
+    },
+    {
+      "label": "MSG_Gerud_06_1",
+      "en": "{{3:1:0000}}I wish I was anywhere else but out here\nwith {{0:3:0200}}Naboris {{0:3:FFFF}}roaming around. {{5:1}}I feel like\nI could be zapped at any moment.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Naboris{{0:3:FFFF}} etrafta dolaşırken burada\nolmak yerine başka herhangi bir yerde\nolmayı dilerdim. {{5:1}}Her an çarpılabilirim."
+    },
+    {
+      "label": "MSG_Gerud_03",
+      "en": "{{3:1:0000}}Kara Kara Bazaar is a sort of resort for\nwe Gerudo. {{5:0}}I love to come here and\nrelax...{{5:0}} It's perfect for a vacation, really.",
+      "tr": "{{3:1:0000}}Kara Kara Pazarı biz Gerudolar için\ntatil köyü gibidir. {{5:0}}Buraya gelip\ndinlenmeye bayılırım...{{5:0}} Tatil için ideal."
+    },
+    {
+      "label": "MSG_Gerud_03_1",
+      "en": "{{3:1:0000}}Kara Kara Bazaar is the best vacation\nspot in all of the desert.{{5:1}} I could stay\nhere and relax for days...",
+      "tr": "{{3:1:0000}}Kara Kara Pazarı tüm çöldeki en iyi\ntatil yeridir.{{5:1}} Burada günlerce kalıp\ndinlenebilirim..."
+    },
+    {
+      "label": "MSG_Gerud_04",
+      "en": "{{3:1:0000}}Meat and hydromelons just taste\nbetter when you're lounging at the\nKara Kara Bazaar. {{5:0}}Everyone knows that.\nWhich should I go for? {{5:0}}Melon or meat?{{0:4}}{{4:1:07CD}}What am I saying? {{5:1}}Both, obviously!",
+      "tr": "{{3:1:0000}}Et ve su kavunu, Kara Kara Pazarı'nda\nkeyif yaparken daha bir lezzetli olur. {{5:0}}\nBunu herkes bilir.\nHangisini seçsem? {{5:0}}Kavun mu et mi?{{0:4}}{{4:1:07CD}}Ne diyorum ben ya? {{5:1}}İkisini de tabii ki!"
+    },
+    {
+      "label": "MSG_Gerud_04_1",
+      "en": "{{3:1:0001}}{{4:1:10CD}}I'm on a snack break right now.{{5:0}}\nFood just tastes better when you're\nlounging at the Kara Kara Bazaar.",
+      "tr": "{{3:1:0001}}{{4:1:10CD}}Şu an atıştırma molasındayım.{{5:0}}\nKara Kara Pazarı'nda keyif yaparken\nyemeklerin tadı bir başka oluyor."
+    },
+    {
+      "label": "RetMSG_Gerud_00",
+      "en": "{{3:1:0000}}It occurs to me sometimes...{{0:4}}If we got rid of the law keeping voe out\nof Gerudo Town, they could come to\ntown with tales of their adventures...\n{{3:1:0B00}}Then again, the younger vai like the\nlaw. {{5:0}}It gives them an excuse to get out\nand see the world, you know?",
+      "tr": "{{3:1:0000}}Bazen aklıma geliyor da...{{0:4}}Voe'ları Gerudo Kasabası'na sokmayan\nyasayı kaldırsak, kasabaya gelip macera\nhikayelerini anlatabilirlerdi...\n{{3:1:0B00}}Gerçi genç vai'ler bu yasayı seviyor. {{5:0}}\nDışarı çıkıp dünyayı görmek için bahane\noluyor, anlarsın ya?"
+    },
+    {
+      "label": "RetMSG_Gerud_00_1",
+      "en": "{{3:1:0000}}Sometimes I wish voe were allowed in\ntown,{{5:0}} but banning them does have\nsome advantages...\nThe outside world can be an interesting\nplace, and I'd probably never have\nleft town if I could just hear about it.",
+      "tr": "{{3:1:0000}}Bazen keşke voe'lar kasabaya girebilse\ndiyorum,{{5:0}} ama yasak olmasının da\nbazı avantajları var...\nDış dünya ilginç bir yer, sadece\ndinlemekle yetinebilsem kasabadan\nhiç çıkmazdım herhalde."
+    },
+    {
+      "label": "RetMSG_Gerud_01",
+      "en": "{{3:1:0000}}Kara Kara Bazaar is sounding real nice\nright about now, but...{{0:4}}{{3:1:0900}}I can't sand-seal surf, so I'd have\nto walk, and I'm not feeling up to that\nright now.\nWhy didn't I ever learn how to stay\nupright while one of those things pulls\nme around the desert? {{5:1}}*sigh*",
+      "tr": "{{3:1:0000}}Kara Kara Pazarı şu an kulağa çok hoş\ngeliyor ama...{{0:4}}{{3:1:0900}}Kum foku sörfü yapamadığım için\nyürümem gerekecek, buna da hiç halim\nyok.\nŞu şeylerden biri beni çölde çekerken\nayakta durmayı neden hiç öğrenmedim\nki? {{5:1}}*iç çeker*"
+    },
+    {
+      "label": "RetMSG_Gerud_01_1",
+      "en": "{{3:1:0900}}*sigh* {{5:2}}\"Stop playing in the fountain and\ngo practice your sand-seal riding!\" vaba\nalways said.{{5:1}} Why didn't I listen?",
+      "tr": "{{3:1:0900}}*iç çeker* {{5:2}}\"Çeşmede oynamayı bırak da\nkum foku sürmeyi çalış!\" derdi vaba'm\nhep.{{5:1}} Neden dinlemedim ki?"
+    },
+    {
+      "label": "RetMSG_Gerud_02",
+      "en": "{{3:1:0000}}Even with the Divine Beast appeased,\nthese sands are dangerous. {{5:0}}Move fast,\nor the monsters will catch you.\n{{3:1:0900}}It's easiest to give them the slip when\nyou're sand-seal surfing, but I never\nreally learned how.",
+      "tr": "{{3:1:0000}}İlahi Canavar yatışmış olsa bile bu\nkumlar tehlikelidir. {{5:0}}Hızlı hareket et,\nyoksa canavarlar seni yakalar.\n{{3:1:0900}}Kum foku sörfü yaparken onlardan\nsıyrılmak çok kolay ama ben hiç doğru\ndürüst öğrenemedim."
+    },
+    {
+      "label": "RetMSG_Gerud_02_1",
+      "en": "{{3:1:0000}}Even with the Divine Beast appeased,\nthese sands are dangerous. {{5:0}}Move fast,\nor the monsters will catch you.",
+      "tr": "{{3:1:0000}}İlahi Canavar yatışmış olsa bile bu\nkumlar tehlikelidir. {{5:0}}Hızlı hareket et,\nyoksa canavarlar seni yakalar."
+    },
+    {
+      "label": "RetMSG_Gerud_03",
+      "en": "{{3:1:0000}}There's no better place to relax than\nKara Kara Bazaar. {{5:1}}Cool water, green\nplants—this place has it all.\nI come here whenever possible.{{5:1}}\nI just can't get enough of it!",
+      "tr": "{{3:1:0000}}Dinlenmek için Kara Kara Pazarı'ndan\niyi yer yoktur. {{5:1}}Serin su, yeşil bitkiler...\nBurada her şey var.\nFırsat buldukça buraya gelirim.{{5:1}}\nBuraya doyamıyorum!"
+    },
+    {
+      "label": "RetMSG_Gerud_03_1",
+      "en": "{{3:1:0900}}My daydreams keep getting more\nelaborate. {{5:0}}I'd better get down to it and\nstart living them!",
+      "tr": "{{3:1:0900}}Hayallerim gittikçe daha da süsleniyor.{{5:0}}\nArtık harekete geçip onları yaşamaya\nbaşlamalıyım!"
+    },
+    {
+      "label": "RetMSG_Gerud_04",
+      "en": "{{3:1:0000}}Have you tried the hydromelon here?{{5:1}}\nIt's the same fruit you can buy in\nGerudo Town—it just tastes better here.\nIn this desert heat, it's just the thing to\ncool you down inside and out.{{0:4}}{{3:1:0800}}I used to walk around these sands eating\nthem when I was a young vai. {{5:0}}Oh, how\nmy vaba fussed at me for it!\n{{3:1:0100}}{{4:1:07CD}}Hah... {{5:2}}But I'm sure when I have vai\nof my own, I'll be the one fussing\nat them.",
+      "tr": "{{3:1:0000}}Buradaki su kavununu denedin mi?{{5:1}}\nGerudo Kasabası'nda satılanla aynı\nmeyve ama burada tadı daha güzel.\nBu çöl sıcağında içini de dışını da\nserinletmek için birebir.{{0:4}}{{3:1:0800}}Küçük bir vai iken bu kumlarda onları\nyiyerek gezerdim. {{5:0}}Vaba'm bana ne\nkızardı!\n{{3:1:0100}}{{4:1:07CD}}Hah... {{5:2}}Ama kendi vai'lerim olunca\nonlara kızan ben olacağım kesin."
+    },
+    {
+      "label": "RetMSG_Gerud_04_1",
+      "en": "{{3:1:0000}}In the worst of the desert heat, have\nsome hydromelon. {{5:0}}There's nothing\nbetter for cooling off.\nI would never go outside the town walls\nwithout some when I was a young vai.",
+      "tr": "{{3:1:0000}}Çöl sıcağının en kavurucu anında biraz\nsu kavunu ye. {{5:0}}Serinlemek için daha\niyisi yoktur.\nKüçük bir vai iken yanıma almadan\nkasaba surlarından dışarı çıkmazdım."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0004}}Phew... Traveling the world outside of\nhome is harder than I expected.",
+      "tr": "{{3:1:0004}}Oh... Evden uzakta dünyayı gezmek\nsandığımdan daha zormuş."
+    }
+  ]
+}

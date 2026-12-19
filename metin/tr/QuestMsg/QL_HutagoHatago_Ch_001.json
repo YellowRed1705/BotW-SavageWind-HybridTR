@@ -1,0 +1,35 @@
+{
+  "file": "QuestMsg/QL_HutagoHatago_Ch_001.msbt",
+  "entries": [
+    {
+      "label": "QL_HutagoHatago_Ch_001_Name",
+      "en": "Wild Horses",
+      "tr": "Vahşi Atlar"
+    },
+    {
+      "label": "QL_HutagoHatago_Ch_001_Desc",
+      "en": "Rensa, famous for taking second place at\nthe Hyrule Horse-Taming Competition, has\nthrown down the gauntlet!\n\nHis challenge: ride a wild horse to the stable\nwithin {{0:3:0000}}two minutes{{0:3:FFFF}}.\n\nWild horses are very wary of people, so this\nwill be no mean feat.",
+      "tr": "Hyrule At Evcilleştirme Yarışması'nda ikinci\nolmasıyla nam salan Rensa sana meydan okudu!\n\nGörevin: {{0:3:0000}}iki dakika{{0:3:FFFF}} içinde vahşi bir atı\nevcilleştirip ahıra sürmek.\n\nVahşi atlar insanlara karşı çok ürkektir,\nbu yüzden işin hiç de kolay olmayacak."
+    },
+    {
+      "label": "QL_HutagoHatago_Ch_001_Again",
+      "en": "Rensa, famous for taking second place at\nthe Hyrule Horse-Taming Competition, has\nthrown down the gauntlet!\n\nHis challenge: ride a wild horse to the stable\nwithin {{0:3:0000}}two minutes{{0:3:FFFF}}.\n\nWild horses are very wary of people, so this\nwill be no mean feat. This isn't your first time\naccepting his challenge.",
+      "tr": "Hyrule At Evcilleştirme Yarışması'nda ikinci\nolmasıyla nam salan Rensa sana meydan okudu!\n\nGörevin: {{0:3:0000}}iki dakika{{0:3:FFFF}} içinde vahşi bir atı\nevcilleştirip ahıra sürmek.\n\nVahşi atlar insanlara karşı çok ürkektir,\nbu yüzden işin hiç de kolay olmayacak. Zaten\nbu meydan okumayı ilk kez kabul etmiyorsun."
+    },
+    {
+      "label": "QL_HutagoHatago_Ch_001_HorseGet",
+      "en": "Rensa, famous for taking second place at\nthe Hyrule Horse-Taming Competition, has\nthrown down the gauntlet!\n\nHis challenge: ride a wild horse to the stable\nwithin {{0:3:0000}}two minutes{{0:3:FFFF}}.\n\nYou caught a wild horse! Now you just need to\nget it back to Rensa in time.",
+      "tr": "Hyrule At Evcilleştirme Yarışması'nda ikinci\nolmasıyla nam salan Rensa sana meydan okudu!\n\nGörevin: {{0:3:0000}}iki dakika{{0:3:FFFF}} içinde vahşi bir atı\nevcilleştirip ahıra sürmek.\n\nVahşi bir at yakaladın! Şimdi tek yapman\ngereken onu zamanında Rensa'ya götürmek."
+    },
+    {
+      "label": "QL_HutagoHatago_Ch_001_Failed",
+      "en": "Rensa's challenge: ride a wild horse to the\nstable within {{0:3:0000}}two minutes{{0:3:FFFF}}.\n\nWild horses are very wary of people, so this\nwill be no mean feat. It would be nice if there\nwas someone around the stables who could\noffer you some advice on dealing with them...",
+      "tr": "Rensa'nın meydan okuması: {{0:3:0000}}iki dakika{{0:3:FFFF}} içinde\nvahşi bir atı ahıra sürmek.\n\nVahşi atlar insanlara karşı çok ürkektir,\nbu yüzden işin hiç de kolay olmayacak.\nAhırların çevresinde onlarla nasıl başa\nçıkılacağına dair tavsiye verebilecek biri\nolsa fena olmazdı..."
+    },
+    {
+      "label": "QL_HutagoHatago_Ch_001_Finish",
+      "en": "You rode a wild horse to the stable before time\nran out!\n\nRensa looks a little put out to have been\ndethroned in the Hyrule Horse-Taming\nCompetition.",
+      "tr": "Süre dolmadan vahşi bir atı ahıra getirmeyi\nbaşardın!\n\nRensa, Hyrule At Evcilleştirme Yarışması'ndaki\nunvanını kaybettiği için biraz bozulmuş\ngörünüyor."
+    }
+  ]
+}

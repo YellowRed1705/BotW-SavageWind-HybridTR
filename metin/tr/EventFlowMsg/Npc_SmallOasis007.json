@@ -1,0 +1,30 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis007.msbt",
+  "entries": [
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0900}}The sandstorm never seems to let up...",
+      "tr": "{{3:1:0900}}Kum fırtınası hiç dineceğe benzemiyor..."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{0:2:5000}}Not sleeping...\nNot...sleeping...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Uyumuyorum...\nUyu... muyorum...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0006}}{{0:3:0000}}The man that snuck into Gerudo Town{{0:3:FFFF}}?\n\n\n{{3:1:0B01}}Sorry, that's not me. I'm just interested\nin the sandstorms.",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Gerudo Kasabası'na sızan adam{{0:3:FFFF}} mı?\n\n\n{{3:1:0B01}}Üzgünüm, o ben değilim. Benim tek ilgim\nkum fırtınaları."
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0413}}The sandstorm stopped!",
+      "tr": "{{3:1:0413}}Kum fırtınası durdu!"
+    },
+    {
+      "label": "Talk_005",
+      "en": "{{3:1:0006}}{{0:3:0000}}A man that snuck into Gerudo Town{{0:3:FFFF}}?\n\n\n{{3:1:0B01}}Sorry, that's not me. I've only got eyes\nfor that sandstorm that has stopped...",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Gerudo Kasabası'na sızan bir adam{{0:3:FFFF}} mı?\n\n\n{{3:1:0B01}}Üzgünüm, o ben değilim. Benim gözüm\nsadece duran şu kum fırtınasında..."
+    }
+  ]
+}

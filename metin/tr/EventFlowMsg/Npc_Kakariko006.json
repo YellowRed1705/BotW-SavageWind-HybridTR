@@ -1,0 +1,415 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko006.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0002}}Did you enjoy that {{0:3:0200}}fortified pumpkin{{0:3:FFFF}}?",
+      "tr": "{{3:1:0002}}O {{0:3:0200}}sert balkabağını{{0:3:FFFF}} beğendin mi?"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{0:3:0200}}{{3:1:000B}}Fortified pumpkins {{0:3:FFFF}}make you stronger.\nI ask the old lady to keep 'em cookin'{{4:3}}\nso I can eat some every day.{{1:4:0D0001000001}}",
+      "tr": "{{0:3:0200}}{{3:1:000B}}Sert balkabağı{{0:3:FFFF}} insana güç katar.\nBizim hanıma sürekli pişirtiyorum ki{{4:3}}\nher gün yiyebileyim.{{1:4:0D0001000001}}"
+    },
+    {
+      "label": "0013",
+      "en": "Cookin'?",
+      "tr": "Pişirmek mi?"
+    },
+    {
+      "label": "Talk35",
+      "en": "{{3:1:0000}}Use a {{0:3:0200}}fortified pumpkin {{0:3:FFFF}}in your cooking\nto make a dish as firm as my abs.\nFood like that will increase your defense.\nPutting lots of {{0:3:0200}}fortified pumpkin {{0:3:FFFF}}in the\ndish is key. Go on—experiment a bit!",
+      "tr": "{{3:1:0000}}Yemeğinde {{0:3:0200}}sert balkabağı{{0:3:FFFF}} kullanırsan\nkarın kaslarım kadar sağlam bir aş çıkar.\nBöyle yemekler savunmanı artırır.\nİşin sırrı tencereye bol bol\n{{0:3:0200}}sert balkabağı{{0:3:FFFF}} atmakta. Hadi biraz dene!"
+    },
+    {
+      "label": "Talk36",
+      "en": "{{3:1:0B00}}There's a hotheaded geezer who says,\n\"The best defense is a good offense.\" \nPoppycock, I say!\n{{3:1:0000}}I firmly believe the best offense\nis a good defense.",
+      "tr": "{{3:1:0B00}}\"En iyi savunma saldırıdır,\" deyip duran\nöfkeli bir moruk var köyde.\nKülliyen saçmalık derim ben!\n{{3:1:0000}}Bana sorarsan en iyi saldırı,\nsağlam bir savunmadır."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0109}}Ha! You've got a keen eye to pick\nthat one.",
+      "tr": "{{3:1:0109}}Hah! Onu seçtiğine göre gözün pek\nkeskinmiş delikanlı."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0109}}I'm so glad my beloved pumpkins are\nuseful to somebody.\n\nI'll work extra hard to grow an even\nbetter batch next time!",
+      "tr": "{{3:1:0109}}Canım balkabaklarımın birinin işine\nyaramasına çok sevindim.\n\nBir dahaki sefere daha da iyilerini\nyetiştirmek için iki kat sıkı çalışacağım!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:090D}}Mmm...{{0:3:0200}}{{5:0}} {{0:3:FFFF}}It's really delicious, though...",
+      "tr": "{{3:1:090D}}Hımm...{{0:3:0200}}{{5:0}} {{0:3:FFFF}}Halbuki tadı gerçekten çok güzeldir..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0009}}Ha!{{0:3:0200}} {{0:3:FFFF}}You wanna buy a {{0:3:0200}}fortified pumpkin{{0:3:FFFF}},\ndon'tcha? {{0:3:0200}}{{5:0}}{{0:3:FFFF}}Of course ya do!{{0:3:0200}}{{5:0}}{{0:3:FFFF}} As it were,\nI'm heading to the fields right now...\nMind waiting just a bit longer?",
+      "tr": "{{3:1:0009}}Hah!{{0:3:0200}} {{0:3:FFFF}}Bir {{0:3:0200}}sert balkabağı{{0:3:FFFF}} almak istiyorsun,\ndeğil mi? {{0:3:0200}}{{5:0}}{{0:3:FFFF}}Tabii ki istersin!{{0:3:0200}}{{5:0}}{{0:3:FFFF}} Şansa bak ki\nben de tam tarlaya gidiyordum...\nAzıcık beklesen olur mu?"
+    },
+    {
+      "label": "Talk43",
+      "en": "{{3:1:0000}}Oof, I worked my tail off today!\nNow time for some grub!",
+      "tr": "{{3:1:0000}}Of, bugün pestilim çıkana kadar çalıştım!\nŞimdi karın doyurma vakti!"
+    },
+    {
+      "label": "Talk46",
+      "en": "{{3:1:0000}}Phew! I worked my tail off today.\nI should warm up with some grub\nbefore I catch a cold in this rain.",
+      "tr": "{{3:1:0000}}Oh be! Bugün pestilim çıkana kadar\nçalıştım. Şu yağmurda üşütmeden sıcak\nbir şeyler yiyip içimi ısıtayım."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B19}}Sorry, mister. It's dinnertime now.{{5:2}}\nIf this is about my pumpkins,\ncan it wait until tomorrow?",
+      "tr": "{{3:1:0B19}}Kusura bakma evlat, yemek vakti geldi.{{5:2}}\nBalkabaklarım için geldiysen yarına\nkalsa olur mu?"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{0:3:0200}}{{3:1:0009}}{{0:3:FFFF}}That'll cost ya {{0:3:0000}}{{2:16:1E0050006C0061006300650064004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}}{{5:2}}.\nInterested?{{1:4:000001000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0009}}{{0:3:FFFF}}Fiyatı {{0:3:0000}}{{2:16:1E0050006C0061006300650064004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}}{{5:2}}.\nAlıyor musun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll take it.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "0001",
+      "en": "Bye.",
+      "tr": "Güle güle."
+    },
+    {
+      "label": "Talk54",
+      "en": "{{3:1:010B}}Thank goodness!",
+      "tr": "{{3:1:010B}}Çok şükür!"
+    },
+    {
+      "label": "Talk44",
+      "en": "{{3:1:0101}}{{4:1:15CD}}My wife's tough dishes{{0:3:0000}} {{0:3:FFFF}}are made from\n{{0:3:0200}}fortified pumpkins{{0:3:FFFF}}. They're out of\nthis world.\nThere are A LOT of {{0:3:0200}}fortified pumpkins{{0:3:FFFF}}\nin that recipe, I tell ya what.",
+      "tr": "{{3:1:0101}}{{4:1:15CD}}Hanımın sağlam yemekleri{{0:3:0000}} {{0:3:FFFF}}{{0:3:0200}}sert balkabağı{{0:3:FFFF}}\nile yapılır. Lezzetine doyum olmaz.\n\nO tarifte BOL BOL {{0:3:0200}}sert balkabağı{{0:3:FFFF}} vardır,\nsana öyle söyleyeyim."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0701}}{{4:1:15CD}}My wife's {{0:3:0200}}fortified pumpkin{{0:3:FFFF}} dishes\nare the best.\n\n{{3:1:0000}}Way better than a barrel o' carrots,\nthat's for sure!",
+      "tr": "{{3:1:0701}}{{4:1:15CD}}Hanımın {{0:3:0200}}sert balkabağı{{0:3:FFFF}} yemeklerinin\nüstüne yoktur.\n\n{{3:1:0000}}Bir fıçı havuçtan katbekat iyi olduğu\nkesin!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0B00}}Sorry to interrupt, but...{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n\n\nThis plum garden is very special to \nmy wife.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}Please be considerate\nof that.",
+      "tr": "{{3:1:0B00}}Böldüğüm için kusura bakma ama...{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n\n\nBu erik bahçesi karım için çok özeldir.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}\nLütfen buna özen göster."
+    },
+    {
+      "label": "Talk41",
+      "en": "{{3:1:0B00}}Sorry to bother you when you're having\na good time, but... {{0:3:0200}}{{5:0}}{{0:3:FFFF}}Don't you think\nyou're going a bit overboard?\nThis plum garden is very special to\nmy wife.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}Please be considerate\nof that.",
+      "tr": "{{3:1:0B00}}Keyfini böldüğüm için kusura bakma ama... {{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nSence de biraz aşırıya kaçmıyor musun?\n\nBu erik bahçesi karım için çok özeldir.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}\nLütfen buna özen göster."
+    },
+    {
+      "label": "Talk42",
+      "en": "{{3:1:0A01}}{{4:1:14CD}}WHAT ARE YOU DOING?!{{0:3:0200}}{{5:2}} {{0:3:FFFF}}What happened\nto the plum trees?!\n\n{{3:1:0901}}This plum garden is very special to my\nwife.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}She's going to be awfully sad...\n\n{{3:1:0001}}{{4:1:0ACD}}They might just be plums to you, but to\nsome people, they're little treasures.\n\nDon't you forget that!",
+      "tr": "{{3:1:0A01}}{{4:1:14CD}}NE YAPIYORSUN SEN?!{{0:3:0200}}{{5:2}} {{0:3:FFFF}}Erik ağaçlarına\nne oldu böyle?!\n\n{{3:1:0901}}Bu erik bahçesi karım için çok özeldir.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}\nKahrolacak kadıncağız...\n\n{{3:1:0001}}{{4:1:0ACD}}Sana göre alt tarafı birkaç erik ağacı\nolabilir ama kimileri için onlar paha\nbiçilmez birer hazinedir.\nBunu sakın aklından çıkarma!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0A01}}{{4:1:11CD}}Who's there?",
+      "tr": "{{3:1:0A01}}{{4:1:11CD}}Kim var orada?"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0000}}What are you doing out in the middle\nof the night?{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n\nAs for me, the first step to achieving\ngreat defense is training your legs.\nThat's why I'm running at this hour.\nTraining is the best way to learn the\nsecret art of defense, after all.{{1:4:040001000001}}",
+      "tr": "{{3:1:0000}}Gecenin bir yarısı dışarıda ne işin var?{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n\nBana gelince, sağlam savunmanın ilk\nadımı bacakları güçlendirmektir.\nBu saatte koşmamın sebebi bu.\nNe de olsa gizli savunma sanatını\nöğrenmenin en iyi yolu idmandır.{{1:4:040001000001}}"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0000}}What are you doing out on\nsuch a rainy night?{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n\nAs for me, the first step to achieving\ngreat defense is training your legs.\nThat's why I'm running at this hour.\nTraining is the best way to learn the\nsecret art of defense, after all.{{1:4:040001000001}}",
+      "tr": "{{3:1:0000}}Böyle yağmurlu bir gecede dışarıda\nne işin var?{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\n\nBana gelince, sağlam savunmanın ilk\nadımı bacakları güçlendirmektir.\nBu saatte koşmamın sebebi bu.\nNe de olsa gizli savunma sanatını\nöğrenmenin en iyi yolu idmandır.{{1:4:040001000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Tell me your secrets!",
+      "tr": "Sırlarını öğret bana!"
+    },
+    {
+      "label": "0003",
+      "en": "Not interested.",
+      "tr": "İlgilenmiyorum."
+    },
+    {
+      "label": "0004",
+      "en": "Secret art?",
+      "tr": "Gizli sanat mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Dodge jump.",
+      "tr": "Kaçınma sıçrayışı."
+    },
+    {
+      "label": "0006",
+      "en": "Perfect block.",
+      "tr": "Kusursuz Savunma."
+    },
+    {
+      "label": "0009",
+      "en": "Side jump.",
+      "tr": "Yana sıçrama."
+    },
+    {
+      "label": "0010",
+      "en": "Backflip.",
+      "tr": "Ters takla."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0009}}The Sheikah tribe is exceedingly wise.{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nThat is because you cannot protect\nwhat you love with force alone.\nI know everyone has their own way of\nfighting, but please try to remember that.{{1:6:04000500060003000003}}",
+      "tr": "{{3:1:0009}}Sheikah kabilesi son derece bilgedir.{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nÇünkü sevdiğin şeyleri yalnızca kaba\nkuvvetle koruyamazsın.\nBiliyorum, herkesin kendine özgü bir dövüş\ntarzı vardır ama bunu aklından çıkarma.{{1:6:04000500060003000003}}"
+    },
+    {
+      "label": "Talk52",
+      "en": "{{3:1:0401}}{{4:1:13CD}}You... {{5:2}}You're still here?\n\n\n{{3:1:0000}}A lot happened today, but it's the perfect\nnight to train and try to get my mind off\nthe foolish things that distract it.\nTraining is the best way to learn the\nsecret art of defense, after all.{{1:4:040001000001}}",
+      "tr": "{{3:1:0401}}{{4:1:13CD}}Sen... {{5:2}}Hala burada mısın?\n\n\n{{3:1:0000}}Bugün çok şey yaşandı ama kafamı\nkurcalayan aptalca şeyleri unutmak için\nidman yapmaya birebir bir gece.\nNe de olsa gizli savunma sanatını\nöğrenmenin en iyi yolu idmandır.{{1:4:040001000001}}"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0000}}Long ago, a wise master known simply\nas the swordsman was enshrined—\nright in this village, no less.\nIt is said that if you overcome his trial,\nyou will master the secret art of defense.\n\n{{3:1:0B00}}However, no one knows exactly what\nthis \"trial\" entails...\n\n{{3:1:0000}}That is why I must stay vigilant with my\ntraining, so that I am ready whenever\nthis trial presents itself to me!",
+      "tr": "{{3:1:0000}}Çok eskiden yalnızca \"kılıç ustası\" diye\nanılan bilge bir üstat için tam da bu\nköyde bir tapınak yapılmış.\nDerler ki onun sınavını aşan kişi\ngizli savunma sanatında ustalaşırmış.\n\n{{3:1:0B00}}Gelgelelim bu \"sınav\" ne menem bir\nşeydir kimse tam olarak bilmiyor...\n\n{{3:1:0000}}İşte bu yüzden idmanlarımı hiç\naksatmamalıyım ki o sınav karşıma\nçıktığında her an hazır olayım!"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0000}}There are savage old men out there{{5:0}} who\ndo nothing but prattle on about how the\nbest defense is a good offense...\nBut I know better. I believe that one\nwho masters the art of defense is the\nstrongest of all.",
+      "tr": "{{3:1:0000}}Etrafta sabahtan akşama kadar{{5:0}} en iyi\nsavunmanın saldırı olduğunu geveleyip\nduran yabani ihtiyarlar var...\nAma ben doğrusunu bilirim. Savunma\nsanatında ustalaşan kişinin herkesten\ndaha güçlü olduğuna inanırım."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}Keep focusing on the enemy, and jump to\nthe side.{{5:1}} We call this a side jump.\n\nHeh, see that? You get to look stylish \neven while minding your defenses!",
+      "tr": "{{3:1:0000}}Gözünü düşmandan ayırmadan yana doğru\nsıçra.{{5:1}} Buna yana sıçrama diyoruz.\n\nHeh, gördün mü? Savunmanı korurken bile\nçok havalı görünebilirsin!"
+    },
+    {
+      "label": "Talk32",
+      "en": "{{3:1:0000}}Keep focusing on your foe, and then\njump back.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}We call this a backflip.\n\n{{4:1:07CD}}Ha! See that? Even an old man like me\nknows what's hip and cool!",
+      "tr": "{{3:1:0000}}Gözünü hasmından ayırmadan geriye doğru\nsıçra.{{0:3:0200}}{{5:0}} {{0:3:FFFF}}Buna ters takla diyoruz.\n\n{{4:1:07CD}}Hah! Gördün mü? Benim gibi bir ihtiyar\nbile neyin havalı olduğunu biliyor!"
+    },
+    {
+      "label": "Talk31",
+      "en": "{{3:1:0000}}Jumping is one of the basics of dodging.{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nYou'll want to at least master these\ntwo skills.{{1:4:09000A000002}}",
+      "tr": "{{3:1:0000}}Sıçramak, saldırıdan kaçınmanın en temel\nyollarındandır.{{0:3:0200}}{{5:0}}{{0:3:FFFF}} En azından şu iki beceride\nustalaşmalısın.{{1:4:09000A000002}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0117}}Ha! It's rare to see a young lad\nlike you in a village like this!",
+      "tr": "{{3:1:0117}}Hah! Böyle bir köyde senin gibi genç bir\ndelikanlıyı görmek pek nadirdir!"
+    },
+    {
+      "label": "Talk56",
+      "en": "{{3:1:0001}}...{{5:2}}",
+      "tr": "{{3:1:0001}}...{{5:2}}"
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0816}}You aren't...{{5:1}}part of the {{0:3:0200}}Yiga Clan{{0:3:FFFF}},\nare you?\n\n...{{5:2}}\n",
+      "tr": "{{3:1:0816}}Yoksa sen...{{5:1}} {{0:3:0200}}Yiga Klanı'ndan{{0:3:FFFF}} falan\ndeğilsin, değil mi?\n\n...{{5:2}}\n"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0109}}Ha! I'm just pullin' your leg!{{5:1}} You looked\nso serious,{{5:2}} I couldn't help but goad\nya a bit.",
+      "tr": "{{3:1:0109}}Hahaha! Şaka yaptım canım!{{5:1}} Öyle ciddi\nduruyordun ki{{5:2}} sana biraz takılmadan\nedemedim."
+    },
+    {
+      "label": "Talk34",
+      "en": "{{3:1:0000}}We call those who swear allegiance to\n{{0:3:0000}}Calamity Ganon {{0:3:FFFF}}the {{0:3:0200}}Yiga Clan{{0:3:FFFF}}. They...\n\n{{3:1:0B01}}{{4:1:0FCD}}Well, let's just say they don't take kindly\nto those who would stand against {{0:3:0000}}Ganon{{0:3:FFFF}}.{{5:2}}\n\nIt seems they're active again, {{5:2}}ever since\nthat big earthquake the other day.\n\n{{3:1:0000}}But don't worry. {{5:0}}I don't think you're part\nof that awful {{0:3:0200}}Yiga Clan{{0:3:FFFF}}. {{5:2}}I can figure that\nmuch out just by lookin' at ya.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} bağlılık yemini edenlere\n{{0:3:0200}}Yiga Klanı{{0:3:FFFF}} deriz. Onlar...\n\n{{3:1:0B01}}{{4:1:0FCD}}Şöyle diyeyim, {{0:3:0000}}Ganon'a{{0:3:FFFF}} karşı duranlara\nhiç iyi gözle bakmazlar.{{5:2}}\n\nGeçen günkü büyük depremden beri{{5:2}}\nyeniden harekete geçmiş gibiler.\n\n{{3:1:0000}}Ama merak etme. {{5:0}}Senin o berbat\n{{0:3:0200}}Yiga Klanı'ndan{{0:3:FFFF}} olduğunu sanmıyorum. {{5:2}}\nYüzüne bakınca anlaşılıyor zaten."
+    },
+    {
+      "label": "Talk55",
+      "en": "{{3:1:0100}}Please don't hold it against me.{{5:0}}\nHere, take this in exchange.",
+      "tr": "{{3:1:0100}}Ne olur kusuruma bakma.{{5:0}}\nAl, gönlünü almak için bunu kabul et."
+    },
+    {
+      "label": "Talk48",
+      "en": "{{3:1:0013}}Hm?",
+      "tr": "{{3:1:0013}}Hım?"
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0A01}}{{4:1:14CD}}OH! {{5:0}}Oh... It's you.{{5:0}}\nWh-what do you need?{{1:4:070008000002}}",
+      "tr": "{{3:1:0A01}}{{4:1:14CD}}AA! {{5:0}}Ha... Sen miydin?{{5:0}}\nN-ne lazımdı?{{1:4:070008000002}}"
+    },
+    {
+      "label": "Talk49",
+      "en": "{{3:1:0A01}}{{4:1:14CD}}OH! {{5:0}}Oh... {{5:0}}You're still here, eh?{{1:4:070008000002}}",
+      "tr": "{{3:1:0A01}}{{4:1:14CD}}AA! {{5:0}}Ha... {{5:0}}Hala burada mısın sen?{{1:4:070008000002}}"
+    },
+    {
+      "label": "0007",
+      "en": "I saw that...",
+      "tr": "Ne yaptığını gördüm..."
+    },
+    {
+      "label": "0008",
+      "en": "I saw nothing...",
+      "tr": "Hiçbir şey görmedim..."
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:090D}}It seems...{{5:1}}you caught me.\n\n\nI could never get along with Steen...{{5:1}}\nno matter how I tried.\n\nEven when we'd go hunting together,\nI'd slowly crouch down to get close to\nour prey, but he'd just charge in yelling.\n{{3:1:0807}}\"Offense is kiiing!\"{{5:1}}\nThat's what he'd bellow.\nAnnoyed the tar outta me.\n{{3:1:0901}}Needless to say, our prey always ran...\nOn top of that, he just refuses to sell\nmy pumpkins in his {{0:3:0200}}shop{{0:3:FFFF}}!\n{{4:1:0ACD}}But... My, what have I done?{{5:1}}\nI'm just so mortified...",
+      "tr": "{{3:1:090D}}Anlaşılan...{{5:1}} beni suçüstü yakaladın.\n\n\nSteen ile hiçbir zaman anlaşamadık...{{5:1}}\nne kadar çabalasam da olmadı.\n\nBirlikte ava çıktığımızda bile ben avımıza\nyavaşça çömelerek yaklaşırdım, o ise\nbas bas bağırarak bodoslama dalardı.\n{{3:1:0807}}\"En büyüğü saldırııı!\"{{5:1}}\ndiye kükreyip dururdu.\nBeni çileden çıkarırdı.\n{{3:1:0901}}Haliyle avımız da her seferinde kaçardı...\nYetmezmiş gibi {{0:3:0200}}dükkanında{{0:3:FFFF}} benim\nbalkabaklarımı satmayı da reddediyor!\n{{4:1:0ACD}}Ama... Tanrım, ben ne yaptım böyle?{{5:1}}\nUtancımdan yerin dibine girdim..."
+    },
+    {
+      "label": "Talk50",
+      "en": "{{3:1:090D}}You caught me again...{{5:2}}\n\n\nI try to stop myself, but this grudge has\ngrown over the years. {{5:2}}It takes me over.\n\n{{3:1:0000}}No! The past is behind me! It really is...\n\n\n{{3:1:0900}}Still...{{5:0}}I just can't stand the fact\nthat he refuses to stock my\npumpkins at his {{0:3:0200}}shop{{0:3:FFFF}}!",
+      "tr": "{{3:1:090D}}Beni yine yakaladın...{{5:2}}\n\n\nKendime engel olmaya çalışıyorum ama\nyılların biriktirdiği bu kin{{5:2}} gözümü döndürüyor.\n\n{{3:1:0000}}Hayır! Geçmiş geçmişte kaldı! Gerçekten...\n\n\n{{3:1:0900}}Yine de...{{5:0}} onun {{0:3:0200}}dükkanında{{0:3:FFFF}} benim\nbalkabaklarıma yer vermemesine\nbir türlü katlanamıyorum!"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{3:1:0018}}But being caught in the act {{5:2}}makes\nme realize what I've become...\n\nAs of today...I'll stop taking my anger\nout on the crops.",
+      "tr": "{{3:1:0018}}Ama böyle suçüstü yakalanmak{{5:2}} ne hale\ngeldiğimi yüzüme vurdu...\n\nBugünden itibaren... öfkemi ekinlerden\nçıkarmayı bırakacağım."
+    },
+    {
+      "label": "Talk51",
+      "en": "{{3:1:0901}}But whatever the reason may be, I plain\nshouldn't be doing such things...\n\n{{3:1:0018}}I've come to my senses now that you've\ncaught me again.{{5:2}} Thank you.\n\nAs of today...I'll stop taking my anger\nout on the crops.",
+      "tr": "{{3:1:0901}}Ama sebebi ne olursa olsun böyle\nşeyler yapmamam gerekirdi...\n\n{{3:1:0018}}Beni bir kez daha yakalaman sayesinde\naklım başıma geldi.{{5:2}} Teşekkür ederim.\n\nBugünden itibaren... öfkemi ekinlerden\nçıkarmayı bırakacağım."
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0112}}Ha! Then I suppose all is well.\n\n\nHowever... I'm a tad busy right now.\n\n\nIf ya need something, mind coming\nback later?",
+      "tr": "{{3:1:0112}}Hah! Öyleyse mesele yok demektir.\n\n\nGelgelelim... şu an biraz meşgulüm.\n\n\nBir şey lazımsa daha sonra gelsen\nolur mu?"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{0:3:0200}}{{3:1:0109}}Fortified pumpkins {{0:3:FFFF}}are Kakariko Village's\nspecialty.{{5:1}} I put my heart and soul into\nevery one of 'em. They're delicious.\nIf you want more, I can give you some.{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nJust stop by the fields and say hello.",
+      "tr": "{{0:3:0200}}{{3:1:0109}}Sert balkabağı{{0:3:FFFF}}, Kakariko Köyü'nün\nmeşhur mahsulüdür.{{5:1}} Her birine gözüm gibi\nbakar, alın teri dökerim. Pek lezzetlidir.\nDaha fazla istersen sana verebilirim.{{0:3:0200}}{{5:0}}{{0:3:FFFF}}\nTarlaya uğrayıp bir selam vermen yeter."
+    },
+    {
+      "label": "Talk39",
+      "en": "{{3:1:0009}}Well, whaddaya know.",
+      "tr": "{{3:1:0009}}Vay canına, işe bak sen."
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0000}}It's getting late. I should head home.",
+      "tr": "{{3:1:0000}}Vakit geç oluyor. Eve dönsem iyi olacak."
+    },
+    {
+      "label": "Talk47",
+      "en": "{{3:1:0000}}I'm feeling worn out all of a sudden...\nProbably time to turn in.",
+      "tr": "{{3:1:0000}}Birden üstüme bir yorgunluk çöktü...\nYatma vakti gelmiş anlaşılan."
+    },
+    {
+      "label": "Talk45",
+      "en": "{{3:1:0000}}It's raining now... I suppose I should\nhead home.",
+      "tr": "{{3:1:0000}}Yağmur başladı... Artık eve dönsem\niyi olacak."
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0109}}Ha! That old geezer is as savage\nas ever.\n\nHe's always running around yelling\nnonsense like, \"The best defense is\na good offense!\"",
+      "tr": "{{3:1:0109}}Hah! O ihtiyar moruk her zamanki gibi\nyine çok yabani.\n\nSürekli ortalıkta koşturup \"En iyi savunma\nsaldırıdır!\" gibi saçmalıklar haykırıyor!"
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0020}}When I was young, I used to dash\nthrough the village like the wind.\n\nPeople knew me as the Olkin who never\nran out of breath, never slowed down.\n\n{{3:1:0901}}Unfortunately, you can't outrun aging...\nno matter how hard you train.\nTrust me, I've tried.",
+      "tr": "{{3:1:0020}}Gençliğimde köyün içinde rüzgar gibi\neser geçerdim.\n\nHerkes beni nefesi hiç tükenmeyen, hiç\nyorulmak bilmeyen Olkin diye tanırdı.\n\n{{3:1:0901}}Ne yazık ki ne kadar sıkı idman yaparsan\nyap yaşlılıktan kaçamıyorsun...\nİnan bana, çok denedim."
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0000}}If there are any other skills you'd like\nto learn, just let me know.{{1:6:04000500060003000003}}",
+      "tr": "{{3:1:0000}}Öğrenmek istediğin başka bir beceri\nvarsa söylemen yeter.{{1:6:04000500060003000003}}"
+    },
+    {
+      "label": "Talk37",
+      "en": "{{0:2:5000}}{{4:1:03CD}}I'll protect you...my sweet wife...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:03CD}}Seni koruyacağım... tatlı karıcığım...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk53",
+      "en": "{{1:2}}That's a mighty fine pumpkin...\nYou'll get in big trouble if you\ntake it without permission.\nCome back when the owner is here.",
+      "tr": "{{1:2}}Pek de güzel bir balkabağıymış...\nİzinsiz alırsan başın büyük derde girer.\n\nSahibi buradayken tekrar gel."
+    },
+    {
+      "label": "SupriseHouse",
+      "en": "{{3:1:0A01}}{{4:1:13CD}}Baaah! Hm?!",
+      "tr": "{{3:1:0A01}}{{4:1:13CD}}Hooop! Hı?!"
+    },
+    {
+      "label": "SupriseHouse_00",
+      "en": "{{3:1:0912}}Oh! It's you.\n\n\n{{3:1:0000}}No one's usually home, other than\nmy wife. So, yeah...{{5:1}} Don't scare me\nlike that!",
+      "tr": "{{3:1:0912}}Ha! Sen miydin?\n\n\n{{3:1:0000}}Evde genelde karımdan başka kimse\nolmaz da. Yani şey...{{5:1}} Öyle ödümü\nkoparma bir daha!"
+    },
+    {
+      "label": "SupriseHouse_01",
+      "en": "{{3:1:0001}}...{{5:2}}",
+      "tr": "{{3:1:0001}}...{{5:2}}"
+    },
+    {
+      "label": "Near00",
+      "en": "Want some pumpkins?",
+      "tr": "Balkabağı ister misin?"
+    },
+    {
+      "label": "Near01",
+      "en": "Rain won't stop ME!",
+      "tr": "Yağmur BENİ durduramaz!"
+    },
+    {
+      "label": "Near02",
+      "en": "Aha ha!",
+      "tr": "Aha ha!"
+    },
+    {
+      "label": "Near03",
+      "en": "Hyah! Hyah!",
+      "tr": "Hah! Hah!"
+    },
+    {
+      "label": "Near04",
+      "en": "I need to grow more...",
+      "tr": "Daha çok yetiştirmeliyim..."
+    },
+    {
+      "label": "Near05",
+      "en": "Another beautiful day...",
+      "tr": "Yine güzel bir gün..."
+    },
+    {
+      "label": "Near06",
+      "en": "Ah, the rain of life!",
+      "tr": "Ah, bereket yağmuru!"
+    },
+    {
+      "label": "Near07",
+      "en": "So hungry...",
+      "tr": "Çok acıktım..."
+    },
+    {
+      "label": "Near08",
+      "en": "My stress just melts away!",
+      "tr": "Bütün stresim uçup gidiyor!"
+    },
+    {
+      "label": "Near09",
+      "en": "{{3:1:0B00}}Pumpkins are superior...",
+      "tr": "{{3:1:0B00}}Balkabağı her şeyden üstündür..."
+    },
+    {
+      "label": "Near10",
+      "en": "I should head home.",
+      "tr": "Eve dönsem iyi olacak."
+    },
+    {
+      "label": "Near11",
+      "en": "I'm exhausted today.",
+      "tr": "Bugün bitkin düştüm."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Save the pumpkins!",
+      "tr": "Balkabaklarını kurtarın!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "A blue pumpkin?!",
+      "tr": "Mavi balkabağı mı?!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Respect your elders!",
+      "tr": "Büyüklerine saygılı ol!"
+    }
+  ]
+}

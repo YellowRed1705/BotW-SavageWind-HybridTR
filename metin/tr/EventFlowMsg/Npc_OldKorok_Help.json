@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_OldKorok_Help.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Shalaka...",
+      "tr": "Şalaka..."
+    },
+    {
+      "label": "0000",
+      "en": "Korok Forest?",
+      "tr": "Korok Ormanı mı?"
+    },
+    {
+      "label": "0001",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Korok seeds?",
+      "tr": "Korok Tohumları mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0601}}Or did you wanna talk a little more?{{1:8:000000000100000002000000030000000003}}",
+      "tr": "{{3:1:0601}}Yoksa biraz daha sohbet etmek mi\nistiyorsun?{{1:8:000000000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Do you wanna talk some more?{{1:8:000000000100000002000000030000000003}}",
+      "tr": "{{3:1:0000}}Biraz daha konuşmak ister misin?{{1:8:000000000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{0:3:0200}}{{3:1:0002}}{{0:3:FFFF}}Gather some more {{0:3:0200}}Korok seeds{{0:3:FFFF}}{{5:0}}, and visit\nme in Korok Forest!",
+      "tr": "{{0:3:0200}}{{3:1:0002}}{{0:3:FFFF}}Biraz daha {{0:3:0200}}Korok Tohumu{{0:3:FFFF}}{{5:0}} topla da beni\nKorok Ormanı'nda ziyaret et!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}♪Buh-byyyyyyyyye!♪",
+      "tr": "{{3:1:0000}}♪Bay baaaaaaay!♪"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Thanks for bringing my maracas back!\n\n\nOnce I see you off,{{5:0}} I'm going back home\nto Korok Forest!",
+      "tr": "{{3:1:0000}}Marakaslarımı geri getirdiğin için sağ ol!\n\n\nSeni uğurladıktan sonra{{5:0}} ben de Korok\nOrmanı'ndaki evime döneceğim!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Korok Forest...{{5:0}}\nIt should be somewhere north of here.\n\n{{0:3:0000}}Grandpa{{0:3:FFFF}} told me,{{5:0}} \"If you get lost, follow\nthe {{0:3:0200}}Hylia River{{0:3:FFFF}} and continue north.\"\n\nThat's what he said, {{5:0}}and Grandpa is no\nliar.",
+      "tr": "{{3:1:0000}}Korok Ormanı...{{5:0}}\nBuradan kuzeyde bir yerlerde olmalı.\n\n{{0:3:0000}}Dedecik{{0:3:FFFF}} bana şöyle demişti:{{5:0}} \"Kaybolursan\n{{0:3:0200}}Hylia Nehri'ni{{0:3:FFFF}} takip edip kuzeye git.\"\n\nÖyle dedi, {{5:0}}Dedecik de asla yalan\nsöylemez."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}My name {{5:2}}is {{0:3:0200}}Hestu{{0:3:FFFF}}!\n\n\n♪The most celebrated musician of\nKorok Forest!♪",
+      "tr": "{{3:1:0000}}Benim adım {{5:2}}{{0:3:0200}}Hestu{{0:3:FFFF}}!\n\n\n♪Korok Ormanı'nın en meşhur müzisyeni!♪"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0013}}Huh?{{5:2}} I suppose I should tell you a little\nsomething about myself!",
+      "tr": "{{3:1:0013}}Ha?{{5:2}} Kendimden biraz bahsetsem iyi\nolur galiba!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:071A}}♪Shalaka lala!♪",
+      "tr": "{{3:1:071A}}♪Şalaka lala!♪"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}{{0:3:0200}}Korok seeds{{0:3:FFFF}}...{{5:0}}come from the Korok\nchildren...{{5:0}}and they're a...{{5:0}}little bit...\n\n...\n\n\n{{4:2:1E0043007500730074006F006D00530075007200700072006900730065005300}}{{3:1:0001}}Sorry...{{5:1}} I blew out my voice singing...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Korok Tohumları{{0:3:FFFF}}...{{5:0}} Korok çocuklarından\ngelir...{{5:0}} ve biraz...{{5:0}} şeydir...\n\n...\n\n\n{{4:2:1E0043007500730074006F006D00530075007200700072006900730065005300}}{{3:1:0001}}Kusura bakma...{{5:1}} Şarkı söylemekten sesim\nkısıldı..."
+    }
+  ]
+}

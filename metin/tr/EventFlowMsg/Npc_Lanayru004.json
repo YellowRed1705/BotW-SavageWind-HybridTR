@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/Npc_Lanayru004.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:011A}}♪A wanderer...♪",
+      "tr": "{{3:1:011A}}♪Bir gezgin...♪"
+    },
+    {
+      "label": "0000",
+      "en": "Zora's Domain?",
+      "tr": "Zora Diyarı mı?"
+    },
+    {
+      "label": "0001",
+      "en": "North tower?",
+      "tr": "Kuzey kulesi mi?"
+    },
+    {
+      "label": "0002",
+      "en": "Rutala River?",
+      "tr": "Rutala Nehri mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Oh...{{5:0}} So you heard me humming, eh?\n\n\nI'm Eryck.{{5:1}} I'm traveling the world\non a journey of self-discovery.\n\n{{3:1:0510}}I'm heading for {{0:3:0200}}Zora's Domain{{0:3:FFFF}} now...{{5:0}}\nbut I'm lost. I was just about to give up.\n\nBut then, like, {{5:0}}I heard a voice...{{5:0}}\ncoming from the {{0:3:0000}}north tower{{0:3:FFFF}}...\n\n{{3:1:050C}}Crossing the {{0:3:0200}}Rutala River{{0:3:FFFF}} would be next\nto impossible, though...{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0002}}Aa...{{5:0}} Mırıldandığımı duydun, ha?\n\n\nBen Eryck.{{5:1}} Kendimi keşfetmek için\ndünyayı geziyorum.\n\n{{3:1:0510}}Şimdi {{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} gidiyordum...{{5:0}}\nama kayboldum. Tam pes etmek\nüzereydim.\nAma sonra, sanki{{5:0}} {{0:3:0000}}kuzey kulesinden{{0:3:FFFF}}\nbir ses duydum...{{5:0}}\n\n{{3:1:050C}}{{0:3:0200}}Rutala Nehri'ni{{0:3:FFFF}} geçmek neredeyse\nimkansız ama...{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}Hey! It's you...{{1:8:000000000100000002000000030000000003}}",
+      "tr": "{{3:1:0002}}Hey! Sensin...{{1:8:000000000100000002000000030000000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}See ya!",
+      "tr": "{{3:1:0004}}Görüşürüz!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}{{0:3:0200}}Zora's Domain{{0:3:FFFF}} is home of the Zora.{{5:0}}\nIt's a town in {{0:3:0200}}Lanayru{{0:3:FFFF}}.\n\nBut crossing the {{0:3:0200}}Rutala River{{0:3:FFFF}}\nis impossible.\n\n{{3:1:030C}}It's a hard place to get to, so I just\ngave up altogether.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Zora Diyarı{{0:3:FFFF}}, Zoraların yurdudur.{{5:0}}\n{{0:3:0200}}Lanayru{{0:3:FFFF}} bölgesinde bir kasabadır.\n\nAma {{0:3:0200}}Rutala Nehri'ni{{0:3:FFFF}} geçmek imkansız.\n\n\n{{3:1:030C}}Ulaşması zor bir yer, o yüzden\ntamamen vazgeçtim."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}If you continue north from here, on the\nother side of the {{0:3:0200}}Rutala River{{0:3:FFFF}}, {{5:0}}you can\nsee a huge tower on the opposite bank.\n{{3:1:0006}}I thought I heard a voice coming from\nthe top of that tower.{{5:0}} I wonder if\nsomeone's up there.",
+      "tr": "{{3:1:0001}}Buradan kuzeye devam edersen, {{0:3:0200}}Rutala\nNehri'nin{{0:3:FFFF}} karşı kıyısında{{5:0}} kocaman bir\nkule görebilirsin.\n{{3:1:0006}}O kulenin tepesinden bir ses geliyor\ngibi geldi.{{5:0}} Acaba yukarıda biri mi\nvar?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}{{0:3:0200}}Rutala River{{0:3:FFFF}} is the widest river\nin {{0:3:0200}}Lanayru{{0:3:FFFF}}.\n\nYou'd be risking your life if you tried to\nswim across it...\n\n{{3:1:0510}}If you want to go north of it, you'll have\nto walk patiently to {{0:3:0200}}Linebeck Island{{0:3:FFFF}} in\nthe east so you can circumvent it.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Rutala Nehri{{0:3:FFFF}}, {{0:3:0200}}Lanayru'daki{{0:3:FFFF}} en geniş\nnehirdir.\n\nYüzerek geçmeye kalkarsan hayatını\ntehlikeye atarsın...\n\n{{3:1:0510}}Kuzeyine geçmek istiyorsan etrafından\ndolanmak için doğudaki {{0:3:0200}}Linebeck\nAdası'na{{0:3:FFFF}} sabırla yürümen gerekir."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}Is there something else you'd like\nto ask me?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0006}}Bana sormak istediğin başka bir şey\nvar mı?{{1:6:00000100020003000003}}"
+    }
+  ]
+}

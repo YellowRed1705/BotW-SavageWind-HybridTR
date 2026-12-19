@@ -1,0 +1,245 @@
+{
+  "file": "EventFlowMsg/Npc_goron004.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Come on in.",
+      "tr": "Buyur içeri gel."
+    },
+    {
+      "label": "0000",
+      "en": "I want to buy.",
+      "tr": "Satın alacağım."
+    },
+    {
+      "label": "0001",
+      "en": "I want to sell.",
+      "tr": "Satmak istiyorum."
+    },
+    {
+      "label": "0002",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}You have the privilege of standing in\n{{0:3:0200}}Ripped and Shredded{{0:3:FFFF}}, my armor shop.{{5:0}}\nHow can I help ya?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Zırh dükkanım {{0:3:0200}}Sert ve Sağlam'da{{0:3:FFFF}} bulunma\nayrıcalığına erişmiş durumdasın.{{5:0}}\nSana nasıl yardımcı olabilirim?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Out late, I see.{{5:0}} Lucky for you,\n{{0:3:0200}}Ripped and Shredded {{0:3:FFFF}}is open\nfor business 24 hours a day!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Geç vakte kalmışsın bakıyorum.{{5:0}} Şanslısın\nki {{0:3:0200}}Sert ve Sağlam {{0:3:FFFF}}günün 24 saati\nhizmetinizdedir!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Stop by again!",
+      "tr": "{{3:1:0001}}Yine bekleriz!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}As you can see, this here is my\n{{0:3:0200}}armor shop{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Gördüğün gibi burası benim {{0:3:0200}}zırh\ndükkanım{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Do ya need anything else?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0000}}Başka bir isteğin var mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}Funny thing is, Gorons normally don't\nwear anything at all. We started sellin'\n{{0:3:0000}}flame-resistant armor {{0:3:FFFF}}for the tourists.\nI recommend the {{0:3:0200}}flamebreaker boots{{0:3:FFFF}}\nover all else. They're made using\n{{0:3:0200}}gems {{0:3:FFFF}}mined from this very soil.\nAs you'd expect, they have great {{0:3:0000}}flame\nresistance{{0:3:FFFF}}. {{5:0}}Give 'em a try! They're the\nenvy of famous warriors the world over!",
+      "tr": "{{3:1:0001}}İşin komiği, Goronlar normalde hiçbir şey\ngiymezler. Turistler için {{0:3:0000}}aleve dayanıklı\nzırh {{0:3:FFFF}}satmaya başladık.\nHer şeyden önce {{0:3:0200}}Alevkıran Çizmesi'ni{{0:3:FFFF}}\ntavsiye ederim. Bizzat bu topraklardan\nçıkarılan {{0:3:0200}}cevherlerle {{0:3:FFFF}}üretilir.\nTahmin edeceğin üzere {{0:3:0000}}alev direnci{{0:3:FFFF}}\nharikadır. {{5:0}}Bir dene! Dünyanın dört bir\nyanındaki ünlü savaşçılar imrenir buna!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:010A}}Oh... We're actually all sold out!{{5:2}}\nWe'll have to get more stock from\nold man Rohan.",
+      "tr": "{{3:1:010A}}Aa... Bütün mallarımız tükenmiş!{{5:2}}\nİhtiyar Rohan'dan yeni mal almamız\ngerekecek."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0700}}Thanks for your business, brother!",
+      "tr": "{{3:1:0700}}Alışverişin için teşekkürler kardeşim!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0700}}Thank you, brother!",
+      "tr": "{{3:1:0700}}Teşekkür ederim kardeşim!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0A16}}Hey! {{5:1}}You can't be so casual about stuff\nlike that!",
+      "tr": "{{3:1:0A16}}Hey! {{5:1}}Böyle konularda bu kadar vurdumduymaz\nolamazsın!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B01}}With what you're wearin' right now...\nyou should really give up on goin'\nanywhere hotter than Goron City.\n{{3:1:0000}}Places that hot are forbidden to anyone\nwho isn't a Goron anyhow.",
+      "tr": "{{3:1:0B01}}Şu an üstündekilerle... Goron Şehri'nden\ndaha sıcak bir yere gitme fikrini unut\ngitsin.\n{{3:1:0000}}Zaten o kadar sıcak yerlere Goron\nolmayanların girmesi yasaktır."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0010}}Just glancing at your gear, ya seem\nto be well equipped to go anywhere—\neven {{0:3:0200}}Death Mountain{{0:3:FFFF}}!\nBut even so, that's no place for a tourist.",
+      "tr": "{{3:1:0010}}Teçhizatına şöyle bir bakınca bile her\nyere, hatta {{0:3:0200}}Ölüm Dağı'na{{0:3:FFFF}} bile gidecek\nkadar hazırlıklı görünüyorsun!\nAma yine de orası turistlere göre bir yer\ndeğildir."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0109}}But ya did a great job fireproofing!\nLike that, you could even make it to\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}, or anywhere really.",
+      "tr": "{{3:1:0109}}Ama ateş koruması işini harika çözmüşsün!\nBöylece {{0:3:0200}}Ölüm Dağı'na{{0:3:FFFF}} da, aklına neresi\ngelirse oraya da gidebilirsin."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0A16}}Hey! {{5:1}}You can't go out dressed like that!\n\n\nIf ya don't hurry and change your gear,\nyou're gonna pass out from the heat!{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0A16}}Hey! {{5:1}}Dışarıya bu kılıkla çıkamazsın!\n\n\nAcele edip üstünü değiştirmezsen sıcaktan\ndüşüp bayılacaksın!{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0A16}}Got it. Let's make this quick!",
+      "tr": "{{3:1:0A16}}Anlaşıldı. Hızlı halledelim!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:010B}}Of course ya do! If ya gear up here,\nyou'll be set to stay cool at places\neven hotter than Goron City.",
+      "tr": "{{3:1:010B}}Tabii ki alacaksın! Buradan donanırsan\nGoron Şehri'nden bile sıcak yerlerde\nserin kalmaya hazır olursun."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0A01}}Hurry up and buy some gear!",
+      "tr": "{{3:1:0A01}}Acele et de biraz teçhizat al!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0A2A}}You can say good-bye all ya want,\nbut you'll still need to change\nyour gear! {{5:0}}Go on, make it snappy!",
+      "tr": "{{3:1:0A2A}}İstediğin kadar hoşça kal de, yine de\nüstünü değiştirmen gerekecek! {{5:0}}Hadi\noyalanma, elini çabuk tut!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B01}}This doesn't seem like a good time\nto talk...{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B01}}Sohbet etmek için pek uygun bir zaman\ndeğil gibi...{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0401}}Hey, you! {{5:2}}You're gonna get burned up\nif ya go outside like that! Hurry up and\nchange your clothes!",
+      "tr": "{{3:1:0401}}Hey, sen! {{5:2}}Böyle dışarı çıkarsan cayır\ncayır yanarsın! Çabuk kıyafetlerini\ndeğiştir!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0000}}What do you wanna sell?",
+      "tr": "{{3:1:0000}}Ne satmak istiyorsun?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "Does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} {{0:3:0000}}rupees{{0:3:FFFF}} sound OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} {{0:3:0000}}rupi{{0:3:FFFF}} uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0700}}Thanks, brother!",
+      "tr": "{{3:1:0700}}Sağ ol kardeşim!"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0700}}You done sellin'?",
+      "tr": "{{3:1:0700}}Satacakların bitti mi?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:0700}}Ah. {{5:0}}Thank you.",
+      "tr": "{{3:1:0700}}Ha. {{5:0}}Teşekkürler."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:0700}}Thanks, {{5:0}}little guy.",
+      "tr": "{{3:1:0700}}Sağ ol {{5:0}}ufaklık."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0000}}Ah, OK. That's too bad.",
+      "tr": "{{3:1:0000}}Ha, peki. Yazık oldu."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}What are ya sellin'?",
+      "tr": "{{3:1:0000}}Ne satıyorsun?"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0000}}Anything else you wanna sell?",
+      "tr": "{{3:1:0000}}Satmak istediğin başka bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0000}}Wanna sell anything else?",
+      "tr": "{{3:1:0000}}Başka bir şey satacak mısın?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0000}}Anything else?",
+      "tr": "{{3:1:0000}}Başka bir şey?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "How many?{{1:5:7C1584157F150002}}",
+      "tr": "Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "I can offer you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. {{1:4:7C157D150001}}",
+      "tr": "Sana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim. {{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0B00}}Sorry, but I'm not interested in those.",
+      "tr": "{{3:1:0B00}}Üzgünüm ama bunlarla ilgilenmiyorum."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0B00}}...I'm not gonna buy the clothes that\nyou're wearin'. For obvious reasons.",
+      "tr": "{{3:1:0B00}}...Üstündeki kıyafetleri satın almayacağım.\nSebebi gayet açık."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just the one, right?{{5:0}} I'll give you\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}for it!{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane, değil mi?{{5:0}} Bunun için\nsana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi {{0:3:FFFF}}veririm!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "So all of 'em?{{5:2}} I'll buy those off ya for\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Yani hepsini mi?{{5:2}} Hepsini senden\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} alırım.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_60",
+      "en": "How does {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}} sound?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}} kulağa nasıl geliyor?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_61",
+      "en": "{{3:1:0000}}Aww, that's too bad.",
+      "tr": "{{3:1:0000}}Tüh, yazık oldu."
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

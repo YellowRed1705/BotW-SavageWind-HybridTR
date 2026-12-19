@@ -1,0 +1,215 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoGate001.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{0:2:5000}}{{3:1:0B00}}\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"\n{{3:1:0B00}}I'm not wrong, am I?{{5:2}} It must be around there...{{1:4:000001000001}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"\n{{3:1:0B00}}Yanılmıyorum, değil mi?{{5:2}} Oralarda bir yerde olmalı...{{1:4:000001000001}}{{0:2:6400}}"
+    },
+    {
+      "label": "0000",
+      "en": "What are you up to?",
+      "tr": "Ne peşindesin?"
+    },
+    {
+      "label": "0001",
+      "en": "I'll...leave you to it.",
+      "tr": "Seni... işinle bırakayım."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}{{4:1:11CD}}HA!{{5:0}} Let me guess...\n\n\nYou caught wind of the great Dr. Calip's\ngroundbreaking research and just HAD to\nmeet him for yourself.{{5:1}} Heh...\nNo?{{5:0}} Don't tell me you've never even\nHEARD of me!{{5:0}} After I've dedicated my\nlife to researching the ancient shrines?!\n{{3:1:0000}}*sigh*{{5:1}} Well, you'd better remember my\nname, for it's not the last you'll hear\nof it!\n{{3:1:0B00}}And while I'm at it, it's \"DOCTOR Calip,\"\nif you please. {{5:0}}I didn't study my rear end\noff to be called \"Mr. Calip.\"\n{{0:2:5000}}Everyone forgets I'm a doctor for some reason...{{0:4}}{{3:1:0000}}{{4:1:17CD}}{{0:2:6400}}And since you asked, I'll inform you that\nI'm engaged in analyzing ancient texts.\nI haven't time for idle chitchat.{{1:4:060001000001}}",
+      "tr": "{{3:1:0000}}{{4:1:11CD}}HA!{{5:0}} Dur tahmin edeyim...\n\n\nBüyük Dr. Calip'in çığır açan araştırmasını\nduydun ve onu bizzat görmeden edemedin.{{5:1}}\nHeh...\nYok mu?{{5:0}} Sakın bana adımı bile DUYMADIĞINI\nsöyleme!{{5:0}} Ömrümü kadim tapınakları\naraştırmaya adamışken hem de?!\n{{3:1:0000}}*iç çeker*{{5:1}} Eh, adımı iyi belesen iyi olur;\nçünkü bunu son duyuşun olmayacak!\n\n{{3:1:0B00}}Ayrıca hazır yeri gelmişken, \"DOKTOR Calip\"\ndiyeceksin lütfen. {{5:0}}\"Bay Calip\" denilsin diye\ndirsek çürütmedim ben.\n{{0:2:5000}}Nedense herkes doktor olduğumu unutuyor...{{0:4}}{{3:1:0000}}{{4:1:17CD}}{{0:2:6400}}Madem sordun söyleyeyim, şu sıralar kadim\nmetinleri incelemekle meşgulüm.\nBoş sohbete ayıracak vaktim yok.{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}{{4:1:0CCD}}Will you never cease pestering me?\nAnd call me by my proper title: Dr. Calip.\nThe \"Dr.\" is important.\nAnyway, I'm busy deciphering these\nancient texts. Can whatever you need\nwait until later?{{1:4:060001000001}}",
+      "tr": "{{3:1:0000}}{{4:1:0CCD}}Başımın etini yemekten hiç vazgeçmeyecek\nmisin? Bana uygun unvanımla hitap et:\nDr. Calip. Oradaki \"Dr.\" mühim.\nHer neyse, şu kadim metinleri çözmekle\nmeşgulüm. Derdin her neyse sonraya\nkalamaz mı?{{1:4:060001000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Ancient texts?",
+      "tr": "Kadim metinler mi?"
+    },
+    {
+      "label": "0002",
+      "en": "Do you need help?",
+      "tr": "Yardım lazım mı?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}{{4:1:17CD}}Soon, my long years of research will be\nrevealed...and all the world will hail it as\nthe discovery of the century!\n{{3:1:0001}}To prevent any undue attention, I haven't\neven told my family about my work.\nYou understand, I'm sure.{{1:4:070008000001}}",
+      "tr": "{{3:1:0000}}{{4:1:17CD}}Çok yakında uzun yıllar süren araştırmam\ngün yüzüne çıkacak... ve bütün dünya bunu\nasrın keşfi olarak selamlayacak!\n{{3:1:0001}}Gereksiz dikkat çekmemek adına çalışmamdan\naileme bile bahsetmedim.\nBeni anlıyorsundur eminim.{{1:4:070008000001}}"
+    },
+    {
+      "label": "0007",
+      "en": "Of course, Dr. Calip.",
+      "tr": "Elbette, Dr. Calip."
+    },
+    {
+      "label": "0008",
+      "en": "Gotcha, Calip.",
+      "tr": "Anlaşıldı, Calip."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}...\n\n\nThese ancient writings are like a gauntlet\nlaid before us from long-dead\ncivilizations!\nOr, if you prefer, they are love letters\nmeant for the eyes of all archaeologists\nseduced by history.\nDo you see what I mean?{{5:0}} Either way,\nit's a private matter between me and my\nrelics. {{5:0}}There's no room for laypersons.",
+      "tr": "{{3:1:0000}}...\n\n\nBu kadim yazıtlar, çoktan yok olmuş\nuygarlıkların önümüze fırlattığı birer\nmeydan okuma adeta!\nYa da dilersen, tarihin büyüsüne kapılmış\ntüm arkeologların gözleri için yazılmış\nbirer aşk mektubu da diyebilirsin.\nNe demek istediğimi anlıyor musun?{{5:0}} Her\nhalükarda bu, kalıntılarımla aramdaki özel\nbir mesele. {{5:0}}Amatörlere burada yer yok."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0B01}}{{0:3:0300}}{{0:2:5000}}Doctor...{{0:2:6400}}{{0:3:FFFF}}{{5:2}}",
+      "tr": "{{3:1:0B01}}{{0:3:0300}}{{0:2:5000}}Doktor...{{0:2:6400}}{{0:3:FFFF}}{{5:2}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0700}}Did I...{{5:1}}just hear you call me doctor?{{5:2}}\nAs in,{{5:0}} not merely Calip,{{5:0}} but DOCTOR\nCalip?{{5:2}}\nIt rolled off your tongue so naturally.{{5:1}}\nIt was downright salivary!",
+      "tr": "{{3:1:0700}}Az önce...{{5:1}} bana doktor dediğini mi duydum?{{5:2}}\nYani{{5:0}} sadece Calip değil de,{{5:0}} DOKTOR\nCalip mi dedin?{{5:2}}\nDilinden öyle doğal döküldü ki.{{5:1}}\nAğzımın suyu aktı resmen!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Hrm...{{5:2}} This changes things...{{0:4}}{{3:1:0000}}{{4:1:09CD}}Very well then!{{5:0}} I'm feeling charitable,\nso I'll let a few things spill.{{5:2}} This is just\nbetween us, understand.\n\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"{{5:2}}\n{{4:1:17CD}}I'm still in the process of deciphering\nthat one, so I don't suppose there's\nany harm in sharing it with you.\nThat's my life in a nutshell.{{5:0}} Days filled\nwith researching shrines and nights\nspent studying ancient texts.\nThat leaves no time to converse with\npassing strangers, so farewell.",
+      "tr": "{{3:1:0000}}Hım...{{5:2}} Bu işin rengini değiştirir...{{0:4}}{{3:1:0000}}{{4:1:09CD}}Pekala öyleyse!{{5:0}} Bugün cömertliğim üstümde,\nbir iki sırrı çıtlatayım bari.{{5:2}} Ama aramızda\nkalacak, anlaşıldı mı?\n\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"{{5:2}}\n{{4:1:17CD}}Bunu hala çözme aşamasındayım,\no yüzden seninle paylaşmamda bir\nsakınca yoktur herhalde.\nİşte hayatımın özeti bu.{{5:0}} Gündüzleri tapınak\naraştırmalarıyla, geceleriyse kadim metinleri\nincelemekle geçiyor.\nYoldan geçen yabancılarla çene çalmaya\nvaktim kalmıyor yani, hoşça kal."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0104}}I'm feeling charitable, so I'll let a few\nthings spill.{{5:2}} This is just between us,\nunderstand.\n{{3:1:0000}}\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"{{5:2}}\nI'm still in the process of deciphering\nthat one, so I don't suppose there's\nany harm in sharing it with you.\nThat's my life:{{5:0}} days spent researching\nshrines and nights filled with the study\nof ancient texts. {{5:1}}Back to work now...",
+      "tr": "{{3:1:0104}}Cömertliğim üstümde, o yüzden bir iki şeyi\nçıtlatacağım.{{5:2}} Aramızda kalacak ama,\nanlaşıldı mı?\n{{3:1:0000}}\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"{{5:2}}\nBunu hala çözme aşamasındayım,\no yüzden seninle paylaşmamda bir\nsakınca yoktur herhalde.\nHayatım bundan ibaret:{{5:0}} gündüzleri tapınak\naraştırmaları, geceleriyse kadim metin\nincelemeleri. {{5:1}}Neyse, iş başına..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Hrm...{{5:2}} This changes things...{{0:4}}{{3:1:0000}}{{4:1:09CD}}Very well then!{{5:0}} I'm feeling charitable,\nso I'll let a few things spill.{{5:2}} This is just\nbetween us, understand.\n\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"{{5:2}}\n{{4:1:17CD}}I'm still in the process of deciphering\nthat one, so I don't suppose there's\nany harm in sharing it with you.\nBut see here, there are far too many\ndangers lurking at this time of night for\nme to stand around discussing this.\nIf you want to rest in my bed, you may.{{5:0}}\nI tend to be far too engrossed in my\nwork to sleep...",
+      "tr": "{{3:1:0000}}Hım...{{5:2}} Bu işin rengini değiştirir...{{0:4}}{{3:1:0000}}{{4:1:09CD}}Pekala öyleyse!{{5:0}} Bugün cömertliğim üstümde,\nbir iki sırrı çıtlatayım bari.{{5:2}} Ama aramızda\nkalacak, anlaşıldı mı?\n\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"{{5:2}}\n{{4:1:17CD}}Bunu hala çözme aşamasındayım,\no yüzden seninle paylaşmamda bir\nsakınca yoktur herhalde.\nGelgelelim gecenin bu vaktinde dışarıda\npusu kurmuş onca tehlike varken dikilip\nbunu tartışacak değilim.\nİstersen yatağımda dinlenebilirsin.{{5:0}}\nBen işime dalmaktan pek uyuyamıyorum\nzaten..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Oh, it's you. {{5:0}}Can whatever it is wait?{{5:1}}\nI'm VERY busy deciphering these ancient\ntexts.{{1:4:060001000001}}",
+      "tr": "{{3:1:0000}}Ha, sen misin. {{5:0}}Ne diyeceksen bekleyemez mi?{{5:1}}\nŞu kadim metinleri çözmekle ÇOK\nmeşgulüm.{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0200}}{{4:1:0CCD}}For goodness' sake, can you not take\neven the broadest hint?{{5:1}} I'm busy!{{5:0}} These\nancient texts won't decipher themselves!\n{{3:1:0201}}Times like these make me long to be\nback in academia, where at least people\nunderstood the value of solitude...{{1:4:060001000001}}",
+      "tr": "{{3:1:0200}}{{4:1:0CCD}}Allah aşkına, bu kadar açık imadan bile\nanlamıyor musun?{{5:1}} Meşgulüm!{{5:0}} Bu kadim\nmetinler kendi kendine çözülmeyecek!\n{{3:1:0201}}Böyle zamanlarda akademi yıllarımı\nözlüyorum; orada insanlar en azından\nyalnızlığın kıymetini bilirdi...{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Unusually sensible of you. {{5:0}}But if you\nhave the wit to address me by my proper\ntitle, perhaps I shouldn't be so surprised.\nMy work keeps me far too busy to sleep,\nso you can rest in my bed over there if\nyou need.",
+      "tr": "{{3:1:0000}}Şaşırtıcı derecede düşüncelisin. {{5:0}}Gerçi bana\nuygun unvanımla hitap edecek kadar aklın\nvarsa buna pek şaşırmamalıyım.\nÇalışmalarım yüzünden uyumaya hiç vaktim\nolmuyor; ihtiyacın varsa şuradaki yatağımda\ndinlenebilirsin."
+    },
+    {
+      "label": "talk38",
+      "en": "{{0:2:5000}}{{3:1:0B00}}It's close... It HAS to be...{{0:4}}{{3:1:0B01}}Hmm, dawn is starting to break. {{5:0}}Time for another\nday of field research.{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Yakında... Yakınlarda OLMALI...{{0:4}}{{3:1:0B01}}Hım, şafak sökmeye başlıyor. {{5:0}}Yeni bir saha\naraştırması gününün vakti geldi.{{0:2:6400}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0004}}I only do fieldwork at shrines and ruins\nduring the day.{{5:1}} Why, you ask?{{0:4}}Hmm, could it have something to do\nwith the hordes of monsters roaming at\nnight? {{5:1}}What an ignoramus...",
+      "tr": "{{3:1:0004}}Tapınak ve harabelerdeki saha çalışmamı\nyalnızca gündüzleri yaparım.{{5:1}} Neden mi?{{0:4}}Hım, geceleri ortalıkta cirit atan canavar\nsürüleriyle bir ilgisi olabilir mi acaba? {{5:1}}Amma\nda cahilsin..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}{{4:1:0CCD}}You again?{{5:2}} What now?{{5:0}} You want to tag\nalong on my fieldwork?{{0:4}}Well, I suppose it might do you some\ngood to see an expert at work.{{5:0}} Just try\nto stay out of my way.",
+      "tr": "{{3:1:0000}}{{4:1:0CCD}}Yine mi sen?{{5:2}} Şimdi ne var?{{5:0}} Saha çalışmama\npeşimden takılmak mı istiyorsun?{{0:4}}Eh, bir uzmanı iş başında görmek sana da\niyi gelebilir sanırım.{{5:0}} Ayak altında dolaşma\nyeter."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}I don't mind a little rain, but the lightning\nin Hyrule is alarmingly attracted to\nanything metallic.\nNo, on days like this, it's best to shut\noneself in and wait for the rain to clear.{{0:4}}If you must go gallivanting across the\ncountryside, take care you don't get\nstruck, at least.",
+      "tr": "{{3:1:0000}}Biraz yağmurdan şikayetim yok ama Hyrule'daki\nyıldırımlar metal olan her şeye korkutucu\nderecede çekiliyor.\nHayır, böyle günlerde en iyisi içeri kapanıp\nyağmurun dinmesini beklemektir.{{0:4}}İlla kırlarda başıboş gezeceğim diyorsan\nen azından yıldırım çarpmamasına dikkat et."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0900}}Today's research trip is on hold.\nMy glasses are unfortunately metallic,\nso I must remain indoors at all costs!{{1:4:09000A000001}}",
+      "tr": "{{3:1:0900}}Bugünkü araştırma gezisi ertelendi.\nGözlüğüm maalesef metalden, bu yüzden ne\npahasına olursa olsun içeride kalmalıyım!{{1:4:09000A000001}}"
+    },
+    {
+      "label": "talk23",
+      "en": "Today's research trip is on hold.\n{{3:1:0900}}My glasses are unfortunately metallic...\nIn this weather, my life could be at risk!{{1:4:09000A000001}}",
+      "tr": "Bugünkü araştırma gezisi ertelendi.\n{{3:1:0900}}Gözlüğüm maalesef metalden...\nBu havada hayatım tehlikeye girebilir!{{1:4:09000A000001}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}{{4:1:0ACD}}I mustn't be outside right now!\nMy glasses are unfortunately metallic,\nso I must remain indoors at all costs!{{1:4:09000A000001}}",
+      "tr": "{{3:1:0000}}{{4:1:0ACD}}Şu an asla dışarıda olmamalıyım!\nGözlüğüm maalesef metalden, bu yüzden ne\npahasına olursa olsun içeride kalmalıyım!{{1:4:09000A000001}}"
+    },
+    {
+      "label": "0009",
+      "en": "What do you mean?",
+      "tr": "Ne demek istiyorsun?"
+    },
+    {
+      "label": "0010",
+      "en": "You're right.",
+      "tr": "Haklısın."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}Monsters roam these parts after nightfall.{{5:0}}\nIt's best to stay safely inside until dawn.",
+      "tr": "{{3:1:0000}}Hava karardıktan sonra buralarda canavarlar\ncirit atar.{{5:0}} Şafağa dek içeride güvende\nkalmak en iyisi."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}I only do fieldwork at shrines and ruins\nduring the day.{{5:1}} Why, you ask?{{0:4}}Hmm, could it have something to do\nwith the hordes of monsters roaming at\nnight? {{5:1}}What an ignoramus...",
+      "tr": "{{3:1:0000}}Tapınak ve harabelerdeki saha çalışmamı\nyalnızca gündüzleri yaparım.{{5:1}} Neden mi?{{0:4}}Hım, geceleri ortalıkta cirit atan canavar\nsürüleriyle bir ilgisi olabilir mi acaba? {{5:1}}Amma\nda cahilsin..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}I try not to set foot outside my hut when\nnight falls and monsters begin to roam\nthis area.\nJust because I'm a trained archaeologist\ndoesn't mean I have any skill with\na blade. Quite the opposite, in fact.",
+      "tr": "{{3:1:0000}}Gece çöküp canavarlar bu civarda kol\ngezmeye başladığında kulübemden dışarı\nadım atmamaya çalışırım.\nEğitimli bir arkeolog olmam kılıç kullanmayı\nbildiğim anlamına gelmez. Hatta tam aksine."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0B00}}Don't go spreading this around, but I've\nmade an interesting discovery in this\nancient text.\n\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"\nAfter cross-checking with a few other\nmanuscripts, I've realized something\nabout this {{0:3:0200}}cursed statue{{0:3:FFFF}}...\n{{3:1:0701}}It can only refer to a dreadful variety of\ndoll with the ability to influence one's\nbehavior!\n{{3:1:0000}}Ah, but my apologies.{{5:0}} I'm delving into\nmatters too terrifying for laymen.",
+      "tr": "{{3:1:0B00}}Sakın sağda solda yayma ama bu kadim\nmetinde çok ilginç bir keşif yaptım.\n\n\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"\nDiğer birkaç el yazmasıyla karşılaştırdıktan\nsonra şu {{0:3:0200}}lanetli heykel{{0:3:FFFF}} hakkında bir şey\nfark ettim...\n{{3:1:0701}}Bu ancak kişinin davranışlarını etkileme\ngücüne sahip korkunç türden bir bebeğe\nişaret ediyor olabilir!\n{{3:1:0000}}Ah, fakat bağışla.{{5:0}} Sıradan insanlar için\nfazla ürkütücü konulara daldım."
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0000}}\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"\n{{3:1:0B00}}I've been pondering the {{0:3:0200}}dark light{{0:3:FFFF}}\nmentioned here for some time, and I\nmust admit I'm stumped.\n{{3:1:0000}}Light can't be dark, obviously. Unless...{{5:2}}\nWhoops!{{5:1}} Can't go divulging my research\nbefore I publish, now, can I?",
+      "tr": "{{3:1:0000}}\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"\n{{3:1:0B00}}Bir süredir burada bahsedilen {{0:3:0200}}karanlık ışık{{0:3:FFFF}}\nüzerine kafa yoruyorum ve itiraf etmeliyim\nki çıkmaza girdim.\n{{3:1:0000}}Işık elbette karanlık olamaz. Yoksa...{{5:2}}\nHop!{{5:1}} Makalemi yayımlamadan önce\naraştırmamı ağzımdan kaçıramam, değil mi?"
+    },
+    {
+      "label": "Book00",
+      "en": "{{1:2}}\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"",
+      "tr": "{{1:2}}\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\""
+    },
+    {
+      "label": "Book01",
+      "en": "{{1:2}}There's a worn-looking book here.\nWould you like to read it?{{1:4:0B000C000001}}",
+      "tr": "{{1:2}}Burada yıpranmış bir kitap duruyor.\nOkumak ister misin?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "0011",
+      "en": "Read it.",
+      "tr": "Oku."
+    },
+    {
+      "label": "0012",
+      "en": "Leave it alone.",
+      "tr": "Dokunma."
+    },
+    {
+      "label": "talk32",
+      "en": "{{0:2:5000}}{{3:1:0B00}}\"When a dark light resides in the cursed\nstatue's eyes, pierce its gaze to purge\nthe seal from the shrine.\"{{5:1}}\nThe answer is here somewhere...{{5:0}}but what is it?{{1:4:000001000001}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}\"Lanetli heykelin gözlerinde karanlık bir ışık\nparladığında, bakışını delip geç ki tapınağın\nmührü çözülsün.\"{{5:1}}\nCevap buralarda bir yerde...{{5:0}} ama ne?{{1:4:000001000001}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{0:2:5000}}{{3:1:0B00}}A shrine? Here? But I hadn't completed my\ninquiry into the mystery of the ancient texts.{{0:4}}Hrm...{{5:2}} This must be what we in the archaeology\nprofession refer to as \"a stroke of luck.\"{{5:1}} Er, not\nthat I believe in any such thing...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Bir tapınak mı? Burada mı? Ama kadim\nmetinlerin gizemine dair incelememi henüz\ntamamlamamıştım bile.{{0:4}}Hım...{{5:2}} Biz arkeologların meslekte \"şans\neseri\" dediğimiz şey bu olmalı.{{5:1}} Şey, tabii\nböyle şeylere inandığımdan değil...{{0:2:6400}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0B00}}Huh.{{5:2}} The mystery deepens...{{0:4}}My only response can be to redouble\nmy efforts—now that the shrine is\nvisible—to solve the mystery at last!",
+      "tr": "{{3:1:0B00}} Allah Allah.{{5:2}} Gizem iyice derinleşiyor...{{0:4}}Tapınak artık görünür olduğuna göre bana\ndüşen tek şey çabalarımı ikiye katlayıp bu\ngizemi nihayet çözmektir!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}{{4:1:02CD}}You again... You certainly look pleased\nwith yourself.{{0:4}}But no matter. It's time I headed out for\nsome more shrine fieldwork. ",
+      "tr": "{{3:1:0000}}{{4:1:02CD}}Yine mi sen... Kendinden epey memnun\ngörünüyorsun doğrusu.{{0:4}}Neyse ne. Biraz daha tapınak saha\nçalışması için yola koyulma vaktim geldi."
+    },
+    {
+      "label": "near00",
+      "en": "What a mystery...",
+      "tr": "Ne büyük bir gizem..."
+    }
+  ]
+}

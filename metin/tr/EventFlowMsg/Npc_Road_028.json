@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_028.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0004}}Travelers can count on running into\nmonsters as reliably as they can count\non fire burning them up.",
+      "tr": "{{3:1:0004}}Gezginlerin canavarlara rastlaması,\nateşin yakması kadar kesindir."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0004}}But here's the thing about monsters:\nthey're only as scary as you think\nthey are.",
+      "tr": "{{3:1:0004}}Ama canavarlar hakkında bir şey\nsöyleyeyim: sadece senin sandığın\nkadar korkunçturlar."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:000C}}Being afraid of monsters is all in your\nhead. Mind over matter and all that!",
+      "tr": "{{3:1:000C}}Canavarlardan korkmak tamamen kafada\nbiter. İrade her şeydir!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:000C}}If we put our heads together as well as\nour muscles, we can stomp 'em flat!",
+      "tr": "{{3:1:000C}}Kaslarımız kadar aklımızı da\nbirleştirirsek onları dümdüz ederiz!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0010}}OK, I'll admit...{{5:0}}some monsters can be\npretty scary when they get serious. You\nreally helped me out of a jam!",
+      "tr": "{{3:1:0010}}Tamam, itiraf ediyorum...{{5:0}} bazı\ncanavarlar ciddileşince bayağı korkunç\noluyor. Beni zor durumdan kurtardın!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0010}}Guess I should take monsters a bit more\nseriously, huh?{{5:1}} I would have been a\ngoner had it not been for you!",
+      "tr": "{{3:1:0010}}Canavarları biraz daha ciddiye alsam\niyi olacak, ha?{{5:1}} Sen olmasaydın işim\nbitmişti!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}But I would have had the last laugh after\nall.{{5:1}} If these monsters tried eating me, I\nwould just break their teeth!",
+      "tr": "{{3:1:030C}}Ama son gülen yine ben olurdum.{{5:1}}\nBu canavarlar beni yemeye kalksa\ndişlerini kırardım!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}If only I could say to these monsters...{{5:1}}\n\"Hey, let's just soak in a nice hot spring\nand talk things out.\"",
+      "tr": "{{3:1:030C}}Keşke şu canavarlara...{{5:1}} \"Hey, gelin\ngüzel bir kaplıcaya girip konuşarak\nhalledelim\" diyebilseydim."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0224}}*huff...*\n{{5:0}}*huff...*\n{{5:0}}Ugh...",
+      "tr": "{{3:1:0224}}*of...*\n{{5:0}}*puf...*\n{{5:0}}Uf..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}Come 'n' get me...",
+      "tr": "{{3:1:020E}}Gel de al beni..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}Run!{{5:1}} We're no match for a {{0:3:0200}}Guardian{{0:3:FFFF}}!",
+      "tr": "{{3:1:041F}}Kaç!{{5:1}} Bir {{0:3:0200}}Muhafız'la{{0:3:FFFF}} baş edemeyiz!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0109}}This is for you.{{5:0}} Take it—it's yours now.",
+      "tr": "{{3:1:0109}}Bu senin için.{{5:0}} Al—artık senin."
+    },
+    {
+      "label": "Near00",
+      "en": "Ah, what a day...",
+      "tr": "Ah, ne güzel gün..."
+    },
+    {
+      "label": "Near01",
+      "en": "How's it going?",
+      "tr": "Nasıl gidiyor?"
+    },
+    {
+      "label": "Near02",
+      "en": "I love this time of day.",
+      "tr": "Günün bu saatini seviyorum."
+    },
+    {
+      "label": "Near03",
+      "en": "Good evening.",
+      "tr": "İyi akşamlar."
+    },
+    {
+      "label": "Near04",
+      "en": "I'm soaked through!",
+      "tr": "Sırılsıklam oldum!"
+    },
+    {
+      "label": "MSG_Orud_00",
+      "en": "{{3:1:010A}}Hi there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\n{{0:3:0200}}Goron City{{0:3:FFFF}}'s great—everyone should visit\nit at least once in their lives!{{5:1}} But even\nthe greatest cities have their problems...",
+      "tr": "{{3:1:010A}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\n{{0:3:0200}}Goron Şehri{{0:3:FFFF}} harikadır—herkes ömründe\nen az bir kez görmeli!{{5:1}} Ama en harika\nşehirlerin bile dertleri olur..."
+    },
+    {
+      "label": "MSG_Orud_00_1",
+      "en": "{{0:3:0200}}{{3:1:0102}}Goron City{{0:3:FFFF}}'s great—everyone should visit\nit at least once in their lives!{{5:1}} That's not\nto say it doesn't have problems...",
+      "tr": "{{0:3:0200}}{{3:1:0102}}Goron Şehri{{0:3:FFFF}} harikadır—herkes ömründe\nen az bir kez görmeli!{{5:1}} Tabii hiç derdi\nyok da diyemem..."
+    },
+    {
+      "label": "MSG_Orud_01",
+      "en": "{{3:1:010A}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\n{{0:3:0200}}Goron City {{0:3:FFFF}}is hot, but that's just the way\nwe like it! It's not a dry heat, though.\nIt's more a burn-you-to-a-crisp heat!\nBe sure to pack some {{0:3:0000}}fireproof lizards{{0:3:FFFF}}\nif you're planning a trip.",
+      "tr": "{{3:1:010A}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\n{{0:3:0200}}Goron Şehri{{0:3:FFFF}} sıcaktır ama biz öyle\nseveriz! Kuru sıcak değil yalnız.\nİnsanı kül eden cinsten bir sıcak!\nYola çıkmayı planlıyorsan yanına\n{{0:3:0000}}yanmaz kertenkele{{0:3:FFFF}} almayı unutma."
+    },
+    {
+      "label": "MSG_Orud_01_1",
+      "en": "{{0:3:0200}}{{3:1:0102}}{{0:3:FFFF}}The air in {{0:3:0200}}Goron City{{0:3:FFFF}} can burn you to\na crisp, so make sure you bring some\n{{0:3:0000}}fireproof lizards {{0:3:FFFF}}with you.",
+      "tr": "{{0:3:0200}}{{3:1:0102}}{{0:3:FFFF}}{{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}} havası insanı kül\nedebilir, o yüzden yanına mutlaka\n{{0:3:0000}}yanmaz kertenkele{{0:3:FFFF}} al."
+    },
+    {
+      "label": "MSG_Orud_02",
+      "en": "{{3:1:010A}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!{{5:0}} I'm a Goron,\nso the heat doesn't bother me.\nThe climbing trail for {{0:3:0200}}Death Mountain {{0:3:FFFF}}is\nto the north,{{5:0}} but it's so hot up there\nanyone who's not a Goron will burn up.",
+      "tr": "{{3:1:010A}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!{{5:0}} Goron olduğum için\nsıcak bana vız gelir.\n{{0:3:0200}}Ölüm Dağı'na{{0:3:FFFF}} tırmanış yolu kuzeyde,{{5:0}}\nama orası o kadar sıcak ki Goron\nolmayan herkes yanıp kül olur."
+    },
+    {
+      "label": "MSG_Orud_02_1",
+      "en": "{{0:3:0200}}{{3:1:010A}}{{0:3:FFFF}}The climbing trail for {{0:3:0200}}Death Mountain {{0:3:FFFF}}is\nto the north,{{5:0}} but it's so hot up there\nanyone who's not a Goron will burn up!",
+      "tr": "{{0:3:0200}}{{3:1:010A}}{{0:3:FFFF}}{{0:3:0200}}Ölüm Dağı'na{{0:3:FFFF}} tırmanış yolu kuzeyde,{{5:0}}\nama orası o kadar sıcak ki Goron\nolmayan herkes yanıp kül olur!"
+    },
+    {
+      "label": "MSG_Orud_03",
+      "en": "{{3:1:0002}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\nThese days, {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}is just a\ncreepy old ruin.{{5:1}} The treasure hunters\nwho sneak in there must be crazy!",
+      "tr": "{{3:1:0002}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\nŞu sıralar {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ürkütücü bir\nharabeden ibaret.{{5:1}} Oraya gizlice giren\nhazine avcıları deli olmalı!"
+    },
+    {
+      "label": "MSG_Orud_03_1",
+      "en": "{{3:1:0002}}These days, {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}is just a\ncreepy old ruin.{{5:1}} The treasure hunters\nwho sneak in there must be crazy!",
+      "tr": "{{3:1:0002}}Şu sıralar {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ürkütücü bir\nharabeden ibaret.{{5:1}} Oraya gizlice giren\nhazine avcıları deli olmalı!"
+    },
+    {
+      "label": "MSG_Orud_04",
+      "en": "{{3:1:010A}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\nThis heat is nothing to us Gorons,{{5:1}} but I\nguess it's pretty bad for a Hylian, huh?",
+      "tr": "{{3:1:010A}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\nBu sıcak biz Goronlar için hiçbir şey,{{5:1}}\nama bir Hylian için bayağı zordur, ha?"
+    },
+    {
+      "label": "MSG_Orud_04_1",
+      "en": "{{3:1:0102}}This heat is nothing to us Gorons,{{5:1}} but I\nguess it's pretty bad for a Hylian, huh?",
+      "tr": "{{3:1:0102}}Bu sıcak biz Goronlar için hiçbir şey,{{5:1}}\nama bir Hylian için bayağı zordur, ha?"
+    },
+    {
+      "label": "RetMSG_Orud_00",
+      "en": "{{3:1:010A}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\nIf you can't wrangle any fire-resistant\nclothes, you can get by with some\n{{0:3:0000}}fireproof elixirs{{0:3:FFFF}}.\nYou can make one by cooking a\n{{0:3:0000}}fireproof lizard {{0:3:FFFF}}with a...{{5:1}} With a, um...{{5:2}}\nOh, boy...with something else.",
+      "tr": "{{3:1:010A}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\nAteşe dayanıklı kıyafet bulamazsan\n{{0:3:0000}}yanmaz iksirlerle{{0:3:FFFF}} idare edebilirsin.\n\nBir {{0:3:0000}}yanmaz kertenkeleyi{{0:3:FFFF}}...{{5:1}} bir, şeyle...{{5:2}}\nAman... başka bir şeyle pişirerek\nyapabilirsin."
+    },
+    {
+      "label": "RetMSG_Orud_00_1",
+      "en": "{{3:1:0102}}If you can't wrangle any fire-resistant\nclothes, you can get by with some\n{{0:3:0000}}fireproof elixirs{{0:3:FFFF}}.\nYou can make one by cooking a\n{{0:3:0000}}fireproof lizard {{0:3:FFFF}}with a...{{5:1}}with a, um...{{5:2}}\nOh, boy...with something else.",
+      "tr": "{{3:1:0102}}Ateşe dayanıklı kıyafet bulamazsan\n{{0:3:0000}}yanmaz iksirlerle{{0:3:FFFF}} idare edebilirsin.\n\nBir {{0:3:0000}}yanmaz kertenkeleyi{{0:3:FFFF}}...{{5:1}} bir, şeyle...{{5:2}}\nAman... başka bir şeyle pişirerek\nyapabilirsin."
+    },
+    {
+      "label": "RetMSG_Orud_01",
+      "en": "{{3:1:0002}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\n{{0:3:0200}}Hyrule Castle {{0:3:FFFF}}and {{0:3:0200}}Death Mountain{{0:3:FFFF}}...{{5:1}}\nThe roads around here can get pretty\ndangerous for travelers.",
+      "tr": "{{3:1:0002}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\n{{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} ve {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}}...{{5:1}}\nBuralardaki yollar gezginler için\nbayağı tehlikeli olabiliyor."
+    },
+    {
+      "label": "RetMSG_Orud_01_1",
+      "en": "{{0:3:0200}}{{3:1:0004}}Hyrule Castle {{0:3:FFFF}}and {{0:3:0200}}Death Mountain{{0:3:FFFF}}...{{5:1}}\nThe roads around here can get pretty\ndangerous for travelers!",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Hyrule Kalesi{{0:3:FFFF}} ve {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}}...{{5:1}}\nBuralardaki yollar gezginler için\nbayağı tehlikeli olabiliyor!"
+    },
+    {
+      "label": "RetMSG_Orud_02",
+      "en": "{{3:1:010A}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\nThere's a noticeable difference in the\nheat to the east and west of this\ndividing line.\nIf you go as far as the {{0:3:0200}}Woodland Stable{{0:3:FFFF}},\nit's just too chilly for us Gorons!",
+      "tr": "{{3:1:010A}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\nBu sınırın doğusu ile batısı arasında\nsıcaklık farkı bariz hissediliyor.\n\n{{0:3:0200}}Ormanlık Ahırı'na{{0:3:FFFF}} kadar gidersen\nbiz Goronlar için fazla serin kalıyor!"
+    },
+    {
+      "label": "RetMSG_Orud_02_1",
+      "en": "{{3:1:0102}}There's a noticeable difference in the\nheat to the east and west of this dividing\nline.\nIf you go as far as the {{0:3:0200}}Woodland Stable{{0:3:FFFF}},\nit's just too chilly for us Gorons!",
+      "tr": "{{3:1:0102}}Bu sınırın doğusu ile batısı arasında\nsıcaklık farkı bariz hissediliyor.\n\n{{0:3:0200}}Ormanlık Ahırı'na{{0:3:FFFF}} kadar gidersen\nbiz Goronlar için fazla serin kalıyor!"
+    },
+    {
+      "label": "RetMSG_Orud_03",
+      "en": "{{3:1:0510}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!{{5:1}} And I actually\nhave a bit of a problem...\nWe've had fewer visitors to the\nGoron Hot Springs recently,{{5:0}} and it's all\nthanks to that sweltering, ugly thing!",
+      "tr": "{{3:1:0510}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!{{5:1}} Aslında küçük bir\nsorunum var...\nSon zamanlarda Goron Kaplıcaları'na\ndaha az ziyaretçi geliyor,{{5:0}} hepsi de o\nkavurucu, çirkin şey yüzünden!"
+    },
+    {
+      "label": "RetMSG_Orud_03_1",
+      "en": "{{3:1:0510}}We've had fewer visitors to the\n{{0:3:0200}}Goron Hot Springs{{0:3:FFFF}} recently,{{5:0}} and it's all\nthanks to that sweltering, ugly thing!",
+      "tr": "{{3:1:0510}}Son zamanlarda {{0:3:0200}}Goron Kaplıcaları'na{{0:3:FFFF}}\ndaha az ziyaretçi geliyor,{{5:0}} hepsi de o\nkavurucu, çirkin şey yüzünden!"
+    },
+    {
+      "label": "RetMSG_Orud_04",
+      "en": "{{3:1:0104}}Hey there!{{5:0}} I'm Boldon,{{0:3:0200}} Goron City{{0:3:FFFF}}'s\nambassador of tourism!\n\n{{3:1:011A}}Hah... {{5:0}}Goron Hot Springs just soothe\nthe soul.{{5:1}} Try them out for yourself.\nTurn south when you hit {{0:3:0200}}Goron City{{0:3:FFFF}}.",
+      "tr": "{{3:1:0104}}Selam!{{5:0}} Ben Boldon, {{0:3:0200}}Goron Şehri'nin{{0:3:FFFF}}\nturizm elçisiyim!\n\n{{3:1:011A}}Hah...{{5:0}} Goron Kaplıcaları ruhu dinlendirir.{{5:1}}\nKendin dene. {{0:3:0200}}Goron Şehri'ne{{0:3:FFFF}} varınca\ngüneye dön."
+    },
+    {
+      "label": "RetMSG_Orud_04_1",
+      "en": "{{3:1:011A}}♪Aaah...♪ {{5:0}}{{0:3:0200}}Goron Hot Springs{{0:3:FFFF}} soothe\nthe soul.{{5:1}} Try them out for yourself.\nTurn south when you hit {{0:3:0200}}Goron City{{0:3:FFFF}}.",
+      "tr": "{{3:1:011A}}♪Aaah...♪{{5:0}} {{0:3:0200}}Goron Kaplıcaları{{0:3:FFFF}} ruhu\ndinlendirir.{{5:1}} Kendin dene. {{0:3:0200}}Goron\nŞehri'ne{{0:3:FFFF}} varınca güneye dön."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0102}}If you're going somewhere hot, it's a\ngood idea to bring some {{0:3:0000}}fireproof elixirs{{0:3:FFFF}}.{{5:1}}\n\nYou can make them by cooking a\n{{0:3:0000}}fireproof lizard {{0:3:FFFF}}with a, um...{{5:1}}with a...{{5:2}}\nOh, um...with something else.",
+      "tr": "{{3:1:0102}}Sıcak bir yere gidiyorsan yanına\n{{0:3:0000}}yanmaz iksir{{0:3:FFFF}} alman iyi olur.{{5:1}}\n\nBir {{0:3:0000}}yanmaz kertenkeleyi{{0:3:FFFF}} bir, şeyle...{{5:1}}\nbir...{{5:2}} Ah, şey... başka bir şeyle\npişirerek yapabilirsin."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0010}}If there's one thing we Gorons just can't\ndeal with, it's heavy rain and snow.{{5:1}} Or\nregular rain! Just any rain, really.",
+      "tr": "{{3:1:0010}}Biz Goronların hiç anlaşamadığı bir şey\nvarsa o da sağanak yağmur ve kardır.{{5:1}}\nYa da normal yağmur! Her türlü yağmur."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0004}}We may look intimidating, but us Gorons\nare a friendly bunch once you get to\nknow us!",
+      "tr": "{{3:1:0004}}Göz korkutucu görünebiliriz ama biz\nGoronlar tanıyınca çok cana yakınızdır!"
+    }
+  ]
+}

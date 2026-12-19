@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/Npc_OasisStep_A.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{0:2:7D00}}{{3:1:0800}}Halt! {{0:2:6400}}\n\n\nUnless you have permission, you'll stay\nright there!{{5:0}} I don't care who you are!",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}Dur! {{0:2:6400}}\n\n\nİznin yoksa olduğun yerde kal!{{5:0}}\nKim olduğun umurumda değil!"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:000E}}You must be pretty special to have\ngotten permission from the {{0:3:0200}}chief{{0:3:FFFF}}.",
+      "tr": "{{3:1:000E}}{{0:3:0200}}Şeften{{0:3:FFFF}} izin alabildiğine göre epey\nözel biri olmalısın."
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "Looks good on you...",
+      "tr": "Sana yakışmış..."
+    }
+  ]
+}

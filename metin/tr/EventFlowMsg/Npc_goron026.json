@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_goron026.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{4:1:01CD}}Stay at my inn, friend!",
+      "tr": "{{4:1:01CD}}Hanımda kal dostum!"
+    },
+    {
+      "label": "0000",
+      "en": "Will do!",
+      "tr": "Olur!"
+    },
+    {
+      "label": "0001",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0002",
+      "en": "See ya.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0003",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}A traveler! Perfect!{{5:2}} Hey, why don'tcha\nstay here and rest your weary head?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Bir gezgin! Harika!{{5:2}} Hey, neden burada\nkalıp yorgunluğunu atmıyorsun?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0600}}Don't forget to rest now and then!",
+      "tr": "{{3:1:0600}}Arada bir dinlenmeyi ihmal etme!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}This is the distinguished Goron\nestablishment, {{0:3:0200}}Rollin' Inn{{0:3:FFFF}}!",
+      "tr": "{{3:1:0700}}Burası seçkin Goron mekanı\n{{0:3:0200}}Yuvarlanan Han{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}See that! What a lovely view of\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}!\n\n{{3:1:0900}}Er...that's what I'd like to say, anyway.\nBut {{0:3:0200}}Boss{{0:3:FFFF}}'s house is kinda in the way.",
+      "tr": "{{3:1:0000}}Şuna bir bak! Ne şahane bir\n{{0:3:0200}}Ölüm Dağı{{0:3:FFFF}} manzarası!\n\n{{3:1:0900}}Şey... öyle demek isterdim tabii.\nAma {{0:3:0200}}Patron'un{{0:3:FFFF}} evi biraz önünü kapatıyor."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0700}}But to make up for that, I can offer you\na mostly pain-free massage session.\nYou'll feel as loose as gravel afterward!\n{{3:1:0000}}Yep, I think you should definitely\nstay here, friend!",
+      "tr": "{{3:1:0700}}Ama bunu telafi etmek için sana neredeyse\nhiç acıtmayan bir masaj seansı sunabilirim.\nSonrasında pamuk gibi olacaksın!\n{{3:1:0000}}Evet, bence kesinlikle burada\nkalmalısın dostum!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0700}}Perfect! {{5:0}}Thanks, brother!",
+      "tr": "{{3:1:0700}}Şahane! {{5:0}}Sağ ol kardeşim!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0003}}{{0:2:7D00}}HEY! {{5:0}}We've got a customer\ncomin' through!{{0:2:6400}}",
+      "tr": "{{3:1:0003}}{{0:2:7D00}}HEY! {{5:0}}İçeri müşteri\ngeliyor!{{0:2:6400}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}A traveler! Perfect!{{5:2}} Hey, did ya notice\nthat the {{0:3:0200}}magma bombs{{0:3:FFFF}} have stopped\nfallin' from the sky?{{1:10:030001CD}}",
+      "tr": "{{3:1:0000}}Bir gezgin! Harika!{{5:2}} Hey, gökten\n{{0:3:0200}}magma bombalarının{{0:3:FFFF}} yağmayı kestiğini\nfark ettin mi?{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B00}}And that means...{{5:2}} Well, hordes of tourists\nshould start rollin' in soon, {{5:0}}which means\nbusiness is set to explode!\n{{3:1:0109}}I'll be busy as a rollin' stone in no time!{{5:2}}\nIf you're itchin' for a massage without\na reservation...{{5:0}}now's your last chance!\n{{3:1:0000}}So how about it? Why don'tcha stay here\nand rest your weary head?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0B00}}Bu da demek oluyor ki...{{5:2}} Yakında buraya\nakın akın turist yuvarlanacak, {{5:0}}yani\nişler patlayacak!\n{{3:1:0109}}Yakında başımı kaşıyacak vaktim kalmaz!{{5:2}}\nRandevusuz masaj yaptırmak istiyorsan...{{5:0}}\nson şansın bu!\n{{3:1:0000}}Ne dersin bakalım? Burada kalıp\nyorgunluğunu atmak ister misin?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0102}}{{0:2:7D00}}Gotcha covered, buddy!{{5:0}}{{0:2:6400}}",
+      "tr": "{{3:1:0102}}{{0:2:7D00}}İşin bende dostum!{{5:0}}{{0:2:6400}}"
+    }
+  ]
+}

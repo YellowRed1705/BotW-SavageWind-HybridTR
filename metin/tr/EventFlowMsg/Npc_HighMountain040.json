@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain040.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Urgh...",
+      "tr": "Öf..."
+    },
+    {
+      "label": "near01",
+      "en": "*sigh*",
+      "tr": "*of*"
+    },
+    {
+      "label": "0000",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0003",
+      "en": "OK, sure.",
+      "tr": "Tamam, olur."
+    },
+    {
+      "label": "0004",
+      "en": "No way.",
+      "tr": "Asla."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Hey there.{{5:0}} Mornin'...",
+      "tr": "{{3:1:0000}}Selam.{{5:0}} Günaydın..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Hey there.{{5:0}} Good day...",
+      "tr": "{{3:1:0000}}Selam.{{5:0}} İyi günler..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Hey there.{{5:0}} Good evenin'...",
+      "tr": "{{3:1:0000}}Selam.{{5:0}} İyi akşamlar..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Great...{{5:0}} And now it's raining...",
+      "tr": "{{3:1:0000}}Harika...{{5:0}} Bir de yağmur başladı..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}So are you staying in Rito Village too?{{1:4:000001000002}}",
+      "tr": "{{3:1:0001}}Sen de mi Rito Köyü'nde kalıyorsun?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0109}}I see. Nice to meet a fellow admirer.",
+      "tr": "{{3:1:0109}}Anladım. Buranın başka bir hayranıyla\ntanışmak güzel."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0414}}Oh...{{5:0}} You're not?{{5:2}}\nWell, never mind.",
+      "tr": "{{3:1:0414}}Aa...{{5:0}} Kalmıyor musun?{{5:2}}\nPeki, boş ver."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}I always liked the simple nature of this\nvillage.\n\n{{3:1:0310}}Although, I'm starting to regret choosing\nit as my honeymoon destination...\n\n{{3:1:0601}}It's really cold here and there's not much\nto do, so my {{0:3:0200}}wife {{0:3:FFFF}}is complaining nonstop.\nShe won't even talk to me right now.",
+      "tr": "{{3:1:0001}}Bu köyün sade doğasını hep sevmişimdir.\n\n\n{{3:1:0310}}Gerçi balayı yeri olarak burayı seçtiğime\npişman olmaya başladım...\n\n{{3:1:0601}}Burası buz gibi ve yapacak pek bir şey yok,\n{{0:3:0200}}karım{{0:3:FFFF}} durmadan söyleniyor. Şu an benimle\nkonuşmuyor bile."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Sure, see you around.",
+      "tr": "{{3:1:0000}}Peki, görüşürüz."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0109}}Hey.{{5:0}} You sure look energetic.\nAren't you cold?",
+      "tr": "{{3:1:0109}}Hey.{{5:0}} Epey enerjik görünüyorsun.\nÜşümüyor musun?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0322}}*yawn*{{5:0}}\nHowdy.",
+      "tr": "{{3:1:0322}}*esner*{{5:0}}\nSelam."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}I'm here on my honeymoon. My {{0:3:0200}}wife {{0:3:FFFF}}is\ngiving me the silent treatment. She hates\nit here.",
+      "tr": "{{3:1:0001}}Balayı için buradayım. {{0:3:0200}}Karım{{0:3:FFFF}} bana küs,\nhiç konuşmuyor. Buradan nefret ediyor."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0900}}Oh, man.{{5:2}} If this doesn't work, she's\ngoing to divorce me for sure!",
+      "tr": "{{3:1:0900}}Ah dostum.{{5:2}} Bu da işe yaramazsa benden\nkesin boşanacak!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0413}}That unmistakable, slightly acrid scent...{{5:2}}\nYou have some{{0:3:0200}}{{5:0}}{{0:3:FFFF}} {{0:3:0200}}flint {{0:3:FFFF}}on you, don't you?",
+      "tr": "{{3:1:0413}}O benzersiz, hafif keskin koku...{{5:2}}\nÜstünde biraz{{0:3:0200}}{{5:0}}{{0:3:FFFF}} {{0:3:0200}}çakmak taşı{{0:3:FFFF}} var, değil mi?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0700}}Th-{{5:0}}thanks!{{5:2}} As promised, here's your\npayment.",
+      "tr": "{{3:1:0700}}T-{{5:0}}teşekkürler!{{5:2}} Söz verdiğim gibi,\nişte paran."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}Thanks for selling me some {{0:3:0200}}flint{{0:3:FFFF}}.\n\n\nI'll bake some more apples,{{0:3:0200}} {{0:3:FFFF}}so keep\nbringing me {{0:3:0200}}flint{{0:3:FFFF}}.\n\n{{3:1:0109}}She...{{5:0}}has a weird obsession with\n{{0:3:0200}}baked apples{{0:3:FFFF}}.\n\n{{3:1:0001}}I fear that's the only thing keeping her\nfrom filing for divorce.",
+      "tr": "{{3:1:0001}}Bana {{0:3:0200}}çakmak taşı{{0:3:FFFF}} sattığın için sağ ol.\n\n\nBiraz daha elma pişireceğim,{{0:3:0200}} {{0:3:FFFF}}o yüzden\nbana {{0:3:0200}}çakmak taşı{{0:3:FFFF}} getirmeye devam et.\n\n{{3:1:0109}}Onun...{{5:0}} {{0:3:0200}}fırınlanmış elmaya{{0:3:FFFF}} tuhaf bir\ntakıntısı var.\n\n{{3:1:0001}}Korkarım boşanma davası açmasını engelleyen\ntek şey bu."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Can you sell me {{0:3:0200}}a piece{{0:3:FFFF}}?{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Bana {{0:3:0200}}bir tane{{0:3:FFFF}} satabilir misin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Can you sell me {{0:3:0200}}five {{0:3:FFFF}}of those?{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Bana ondan {{0:3:0200}}beş tane{{0:3:FFFF}} satabilir misin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}Can you sell me {{0:3:0200}}10 {{0:3:FFFF}}of those?{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Bana ondan {{0:3:0200}}10 tane{{0:3:FFFF}} satabilir misin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Can you sell me {{0:3:0200}}30 {{0:3:FFFF}}of those?{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Bana ondan {{0:3:0200}}30 tane{{0:3:FFFF}} satabilir misin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}Can you sell me {{0:3:0200}}50 {{0:3:FFFF}}of those?{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Bana ondan {{0:3:0200}}50 tane{{0:3:FFFF}} satabilir misin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}Can you sell me {{0:3:0200}}100 {{0:3:FFFF}}of those?{{1:4:030004000001}}",
+      "tr": "{{3:1:0001}}Bana ondan {{0:3:0200}}100 tane{{0:3:FFFF}} satabilir misin?{{1:4:030004000001}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}I still need to make more {{0:3:0200}}baked apples{{0:3:FFFF}} to\nkeep my wife happy, so please bring me\nmore {{0:3:0200}}flint{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Karımın keyfini yerine getirmek için daha\nfazla {{0:3:0200}}fırınlanmış elma{{0:3:FFFF}} yapmalıyım, lütfen\nbana daha fazla {{0:3:0200}}çakmak taşı{{0:3:FFFF}} getir!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0601}}I need to make some {{0:3:0200}}baked apples {{0:3:FFFF}}to\nkeep my wife happy...\n\n{{3:1:0300}}But I don't have any {{0:3:0200}}flint {{0:3:FFFF}}to start a fire...",
+      "tr": "{{3:1:0601}}Karımı mutlu etmek için biraz {{0:3:0200}}fırınlanmış\nelma{{0:3:FFFF}} yapmam gerek...\n\n{{3:1:0300}}Ama ateş yakacak hiç {{0:3:0200}}çakmak taşım{{0:3:FFFF}} yok..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0701}}A-{{5:0}}all right!{{5:2}} Now I can make some\n{{0:3:0200}}baked apples{{0:3:FFFF}}.",
+      "tr": "{{3:1:0701}}T-{{5:0}}tamamdır!{{5:2}} Artık biraz {{0:3:0200}}fırınlanmış\nelma{{0:3:FFFF}} yapabilirim."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}Bring me a few, and I'll reimburse you.{{5:0}}\nThanks, friend.",
+      "tr": "{{3:1:0001}}Birkaç tane getir, parasını öderim.{{5:0}}\nSağ ol, dostum."
+    },
+    {
+      "label": "talk30",
+      "en": "{{4:1:0ACD}}{{3:1:0001}}U-urgh...",
+      "tr": "{{4:1:0ACD}}{{3:1:0001}}Ö-öf..."
+    }
+  ]
+}

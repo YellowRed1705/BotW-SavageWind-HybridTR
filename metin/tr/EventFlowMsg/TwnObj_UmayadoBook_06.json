@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/TwnObj_UmayadoBook_06.msbt",
+  "entries": [
+    {
+      "label": "BookFirst",
+      "en": "{{1:2}}Super Rumor Mill EX: Volume 1{{1:4:000001000001}}",
+      "tr": "{{1:2}}Süper Söylenti Dergisi EX: 1. Sayı{{1:4:000001000001}}"
+    },
+    {
+      "label": "Book00",
+      "en": "{{1:2}}Traysi here! Awake or asleep, my quest\nfor juicy rumors never rests! EVER.\nDoesn't everyone gossip in their sleep?\nToday I've got a hot rumor fresh from the\nmill that is...wait for it...an EXCLUSIVE!\nAnd that special topic is...\n{{0:2:7D00}}the mysterious Korok Mask!{{0:2:6400}}\n\n\nThey say if you pour enough love into an\nobject, a spirit will inhabit it. Something\nthat creepy's just gotta be true!\nAnd apparently, this Korok Mask really\nis inhabited by a spirit!\n\nIf you wear it, it supposedly shakes\nand makes adorably weird noises\nevery now and then.\nMaybe it does that to tell you when\nfriends are nearby and you can't\nsee them? Who knows!\nSome say the treasure chest containing\nthis mask is hidden {{0:3:0000}}in a tree hollow in a\nforest that makes people lose their way{{0:3:FFFF}}.\nHmm, sounds like a tough place to find\nsomething! Luckily, word has it there's a\nconvenient trick for finding your way...\nTraysi's Recommendation: ★★★★★",
+      "tr": "{{1:2}}Ben Traysi! Uyanıkken de uyurken de\ndedikodu peşindeki arayışım hiç durmaz!\nASLA. Herkes uykusunda dedikodu yapmaz mı?\nBugün fırından yeni çıkmış, capcanlı bir\nsöylentim var... Hazır olun... ÇOK ÖZEL!\nVe günümüzün özel konusu...\n{{0:2:7D00}}Gizemli Korok Maskesi!{{0:2:6400}}\n\n\nDerler ki bir eşyaya yeterince sevgi\nverirseniz içine bir ruh yerleşirmiş.\nBu kadar ürpertici bir şey kesin doğrudur!\nGörünüşe göre bu Korok Maskesi'nin\niçinde de gerçekten bir ruh yaşıyormuş!\n\nOnu taktığınızda arada bir sallanıp\nsevimli ama tuhaf sesler çıkardığı\nsöyleniyor.\nBelki de bunu, göremediğiniz dostlar\nyakınınızdayken size haber vermek için\nyapıyordur? Kim bilir!\nBazıları bu maskeyi barındıran hazine\nsandığının {{0:3:0000}}insanların yolunu kaybettiği\nbir ormandaki ağaç kovuğunda{{0:3:FFFF}} saklı olduğunu\nsöylüyor.\nHım, bir şey bulmak için epey zorlu bir\nyer gibi! Neyse ki yolunuzu bulmanın\npratik bir püf noktası varmış...\nTraysi'nin Tavsiyesi: ★★★★★"
+    },
+    {
+      "label": "0000",
+      "en": "Read.",
+      "tr": "Oku."
+    },
+    {
+      "label": "0001",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    }
+  ]
+}

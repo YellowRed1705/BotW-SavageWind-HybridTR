@@ -1,0 +1,190 @@
+{
+  "file": "EventFlowMsg/Gerudo_Ch_FindingValetta.msbt",
+  "entries": [
+    {
+      "label": "Oasis042_talk00",
+      "en": "{{3:1:0014}}Whuh...{{5:0}} Whah...{{5:0}}\n{{3:1:0A14}}{{0:2:7D00}}WHAAAAT?!{{5:2}}{{0:2:6400}}\nBarta didn't come back AGAIN?",
+      "tr": "{{3:1:0014}}N-ne...{{5:0}} N-ne...{{5:0}}\n{{3:1:0A14}}{{0:2:7D00}}NEEEEE?!{{5:2}}{{0:2:6400}}\nBarta YİNE mi dönmedi?"
+    },
+    {
+      "label": "Oasis042_talk01",
+      "en": "{{3:1:0004}}I'm afraid this time she went to \ninvestigate the {{0:3:0200}}leviathan bones {{0:3:FFFF}}in the\nsouthwest...",
+      "tr": "{{3:1:0004}}Korkarım bu sefer güneybatıdaki\n{{0:3:0200}}leviathan kemiklerini{{0:3:FFFF}} incelemeye gitti..."
+    },
+    {
+      "label": "Oasis042_talk04",
+      "en": "{{3:1:0004}}I... I tried to stop her...",
+      "tr": "{{3:1:0004}}Ben... Onu durdurmaya çalıştım..."
+    },
+    {
+      "label": "Oasis042_talk05",
+      "en": "{{3:1:0800}}But obviously it didn't work because\nshe's not here!",
+      "tr": "{{3:1:0800}}Belli ki işe yaramamış çünkü burada\ndeğil!"
+    },
+    {
+      "label": "Oasis042_talk12",
+      "en": "{{3:1:0B00}}Well, yeah...{{5:2}}\n\n\n{{3:1:0000}}But... Everyone knows that area is the\ndomain of the {{0:3:0200}}Molduga{{0:3:FFFF}}, so who would\nfigure she'd even go close to there?",
+      "tr": "{{3:1:0B00}}Yani, evet...{{5:2}}\n\n\n{{3:1:0000}}Ama... Orasının {{0:3:0200}}Molduga{{0:3:FFFF}} bölgesi\nolduğunu herkes bilir, oraya yaklaşacağı\nkimin aklına gelirdi ki?"
+    },
+    {
+      "label": "Oasis042_talk06",
+      "en": "{{3:1:0004}}Yes, nobody would dare! And not only\nthat, but it's an {{0:3:0200}}extremely hot zone{{0:3:FFFF}}, so\nwe wouldn't last long there in our gear...",
+      "tr": "{{3:1:0004}}Evet, kimse cesaret edemez! Üstelik\n{{0:3:0200}}aşırı sıcak bir bölge{{0:3:FFFF}}, bizim teçhizatla\norada uzun süre dayanamayız..."
+    },
+    {
+      "label": "Oasis042_talk07",
+      "en": "{{3:1:0214}}You... {{5:2}}\n\n\n{{3:1:081F}}You {{0:2:7D00}}IDIOTS!{{0:2:6400}}{{5:2}} \n\n\n{{3:1:0000}}That scatterbrain wouldn't even realize\nshe was walking into danger! I mean,\nyou know that, right?!\n{{3:1:0800}}Why, it was just the other day she ran\noff and got captured by the Yiga!",
+      "tr": "{{3:1:0214}}Sizi... {{5:2}}\n\n\n{{3:1:081F}}Sizi {{0:2:7D00}}AHMAKLAR!{{0:2:6400}}{{5:2}}\n\n\n{{3:1:0000}}O akılsız tehlikeye yürüdüğünün farkına\nbile varmaz! Bunu biliyorsunuz, değil mi?!\n\n{{3:1:0800}}Daha geçen gün kaçıp Yiga'lara\nyakalandı!"
+    },
+    {
+      "label": "Oasis042_talk09",
+      "en": "{{3:1:0900}}Ugh... I guess Barta will be Barta, and\nyou all aren't going to change...{{5:2}}\n\nBut still, why does she have to go and\nget in trouble like this all the time...",
+      "tr": "{{3:1:0900}}Ah... Barta bildiğimiz Barta, siz de hiç\ndeğişmeyeceksiniz...{{5:2}}\n\nYine de niye hep böyle başını derde\nsokmak zorunda..."
+    },
+    {
+      "label": "Oasis042_talk10",
+      "en": "{{3:1:0900}}Ahhh... What do I do... Poor Barta is\nin trouble again...",
+      "tr": "{{3:1:0900}}Ahhh... Ne yapacağım... Zavallı Barta'nın\nbaşı yine dertte..."
+    },
+    {
+      "label": "Oasis042_talk11",
+      "en": "{{3:1:0B00}}What do I do about Barta?\nDo I say something? Or nothing...",
+      "tr": "{{3:1:0B00}}Barta için ne yapsam?\nBir şey mi söylesem? Yoksa sussam mı..."
+    },
+    {
+      "label": "Oasis042_talk08",
+      "en": "{{3:1:0900}}I've had it up to here with you lot!\nYou're walking embarrassments!\nAnd now Barta has gone missing...{{5:2}}\nIf the chief finds out, what do you think\nshe's going to say? \n\n{{0:3:0300}}{{0:2:5000}}Must do something before we get found out...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0900}}Sizden gına geldi artık!\nYürüyen utanç kaynaklarısınız!\nŞimdi de Barta kayboldu...{{5:2}}\nŞef bunu öğrenirse ne der sanıyorsunuz?\n\n\n{{0:3:0300}}{{0:2:5000}}Duyulmadan bir şeyler yapmalıyız...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0900}}I guess I can't sit on this any longer... \n\n\nThere's a rumor that a fairy lives in the\n{{0:3:0200}}leviathan bones {{0:3:FFFF}}southwest of town...\n\nI thought it was something that Barta\nmight be interested in...{{5:2}}\n\nBut that area is also known as the home\nof the {{0:3:0200}}Molduga{{0:3:FFFF}}... \n\nGoing there alone would be \nunthinkable...",
+      "tr": "{{3:1:0900}}Artık bunu daha fazla saklayamam...\n\n\nKasabanın güneybatısındaki {{0:3:0200}}leviathan\nkemiklerinin{{0:3:FFFF}} orada bir peri yaşadığına\ndair söylenti var...\nBarta'nın ilgisini çekebileceğini\ndüşünmüştüm...{{5:2}}\n\nAma orası aynı zamanda {{0:3:0200}}Molduga'ların{{0:3:FFFF}}\nyurdu olarak bilinir...\n\nTek başına oraya gitmek akıl karı\ndeğil..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0900}}Great, now my senior officer Liana is\nsteamed at me... Well, as she should be,\nI guess...\nI got in trouble over something related to\nBarta with our {{0:3:0200}}squad leader,{{0:3:FFFF}} {{0:3:0200}}Teake{{0:3:FFFF}},\nbefore as well, and she was really mad...\n{{3:1:0000}}But I did kind of try to sort of stop her, \nyou know!\n\nI told her it was a {{0:3:0200}}region of extreme heat{{0:3:FFFF}}\nand that she should equip herself\nappropriately if she was going there...{{1:10:040001CD}}",
+      "tr": "{{3:1:0900}}Harika, şimdi de kıdemli subayım Liana\nbana küplere bindi... Gerçi haklı sayılır...\n\nDaha önce de Barta yüzünden {{0:3:0200}}bölük\nkomutanımız{{0:3:FFFF}} {{0:3:0200}}Teake{{0:3:FFFF}} ile başım derde\ngirmişti, çok öfkelenmişti...\n{{3:1:0000}}Ama onu az çok durdurmaya çalıştım\nyani!\n\nOrasının {{0:3:0200}}aşırı sıcak bir bölge{{0:3:FFFF}} olduğunu,\ngidecekse uygun teçhizat kuşanması\ngerektiğini söyledim...{{1:10:040001CD}}"
+    },
+    {
+      "label": "0004",
+      "en": "Try harder next time...",
+      "tr": "Bir dahakine daha çok çabala..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0A01}}ARGH!",
+      "tr": "{{3:1:0A01}}ÖFF!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}Oh! What a courageous vai! I heard\nfrom Barta! She said you found her!\n\nI told her you were as dependable as a\nChampion!{{3:1:0009}} If you were a Gerudo vai,\nI'd want you in my troop!\nAnyway, close one, huh? Looks like I got\nout of this without getting chewed out by\nour troop leader!\n{{3:1:0700}}You must be worn out, right? Here, take\nthis as thanks! Buy yourself something\nnice in the market!",
+      "tr": "{{3:1:0700}}Ah! Ne cesur bir vai! Barta'dan duydum!\nOnu sen bulmuşsun!\n\nOna senin bir Şampiyon kadar güvenilir\nolduğunu söylemiştim!{{3:1:0009}} Gerudo vai olsaydın\nseni bölüğümde isterdim!\nNeyse, ucuz atlattık ha? Görünen o ki\nbölük komutanımızdan fırça yemeden\nyırttım!\n{{3:1:0700}}Yorulmuşsundur, değil mi? Al, teşekkür\nhediyesi olarak bunu kabul et! Pazardan\nkendine güzel bir şey al!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Well, it looks like Barta at least feels\nbad about what happened this time...\nWhat a mess, though.{{5:2}}\nAnd you know the worst part? Even a vai\nlike Barta, who's all over the place, is\npopular with the voe. \n{{3:1:0B00}}I don't get it.",
+      "tr": "{{3:1:0000}}Neyse ki Barta bu sefer olanlar için\npişman görünüyor... Ama yine de ne\nkargaşaydı.{{5:2}}\nEn kötüsü ne biliyor musun? Barta gibi\naaklı bir karış havada bir vai bile\nvoe'lar arasında gözde.\n{{3:1:0B00}}Aklım almıyor."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}...If you think about it, making your way\nacross the desert like that is really\npretty impressive.\n{{3:1:0000}}I wonder if that means Barta is actually\nreally strong...",
+      "tr": "{{3:1:0B00}}...Düşününce, çölü o şekilde tek başına\naşması gerçekten epey etkileyici.\n\n{{3:1:0000}}Acaba Barta aslında gerçekten güçlü mü..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0709}}When you showed up, I thought for a\nsecond that maybe the voe of my dreams\nhad come along.\n{{3:1:0B00}}Speaking of which, I wonder how things\nare going for that voe-crazy Perda...\nI wonder if she's met the one yet...\nMaybe once everyone forgets how in\ntrouble I am, I should head out and look\nfor my special someone...",
+      "tr": "{{3:1:0709}}Sen çıkagelince bir an hayallerimdeki\nvoe geldi sandım.\n\n{{3:1:0B00}}Sırası gelmişken, voe delisi Perda ne\nalemde acaba...\nAradığı kişiyi bulabildi mi ki...\nBelki herkes benim bu haltımı unutunca\nben de çıkıp gönlümün sahibini ararım..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0900}}If you hadn't come along when you did...\n\n\nI would have had to say my eternal\nsav'orq before I'd even met the voe of\nmy dreams...\n{{3:1:0709}}From the bottom of my heart, sarqso.\n\n\n{{3:1:0B00}}Speaking of which, I wonder how things\nare going for that voe-crazy Perda...\nI wonder if she's met the one yet...\nMaybe once everyone forgets how in\ntrouble I am, I should head out and look\nfor my special someone...",
+      "tr": "{{3:1:0900}}Tam zamanında yetişmeseydin...\n\n\nHayallerimdeki voe ile tanışamadan\nebedi sav'orq'umu etmek zorunda\nkalacaktım...\n{{3:1:0709}}Tüm kalbimle sarqso.\n\n\n{{3:1:0B00}}Sırası gelmişken, voe delisi Perda ne\nalemde acaba...\nAradığı kişiyi bulabildi mi ki...\nBelki herkes benim bu haltımı unutunca\nben de çıkıp gönlümün sahibini ararım..."
+    },
+    {
+      "label": "Valetta_talk00",
+      "en": "{{3:1:0902}}Are you...a fairy? An angel?\nAre you here to guide my passage?\n\n{{3:1:0902}}...Everything's going hazy...\nThis might be the end...{{1:10:020001CD}}",
+      "tr": "{{3:1:0902}}Sen... bir peri misin? Bir melek mi?\nBana öte tarafa yol göstermeye mi geldin?\n\n{{3:1:0902}}...Her şey bulanıklaşıyor...\nSonum gelmiş olabilir...{{1:10:020001CD}}"
+    },
+    {
+      "label": "0002",
+      "en": "Snap out of it!",
+      "tr": "Kendine gel!"
+    },
+    {
+      "label": "Valetta_talk01",
+      "en": "{{3:1:0902}}Ahh... If only I could've eaten a\n{{0:3:0200}}hearty durian {{0:3:FFFF}}one last time...{{5:2}}\n\n{{0:2:5000}}A hearty durian...\nA hearty durian...{{0:2:6400}}",
+      "tr": "{{3:1:0902}}Ahh... Keşke son bir kez {{0:3:0200}}doyurucu\ndurian{{0:3:FFFF}} yiyebilseydim...{{5:2}}\n\n{{0:2:5000}}Bir doyurucu durian...\nBir doyurucu durian...{{0:2:6400}}"
+    },
+    {
+      "label": "Valetta_talk02",
+      "en": "{{3:1:0902}}Ahh, spirits of the Goddess... Before you\nbear me away, could I just have a bite of\ndelicious durian...\nJust one taste of a {{0:3:0200}}hearty durian{{0:3:FFFF}}...",
+      "tr": "{{3:1:0902}}Ahh, Tanrıça'nın ruhları... Beni alıp\ngötürmeden önce nefis bir duriandan\ntek bir lokma alsam...\nSadece bir lokma {{0:3:0200}}doyurucu durian{{0:3:FFFF}}..."
+    },
+    {
+      "label": "Valetta_talk03",
+      "en": "{{3:1:0902}}Ahh, spirits of the Goddess... Before you\ntake me from this world, if I could just\ntaste fruit...\nJust one last bite of a {{0:3:0200}}hearty durian{{0:3:FFFF}}...{{1:4:000001000001}}",
+      "tr": "{{3:1:0902}}Ahh, Tanrıça'nın ruhları... Beni bu\ndünyadan almadan önce sadece biraz\nmeyve tadabilsem...\nSon bir lokma {{0:3:0200}}doyurucu durian{{0:3:FFFF}}...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Take this!",
+      "tr": "Al bakalım!"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Valetta_talk04",
+      "en": "{{3:1:0902}}S-spirit... Just one bite would do...\n\n\nA little {{0:3:0200}}hearty durian {{0:3:FFFF}}for me...\n\n\nBefore my last sav'orq...",
+      "tr": "{{3:1:0902}}R-ruh... Tek bir lokma yeter...\n\n\nBana birazcık {{0:3:0200}}doyurucu durian{{0:3:FFFF}}...\n\n\nSon sav'orq'umdan önce..."
+    },
+    {
+      "label": "Valetta_talk05",
+      "en": "{{3:1:0912}}Hah...{{5:2}} I've returned from the brink of\ndeath thanks to you...{{5:2}}\n\nSarqso!\n\n\n{{3:1:0413}}Huh? Is that you I spoke to before?\n{{3:1:0709}}So you are actually a voe...\n\nI thought you were a bit muscular for a\nHylian vai.\n\nBut don't worry, your secret is safe with\nme. I owe you my life, after all!\n\n{{3:1:0912}}Hah... Anyway, I'm totally exhausted.\nMaybe I'll rest just a little longer then\nhead home.{{1:10:030001CD}}",
+      "tr": "{{3:1:0912}}Hah...{{5:2}} Sayende ölümün eşiğinden\ndöndüm...{{5:2}}\n\nSarqso!\n\n\n{{3:1:0413}}Ha? Daha önce konuştuğum kişi sen misin?\n{{3:1:0709}}Demek aslında bir voe'sun...\n\nBir Hylian vai için biraz fazla kaslı\nolduğunu düşünmüştüm zaten.\n\nAma merak etme, sırrın bende güvende.\nNe de olsa hayatımı sana borçluyum!\n\n{{3:1:0912}}Hah... Neyse, tamamen tükendim.\nBiraz daha dinlenip eve döneyim.{{1:10:030001CD}}"
+    },
+    {
+      "label": "Valetta_talk08",
+      "en": "{{3:1:0912}}Hah...{{5:2}} I've returned from death's door\nthanks to you...{{5:2}}\n\nI guess it really was reckless of me to\ncome here without the proper gear...\n\nSarqso!\n\n\n{{3:1:0709}}Looks like you just keep saving me, huh?\n\n\n{{3:1:0912}}Hah... Anyway, I'm completely spent.\nMaybe I'll rest just a little longer and\nthen head home.{{1:10:030001CD}}",
+      "tr": "{{3:1:0912}}Hah...{{5:2}} Sayende ölümün kıyısından\ndöndüm...{{5:2}}\n\nUygun teçhizat olmadan buraya gelmek\ngerçekten delilikmiş...\n\nSarqso!\n\n\n{{3:1:0709}}Beni kurtarıp duruyorsun, değil mi?\n\n\n{{3:1:0912}}Hah... Neyse, pestilim çıktı.\nBiraz daha dinlenip eve döneyim.{{1:10:030001CD}}"
+    },
+    {
+      "label": "Valetta_talk09",
+      "en": "{{3:1:0912}}Hahh...{{5:2}} I've come back from the brink\nthanks to you...{{5:2}}\n\nI guess it really was reckless of me to\ncome here without the proper gear...\n\n{{3:1:0413}}...But you don't seem to have the proper\ngear, either. It's kind of amazing that you\neven made it here to be honest.\n{{3:1:0912}}Hahh... Anyway, I'm absolutely beat.\nMaybe I'll rest just a little longer and\nthen head home.{{1:10:030001CD}}",
+      "tr": "{{3:1:0912}}Hahh...{{5:2}} Sayende ölümün eşiğinden\ndöndüm...{{5:2}}\n\nUygun teçhizat olmadan buraya gelmek\ngerçekten delilikmiş...\n\n{{3:1:0413}}...Ama sende de uygun teçhizat yok gibi.\nAçıkçası buraya kadar gelebilmen bile\nmucize.\n{{3:1:0912}}Hahh... Neyse, tamamen bittim.\nBiraz daha dinlenip eve döneyim.{{1:10:030001CD}}"
+    },
+    {
+      "label": "0003",
+      "en": "Your boss was MAD.",
+      "tr": "Komutanın KÜPLERE BİNDİ."
+    },
+    {
+      "label": "Valetta_talk06",
+      "en": "{{3:1:0A15}}Huh? So...they knew {{5:0}}I snuck off...",
+      "tr": "{{3:1:0A15}}Ha? Yani... kaçtığımı {{5:0}}biliyorlar mı..."
+    },
+    {
+      "label": "Valetta_talk07",
+      "en": "{{0:2:5000}}{{0:3:0300}}...Oh, I am in such trouble...{{0:3:FFFF}}\n\n\n{{3:1:0000}}{{0:2:6400}}Yep, looks like I'd better go on ahead.\nSee you later and sav'orq!",
+      "tr": "{{0:2:5000}}{{0:3:0300}}...Eyvah, başım fena dertte...{{0:3:FFFF}}\n\n\n{{3:1:0000}}{{0:2:6400}}Evet, önden gitsem iyi olacak.\nSonra görüşürüz, sav'orq!"
+    },
+    {
+      "label": "Oasis042_near00",
+      "en": "What happened to Barta?",
+      "tr": "Barta'ya ne oldu?"
+    },
+    {
+      "label": "Oasis042_near01",
+      "en": "You lousy lot...",
+      "tr": "Sizi beceriksizler..."
+    },
+    {
+      "label": "Valetta_near00",
+      "en": "Ugh...",
+      "tr": "Ah..."
+    }
+  ]
+}

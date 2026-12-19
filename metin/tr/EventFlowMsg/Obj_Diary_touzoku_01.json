@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Obj_Diary_touzoku_01.msbt",
+  "entries": [
+    {
+      "label": "0001",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    },
+    {
+      "label": "0002",
+      "en": "Next page.",
+      "tr": "Sonraki sayfa."
+    },
+    {
+      "label": "0003",
+      "en": "Previous page.",
+      "tr": "Önceki sayfa."
+    },
+    {
+      "label": "0004",
+      "en": "Stop reading.",
+      "tr": "Okumayı bırak."
+    },
+    {
+      "label": "0005",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "0006",
+      "en": "Last page.",
+      "tr": "Son sayfa."
+    },
+    {
+      "label": "Diary_00",
+      "en": "Was this book always here?{{1:5:0500060001000002}}",
+      "tr": "Bu kitap hep burada mıydı?{{1:5:0500060001000002}}"
+    },
+    {
+      "label": "Diary_01",
+      "en": "I hid the eight priceless relics I stole\nfrom Hyrule Castle in treasure chests...\nI shall write down their locations. -{{0:3:0200}}Misko{{0:3:FFFF}}{{1:4:020004000001}}",
+      "tr": "Hyrule Kalesi'nden çaldığım paha biçilmez\nsekiz yadigarı hazine sandıklarına gizledim...\nYerlerini buraya yazacağım. -{{0:3:0200}}Misko{{0:3:FFFF}}{{1:4:020004000001}}"
+    },
+    {
+      "label": "Diary_02",
+      "en": "The ancient mask lies {{0:3:0000}}at the ruins where\nsoldiers gathered{{0:3:FFFF}}. From there, {{0:3:0000}}the waters\nof Lake Kolomo are visible{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Kadim maske, {{0:3:0000}}askerlerin toplandığı\nharabelerde{{0:3:FFFF}} yatıyor. Oradan {{0:3:0000}}Kolomo\nGölü'nün suları görünür{{0:3:FFFF}}.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_03",
+      "en": "The green garments of the man who\nwished to be a fairy are hidden {{0:3:0000}}in\nthe ruins of Hyrule Field{{0:3:FFFF}}.\nFind these pieces {{0:3:0000}}at the ruins\nwhere trade flourished{{0:3:FFFF}}...\n\n{{0:3:0000}}at the ruins where sinners\nwere imprisoned{{0:3:FFFF}}...\n\nand {{0:3:0000}}at the village ruins next to\nfarmland where many people\nonce gathered{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Peri olmayı dileyen adamın yeşil giysileri\n{{0:3:0000}}Hyrule Ovası'ndaki harabelerde{{0:3:FFFF}} gizlidir.\n\nBu parçaları {{0:3:0000}}ticaretin geliştiği\nharabelerde{{0:3:FFFF}}...\n\n{{0:3:0000}}günahkarların hapsedildiği\nharabelerde{{0:3:FFFF}}...\n\nve {{0:3:0000}}bir zamanlar pek çok insanın\ntoplandığı, tarlaların yanındaki köy\nharabelerinde{{0:3:FFFF}} bulabilirsin.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_04",
+      "en": "The princess of twilight, whose stories\nare handed down alongside those of\nthe Hero of Twilight...\nHer helmet can be found {{0:3:0000}}at the\ntemple ruins soaked in the waters\nof Regencia River{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Öyküleri Alacakaranlık Kahramanı'nın\ndestanlarıyla birlikte nesilden nesile\naktarılan alacakaranlık prensesi...\nOnun miğferi, {{0:3:0000}}Regencia Nehri'nin\nsularına gömülmüş tapınak\nharabelerinde{{0:3:FFFF}} bulunabilir.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_05",
+      "en": "Armor worn by fierce phantoms,\nfeared even by heroes, is hidden\n{{0:3:0000}}in the ruins of Hyrule Field{{0:3:FFFF}}.\nFind these pieces {{0:3:0000}}at a battleground\nwhere brave souls tested their skill{{0:3:FFFF}}...\n\n{{0:3:0000}}at ceremonial grounds where\nroyal guards are honored{{0:3:FFFF}}...\n\nand {{0:3:0000}}at the ruins where the soldiers\nof Hyrule gathered{{0:3:FFFF}}.{{1:5:0200030004000002}}",
+      "tr": "Kahramanlara bile korku salan amansız\nhayaletlerin giydiği zırh, {{0:3:0000}}Hyrule\nOvası'ndaki harabelerde{{0:3:FFFF}} gizlidir.\nBu parçaları {{0:3:0000}}cesur ruhların hünerlerini\nsınadığı savaş meydanında{{0:3:FFFF}}...\n\n{{0:3:0000}}kraliyet muhafızlarının onurlandırıldığı\ntören alanında{{0:3:FFFF}}...\n\nve {{0:3:0000}}Hyrule askerlerinin toplandığı\nharabelerde{{0:3:FFFF}} bulabilirsin.{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Diary_06",
+      "en": "\"EX\" is all that's written on the last page.\nWhat could it mean?{{1:4:030004000001}}",
+      "tr": "Son sayfada yalnızca \"EX\" yazıyor.\nNe anlama geliyor olabilir?{{1:4:030004000001}}"
+    }
+  ]
+}

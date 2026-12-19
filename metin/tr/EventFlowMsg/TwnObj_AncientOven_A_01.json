@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_01.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*zzzzzzrt*",
+      "tr": "*cızzzzzt*"
+    },
+    {
+      "label": "near01",
+      "en": "Materials required.",
+      "tr": "Malzeme gerekli."
+    },
+    {
+      "label": "near02",
+      "en": "Systems green.",
+      "tr": "Sistemler aktif."
+    },
+    {
+      "label": "near03",
+      "en": "Optimal conditions.",
+      "tr": "Koşullar ideal."
+    },
+    {
+      "label": "0002",
+      "en": "Make exchange.",
+      "tr": "Takas yap."
+    },
+    {
+      "label": "0003",
+      "en": "Change exchange.",
+      "tr": "Seçimi değiştir."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Hello, *zzzt*, {{5:2}}FamiliarNameMissing!{{5:1}}\nWelcome!",
+      "tr": "{{3:1:0002}}Merhaba, *cızzt*, {{5:2}}HitapAdıEksik!{{5:1}}\nHoş geldin!"
+    },
+    {
+      "label": "talk01",
+      "en": "Insert materials and rupees.{{5:2}}\nReceive ancient equipment in exchange.",
+      "tr": "Malzemeleri ve rupileri yerleştir.{{5:2}}\nKarşılığında kadim ekipman teslim al."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:000B}}Thanks for your time.{{5:0}} Come\nagain, *bwop*,{{5:2}} FamiliarNameMissing!",
+      "tr": "{{3:1:000B}}Zaman ayırdığın için teşekkürler.{{5:0}} Yine\nbeklerim, *bıp*,{{5:2}} HitapAdıEksik!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0610}}Exchange for {{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}?{{1:4:020003000001}}",
+      "tr": "{{3:1:0610}}{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}} için takas yapılsın mı?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "Exchanging... {{5:0}}{{0:2:5000}}*beeeeeep beep*{{0:2:6400}}{{5:2}}\nExchanging... {{5:0}}{{0:2:5000}}*beeeeeep beep*{{0:2:6400}}",
+      "tr": "Takas ediliyor... {{5:0}}{{0:2:5000}}*biiiiiip bip*{{0:2:6400}}{{5:2}}\nTakas ediliyor... {{5:0}}{{0:2:5000}}*biiiiiip bip*{{0:2:6400}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{0:2:7D00}}{{3:1:000B}}Results available.{{5:1}}\n*bweep* {{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:000B}}Sonuçlar hazır.{{5:1}}\n*biiip* {{0:2:6400}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:000E}}Insufficient materials available\nfor exchange.",
+      "tr": "{{3:1:000E}}Takas için yeterli malzeme\nmevcut değil."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:000E}}Insufficient rupees available\nfor exchange.",
+      "tr": "{{3:1:000E}}Takas için yeterli rupi\nmevcut değil."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:000E}}No room in inventory.",
+      "tr": "{{3:1:000E}}Envanterde yer yok."
+    },
+    {
+      "label": "talk09",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "talk10",
+      "en": "Hey hey, *beep*,{{5:2}} FamiliarNameMissing!",
+      "tr": "Selam selam, *biip*,{{5:2}} HitapAdıEksik!"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt04.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt04_Name",
+      "en": "EX Royal Guard Rumors",
+      "tr": "EX Kraliyet Muhafızı Söylentileri"
+    },
+    {
+      "label": "QL_TreasureHunt04_Desc",
+      "en": "Rumor has it a Royal Guard uniform can still be\nfound at Hyrule Castle.\n\nApparently {{0:3:0000}}Riverside Stable{{0:3:FFFF}} has a copy of\nSuper Rumor Mill EX, which details some\nrumors about this rare outfit.",
+      "tr": "Söylentilere göre Hyrule Kalesi'nde hala bir\nKraliyet Muhafızı üniforması bulunabilirmiş.\n\nGörünüşe göre {{0:3:0000}}Nehir Kıyısı Ahırı'nda{{0:3:FFFF}}, bu\nnadir kıyafetle ilgili söylentileri anlatan Süper\nSöylenti Dergisi EX'in bir kopyası var."
+    },
+    {
+      "label": "QL_TreasureHunt04_Step01",
+      "en": "You read Super Rumor Mill EX: Volume 4!\nAccording to this special issue, Hyrule Castle\nstill houses a uniform once belonging to the\nroyal guards who protected the royal family.\nIt can supposedly be found in treasure chests\nhidden near the {{0:3:0000}}dining hall{{0:3:FFFF}}, in the {{0:3:0000}}guards'\nchamber{{0:3:FFFF}}, and on the {{0:3:0000}}second floor{{0:3:FFFF}}.\n\nIf you believe the rumors, try to find the\nhidden treasure!\nTreasure chests remaining: {{0:3:0000}}{{2:2:360054007200650061007300750072006500480075006E007400300034005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}",
+      "tr": "Süper Söylenti Dergisi EX: 4. Sayı'yı okudun!\nBu özel sayıya göre, Hyrule Kalesi bir zamanlar\nkraliyet ailesini koruyan muhafızlara ait bir\nüniformayı hala barındırıyormuş.\nGüya {{0:3:0000}}yemek salonunun{{0:3:FFFF}} yakınında, {{0:3:0000}}muhafız\nodasında{{0:3:FFFF}} ve {{0:3:0000}}ikinci katta{{0:3:FFFF}} gizli hazine\nsandıklarında bulunabilirmiş.\n\nSöylentilere inanıyorsan gizli hazineyi bulmaya\nçalış!\nKalan hazine sandığı: {{0:3:0000}}{{2:2:360054007200650061007300750072006500480075006E007400300034005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_TreasureHunt04_Finish",
+      "en": "You found the {{0:3:0000}}royal guard uniform{{0:3:FFFF}} from treasure\nchests in the hidden room near the dining hall,\nthe storage space in the guards' chamber,\nand on the second floor of the castle.\n\nBelieving those rumors really paid off!",
+      "tr": "Yemek salonunun yanındaki gizli odada, muhafız\nodasındaki depoda ve kalenin ikinci katındaki\nhazine sandıklarından {{0:3:0000}}kraliyet muhafızı\nüniformasını{{0:3:FFFF}} buldun.\n\nBu söylentilere inanmak gerçekten işe yaradı!"
+    }
+  ]
+}

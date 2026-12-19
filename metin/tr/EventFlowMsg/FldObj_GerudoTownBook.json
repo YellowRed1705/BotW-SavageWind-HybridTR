@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/FldObj_GerudoTownBook.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "It's too high up to read...",
+      "tr": "Okumak için çok yüksekte..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}That book was written by an amazing\nchef, Aurie Taamu.\n\n{{0:2:5000}}Just between us... He was the voe that our teacher\nwas in love with once. Or so I hear...{{0:2:6400}}\n\nIf you can't reach it, would you like me\nto read it for you?{{1:4:000001000001}}",
+      "tr": "{{3:1:0002}}Bu kitabı harika bir aşçı olan\nAurie Taamu yazmış.\n\n{{0:2:5000}}Aramızda kalsın... Öğretmenimizin bir zamanlar\naşık olduğu voe oymuş. Öyle duydum...{{0:2:6400}}\n\nUzanamıyorsan senin için okumamı\nister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "No, thanks.",
+      "tr": "Yok, sağ ol."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Chef Aurie Taamu, Vol. 2{{1:6:080009000A000B000003}}",
+      "tr": "{{3:1:0000}}Aşçı Aurie Taamu, Cilt 2{{1:6:080009000A000B000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}Chef Aurie Taamu sure did leave\nbehind a lot of pretty meaningful quotes.\nHe was just so inspiring...",
+      "tr": "{{3:1:0004}}Aşçı Aurie Taamu geride ne çok anlamlı\nsöz bırakmış. Gerçekten çok ilham verici..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0004}}This collection of Aurie Taamu's notes\nis so amazing! I feel like I learn\nsomething new each time I read it.",
+      "tr": "{{3:1:0004}}Aurie Taamu'nun bu not derlemesi harika!\nHer okuyuşumda yeni bir şey öğreniyorum."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0006}}What? You're not interested in reading\nit at all?",
+      "tr": "{{3:1:0006}}Ne? Hiç okumak istemiyor musun?"
+    },
+    {
+      "label": "0008",
+      "en": "Cooking for Success?",
+      "tr": "Başarılı Yemek Pişirme?"
+    },
+    {
+      "label": "0009",
+      "en": "Monster Extract?",
+      "tr": "Canavar Özütü?"
+    },
+    {
+      "label": "0010",
+      "en": "A Fortune in Food?",
+      "tr": "Yemekten Servet?"
+    },
+    {
+      "label": "0011",
+      "en": "That's enough.",
+      "tr": "Bu kadar yeter."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Sometimes you'll witness incredible\nsuccess in your cooking adventures.\n\nWhen this happens, the strength and\nduration of your cooked food's effects\nwill increase well beyond normal.\nUsing more than the usual number of\ningredients is a sure way to boost the\neffects of your food.\nBut I've also heard rumors that the light\nof the red moon can have a positive\neffect on your cooking as well.\nI haven't checked this myself, though.\nI get sleepy in the evenings, so I've\nnever even seen the red moon.{{1:5:09000A0007000002}}",
+      "tr": "{{3:1:0000}}Bazen yemek pişirme serüveninde olağanüstü\nbir başarıya tanık olursun.\n\nBöyle anlarda yemeğin etkilerinin gücü\nve süresi normalin çok üzerine çıkar.\n\nNormalden fazla malzeme kullanmak,\nyemeğin etkisini artırmanın kesin yoludur.\n\nAma kızıl ayın ışığının da yemeklere\nolumlu etki ettiğine dair söylentiler\nduydum.\nGerçi kendim denemedim. Akşamları\nuykum gelir, kızıl ayı hiç görmedim bile.{{1:5:09000A0007000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:3:0200}}{{3:1:0000}}Monster extract {{0:3:FFFF}}is an ingredient that\nboosts the effects of any dish that it has\nbeen added to.\nWith just one {{0:3:0200}}monster extract{{0:3:FFFF}}, you can\nraise the power and duration of the\neffects of your dish.\nHowever, you never really know\nquite how the dish will turn out.\n\nSometimes it will raise the effect by a lot,\nand other times... Well, not so much.\n\nHowever, I, Aurie Taamu, am not a man\nwho relies solely on luck!{{1:5:08000A0007000002}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}Canavar özütü{{0:3:FFFF}}, eklendiği her yemeğin\netkisini artıran bir malzemedir.\n\nSadece bir {{0:3:0200}}canavar özütüyle{{0:3:FFFF}} yemeğinin\netki gücünü ve süresini yükseltebilirsin.\n\nFakat yemeğin tam olarak nasıl çıkacağını\nasla önceden bilemezsin.\n\nBazen etkiyi muazzam artırır, bazen de...\nPek sayılmaz.\n\nAncak ben, Aurie Taamu, yalnızca şansa\ngüvenen bir adam değilim!{{1:5:08000A0007000002}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}There are many in the world who will\ngladly pay for the dishes a chef creates!\n\nA cooked meal can easily sell for more\nthan the individual components you\nused to make it.\nAnd don't forget, the more ingredients\nyou pour into a meal, the greater the\nvalue of that meal! That's basic math!\nDid I learn all this from experience? No,\nof course not! I learned it from a friend!\nA dear friend! Who was a great chef!\nI can't recall his name right now, but he\nwas a friend, to be sure!{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0000}}Dünyada bir aşçının pişirdiği yemeklere\nmemnuniyetle para ödeyecek pek çok\nkişi vardır!\nPişmiş bir yemek, yapımında kullanılan\nmalzemelerin tek tek toplamından daha\nyüksek fiyata satılır.\nVe unutma, yemeğe ne kadar çok malzeme\nkatarsan değeri o kadar artar! Basit\nmatematik!\nBunları deneyimle mi öğrendim? Hayır,\nelbette! Bir arkadaşımdan öğrendim!\nÇok değerli, büyük bir aşçı arkadaşımdan!\nAdını şu an çıkaramıyorum ama kesinlikle\narkadaşımdı!{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0709}}Feeling intimidated by the size of our\nGerudo items, maybe?",
+      "tr": "{{3:1:0709}}Gerudo eşyalarının boyutundan mı\nçekindin yoksa?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{1:2}}Chef Aurie Taamu, Vol. 1{{1:6:04000500060007000003}}",
+      "tr": "{{1:2}}Aşçı Aurie Taamu, Cilt 1{{1:6:04000500060007000003}}"
+    },
+    {
+      "label": "0004",
+      "en": "Special Effects?",
+      "tr": "Özel Etkiler?"
+    },
+    {
+      "label": "0005",
+      "en": "Extraordinary Elixirs?",
+      "tr": "Olağanüstü İksirler?"
+    },
+    {
+      "label": "0006",
+      "en": "Fairies?",
+      "tr": "Periler?"
+    },
+    {
+      "label": "0007",
+      "en": "That's enough.",
+      "tr": "Bu kadar yeter."
+    },
+    {
+      "label": "talk04",
+      "en": "{{1:2}}Most ingredients can imbue their meals\nwith some unique effects.\n\nIngredients that have {{0:3:0200}}cold{{0:3:FFFF}} properties\ncan help you resist heat.\n\nIngredients that have {{0:3:0200}}hearty{{0:3:FFFF}} properties\ncan fully heal you and grant you\ntemporary bonus vitality!\nThere are many other effects to be found\namong ingredients. You just have to\nexperiment!\nAnd don't forget! Combining ingredients\nwith the same effect may increase the\neffect's strength or duration...\nBut combining ingredients with different\neffects may cancel their enhancing\neffects out, so you must be careful.\nI, Aurie Taamu, am admittedly quite\nimpatient, so I always have speed-\nincreasing {{0:3:0200}}hasty foods {{0:3:FFFF}}on hand!{{1:5:0500060007000002}}",
+      "tr": "{{1:2}}Çoğu malzeme, piştiği yemeğe kendine\nhas etkiler kazandırır.\n\n{{0:3:0200}}Serinletici{{0:3:FFFF}} özellikli malzemeler sıcağa\nkarşı direnç sağlar.\n\n{{0:3:0200}}Doyurucu{{0:3:FFFF}} özellikli malzemeler seni\ntamamen iyileştirir ve geçici ekstra\ncan verir!\nMalzemelerde keşfedilecek daha nice\netki var. Tek yapman gereken denemek!\n\nVe unutma! Aynı etkiye sahip malzemeleri\nbirleştirmek etkinin gücünü ya da süresini\nartırabilir...\nAma farklı etkili malzemeleri karıştırmak\netkilerini yok edebilir, o yüzden dikkatli\nolmalısın.\nBen, Aurie Taamu, biraz sabırsız biriyim;\nbu yüzden hız artıran {{0:3:0200}}hızlı yemekleri{{0:3:FFFF}}\nyanımdan hiç ayırmam!{{1:5:0500060007000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{1:2}}You can cook up an elixir by mixing a\n{{0:3:0200}}bug part{{0:3:FFFF}} and a {{0:3:0200}}monster part{{0:3:FFFF}} together.\n\nElixirs can be made in pots, just like\nfood, and with valuable ingredients,\nthe elixir's effect will get stronger!\nYou can also add {{0:3:0200}}acorns{{0:3:FFFF}} or {{0:3:0200}}Chickaloo\ntree nuts{{0:3:FFFF}} to impart your elixir with minor\nhealing properties.\nHowever... I, Aurie Taamu, am deathly\nafraid of insects and would never even\nthink of touching them.\nFortunately, there are regular meals that\nyou can cook which will produce the\nsame effects as elixirs.{{1:5:0400060007000002}}",
+      "tr": "{{1:2}}Bir {{0:3:0200}}böcek parçası{{0:3:FFFF}} ile bir {{0:3:0200}}canavar parçasını{{0:3:FFFF}}\nkarıştırarak iksir yapabilirsin.\n\nİksirler de yemekler gibi kazanda pişer;\ndeğerli malzemeler kullandıkça iksirin\netkisi güçlenir!\nİksirine az da olsa iyileştirme özelliği\nkatmak için {{0:3:0200}}meşe palamudu{{0:3:FFFF}} veya {{0:3:0200}}Chickaloo\nfındığı{{0:3:FFFF}} da ekleyebilirsin.\nNe var ki... Ben, Aurie Taamu, böceklerden\nölesiye korkarım; elimi sürmeyi aklımdan\nbile geçirmem.\nNeyse ki iksirlerle aynı etkiyi veren\nnormal yemekler de pişirilebiliyor.{{1:5:0400060007000002}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{1:2}}It is said that fairies truly do exist in the\nworld, but that they will only appear\nbefore an individual with a pure soul.\nOne theory suggests that some special\nkind of cooking might be possible if you\nused the power of a fairy...\nI, Aurie Taamu, have been a pure soul\nfor over 35 years. I expect my fairy will\narrive any day now...{{1:5:0400050007000002}}",
+      "tr": "{{1:2}}Perilerin gerçekten var olduğu, fakat\nyalnızca saf bir ruha sahip kişilere\ngöründüğü söylenir.\nBir kurama göre perinin gücünü kullanarak\nçok özel bir yemek pişirmek mümkünmüş...\n\nBen, Aurie Taamu, 35 yılı aşkın süredir\nsaf bir ruha sahibim. Perimin her an\ngelmesini bekliyorum...{{1:5:0400050007000002}}"
+    }
+  ]
+}

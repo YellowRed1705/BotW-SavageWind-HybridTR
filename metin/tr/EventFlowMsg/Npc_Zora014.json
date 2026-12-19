@@ -1,0 +1,185 @@
+{
+  "file": "EventFlowMsg/Npc_Zora014.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:021F}}KEEEEAAAAAAAHHH!!!",
+      "tr": "{{3:1:021F}}KİYAAAAAAAAHHH!!!"
+    },
+    {
+      "label": "near01",
+      "en": "*rumble*",
+      "tr": "*homurdanır*"
+    },
+    {
+      "label": "0002",
+      "en": "Good luck.",
+      "tr": "Bol şans."
+    },
+    {
+      "label": "0003",
+      "en": "It's too dangerous!",
+      "tr": "Çok tehlikeli!"
+    },
+    {
+      "label": "0004",
+      "en": "...Whatcha doin'?",
+      "tr": "...Ne yapıyorsun?"
+    },
+    {
+      "label": "0005",
+      "en": "What do you mean?",
+      "tr": "Ne demek istiyorsun?"
+    },
+    {
+      "label": "0006",
+      "en": "I won't fail her again.",
+      "tr": "Onu yine yüzüstü bırakmam."
+    },
+    {
+      "label": "talk00",
+      "en": "{{0:2:7D00}}{{3:1:0A1F}}KYAAAAAAHHHH!!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A1F}}KİYAAAAAAAHHHH!!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{0:2:7D00}}{{3:1:0A1F}}KEEEEYAAAAAHHH!!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0A1F}}KİİİİYAAAAAHHH!!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0A20}}{{0:2:5000}}*pant...pant*\n\n\n{{3:1:0601}}Lady Mipha! {{5:1}}Watch THIS!\n\n\nI, Seggin, the aptly named Demon Sergeant,{{5:0}}\nshall strike down{{5:0}} the {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}!{{1:10:040001CD}}{{0:2:6400}}",
+      "tr": "{{3:1:0A20}}{{0:2:5000}}*nefes nefese*\n\n\n{{3:1:0601}}Leydi Mipha! {{5:1}}Şunu İZLEYİN!\n\n\nNamına yakışır İblis Çavuş Seggin olarak ben,{{5:0}}\n{{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}}{{5:0}} yere sereceğim!{{1:10:040001CD}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{0:2:7D00}}{{3:1:080E}}Playing dumb, eh?!{{5:0}} Nice try,\nbut you cannot fool me,\nChampion Link!{{0:2:6400}}\nYou were unable to protect Lady Mipha{{5:0}}\nfrom {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}!\n\n{{3:1:090C}}It has been 100 years since we lost her...{{5:2}}\nPoor Lady Mipha... {{5:0}}How heartbreaking...{{1:10:060001CD}}",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}Aptalı oynuyorsun ha?!{{5:0}} İyi deneme\nama beni kandıramazsın\nŞampiyon Link!{{0:2:6400}}\nLeydi Mipha'yı {{0:3:0000}}Felaket Ganon'dan{{0:3:FFFF}}{{5:0}}\nkoruyamadın!\n\n{{3:1:090C}}Onu kaybedeli tam 100 yıl oldu...{{5:2}}\nZavallı Leydi Mipha... {{5:0}}Ne kadar yürek burkucu...{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:080E}}Hmph! {{5:2}}There is no way we would ask for\nyour help now, after all this time and\nafter all that has happened!\nSo says I, Seggin, the Demon Sergeant!{{5:2}}\nEven if this body of mine is destroyed...\n\nI will drown {{0:3:0200}}Ruta{{0:3:FFFF}} in {{0:3:0200}}shock arrows {{0:3:FFFF}}myself!{{5:0}}\nAnd in doing so, {{0:3:0200}}Lady Mipha{{0:3:FFFF}}'s regrets\nshall be alleviated.\n{{3:1:0214}}If you understand anything of courage,\nthen get out of my way at once!",
+      "tr": "{{3:1:080E}}Hıh! {{5:2}}Bunca zamandan ve bütün o\nyaşananlardan sonra senden yardım\nistememiz söz konusu bile olamaz!\nİblis Çavuş Seggin'in sözüdür bu!{{5:2}}\nBu bedenim paramparça olsa bile...\n\n{{0:3:0200}}Ruta'yı{{0:3:FFFF}} kendi ellerimle {{0:3:0200}}elektrik oklarına{{0:3:FFFF}}\nboğacağım!{{5:0}} Böylece {{0:3:0200}}Leydi Mipha'nın{{0:3:FFFF}}\npişmanlığı da dinecek.\n{{3:1:0214}}Cesaretten zerre kadar anlıyorsan\nderhal yolumdan çekil!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:020E}}You have acted so cold and unconcerned\nabout the harm that befell Lady Mipha...\n\nBut no matter—it is too late now.\n\n\nI shall be the one to shoot {{0:3:0200}}Ruta{{0:3:FFFF}} down.{{5:0}}\nSo it was decided by the Zora council!\n\n{{3:1:0214}}Just stay out of my way!",
+      "tr": "{{3:1:020E}}Leydi Mipha'nın başına gelen felakete karşı\no kadar soğuk ve umursamaz davrandın ki...\n\nAma önemi yok - artık çok geç.\n\n\n{{0:3:0200}}Ruta'yı{{0:3:FFFF}} dize getirecek kişi ben olacağım.{{5:0}}\nZora konseyi böyle karar verdi!\n\n{{3:1:0214}}Yolumdan çekil yeter!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:080E}}You! {{5:0}}Link!",
+      "tr": "{{3:1:080E}}Sen! {{5:0}}Link!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0814}}You again?!",
+      "tr": "{{3:1:0814}}Yine mi sen?!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:080E}}Though I lack the {{0:3:0200}}shock arrows{{0:3:FFFF}} needed\nfor the job, {{5:0}}I am on my way to take on\nthe {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}} all by myself!\nDo not try to stop me, {{0:3:0200}}Link{{0:3:FFFF}}!{{1:4:020003000002}}",
+      "tr": "{{3:1:080E}}Bu iş için gereken {{0:3:0200}}elektrik oklarından{{0:3:FFFF}}\nyoksun olsam da {{5:0}}tek başıma {{0:3:0200}}İlahi Canavar\nVah Ruta'nın{{0:3:FFFF}} karşısına çıkmaya gidiyorum!\nBeni durdurmaya kalkışma {{0:3:0200}}Link{{0:3:FFFF}}!{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0209}}Ha ha ha!{{5:0}} That is the very last thing\nI wish to hear from you!",
+      "tr": "{{3:1:0209}}Ha ha ha!{{5:0}} Senden duymak isteyeceğim\nen son söz bu!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{0:2:7D00}}{{3:1:080E}}AAAARGH! {{5:1}}What did you say?!{{0:2:6400}}\n\n\nI, Seggin, used to strike fear into the\nhearts of demons{{5:0}} just by setting foot\nonto the battlefield!\n{{3:1:0000}}Stopping the {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}{{5:0}}\nwill be simpler than taking a fish from\na baby... {{5:0}}No trouble at all, I say!",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}AAAARGH! {{5:1}}Ne dedin sen?!{{0:2:6400}}\n\n\nBen, Seggin, savaş meydanına adım\natmamla birlikte{{5:0}} iblislerin yüreğine korku\nsalardım!\n{{3:1:0000}}{{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}} durdurmak{{5:0}}\nbebekten balık almaktan daha kolay\nolacak... {{5:0}}Çocuk oyuncağı diyorum sana!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B12}}Still... {{5:0}}According to my fortune today,\nI should be cautious of injury.\n\nIn light of that, I think it would be for the\nbest if I call it a day.",
+      "tr": "{{3:1:0B12}}Yine de... {{5:0}}Bugünkü falıma göre yaralanmalara\nkarşı dikkatli olmalıymışım.\n\nBunu göz önünde bulundurursak bugünlük\npaydos etmem en iyisi olacak."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:000C}}I still greatly wish to dispel {{0:3:0200}}Lady Mipha{{0:3:FFFF}}'s\nlingering regrets, {{5:0}}but I fear it is time to\nretire for a while.\nIf I were to fall due to lack of sleep,{{5:0}}\nthat would only sadden Lady Mipha\nfurther still...",
+      "tr": "{{3:1:000C}}{{0:3:0200}}Leydi Mipha'nın{{0:3:FFFF}} dinmeyen pişmanlığını\ngidermeyi hala çok istiyorum {{5:0}}ama korkarım\nbir süreliğine dinlenme vakti geldi.\nUykusuzluktan yığılıp kalırsam{{5:0}} bu\nLeydi Mipha'yı daha da üzer..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:090C}}Lady Mipha...{{5:0}} I, Seggin...{{5:0}}\nshall avenge you... {{5:0}}Zzz...",
+      "tr": "{{3:1:090C}}Leydi Mipha...{{5:0}} Ben, Seggin...{{5:0}}\nintikamınızı alacağım... {{5:0}}Zzz..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0012}}The rain...{{5:0}}has stopped.\n\n\nCould this be Prince Sidon's doing?",
+      "tr": "{{3:1:0012}}Yağmur...{{5:0}} dinmiş.\n\n\nYoksa bunu Prens Sidon mu başardı?"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0021}}Zzz... {{5:0}}*snore* ",
+      "tr": "{{3:1:0021}}Zzz... {{5:0}}*horlar*"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0021}}The Demon Sergeant...{{5:0}}has arrived...{{5:0}}\n{{0:2:5000}}Zzz...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}İblis Çavuş...{{5:0}} geldi...{{5:0}}\n{{0:2:5000}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:080E}}You! {{5:0}}Link!{{5:1}} I have avenged Lady Mipha!\n\n\n{{3:1:0001}}Actually...I wish I could say that, but it is\nnot true. {{5:0}}To think you of all people would\nbe the one to appease the {{0:3:0200}}Divine Beast{{0:3:FFFF}}...\n{{3:1:030C}}What happened to Lady Mipha was\nunfortunate...{{5:0}}but I understand now.\nI no longer have reason to despise you.",
+      "tr": "{{3:1:080E}}Sen! {{5:0}}Link!{{5:1}} Leydi Mipha'nın intikamını\naldım!\n\n{{3:1:0001}}Aslında... keşke öyle diyebilseydim ama\ndoğru değil. {{5:0}}Bunca kişi arasından {{0:3:0200}}İlahi\nCanavarı{{0:3:FFFF}} yatıştıranın sen olacağı kimin aklına gelirdi...\n{{3:1:030C}}Leydi Mipha'nın başına gelenler büyük\ntalihsizlikti...{{5:0}} ama artık anlıyorum.\nSenden nefret etmem için bir sebep kalmadı."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0004}}Link... {{5:0}}I never thought you would be the\none to appease the {{0:3:0200}}Divine Beast{{0:3:FFFF}}...\n\nEver since Lady Mipha was swallowed\nup by the {{0:3:0200}}Divine Beast{{0:3:FFFF}} 100 years ago...{{5:0}}\nI have hated you with all my heart.\n{{3:1:0510}}But it would seem my anger\nwas misplaced.",
+      "tr": "{{3:1:0004}}Link... {{5:0}}{{0:3:0200}}İlahi Canavarı{{0:3:FFFF}} yatıştıran kişinin\nsen olacağını hiç düşünmemiştim...\n\n100 yıl önce Leydi Mipha, {{0:3:0200}}İlahi Canavar{{0:3:FFFF}}\ntarafından yutulduğundan beri...{{5:0}} tüm\nkalbimle senden nefret etmiştim.\n{{3:1:0510}}Fakat görünüşe göre öfkem yersizmiş."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0504}}Link...{{5:2}} You are the true {{0:3:0200}}Champion{{0:3:FFFF}}.\n\n\n{{3:1:0109}}Will you please allow my prior rudeness\nto wash away with the tide?{{5:0}} Such is the\nmagic{{5:0}} of Zora's Domain...",
+      "tr": "{{3:1:0504}}Link...{{5:2}} Sen gerçek {{0:3:0200}}Şampiyonsun{{0:3:FFFF}}.\n\n\n{{3:1:0109}}Önceki kabalığımın gelgitle akıp gitmesine\nizin verir misin lütfen?{{5:0}} Zora Diyarı'nın{{5:0}}\nbüyüsü böyledir işte..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0414}}Huh?!{{5:2}} A Hylian!\n\n\nI am sorry, but the {{0:3:0200}}Zora's Domain{{0:3:FFFF}} council{{5:0}}\ndoes not take kindly to Hylians.\n\nI advise you to not stick around here\nfor too long.\n\n...\n\n\n...",
+      "tr": "{{3:1:0414}}Ha?!{{5:2}} Bir Hylian!\n\n\nÜzgünüm ama {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} konseyi{{5:0}}\nHylianlara pek sıcak bakmaz.\n\nBuralarda fazla oyalanmamanı\ntavsiye ederim.\n\n...\n\n\n..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}!!{{0:2:6400}}",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:080E}}You... You're Link!{{5:2}} Finally, I can avenge\nLady Mipha!\n\nIt has been 100 years since you last\nshowed your face here! {{5:1}}Now I, Seggin,\nwill cut you down myself!{{1:10:050001CD}}",
+      "tr": "{{3:1:080E}}Sen... Sen Link'sin!{{5:2}} Sonunda Leydi Mipha'nın\nintikamını alabileceğim!\n\nBurada son kez yüzünü göstereli 100 yıl\noldu! {{5:1}}Şimdi ben, Seggin, seni kendi\nellerimle yere sereceğim!{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0A14}}{{0:2:7D00}}HEY!!{{0:2:6400}}",
+      "tr": "{{3:1:0A14}}{{0:2:7D00}}HEY!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:020E}}In that case, YOU take the responsibility\nof appeasing the {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}}!\n\n{{3:1:020E}}{{0:2:7D00}}Hmph!!{{0:2:6400}}",
+      "tr": "{{3:1:020E}}Madem öyle, {{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}}\nyatıştırma sorumluluğunu SEN üstlen!\n\n{{3:1:020E}}{{0:2:7D00}}Hıh!!{{0:2:6400}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:080E}}I am in the middle of my {{0:3:0200}}shock arrow{{0:3:FFFF}}\ntraining. I MUST learn to withstand them!\n{{5:0}}...Did I not JUST tell you that?!",
+      "tr": "{{3:1:080E}}Şu an {{0:3:0200}}elektrik oku{{0:3:FFFF}} talimimin ortasındayım.\nOnlara dayanmayı ÖĞRENMELİYİM!\n{{5:0}}...Bunu sana AZ ÖNCE söylemedim mi?!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0801}}To commit such violence with the great\nSeggin standing right before you...",
+      "tr": "{{3:1:0801}}Koskoca Seggin tam karşında dururken\nböyle bir zorbalığa cüret etmek ha..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{0:2:7D00}}{{3:1:0214}}Ah, of course!{{0:2:6400}}\n\n\nBecause you stole my {{0:3:0200}}shock arrow{{0:3:FFFF}},\nthat's why!",
+      "tr": "{{0:2:7D00}}{{3:1:0214}}Ha, tabii ya!{{0:2:6400}}\n\n\nÇünkü {{0:3:0200}}elektrik okumu{{0:3:FFFF}} sen çaldın,\no yüzden!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0214}}Who did it? {{5:2}}Who stole my {{0:3:0200}}shock arrows{{0:3:FFFF}}?",
+      "tr": "{{3:1:0214}}Kim yaptı bunu? {{5:2}}{{0:3:0200}}Elektrik oklarımı{{0:3:FFFF}} kim çaldı?"
+    }
+  ]
+}

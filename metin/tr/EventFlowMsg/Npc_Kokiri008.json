@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_Kokiri008.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri008_Talk000",
+      "en": "{{3:1:0B00}}Huh?{{5:1}}\nYou...{{5:0}}\nCould it be?!\n{{3:1:0A00}}You're Mr. Hero!\nMr. Hero is here!\n\n{{3:1:0000}}The mushroom on my head suddenly\nsprouted today, so I knew something was\nup!\n{{3:1:0A00}}It was a prediction that you'd come!{{0:4}}{{3:1:0000}}...I think.",
+      "tr": "{{3:1:0B00}}Haa?{{5:1}}\nSen...{{5:0}}\nYoksa?!\n{{3:1:0A00}}Sen Bay Kahraman'sın!\nBay Kahraman geldi!\n\n{{3:1:0000}}Kafamdaki mantar bugün birdenbire\nfilizlenince bir şeyler olacağını\nanlamıştım!\n{{3:1:0A00}}Geleceğinin habercisiymiş!{{0:4}}{{3:1:0000}}...Sanırım."
+    },
+    {
+      "label": "Npc_Kokiri008_Talk001",
+      "en": "{{3:1:0600}}Now then...{{5:1}} The {{0:3:0000}}Korok Trials{{0:3:FFFF}} await!\n\n\n{{3:1:0815}}Wait...{{5:1}} You haven't even touched the\n{{0:3:0000}}sword{{0:3:FFFF}} yet? What are you waiting for?!\n\nYou've got to go to the {{0:3:0000}}sword {{0:3:FFFF}}first!{{0:4}}I'll tell you all about the {{0:3:0000}}Korok Trials{{0:3:FFFF}}\nonce you've taken care of that!",
+      "tr": "{{3:1:0600}}Şimdi...{{5:1}} {{0:3:0000}}Korok Sınavları{{0:3:FFFF}} seni bekler!\n\n\n{{3:1:0815}}Dur...{{5:1}} Daha {{0:3:0000}}kılıca{{0:3:FFFF}} dokunmadın bile!\nNe bekliyorsun?!\n\nÖnce {{0:3:0000}}kılıca{{0:3:FFFF}} gitmelisin!{{0:4}}Onu hallettikten sonra sana {{0:3:0000}}Korok\nSınavları'ndan{{0:3:FFFF}} bahsedeceğim!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk002",
+      "en": "{{3:1:0000}}First you must go to the {{0:3:0000}}sword{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Önce {{0:3:0000}}kılıca{{0:3:FFFF}} gitmelisin!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk500",
+      "en": "{{3:1:0000}}Actually, those three {{0:3:0000}}trials{{0:3:FFFF}} aren't the\nonly ones we've prepared for you.\n\nThere's also all the hidden {{0:3:0000}}Riddles of \nHyrule{{0:3:FFFF}}. Have you found them yet?{{5:2}}{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Aslında senin için hazırladığımız tek şey\no üç {{0:3:0000}}sınav{{0:3:FFFF}} değil.\n\nBir de gizli {{0:3:0000}}Hyrule Bilmeceleri{{0:3:FFFF}} var.\nOnları buldun mu?{{5:2}}{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I found them.",
+      "tr": "Buldum."
+    },
+    {
+      "label": "0001",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "Npc_Kokiri008_Talk501",
+      "en": "{{3:1:0A00}}What?!{{5:0}}\nYou found them already?!\n\nThen there is nothing left for me to\nteach you...\n\nActually, I could teach you how to grow\nmushrooms out of your head.\n\n{{3:1:062A}}Though I'm not sure that would be of\nmuch use...",
+      "tr": "{{3:1:0A00}}Ne?!{{5:0}}\nOnları çoktan buldun mu?!\n\nO halde sana öğretebileceğim başka bir\nşey kalmadı...\n\nAslında kafanda nasıl mantar\nyetiştireceğini öğretebilirim.\n\n{{3:1:062A}}Gerçi pek işine yarayacağını sanmıyorum..."
+    },
+    {
+      "label": "Npc_Kokiri008_Talk502",
+      "en": "{{3:1:0000}}In that case, you must climb to the very\ntop of the Great Deku Tree.\n\nThe ultimate {{0:3:0000}}trial{{0:3:FFFF}}, which none have yet\naccomplished, awaits you there!",
+      "tr": "{{3:1:0000}}Öyleyse Büyük Deku Ağacı'nın en tepesine\ntırmanmalısın.\n\nHenüz kimsenin başaramadığı nihai {{0:3:0000}}sınav{{0:3:FFFF}}\nseni orada bekliyor!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk503",
+      "en": "{{3:1:0A13}}What?\n\n\nYou haven't pulled out the Master Sword\nover there! Do whatever is necessary\nto pull it out!\nIt's the only way the Great Deku Tree \nand all of us Koroks will feel safe!",
+      "tr": "{{3:1:0A13}}Ne?\n\n\nŞuradaki Usta Kılıç'ı hala çekip\nçıkarmamışsın! Ne gerekiyorsa yap da\nonu çıkar!\nBüyük Deku Ağacı ve tüm Koroklar ancak\no zaman güvende hissedecek!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk504",
+      "en": "{{3:1:0000}}Climb to the top of the Great Deku Tree,\nand face the ultimate trial!",
+      "tr": "{{3:1:0000}}Büyük Deku Ağacı'nın tepesine tırman ve\nnihai sınavla yüzleş!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk600",
+      "en": "{{3:1:0000}}I was privileged enough to witness \nyou pull out the Master Sword!",
+      "tr": "{{3:1:0000}}Usta Kılıç'ı çekip çıkarışına tanıklık\netme onuruna eriştim!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk601",
+      "en": "{{3:1:0000}}I have no more trials to give you!\nGo! Restore peace to Hyrule!",
+      "tr": "{{3:1:0000}}Sana verecek başka sınavım kalmadı!\nHaydi git! Hyrule'a barışı geri getir!"
+    },
+    {
+      "label": "Npc_Kokiri008_Talk602",
+      "en": "{{3:1:0000}}Now go!\nWe will be cheering you on from the\ndepths of the forest!",
+      "tr": "{{3:1:0000}}Haydi git!\nOrmanın derinliklerinden seni\ndestekleyeceğiz!"
+    },
+    {
+      "label": "Npc_Kokiri008_Near000",
+      "en": "Hrm?",
+      "tr": "Hım?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Eeeek!",
+      "tr": "Aaaay!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "I have feelings, you know!",
+      "tr": "Benim de duygularım var, haberin olsun!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "Aah! Aah!",
+      "tr": "Aah! Aah!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Such violence!",
+      "tr": "Ne bu şiddet!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "What?!",
+      "tr": "Ne?!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I'm going to burn!",
+      "tr": "Yanacağım!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "I don't have any pollen!",
+      "tr": "Bende polen falan yok!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "It's huge!",
+      "tr": "Kocaman!"
+    }
+  ]
+}

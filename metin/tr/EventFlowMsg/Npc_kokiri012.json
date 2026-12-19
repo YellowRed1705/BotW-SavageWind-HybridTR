@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_kokiri012.msbt",
+  "entries": [
+    {
+      "label": "Npc_kokiri012_Talk000",
+      "en": "{{3:1:0700}}Ack!{{5:0}} Could it be?!{{5:1}}\nYes! It's the hero of legend! {{5:1}}\nWelcome to Korok Forest!\nI always wondered what you looked like.{{5:1}}\nYou're much younger than I imagined!",
+      "tr": "{{3:1:0700}}Ayy!{{5:0}} Yoksa?!{{5:1}}\nEvet! Efsanevi kahraman! {{5:1}}\nKorok Ormanı'na hoş geldin!\nNeye benzediğini hep merak ederdim.{{5:1}}\nHayal ettiğimden çok daha gençmişsin!"
+    },
+    {
+      "label": "Npc_kokiri012_Talk001",
+      "en": "{{3:1:0000}}Hurry, hero! {{5:0}}The {{0:3:0000}}sword {{0:3:FFFF}}is waiting!",
+      "tr": "{{3:1:0000}}Acele et, kahraman! {{5:0}}{{0:3:0000}}Kılıç{{0:3:FFFF}} seni bekliyor!"
+    },
+    {
+      "label": "Npc_kokiri012_Talk002",
+      "en": "{{3:1:0700}}He sparkles! {{5:0}}He shines!\nYou're very handsome...for a hero.{{5:0}}\n\nThere are many magical rods in this land.\nNot just ice magic, but fire magic and\nelectric magic too!\n{{3:1:0600}}Prepare yourself, hero!\nYou must bring peace back to Hyrule!",
+      "tr": "{{3:1:0700}}Işıl ışıl! {{5:0}}Pırıl pırıl!\nBir kahramana göre... epey yakışıklısın.{{5:0}}\n\nBu topraklarda pek çok büyülü asa vardır.\nSadece buz büyüsü değil, ateş ve elektrik\nbüyülü olanları da var!\n{{3:1:0600}}Hazırlığını yap, kahraman!\nHyrule'a barışı geri getirmelisin!"
+    },
+    {
+      "label": "Npc_kokiri012_Talk003",
+      "en": "{{3:1:0700}}Sparkly! {{5:0}}Shiny!\nYou were able to pull out the \n{{0:3:0200}}Master Sword{{0:3:FFFF}}!\nIf the {{0:3:0200}}Master Sword {{0:3:FFFF}}isn't feeling well, \nyou could always use a magic rod!\n\n{{3:1:0600}}There's more than just ice rods—there\nare also rods with fire or electric \nmagic too!",
+      "tr": "{{3:1:0700}}Işıl ışıl! {{5:0}}Pırıl pırıl!\n{{0:3:0200}}Usta Kılıç'ı{{0:3:FFFF}} çekip çıkarmayı başarmışsın!\n\n{{0:3:0200}}Usta Kılıç{{0:3:FFFF}} kendini iyi hissetmediğinde\nher zaman büyülü bir asa kullanabilirsin!\n\n{{3:1:0600}}Sadece buz asaları yok, ateş ya da\nelektrik büyülü asalar da var!"
+    },
+    {
+      "label": "Npc_kokiri012_Talk004",
+      "en": "{{3:1:0600}}Hey hey, hero!\nCan you show me the Master Sword? {{5:0}}\nShow me, show me!{{1:4:000001000001}}",
+      "tr": "{{3:1:0600}}Hey hey, kahraman!\nBana Usta Kılıç'ı gösterebilir misin? {{5:0}}\nGöster, göster!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "All right.",
+      "tr": "Peki."
+    },
+    {
+      "label": "0001",
+      "en": "Another time.",
+      "tr": "Başka zaman."
+    },
+    {
+      "label": "Npc_kokiri012_Talk005",
+      "en": "{{3:1:0700}}YAAAAAAAAAAAY!{{5:1}}\nSo exciting!",
+      "tr": "{{3:1:0700}}YAŞASIIIIIIIIIN!{{5:1}}\nÇok heyecanlı!"
+    },
+    {
+      "label": "Npc_kokiri012_Talk006",
+      "en": "{{3:1:070A}}Schving! {{5:0}}Fssssssshew!\nWow! So cool!\n{{3:1:0600}}Thanks, hero!\nI'm so happy I got to see it!\nNow please go use that sword to save\nthe princess!",
+      "tr": "{{3:1:070A}}Şıngır! {{5:0}}Vıııııııjjt!\nVay canına! Çok havalı!\n{{3:1:0600}}Teşekkürler, kahraman!\nGördüğüme çok sevindim!\nŞimdi lütfen git ve o kılıçla prensesi\nkurtar!"
+    },
+    {
+      "label": "Npc_kokiri012_Talk007",
+      "en": "{{3:1:0900}}Oh...{{5:2}} OK.",
+      "tr": "{{3:1:0900}}Aa...{{5:2}} Peki."
+    }
+  ]
+}

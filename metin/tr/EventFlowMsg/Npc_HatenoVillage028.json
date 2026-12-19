@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage028.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "Waaahhh!",
+      "tr": "Vaaaah!"
+    },
+    {
+      "label": "near02",
+      "en": "Aw...",
+      "tr": " Ya..."
+    },
+    {
+      "label": "near03",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "near04",
+      "en": "Ungh... There!",
+      "tr": "Hıgh... İşte!"
+    },
+    {
+      "label": "near05",
+      "en": "Over here!",
+      "tr": "Buraya gel!"
+    },
+    {
+      "label": "near06",
+      "en": "Hey, come see!",
+      "tr": "Hey, gel de bak!"
+    },
+    {
+      "label": "0000",
+      "en": "What is it, buddy?",
+      "tr": "Ne oldu ufaklık?"
+    },
+    {
+      "label": "0001",
+      "en": "Bye, kid.",
+      "tr": "Güle güle ufaklık."
+    },
+    {
+      "label": "0002",
+      "en": "Sure I do!",
+      "tr": "Tabii isterim!"
+    },
+    {
+      "label": "0004",
+      "en": "Well...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:060B}}Pretty {{0:3:0200}}blue flame{{0:3:FFFF}}...",
+      "tr": "{{3:1:060B}}Ne güzel {{0:3:0200}}mavi alev{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B06}}Isn't that {{0:3:0200}}blue flame{{0:3:FFFF}} hot?",
+      "tr": "{{3:1:0B06}}O {{0:3:0200}}mavi alev{{0:3:FFFF}} sıcak değil mi?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0012}}I'm sleepy. G'night...",
+      "tr": "{{3:1:0012}}Uykum geldi. İyi geceler..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0012}}You should go home to your own bed.",
+      "tr": "{{3:1:0012}}Sen de evine, kendi yatağına gitmelisin."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}{{0:2:5000}}*grumble*{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}*homurdanır*{{0:2:6400}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{0:2:5000}}{{3:1:0021}}S'not fair...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Haksızlık ama...{{0:2:6400}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Hey, mister!{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Hey, abi!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Oh... {{5:1}}Bye!",
+      "tr": "{{3:1:0001}}Aa... {{5:1}}Güle güle!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0009}}You'll never guess what I found!{{5:0}}\nWanna see?{{1:4:020001000001}}",
+      "tr": "{{3:1:0009}}Ne bulduğumu hayatta tahmin edemezsin!{{5:0}}\nGörmek ister misin?{{1:4:020001000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B06}}Um...{{5:0}} Were you talking to that statue?{{1:10:040001CD}}",
+      "tr": "{{3:1:0B06}}Şey...{{5:0}} Az önce o heykelle mi konuşuyordun?{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0701}}'Kay! {{5:0}}Follow me!",
+      "tr": "{{3:1:0701}}Tamamdır! {{5:0}}Beni takip et!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:000A}}It's this way!",
+      "tr": "{{3:1:000A}}Bu taraftan!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:070A}}Here it is! {{5:0}}Neat, huh?",
+      "tr": "{{3:1:070A}}İşte burada! {{5:0}}Harika, değil mi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B10}}It looks kinda like the {{0:3:0200}}statue {{0:3:FFFF}}at the\n{{0:3:0200}}chief{{0:3:FFFF}}'s house...{{5:0}} What do you think it is?",
+      "tr": "{{3:1:0B10}}Biraz {{0:3:0200}}muhtar{{0:3:FFFF}}ın evindeki {{0:3:0200}}heykele{{0:3:FFFF}} benziyor...{{5:0}}\nSence bu ne?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0A00}}Wow! {{5:2}}You talk to statues?! Weird!",
+      "tr": "{{3:1:0A00}}Vay be! {{5:2}}Heykellerle mi konuşuyorsun?! Çok tuhaf!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}OK. See you!",
+      "tr": "{{3:1:0000}}Peki. Görüşürüz!"
+    }
+  ]
+}

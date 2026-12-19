@@ -1,0 +1,290 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko003.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0A15}}Waaaaah!{{5:0}} You scared Koko!",
+      "tr": "{{3:1:0A15}}Aaaaaah!{{5:0}} Koko'yu korkuttun!"
+    },
+    {
+      "label": "Talk46",
+      "en": "{{3:1:0A15}}Waaaaah!{{5:0}} What is it?!",
+      "tr": "{{3:1:0A15}}Aaaaaah!{{5:0}} Ne oldu?!"
+    },
+    {
+      "label": "Talk38",
+      "en": "{{3:1:0006}}Koko isn't... *sniffle* {{5:0}}Koko isn't crying!\nKoko needs to be strong for Mother...{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Koko... *burnunu çeker* {{5:0}}Koko ağlamıyor!\nKoko'nun annesi için güçlü olması lazım...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "For Mother?",
+      "tr": "Annen için mi?"
+    },
+    {
+      "label": "0001",
+      "en": "I see...",
+      "tr": "Anlıyorum..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0900}}Koko...{{5:0}}used to not like the rain.\n\n\n{{3:1:0000}}But now Koko doesn't mind it so much.\n\n\nThe rain is a veil. It hides many things...{{5:1}}\n\n\nOn a rainy day, Koko can cry{{5:0}}\nwithout Mother seeing.",
+      "tr": "{{3:1:0900}}Koko...{{5:0}} eskiden yağmuru hiç sevmezdi.\n\n\n{{3:1:0000}}Ama artık o kadar da dert etmiyor.\n\n\nYağmur bir örtü gibi. Pek çok şeyi gizler...{{5:1}}\n\n\nYağmurlu günlerde Koko,{{5:0}} annesi görmeden\nağlayabiliyor."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:030C}}Mother is...sleeping here.{{5:2}} She's probably\nmaking friends in heaven...{{5:1}}\n\n{{3:1:0B00}}Father thinks it's best not to tell us\nshe's gone.\n\n{{3:1:0000}}But Koko knows.{{5:0}} That's why Koko\nmust be strong!",
+      "tr": "{{3:1:030C}}Annem... burada uyuyor.{{5:2}} Herhalde cennette\nkendine yeni arkadaşlar ediniyordur...{{5:1}}\n\n{{3:1:0B00}}Babam onun gittiğini bize söylememenin\ndaha iyi olacağını sanıyor.\n\n{{3:1:0000}}Ama Koko biliyor.{{5:0}} İşte bu yüzden\nKoko güçlü olmalı!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:030C}}Father is bad at lying.\n\n\n{{3:1:0B00}}Cottla is just too young to realize it...\n\n\n{{3:1:0300}}Oh! Please don't tell Cottla you saw\nKoko here today!",
+      "tr": "{{3:1:030C}}Babam hiç yalan söyleyemiyor.\n\n\n{{3:1:0B00}}Cottla henüz bunu anlayamayacak kadar\nküçük...\n\n{{3:1:0300}}Aa! Lütfen bugün Koko'yu burada\ngördüğünü Cottla'ya söyleme!"
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0004}}Sorry! Koko is in a bit of a rush!{{5:0}}\nKoko has to go visit Mother before \nCottla gets home.",
+      "tr": "{{3:1:0004}}Kusura bakma! Koko'nun biraz acelesi var!{{5:0}}\nCottla eve dönmeden Koko'nun annesini\nziyaret etmesi lazım."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0404}}It's already this late?! Koko's gotta\nget home before it's dark!",
+      "tr": "{{3:1:0404}}Saat bu kadar geç mi oldu?! Koko hava\nkararmadan eve yetişmeli!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0004}}Koko is meeting Father soon.\nKoko has to go!",
+      "tr": "{{3:1:0004}}Koko birazdan babasıyla buluşacak.\nKoko'nun gitmesi gerek!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0704}}Mother loved this tree!\n\n\nShe said it's big and kind,\njust like Father!",
+      "tr": "{{3:1:0704}}Annem bu ağacı çok severdi!\n\n\nTıpkı babam gibi kocaman ve şefkatli\nolduğunu söylerdi!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0004}}Time to cook a meal for Cottla...{{5:0}}",
+      "tr": "{{3:1:0004}}Cottla'ya yemek pişirme vakti...{{5:0}}"
+    },
+    {
+      "label": "Talk41",
+      "en": "{{3:1:0900}}It's raining now, so Koko can't cook...",
+      "tr": "{{3:1:0900}}Yağmur yağıyor, Koko yemek pişiremez..."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0B00}}What should Koko make now...{{5:1}}\n\n\n{{3:1:0700}}{{0:2:7D00}}OH!{{5:1}} {{0:2:6400}}{{0:3:0200}}Hot buttered apple {{0:3:FFFF}}sounds good!\nMother used to make it all the time!{{5:1}}\nCottla loves it too!\n{{3:1:0B00}}Let's see... The ingredients are...{{5:1}} \nsome {{0:3:0200}}apples {{0:3:FFFF}}and...{{5:1}}{{0:3:0200}}goat butter{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Koko şimdi ne pişirse acaba...{{5:1}}\n\n\n{{3:1:0700}}{{0:2:7D00}}AA!{{5:1}} {{0:2:6400}}{{0:3:0200}}Tereyağlı sıcak elma{{0:3:FFFF}} kulağa harika\ngeliyor! Annem hep yapardı!{{5:1}}\nCottla da bayılır!\n{{3:1:0B00}}Bakalım... Malzemeleri neymiş...{{5:1}}\nbiraz {{0:3:0200}}elma{{0:3:FFFF}} ve... {{5:1}}{{0:3:0200}}keçi tereyağı{{0:3:FFFF}} mı?"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0A1F}}{{0:2:7D00}}OH, NO!!{{0:2:6400}}",
+      "tr": "{{3:1:0A1F}}{{0:2:7D00}}EYVAHLAR OLSUN!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk43",
+      "en": "{{3:1:0A01}}Koko is out of {{0:3:0200}}goat butter{{0:3:FFFF}}...",
+      "tr": "{{3:1:0A01}}Koko'nun hiç {{0:3:0200}}keçi tereyağı{{0:3:FFFF}} kalmamış..."
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0900}}Koko is a bad daughter who can't\ndo anything right. Koko will never\nbe like Mother...{{1:4:020003000001}}",
+      "tr": "{{3:1:0900}}Koko hiçbir işi beceremeyen kötü bir\nevlat. Koko asla annesi gibi\nolamayacak...{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Voilà! Goat butter!",
+      "tr": "İşte keçi tereyağı!"
+    },
+    {
+      "label": "0003",
+      "en": "Cheer up!",
+      "tr": "Üzülme, neşelen!"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0413}}Is this...\n\n\n{{0:2:7D00}}{{3:1:0A16}}goat butter?!{{0:2:6400}}\n\n\n{{3:1:0700}}Are you sure about this? Really?{{5:0}}\nThank you so much! Koko means it!{{5:0}}\nStay right there for a second!",
+      "tr": "{{3:1:0413}}Bu... yoksa...\n\n\n{{0:2:7D00}}{{3:1:0A16}}keçi tereyağı mı?!{{0:2:6400}}\n\n\n{{3:1:0700}}Emin misin? Gerçekten mi?{{5:0}}\nÇok teşekkürler! Koko yürekten söylüyor!{{5:0}}\nBir saniye ayrılma buradan!"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0700}}Mmm!{{5:1}} What a yummy smell!{{5:1}} And that hint\nof butter makes all the difference!\n\nOh! Oh! And the apples are superbly\nsweet too! {{5:0}}Here, take some. It's really\nsomething else.",
+      "tr": "{{3:1:0700}}Mmm!{{5:1}} Ne kadar nefis kokuyor!{{5:1}} Şu azıcık\ntereyağı lezzetini bambaşka yapmış!\n\nAa! Aa! Elmalar da bal gibi tatlı olmuş! {{5:0}}\nAl, biraz tat. Gerçekten bir harika oldu."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0700}}Koko will work hard{{5:0}} to get better\nand better at cooking!",
+      "tr": "{{3:1:0700}}Koko yemek pişirmede daha da ustalaşmak\niçin{{5:0}} var gücüyle çalışacak!"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0900}}Koko knows when someone is lying.\nFather isn't good at lying either...",
+      "tr": "{{3:1:0900}}Koko birinin yalan söylediğini hemen anlar.\nBabam da hiç yalan beceremiyor..."
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0900}}Koko doesn't need your sympathy.\nKoko needs some goat butter!",
+      "tr": "{{3:1:0900}}Koko'nun teselliye ihtiyacı yok.\nKoko'ya keçi tereyağı lazım!"
+    },
+    {
+      "label": "Talk32",
+      "en": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Koko wants to cook a {{0:3:0200}}hot buttered apple{{0:3:FFFF}}\nbut forgot the goat butter?!\n\nKoko is a bad daughter who can't\ndo anything right...{{5:0}} Koko will never\nbe like Mother...{{1:4:020003000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Koko {{0:3:0200}}tereyağlı sıcak elma{{0:3:FFFF}} pişirmek\nistiyor ama keçi tereyağını mı unutmuş?!\n\nKoko hiçbir işi beceremeyen kötü bir\nevlat...{{5:0}} Koko asla annesi gibi\nolamayacak...{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0B00}}Hmm, what should Koko make now...{{5:1}}\n\n\n{{3:1:0700}}{{0:2:7D00}}OH!!{{5:1}} {{0:2:6400}}Koko will make Father's favorite!\n{{0:3:0200}}Tough meat-stuffed pumpkin{{0:3:FFFF}}!\nIt's great for an energy boost.\n{{3:1:0B00}}Let's see...{{5:1}} The ingredients are...{{5:1}}{{0:2:7D00}}{{0:2:6400}}\n{{0:3:0200}}fortified pumpkin {{0:3:FFFF}}and {{0:3:0200}}raw meat{{0:3:FFFF}}.\n{{0:2:7D00}}{{0:2:6400}}\nHrm?{{0:2:7D00}}{{5:2}}{{0:2:6400}} ...{{0:3:0200}}Raw meat{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Hım, Koko şimdi ne pişirse acaba...{{5:1}}\n\n\n{{3:1:0700}}{{0:2:7D00}}AA!!{{5:1}} {{0:2:6400}}Koko babasının en sevdiği yemeği\nyapacak! {{0:3:0200}}Sağlam etli balkabağı dolması{{0:3:FFFF}}!\nGüç toplamak için birebirdir.\n{{3:1:0B00}}Bakalım...{{5:1}} Malzemeleri neymiş...{{5:1}}{{0:2:7D00}}{{0:2:6400}}\n{{0:3:0200}}sert balkabağı{{0:3:FFFF}} ve {{0:3:0200}}çiğ et{{0:3:FFFF}}.\n{{0:2:7D00}}{{0:2:6400}}\nHım?{{0:2:7D00}}{{5:2}}{{0:2:6400}} ...{{0:3:0200}}Çiğ et{{0:3:FFFF}} mi?"
+    },
+    {
+      "label": "Talk44",
+      "en": "{{3:1:0A01}}Koko is out of {{0:3:0200}}raw meat{{0:3:FFFF}}...{{5:2}}",
+      "tr": "{{3:1:0A01}}Koko'nun hiç {{0:3:0200}}çiğ eti{{0:3:FFFF}} kalmamış...{{5:2}}"
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0900}}Koko could use a different kind of meat,\nbut...without {{0:3:0200}}raw meat{{0:3:FFFF}}, Koko can't\nre-create Mother's recipe...\nFather used to go hunting to make sure\nwe always had {{0:3:0200}}raw meat{{0:3:FFFF}}.{{5:2}} But he's at\nwork right now...\nKoko is a bad daughter who can't do\nanything right.{{5:0}} Koko will never be\nlike Mother...{{1:4:040003000001}}",
+      "tr": "{{3:1:0900}}Koko başka bir et de kullanabilir ama...\n{{0:3:0200}}çiğ et{{0:3:FFFF}} olmadan annesinin tarifini\nbirebir tutturamaz...\nEskiden evde hep {{0:3:0200}}çiğ et{{0:3:FFFF}} bulunsun diye\nbabam ava çıkardı.{{5:2}} Ama şu an görev\nbaşında...\nKoko hiçbir işi beceremeyen kötü bir\nevlat.{{5:0}} Koko asla annesi gibi\nolamayacak...{{1:4:040003000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Voilà! Raw meat!",
+      "tr": "İşte çiğ et!"
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0413}}Is this...{{5:1}}\n\n\n{{0:2:7D00}}{{3:1:0A16}}raw meat?!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0700}}Are you sure about this? Really?{{5:0}}\nThank you so much! Koko means it!{{5:0}}\nStay right there for a second!",
+      "tr": "{{3:1:0413}}Bu... yoksa...{{5:1}}\n\n\n{{0:2:7D00}}{{3:1:0A16}}çiğ et mi?!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0700}}Emin misin? Gerçekten mi?{{5:0}}\nÇok teşekkürler! Koko yürekten söylüyor!{{5:0}}\nBir saniye ayrılma buradan!"
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0700}}Mmm!{{5:1}} What a scrumptious smell!\n\n\nOh, and that savory meat pairs SO well\nwith the sweetness of the pumpkin!{{5:0}}\nThis is just how Mother made it!\nHere, have some! It's so good!",
+      "tr": "{{3:1:0700}}Mmm!{{5:1}} İştah kabartan ne nefis bir koku!\n\n\nÜstelik etin o doyurucu lezzeti balkabağının\ntatlılığına ÖYLE yakışmış ki!{{5:0}}\nTıpkı annemin yaptığı gibi olmuş!\nAl, biraz tat! Harika oldu!"
+    },
+    {
+      "label": "Talk33",
+      "en": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}ARGH! Koko wants to cook\n{{0:3:0200}}tough meat-stuffed pumpkin{{0:3:FFFF}}\nbut forgot the {{0:3:0200}}raw meat{{0:3:FFFF}}?!\nKoko is a bad daughter who can't do\nanything right.{{5:0}} Koko will never be\nlike Mother...{{1:4:040003000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}ÖF YA! Koko\n{{0:3:0200}}sağlam etli balkabağı dolması{{0:3:FFFF}} pişirmek\nistiyor ama {{0:3:0200}}çiğ eti{{0:3:FFFF}} mi unutmuş?!\nKoko hiçbir işi beceremeyen kötü bir\nevlat.{{5:0}} Koko asla annesi gibi\nolamayacak...{{1:4:040003000001}}"
+    },
+    {
+      "label": "Talk37",
+      "en": "{{3:1:0900}}Without {{0:3:0200}}raw meat{{0:3:FFFF}}...\nKoko feels so empty...",
+      "tr": "{{3:1:0900}}{{0:3:0200}}Çiğ et{{0:3:FFFF}} olmayınca...\nKoko'nun içi bomboş kalıyor..."
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0B00}}What should Koko make for dessert?{{5:1}}\n\n\n{{3:1:0700}}{{0:2:7D00}}OH!{{5:1}} {{0:2:6400}}Koko will cook a {{0:3:0200}}honeyed apple{{0:3:FFFF}}!\nMother loved those!{{5:2}} It melts in your\nmouth and is sooo delicious!\n{{3:1:0B00}}Let's see...{{5:1}} The ingredients are...{{0:2:7D00}}{{5:1}}{{0:2:6400}}\nan {{0:3:0200}}apple{{0:3:FFFF}} and {{0:3:0200}}courser bee honey{{0:3:FFFF}}...{{0:2:7D00}}\n\nHrm? {{5:2}}...{{0:3:0200}}Courser bee honey{{0:3:FFFF}}?{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}Koko tatlı olarak ne yapsa acaba?{{5:1}}\n\n\n{{3:1:0700}}{{0:2:7D00}}AA!{{5:1}} {{0:2:6400}}Koko {{0:3:0200}}ballı elma{{0:3:FFFF}} pişirecek!\nAnnem buna bayılırdı!{{5:2}} Ağızda dağılır,\ntadı da öööyle nefis olur ki!\n{{3:1:0B00}}Bakalım...{{5:1}} Malzemeleri neymiş...{{0:2:7D00}}{{5:1}}{{0:2:6400}}\nbir {{0:3:0200}}elma{{0:3:FFFF}} ve {{0:3:0200}}yaban arısı balı{{0:3:FFFF}}...{{0:2:7D00}}\n\nHım? {{5:2}}...{{0:3:0200}}Yaban arısı balı{{0:3:FFFF}} mı?{{0:2:6400}}"
+    },
+    {
+      "label": "Talk45",
+      "en": "{{3:1:0401}}Koko is all out of {{0:3:0200}}courser bee honey{{0:3:FFFF}}...{{5:0}}",
+      "tr": "{{3:1:0401}}Koko'nun hiç {{0:3:0200}}yaban arısı balı{{0:3:FFFF}} kalmamış...{{5:0}}"
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0900}}The bees attack you when you get close\nto their hives. It's too dangerous for\nKoko to go get more...\nKoko wanted to make some for Mother\nin heaven... But...{{5:0}}Koko is a bad daughter\nwho can't do anything right.{{1:4:050003000001}}",
+      "tr": "{{3:1:0900}}Kovanlarına yaklaşınca arılar insana\nsaldırıyor. Koko'nun gidip toplaması çok\ntehlikeli...\nKoko cennetteki annesi için biraz yapmak\nistemişti... Ama... {{5:0}}Koko hiçbir işi\nbeceremeyen kötü bir evlat.{{1:4:050003000001}}"
+    },
+    {
+      "label": "0005",
+      "en": "Voilà! Honey!",
+      "tr": "İşte bal!"
+    },
+    {
+      "label": "Talk36",
+      "en": "{{3:1:0900}}Your sweet words aren't helping...\nWhat Koko needs is some sweet\n{{0:3:0200}}courser bee honey{{0:3:FFFF}}.",
+      "tr": "{{3:1:0900}}Tatlı sözlerin karın doyurmuyor...\nKoko'ya tatlı mı tatlı biraz\n{{0:3:0200}}yaban arısı balı{{0:3:FFFF}} lazım."
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0413}}Wait... {{5:1}}Is this...{{5:1}}\n\n\n{{0:2:7D00}}{{3:1:0A16}}courser bee honey!!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0700}}Are you sure about this? Really?{{5:0}}\nThank you so much! Koko means it!{{5:0}}\nJust stay right there a second!",
+      "tr": "{{3:1:0413}}Dur bir dakika... {{5:1}}Bu yoksa...{{5:1}}\n\n\n{{0:2:7D00}}{{3:1:0A16}}yaban arısı balı mı!!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0700}}Emin misin? Gerçekten mi?{{5:0}}\nÇok teşekkürler! Koko yürekten söylüyor!{{5:0}}\nBir saniye ayrılma buradan!"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{3:1:0404}}This...{{5:0}} This is...{{5:2}}\n\n\n{{3:1:0900}}Koko...{{5:1}}remembers...\n\n\nWhen Koko had a fever, Mother would\nalways cook this just for Koko.\n\nWhen Mother made her special dessert,\nshe always put some of this in it.",
+      "tr": "{{3:1:0404}}Bu...{{5:0}} Bu koku...{{5:2}}\n\n\n{{3:1:0900}}Koko...{{5:1}} hatırlıyor...\n\n\nKoko'nun ateşi çıktığında annem hep\nsırf Koko için bunu pişirirdi.\n\nAnnem özel tatlısını yaptığında da içine\nmutlaka bundan katardı."
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0925}}{{0:2:7D00}}Waaah! Mother!!{{5:2}}{{0:2:6400}}\n\n\nKoko...{{0:2:7D00}}{{5:2}}{{0:2:6400}}\n\n\nKoko...{{5:1}}will do her best and try to be as\ngood as you one day! Koko will get\nbetter and better! Koko promises!",
+      "tr": "{{3:1:0925}}{{0:2:7D00}}Ühühüü! Anneciğim!!{{5:2}}{{0:2:6400}}\n\n\nKoko...{{0:2:7D00}}{{5:2}}{{0:2:6400}}\n\n\nKoko...{{5:1}} elinden geleni yapacak ve bir gün\nsenin kadar iyi olmaya çalışacak! Gittikçe\ndaha iyi olacak! Koko söz veriyor!"
+    },
+    {
+      "label": "Talk31",
+      "en": "{{3:1:0000}}Koko was able to re-create Mother's\ndishes! Koko...feels better now!\n\n{{3:1:0704}}It's all thanks to you!\nPlease, take this!",
+      "tr": "{{3:1:0000}}Koko annesinin yemeklerini yeniden\nyapabildi! Koko... artık daha iyi hissediyor!\n\n{{3:1:0704}}Hepsi senin sayende!\nLütfen, bunu al!"
+    },
+    {
+      "label": "Talk34",
+      "en": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Koko wanted to make a {{0:3:0200}}honeyed apple{{0:3:FFFF}},\nbut Koko forgot the {{0:3:0200}}courser bee honey{{0:3:FFFF}}?!\n\nKoko is a bad daughter who can't do\nanything right. Koko will never be\nlike Mother...{{1:4:050003000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0900}}{{0:3:FFFF}}Koko {{0:3:0200}}ballı elma{{0:3:FFFF}} yapmak istedi ama\n{{0:3:0200}}yaban arısı balını{{0:3:FFFF}} mı unutmuş?!\n\nKoko hiçbir işi beceremeyen kötü bir\nevlat. Koko asla annesi gibi\nolamayacak...{{1:4:050003000001}}"
+    },
+    {
+      "label": "Talk35",
+      "en": "{{3:1:0700}}Oh! It's you!{{5:1}} Koko has made a decision!\n\n\nKoko will become a chef when Koko\ngrows up!{{5:0}} That way, Koko can make\neveryone happy with yummy food!\n{{3:1:0B00}}This whole time, Koko has been\nrelying on Mother's recipes.\n\n{{3:1:0700}}But from now on, {{5:0}}Koko will come up with\nher own recipes too!\n\n{{3:1:0B01}}To be honest...coming up with recipes\nis hard!",
+      "tr": "{{3:1:0700}}Aa! Sensin!{{5:1}} Koko kararını verdi!\n\n\nKoko büyüyünce aşçı olacak!{{5:0}} Böylece\nnefis yemeklerle herkesi mutlu edebilecek!\n\n{{3:1:0B00}}Koko bunca zamandır hep annesinin\ntariflerine bel bağlamıştı.\n\n{{3:1:0700}}Ama bundan sonra {{5:0}}Koko kendi tariflerini\nde bulacak!\n\n{{3:1:0B01}}Doğrusu... yeni tarif bulmak bayağı\nzormuş!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{4:1:0ACD}}Must...{{5:0}}stay awake...{{5:0}}until Father's home...{{5:1}}\nKoko...{{5:1}}must stay...{{5:1}}awake...",
+      "tr": "{{4:1:0ACD}}Uyumamalıyım...{{5:0}} Dayanmalıyım...{{5:0}} Babam gelene dek...{{5:1}}\nKoko...{{5:1}} uyanık...{{5:1}} kalmalı..."
+    },
+    {
+      "label": "Talk47",
+      "en": "{{4:1:0ACD}}Father... {{5:1}}Koko waited...{{5:1}}for you...{{5:1}}",
+      "tr": "{{4:1:0ACD}}Babacığım... {{5:1}}Koko seni...{{5:1}} bekledi...{{5:1}}"
+    },
+    {
+      "label": "near",
+      "en": "Hurry!",
+      "tr": "Acele et!"
+    },
+    {
+      "label": "near_00",
+      "en": "Waaah!",
+      "tr": "Ühühüü!"
+    },
+    {
+      "label": "near_01",
+      "en": "Ghosts aren't real...",
+      "tr": "Hayalet diye bir şey yok..."
+    },
+    {
+      "label": "near_02",
+      "en": "Koko must cook dinner!",
+      "tr": "Koko akşam yemeği yapmalı!"
+    },
+    {
+      "label": "near_03",
+      "en": "Hrm...",
+      "tr": "Hım..."
+    },
+    {
+      "label": "near_04",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "near_05",
+      "en": "It's raining...",
+      "tr": "Yağmur yağıyor..."
+    },
+    {
+      "label": "Talk39",
+      "en": "{{3:1:0413}}Huh? Your pouch is full!\n\n\n{{3:1:0900}}But Koko can't give you any food if you\ndon't have room for it!\n\nKoko worked so hard to make it.\nKoko wanted to thank you...",
+      "tr": "{{3:1:0413}}Hı? Çantan dolu!\n\n\n{{3:1:0900}}Ama yerin olmazsa Koko sana yemek\nveremez ki!\n\nKoko bunu yapmak için o kadar uğraştı.\nKoko sana teşekkür etmek istemişti..."
+    },
+    {
+      "label": "Talk40",
+      "en": "{{3:1:0700}}You made space in your pouch for Koko?\nOh, you've made Koko so happy!\nThank you so much!\nKoko worked really hard to make this!\nPlease, try a bite!",
+      "tr": "{{3:1:0700}}Koko için çantanda yer mi açtın?\nAy, Koko'yu öyle mutlu ettin ki!\nÇok ama çok teşekkürler!\nKoko bunu yapmak için çok uğraştı!\nLütfen tadına bir bak!"
+    },
+    {
+      "label": "Talk42",
+      "en": "{{3:1:0413}}That pot lid...\n\n\n{{3:1:0700}}It found its owner! {{5:0}}Koko has been\nwondering who it belonged to for\na while now!",
+      "tr": "{{3:1:0413}}Şu tencere kapağı...\n\n\n{{3:1:0700}}Demek sahibini buldu! {{5:0}}Koko ne zamandır\nkimin olduğunu merak edip duruyordu!"
+    }
+  ]
+}

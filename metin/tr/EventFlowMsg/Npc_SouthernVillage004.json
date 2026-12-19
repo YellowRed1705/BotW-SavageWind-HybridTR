@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage004.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Hey, you!",
+      "tr": "{{3:1:0000}}Hey, sen!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0102}}Don't these fish look delicious?!{{5:0}}\nI caught them myself!",
+      "tr": "{{3:1:0102}}Şu balıklar çok lezzetli görünmüyor mu?!{{5:0}}\nKendi ellerimle tuttum!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Have you gone sailing with a{{0:3:0000}} raft{{0:3:FFFF}}?{{1:4:000001000002}}",
+      "tr": "{{3:1:0000}}Hiç {{0:3:0000}}salla{{0:3:FFFF}} denize açıldın mı?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Well then, let me tell you a bit about it...{{5:1}}\nMost importantly, the wind is critical\nto getting around at sea.\nFishermen like us have learned, {{5:0}}after\nyears of experience,{{5:0}} to predict and use\nthe wind to control our ships.\n{{3:1:0018}}However...{{5:1}} I've heard there is an object\ncalled a {{0:3:0200}}Korok leaf {{0:3:FFFF}}that will help you\ncontrol the wind yourself!",
+      "tr": "{{3:1:0000}}Öyleyse sana biraz anlatayım...{{5:1}}\nHer şeyden önemlisi, denizde yol almak\niçin rüzgar hayati önem taşır.\nBizim gibi balıkçılar, {{5:0}}yılların tecrübesiyle{{5:0}}\nteknelerimizi yönlendirmek için rüzgarı\ntahmin edip kullanmayı öğrendik.\n{{3:1:0018}}Ancak...{{5:1}} Duyduğuma göre rüzgarı bizzat\nkontrol etmeni sağlayan {{0:3:0200}}Korok Yaprağı{{0:3:FFFF}} adlı\nbir eşya varmış!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0417}}Huh, never would have guessed that just\nfrom looking at ya.\n\nJust remember...going out to sea isn't\nsomething you should take lightly!{{5:0}} The\nwind can quickly strand you out there!",
+      "tr": "{{3:1:0417}}Vay, sana şöyle bir bakınca hiç tahmin\netmezdim doğrusu.\n\nYine de unutma... Denize açılmak hafife\nalınacak bir iş değildir!{{5:0}} Rüzgar seni bir anda\naçıklarda mahsur bırakabilir!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0022}}I've got an early morning, so I'm going\nto sleep.{{5:0}} You should get some sleep, too!",
+      "tr": "{{3:1:0022}}Sabah erkenden kalkacağım, o yüzden\nyatmaya gidiyorum.{{5:0}} Sen de uyusan iyi olur!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0511}}Going out to sea on a rainy day is\ndangerous!{{5:0}}\n\nThe wind is really strong, making it tough\nto control your boat. There's no way to\nbe sure you'll even come back alive!",
+      "tr": "{{3:1:0511}}Yağmurlu bir günde denize açılmak\nçok tehlikelidir!{{5:0}}\n\nRüzgar çok sert eser, tekneyi kontrol etmek\nzorlaşır. Sağ salim döneceğinin bile\nhiçbir garantisi olmaz!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}Rain, huh...{{5:0}}\nOn days like this, the only thing I can do\nis gamble at Cloyne's shop.{{1:4:060007000001}}",
+      "tr": "{{3:1:0B00}}Yağmur ha...{{5:0}}\nBöyle günlerde yapabileceğim tek şey\nCloyne'un dükkanında şans oyunu oynamak.{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0109}}Yup, that's right. Head over to Cloyne's\nplace next door and you can, too!{{1:4:080007000001}}",
+      "tr": "{{3:1:0109}}Aynen öyle. Yan taraftaki Cloyne'un\nmekanına uğrarsan sen de oynayabilirsin!{{1:4:080007000001}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:030D}}I'm a fisherman by trade. But I can't go\nout fishing when it's raining, so each\nraindrop cuts into my bottom line.",
+      "tr": "{{3:1:030D}}Mesleğim balıkçılık. Ama yağmur yağarken\nbalığa çıkamıyorum, o yüzden düşen her\ndamla kazancımı eritiyor."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Depends on your luck, for sure.",
+      "tr": "{{3:1:0000}}Kesinlikle şansına bağlı."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0600}}Doesn't that fish look delicious?{{5:0}} I caught\nit myself, too!\n\nYou're welcome to help yourself.\nI cooked way too much for just myself\nalone.",
+      "tr": "{{3:1:0600}}Şu balık nefis görünmüyor mu?{{5:0}} Üstelik kendi\nellerimle yakaladım!\n\nÇekinmeden alabilirsin.\nTek başıma yiyemeyeceğim kadar çok pişirmişim."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0600}}Do you like fish?{{1:4:020003000001}}",
+      "tr": "{{3:1:0600}}Balık sever misin?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0109}}The fish around here are really good!{{5:0}}\nAll it takes is a little taste to fall in love\nwith the local flavor!\nTake as many as you like—just give it\na try!",
+      "tr": "{{3:1:0109}}Buraların balığı gerçekten şahanedir!{{5:0}}\nYöresel lezzete aşık olman için tek bir\nlokma tatman yeter!\nİstediğin kadar al, yeter ki tadına bak!"
+    },
+    {
+      "label": "talk09",
+      "en": "Those grilled fish look really good.\nI wonder if they were caught locally...",
+      "tr": "Şu ızgara balıklar gerçekten nefis görünüyor.\nAcaba buralardan mı tutuldular..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0600}}How about it? Did you try the fish?{{5:1}}\nWasn't it delicious?{{1:4:040005000001}}",
+      "tr": "{{3:1:0600}}Nasıl buldun? Balığın tadına baktın mı?{{5:1}}\nÇok lezzetliydi, değil mi?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}You should hurry up and eat it!",
+      "tr": "{{3:1:0000}}Elini çabuk tutup bir an önce yemelisin!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0109}}Really delicious, wasn't it? These fish\nare the pride of our village!",
+      "tr": "{{3:1:0109}}Gerçekten çok lezzetliydi, değil mi? Bu balıklar\nköyümüzün medarıiftiharıdır!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0021}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "Nope.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0001",
+      "en": "I have!",
+      "tr": "Açıldım!"
+    },
+    {
+      "label": "0002",
+      "en": "Oh, yeah, I like fish.",
+      "tr": "Evet, balığı severim."
+    },
+    {
+      "label": "0003",
+      "en": "No way, I hate fish.",
+      "tr": "Asla, nefret ederim."
+    },
+    {
+      "label": "0004",
+      "en": "I ate it.",
+      "tr": "Yedim."
+    },
+    {
+      "label": "0005",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "0006",
+      "en": "Gamble?",
+      "tr": "Şans oyunu mu?"
+    },
+    {
+      "label": "0007",
+      "en": "What do you do?",
+      "tr": "Ne iş yapıyorsun?"
+    },
+    {
+      "label": "0008",
+      "en": "Is it profitable?",
+      "tr": "Kazançlı mı bari?"
+    },
+    {
+      "label": "Near00",
+      "en": "It's pouring!",
+      "tr": "Bardaktan boşanırcasına!"
+    },
+    {
+      "label": "Near01",
+      "en": "Time for sleep!",
+      "tr": "Uyku vakti!"
+    },
+    {
+      "label": "Near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    }
+  ]
+}

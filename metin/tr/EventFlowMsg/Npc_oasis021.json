@@ -1,0 +1,95 @@
+{
+  "file": "EventFlowMsg/Npc_oasis021.msbt",
+  "entries": [
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.{{5:2}}"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!{{5:2}}"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.{{5:2}}",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.{{5:2}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0000}}Are you a Hylian?\n\n\n{{3:1:0000}}It's always impressive when a Hylian\nmakes it across the desert.\n",
+      "tr": "{{3:1:0000}}Hylian mısın?\n\n\n{{3:1:0000}}Bir Hylian'ın çölü aşabilmesi her\nzaman etkileyicidir.\n"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}Are you shopping too?{{5:1}} I'm seeing if\nthere are any {{0:3:0200}}mighty bananas {{0:3:FFFF}}here...{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Sen de mi alışveriştesin?{{5:1}} Burada hiç\n{{0:3:0200}}güçlü muz{{0:3:FFFF}} var mı diye bakınıyorum...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Mighty bananas?",
+      "tr": "Güçlü muz mu?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{0:3:0200}}{{3:1:0004}}Mighty bananas{{0:3:FFFF}} are absolutely loaded\nwith protein and calories, you know.\nEating them will fill you with power!\n{{3:1:0B00}}They're always up for sale at\n{{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}, even though\nthere may not be a ton of them.\n{{3:1:0000}}I've heard about a tribe that only eats\n{{0:3:0200}}mighty bananas{{0:3:FFFF}}. Whenever they're\navailable, the tribe buys all it can.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Güçlü muzlar{{0:3:FFFF}} protein ve kalori deposudur.\nOnları yemek insana güç verir!\n\n{{3:1:0B00}}{{0:3:0200}}Kara Kara Pazarı'nda{{0:3:FFFF}} pek bol olmasa da\nher zaman satılır.\n\n{{3:1:0000}}Sadece {{0:3:0200}}güçlü muz{{0:3:FFFF}} yiyen bir kabile\nduydum. Nerede bulsalar hepsini\nsilip süpürüyorlarmış."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0004}}They're available at {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}},\nthough there may not be a ton of them.\n\n{{0:2:5000}}If I'm being honest, I can't {{0:3:0200}}sand-seal {{0:3:FFFF}}surf\nat all, so I can't travel far.{{5:2}}\nOh, please don't tell anyone.{{0:2:6400}}",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kara Kara Pazarı'nda{{0:3:FFFF}} pek bol olmasa da\nbulunabiliyor.\n\n{{0:2:5000}}Dürüst olmak gerekirse {{0:3:0200}}Kum Foku{{0:3:FFFF}} sörfü hiç\nyapamıyorum, o yüzden uzağa gidemiyorum.{{5:2}}\nLütfen kimseye söyleme.{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0000}}...Wait, if you go outside wearing that,\nyou'll freeze your bum right off.\n\n{{3:1:0B00}}I'd offer to let you stay at my house, but\nI'm already sharing my room, so I can't...\n\n{{3:1:0000}}It's possible that Romah's hotel may\nhave some open rooms tonight. You can\ngo check there. It's a very relaxing place.",
+      "tr": "{{3:1:0000}}...Bir dakika, dışarıya o kıyafetle\nçıkarsan buz kesersin.\n\n{{3:1:0B00}}Bizim evde kalmanı teklif ederdim ama\nodamı zaten paylaşıyorum, o yüzden\nolmaz...\n{{3:1:0000}}Romah'ın otelinde bu gece boş oda\nolabilir. Oraya bir bak. Çok rahatlatıcı\nbir yerdir."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{0:2:5000}}Mmm...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Mmm...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0100}}Another beautiful morning!",
+      "tr": "{{3:1:0100}}Güzel bir sabah daha!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0000}}My roommate Pritana used to go out\non the town and loudly get home really\nlate at night...\nBetween that and the Divine Beast's\nstomping... I really never got a good\nnight's sleep.\n{{3:1:0109}}But ever since the Divine Beast was\ncalmed, I wake up feeling totally\nrefreshed!",
+      "tr": "{{3:1:0000}}Oda arkadaşım Pritana eskiden dışarı\nçıkıp gece yarısı gürültüyle dönerdi...\n\nBir yandan o, bir yandan İlahi Canavar'ın\npatırtısı... Hiç doğru dürüst\nuyuyamıyordum.\n{{3:1:0109}}Ama İlahi Canavar sakinleştiğinden beri\nsabahları dinç uyanıyorum!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0000}}Talking with my vai friends makes\ntime fly...\n\n{{3:1:0B00}}But surprisingly, I've forgotten\neverything we talked about by the\nfollowing day...{{5:0}}",
+      "tr": "{{3:1:0000}}Vai dostlarımla sohbet ederken zaman\nsu gibi akıyor...\n\n{{3:1:0B00}}Ama ne hikmetse ertesi gün ne\nkonuştuğumuzu tamamen unutuyorum...{{5:0}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0000}}Strange to see a tourist like you\nthese days.",
+      "tr": "{{3:1:0000}}Bugünlerde senin gibi bir turist görmek\npek alışıldık değil."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0B00}}We haven't seen many outsiders around\nhere lately, thanks to that {{0:3:0200}}Divine Beast{{0:3:FFFF}}...\n\n{{3:1:0000}}I wish there were more brave vai like\nyou out there.",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} yüzünden son zamanlarda\nburalarda pek yabancı görmüyoruz...\n\n{{3:1:0000}}Keşke dışarıda senin gibi cesur vai'ler\ndaha çok olsa."
+    },
+    {
+      "label": "Near00",
+      "en": "Is that true?",
+      "tr": "Doğru mu bu?"
+    },
+    {
+      "label": "Near01",
+      "en": "Zzz...zzz...",
+      "tr": "Zzz... zzz..."
+    }
+  ]
+}

@@ -1,0 +1,3525 @@
+{
+  "file": "StaticMsg/LocationMarker.msbt",
+  "entries": [
+    {
+      "label": "AncientLabo",
+      "en": "Akkala Ancient Tech Lab",
+      "tr": "Akkala Kadim Teknoloji Laboratuvarı"
+    },
+    {
+      "label": "Assassin",
+      "en": "Yiga Clan Hideout",
+      "tr": "Yiga Klanı Sığınağı"
+    },
+    {
+      "label": "UMiiVillage",
+      "en": "Tarrey Town",
+      "tr": "Tarrey Kasabası"
+    },
+    {
+      "label": "Taura",
+      "en": "Lurelin Village",
+      "tr": "Lurelin Köyü"
+    },
+    {
+      "label": "KingValley",
+      "en": "Forgotten Temple",
+      "tr": "Unutulmuş Tapınak"
+    },
+    {
+      "label": "StartPoint",
+      "en": "Shrine of Resurrection",
+      "tr": "Diriliş Tapınağı"
+    },
+    {
+      "label": "Kakariko",
+      "en": "Kakariko Village",
+      "tr": "Kakariko Köyü"
+    },
+    {
+      "label": "Oasis",
+      "en": "Kara Kara Bazaar",
+      "tr": "Kara Kara Pazarı"
+    },
+    {
+      "label": "Mine",
+      "en": "Abandoned North Mine",
+      "tr": "Terk Edilmiş Kuzey Madeni"
+    },
+    {
+      "label": "Gerudo",
+      "en": "Gerudo Town",
+      "tr": "Gerudo Kasabası"
+    },
+    {
+      "label": "Cokiri",
+      "en": "Korok Forest",
+      "tr": "Korok Ormanı"
+    },
+    {
+      "label": "Goron",
+      "en": "Goron City",
+      "tr": "Goron Şehri"
+    },
+    {
+      "label": "WhiteZora",
+      "en": "Zora's Domain",
+      "tr": "Zora Diyarı"
+    },
+    {
+      "label": "TimesShrine",
+      "en": "Temple of Time",
+      "tr": "Zaman Tapınağı"
+    },
+    {
+      "label": "EastDam",
+      "en": "East Reservoir Lake",
+      "tr": "Doğu Baraj Gölü"
+    },
+    {
+      "label": "HyruleCastle",
+      "en": "Hyrule Castle",
+      "tr": "Hyrule Kalesi"
+    },
+    {
+      "label": "HatenoLabo",
+      "en": "Hateno Ancient Tech Lab",
+      "tr": "Hateno Kadim Teknoloji Laboratuvarı"
+    },
+    {
+      "label": "Hateno",
+      "en": "Hateno Village",
+      "tr": "Hateno Köyü"
+    },
+    {
+      "label": "ValleyVillage",
+      "en": "Flight Range",
+      "tr": "Uçuş Alanı"
+    },
+    {
+      "label": "LostForest",
+      "en": "Lost Woods",
+      "tr": "Kayıp Orman"
+    },
+    {
+      "label": "SouthMine",
+      "en": "Southern Mine",
+      "tr": "Güney Madeni"
+    },
+    {
+      "label": "Rito",
+      "en": "Rito Village",
+      "tr": "Rito Köyü"
+    },
+    {
+      "label": "HyruleGround",
+      "en": "Hyrule Kingdom",
+      "tr": "Hyrule Krallığı"
+    },
+    {
+      "label": "HopesPlateau",
+      "en": "Great Plateau",
+      "tr": "Büyük Plato"
+    },
+    {
+      "label": "GerudoCanyon_Entrance",
+      "en": "Gerudo Canyon Pass",
+      "tr": "Gerudo Kanyonu Geçidi"
+    },
+    {
+      "label": "GerudoDesert_Entrance",
+      "en": "Gerudo Desert Gateway",
+      "tr": "Gerudo Çölü Kapısı"
+    },
+    {
+      "label": "Cohorint",
+      "en": "Eventide Island",
+      "tr": "Eventide Adası"
+    },
+    {
+      "label": "WeaponCureSpring",
+      "en": "Great Fairy Fountain",
+      "tr": "Büyük Peri Pınarı"
+    },
+    {
+      "label": "WiseFountain",
+      "en": "Spring of Wisdom",
+      "tr": "Bilgelik Pınarı"
+    },
+    {
+      "label": "PowerFountain",
+      "en": "Spring of Power",
+      "tr": "Güç Pınarı"
+    },
+    {
+      "label": "DeathMountain_Entrance",
+      "en": "Maw of Death Mountain",
+      "tr": "Ölüm Dağı Ağzı"
+    },
+    {
+      "label": "OrdinBridge",
+      "en": "Bridge of Eldin",
+      "tr": "Eldin Köprüsü"
+    },
+    {
+      "label": "PostTownRuin",
+      "en": "Outpost Ruins",
+      "tr": "Karakol Harabeleri"
+    },
+    {
+      "label": "HyralBridge",
+      "en": "Bridge of Hylia",
+      "tr": "Hylia Köprüsü"
+    },
+    {
+      "label": "HatenoGate",
+      "en": "Fort Hateno",
+      "tr": "Hateno Hisarı"
+    },
+    {
+      "label": "EastPostTownRuin",
+      "en": "East Post Ruins",
+      "tr": "Doğu Karakolu Harabeleri"
+    },
+    {
+      "label": "MaronSpring",
+      "en": "Malanya Spring",
+      "tr": "Malanya Pınarı"
+    },
+    {
+      "label": "BraveFountain",
+      "en": "Spring of Courage",
+      "tr": "Cesaret Pınarı"
+    },
+    {
+      "label": "JokuBridge",
+      "en": "Proxim Bridge",
+      "tr": "Proxim Köprüsü"
+    },
+    {
+      "label": "GoronBridge",
+      "en": "Stolock Bridge",
+      "tr": "Stolock Köprüsü"
+    },
+    {
+      "label": "KochuBridge",
+      "en": "Kakariko Bridge",
+      "tr": "Kakariko Köprüsü"
+    },
+    {
+      "label": "FloriaBridge",
+      "en": "Floria Bridge",
+      "tr": "Floria Köprüsü"
+    },
+    {
+      "label": "DodoraBridge",
+      "en": "Luto's Crossing",
+      "tr": "Luto'nun Geçidi"
+    },
+    {
+      "label": "HeburaFossil",
+      "en": "Hebra Great Skeleton",
+      "tr": "Büyük Hebra İskeleti"
+    },
+    {
+      "label": "SnowStatue",
+      "en": "Statue of the Eighth Heroine",
+      "tr": "Sekizinci Kadın Kahraman Heykeli"
+    },
+    {
+      "label": "GerudoFossil",
+      "en": "Gerudo Great Skeleton",
+      "tr": "Büyük Gerudo İskeleti"
+    },
+    {
+      "label": "EastGerudoRuins",
+      "en": "East Gerudo Ruins",
+      "tr": "Doğu Gerudo Harabeleri"
+    },
+    {
+      "label": "SouthGerudoLegacy",
+      "en": "Arbiter's Grounds",
+      "tr": "Yargıç Meydanı"
+    },
+    {
+      "label": "LightningPlateau",
+      "en": "Thundra Plateau",
+      "tr": "Thundra Platosu"
+    },
+    {
+      "label": "KaturaCastle",
+      "en": "Sage Temple Ruins",
+      "tr": "Bilge Tapınağı Harabeleri"
+    },
+    {
+      "label": "SojijiPark",
+      "en": "Sanidin Park Ruins",
+      "tr": "Sanidin Parkı Harabeleri"
+    },
+    {
+      "label": "Corosseo",
+      "en": "Coliseum Ruins",
+      "tr": "Kolezyum Harabeleri"
+    },
+    {
+      "label": "NantanCastle",
+      "en": "South Lomei Labyrinth",
+      "tr": "Güney Lomei Labirenti"
+    },
+    {
+      "label": "SaihokuCastle",
+      "en": "North Lomei Labyrinth",
+      "tr": "Kuzey Lomei Labirenti"
+    },
+    {
+      "label": "CastleTownMark",
+      "en": "Hyrule Castle Town Ruins",
+      "tr": "Hyrule Kale Kasabası Harabeleri"
+    },
+    {
+      "label": "CelebrationPark",
+      "en": "Sacred Ground Ruins",
+      "tr": "Kutsal Alan Harabeleri"
+    },
+    {
+      "label": "RonronCity",
+      "en": "Mabe Village Ruins",
+      "tr": "Mabe Köyü Harabeleri"
+    },
+    {
+      "label": "HyruleGarrison",
+      "en": "Hyrule Garrison Ruins",
+      "tr": "Hyrule Garnizonu Harabeleri"
+    },
+    {
+      "label": "CentralExchange",
+      "en": "Exchange Ruins",
+      "tr": "Ticaret Meydanı Harabeleri"
+    },
+    {
+      "label": "FrontGatePosttown",
+      "en": "Gatepost Town Ruins",
+      "tr": "Kapı Kasabası Harabeleri"
+    },
+    {
+      "label": "BlindForest",
+      "en": "Thyphlo Ruins",
+      "tr": "Thyphlo Harabeleri"
+    },
+    {
+      "label": "AdeyaVillage",
+      "en": "Deya Village Ruins",
+      "tr": "Deya Köyü Harabeleri"
+    },
+    {
+      "label": "FironeForestEntrance",
+      "en": "Faron Woods",
+      "tr": "Faron Ormanı"
+    },
+    {
+      "label": "ZonauLegacy",
+      "en": "Zonai Ruins",
+      "tr": "Zonai Harabeleri"
+    },
+    {
+      "label": "OrdinFossil",
+      "en": "Eldin Great Skeleton",
+      "tr": "Büyük Eldin İskeleti"
+    },
+    {
+      "label": "WetGarrison",
+      "en": "Moor Garrison Ruins",
+      "tr": "Bataklık Garnizonu Harabeleri"
+    },
+    {
+      "label": "ChirakaVillage",
+      "en": "Goponga Village Ruins",
+      "tr": "Goponga Köyü Harabeleri"
+    },
+    {
+      "label": "AkkareZhai",
+      "en": "Akkala Citadel Ruins",
+      "tr": "Akkala Hisarı Harabeleri"
+    },
+    {
+      "label": "YashinoLegacy",
+      "en": "Palmorae Ruins",
+      "tr": "Palmorae Harabeleri"
+    },
+    {
+      "label": "LomeiIslands",
+      "en": "Lomei Labyrinth Island",
+      "tr": "Lomei Labirent Adası"
+    },
+    {
+      "label": "LanayruWestEntrance",
+      "en": "Lanayru Road - West Gate",
+      "tr": "Lanayru Yolu - Batı Kapısı"
+    },
+    {
+      "label": "LanayruEastEntrance",
+      "en": "Lanayru Road - East Gate",
+      "tr": "Lanayru Yolu - Doğu Kapısı"
+    },
+    {
+      "label": "ShigonDam",
+      "en": "Lanayru Promenade",
+      "tr": "Lanayru Gezinti Yolu"
+    },
+    {
+      "label": "StonePillers",
+      "en": "Ancient Columns",
+      "tr": "Kadim Sütunlar"
+    },
+    {
+      "label": "GameShiledSurf",
+      "en": "Selmie's Spot",
+      "tr": "Selmie'nin Yeri"
+    },
+    {
+      "label": "GameBalling",
+      "en": "Pondo's Lodge",
+      "tr": "Pondo'nun Kulübesi"
+    },
+    {
+      "label": "HeburaLodge",
+      "en": "Hebra Trailhead Lodge",
+      "tr": "Hebra Patika Kulübesi"
+    },
+    {
+      "label": "GameMarathon",
+      "en": "Footrace Check-In",
+      "tr": "Koşu Yarışı Kayıt Noktası"
+    },
+    {
+      "label": "GameYabusame",
+      "en": "Mounted Archery Camp",
+      "tr": "Atlı Okçuluk Kampı"
+    },
+    {
+      "label": "GameBitalockGolf",
+      "en": "Tanagar Canyon Course",
+      "tr": "Tanagar Kanyonu Parkuru"
+    },
+    {
+      "label": "GameZarashiRace",
+      "en": "Sand-Seal Rally",
+      "tr": "Kum Foku Yarışı"
+    },
+    {
+      "label": "GameGutsCriff",
+      "en": "Gut Check Rock",
+      "tr": "Azim Kayası"
+    },
+    {
+      "label": "HyruleCastle_Hall_0",
+      "en": "Sanctum",
+      "tr": "Kutsal Salon"
+    },
+    {
+      "label": "HyruleCastle_Hall_1",
+      "en": "Second Gatehouse",
+      "tr": "İkinci Kapı Kulesi"
+    },
+    {
+      "label": "HyruleCastle_Hall_2",
+      "en": "First Gatehouse",
+      "tr": "Birinci Kapı Kulesi"
+    },
+    {
+      "label": "HyruleCastle_Room_0",
+      "en": "Observation Room",
+      "tr": "Gözlem Odası"
+    },
+    {
+      "label": "HyruleCastle_Room_1",
+      "en": "Dining Hall",
+      "tr": "Yemek Salonu"
+    },
+    {
+      "label": "HyruleCastle_Room_2",
+      "en": "Guards' Chamber",
+      "tr": "Muhafızlar Odası"
+    },
+    {
+      "label": "HyruleCastle_Room_3",
+      "en": "Library",
+      "tr": "Kütüphane"
+    },
+    {
+      "label": "HyruleCastle_Room_5",
+      "en": "Lockup",
+      "tr": "Zindan"
+    },
+    {
+      "label": "HyruleCastle_Room_6",
+      "en": "Princess Zelda's Room",
+      "tr": "Prenses Zelda'nın Odası"
+    },
+    {
+      "label": "HyruleCastle_Room_7",
+      "en": "Docks",
+      "tr": "Rıhtım"
+    },
+    {
+      "label": "HyruleCastle_Room_8",
+      "en": "Princess Zelda's Study",
+      "tr": "Prenses Zelda'nın Çalışma Odası"
+    },
+    {
+      "label": "HyruleCastle_Room_9",
+      "en": "King's Study",
+      "tr": "Kral'ın Çalışma Odası"
+    },
+    {
+      "label": "HyruleCastle_Room_10",
+      "en": "East Passage",
+      "tr": "Doğu Geçidi"
+    },
+    {
+      "label": "HyruleCastle_Room_11",
+      "en": "West Passage",
+      "tr": "Batı Geçidi"
+    },
+    {
+      "label": "TurasuBridge",
+      "en": "Horse God Bridge",
+      "tr": "At Tanrısı Köprüsü"
+    },
+    {
+      "label": "MasazuBridge",
+      "en": "Moat Bridge",
+      "tr": "Hendek Köprüsü"
+    },
+    {
+      "label": "SarjonBridge",
+      "en": "Sarjon Bridge",
+      "tr": "Sarjon Köprüsü"
+    },
+    {
+      "label": "BigBrotherBridge",
+      "en": "Big Twin Bridge",
+      "tr": "Büyük İkiz Köprü"
+    },
+    {
+      "label": "LittleBrotherBridge",
+      "en": "Little Twin Bridge",
+      "tr": "Küçük İkiz Köprü"
+    },
+    {
+      "label": "AkkareZhaiBridge",
+      "en": "Akkala Bridge Ruins",
+      "tr": "Akkala Köprüsü Harabeleri"
+    },
+    {
+      "label": "AkkareBigBridge",
+      "en": "Akkala Span",
+      "tr": "Akkala Köprüsü"
+    },
+    {
+      "label": "MinakkareBridge",
+      "en": "Sokkala Bridge",
+      "tr": "Sokkala Köprüsü"
+    },
+    {
+      "label": "MinakkareBridgeEast",
+      "en": "East Sokkala Bridge",
+      "tr": "Doğu Sokkala Köprüsü"
+    },
+    {
+      "label": "MinakkareBridgeWest",
+      "en": "West Sokkala Bridge",
+      "tr": "Batı Sokkala Köprüsü"
+    },
+    {
+      "label": "TabantaBridge",
+      "en": "Tabantha Great Bridge",
+      "tr": "Büyük Tabantha Köprüsü"
+    },
+    {
+      "label": "FlowerSandbank",
+      "en": "Floret Sandbar",
+      "tr": "Çiçek Kumulu"
+    },
+    {
+      "label": "GutinizaPlainTomb",
+      "en": "Guchini Plain Barrows",
+      "tr": "Guchini Ovası Höyükleri"
+    },
+    {
+      "label": "Execution",
+      "en": "Castle Town Prison",
+      "tr": "Kale Kasabası Zindanı"
+    },
+    {
+      "label": "HyrulePark",
+      "en": "Hyrule Forest Park",
+      "tr": "Hyrule Orman Parkı"
+    },
+    {
+      "label": "HyruleTower",
+      "en": "Castle Town Watchtower",
+      "tr": "Kale Kasabası Gözetleme Kulesi"
+    },
+    {
+      "label": "HyruleTemple",
+      "en": "Hyrule Cathedral",
+      "tr": "Hyrule Katedrali"
+    },
+    {
+      "label": "HyruleWater",
+      "en": "Water Reservoir",
+      "tr": "Su Haznesi"
+    },
+    {
+      "label": "HyruleCentralPlace",
+      "en": "Central Square",
+      "tr": "Merkez Meydanı"
+    },
+    {
+      "label": "HyruleLabo",
+      "en": "Royal Ancient Lab Ruins",
+      "tr": "Kraliyet Kadim Laboratuvarı Harabeleri"
+    },
+    {
+      "label": "MarritaExchange",
+      "en": "Maritta Exchange Ruins",
+      "tr": "Maritta Ticaret Meydanı Harabeleri"
+    },
+    {
+      "label": "GarakishiVillage",
+      "en": "Shadow Hamlet Ruins",
+      "tr": "Gölge Mezrası Harabeleri"
+    },
+    {
+      "label": "TabantaCrater",
+      "en": "Gisa Crater",
+      "tr": "Gisa Krateri"
+    },
+    {
+      "label": "FlamingoSpa",
+      "en": "Goflam's Secret Hot Spring",
+      "tr": "Goflam'ın Gizli Kaplıcası"
+    },
+    {
+      "label": "KingfisherSpa",
+      "en": "Sherfin's Secret Hot Spring",
+      "tr": "Sherfin'in Gizli Kaplıcası"
+    },
+    {
+      "label": "ShinyarkiVillage",
+      "en": "Rauru Settlement Ruins",
+      "tr": "Rauru Yerleşkesi Harabeleri"
+    },
+    {
+      "label": "DragonMarsh",
+      "en": "Dragon Bone Mire",
+      "tr": "Ejder Kemiği Bataklığı"
+    },
+    {
+      "label": "GatakaraGarrison",
+      "en": "Kolomo Garrison Ruins",
+      "tr": "Kolomo Garnizonu Harabeleri"
+    },
+    {
+      "label": "BigTree",
+      "en": "Ancient Tree Stump",
+      "tr": "Kadim Ağaç Kütüğü"
+    },
+    {
+      "label": "AkkareGarrison",
+      "en": "Akkala Parade Ground Ruins",
+      "tr": "Akkala Talim Meydanı Harabeleri"
+    },
+    {
+      "label": "HyrulePlace",
+      "en": "Military Training Camp",
+      "tr": "Askeri Eğitim Kampı"
+    },
+    {
+      "label": "TabantaVillage",
+      "en": "Tabantha Village Ruins",
+      "tr": "Tabantha Köyü Harabeleri"
+    },
+    {
+      "label": "KumSpa",
+      "en": "Sturnida Secret Hot Spring",
+      "tr": "Sturnida Gizli Kaplıcası"
+    },
+    {
+      "label": "Quilton",
+      "en": "Fang and Bone",
+      "tr": "Diş ve Kemik"
+    },
+    {
+      "label": "BrosRock",
+      "en": "Warbler's Nest",
+      "tr": "Ötleğen Yuvası"
+    },
+    {
+      "label": "Tower01",
+      "en": "Hebra Tower",
+      "tr": "Hebra Kulesi"
+    },
+    {
+      "label": "Tower02",
+      "en": "Tabantha Tower",
+      "tr": "Tabantha Kulesi"
+    },
+    {
+      "label": "Tower03",
+      "en": "Gerudo Tower",
+      "tr": "Gerudo Kulesi"
+    },
+    {
+      "label": "Tower04",
+      "en": "Wasteland Tower",
+      "tr": "Çorak Topraklar Kulesi"
+    },
+    {
+      "label": "Tower05",
+      "en": "Woodland Tower",
+      "tr": "Orman Kulesi"
+    },
+    {
+      "label": "Tower06",
+      "en": "Central Tower",
+      "tr": "Merkez Kule"
+    },
+    {
+      "label": "Tower07",
+      "en": "Great Plateau Tower",
+      "tr": "Büyük Plato Kulesi"
+    },
+    {
+      "label": "Tower08",
+      "en": "Dueling Peaks Tower",
+      "tr": "Düello Zirveleri Kulesi"
+    },
+    {
+      "label": "Tower09",
+      "en": "Lake Tower",
+      "tr": "Göl Kulesi"
+    },
+    {
+      "label": "Tower10",
+      "en": "Eldin Tower",
+      "tr": "Eldin Kulesi"
+    },
+    {
+      "label": "Tower11",
+      "en": "Akkala Tower",
+      "tr": "Akkala Kulesi"
+    },
+    {
+      "label": "Tower12",
+      "en": "Lanayru Tower",
+      "tr": "Lanayru Kulesi"
+    },
+    {
+      "label": "Tower13",
+      "en": "Hateno Tower",
+      "tr": "Hateno Kulesi"
+    },
+    {
+      "label": "Tower14",
+      "en": "Faron Tower",
+      "tr": "Faron Kulesi"
+    },
+    {
+      "label": "Tower15",
+      "en": "Ridgeland Tower",
+      "tr": "Sırt Bölgesi Kulesi"
+    },
+    {
+      "label": "RemainsWind",
+      "en": "Divine Beast Vah Medoh",
+      "tr": "İlahi Canavar Vah Medoh"
+    },
+    {
+      "label": "RemainsFire",
+      "en": "Divine Beast Vah Rudania",
+      "tr": "İlahi Canavar Vah Rudania"
+    },
+    {
+      "label": "RemainsElectric",
+      "en": "Divine Beast Vah Naboris",
+      "tr": "İlahi Canavar Vah Naboris"
+    },
+    {
+      "label": "RemainsWater",
+      "en": "Divine Beast Vah Ruta",
+      "tr": "İlahi Canavar Vah Ruta"
+    },
+    {
+      "label": "FinalTrial",
+      "en": "Final Trial",
+      "tr": "Son Sınav"
+    },
+    {
+      "label": "HyruleDepthHatago",
+      "en": "Outskirt Stable",
+      "tr": "Sınır Ahırı"
+    },
+    {
+      "label": "TamourHatago",
+      "en": "East Akkala Stable",
+      "tr": "Doğu Akkala Ahırı"
+    },
+    {
+      "label": "GerudoHatago",
+      "en": "Gerudo Canyon Stable",
+      "tr": "Gerudo Kanyonu Ahırı"
+    },
+    {
+      "label": "FaronHatago002",
+      "en": "Highland Stable",
+      "tr": "Yayla Ahırı"
+    },
+    {
+      "label": "DeathMountainHatago",
+      "en": "Foothill Stable",
+      "tr": "Dağ Eteği Ahırı"
+    },
+    {
+      "label": "NorthHatelHatago",
+      "en": "Wetland Stable",
+      "tr": "Sulak Alan Ahırı"
+    },
+    {
+      "label": "TabantaBridgeHatago",
+      "en": "Tabantha Bridge Stable",
+      "tr": "Tabantha Köprüsü Ahırı"
+    },
+    {
+      "label": "TabantaHatago",
+      "en": "Snowfield Stable",
+      "tr": "Kar Ovası Ahırı"
+    },
+    {
+      "label": "TamurulHatago_02",
+      "en": "South Akkala Stable",
+      "tr": "Güney Akkala Ahırı"
+    },
+    {
+      "label": "FaronHatago000",
+      "en": "Dueling Peaks Stable",
+      "tr": "Düello Zirveleri Ahırı"
+    },
+    {
+      "label": "HyruleWestHatago",
+      "en": "Serenne Stable",
+      "tr": "Serenne Ahırı"
+    },
+    {
+      "label": "ForestHatago",
+      "en": "Woodland Stable",
+      "tr": "Orman Ahırı"
+    },
+    {
+      "label": "RitoHatago",
+      "en": "Rito Stable",
+      "tr": "Rito Ahırı"
+    },
+    {
+      "label": "RiverSideHatago",
+      "en": "Riverside Stable",
+      "tr": "Nehir Kıyısı Ahırı"
+    },
+    {
+      "label": "FaronHatago001",
+      "en": "Lakeside Stable",
+      "tr": "Göl Kıyısı Ahırı"
+    },
+    {
+      "label": "MapRegion_Tamul",
+      "en": "Akkala",
+      "tr": "Akkala"
+    },
+    {
+      "label": "MapRegion_Eldin",
+      "en": "Eldin",
+      "tr": "Eldin"
+    },
+    {
+      "label": "MapRegion_Gerudo",
+      "en": "Gerudo",
+      "tr": "Gerudo"
+    },
+    {
+      "label": "MapRegion_HyrulePrairie ",
+      "en": "Central Hyrule",
+      "tr": "Merkez Hyrule"
+    },
+    {
+      "label": "MapRegion_Hateru",
+      "en": "Necluda",
+      "tr": "Necluda"
+    },
+    {
+      "label": "MapRegion_Firone",
+      "en": "Faron",
+      "tr": "Faron"
+    },
+    {
+      "label": "MapRegion_Hebura",
+      "en": "Hebra",
+      "tr": "Hebra"
+    },
+    {
+      "label": "MapRegion_Lanayru",
+      "en": "Lanayru",
+      "tr": "Lanayru"
+    },
+    {
+      "label": "MapArea_TamulPlateau",
+      "en": "Akkala Highlands",
+      "tr": "Akkala Yaylaları"
+    },
+    {
+      "label": "MapArea_TamulSea",
+      "en": "Akkala Sea",
+      "tr": "Akkala Denizi"
+    },
+    {
+      "label": "MapArea_TamulOutback",
+      "en": "Deep Akkala",
+      "tr": "Derin Akkala"
+    },
+    {
+      "label": "MapArea_EldinMountains",
+      "en": "Eldin Mountains",
+      "tr": "Eldin Dağları"
+    },
+    {
+      "label": "MapArea_EldinCanyon",
+      "en": "Eldin Canyon",
+      "tr": "Eldin Kanyonu"
+    },
+    {
+      "label": "MapArea_GerudoHighlands",
+      "en": "Gerudo Highlands",
+      "tr": "Gerudo Yaylaları"
+    },
+    {
+      "label": "MapArea_GerudoDesert",
+      "en": "Gerudo Desert",
+      "tr": "Gerudo Çölü"
+    },
+    {
+      "label": "MapArea_TabantaFrontier",
+      "en": "Tabantha Frontier",
+      "tr": "Tabantha Sınırı"
+    },
+    {
+      "label": "MapArea_CentralHyrule",
+      "en": "Hyrule Field",
+      "tr": "Hyrule Ovası"
+    },
+    {
+      "label": "MapArea_DeathMountain",
+      "en": "Death Mountain",
+      "tr": "Ölüm Dağı"
+    },
+    {
+      "label": "MapArea_WestHateru",
+      "en": "West Necluda",
+      "tr": "Batı Necluda"
+    },
+    {
+      "label": "MapArea_HyruleHill",
+      "en": "Hyrule Ridge",
+      "tr": "Hyrule Sırtı"
+    },
+    {
+      "label": "MapArea_HyruleForest",
+      "en": "Great Hyrule Forest",
+      "tr": "Büyük Hyrule Ormanı"
+    },
+    {
+      "label": "MapArea_HyliaLake",
+      "en": "Lake Hylia",
+      "tr": "Hylia Gölü"
+    },
+    {
+      "label": "MapArea_HateruSea",
+      "en": "Necluda Sea",
+      "tr": "Necluda Denizi"
+    },
+    {
+      "label": "MapArea_EastHateru",
+      "en": "East Necluda",
+      "tr": "Doğu Necluda"
+    },
+    {
+      "label": "MapArea_FironeGrassland",
+      "en": "Faron Grasslands",
+      "tr": "Faron Çayırları"
+    },
+    {
+      "label": "MapArea_FironeSea",
+      "en": "Faron Sea",
+      "tr": "Faron Denizi"
+    },
+    {
+      "label": "MapArea_HeburaMountains",
+      "en": "Hebra Mountains",
+      "tr": "Hebra Dağları"
+    },
+    {
+      "label": "MapArea_LanayruSea",
+      "en": "Lanayru Sea",
+      "tr": "Lanayru Denizi"
+    },
+    {
+      "label": "MapArea_LiveMountain",
+      "en": "Mount Lanayru",
+      "tr": "Lanayru Dağı"
+    },
+    {
+      "label": "MapArea_LanayruWetlands",
+      "en": "Lanayru Wetlands",
+      "tr": "Lanayru Sulak Alanları"
+    },
+    {
+      "label": "MapArea_LanayruWaterSources",
+      "en": "Lanayru Great Spring",
+      "tr": "Büyük Lanayru Pınarı"
+    },
+    {
+      "label": "AgePlateau",
+      "en": "Jia Highlands",
+      "tr": "Jia Yaylaları"
+    },
+    {
+      "label": "AkazaMt",
+      "en": "Lanayru Range",
+      "tr": "Lanayru Sıradağları"
+    },
+    {
+      "label": "AgunaiLake",
+      "en": "Darunia Lake",
+      "tr": "Darunia Gölü"
+    },
+    {
+      "label": "AagetoMt",
+      "en": "Mount Agaat",
+      "tr": "Agaat Dağı"
+    },
+    {
+      "label": "AkkareBridge",
+      "en": "Akkala Span",
+      "tr": "Akkala Köprüsü"
+    },
+    {
+      "label": "AdeyaLake",
+      "en": "Deya Lake",
+      "tr": "Deya Gölü"
+    },
+    {
+      "label": "AnoleLake",
+      "en": "Gorko Lake",
+      "tr": "Gorko Gölü"
+    },
+    {
+      "label": "AnoleTunnel",
+      "en": "Gorko Tunnel",
+      "tr": "Gorko Tüneli"
+    },
+    {
+      "label": "BaconCliff",
+      "en": "Gortram Cliff",
+      "tr": "Gortram Uçurumu"
+    },
+    {
+      "label": "AmimePlateau",
+      "en": "Nette Plateau",
+      "tr": "Nette Platosu"
+    },
+    {
+      "label": "AmonenePlateau",
+      "en": "Ralis Pond",
+      "tr": "Ralis Göleti"
+    },
+    {
+      "label": "ArafuraPlain",
+      "en": "Fural Plain",
+      "tr": "Fural Ovası"
+    },
+    {
+      "label": "AraisoBeach",
+      "en": "Aris Beach",
+      "tr": "Aris Sahili"
+    },
+    {
+      "label": "AnchoBeach",
+      "en": "Toronbo Beach",
+      "tr": "Toronbo Sahili"
+    },
+    {
+      "label": "AnbonBeach",
+      "en": "Martha's Landing",
+      "tr": "Martha'nın Kıyısı"
+    },
+    {
+      "label": "EagleBridge",
+      "en": "Kolami Bridge",
+      "tr": "Kolami Köprüsü"
+    },
+    {
+      "label": "IkokoPlateau",
+      "en": "Talus Plateau",
+      "tr": "Talus Platosu"
+    },
+    {
+      "label": "IsakiCape",
+      "en": "Soka Point",
+      "tr": "Soka Burnu"
+    },
+    {
+      "label": "IbaraPlateau",
+      "en": "Ibara Butte",
+      "tr": "Ibara Tepesi"
+    },
+    {
+      "label": "ImeruMt",
+      "en": "Elma Knolls",
+      "tr": "Elma Tepecikleri"
+    },
+    {
+      "label": "IrimoRiver",
+      "en": "Goronbi River",
+      "tr": "Goronbi Nehri"
+    },
+    {
+      "label": "IrimoLake",
+      "en": "Goronbi Lake",
+      "tr": "Goronbi Gölü"
+    },
+    {
+      "label": "UchoPlateau",
+      "en": "Mable Ridge",
+      "tr": "Mable Sırtı"
+    },
+    {
+      "label": "UrokoCape",
+      "en": "Cape Cales",
+      "tr": "Cales Burnu"
+    },
+    {
+      "label": "UkkoPond",
+      "en": "Lake Kilsie",
+      "tr": "Kilsie Gölü"
+    },
+    {
+      "label": "UbotsuPlateau",
+      "en": "Ubota Point",
+      "tr": "Ubota Burnu"
+    },
+    {
+      "label": "UraitoLake",
+      "en": "Riola Spring",
+      "tr": "Riola Pınarı"
+    },
+    {
+      "label": "EunpoHighlands",
+      "en": "Deplian Badlands",
+      "tr": "Deplian Kıraçları"
+    },
+    {
+      "label": "EquePlateau",
+      "en": "Angel Peak",
+      "tr": "Melek Zirvesi"
+    },
+    {
+      "label": "ExpaTrees",
+      "en": "Retsam Forest",
+      "tr": "Retsam Ormanı"
+    },
+    {
+      "label": "ErumedaPlateau",
+      "en": "Meadela's Mantle",
+      "tr": "Meadela'nın Sırtı"
+    },
+    {
+      "label": "ElegLake",
+      "en": "Nabi Lake",
+      "tr": "Nabi Gölü"
+    },
+    {
+      "label": "EnRiver",
+      "en": "Menoat River",
+      "tr": "Menoat Nehri"
+    },
+    {
+      "label": "OoosePlain",
+      "en": "Oseira Plains",
+      "tr": "Oseira Ovaları"
+    },
+    {
+      "label": "OkuAkkarePlain",
+      "en": "Akkala Wilds",
+      "tr": "Akkala Yabanı"
+    },
+    {
+      "label": "OkuwaLake",
+      "en": "Lake Siela",
+      "tr": "Siela Gölü"
+    },
+    {
+      "label": "OshoromaLake",
+      "en": "Ruto Lake",
+      "tr": "Ruto Gölü"
+    },
+    {
+      "label": "OtsukoWet",
+      "en": "Torin Wetland",
+      "tr": "Torin Sulak Alanı"
+    },
+    {
+      "label": "OrupaPlateau",
+      "en": "Laparoh Mesa",
+      "tr": "Laparoh Platosu"
+    },
+    {
+      "label": "OngiForest",
+      "en": "Applean Forest",
+      "tr": "Applean Ormanı"
+    },
+    {
+      "label": "KamasuPlateau",
+      "en": "Kamah Plateau",
+      "tr": "Kamah Platosu"
+    },
+    {
+      "label": "KaiyanPlain",
+      "en": "Rabia Plain",
+      "tr": "Rabia Ovası"
+    },
+    {
+      "label": "KauLake",
+      "en": "Hebra Plunge",
+      "tr": "Hebra Çukuru"
+    },
+    {
+      "label": "FlogPond",
+      "en": "Hopper Pond",
+      "tr": "Kurbağa Göleti"
+    },
+    {
+      "label": "KakaomePlain",
+      "en": "Irch Plain",
+      "tr": "Irch Ovası"
+    },
+    {
+      "label": "GakanakkyoPlain",
+      "en": "West Hyrule Plains",
+      "tr": "Batı Hyrule Ovaları"
+    },
+    {
+      "label": "KakamoLake",
+      "en": "Telta Lake",
+      "tr": "Telta Gölü"
+    },
+    {
+      "label": "KakufusaPlain",
+      "en": "Whistling Hill",
+      "tr": "Islık Tepesi"
+    },
+    {
+      "label": "KagossaMt",
+      "en": "Zokassa Ridge",
+      "tr": "Zokassa Sırtı"
+    },
+    {
+      "label": "KazanaDungeon",
+      "en": "Tempest Gulch",
+      "tr": "Fırtına Yarığı"
+    },
+    {
+      "label": "KazusuPass",
+      "en": "Kaepora Pass",
+      "tr": "Kaepora Geçidi"
+    },
+    {
+      "label": "KapporeMt",
+      "en": "Mount Faloraa",
+      "tr": "Faloraa Dağı"
+    },
+    {
+      "label": "GashamaHill",
+      "en": "Crenel Hills",
+      "tr": "Crenel Tepeleri"
+    },
+    {
+      "label": "GashamahiMt",
+      "en": "Crenel Peak",
+      "tr": "Crenel Zirvesi"
+    },
+    {
+      "label": "KasuraMt",
+      "en": "Corvash Peak",
+      "tr": "Corvash Zirvesi"
+    },
+    {
+      "label": "KazuryuRiver",
+      "en": "Dracozu River",
+      "tr": "Dracozu Nehri"
+    },
+    {
+      "label": "KazuryuLake",
+      "en": "Dracozu Lake",
+      "tr": "Dracozu Gölü"
+    },
+    {
+      "label": "GasemaRiver",
+      "en": "Rutala River",
+      "tr": "Rutala Nehri"
+    },
+    {
+      "label": "GasemaDam",
+      "en": "Rutala Dam",
+      "tr": "Rutala Barajı"
+    },
+    {
+      "label": "GatakaraPond",
+      "en": "Lake Kolomo",
+      "tr": "Kolomo Gölü"
+    },
+    {
+      "label": "KamutariPlateau",
+      "en": "Phalian Highlands",
+      "tr": "Phalian Yaylaları"
+    },
+    {
+      "label": "GatinLake",
+      "en": "Cephla Lake",
+      "tr": "Cephla Gölü"
+    },
+    {
+      "label": "KattoriPlateau",
+      "en": "Farosh Hills",
+      "tr": "Farosh Tepeleri"
+    },
+    {
+      "label": "KaturaRiver",
+      "en": "Regencia River",
+      "tr": "Regencia Nehri"
+    },
+    {
+      "label": "GaneLake",
+      "en": "Purifier Lake",
+      "tr": "Arınma Gölü"
+    },
+    {
+      "label": "GarakishiPass",
+      "en": "Shadow Pass",
+      "tr": "Gölge Geçidi"
+    },
+    {
+      "label": "KarimikiLake",
+      "en": "Camphor Pond",
+      "tr": "Camphor Göleti"
+    },
+    {
+      "label": "GamettaPlateau",
+      "en": "Cliffs of Quince",
+      "tr": "Quince Uçurumları"
+    },
+    {
+      "label": "KarusaValley",
+      "en": "Karusa Valley",
+      "tr": "Karusa Vadisi"
+    },
+    {
+      "label": "GigiLake",
+      "en": "Boné Pond",
+      "tr": "Bone Göleti"
+    },
+    {
+      "label": "KikinosaPlain",
+      "en": "Upland Lindor",
+      "tr": "Lindor Yaylası"
+    },
+    {
+      "label": "GisaHill",
+      "en": "Nero Hill",
+      "tr": "Nero Tepesi"
+    },
+    {
+      "label": "GishiHill",
+      "en": "Piper Ridge",
+      "tr": "Piper Sırtı"
+    },
+    {
+      "label": "NorthHugeStone",
+      "en": "Great Cliffs",
+      "tr": "Büyük Uçurumlar"
+    },
+    {
+      "label": "TabantaSnow_North",
+      "en": "N. Tabantha Snowfield",
+      "tr": "Kuzey Tabantha Kar Ovası"
+    },
+    {
+      "label": "KitakkareBeach",
+      "en": "North Akkala Beach",
+      "tr": "Kuzey Akkala Sahili"
+    },
+    {
+      "label": "KitakkarePlateau",
+      "en": "North Akkala Foothill",
+      "tr": "Kuzey Akkala Eteği"
+    },
+    {
+      "label": "KitakkarePlain",
+      "en": "North Akkala Valley",
+      "tr": "Kuzey Akkala Vadisi"
+    },
+    {
+      "label": "KitanoBay",
+      "en": "Hateno Bay",
+      "tr": "Hateno Koyu"
+    },
+    {
+      "label": "BiginaTrees",
+      "en": "Ginner Woods",
+      "tr": "Ginner Ormanı"
+    },
+    {
+      "label": "KibakkaSnow",
+      "en": "Hebra Headspring",
+      "tr": "Hebra Kaynak Pınarı"
+    },
+    {
+      "label": "KibinaLake",
+      "en": "Herin Lake",
+      "tr": "Herin Gölü"
+    },
+    {
+      "label": "KihirePlain",
+      "en": "Keelay Plain",
+      "tr": "Keelay Ovası"
+    },
+    {
+      "label": "GibururuMt",
+      "en": "Ruto Mountain",
+      "tr": "Ruto Dağı"
+    },
+    {
+      "label": "GibogaHill",
+      "en": "Rok Woods",
+      "tr": "Rok Ormanı"
+    },
+    {
+      "label": "GiminoPond",
+      "en": "Lake Sumac",
+      "tr": "Sumac Gölü"
+    },
+    {
+      "label": "KiyanbaTrees",
+      "en": "Minshi Woods",
+      "tr": "Minshi Ormanı"
+    },
+    {
+      "label": "GyunaIsland",
+      "en": "Ankel Island",
+      "tr": "Ankel Adası"
+    },
+    {
+      "label": "KimarikaPlateau",
+      "en": "Nirvata Plateau",
+      "tr": "Nirvata Platosu"
+    },
+    {
+      "label": "KimarikaMt",
+      "en": "Peak of Awakening",
+      "tr": "Uyanış Zirvesi"
+    },
+    {
+      "label": "KirisasaPlateau",
+      "en": "Lanayru Bluff",
+      "tr": "Lanayru Kayalığı"
+    },
+    {
+      "label": "KiriyabuMt",
+      "en": "Bonooru's Stand",
+      "tr": "Bonooru'nun Tepesi"
+    },
+    {
+      "label": "KinmePlateau",
+      "en": "Koholit Rock",
+      "tr": "Koholit Kayası"
+    },
+    {
+      "label": "KinshoiMt",
+      "en": "Mount Daphnes",
+      "tr": "Daphnes Dağı"
+    },
+    {
+      "label": "GimpoMt",
+      "en": "Mount Floria",
+      "tr": "Floria Dağı"
+    },
+    {
+      "label": "KumPlateau",
+      "en": "Sturnida Basin",
+      "tr": "Sturnida Havzası"
+    },
+    {
+      "label": "KukujaValley",
+      "en": "Tanagar Canyon",
+      "tr": "Tanagar Kanyonu"
+    },
+    {
+      "label": "KutiffMt",
+      "en": "Mount Rhoam",
+      "tr": "Rhoam Dağı"
+    },
+    {
+      "label": "GutinizaPlain",
+      "en": "Guchini Plain",
+      "tr": "Guchini Ovası"
+    },
+    {
+      "label": "KutenLake",
+      "en": "Uten Marsh",
+      "tr": "Uten Bataklığı"
+    },
+    {
+      "label": "KunaiBridge",
+      "en": "Aquame Bridge",
+      "tr": "Aquame Köprüsü"
+    },
+    {
+      "label": "KunaiLake",
+      "en": "Aquame Lake",
+      "tr": "Aquame Gölü"
+    },
+    {
+      "label": "KuhanLake",
+      "en": "Hanu Pond",
+      "tr": "Hanu Göleti"
+    },
+    {
+      "label": "GumaroValley",
+      "en": "Atun Valley",
+      "tr": "Atun Vadisi"
+    },
+    {
+      "label": "KurisobeSnow",
+      "en": "Risoka Snowfield",
+      "tr": "Risoka Kar Ovası"
+    },
+    {
+      "label": "KurindaPrairie",
+      "en": "Darybon Plains",
+      "tr": "Darybon Ovaları"
+    },
+    {
+      "label": "CresiaPeninsula",
+      "en": "Cape Cresia",
+      "tr": "Cresia Burnu"
+    },
+    {
+      "label": "KuroidaPlateau",
+      "en": "Breman Peak",
+      "tr": "Breman Zirvesi"
+    },
+    {
+      "label": "GeraRiver",
+      "en": "Fir River",
+      "tr": "Göknar Nehri"
+    },
+    {
+      "label": "GerudoCanyon",
+      "en": "Gerudo Canyon",
+      "tr": "Gerudo Kanyonu"
+    },
+    {
+      "label": "GerudoSummit",
+      "en": "Gerudo Summit",
+      "tr": "Gerudo Doruğu"
+    },
+    {
+      "label": "GenLake",
+      "en": "Lake Ferona",
+      "tr": "Ferona Gölü"
+    },
+    {
+      "label": "GoanaValley",
+      "en": "Gama Cove",
+      "tr": "Gama Koyu"
+    },
+    {
+      "label": "GoinaPlateau",
+      "en": "Pierre Plateau",
+      "tr": "Pierre Platosu"
+    },
+    {
+      "label": "KoganeyaLake",
+      "en": "Keya Pond",
+      "tr": "Keya Göleti"
+    },
+    {
+      "label": "KokuppiSnow",
+      "en": "Kopeeki Drifts",
+      "tr": "Kopeeki Kar Yığınları"
+    },
+    {
+      "label": "KokuwaLake",
+      "en": "Ash Swamp",
+      "tr": "Kül Bataklığı"
+    },
+    {
+      "label": "KoshaIsland",
+      "en": "Davdi Island",
+      "tr": "Davdi Adası"
+    },
+    {
+      "label": "GobyMt",
+      "en": "Tuft Mountain",
+      "tr": "Tuft Dağı"
+    },
+    {
+      "label": "KomoreBeach",
+      "en": "Komo Shoreline",
+      "tr": "Komo Kıyısı"
+    },
+    {
+      "label": "GoyoLake",
+      "en": "Bloodleaf Lake",
+      "tr": "Kanyaprak Gölü"
+    },
+    {
+      "label": "GoronSpa",
+      "en": "Goron Hot Springs",
+      "tr": "Goron Kaplıcaları"
+    },
+    {
+      "label": "KondanaLake",
+      "en": "Darb Pond",
+      "tr": "Darb Göleti"
+    },
+    {
+      "label": "SaiMt",
+      "en": "Mount Gustaf",
+      "tr": "Gustaf Dağı"
+    },
+    {
+      "label": "SaohPoint",
+      "en": "Ternio Trail",
+      "tr": "Ternio Patikası"
+    },
+    {
+      "label": "SasamuroBeach",
+      "en": "Clarnet Coast",
+      "tr": "Clarnet Sahili"
+    },
+    {
+      "label": "SanaePlateau",
+      "en": "Hills of Baumer",
+      "tr": "Baumer Tepeleri"
+    },
+    {
+      "label": "ZaridoLake",
+      "en": "Lake Darman",
+      "tr": "Darman Gölü"
+    },
+    {
+      "label": "ZaridoPlateau",
+      "en": "Eldin's Flank",
+      "tr": "Eldin Yamacı"
+    },
+    {
+      "label": "SaphiasPlateau",
+      "en": "Sapphia's Table",
+      "tr": "Sapphia'nın Düzlüğü"
+    },
+    {
+      "label": "ZamaPlain",
+      "en": "Seres Scablands",
+      "tr": "Seres Kıraçları"
+    },
+    {
+      "label": "OsanjoBridge",
+      "en": "Helmhead Bridge",
+      "tr": "Helmhead Köprüsü"
+    },
+    {
+      "label": "SanrosaLake",
+      "en": "Pico Pond",
+      "tr": "Pico Göleti"
+    },
+    {
+      "label": "ShijoBridge",
+      "en": "Orsedd Bridge",
+      "tr": "Orsedd Köprüsü"
+    },
+    {
+      "label": "JiuRiver",
+      "en": "Zora River",
+      "tr": "Zora Nehri"
+    },
+    {
+      "label": "JedaPlateau",
+      "en": "Koukot Plateau",
+      "tr": "Koukot Platosu"
+    },
+    {
+      "label": "ShikuriIslands",
+      "en": "Wintre Island",
+      "tr": "Wintre Adası"
+    },
+    {
+      "label": "JijigegeMt",
+      "en": "Mount Rozudo",
+      "tr": "Rozudo Dağı"
+    },
+    {
+      "label": "ShitanoPond",
+      "en": "Firly Pond",
+      "tr": "Firly Göleti"
+    },
+    {
+      "label": "ShinikkyoForest",
+      "en": "Giant's Forest",
+      "tr": "Dev Ormanı"
+    },
+    {
+      "label": "ShichijoBridge",
+      "en": "Horwell Bridge",
+      "tr": "Horwell Köprüsü"
+    },
+    {
+      "label": "ZitoGreens",
+      "en": "Passeri Greenbelt",
+      "tr": "Passeri Yeşilliği"
+    },
+    {
+      "label": "ShimukaPlateau",
+      "en": "Robred Dropoff",
+      "tr": "Robred Uçurumu"
+    },
+    {
+      "label": "ShinyarkiPlateau",
+      "en": "Rauru Hillside",
+      "tr": "Rauru Yamacı"
+    },
+    {
+      "label": "ZifForest",
+      "en": "Forest of Time",
+      "tr": "Zaman Ormanı"
+    },
+    {
+      "label": "ShariverMt",
+      "en": "Talonto Peak",
+      "tr": "Talonto Zirvesi"
+    },
+    {
+      "label": "SarjonForest",
+      "en": "Sarjon Woods",
+      "tr": "Sarjon Ormanı"
+    },
+    {
+      "label": "SugrantForest",
+      "en": "Pagos Woods",
+      "tr": "Pagos Ormanı"
+    },
+    {
+      "label": "DamzelForest",
+      "en": "Damel Forest",
+      "tr": "Damel Ormanı"
+    },
+    {
+      "label": "FinrasForest",
+      "en": "Finra Woods",
+      "tr": "Finra Ormanı"
+    },
+    {
+      "label": "BonrasForest",
+      "en": "Bronas Forest",
+      "tr": "Bronas Ormanı"
+    },
+    {
+      "label": "RiberaForest",
+      "en": "Ebara Forest",
+      "tr": "Ebara Ormanı"
+    },
+    {
+      "label": "JogoBridge",
+      "en": "Rebonae Bridge",
+      "tr": "Rebonae Köprüsü"
+    },
+    {
+      "label": "TrakaIsland_Small",
+      "en": "Bannan Island",
+      "tr": "Bannan Adası"
+    },
+    {
+      "label": "TrakaIsland_New",
+      "en": "Molida Island",
+      "tr": "Molida Adası"
+    },
+    {
+      "label": "SusukadiBridge",
+      "en": "Inogo Bridge",
+      "tr": "Inogo Köprüsü"
+    },
+    {
+      "label": "SusonoPlain",
+      "en": "Illumeni Plateau",
+      "tr": "Illumeni Platosu"
+    },
+    {
+      "label": "SusonoLake",
+      "en": "Rutile Lake",
+      "tr": "Rutile Gölü"
+    },
+    {
+      "label": "SusonoRiver",
+      "en": "Tamio River",
+      "tr": "Tamio Nehri"
+    },
+    {
+      "label": "FairyForest",
+      "en": "Forest of Spirits",
+      "tr": "Ruhlar Ormanı"
+    },
+    {
+      "label": "XekuBridge",
+      "en": "Digdogg Suspension Bridge",
+      "tr": "Digdogg Asma Köprüsü"
+    },
+    {
+      "label": "XehaPlateau",
+      "en": "Upland Zorana",
+      "tr": "Zorana Yaylası"
+    },
+    {
+      "label": "IsakuIslands",
+      "en": "Millennio Sandbar",
+      "tr": "Millennio Kumulu"
+    },
+    {
+      "label": "ZoraBridge",
+      "en": "Great Zora Bridge",
+      "tr": "Büyük Zora Köprüsü"
+    },
+    {
+      "label": "SojijiHill",
+      "en": "Safula Hill",
+      "tr": "Safula Tepesi"
+    },
+    {
+      "label": "SotonkaBridge",
+      "en": "Manhala Bridge",
+      "tr": "Manhala Köprüsü"
+    },
+    {
+      "label": "SoridaPeninsula",
+      "en": "Tingel Island",
+      "tr": "Tingel Adası"
+    },
+    {
+      "label": "SonoPrairie",
+      "en": "Trilby Plain",
+      "tr": "Trilby Ovası"
+    },
+    {
+      "label": "TargarPlain",
+      "en": "Brynna Plain",
+      "tr": "Brynna Ovası"
+    },
+    {
+      "label": "TafeaHill",
+      "en": "Taafei Hill",
+      "tr": "Taafei Tepesi"
+    },
+    {
+      "label": "TagonaTrees",
+      "en": "Tabahl Woods",
+      "tr": "Tabahl Ormanı"
+    },
+    {
+      "label": "DasukidaPlateau",
+      "en": "Dunsel Plateau",
+      "tr": "Dunsel Platosu"
+    },
+    {
+      "label": "DasukidaMt",
+      "en": "Mount Dunsel",
+      "tr": "Dunsel Dağı"
+    },
+    {
+      "label": "TaserakaBridge",
+      "en": "Thims Bridge",
+      "tr": "Thims Köprüsü"
+    },
+    {
+      "label": "DatsuPlain",
+      "en": "Parache Plains",
+      "tr": "Parache Ovaları"
+    },
+    {
+      "label": "TakkikaPlain",
+      "en": "Nima Plain",
+      "tr": "Nima Ovası"
+    },
+    {
+      "label": "TatsubaLake",
+      "en": "Batrea Lake",
+      "tr": "Batrea Gölü"
+    },
+    {
+      "label": "DanioPlain",
+      "en": "Ukuku Plains",
+      "tr": "Ukuku Ovaları"
+    },
+    {
+      "label": "TryCape",
+      "en": "Shatterback Point",
+      "tr": "Sırtkıran Burnu"
+    },
+    {
+      "label": "TabantaSnow",
+      "en": "Tabantha Tundra",
+      "tr": "Tabantha Tundrası"
+    },
+    {
+      "label": "TabantaHill",
+      "en": "Tabantha Hills",
+      "tr": "Tabantha Tepeleri"
+    },
+    {
+      "label": "TamaLake",
+      "en": "Tama Pond",
+      "tr": "Tama Göleti"
+    },
+    {
+      "label": "TamulPlain",
+      "en": "Ordorac Quarry",
+      "tr": "Ordorac Taş Ocağı"
+    },
+    {
+      "label": "DarinoPond",
+      "en": "Nirvata Lake",
+      "tr": "Nirvata Gölü"
+    },
+    {
+      "label": "TaruhoPlateau",
+      "en": "Firly Plateau",
+      "tr": "Firly Platosu"
+    },
+    {
+      "label": "ChagaraMt",
+      "en": "Gogobi Shores",
+      "tr": "Gogobi Kıyıları"
+    },
+    {
+      "label": "ChuonoPond",
+      "en": "Zelkoa Pond",
+      "tr": "Zelkoa Göleti"
+    },
+    {
+      "label": "TrakaIsland",
+      "en": "Linebeck Island",
+      "tr": "Linebeck Adası"
+    },
+    {
+      "label": "TrakaIsland_South",
+      "en": "Zauz Island",
+      "tr": "Zauz Adası"
+    },
+    {
+      "label": "TrakaIsland_North",
+      "en": "Shrine Island",
+      "tr": "Tapınak Adası"
+    },
+    {
+      "label": "TrakaIsland_Big",
+      "en": "Mercay Island",
+      "tr": "Mercay Adası"
+    },
+    {
+      "label": "TuaboSnow",
+      "en": "Vatorsa Snowfield",
+      "tr": "Vatorsa Kar Ovası"
+    },
+    {
+      "label": "TsukaiePlateau",
+      "en": "Stinger Cliffs",
+      "tr": "Stinger Uçurumları"
+    },
+    {
+      "label": "TutukikiSnow",
+      "en": "Pikida Stonegrove",
+      "tr": "Pikida Taş Korusu"
+    },
+    {
+      "label": "TurasuLake",
+      "en": "Lake of the Horse God",
+      "tr": "At Tanrısı Gölü"
+    },
+    {
+      "label": "TunbriPlain",
+      "en": "Courage Steppe",
+      "tr": "Cesaret Bozkırı"
+    },
+    {
+      "label": "DekamuPlain",
+      "en": "Marblod Plain",
+      "tr": "Marblod Ovası"
+    },
+    {
+      "label": "DeathCaldera",
+      "en": "Death Caldera",
+      "tr": "Ölüm Kalderası"
+    },
+    {
+      "label": "TehotaWet",
+      "en": "Nautelle Wetlands",
+      "tr": "Nautelle Sulak Alanları"
+    },
+    {
+      "label": "TeraPlain",
+      "en": "Mabe Prairie",
+      "tr": "Mabe Çayırı"
+    },
+    {
+      "label": "TennoMt",
+      "en": "Washa's Bluff",
+      "tr": "Washa'nın Kayalığı"
+    },
+    {
+      "label": "TeguriPlain",
+      "en": "Grinnden Plains",
+      "tr": "Grinnden Ovaları"
+    },
+    {
+      "label": "TerumePass",
+      "en": "Taran Pass",
+      "tr": "Taran Geçidi"
+    },
+    {
+      "label": "TerumeMt",
+      "en": "Mount Taran",
+      "tr": "Taran Dağı"
+    },
+    {
+      "label": "TotenLake",
+      "en": "Oakle's Navel",
+      "tr": "Oakle Göbeği"
+    },
+    {
+      "label": "TomiyoPlateau",
+      "en": "Trotter's Downfall",
+      "tr": "Trotter'in Düşüşü"
+    },
+    {
+      "label": "DokamamaPlain",
+      "en": "Sahasra Slope",
+      "tr": "Sahasra Yamacı"
+    },
+    {
+      "label": "DokuroPond",
+      "en": "Skull Lake",
+      "tr": "Kafatası Gölü"
+    },
+    {
+      "label": "AzimetosPlateau",
+      "en": "Mystathi's Shelf",
+      "tr": "Mystathi'nin Terası"
+    },
+    {
+      "label": "DotiBeach",
+      "en": "Rimba Beach",
+      "tr": "Rimba Sahili"
+    },
+    {
+      "label": "TotsugeBridge",
+      "en": "Carok Bridge",
+      "tr": "Carok Köprüsü"
+    },
+    {
+      "label": "TohikiLake",
+      "en": "Koto Pond",
+      "tr": "Koto Göleti"
+    },
+    {
+      "label": "TorumaDesert",
+      "en": "Toruma Dunes",
+      "tr": "Toruma Kumulları"
+    },
+    {
+      "label": "DonLake",
+      "en": "Lulu Lake",
+      "tr": "Lulu Gölü"
+    },
+    {
+      "label": "NagyuPlateau",
+      "en": "Tal Tal Peak",
+      "tr": "Tal Tal Zirvesi"
+    },
+    {
+      "label": "NaierunPeninsula",
+      "en": "Lodrum Headland",
+      "tr": "Lodrum Burnu"
+    },
+    {
+      "label": "TrakaIsland_Center",
+      "en": "Goponga Island",
+      "tr": "Goponga Adası"
+    },
+    {
+      "label": "NaganizaHill",
+      "en": "Temto Hill",
+      "tr": "Temto Tepesi"
+    },
+    {
+      "label": "NanaimoPlain",
+      "en": "Rowan Plain",
+      "tr": "Rowan Ovası"
+    },
+    {
+      "label": "NaruguPeninsula",
+      "en": "Mapla Point",
+      "tr": "Mapla Burnu"
+    },
+    {
+      "label": "NangoPond",
+      "en": "Zelo Pond",
+      "tr": "Zelo Göleti"
+    },
+    {
+      "label": "NikakaIsland",
+      "en": "Isle of Rabac",
+      "tr": "Rabac Adası"
+    },
+    {
+      "label": "NiiLake",
+      "en": "Cora Lake",
+      "tr": "Cora Gölü"
+    },
+    {
+      "label": "NitariBeach",
+      "en": "Korne Beach",
+      "tr": "Korne Sahili"
+    },
+    {
+      "label": "WestEunpoHighlands",
+      "en": "West Deplian Badlands",
+      "tr": "Batı Deplian Kıraçları"
+    },
+    {
+      "label": "WestGerudo",
+      "en": "West Barrens",
+      "tr": "Batı Çoraklığı"
+    },
+    {
+      "label": "WestGerudoRuins",
+      "en": "West Gerudo Ruins",
+      "tr": "Batı Gerudo Harabeleri"
+    },
+    {
+      "label": "TrakaIsland_West",
+      "en": "Wes Island",
+      "tr": "Wes Adası"
+    },
+    {
+      "label": "NishakkarePlain",
+      "en": "Kanalet Ridge",
+      "tr": "Kanalet Sırtı"
+    },
+    {
+      "label": "NishojiBridge",
+      "en": "Gleeok Bridge",
+      "tr": "Gleeok Köprüsü"
+    },
+    {
+      "label": "HopeBridge",
+      "en": "Bank of Wishes",
+      "tr": "Dilek Kıyısı"
+    },
+    {
+      "label": "NezuppoTrees",
+      "en": "Pappetto Grove",
+      "tr": "Pappetto Korusu"
+    },
+    {
+      "label": "NefraHill",
+      "en": "Nephra Hill",
+      "tr": "Nephra Tepesi"
+    },
+    {
+      "label": "NomyPlain",
+      "en": "Ludfo's Bog",
+      "tr": "Ludfo'nun Bataklığı"
+    },
+    {
+      "label": "PaiyuBay",
+      "en": "Horon Lagoon",
+      "tr": "Horon Lagünü"
+    },
+    {
+      "label": "Hyrule_Out",
+      "en": "Hyrule Castle Moat",
+      "tr": "Hyrule Kalesi Hendeği"
+    },
+    {
+      "label": "LakeHylia",
+      "en": "Lake Hylia",
+      "tr": "Hylia Gölü"
+    },
+    {
+      "label": "HyliaMt",
+      "en": "Mount Hylia",
+      "tr": "Hylia Dağı"
+    },
+    {
+      "label": "HyralIslands",
+      "en": "Hylia Island",
+      "tr": "Hylia Adası"
+    },
+    {
+      "label": "HyliaRiver",
+      "en": "River of the Dead",
+      "tr": "Ölüler Nehri"
+    },
+    {
+      "label": "PakanchiIsland",
+      "en": "Knuckel Island",
+      "tr": "Knuckel Adası"
+    },
+    {
+      "label": "HagoromoLake",
+      "en": "Lantern Lake",
+      "tr": "Fener Gölü"
+    },
+    {
+      "label": "HagoromoFalls",
+      "en": "Lantern Falls",
+      "tr": "Fener Şelalesi"
+    },
+    {
+      "label": "HashibiroLake",
+      "en": "Strock Lake",
+      "tr": "Strock Gölü"
+    },
+    {
+      "label": "HatenoBay",
+      "en": "Kitano Bay",
+      "tr": "Kitano Koyu"
+    },
+    {
+      "label": "HatenoBeach",
+      "en": "Hateno Beach",
+      "tr": "Hateno Sahili"
+    },
+    {
+      "label": "HatenokoIsland",
+      "en": "Tenoko Island",
+      "tr": "Tenoko Adası"
+    },
+    {
+      "label": "HachijoBridge",
+      "en": "Owlan Bridge",
+      "tr": "Owlan Köprüsü"
+    },
+    {
+      "label": "BachimakuMt",
+      "en": "Solewood Range",
+      "tr": "Solewood Sıradağları"
+    },
+    {
+      "label": "PaparaPlateau",
+      "en": "Stalry Plateau",
+      "tr": "Stalry Platosu"
+    },
+    {
+      "label": "PafaBeach",
+      "en": "Puffer Beach",
+      "tr": "Puffer Sahili"
+    },
+    {
+      "label": "HamiyonPlain",
+      "en": "Ovli Plain",
+      "tr": "Ovli Ovası"
+    },
+    {
+      "label": "BameHill",
+      "en": "Passer Hill",
+      "tr": "Passer Tepesi"
+    },
+    {
+      "label": "BarakkiPlain",
+      "en": "Dalite Forest",
+      "tr": "Dalite Ormanı"
+    },
+    {
+      "label": "HarayaLake",
+      "en": "Haran Lake",
+      "tr": "Haran Gölü"
+    },
+    {
+      "label": "PearlWaste",
+      "en": "Palu Wasteland",
+      "tr": "Palu Çoraklığı"
+    },
+    {
+      "label": "BarumePlain",
+      "en": "Barula Plain",
+      "tr": "Barula Ovası"
+    },
+    {
+      "label": "BantaValley",
+      "en": "Breach of Demise",
+      "tr": "Yıkım Yarığı"
+    },
+    {
+      "label": "BanmezaLake",
+      "en": "Harker Lake",
+      "tr": "Harker Gölü"
+    },
+    {
+      "label": "HigashinoBay",
+      "en": "Deepback Bay",
+      "tr": "Derin Koy"
+    },
+    {
+      "label": "HigakkareBeach",
+      "en": "East Akkala Beach",
+      "tr": "Doğu Akkala Sahili"
+    },
+    {
+      "label": "BituoValley",
+      "en": "Tobio's Hollow",
+      "tr": "Tobio'nun Çukuru"
+    },
+    {
+      "label": "BiridinHill",
+      "en": "Birida Lookout",
+      "tr": "Birida Gözetleme Tepesi"
+    },
+    {
+      "label": "EastEunpoHighlands",
+      "en": "East Deplian Badlands",
+      "tr": "Doğu Deplian Kıraçları"
+    },
+    {
+      "label": "EastGerudo",
+      "en": "East Barrens",
+      "tr": "Doğu Çoraklığı"
+    },
+    {
+      "label": "EastGerudoPlateau",
+      "en": "East Gerudo Mesa",
+      "tr": "Doğu Gerudo Platosu"
+    },
+    {
+      "label": "TrakaIsland_East",
+      "en": "Kincean Island",
+      "tr": "Kincean Adası"
+    },
+    {
+      "label": "EastShrine",
+      "en": "Eastern Abbey",
+      "tr": "Doğu Manastırı"
+    },
+    {
+      "label": "BigalLake",
+      "en": "Medingo Pool",
+      "tr": "Medingo Havuzu"
+    },
+    {
+      "label": "HigakkarePlain",
+      "en": "East Akkala Plains",
+      "tr": "Doğu Akkala Ovaları"
+    },
+    {
+      "label": "HimeidaMt",
+      "en": "Meda Mountain",
+      "tr": "Meda Dağı"
+    },
+    {
+      "label": "BironSnow",
+      "en": "Biron Snowshelf",
+      "tr": "Biron Kar Terası"
+    },
+    {
+      "label": "BuidaLake",
+      "en": "Rassla Lake",
+      "tr": "Rassla Gölü"
+    },
+    {
+      "label": "FeoreRiver",
+      "en": "Lake Mekar",
+      "tr": "Mekar Gölü"
+    },
+    {
+      "label": "FenaMt",
+      "en": "Mount Nabooru",
+      "tr": "Nabooru Dağı"
+    },
+    {
+      "label": "VPlateau",
+      "en": "Zirco Mesa",
+      "tr": "Zirco Platosu"
+    },
+    {
+      "label": "BuichadaPlateau",
+      "en": "Tumlea Heights",
+      "tr": "Tumlea Tepeleri"
+    },
+    {
+      "label": "BuibuiTrees",
+      "en": "Bubinga Forest",
+      "tr": "Bubinga Ormanı"
+    },
+    {
+      "label": "PukuntoMt",
+      "en": "Bottomless Swamp",
+      "tr": "Dipsiz Bataklık"
+    },
+    {
+      "label": "PukiroroMt",
+      "en": "Zodobon Highlands",
+      "tr": "Zodobon Yaylaları"
+    },
+    {
+      "label": "TwinsMountain",
+      "en": "Dueling Peaks",
+      "tr": "Düello Zirveleri"
+    },
+    {
+      "label": "NutsLake",
+      "en": "Lake Saria",
+      "tr": "Saria Gölü"
+    },
+    {
+      "label": "BuhaIslands",
+      "en": "Broca Island",
+      "tr": "Broca Adası"
+    },
+    {
+      "label": "PupukoreFalls",
+      "en": "Veiled Falls",
+      "tr": "Peçeli Şelale"
+    },
+    {
+      "label": "BumiPlain",
+      "en": "Windvane Meadow",
+      "tr": "Rüzgar Gülü Çayırı"
+    },
+    {
+      "label": "BuramuPlateau",
+      "en": "Popla Foothills",
+      "tr": "Popla Etekleri"
+    },
+    {
+      "label": "BlizzarValley",
+      "en": "Coldsnap Hollow",
+      "tr": "Ayaz Çukuru"
+    },
+    {
+      "label": "FuruboLake",
+      "en": "Lake Intenoch",
+      "tr": "Intenoch Gölü"
+    },
+    {
+      "label": "BrostarPlain",
+      "en": "Samasa Plain",
+      "tr": "Samasa Ovası"
+    },
+    {
+      "label": "FloriaFalls",
+      "en": "Floria Falls",
+      "tr": "Floria Şelalesi"
+    },
+    {
+      "label": "LakeFloria",
+      "en": "Lake Floria",
+      "tr": "Floria Gölü"
+    },
+    {
+      "label": "FloriaRiver",
+      "en": "Floria River",
+      "tr": "Floria Nehri"
+    },
+    {
+      "label": "HesonaiValley",
+      "en": "Yarna Valley",
+      "tr": "Yarna Vadisi"
+    },
+    {
+      "label": "HeburaMt_North",
+      "en": "Hebra North Crest",
+      "tr": "Hebra Kuzey Sırtı"
+    },
+    {
+      "label": "HeburaIcicle",
+      "en": "Icefall Foothills",
+      "tr": "Buz Şelalesi Etekleri"
+    },
+    {
+      "label": "HeburaNorthSummit",
+      "en": "Hebra North Summit",
+      "tr": "Hebra Kuzey Doruğu"
+    },
+    {
+      "label": "HeburaEastSummit",
+      "en": "Hebra East Summit",
+      "tr": "Hebra Doğu Doruğu"
+    },
+    {
+      "label": "HeburaWestSummit",
+      "en": "Hebra West Summit",
+      "tr": "Hebra Batı Doruğu"
+    },
+    {
+      "label": "HeburaSouthSummit",
+      "en": "Hebra South Summit",
+      "tr": "Hebra Güney Doruğu"
+    },
+    {
+      "label": "HeburaPeak",
+      "en": "Hebra Peak",
+      "tr": "Hebra Zirvesi"
+    },
+    {
+      "label": "HeburaTundera",
+      "en": "Hebra Tundra",
+      "tr": "Hebra Tundrası"
+    },
+    {
+      "label": "HemaHill",
+      "en": "Hemaar's Descent",
+      "tr": "Hemaar'ın İnişi"
+    },
+    {
+      "label": "PeridoBarrier",
+      "en": "Champion's Gate",
+      "tr": "Şampiyon Kapısı"
+    },
+    {
+      "label": "BokoboLake",
+      "en": "Gero Pond",
+      "tr": "Gero Göleti"
+    },
+    {
+      "label": "BottuBay",
+      "en": "Spool Bight",
+      "tr": "Spool Körfezi"
+    },
+    {
+      "label": "TompoPlain",
+      "en": "Romani Plains",
+      "tr": "Romani Ovaları"
+    },
+    {
+      "label": "PoponMt",
+      "en": "Satori Mountain",
+      "tr": "Satori Dağı"
+    },
+    {
+      "label": "BoraraCape",
+      "en": "Tarm Point",
+      "tr": "Tarm Burnu"
+    },
+    {
+      "label": "PongagaMt",
+      "en": "Ebon Mountain",
+      "tr": "Abanoz Dağı"
+    },
+    {
+      "label": "MasazuRock",
+      "en": "Quarry Ruins",
+      "tr": "Taş Ocağı Harabeleri"
+    },
+    {
+      "label": "MarittaPrairie",
+      "en": "Salari Plain",
+      "tr": "Salari Ovası"
+    },
+    {
+      "label": "MarittaHill",
+      "en": "Salari Hill",
+      "tr": "Salari Tepesi"
+    },
+    {
+      "label": "MacusePeninsula",
+      "en": "Rist Peninsula",
+      "tr": "Rist Yarımadası"
+    },
+    {
+      "label": "MakuminoValley",
+      "en": "Harfin Valley",
+      "tr": "Harfin Vadisi"
+    },
+    {
+      "label": "PstaLake",
+      "en": "Mido Swamp",
+      "tr": "Mido Bataklığı"
+    },
+    {
+      "label": "ManbaLake",
+      "en": "Goro Cove",
+      "tr": "Goro Koyu"
+    },
+    {
+      "label": "MizemakuMt",
+      "en": "Walnot Mountain",
+      "tr": "Walnot Dağı"
+    },
+    {
+      "label": "MiddleTrees",
+      "en": "Midla Woods",
+      "tr": "Midla Ormanı"
+    },
+    {
+      "label": "MinakkareLake",
+      "en": "South Lake Akkala ",
+      "tr": "Güney Akkala Gölü"
+    },
+    {
+      "label": "MinakkareFalls",
+      "en": "Akkala Falls",
+      "tr": "Akkala Şelalesi"
+    },
+    {
+      "label": "MinakkarePlain",
+      "en": "South Akkala Plains",
+      "tr": "Güney Akkala Ovaları"
+    },
+    {
+      "label": "SouthGerudoRuins",
+      "en": "Southern Oasis",
+      "tr": "Güney Vahası"
+    },
+    {
+      "label": "TabantaSnow_South",
+      "en": "S. Tabantha Snowfield",
+      "tr": "Güney Tabantha Kar Ovası"
+    },
+    {
+      "label": "MinaminoBay",
+      "en": "Loshlo Harbor",
+      "tr": "Loshlo Limanı"
+    },
+    {
+      "label": "MihekoBay",
+      "en": "Malin Bay",
+      "tr": "Malin Koyu"
+    },
+    {
+      "label": "MuguriPlain",
+      "en": "Blatchery Plain",
+      "tr": "Blatchery Ovası"
+    },
+    {
+      "label": "MezusuPass",
+      "en": "Rospro Pass",
+      "tr": "Rospro Geçidi"
+    },
+    {
+      "label": "MeganeRock",
+      "en": "Spectacle Rock",
+      "tr": "Gözlük Kayası"
+    },
+    {
+      "label": "MedakaValley",
+      "en": "Ulria Grotto",
+      "tr": "Ulria Mağarası"
+    },
+    {
+      "label": "MenadaBeach",
+      "en": "Afromsia Coast",
+      "tr": "Afromsia Sahili"
+    },
+    {
+      "label": "MemeMt",
+      "en": "Ploymus Mountain",
+      "tr": "Ploymus Dağı"
+    },
+    {
+      "label": "MerkayaLowTrees",
+      "en": "Taobab Grassland",
+      "tr": "Taobab Çayırı"
+    },
+    {
+      "label": "GiankonIsland",
+      "en": "Mekar Island",
+      "tr": "Mekar Adası"
+    },
+    {
+      "label": "MorugaMt",
+      "en": "Mount Granajh",
+      "tr": "Granajh Dağı"
+    },
+    {
+      "label": "MorudaMt",
+      "en": "Daval Peak",
+      "tr": "Daval Zirvesi"
+    },
+    {
+      "label": "MomoMt",
+      "en": "Scout's Hill",
+      "tr": "Gözcü Tepesi"
+    },
+    {
+      "label": "MoriMt",
+      "en": "Ulri Mountain",
+      "tr": "Ulri Dağı"
+    },
+    {
+      "label": "MoroLake",
+      "en": "Mikau Lake",
+      "tr": "Mikau Gölü"
+    },
+    {
+      "label": "YashinoBeach",
+      "en": "Palmorae Beach",
+      "tr": "Palmorae Sahili"
+    },
+    {
+      "label": "YamariRiver",
+      "en": "Squabble River",
+      "tr": "Çekişme Nehri"
+    },
+    {
+      "label": "YamabiLake",
+      "en": "Yambi Lake",
+      "tr": "Yambi Gölü"
+    },
+    {
+      "label": "YarimoRiver",
+      "en": "Golow River",
+      "tr": "Golow Nehri"
+    },
+    {
+      "label": "YuaSnow",
+      "en": "Naydra Snowfield",
+      "tr": "Naydra Kar Ovası"
+    },
+    {
+      "label": "LaveBeach",
+      "en": "Laverra Beach",
+      "tr": "Laverra Sahili"
+    },
+    {
+      "label": "RashamaPlain",
+      "en": "North Hyrule Plain",
+      "tr": "Kuzey Hyrule Ovası"
+    },
+    {
+      "label": "RazezePlateau",
+      "en": "Lanayru Heights",
+      "tr": "Lanayru Tepeleri"
+    },
+    {
+      "label": "LanayruBay",
+      "en": "Lanayru Bay",
+      "tr": "Lanayru Koyu"
+    },
+    {
+      "label": "RapinyaPlateau",
+      "en": "Ruto Precipice",
+      "tr": "Ruto Uçurumu"
+    },
+    {
+      "label": "RapikuruPlateau",
+      "en": "Ja'Abu Ridge",
+      "tr": "Ja'Abu Sırtı"
+    },
+    {
+      "label": "RaberaWet",
+      "en": "Rabella Wetlands",
+      "tr": "Rabella Sulak Alanları"
+    },
+    {
+      "label": "RaruLake",
+      "en": "Calora Lake",
+      "tr": "Calora Gölü"
+    },
+    {
+      "label": "RiaroTrees",
+      "en": "Hickaly Woods",
+      "tr": "Hickaly Ormanı"
+    },
+    {
+      "label": "Rikona_Peninshra",
+      "en": "Rikoka Hills",
+      "tr": "Rikoka Tepeleri"
+    },
+    {
+      "label": "RishakutoPlateau",
+      "en": "Pillars of Levia",
+      "tr": "Levia Sütunları"
+    },
+    {
+      "label": "RinosPass",
+      "en": "Dronoc's Pass",
+      "tr": "Dronoc'un Geçidi"
+    },
+    {
+      "label": "RibuchaPlateau",
+      "en": "Aldor Foothills",
+      "tr": "Aldor Etekleri"
+    },
+    {
+      "label": "RirikendoBridge",
+      "en": "Oren Bridge",
+      "tr": "Oren Köprüsü"
+    },
+    {
+      "label": "DragonsFar",
+      "en": "Dragon's Exile",
+      "tr": "Ejderha Sürgünü"
+    },
+    {
+      "label": "RiritotoLake",
+      "en": "Lake Totori",
+      "tr": "Totori Gölü"
+    },
+    {
+      "label": "RirimukuHighlands",
+      "en": "Drenan Highlands",
+      "tr": "Drenan Yaylaları"
+    },
+    {
+      "label": "RirimukuMt",
+      "en": "Mount Drena",
+      "tr": "Drena Dağı"
+    },
+    {
+      "label": "RutesLake",
+      "en": "Corta Lake",
+      "tr": "Corta Gölü"
+    },
+    {
+      "label": "RutsuPlain",
+      "en": "Rayne Highlands",
+      "tr": "Rayne Yaylaları"
+    },
+    {
+      "label": "RutimaHill",
+      "en": "Rutimala Hill",
+      "tr": "Rutimala Tepesi"
+    },
+    {
+      "label": "RuberaHill",
+      "en": "Cliffs of Ruvara",
+      "tr": "Ruvara Uçurumları"
+    },
+    {
+      "label": "LeMarbeBridge",
+      "en": "Jeddo Bridge",
+      "tr": "Jeddo Köprüsü"
+    },
+    {
+      "label": "RogyLake",
+      "en": "Lake Jarrah",
+      "tr": "Jarrah Gölü"
+    },
+    {
+      "label": "RokomakuMt",
+      "en": "Madorna Mountain",
+      "tr": "Madorna Dağı"
+    },
+    {
+      "label": "RoshiganLake",
+      "en": "South Nabi Lake",
+      "tr": "Güney Nabi Gölü"
+    },
+    {
+      "label": "RodaiLake",
+      "en": "Rodai Lake",
+      "tr": "Rodai Gölü"
+    },
+    {
+      "label": "RosomaLake",
+      "en": "Toto Lake",
+      "tr": "Toto Gölü"
+    },
+    {
+      "label": "RonronRiver",
+      "en": "Hylia River",
+      "tr": "Hylia Nehri"
+    },
+    {
+      "label": "RonronFarm",
+      "en": "Ranch Ruins",
+      "tr": "Çiftlik Harabeleri"
+    },
+    {
+      "label": "SwanLake",
+      "en": "Hebra Falls",
+      "tr": "Hebra Şelalesi"
+    },
+    {
+      "label": "WatakaPlateau",
+      "en": "Quatta's Shelf",
+      "tr": "Quatta'nın Terası"
+    },
+    {
+      "label": "WabiLake",
+      "en": "Lake Akkala",
+      "tr": "Akkala Gölü"
+    },
+    {
+      "label": "HyruleWestTown",
+      "en": "West Castle Town",
+      "tr": "Batı Kale Kasabası"
+    },
+    {
+      "label": "HyruleEastTown",
+      "en": "East Castle Town",
+      "tr": "Doğu Kale Kasabası"
+    },
+    {
+      "label": "KikinosaMt",
+      "en": "Lindor's Brow",
+      "tr": "Lindor'un Sırtı"
+    },
+    {
+      "label": "SusonoPond",
+      "en": "Lake Illumeni",
+      "tr": "Illumeni Gölü"
+    },
+    {
+      "label": "IooValley",
+      "en": "Trilby Valley",
+      "tr": "Trilby Vadisi"
+    },
+    {
+      "label": "HawkMt",
+      "en": "Cuho Mountain",
+      "tr": "Cuho Dağı"
+    },
+    {
+      "label": "ToriaBridge",
+      "en": "Boneyard Bridge",
+      "tr": "Kemiklik Köprüsü"
+    },
+    {
+      "label": "EzzuBridge",
+      "en": "Eagus Bridge",
+      "tr": "Eagus Köprüsü"
+    },
+    {
+      "label": "IceHouse",
+      "en": "Northern Icehouse",
+      "tr": "Kuzey Buz Evi"
+    },
+    {
+      "label": "Unknown",
+      "en": "N/A",
+      "tr": "Bilinmiyor"
+    },
+    {
+      "label": "Dungeon000",
+      "en": "Tah Muhl Shrine",
+      "tr": "Tah Muhl Tapınağı"
+    },
+    {
+      "label": "Dungeon001",
+      "en": "Jee Noh Shrine",
+      "tr": "Jee Noh Tapınağı"
+    },
+    {
+      "label": "Dungeon002",
+      "en": "Sah Dahaj Shrine",
+      "tr": "Sah Dahaj Tapınağı"
+    },
+    {
+      "label": "Dungeon003",
+      "en": "Hawa Koth Shrine",
+      "tr": "Hawa Koth Tapınağı"
+    },
+    {
+      "label": "Dungeon004",
+      "en": "Zalta Wa Shrine",
+      "tr": "Zalta Wa Tapınağı"
+    },
+    {
+      "label": "Dungeon005",
+      "en": "Ne'ez Yohma Shrine",
+      "tr": "Ne'ez Yohma Tapınağı"
+    },
+    {
+      "label": "Dungeon006",
+      "en": "Yah Rin Shrine",
+      "tr": "Yah Rin Tapınağı"
+    },
+    {
+      "label": "Dungeon007",
+      "en": "Bosh Kala Shrine",
+      "tr": "Bosh Kala Tapınağı"
+    },
+    {
+      "label": "Dungeon008",
+      "en": "Bareeda Naag Shrine",
+      "tr": "Bareeda Naag Tapınağı"
+    },
+    {
+      "label": "Dungeon009",
+      "en": "Owa Daim Shrine",
+      "tr": "Owa Daim Tapınağı"
+    },
+    {
+      "label": "Dungeon010",
+      "en": "Kay Noh Shrine",
+      "tr": "Kay Noh Tapınağı"
+    },
+    {
+      "label": "Dungeon011",
+      "en": "Monya Toma Shrine",
+      "tr": "Monya Toma Tapınağı"
+    },
+    {
+      "label": "Dungeon012",
+      "en": "Voo Lota Shrine",
+      "tr": "Voo Lota Tapınağı"
+    },
+    {
+      "label": "Dungeon013",
+      "en": "Katosa Aug Shrine",
+      "tr": "Katosa Aug Tapınağı"
+    },
+    {
+      "label": "Dungeon014",
+      "en": "Kam Urog Shrine",
+      "tr": "Kam Urog Tapınağı"
+    },
+    {
+      "label": "Dungeon015",
+      "en": "Toto Sah Shrine",
+      "tr": "Toto Sah Tapınağı"
+    },
+    {
+      "label": "Dungeon016",
+      "en": "Rucco Maag Shrine",
+      "tr": "Rucco Maag Tapınağı"
+    },
+    {
+      "label": "Dungeon017",
+      "en": "Shee Vaneer Shrine",
+      "tr": "Shee Vaneer Tapınağı"
+    },
+    {
+      "label": "Dungeon018",
+      "en": "Rok Uwog Shrine",
+      "tr": "Rok Uwog Tapınağı"
+    },
+    {
+      "label": "Dungeon019",
+      "en": "Dow Na'eh Shrine",
+      "tr": "Dow Na'eh Tapınağı"
+    },
+    {
+      "label": "Dungeon020",
+      "en": "Sheem Dagoze Shrine",
+      "tr": "Sheem Dagoze Tapınağı"
+    },
+    {
+      "label": "Dungeon021",
+      "en": "Toh Yahsa Shrine",
+      "tr": "Toh Yahsa Tapınağı"
+    },
+    {
+      "label": "Dungeon022",
+      "en": "Keo Ruug Shrine",
+      "tr": "Keo Ruug Tapınağı"
+    },
+    {
+      "label": "Dungeon023",
+      "en": "Sheh Rata Shrine",
+      "tr": "Sheh Rata Tapınağı"
+    },
+    {
+      "label": "Dungeon024",
+      "en": "Mezza Lo Shrine",
+      "tr": "Mezza Lo Tapınağı"
+    },
+    {
+      "label": "Dungeon025",
+      "en": "Kayra Mah Shrine",
+      "tr": "Kayra Mah Tapınağı"
+    },
+    {
+      "label": "Dungeon026",
+      "en": "Shae Mo'sah Shrine",
+      "tr": "Shae Mo'sah Tapınağı"
+    },
+    {
+      "label": "Dungeon027",
+      "en": "Rota Ooh Shrine",
+      "tr": "Rota Ooh Tapınağı"
+    },
+    {
+      "label": "Dungeon028",
+      "en": "Shora Hah Shrine",
+      "tr": "Shora Hah Tapınağı"
+    },
+    {
+      "label": "Dungeon029",
+      "en": "Hila Rao Shrine",
+      "tr": "Hila Rao Tapınağı"
+    },
+    {
+      "label": "Dungeon030",
+      "en": "Joloo Nah Shrine",
+      "tr": "Joloo Nah Tapınağı"
+    },
+    {
+      "label": "Dungeon031",
+      "en": "Mo'a Keet Shrine",
+      "tr": "Mo'a Keet Tapınağı"
+    },
+    {
+      "label": "Dungeon032",
+      "en": "Dako Tah Shrine",
+      "tr": "Dako Tah Tapınağı"
+    },
+    {
+      "label": "Dungeon033",
+      "en": "Daka Tuss Shrine",
+      "tr": "Daka Tuss Tapınağı"
+    },
+    {
+      "label": "Dungeon034",
+      "en": "Kah Yah Shrine",
+      "tr": "Kah Yah Tapınağı"
+    },
+    {
+      "label": "Dungeon035",
+      "en": "Akh Va'quot Shrine",
+      "tr": "Akh Va'quot Tapınağı"
+    },
+    {
+      "label": "Dungeon036",
+      "en": "Sho Dantu Shrine",
+      "tr": "Sho Dantu Tapınağı"
+    },
+    {
+      "label": "Dungeon037",
+      "en": "Shae Loya Shrine",
+      "tr": "Shae Loya Tapınağı"
+    },
+    {
+      "label": "Dungeon038",
+      "en": "Oman Au Shrine",
+      "tr": "Oman Au Tapınağı"
+    },
+    {
+      "label": "Dungeon039",
+      "en": "Myahm Agana Shrine",
+      "tr": "Myahm Agana Tapınağı"
+    },
+    {
+      "label": "Dungeon040",
+      "en": "Kaam Ya'tak Shrine",
+      "tr": "Kaam Ya'tak Tapınağı"
+    },
+    {
+      "label": "Dungeon041",
+      "en": "Ja Baij Shrine",
+      "tr": "Ja Baij Tapınağı"
+    },
+    {
+      "label": "Dungeon042",
+      "en": "Rin Oyaa Shrine",
+      "tr": "Rin Oyaa Tapınağı"
+    },
+    {
+      "label": "Dungeon043",
+      "en": "Kuh Takkar Shrine",
+      "tr": "Kuh Takkar Tapınağı"
+    },
+    {
+      "label": "Dungeon044",
+      "en": "Shee Venath Shrine",
+      "tr": "Shee Venath Tapınağı"
+    },
+    {
+      "label": "Dungeon045",
+      "en": "Ha Dahamar Shrine",
+      "tr": "Ha Dahamar Tapınağı"
+    },
+    {
+      "label": "Dungeon046",
+      "en": "Shada Naw Shrine",
+      "tr": "Shada Naw Tapınağı"
+    },
+    {
+      "label": "Dungeon047",
+      "en": "Ree Dahee Shrine",
+      "tr": "Ree Dahee Tapınağı"
+    },
+    {
+      "label": "Dungeon048",
+      "en": "Ze Kasho Shrine",
+      "tr": "Ze Kasho Tapınağı"
+    },
+    {
+      "label": "Dungeon049",
+      "en": "Kaya Wan Shrine",
+      "tr": "Kaya Wan Tapınağı"
+    },
+    {
+      "label": "Dungeon050",
+      "en": "Shai Utoh Shrine",
+      "tr": "Shai Utoh Tapınağı"
+    },
+    {
+      "label": "Dungeon051",
+      "en": "Maka Rah Shrine",
+      "tr": "Maka Rah Tapınağı"
+    },
+    {
+      "label": "Dungeon052",
+      "en": "Gee Ha'rah Shrine",
+      "tr": "Gee Ha'rah Tapınağı"
+    },
+    {
+      "label": "Dungeon053",
+      "en": "Sha Warvo Shrine",
+      "tr": "Sha Warvo Tapınağı"
+    },
+    {
+      "label": "Dungeon054",
+      "en": "Ka'o Makagh Shrine",
+      "tr": "Ka'o Makagh Tapınağı"
+    },
+    {
+      "label": "Dungeon055",
+      "en": "Dunba Taag Shrine",
+      "tr": "Dunba Taag Tapınağı"
+    },
+    {
+      "label": "Dungeon056",
+      "en": "Mirro Shaz Shrine",
+      "tr": "Mirro Shaz Tapınağı"
+    },
+    {
+      "label": "Dungeon057",
+      "en": "Wahgo Katta Shrine",
+      "tr": "Wahgo Katta Tapınağı"
+    },
+    {
+      "label": "Dungeon058",
+      "en": "Mogg Latan Shrine",
+      "tr": "Mogg Latan Tapınağı"
+    },
+    {
+      "label": "Dungeon059",
+      "en": "Kah Okeo Shrine",
+      "tr": "Kah Okeo Tapınağı"
+    },
+    {
+      "label": "Dungeon060",
+      "en": "Daqo Chisay Shrine",
+      "tr": "Daqo Chisay Tapınağı"
+    },
+    {
+      "label": "Dungeon061",
+      "en": "Shoda Sah Shrine",
+      "tr": "Shoda Sah Tapınağı"
+    },
+    {
+      "label": "Dungeon062",
+      "en": "Sha Gehma Shrine",
+      "tr": "Sha Gehma Tapınağı"
+    },
+    {
+      "label": "Dungeon063",
+      "en": "Kema Zoos Shrine",
+      "tr": "Kema Zoos Tapınağı"
+    },
+    {
+      "label": "Dungeon064",
+      "en": "Daqa Koh Shrine",
+      "tr": "Daqa Koh Tapınağı"
+    },
+    {
+      "label": "Dungeon065",
+      "en": "Keh Namut Shrine",
+      "tr": "Keh Namut Tapınağı"
+    },
+    {
+      "label": "Dungeon066",
+      "en": "Kah Mael Shrine",
+      "tr": "Kah Mael Tapınağı"
+    },
+    {
+      "label": "Dungeon067",
+      "en": "Qua Raym Shrine",
+      "tr": "Qua Raym Tapınağı"
+    },
+    {
+      "label": "Dungeon068",
+      "en": "Ya Naga Shrine",
+      "tr": "Ya Naga Tapınağı"
+    },
+    {
+      "label": "Dungeon069",
+      "en": "Ishto Soh Shrine",
+      "tr": "Ishto Soh Tapınağı"
+    },
+    {
+      "label": "Dungeon070",
+      "en": "Soh Kofi Shrine",
+      "tr": "Soh Kofi Tapınağı"
+    },
+    {
+      "label": "Dungeon071",
+      "en": "Pumaag Nitae Shrine",
+      "tr": "Pumaag Nitae Tapınağı"
+    },
+    {
+      "label": "Dungeon072",
+      "en": "Dah Kaso Shrine",
+      "tr": "Dah Kaso Tapınağı"
+    },
+    {
+      "label": "Dungeon073",
+      "en": "Katah Chuki Shrine",
+      "tr": "Katah Chuki Tapınağı"
+    },
+    {
+      "label": "Dungeon074",
+      "en": "Noya Neha Shrine",
+      "tr": "Noya Neha Tapınağı"
+    },
+    {
+      "label": "Dungeon075",
+      "en": "Dah Hesho Shrine",
+      "tr": "Dah Hesho Tapınağı"
+    },
+    {
+      "label": "Dungeon076",
+      "en": "Sasa Kai Shrine",
+      "tr": "Sasa Kai Tapınağı"
+    },
+    {
+      "label": "Dungeon077",
+      "en": "Ke'nai Shakah Shrine",
+      "tr": "Ke'nai Shakah Tapınağı"
+    },
+    {
+      "label": "Dungeon078",
+      "en": "Mijah Rokee Shrine",
+      "tr": "Mijah Rokee Tapınağı"
+    },
+    {
+      "label": "Dungeon079",
+      "en": "Namika Ozz Shrine",
+      "tr": "Namika Ozz Tapınağı"
+    },
+    {
+      "label": "Dungeon080",
+      "en": "Shoqa Tatone Shrine",
+      "tr": "Shoqa Tatone Tapınağı"
+    },
+    {
+      "label": "Dungeon081",
+      "en": "Muwo Jeem Shrine",
+      "tr": "Muwo Jeem Tapınağı"
+    },
+    {
+      "label": "Dungeon082",
+      "en": "Chaas Qeta Shrine",
+      "tr": "Chaas Qeta Tapınağı"
+    },
+    {
+      "label": "Dungeon083",
+      "en": "Tena Ko'sah Shrine",
+      "tr": "Tena Ko'sah Tapınağı"
+    },
+    {
+      "label": "Dungeon084",
+      "en": "Tutsuwa Nima Shrine",
+      "tr": "Tutsuwa Nima Tapınağı"
+    },
+    {
+      "label": "Dungeon085",
+      "en": "Kema Kosassa Shrine",
+      "tr": "Kema Kosassa Tapınağı"
+    },
+    {
+      "label": "Dungeon086",
+      "en": "Goma Asaagh Shrine",
+      "tr": "Goma Asaagh Tapınağı"
+    },
+    {
+      "label": "Dungeon087",
+      "en": "Mozo Shenno Shrine",
+      "tr": "Mozo Shenno Tapınağı"
+    },
+    {
+      "label": "Dungeon088",
+      "en": "Hia Miu Shrine",
+      "tr": "Hia Miu Tapınağı"
+    },
+    {
+      "label": "Dungeon089",
+      "en": "Saas Ko'sah Shrine",
+      "tr": "Saas Ko'sah Tapınağı"
+    },
+    {
+      "label": "Dungeon090",
+      "en": "Suma Sahma Shrine",
+      "tr": "Suma Sahma Tapınağı"
+    },
+    {
+      "label": "Dungeon091",
+      "en": "Gorae Torr Shrine",
+      "tr": "Gorae Torr Tapınağı"
+    },
+    {
+      "label": "Dungeon092",
+      "en": "Maag No'rah Shrine",
+      "tr": "Maag No'rah Tapınağı"
+    },
+    {
+      "label": "Dungeon093",
+      "en": "Raqa Zunzo Shrine",
+      "tr": "Raqa Zunzo Tapınağı"
+    },
+    {
+      "label": "Dungeon094",
+      "en": "Tho Kayu Shrine",
+      "tr": "Tho Kayu Tapınağı"
+    },
+    {
+      "label": "Dungeon095",
+      "en": "Kuhn Sidajj Shrine",
+      "tr": "Kuhn Sidajj Tapınağı"
+    },
+    {
+      "label": "Dungeon096",
+      "en": "Qukah Nata Shrine",
+      "tr": "Qukah Nata Tapınağı"
+    },
+    {
+      "label": "Dungeon097",
+      "en": "Korgu Chideh Shrine",
+      "tr": "Korgu Chideh Tapınağı"
+    },
+    {
+      "label": "Dungeon098",
+      "en": "Daag Chokah Shrine",
+      "tr": "Daag Chokah Tapınağı"
+    },
+    {
+      "label": "Dungeon099",
+      "en": "Ta'loh Naeg Shrine",
+      "tr": "Ta'loh Naeg Tapınağı"
+    },
+    {
+      "label": "Dungeon100",
+      "en": "Keeha Yoog Shrine",
+      "tr": "Keeha Yoog Tapınağı"
+    },
+    {
+      "label": "Dungeon101",
+      "en": "Dagah Keek Shrine",
+      "tr": "Dagah Keek Tapınağı"
+    },
+    {
+      "label": "Dungeon102",
+      "en": "Zuna Kai Shrine",
+      "tr": "Zuna Kai Tapınağı"
+    },
+    {
+      "label": "Dungeon103",
+      "en": "Dila Maag Shrine",
+      "tr": "Dila Maag Tapınağı"
+    },
+    {
+      "label": "Dungeon104",
+      "en": "Lanno Kooh Shrine",
+      "tr": "Lanno Kooh Tapınağı"
+    },
+    {
+      "label": "Dungeon105",
+      "en": "Tu Ka'loh Shrine",
+      "tr": "Tu Ka'loh Tapınağı"
+    },
+    {
+      "label": "Dungeon106",
+      "en": "Maag Halan Shrine",
+      "tr": "Maag Halan Tapınağı"
+    },
+    {
+      "label": "Dungeon107",
+      "en": "Misae Suma Shrine",
+      "tr": "Misae Suma Tapınağı"
+    },
+    {
+      "label": "Dungeon108",
+      "en": "Ketoh Wawai Shrine",
+      "tr": "Ketoh Wawai Tapınağı"
+    },
+    {
+      "label": "Dungeon109",
+      "en": "Ritaag Zumo Shrine",
+      "tr": "Ritaag Zumo Tapınağı"
+    },
+    {
+      "label": "Dungeon110",
+      "en": "Korsh O'hu Shrine",
+      "tr": "Korsh O'hu Tapınağı"
+    },
+    {
+      "label": "Dungeon111",
+      "en": "Tawa Jinn Shrine",
+      "tr": "Tawa Jinn Tapınağı"
+    },
+    {
+      "label": "Dungeon112",
+      "en": "Lakna Rokee Shrine",
+      "tr": "Lakna Rokee Tapınağı"
+    },
+    {
+      "label": "Dungeon113",
+      "en": "Shae Katha Shrine",
+      "tr": "Shae Katha Tapınağı"
+    },
+    {
+      "label": "Dungeon114",
+      "en": "Shai Yota Shrine",
+      "tr": "Shai Yota Tapınağı"
+    },
+    {
+      "label": "Dungeon115",
+      "en": "Rona Kachta Shrine",
+      "tr": "Rona Kachta Tapınağı"
+    },
+    {
+      "label": "Dungeon116",
+      "en": "Qaza Tokki Shrine",
+      "tr": "Qaza Tokki Tapınağı"
+    },
+    {
+      "label": "Dungeon117",
+      "en": "Jitan Sa'mi Shrine",
+      "tr": "Jitan Sa'mi Tapınağı"
+    },
+    {
+      "label": "Dungeon118",
+      "en": "To Quomo Shrine",
+      "tr": "To Quomo Tapınağı"
+    },
+    {
+      "label": "Dungeon119",
+      "en": "Tahno O'ah Shrine",
+      "tr": "Tahno O'ah Tapınağı"
+    },
+    {
+      "label": "LocationDungeon",
+      "en": "Ancient Shrine",
+      "tr": "Kadim Tapınak"
+    }
+  ]
+}

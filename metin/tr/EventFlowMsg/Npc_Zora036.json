@@ -1,0 +1,185 @@
+{
+  "file": "EventFlowMsg/Npc_Zora036.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmm...",
+      "tr": "Hım..."
+    },
+    {
+      "label": "0000",
+      "en": "Surely.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0001",
+      "en": "Not now...",
+      "tr": "Şimdi olmaz..."
+    },
+    {
+      "label": "0002",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0003",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Hiya!",
+      "tr": "{{3:1:0002}}Selam!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}Hey!",
+      "tr": "{{3:1:0002}}Hey!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0002}}Hmm...",
+      "tr": "{{3:1:0002}}Hım..."
+    },
+    {
+      "label": "talk04",
+      "en": "For now, you should head to the\nthrone room.\n\n{{3:1:0004}}Please, won't you listen to what\n{{0:3:0000}}King Dorephan {{0:3:FFFF}}has to say?",
+      "tr": "Şimdilik taht odasına gitmelisin.\n\n\n{{3:1:0004}}Lütfen {{0:3:0000}}Kral Dorephan'ın{{0:3:FFFF}} söyleyeceklerine\nkulak verir misin?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0A14}}Oh? {{5:0}}Oh! {{5:2}}You're the guy from\n{{0:3:0200}}Inogo Bridge{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A14}}Ha? {{5:0}}Aa! {{5:2}}Sen {{0:3:0200}}Inogo Köprüsü'ndeki{{0:3:FFFF}}\nçocuksun!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0A14}}Oh? {{5:0}}Oh!{{5:2}} A Hylian! This is much too\ncoincidental to be a coincidence!",
+      "tr": "{{3:1:0A14}}Ha? {{5:0}}Aa!{{5:2}} Bir Hylian! Bu kadarı tesadüf\nolamayacak kadar büyük bir tesadüf!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}What's wrong, Hylian?",
+      "tr": "{{3:1:0001}}Sorun ne Hylian?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0013}}Don't tell me{{5:0}} you're planning on helping\nus stop {{0:3:0200}}Ruta{{0:3:FFFF}}?{{1:4:020003000002}}",
+      "tr": "{{3:1:0013}}Yoksa{{5:0}} {{0:3:0200}}Ruta'yı{{0:3:FFFF}} durdurmamıza yardım etmeyi\nmi planlıyorsun?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0101}}The fact that you're here{{5:0}} must mean\nyou've met with Prince {{0:3:0000}}Sidon{{0:3:FFFF}}.",
+      "tr": "{{3:1:0101}}Burada olduğuna göre{{5:0}} Prens {{0:3:0000}}Sidon{{0:3:FFFF}} ile\ntanışmış olmalısın."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:030C}}I see. Then get out of here.",
+      "tr": "{{3:1:030C}}Anlıyorum. Öyleyse çek git buradan."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}I heard all about it from {{0:3:0000}}Prince Sidon{{0:3:FFFF}}!\n\n\nYou're the Hylian!{{5:0}} The one helping us\nwith {{0:3:0200}}Ruta{{0:3:FFFF}}, right?\n\n{{3:1:0004}}If so, hurry on to the throne room.{{5:2}}\nI'd like you to speak with\n{{0:3:0000}}King Dorephan {{0:3:FFFF}}right away.",
+      "tr": "{{3:1:0001}}Her şeyi {{0:3:0000}}Prens Sidon'dan{{0:3:FFFF}} duydum!\n\n\nO Hylian sensin!{{5:0}} {{0:3:0200}}Ruta{{0:3:FFFF}} konusunda bize\nyardım edecek kişisin, değil mi?\n\n{{3:1:0004}}Öyleyse çabuk taht odasına çık.{{5:2}}\nDerhal {{0:3:0000}}Kral Dorephan {{0:3:FFFF}}ile konuşmanı istiyorum."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0109}}OK... {{5:0}}In that case, give it a try!\n\n\nFor he who saved the domain,\nthis should be a piece of fish cake.{{5:2}}\nGo on, I'm counting on you!",
+      "tr": "{{3:1:0109}}Tamamdır... {{5:0}}Öyleyse şansını bir dene!\n\n\nDiyarı kurtaran kişi için bu iş çocuk\noyuncağı olmalı.{{5:2}} Haydi bakalım, sana\ngüveniyorum!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0101}}Ya know, you beat me to the punch\nwith that {{0:3:0200}}Hinox {{0:3:FFFF}}by {{0:3:0200}}Ralis Pond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0101}}Biliyor musun, {{0:3:0200}}Ralis Göleti{{0:3:FFFF}} kıyısındaki şu\n{{0:3:0200}}Hinox{{0:3:FFFF}} konusunda benden önce davrandın."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0510}}You never know when a giant like that\n{{0:3:0200}}Hinox{{0:3:FFFF}} will go on the attack. I need to \nget stronger...",
+      "tr": "{{3:1:0510}}O {{0:3:0200}}Hinox{{0:3:FFFF}} gibi bir devin ne zaman saldırıya\ngeçeceği hiç belli olmaz. Daha da\ngüçlenmeliyim..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Right now, {{0:3:0200}}Zora's Domain{{0:3:FFFF}} is\nrecruiting Hylians.\n\n{{3:1:0004}}If you don't mind, may I ask you to go\nto the throne room?{{5:2}} Please...listen to\nwhat the {{0:3:0000}}king{{0:3:FFFF}} has to say.",
+      "tr": "{{3:1:0001}}Şu sıralar {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} gönüllü Hylianlar\narıyor.\n\n{{3:1:0004}}Sakıncası yoksa taht odasına çıkmanı rica\nedebilir miyim?{{5:2}} Lütfen... {{0:3:0000}}kralın{{0:3:FFFF}} söyleyeceklerini\ndinle."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0414}}Oh?! {{5:0}}Hylian!",
+      "tr": "{{3:1:0414}}Aa?! {{5:0}}Hylian!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:070B}}That's the spirit!\n\n\nWe can't touch {{0:3:0200}}shock arrows {{0:3:FFFF}}ourselves,\n{{5:0}}so we're really counting on you!",
+      "tr": "{{3:1:070B}}İşte bu ruhu seviyorum!\n\n\nBiz {{0:3:0200}}Elektrik Oklarına {{0:3:FFFF}}dokunamıyoruz,{{5:0}}\nbu yüzden sana gerçekten güveniyoruz!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0106}}You will help us stop {{0:3:0200}}Ruta{{0:3:FFFF}}...{{5:0}}\nWon't you?{{1:4:020003000001}}",
+      "tr": "{{3:1:0106}}{{0:3:0200}}Ruta'yı{{0:3:FFFF}} durdurmamıza yardım edeceksin...{{5:0}}\nDeğil mi?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0101}}Did you see it?{{5:0}} The sky! {{5:1}}It's finally sunny\nagain!{{0:3:0200}}{{3:1:010A}}{{0:3:FFFF}} {{0:3:0200}}Ruta{{0:3:FFFF}}'s water assault has stopped!",
+      "tr": "{{3:1:0101}}Gördün mü?{{5:0}} Gökyüzünü! {{5:1}}Sonunda yeniden\ngüneş açtı!{{0:3:0200}}{{3:1:010A}}{{0:3:FFFF}} {{0:3:0200}}Ruta'nın{{0:3:FFFF}} su taarruzu durdu!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0301}}I guess you beat me to dealing with\nthat {{0:3:0200}}Hinox{{0:3:FFFF}}.\n\n{{3:1:090C}}I...really want to get stronger.",
+      "tr": "{{3:1:0301}}Sanırım şu {{0:3:0200}}Hinox'un{{0:3:FFFF}} icabına bakmakta\nbenden önce davrandın.\n\n{{3:1:090C}}Gerçekten... daha güçlü olmak istiyorum."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}I'm the same as usual!",
+      "tr": "{{3:1:0001}}Ben hep bildiğin gibiyim!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:070B}}Hylian! {{5:0}}To think that you were able to\nappease {{0:3:0200}}Ruta{{0:3:FFFF}}...{{5:2}} You turned out to be\na pretty incredible guy!\n{{3:1:0101}}In fact, I wonder if you can do this, too...",
+      "tr": "{{3:1:070B}}Hylian! {{5:0}}{{0:3:0200}}Ruta'yı{{0:3:FFFF}} dizginlemeyi başardığını\ndüşününce...{{5:2}} Meğer ne inanılmaz bir adammışsın!\n\n{{3:1:0101}}Hatta acaba şunu da başarabilir misin diye\nmerak ediyorum..."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:030C}}What?! {{5:0}}Don't be such a downer...",
+      "tr": "{{3:1:030C}}Ne?! {{5:0}}Oyunbozanlık etme ama..."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0101}}Would you like to give it a try now?",
+      "tr": "{{3:1:0101}}Şimdi denemek ister misin?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0709}}Exterminate the {{0:3:0200}}Hinox{{0:3:FFFF}} by {{0:3:0200}}Ralis Pond{{0:3:FFFF}}!{{1:4:000001000001}}",
+      "tr": "{{3:1:0709}}{{0:3:0200}}Ralis Göleti{{0:3:FFFF}} kıyısındaki {{0:3:0200}}Hinox'u{{0:3:FFFF}} ortadan kaldır!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}{{0:3:0200}}Ralis Pond{{0:3:FFFF}} is southwest of here.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Ralis Göleti{{0:3:FFFF}} buranın güneybatısında kalıyor."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0510}}The truth is...{{5:0}}I challenged that {{0:3:0200}}Hinox{{0:3:FFFF}}\nonce before.{{5:2}} It managed to completely\nturn the tables on me.",
+      "tr": "{{3:1:0510}}Doğrusu...{{5:0}} daha önce o {{0:3:0200}}Hinox'a{{0:3:FFFF}} bir kez\nmeydan okumuştum.{{5:2}} Ama durumu tamamen\nlehine çevirip beni fena benzetti."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0510}}I knew it... The Champion who saved the\ndomain is in a whole other league!\n\n{{3:1:0501}}Please, take this.{{5:2}} Consider it a small\ntoken of my immense gratitude.",
+      "tr": "{{3:1:0510}}Biliyordum... Diyarı kurtaran Şampiyon\nbambaşka bir seviyede!\n\n{{3:1:0501}}Lütfen şunu al.{{5:2}} Sonsuz minnettarlığımın\nküçük bir nişanesi olarak kabul et."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0501}}I was worried about whether I'd be able\nto fell that giant beast.{{5:0}} But I think it's for\nthe best if you defeat it for me!\n{{3:1:0004}}So...yes. I'll leave it to you!",
+      "tr": "{{3:1:0501}}O dev canavarı devirip deviremeyeceğimden\nendişeliydim.{{5:0}} Ama bence benim yerime onu\nsenin alt etmen en iyisi!\n{{3:1:0004}}Yani... evet. İşi sana bırakıyorum!"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0413}}Hm... {{5:0}}That stench... Did you perhaps...{{5:2}}\ndefeat that {{0:3:0200}}Hinox{{0:3:FFFF}} by {{0:3:0200}}Ralis Pond{{0:3:FFFF}}?{{1:10:020001CD}}",
+      "tr": "{{3:1:0413}}Hım... {{5:0}}Bu leş koku... Yoksa sen...{{5:2}}\n{{0:3:0200}}Ralis Göleti{{0:3:FFFF}} kıyısındaki o {{0:3:0200}}Hinox'u{{0:3:FFFF}} mu yendin?{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0A14}}Whaaaat?! {{5:2}}You really did?!\n\n{{0:2:5000}}\n{{3:1:0501}}{{0:2:6400}}I just... I can't... Wow!{{5:0}}\nTh-thank you. Really!",
+      "tr": "{{3:1:0A14}}Neeee?! {{5:2}}Gerçekten yendin mi?!\n\n{{0:2:5000}}\n{{3:1:0501}}{{0:2:6400}}Yani... İnanamıyorum... Vay be!{{5:0}}\nT-teşekkür ederim. Gerçekten!"
+    }
+  ]
+}

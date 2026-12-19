@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage026.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Kya ha ha!",
+      "tr": "Kya ha ha!"
+    },
+    {
+      "label": "near01",
+      "en": "What, what?!",
+      "tr": "Ne, ne oldu?!"
+    },
+    {
+      "label": "near02",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near03",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "0000",
+      "en": "Yes?",
+      "tr": "Efendim?"
+    },
+    {
+      "label": "0001",
+      "en": "I love that bit.",
+      "tr": "O kısma bayılıyorum."
+    },
+    {
+      "label": "0002",
+      "en": "Never seen it.",
+      "tr": "Hiç görmedim."
+    },
+    {
+      "label": "0003",
+      "en": "See you later.",
+      "tr": "Sonra görüşürüz."
+    },
+    {
+      "label": "0004",
+      "en": "Bolson?",
+      "tr": "Bolson mu?"
+    },
+    {
+      "label": "0005",
+      "en": "Dance?",
+      "tr": "Dans mı?"
+    },
+    {
+      "label": "0006",
+      "en": "You can stop.",
+      "tr": "Durabilirsin artık."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0800}}Whatever! You're lame.",
+      "tr": "{{3:1:0800}}Aman neyse ne! Çok sıkıcısın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0414}}Whoa! Pretty!",
+      "tr": "{{3:1:0414}}Vaaay! Çok güzelmiş!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}Nice!",
+      "tr": "{{3:1:0700}}Şahane!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0900}}I'm heading home. Time to hit the hay!",
+      "tr": "{{3:1:0900}}Eve gidiyorum. Kafa vurup yatma vakti!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0900}}I'll be in trouble if I don't get home soon.",
+      "tr": "{{3:1:0900}}Yakında eve dönmezsem başım derde\ngirecek."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Bye-bye!",
+      "tr": "{{3:1:0000}}Bay bay!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Hey, hey! {{5:2}}Traveler!\n\n\nHave you learned the Bolson dance?{{1:8:FFFF00000400000005000000060000000003}}",
+      "tr": "{{3:1:0000}}Hey, hey! {{5:2}}Gezgin!\n\n\nBolson dansını öğrendin mi?{{1:8:FFFF00000400000005000000060000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Hey, hey, hey!{{1:4:000003000001}}",
+      "tr": "{{3:1:0000}}Hey, hey, hey!{{1:4:000003000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:070A}}Kya ha ha! {{5:0}}LAME!\n\n\n{{3:1:0000}}I'll do it again. Watch carefully this time!",
+      "tr": "{{3:1:070A}}Kya ha ha! {{5:0}}EZİK!\n\n\n{{3:1:0000}}Baştan yapacağım. Bu sefer gözünü\ndört açıp izle!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0009}}Of course you do. {{5:0}}That means you have\ngood taste.",
+      "tr": "{{3:1:0009}}Tabii ki bayılacaksın. {{5:0}}Ağzının tadını\nbiliyorsun demek ki."
+    },
+    {
+      "label": "talk10",
+      "en": "{{4:1:27CD}}♪{{0:2:7D00}}SHAKEEEEEEN!{{0:2:6400}}♪",
+      "tr": "{{4:1:27CD}}♪{{0:2:7D00}}ŞAKİİİİİN!{{0:2:6400}}♪"
+    },
+    {
+      "label": "talk11",
+      "en": "{{4:1:27CD}}♪{{0:2:7D00}}SHAKEEEEEEN!{{0:2:6400}}♪{{1:5:0100020003000002}}",
+      "tr": "{{4:1:27CD}}♪{{0:2:7D00}}ŞAKİİİİİN!{{0:2:6400}}♪{{1:5:0100020003000002}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0101}}Easy as pie, right?",
+      "tr": "{{3:1:0101}}Çocuk oyuncağı, değil mi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:030C}}You still don't know the Bolson dance?\n{{5:2}}How uncool!",
+      "tr": "{{3:1:030C}}Bolson dansını hala bilmiyor musun?\n{{5:2}}Hiç havalı değilsin!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Have you seen this one?",
+      "tr": "{{3:1:0000}}Peki şunu gördün mü?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{0:2:5000}}{{3:1:0021}}Mama...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Anne...{{0:2:6400}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{0:2:5000}}{{3:1:0021}}Mmm...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Mmm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{4:1:25CD}}♪Ba ba ba, Bolson...♪",
+      "tr": "{{4:1:25CD}}♪Ba ba ba, Bolson...♪"
+    },
+    {
+      "label": "talk18",
+      "en": "{{4:1:26CD}}♪{{0:2:5000}}Fu-{{0:2:6400}}WA{{0:2:5000}}! Fu-{{0:2:6400}}WA{{0:2:5000}}!{{0:2:6400}}♪",
+      "tr": "{{4:1:26CD}}♪{{0:2:5000}}Fu-{{0:2:6400}}VA{{0:2:5000}}! Fu-{{0:2:6400}}VA{{0:2:5000}}!{{0:2:6400}}♪"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Hrm?{{1:8:FFFF00000400000005000000060000000003}}",
+      "tr": "{{3:1:0000}}Hım?{{1:8:FFFF00000400000005000000060000000003}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Have you seen that carpenter behind the\ngeneral store?",
+      "tr": "{{3:1:0000}}Bakkaliyenin arkasındaki şu marangozu\ngördün mü?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}All right, I'll teach you, but you gotta pay\nattention, OK?",
+      "tr": "{{3:1:0000}}Pekala, sana öğreteceğim ama dikkatini\nvermen lazım, tamam mı?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0B00}}{{0:2:5000}}I actually heard...he's not a carpenter {{5:0}}but a\nreally famous designer...{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Aslında duyduğuma göre... marangoz değilmiş, {{5:0}}çok\nmeşhur bir tasarımcıymış...{{0:2:6400}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B00}}{{0:2:5000}}I actually heard...he's not a carpenter {{5:0}}but a\nreally famous luminary in his field...\n\nBut I don't know what that means...{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Aslında duyduğuma göre... marangoz değilmiş, {{5:0}}kendi\nalanında çok ünlü bir duayenmiş...\n\nGerçi o ne demek hiç bilmiyorum...{{0:2:6400}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0B00}}{{0:2:5000}}I actually heard...he's not a carpenter {{5:0}}but a\nreally famous president!{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Aslında duyduğuma göre... marangoz değilmiş, {{5:0}}çok\nmeşhur bir başkanmış!{{0:2:6400}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B00}}{{0:2:5000}}I actually heard...he's not a carpenter {{5:0}}but a\nconstruction company...\n\nI don't really know how that's possible, though...{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Aslında duyduğuma göre... marangoz değilmiş, {{5:0}}koca\nbir inşaat şirketiymiş...\n\nGerçi bir insan nasıl şirket olur hiç anlamadım...{{0:2:6400}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0601}}Whatever he is, I want you to get Bolson\nto show you his dance!",
+      "tr": "{{3:1:0601}}Kim olursa olsun, gidip Bolson'a dansını\ngöstertmeni istiyorum!"
+    }
+  ]
+}

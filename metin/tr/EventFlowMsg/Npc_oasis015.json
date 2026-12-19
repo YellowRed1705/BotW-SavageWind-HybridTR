@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_oasis015.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis015_011",
+      "en": "{{3:1:0701}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0701}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Npc_oasis015_012",
+      "en": "{{3:1:0701}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0701}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Npc_oasis015_013",
+      "en": "{{3:1:0701}}{{4:1:1BCD}}Sav'saaba!\n",
+      "tr": "{{3:1:0701}}{{4:1:1BCD}}Sav'saaba!\n"
+    },
+    {
+      "label": "Npc_oasis015_019",
+      "en": "{{3:1:0701}}{{4:1:1CCD}}Vasaaq!",
+      "tr": "{{3:1:0701}}{{4:1:1CCD}}Vasaaq!"
+    },
+    {
+      "label": "Npc_oasis015_017",
+      "en": "{{3:1:0700}}Little {{0:3:0200}}Naboris{{0:3:FFFF}} is acting all calm and\nproper now...{{5:1}}\nI wonder what happened.\nAnyway, it looks like I'll be getting more\ncustomers, so I've got to do my best,\ntoo!\nAs long as you're here, why don't you\nsee about getting another outfit in a\n{{0:3:0200}}different color{{0:3:FFFF}}?{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0700}}Küçük {{0:3:0200}}Naboris{{0:3:FFFF}} artık uslu uslu\nduruyor...{{5:1}} Ne oldu acaba?\n\nNeyse, daha çok müşteri gelecek gibi,\no yüzden ben de elimden geleni\nyapmalıyım!\nHazır buradasın, {{0:3:0200}}farklı renkte{{0:3:FFFF}} bir\nkıyafet daha almaya ne dersin?{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "Npc_oasis015_018",
+      "en": "{{3:1:0700}}Little {{0:3:0200}}Naboris{{0:3:FFFF}} is acting all calm and\nproper now...{{5:1}}\nI wonder what happened.\nAnyway, it looks like I'll be getting more\ncustomers, so I'd better hurry up and\nrestock my shop!\nI think I'll try and restock it with a\nbunch of outfits in {{0:3:0200}}different colors{{0:3:FFFF}}.{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0700}}Küçük {{0:3:0200}}Naboris{{0:3:FFFF}} artık uslu uslu\nduruyor...{{5:1}} Ne oldu acaba?\n\nNeyse, daha çok müşteri gelecek gibi,\ndükkanı hemen yenilesem iyi olacak!\n\n{{0:3:0200}}Farklı renklerde{{0:3:FFFF}} bir sürü kıyafet\ngetirtmeyi düşünüyorum.{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "Npc_oasis015_004",
+      "en": "{{3:1:0702}}Oooh, that {{0:3:0200}}Gerudo top{{0:3:FFFF}} looks really good\non you...\n\nBut you haven't really lived until you've\ngot {{0:3:0200}}several colors{{0:3:FFFF}} to choose from!\nWhat do you say?{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0702}}Ooo, o {{0:3:0200}}Gerudo üstü{{0:3:FFFF}} sana çok yakışmış...\n\n\nAma seçebileceğin {{0:3:0200}}birkaç rengin{{0:3:FFFF}}\nolmadan hayatı gerçekten yaşamış\nsayılmazsın! Ne dersin?{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "Npc_oasis015_015",
+      "en": "{{3:1:0701}}{{4:1:1CCD}}It's the trend now to create a stylish\nwardrobe by arranging different colors.\nWhy not buy one more Gerudo top?{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0701}}{{4:1:1CCD}}Farklı renkleri bir araya getirip şık\nbir gardırop oluşturmak şimdi çok moda.\nBir Gerudo üstü daha almaz mısın?{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "Npc_oasis015_016",
+      "en": "{{3:1:0702}}All our Gerudo clothing is sold out now.\n\n\nIf you already have a lot of clothes, you\nshould think about filling out your\nwardrobe with different colors instead.{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0702}}Tüm Gerudo kıyafetlerimiz tükendi.\n\n\nZaten çok kıyafetin varsa, gardırobunu\nfarklı renklerle çeşitlendirmeyi\ndüşünmelisin.{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "0008",
+      "en": "A different color?",
+      "tr": "Farklı renk mi?"
+    },
+    {
+      "label": "0009",
+      "en": "Buy from me.",
+      "tr": "Eşya satacağım."
+    },
+    {
+      "label": "0007",
+      "en": "No, thank you.",
+      "tr": "Hayır, teşekkürler."
+    },
+    {
+      "label": "Npc_oasis015_006",
+      "en": "{{3:1:0A00}}You don't know? Really?!\n\n\n{{3:1:0704}}Changing the color of your clothes is a\nreally trendy thing to do right now\nfor young vai traveling beyond town! \nThere's a store in Hateno Village—the\n{{0:3:0200}}Kochi Dye Shop{{0:3:FFFF}}—where you can dye\nyour clothes!\nHateno Village is pretty far away, though.\nNot everyone gets to go there...",
+      "tr": "{{3:1:0A00}}Bilmiyor musun? Cidden mi?!\n\n\n{{3:1:0704}}Kıyafetlerinin rengini değiştirmek,\nkasaba dışına seyahat eden genç vai'ler\narasında şu an çok moda!\nHateno Köyü'nde kıyafetlerini\nboyatabileceğin bir dükkan var:\n{{0:3:0200}}Kochi Boyahane{{0:3:FFFF}}!\nGerçi Hateno Köyü epey uzak.\nHerkes gidemiyor tabii..."
+    },
+    {
+      "label": "Npc_oasis015_008",
+      "en": "{{3:1:0700}}Gladly!",
+      "tr": "{{3:1:0700}}Memnuniyetle!"
+    },
+    {
+      "label": "Npc_oasis015_009",
+      "en": "{{3:1:0704}}Anything else you need?{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0704}}Başka bir şeye ihtiyacın var mı?{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "Npc_oasis015_010",
+      "en": "{{3:1:0704}}Anything else you need?{{1:5:0800090007000002}}",
+      "tr": "{{3:1:0704}}Başka bir şeye ihtiyacın var mı?{{1:5:0800090007000002}}"
+    },
+    {
+      "label": "Npc_oasis015_007",
+      "en": "{{3:1:0704}}It's really hot today, isn't it? Makes me\nwant to get an ice-cold something from\nthe canteen.",
+      "tr": "{{3:1:0704}}Bugün hava gerçekten çok sıcak, değil\nmi? Kantinden buz gibi bir şeyler\niçesim geliyor."
+    },
+    {
+      "label": "Npc_oasis015_003",
+      "en": "{{3:1:0704}}It's so nice and cool this evening, isn't\nit? On nights like this, I like to relax\nand grab a drink at the canteen.",
+      "tr": "{{3:1:0704}}Bu akşam ne güzel serin, değil mi?\nBöyle gecelerde kantinde rahatlayıp\nbir şeyler içmeyi severim."
+    },
+    {
+      "label": "Npc_oasis015_014",
+      "en": "{{3:1:0700}}Geez, it looks really good on you!\nHow about one more to try in a\n{{0:3:0200}}different color{{0:3:FFFF}}! You've got to buy it!",
+      "tr": "{{3:1:0700}}Vay, sana gerçekten çok yakıştı!\n{{0:3:0200}}Farklı renkte{{0:3:FFFF}} denemek için bir tane\ndaha almaya ne dersin? Mutlaka almalısın!"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0700}}Sarqso.",
+      "tr": "{{3:1:0700}}Sarqso."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0700}}I recommend wearing all the items from\na particular series as a set!",
+      "tr": "{{3:1:0700}}Aynı serinin tüm parçalarını takım\nhalinde giymeni öneririm!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0700}}It's also a fashionable thing among vai\nlately to wear different colors of clothes\nthat are from the same set.",
+      "tr": "{{3:1:0700}}Aynı takımdan kıyafetlerin farklı\nrenklerini giymek de son zamanlarda\nvai'ler arasında çok moda."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0700}}You can always change the color of an\nitem, so there's really no reason not to\nown several of the same thing!",
+      "tr": "{{3:1:0700}}Bir kıyafetin rengini her zaman\ndeğiştirebilirsin, o yüzden aynı şeyden\nbirkaç tane almamak için hiçbir sebep yok!"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0700}}I hope to do business with you again.",
+      "tr": "{{3:1:0700}}Seninle yine alışveriş yapmayı umuyorum."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0700}}Ah,{{5:0}} um,{{5:0}} that doorway isn't for\ncustomers, actually...\n\n{{3:1:0000}}{{0:2:5000}}If you're a member, please head around to the\ndoor on the side.{{0:2:6400}}",
+      "tr": "{{3:1:0700}}Ah,{{5:0}} şey,{{5:0}} o kapı müşteriler için\ndeğil aslında...\n\n{{3:1:0000}}{{0:2:5000}}Üyeysen lütfen yan taraftaki kapıdan dolaş.{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis015_Near01",
+      "en": "{{4:1:1CCD}}Over here!",
+      "tr": "{{4:1:1CCD}}Bu tarafa!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0700}}Which item?",
+      "tr": "{{3:1:0700}}Hangi eşya?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{3:1:0701}}I can do {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nIs that all right?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0700}}Sarqso.{{5:0}}\nDid you need anything else?",
+      "tr": "{{3:1:0700}}Sarqso.{{5:0}}\nBaşka bir şeye ihtiyacın var mıydı?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0704}}Of course. I don't mind.",
+      "tr": "{{3:1:0704}}Elbette. Hiç sorun değil."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0701}}Was there something else you wanted\nto sell me?",
+      "tr": "{{3:1:0701}}Bana satmak istediğin başka bir şey\nvar mıydı?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{3:1:0701}}How many?{{1:5:7C1584157F150002}}",
+      "tr": "{{3:1:0701}}Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{3:1:0701}}OK, so {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them? I can do...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}Tamam, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0900}}I'm sorry, but I can't buy that from you.",
+      "tr": "{{3:1:0900}}Üzgünüm ama bunu senden satın alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0900}}I'm sorry, but I can't buy clothes that\nyou're wearing. There's \"used,\"{{5:0}} and then\nthere's buying them right off your body.",
+      "tr": "{{3:1:0900}}Üzgünüm ama üstündeki kıyafetleri\nalamam. \"İkinci el\" başka,{{5:0}} üstünden\nçıkarıp almak bambaşka."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{3:1:0701}}One is worth...{{0:3:0000}}{{5:0}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. OK?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}Bir tanesi...{{0:3:0000}}{{5:0}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder. Tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "{{3:1:0701}}I'll buy all {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of those for a total of\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesinin hepsini toplam\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} alırım!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_60",
+      "en": "{{3:1:0701}}Ah yes, it'll be {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}Ah evet, {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_61",
+      "en": "{{3:1:0704}}I completely understand. It's part of the\nfun of shopping to go back and forth\non a purchase.",
+      "tr": "{{3:1:0704}}Seni çok iyi anlıyorum. Alsam mı\nalmasam mı diye kararsız kalmak\nalışverişin tadıdır."
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0700}}Please feel free to show me anything\nyou'd like to sell.",
+      "tr": "{{3:1:0700}}Satmak istediğin her şeyi çekinmeden\ngösterebilirsin."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:0704}}No problem at all—I'll buy as many\nas you like.",
+      "tr": "{{3:1:0704}}Hiç sorun değil, istediğin kadarını\nalırım."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:0704}}Sarqso for the sale.",
+      "tr": "{{3:1:0704}}Alışveriş için sarqso."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0701}}Sarqso.",
+      "tr": "{{3:1:0701}}Sarqso."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0701}}I truly appreciate your business.",
+      "tr": "{{3:1:0701}}Alışverişin için çok teşekkür ederim."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0701}}I've never seen such beautiful items.\nSarqso!",
+      "tr": "{{3:1:0701}}Bu kadar güzel eşyalar görmemiştim.\nSarqso!"
+    },
+    {
+      "label": "5500",
+      "en": "Sure!",
+      "tr": "Olur!"
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

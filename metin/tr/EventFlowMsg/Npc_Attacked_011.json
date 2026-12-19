@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_011.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0109}}Hah! {{5:0}}If you think I was in the slightest\ndanger, you need to have your eyes\nchecked.{{5:1}} But I like your style. {{5:0}}Here y'go.",
+      "tr": "{{3:1:0109}}Hah! {{5:0}}En ufak bir tehlikede olduğumu\nsandıysan gözlerini kontrol ettir.{{5:1}}\nAma tarzını beğendim. {{5:0}}Al bakalım."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:020E}}Funny, I don't remember asking for your\nhelp.{{5:0}} And now they'll call ME the rude\none if I don't thank you somehow!",
+      "tr": "{{3:1:020E}}Tuhaf, senden yardım istediğimi\nhatırlamıyorum.{{5:0}} Şimdi teşekkür etmezsem\nBEN kaba olacağım!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0312}}That got hairier than I expected. You did\npretty good!{{0:4}}{{3:1:0101}}Much as it galls me to thank you for\nsaving us...that is what happened.\nSo, sure, here's a little something.",
+      "tr": "{{3:1:0312}}Beklediğimden biraz daha sarpa sardı.\nİyi iş çıkardın!{{0:4}}{{3:1:0101}}Bizi kurtardığın için teşekkür etmek\ngururuma dokunsa da... olan bu.\nAl, ufak bir şey."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}You've got a way with a sword, don't\nyou? {{5:1}}I'll admit, I was maybe in a little\nover my head there. {{5:0}}Thanks.",
+      "tr": "{{3:1:010B}}Kılıçta fena değilmişsin, ha? {{5:1}}Kabul,\norada biraz boyumu aşan bir işe\ngirmiştim. {{5:0}}Sağ ol."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0900}}Calling it now—that monster was the\nworst. {{5:0}}There has never been nor ever will\nbe a worse monster than that.\n{{3:1:0101}}Thanks for having my back before things\ngot REALLY ugly.",
+      "tr": "{{3:1:0900}}Şimdiden söyleyeyim, o canavar en\nkötüsüydü. {{5:0}}Ondan beteri ne geldi ne de\ngelecek.\n{{3:1:0101}}İşler İYİCE çirkinleşmeden arkamı\nkolladığın için sağ ol."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0A0B}}Just where did you learn to take down\nmonsters of that caliber?{{0:4}}{{3:1:0101}}I almost want to invite you to join us for\na share of the loot... {{5:1}}But, nah. {{5:0}}This little\nthank-you is all you get.",
+      "tr": "{{3:1:0A0B}}O ayarda canavarları devirmeyi nereden\nöğrendin sen?{{0:4}}{{3:1:0101}}Neredeyse ganimetten pay verip seni\nbize katılmaya davet edecektim... {{5:1}}Ama\nyok. {{5:0}}Şu ufak teşekkürle yetin."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Gah... {{5:0}}This is really gonna hurt my rep...{{5:0}}\nHow will I ever live this down?",
+      "tr": "{{3:1:0900}}Of... {{5:0}}Bu namıma çok zarar verecek...{{5:0}}\nBunun altından nasıl kalkarım?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Of all the shameful ways to go down...{{5:0}}\nI must be losing my edge.",
+      "tr": "{{3:1:0900}}Yenilmenin en utanç verici yolu...{{5:0}}\nEski formumu kaybediyorum galiba."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:020E}}These things came out of nowhere!{{5:1}} Mils!{{5:0}}\nWhat happened to keeping lookout?!",
+      "tr": "{{3:1:020E}}Bunlar nereden çıktı?!{{5:1}} Mils!{{5:0}}\nGözcülük yapmıyor muydun?!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}Don't just stand there gawking! {{5:0}}We got\na real situation here!",
+      "tr": "{{3:1:020E}}Öyle dikilip bakma! {{5:0}}Burada ciddi bir\ndurum var!"
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:020E}}That idiot's gone and done it now...",
+      "tr": "{{3:1:020E}}O aptal yine yapacağını yaptı..."
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:020E}}Ugh! Mils is down AGAIN!",
+      "tr": "{{3:1:020E}}Of! Mils YİNE yere serildi!"
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:020E}}That dummy can't even run away right!",
+      "tr": "{{3:1:020E}}O şapşal kaçmayı bile beceremiyor!"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:020E}}You! {{5:0}}Get your rear in gear and go help\nmy poor sap of a brother!",
+      "tr": "{{3:1:020E}}Hey sen! {{5:0}}Kıpırda da şu zavallı\nkardeşime yardım et!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0800}}Can't talk now! {{5:0}}Guardian coming!",
+      "tr": "{{3:1:0800}}Şimdi konuşamam! {{5:0}}Muhafız geliyor!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0B0C}}We're all right... {{5:0}}We should count\nourselves lucky for that.",
+      "tr": "{{3:1:0B0C}}İyiyiz... {{5:0}}Buna da şükretmeliyiz."
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:0800}}Hey! {{5:0}}We're not here for a chin wag!{{5:0}}\nHurry up and find some treasure!",
+      "tr": "{{3:1:0800}}Hey! {{5:0}}Çene çalmaya gelmedik!{{5:0}}\nÇabuk ol da biraz hazine bul!"
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0004}}This was once an up-and-coming place\nwith lots of folks moving here. But then\nthe monsters drove everyone out.\n{{3:1:0709}}Which means there's plenty of treasure\nto be had! That's where we come in.{{0:4}}{{3:1:0001}}We're treasure hunters, searching for a\none-in-a-million payday. {{0:4}}I'm guessing you are too. {{5:0}}So as a tip\nfrom one pro to another, stay clear of\nHyrule Castle.\nIt's protected by things called {{0:3:0000}}Guardians{{0:3:FFFF}}.{{5:0}}\nIf they spot you, all bets are off on\nwhether you survive.",
+      "tr": "{{3:1:0004}}Burası bir zamanlar pek çok kişinin\ntaşındığı gelişen bir yerdi. Sonra\ncanavarlar herkesi kaçırdı.\n{{3:1:0709}}Bu da bolca hazine demek! İşte biz de\nburada devreye giriyoruz.{{0:4}}{{3:1:0001}}Milyonda bir gelecek büyük vurgunun\npeşinde hazine avcılarıyız. {{0:4}}Sen de öylesindir. {{5:0}}Bir ustadan diğerine\ntavsiye: Hyrule Kalesi'nden uzak dur.\n\nOrası {{0:3:0000}}Muhafızlar{{0:3:FFFF}} denen şeylerle\nkorunuyor.{{5:0}} Seni görürlerse sağ çıkman\niçin kimse bahse girmez."
+    },
+    {
+      "label": "Meeting02_01",
+      "en": "{{3:1:0004}}Looks like this place is deserted too.{{5:0}}\nIt was never much to look at, but folks\nused to call it home.\nNot anymore. {{5:0}}The monsters going\nberserk everywhere have led to lots of\nabandoned little towns like this one.\n{{3:1:0700}}Which is great for us since that means\nthere's treasure to be had!{{0:4}}{{3:1:0004}}We're treasure hunters on the hunt for\nthat one-in-a-million jackpot. {{5:0}}And so are\nyou, I take it?\nA tip from one pro to another: {{5:0}}stay far\naway from Hyrule Castle.{{0:4}}It's protected by things called {{0:3:0000}}Guardians{{0:3:FFFF}}.{{5:0}}\nIf one spots you, all bets are off on\nwhether you survive.",
+      "tr": "{{3:1:0004}}Görünüşe göre burası da terk edilmiş.{{5:0}}\nPek gösterişli değildi ama insanlar\nburaya yuva diyordu.\nArtık değil. {{5:0}}Her yerde çıldıran\ncanavarlar yüzünden böyle pek çok\nterk edilmiş kasaba var.\n{{3:1:0700}}Bizim için harika tabii, çünkü bolca\nhazine var demek!{{0:4}}{{3:1:0004}}Milyonda bir gelecek büyük vurgunun\npeşinde hazine avcılarıyız. {{5:0}}Sen de\nöylesin, değil mi?\nBir ustadan diğerine tavsiye: {{5:0}}Hyrule\nKalesi'nden çok uzak dur.{{0:4}}Orası {{0:3:0000}}Muhafızlar{{0:3:FFFF}} denen şeylerle\nkorunuyor.{{5:0}} Biri seni görürse sağ\nçıkman için kimse bahse girmez."
+    },
+    {
+      "label": "Meeting03",
+      "en": "{{3:1:0011}}They say once you're in a Guardian's\nsights, you don't have long to live.{{5:0}}\nI get nervous just thinking about 'em.",
+      "tr": "{{3:1:0011}}Bir Muhafız'ın hedefine girdin mi pek\nömrün kalmaz diyorlar.{{5:0}} Onları\ndüşünmek bile beni geriyor."
+    },
+    {
+      "label": "Meeting04",
+      "en": "{{3:1:0800}}All right, you, go find some treasure,\nor I'll give you something to be nervous\nabout!",
+      "tr": "{{3:1:0800}}Hadi sen git biraz hazine bul, yoksa\nsana gerilecek başka bir sebep\nveririm!"
+    },
+    {
+      "label": "Meeting05",
+      "en": "{{3:1:0109}}We're treasure hunters, looking out for\nthat one-in-a-million score. {{5:0}}If you're out\nfor treasure too...{{5:0}}look someplace else.\n{{3:1:0001}}Oh, but not Hyrule Castle, though.{{5:0}}\nYou don't want to mess with all the\n{{0:3:0000}}Guardians {{0:3:FFFF}}out that way.",
+      "tr": "{{3:1:0109}}Milyonda bir gelecek büyük vurgunun\npeşinde hazine avcılarıyız. {{5:0}}Sen de\nhazine arıyorsan...{{5:0}} başka yere bak.\n{{3:1:0001}}Ha, ama Hyrule Kalesi'ne değil.{{5:0}}\nOralardaki {{0:3:0000}}Muhafızlarla{{0:3:FFFF}} başını derde\nsokmak istemezsin."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:020E}}Hmph. I'll get 'em next time for sure!",
+      "tr": "{{3:1:020E}}Hıh. Bir dahaki sefere kesin\nhaklayacağım onları!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}That was a close call.",
+      "tr": "{{4:1:10CD}}Ucuz atlattık."
+    },
+    {
+      "label": "Near01",
+      "en": "Hurry it up, Mils!",
+      "tr": "Çabuk ol, Mils!"
+    }
+  ]
+}

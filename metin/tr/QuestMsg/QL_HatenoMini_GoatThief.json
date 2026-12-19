@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_HatenoMini_GoatThief.msbt",
+  "entries": [
+    {
+      "label": "QL_HatenoMini_GoatThief_Name",
+      "en": "The Sheep Rustlers",
+      "tr": "Koyun Hırsızları"
+    },
+    {
+      "label": "QL_HatenoMini_GoatThief_Desc",
+      "en": "A shepherd in Hateno Village named Koyin is\nworried that monsters will make off with her\nflock of sheep.\n\nAccording to her, the monsters in question\ncongregate at {{0:3:0000}}Hateno Beach{{0:3:FFFF}}. She won't\nbreathe easy until {{0:3:0000}}every last{{0:3:FFFF}} monster there\nis defeated.",
+      "tr": "Hateno Köyü'nde çobanlık yapan Koyin,\ncanavarların koyun sürüsünü kaçırmasından\nendişe ediyor.\n\nSöylediğine göre söz konusu canavarlar\n{{0:3:0000}}Hateno Sahili'nde{{0:3:FFFF}} toplanıyormuş. Oradaki\n{{0:3:0000}}her bir{{0:3:FFFF}} canavar temizlenmeden içi rahat\netmeyecek."
+    },
+    {
+      "label": "QL_HatenoMini_GoatThief_Extermination",
+      "en": "You defeated every last monster lurking\non Hateno Beach! The village is safe for\nsheep at last.\n\nGo tell {{0:3:0000}}Koyin{{0:3:FFFF}} in Hateno Village that the\nmonsters will trouble her flock no more.",
+      "tr": "Hateno Sahili'nde pusuya yatmış son canavarı\nda alt ettin! Köy artık koyunlar için yeniden\ngüvenli.\n\nHateno Köyü'ndeki {{0:3:0000}}Koyin'e{{0:3:FFFF}} gidip canavarların\nartık sürüsünü rahatsız etmeyeceğini söyle."
+    },
+    {
+      "label": "QL_HatenoMini_GoatThief_Finished",
+      "en": "You told Koyin that you cleared out the\nmonsters living on Hateno Beach. In return,\nshe gave you a handsome reward.\n\nYou feel like you're getting along quite well\nwith Koyin now! Maybe?",
+      "tr": "Hateno Sahili'ndeki canavarları temizlediğini\nKoyin'e haber verdin. Karşılığında sana güzel\nbir ödül verdi.\n\nKoyin ile aranızın epey iyi olduğu hissine\nkapılıyorsun! Belki de?"
+    }
+  ]
+}

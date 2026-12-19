@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0004",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0005",
+      "en": "No, but thank you.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0006",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0007",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0008",
+      "en": "A Lightscale Trident.",
+      "tr": "Işık Pullu Üç Dişli Mızrak."
+    },
+    {
+      "label": "0009",
+      "en": "A Ceremonial Trident.",
+      "tr": "Tören Üç Dişli Mızrağı."
+    },
+    {
+      "label": "0010",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0011",
+      "en": "A trident?",
+      "tr": "Üç dişli mızrak mı?"
+    },
+    {
+      "label": "0012",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0013",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "talk00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:020E}}So...the Hylian who stole Lady Mipha\naway thinks he can just come wandering\nin here like nothing happened.\nWhat business do you have here after\nall these years?!{{1:8:0B0022004E00700063005F005A006F00720061003000330033005F00730070006500610072000C0022004E00700063005F005A006F00720061003000330033005F0064006F0069006E0067000D0000000A0000000003}}",
+      "tr": "{{3:1:020E}}Demek... Leydi Mipha'yı bizden koparıp alan\nHylian, hiçbir şey olmamış gibi elini kolunu\nsallayarak buraya gelebileceğini sanıyor.\nBunca yıldan sonra burada ne işin var senin?!{{1:8:0B0022004E00700063005F005A006F00720061003000330033005F00730070006500610072000C0022004E00700063005F005A006F00720061003000330033005F0064006F0069006E0067000D0000000A0000000003}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}...{{1:8:0B0022004E00700063005F005A006F00720061003000330033005F00730070006500610072000C0022004E00700063005F005A006F00720061003000330033005F0064006F0069006E0067000D0000000A0000000003}}",
+      "tr": "{{3:1:0000}}...{{1:8:0B0022004E00700063005F005A006F00720061003000330033005F00730070006500610072000C0022004E00700063005F005A006F00720061003000330033005F0064006F0069006E0067000D0000000A0000000003}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0109}}So I have heard. {{5:2}}Hylian Champion Link...\n\n\nNow Lady Mipha's spirit can finally rest\nin peace.",
+      "tr": "{{3:1:0109}}Olanları duydum. {{5:2}}Hylia Şampiyonu Link...\n\n\nArtık Leydi Mipha'nın ruhu nihayet huzur\niçinde uyuyabilir."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0504}}Link... {{5:0}}You have acquired the\n{{0:3:0200}}Lightscale Trident{{0:3:FFFF}}?",
+      "tr": "{{3:1:0504}}Link... {{5:0}}{{0:3:0200}}Işık Pullu Üç Dişli Mızrak'ı{{0:3:FFFF}}\naldın demek?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}The {{0:3:0200}}Lightscale Trident{{0:3:FFFF}} is the royal\nfamily's secret weapon...{{5:2}} I am the\nonly person permitted to craft one.\nShould you ever overuse it to the point\nof breaking, {{5:0}}or should you ever lose\ntrack of it...\nSimply bring me a {{0:3:0200}}Zora spear{{0:3:FFFF}},\n{{0:3:0000}}one{{0:3:FFFF}} {{0:3:0200}}diamond{{0:3:FFFF}}, and {{0:3:0000}}five pieces{{0:3:FFFF}}\nof {{0:3:0200}}flint{{0:3:FFFF}}.\nDo that, and I will make you a new\n{{0:3:0200}}Lightscale Trident{{0:3:FFFF}} whenever you\nhave need.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}}, kraliyet ailesinin\ngizli silahıdır...{{5:2}} Onu dövmesine izin verilen\ntek kişi benim.\nOlur da onu kırılacak kadar yıpratırsan{{5:0}}\nya da izini kaybedersen...\n\nBana bir {{0:3:0200}}Zora Mızrağı{{0:3:FFFF}}, {{0:3:0000}}bir{{0:3:FFFF}} {{0:3:0200}}elmas{{0:3:FFFF}} ve\n{{0:3:0000}}beş parça{{0:3:FFFF}} {{0:3:0200}}çakmak taşı{{0:3:FFFF}} getirmen yeterli.\n\nBunu yaparsan ne zaman ihtiyaç duyarsan\nsana yeni bir {{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}}\nyaparım."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:030C}}The {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}... I somehow felt\nit had disappeared from this world.{{5:1}}\nShall I remake it for you?{{1:4:040005000001}}",
+      "tr": "{{3:1:030C}}{{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}}... Bu dünyadan\nsilinip gittiğini hissettim nedense.{{5:1}}\nOnu senin için yeniden yapayım mı?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}In that case,{{5:0}} I will need a {{0:3:0200}}Zora spear{{0:3:FFFF}},\n{{0:3:0000}}one {{0:3:FFFF}}{{0:3:0200}}diamond{{0:3:FFFF}}, and {{0:3:0000}}five pieces{{0:3:FFFF}} of {{0:3:0200}}flint{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Öyleyse{{5:0}} bana bir {{0:3:0200}}Zora Mızrağı{{0:3:FFFF}},\n{{0:3:0000}}bir {{0:3:FFFF}}{{0:3:0200}}elmas{{0:3:FFFF}} ve {{0:3:0000}}beş parça{{0:3:FFFF}} {{0:3:0200}}çakmak taşı{{0:3:FFFF}} gerekecek."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:030C}}You do not have it in your possession,\n{{5:0}}but I can sense the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}\nis still in this world.\nIf a monster were to take hold of it,\nthat would be extremely dangerous.\n\nIf you have entrusted it to someone,\nthat is one thing...{{5:0}}but if not, I must\nstrongly suggest you locate it.",
+      "tr": "{{3:1:030C}}Şu an üzerinde değil,{{5:0}} fakat\n{{0:3:0200}}Işık Pullu Üç Dişli Mızrak'ın{{0:3:FFFF}} hala bu dünyada\nolduğunu hissedebiliyorum.\nBir canavarın eline geçerse bu son derece\ntehlikeli olur.\n\nBirine emanet ettiysen ne ala...{{5:0}} ama etmediysen\nonu bir an önce bulmanı şiddetle tavsiye ederim."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0510}}Hmm...",
+      "tr": "{{3:1:0510}}Hım..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0501}}You do not have all of the materials\nI require...",
+      "tr": "{{3:1:0501}}İhtiyaç duyduğum malzemelerin tamamı\nsende yok..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0501}}You do not have a {{0:3:0200}}Zora spear{{0:3:FFFF}}...",
+      "tr": "{{3:1:0501}}Yanında bir {{0:3:0200}}Zora Mızrağı{{0:3:FFFF}} yok..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0501}}You do not have a {{0:3:0200}}diamond{{0:3:FFFF}}...",
+      "tr": "{{3:1:0501}}Yanında {{0:3:0200}}elmas{{0:3:FFFF}} yok..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0501}}You do not have enough {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0501}}Yeterince {{0:3:0200}}çakmak taşın{{0:3:FFFF}} yok..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0501}}You do not have a {{0:3:0200}}Zora spear{{0:3:FFFF}}, nor do you\nhave enough {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0501}}Ne {{0:3:0200}}Zora Mızrağın{{0:3:FFFF}} var ne de yeterince\n{{0:3:0200}}çakmak taşın{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0501}}You do not have a {{0:3:0200}}Zora spear{{0:3:FFFF}}, nor do you\nhave a {{0:3:0200}}diamond{{0:3:FFFF}}...",
+      "tr": "{{3:1:0501}}Ne {{0:3:0200}}Zora Mızrağın{{0:3:FFFF}} var ne de {{0:3:0200}}elmasın{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0501}}You do not have a {{0:3:0200}}diamond{{0:3:FFFF}}, nor do you\nhave enough {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0501}}Ne {{0:3:0200}}elmasın{{0:3:FFFF}} var ne de yeterince\n{{0:3:0200}}çakmak taşın{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:020E}}I will make a new one for you when you\nbring me all of the necessary materials.{{5:0}}\nCome see me again once you have them.",
+      "tr": "{{3:1:020E}}Gerekli tüm malzemeleri getirdiğinde sana\nyenisini yapacağım.{{5:0}} Onları topladığında\nyanıma tekrar uğra."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0510}}Ah... I see you have brought me the\nmaterials I require.{{5:0}} Shall I remake\nthat weapon for you?{{1:4:040005000001}}",
+      "tr": "{{3:1:0510}}Ah... İstediğim malzemeleri getirdiğini\ngörüyorum.{{5:0}} Silahı senin için yeniden\nyapayım mı?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}{{0:3:0200}}Diamonds{{0:3:FFFF}} are rather hard to come by.\nAre you sure about this?{{1:4:060007000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Elmas{{0:3:FFFF}} bulması oldukça güç bir taştır.\nBundan emin misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Hm. As you wish.{{5:0}} Come back when you\nare ready for me to remake it for you.",
+      "tr": "{{3:1:0001}}Hım. Sen nasıl istersen.{{5:0}} Yeniden yapmamı\nistediğinde tekrar gelirsin."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0004}}Understood. {{5:0}}I'll get to work right away.",
+      "tr": "{{3:1:0004}}Anlaşıldı. {{5:0}}Hemen işe koyuluyorum."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0012}}Phew...{{5:0}} That was rather difficult to make.\n\n\nPlease take good care of it.",
+      "tr": "{{3:1:0012}}Oh be...{{5:0}} Yapması epey zahmetli oldu.\n\n\nLütfen ona gözün gibi bak."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:010B}}As the Champion, you should be able to\nuse both the {{0:3:0200}}Lightscale Trident {{0:3:FFFF}}and the\n{{0:3:0200}}ceremonial trident{{0:3:FFFF}}.\nIf you break either one...{{5:0}}please let me\nknow so I can remake it for you.",
+      "tr": "{{3:1:010B}}Şampiyon olarak hem {{0:3:0200}}Işık Pullu Üç Dişli Mızrak'ı{{0:3:FFFF}}\nhem de {{0:3:0200}}Tören Üç Dişli Mızrağı'nı{{0:3:FFFF}} kullanabilirsin.\n\nİkisinden biri kırılırsa...{{5:0}} senin için yeniden\nyapabilmem adına bana haber ver lütfen."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0510}}You are here...\n\n\nWhat do you need?{{1:8:080028004E00700063005F005A006F00720061003000330033005F0053007000650061007200300035003000090028004E00700063005F005A006F00720061003000330033005F0053007000650061007200300034003900FFFF00000A0000000003}}",
+      "tr": "{{3:1:0510}}Gelmişsin...\n\n\nNeye ihtiyacın var?{{1:8:080028004E00700063005F005A006F00720061003000330033005F0053007000650061007200300035003000090028004E00700063005F005A006F00720061003000330033005F0053007000650061007200300034003900FFFF00000A0000000003}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}The {{0:3:0200}}ceremonial trident{{0:3:FFFF}}, although it is a\ncounterfeit, is a secret weapon of the\nroyal family, like the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}.\nI am the only person permitted to\ncraft one.\n\n{{3:1:0010}}Should you ever break it or lose track\nof it...{{5:0}}simply bring me a {{0:3:0200}}Zora spear{{0:3:FFFF}}\nand {{0:3:0000}}five pieces{{0:3:FFFF}} of {{0:3:0200}}flint{{0:3:FFFF}}.\nDo so, and I will make you a new\n{{0:3:0200}}ceremonial trident{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}, bir kopya olsa da\ntıpkı {{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}} gibi kraliyet\nailesinin gizli silahlarından biridir.\nOnu dövmesine izin verilen tek kişi de benim.\n\n\n{{3:1:0010}}Olur da onu kırarsan ya da izini kaybedersen...{{5:0}}\nbana bir {{0:3:0200}}Zora Mızrağı{{0:3:FFFF}} ve {{0:3:0000}}beş parça{{0:3:FFFF}} {{0:3:0200}}çakmak taşı{{0:3:FFFF}}\ngetirmen yeterli.\nBunu yaparsan sana yeni bir\n{{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}} yaparım."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:030C}}The {{0:3:0200}}ceremonial trident{{0:3:FFFF}}... I somehow felt\nit had disappeared from this world.{{5:1}}\nShall I remake it for you?{{1:4:040005000001}}",
+      "tr": "{{3:1:030C}}{{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}... Bu dünyadan\nsilinip gittiğini hissettim nedense.{{5:1}}\nOnu senin için yeniden yapayım mı?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:030C}}You do not have it in your possession,\n{{5:0}}but I can sense the {{0:3:0200}}ceremonial trident{{0:3:FFFF}}\nis still in this world.\nIf you have entrusted it to someone,\nthat is one thing...{{5:0}}but if not, I must\nstrongly suggest you locate it.",
+      "tr": "{{3:1:030C}}Şu an üzerinde değil,{{5:0}} fakat\n{{0:3:0200}}Tören Üç Dişli Mızrağı'nın{{0:3:FFFF}} hala bu dünyada\nolduğunu hissedebiliyorum.\nBirine emanet ettiysen ne ala...{{5:0}} ama etmediysen\nonu bir an önce bulmanı şiddetle tavsiye ederim."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0001}}In that case, I will need {{5:0}}a {{0:3:0200}}Zora spear{{0:3:FFFF}} and\n{{0:3:0000}}five pieces{{0:3:FFFF}} of {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0001}}Öyleyse bana {{5:0}}bir {{0:3:0200}}Zora Mızrağı{{0:3:FFFF}} ve\n{{0:3:0000}}beş parça{{0:3:FFFF}} {{0:3:0200}}çakmak taşı{{0:3:FFFF}} gerekecek..."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:020E}}What do you want?{{1:8:0B0022004E00700063005F005A006F00720061003000330033005F00730070006500610072000C0022004E00700063005F005A006F00720061003000330033005F0064006F0069006E0067000D0000000A0000000003}}",
+      "tr": "{{3:1:020E}}Ne istiyorsun?{{1:8:0B0022004E00700063005F005A006F00720061003000330033005F00730070006500610072000C0022004E00700063005F005A006F00720061003000330033005F0064006F0069006E0067000D0000000A0000000003}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0210}}The weapons workshop...",
+      "tr": "{{3:1:0210}}Silah atölyesi..."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0210}}Trident maintenance...",
+      "tr": "{{3:1:0210}}Üç dişli mızrak bakımı..."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0222}}The {{0:3:0200}}Lightscale Trident{{0:3:FFFF}} and\nthe {{0:3:0200}}ceremonial trident{{0:3:FFFF}}...",
+      "tr": "{{3:1:0222}}{{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}} ve\n{{0:3:0200}}Tören Üç Dişli Mızrağı{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:020C}}You have been making a racket since you\nwalked in here.\n\nThere is no point in coming here if you\ndo not possess the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}}.{{5:0}}\nLeave. Now.",
+      "tr": "{{3:1:020C}}İçeri adım attığından beri kafa şişirip\nduruyorsun.\n\n{{0:3:0200}}Işık Pullu Üç Dişli Mızrak{{0:3:FFFF}} elinde değilse\nburaya gelmenin hiçbir anlamı yok.{{5:0}}\nÇık dışarı. Hemen."
+    }
+  ]
+}

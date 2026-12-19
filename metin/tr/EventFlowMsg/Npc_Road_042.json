@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_042.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0012}}Wow! {{5:0}}You really helped me out, brother!",
+      "tr": "{{3:1:0012}}Vay be!{{5:0}} Bana çok yardım ettin kardeş!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}You're super strong! {{5:0}}You really helped\nme out, brother!",
+      "tr": "{{3:1:0012}}Süper güçlüsün!{{5:0}} Bana çok yardım ettin\nkardeş!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:000B}}Wow! {{5:0}}You saved me, brother!",
+      "tr": "{{3:1:000B}}Vay be!{{5:0}} Beni kurtardın kardeş!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:000B}}You're strong!{{5:1}} Thanks so much, brother!",
+      "tr": "{{3:1:000B}}Çok güçlüsün!{{5:1}} Çok sağ ol kardeş!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:000B}}I owe ya my life, brother!",
+      "tr": "{{3:1:000B}}Sana can borçluyum kardeş!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:000B}}Thanks, brother!{{5:1}} Phew, that was close!",
+      "tr": "{{3:1:000B}}Sağ ol kardeş!{{5:1}} Oh be, ucuz atlattık!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0310}}I almost had it...",
+      "tr": "{{3:1:0310}}Az kalsın hallediyordum..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0310}}Youch...{{5:1}} And I'm pretty sturdy, too...\nOwww...",
+      "tr": "{{3:1:0310}}Ah...{{5:1}} Bir de bayağı sağlamımdır...\nAahh..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}*huff...* {{5:0}}*puff...* {{5:1}}*huff...*{{5:0}} *puff...*{{5:1}}\nYikes, I'm really thirsty.",
+      "tr": "{{3:1:032A}}*of...*{{5:0}} *puf...*{{5:1}} *of...*{{5:0}} *puf...*{{5:1}}\nEyvah, çok susadım."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Argh! {{5:1}}Those blasted monsters!",
+      "tr": "{{3:1:032A}}Ah!{{5:1}} Şu lanet olası canavarlar!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}Run for your life!{{5:1}} A {{0:3:0200}}Guardian{{0:3:FFFF}}'s coming!",
+      "tr": "{{3:1:041F}}Canını kurtar!{{5:1}} Bir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010A}}It's not much, but this is for you,\nbrother.",
+      "tr": "{{3:1:010A}}Pek bir şey değil ama bu senin için\nkardeş."
+    },
+    {
+      "label": "Near00",
+      "en": "Mornin'...",
+      "tr": "Günaydın..."
+    },
+    {
+      "label": "Near01",
+      "en": "Is it lunch time yet?",
+      "tr": "Öğle yemeği vakti gelmedi mi?"
+    },
+    {
+      "label": "Near02",
+      "en": "I wanna eat some rocks...",
+      "tr": "Biraz kaya yemek istiyorum..."
+    },
+    {
+      "label": "Near03",
+      "en": "It's dark as onyx...",
+      "tr": "Oniks gibi karanlık..."
+    },
+    {
+      "label": "Near04",
+      "en": "This is hopeless...",
+      "tr": "Umutsuz vaka..."
+    },
+    {
+      "label": "MSG_Akka_00",
+      "en": "{{3:1:0002}}Do ya have any ore?{{5:2}} If so, it's best to\nsell it at the shop. You can sell the\nrare ones for a high price!",
+      "tr": "{{3:1:0002}}Elinde cevher var mı?{{5:2}} Varsa dükkanda\nsatmak en iyisi. Nadir olanları yüksek\nfiyata satabilirsin!"
+    },
+    {
+      "label": "MSG_Akka_00_1",
+      "en": "{{3:1:0004}}If ya have any ore ya don't need,\nit's a good idea to sell it at a shop.{{5:2}}\nThe sparklies go for a high price!",
+      "tr": "{{3:1:0004}}İhtiyacın olmayan cevher varsa dükkanda\nsatmak iyi fikirdir.{{5:2}} Parıltılı olanlar\nyüksek fiyata gider!"
+    },
+    {
+      "label": "MSG_Akka_01",
+      "en": "{{3:1:0002}}Have ya ever been to {{0:3:0200}}Goron City{{0:3:FFFF}}?{{5:1}}\nIt's in {{0:3:0200}}Death Mountain {{0:3:FFFF}}to the west!\n\nOh, but I hear the journey's too hot for\nanyone who isn't a Goron...",
+      "tr": "{{3:1:0002}}Hiç {{0:3:0200}}Goron Şehri'ne{{0:3:FFFF}} gittin mi?{{5:1}}\nBatıdaki {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}}!\n\nAh, ama Goron olmayanlar için yolculuk\nfazla sıcakmış diye duydum..."
+    },
+    {
+      "label": "MSG_Akka_01_1",
+      "en": "{{3:1:0004}}{{0:3:0200}}Goron City{{0:3:FFFF}} is in {{0:3:0200}}Death Mountain {{0:3:FFFF}}to the\nwest of here.\n\nThe journey there's rough, but there are\nlots of great shops.{{5:2}} I'd love for you to\npay a visit sometime!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Goron Şehri{{0:3:FFFF}} buranın batısındaki\n{{0:3:0200}}Ölüm Dağı'ndadır{{0:3:FFFF}}.\n\nOraya gitmek zorlu ama harika dükkanlar\nvar.{{5:2}} Bir gün mutlaka uğramalısın!"
+    },
+    {
+      "label": "MSG_Akka_02",
+      "en": "{{3:1:0002}}Do ya know a Goron named Boldon?{{5:2}}\nHe's my brother!\n\nHe's a big-hearted Goron who doesn't\nget caught up in the little things.{{5:2}}\nWho knows where he's travelin' now...",
+      "tr": "{{3:1:0002}}Boldon adında bir Goron tanıyor musun?{{5:2}}\nO benim kardeşim!\n\nUfak tefek şeylere takılmayan, koca\nyürekli bir Goron'dur.{{5:2}} Kim bilir şu an\nnerelerde geziyor..."
+    },
+    {
+      "label": "MSG_Akka_02_1",
+      "en": "{{3:1:0004}}I know my brother, Boldon, is off\ntravelin' somewhere.\n\nIf ya run into him, I'd love it if you'd\nstop and chat a bit!",
+      "tr": "{{3:1:0004}}Kardeşim Boldon bir yerlerde geziyor\nbiliyorum.\n\nKarşılaşırsan durup biraz sohbet edersen\nçok sevinirim!"
+    },
+    {
+      "label": "MSG_Akka_03",
+      "en": "{{3:1:0002}}You can sell your ore for a high price!\n\n\nIf ya find ore deposits while travelin',{{5:0}}\nI suggest ya get into the habit of\nmining 'em!",
+      "tr": "{{3:1:0002}}Cevherini yüksek fiyata satabilirsin!\n\n\nGezerken cevher yataklarına rastlarsan{{5:0}}\nonları kazmayı alışkanlık haline getir\nderim!"
+    },
+    {
+      "label": "MSG_Akka_03_1",
+      "en": "{{3:1:0004}}When I find an ore deposit, I have at it!{{5:2}}\nThe sparklies that come out of 'em\ncan be sold at a high price!",
+      "tr": "{{3:1:0004}}Cevher yatağı bulunca hemen girişirim!{{5:2}}\nİçinden çıkan parıltılı taşlar yüksek\nfiyata satılır!"
+    },
+    {
+      "label": "MSG_Akka_04",
+      "en": "{{3:1:0002}}This is the {{0:3:0200}}East Akkala Stable{{0:3:FFFF}}!\n\n\nIf ya have any ore, DO NOT eat it!{{5:0}}\nInstead, sell it at this stable!\n\nThough, I guess a non-Goron wouldn't\nbe tempted to eat it anyway... Weird.",
+      "tr": "{{3:1:0002}}Burası {{0:3:0200}}Doğu Akkala Ahırı{{0:3:FFFF}}!\n\n\nElinde cevher varsa SAKIN yeme!{{5:0}}\nOnun yerine bu ahırda sat!\n\nGerçi Goron olmayan birinin canı cevher\nyemek çekmez zaten... Tuhaf."
+    },
+    {
+      "label": "MSG_Akka_04_1",
+      "en": "{{3:1:0004}}When you arrive at a stable, you can sell\nthem the things ya don't need.\n\nI would just eat the rocks I don't need,\nbut...{{5:0}}for a {{0:3:0200}}Hylian {{0:3:FFFF}}like you...{{5:0}} I suppose\nyou'd rather sell 'em?",
+      "tr": "{{3:1:0004}}Bir ahıra vardığında ihtiyacın olmayan\nşeyleri orada satabilirsin.\n\nBen ihtiyacım olmayan taşları yerim\nama...{{5:0}} senin gibi bir {{0:3:0200}}Hylian{{0:3:FFFF}}...{{5:0}}\nsatmayı tercih edersin herhalde?"
+    },
+    {
+      "label": "RetMSG_Akka_00",
+      "en": "{{3:1:0002}}We Gorons live on rocks! YUMMM!\n\n\nOre, on the other hand... Nah. I'd sell\nthat before I ate a single bite!",
+      "tr": "{{3:1:0002}}Biz Goronlar taşla besleniriz! NEFİS!\n\n\nCevhere gelince... Yok. Tek lokma\nyemeden satarım!"
+    },
+    {
+      "label": "RetMSG_Akka_00_1",
+      "en": "{{3:1:0004}}Rocks are the staple food of a healthy\nGoron diet.{{5:0}} That's why I always wonder\nwhether to sell rare rocks or eat 'em!",
+      "tr": "{{3:1:0004}}Taşlar sağlıklı bir Goron diyetinin\ntemelidir.{{5:0}} O yüzden nadir taşları\nsatsam mı yesem mi hep kararsız kalırım!"
+    },
+    {
+      "label": "RetMSG_Akka_01",
+      "en": "{{3:1:0002}}Do ya know of the {{0:3:0200}}Goron Hot Springs{{0:3:FFFF}}\nthat are on the way to the peak of\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}?\nThe road there's dangerous, but there\nare travelers who go to try out the\nhot springs...{{5:1}} Or so I've heard!\nThat sounds dangerous, though...\nNon-Gorons would be risking their\nlives if they tried that.",
+      "tr": "{{3:1:0002}}{{0:3:0200}}Ölüm Dağı'nın{{0:3:FFFF}} zirvesine giden yoldaki\n{{0:3:0200}}Goron Kaplıcaları'nı{{0:3:FFFF}} biliyor musun?\n\nYolu tehlikeli ama kaplıcaları denemek\niçin giden gezginler varmış...{{5:1}} Öyle\nduydum!\nKulağa tehlikeli geliyor ama...\nGoron olmayanlar oraya gitmeye kalksa\ncanlarını riske atar."
+    },
+    {
+      "label": "RetMSG_Akka_01_1",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Goron Hot Springs{{0:3:FFFF}} are a famous\nspot, {{5:0}}but the road there is dangerous,\nand {{0:3:0200}}Death Mountain {{0:3:FFFF}}is crazy hot.\nIf you decide to go, just know that you're\nrisking your little Hylian life!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Goron Kaplıcaları{{0:3:FFFF}} meşhur bir yerdir,{{5:0}}\nama yolu tehlikelidir ve {{0:3:0200}}Ölüm Dağı{{0:3:FFFF}}\ndelice sıcaktır.\nGitmeye karar verirsen o küçük Hylian\ncanını riske attığını bil!"
+    },
+    {
+      "label": "RetMSG_Akka_02",
+      "en": "{{3:1:0002}}There's some particularly valuable ore\nout there.{{5:2}} They're called gems.\n\nYou might find gems in treasure chests\nor ore deposits, but...{{5:2}}they don't taste\nso good. That's why I usually sell 'em.",
+      "tr": "{{3:1:0002}}Dışarıda özellikle değerli cevherler\nvar.{{5:2}} Onlara mücevher deniyor.\n\nHazine sandıklarında ya da cevher\nyataklarında bulabilirsin ama...{{5:2}} tatları\npek güzel değil. O yüzden genelde satarım."
+    },
+    {
+      "label": "RetMSG_Akka_02_1",
+      "en": "{{3:1:0004}}You can find gems inside treasure chests\nand ore deposits.{{5:0}} They taste awful, so I\ntend to sell 'em.",
+      "tr": "{{3:1:0004}}Hazine sandıklarında ve cevher\nyataklarında mücevher bulabilirsin.{{5:0}}\nTatları berbat, o yüzden satıyorum."
+    },
+    {
+      "label": "RetMSG_Akka_03",
+      "en": "{{3:1:0010}}The other day, a Gerudo woman talked to\nme on this road.{{5:0}} She was from the\nGerudo region in the southwest. \n{{3:1:0109}}She was so pretty! Her hair was as\nshiny as stone!",
+      "tr": "{{3:1:0010}}Geçen gün bu yolda bir Gerudo kadını\nbenimle konuştu.{{5:0}} Güneybatıdaki Gerudo\nbölgesindenmiş.\n{{3:1:0109}}Çok güzeldi! Saçları taş gibi\nparlıyordu!"
+    },
+    {
+      "label": "RetMSG_Akka_03_1",
+      "en": "{{3:1:000B}}The Gerudo woman who came from the\nGerudo region...{{5:2}} She was so pretty!",
+      "tr": "{{3:1:000B}}Gerudo bölgesinden gelen o Gerudo\nkadını...{{5:2}} Çok güzeldi!"
+    },
+    {
+      "label": "RetMSG_Akka_04",
+      "en": "{{3:1:0510}}{{0:3:0200}}East Akkala Stable{{0:3:FFFF}}...\n{{0:3:0200}}South Akkala Stable{{0:3:FFFF}}...{{5:1}}\nI get those two mixed up!\nBut I know I'm definitely on my way to...\nErm... {{5:1}}Heh, actually I dunno!",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Doğu Akkala Ahırı{{0:3:FFFF}}...\n{{0:3:0200}}Güney Akkala Ahırı{{0:3:FFFF}}...{{5:1}}\nİkisini hep karıştırıyorum!\nAma kesinlikle gittiğim yer...\nŞey...{{5:1}} Heh, aslında bilmiyorum!"
+    },
+    {
+      "label": "RetMSG_Akka_04_1",
+      "en": "{{3:1:0510}}There's {{0:3:0200}}East Akkala Stable{{0:3:FFFF}} and also\n{{0:3:0200}}South Akkala Stable{{0:3:FFFF}}...{{5:2}} But which one\nis which?",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Doğu Akkala Ahırı{{0:3:FFFF}} var, bir de\n{{0:3:0200}}Güney Akkala Ahırı{{0:3:FFFF}}...{{5:2}} Hangisi hangisiydi?"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}I'm Naddon!{{5:2}} I have a brother\nnamed Boldon!\n\nHe's probably travelin' the {{0:3:0200}}Eldin\nHigh Road {{0:3:FFFF}}about now...",
+      "tr": "{{3:1:0000}}Ben Naddon!{{5:2}} Boldon adında bir\nkardeşim var!\n\nMuhtemelen şu sıralar {{0:3:0200}}Eldin Ana\nYolu'nda{{0:3:FFFF}} geziyordur..."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}The weather's awful...{{5:2}} I think it's best\nnot to force yourself to walk through\nthis stuff!",
+      "tr": "{{3:1:0510}}Hava berbat...{{5:2}} Böyle havada yürümek\niçin kendini zorlamamak en iyisi!"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}Rumble! Rumble!\n\n\nHm? What, that's not me! {{5:0}}\nThat was the thunder!",
+      "tr": "{{3:1:0510}}Güm! Güm!\n\n\nHım? Ne, o ben değilim!{{5:0}}\nGök gürültüsüydü!"
+    }
+  ]
+}

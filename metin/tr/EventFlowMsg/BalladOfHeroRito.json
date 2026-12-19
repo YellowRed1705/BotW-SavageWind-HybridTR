@@ -1,0 +1,530 @@
+{
+  "file": "EventFlowMsg/BalladOfHeroRito.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "What brings you here?",
+      "tr": "Seni buraya ne getirdi?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk00",
+      "en": "{{3:1:0004}}Oh...{{5:0}} It's you.",
+      "tr": "{{3:1:0004}}Aa...{{5:0}} Sensin."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk01",
+      "en": "{{3:1:0B13}}Hmm? {{5:0}}A traveler?",
+      "tr": "{{3:1:0B13}}Hımm? {{5:0}}Bir gezgin mi?"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk02",
+      "en": "{{3:1:0000}}What a pleasant surprise.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Ne hoş bir sürpriz.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk08",
+      "en": "{{3:1:0000}}Do you need something?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Bir şeye mi ihtiyacın var?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk03",
+      "en": "{{3:1:0000}}I came here because the elder tasked me\nwith keeping watch on the {{0:3:0200}}dragon{{0:3:FFFF}} that\nappears around here.",
+      "tr": "{{3:1:0000}}Bilge, bu civarda görünen {{0:3:0200}}ejderhayı{{0:3:FFFF}}\ngözlemlememi istedi. O yüzden buradayım."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk10",
+      "en": "{{3:1:0000}}It's been appearing quite frequently\nthese days.{{5:1}} Everyone's worried it's\ngoing to cause trouble for the village.\nAfter the incident with {{0:3:0200}}Medoh{{0:3:FFFF}},{{5:0}} I can't\nblame them for worrying.\n\nSo far everything seems fine.{{5:0}} However...{{5:1}}\nJust to be safe, I'll be scoping things out\nfor a while yet.",
+      "tr": "{{3:1:0000}}Son zamanlarda sık sık görünür oldu.{{5:1}}\nHerkes köye zarar vermesinden endişeleniyor.\n\n{{0:3:0200}}Medoh{{0:3:FFFF}} olayından sonra{{5:0}} onları endişelendikleri\niçin suçlayamam doğrusu.\n\nŞimdilik her şey yolunda gibi.{{5:0}} Yine de...{{5:1}}\nTedbiri elden bırakmamak için bir süre daha\netrafı kolaçan edeceğim."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk11",
+      "en": "{{3:1:0B00}}Come to think of it...{{5:1}}the {{0:3:0200}}dragon{{0:3:FFFF}} always\nflies through this valley at night.\n\nWhen it does, its{{0:3:0000}} horns light up{{0:3:FFFF}}.{{5:1}}\nThere's something about that\nlight that's truly captivating.",
+      "tr": "{{3:1:0B00}}Sahi...{{5:1}} {{0:3:0200}}Ejderha{{0:3:FFFF}} geceleri hep\nbu vadiden süzülerek geçiyor.\n\nGeçerken de {{0:3:0000}}boynuzları parlıyor{{0:3:FFFF}}.{{5:1}}\nO ışıkta gerçekten büyüleyici bir şey var."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk04",
+      "en": "{{3:1:0610}}It's so colossal...{{5:0}} I know it won't\nharm us, yet my body can't help\nbut shiver...{{1:4:000001000001}}",
+      "tr": "{{3:1:0610}}Öylesine devasa ki...{{5:0}} Bize zarar vermeyeceğini\nbiliyorum ama yine de elimde olmadan\ntitriyorum...{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk12",
+      "en": "{{3:1:0000}}The elder requested that I watch for\nthe {{0:3:0200}}dragon{{0:3:FFFF}} that appears around here.",
+      "tr": "{{3:1:0000}}Bilge, bu civarda görünen {{0:3:0200}}ejderhayı{{0:3:FFFF}}\ngözlemlememi rica etti."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk13",
+      "en": "{{3:1:0600}}Come to think of it...{{5:1}}the {{0:3:0200}}dragon{{0:3:FFFF}} always\nflies through this valley at night.\n\n...Look!{{5:0}} Do you see? Its{{0:3:0000}} horns light up{{0:3:FFFF}}.{{5:1}}\nThere's something about that light\nthat's truly captivating.",
+      "tr": "{{3:1:0600}}Sahi...{{5:1}} {{0:3:0200}}Ejderha{{0:3:FFFF}} geceleri hep\nbu vadiden süzülerek geçiyor.\n\n...Bak!{{5:0}} Görüyor musun? {{0:3:0000}}Boynuzları parlıyor{{0:3:FFFF}}.{{5:1}}\nO ışıkta gerçekten büyüleyici bir şey var."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk14",
+      "en": "{{3:1:0000}}It's colossal for sure, but if you look\nclosely, it seems so tranquil.{{5:0}} I can't\nhelp but believe it means us no harm.",
+      "tr": "{{3:1:0000}}Devasa olduğu kesin ama yakından bakınca\nçok dingin görünüyor.{{5:0}} Bize kötülük etmek\nistediğine inanamıyorum."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk15",
+      "en": "{{3:1:0010}}Still...{{0:4}}When I'm near something that enormous,{{5:0}}\nmy body shivers of its own accord,\neven if my mind knows it won't hurt me.",
+      "tr": "{{3:1:0010}}Yine de...{{0:4}}Böylesine muazzam bir varlığın yakınındayken{{5:0}}\naklım zarar vermeyeceğini bilse de\nbedenim kendiliğinden titriyor."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk05",
+      "en": "{{3:1:0000}}It's been appearing quite frequently\nthese days.{{5:1}} Everyone's worried it's\ngoing to cause trouble for the village.\nAfter the incident with {{0:3:0200}}Medoh{{0:3:FFFF}},{{5:0}} I can't\nblame them for worrying.\n\nSo far everything seems fine.{{5:0}} I'll be\nheading back to the village soon.",
+      "tr": "{{3:1:0000}}Son zamanlarda sık sık görünür oldu.{{5:1}}\nHerkes köye zarar vermesinden endişeleniyor.\n\n{{0:3:0200}}Medoh{{0:3:FFFF}} olayından sonra{{5:0}} onları endişelendikleri\niçin suçlayamam doğrusu.\n\nŞimdilik her şey yolunda gibi.{{5:0}}\nYakında köye döneceğim."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk16",
+      "en": "{{3:1:0000}}Everyone's worried it's going to cause\ntrouble for the village...{{5:0}}but everything\nseems fine.\nI think I'll head back.",
+      "tr": "{{3:1:0000}}Herkes köye zarar vereceğinden korkuyor...{{5:0}}\nama her şey yolunda görünüyor.\n\nSanırım artık geri dönsem iyi olacak."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk06",
+      "en": "{{3:1:0000}}Come to think of it...{{5:1}}the horns don't glow\nanymore. I wonder what that means...",
+      "tr": "{{3:1:0000}}Sahi...{{5:1}} Boynuzları artık parlamıyor.\nAcaba bunun anlamı ne..."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk07",
+      "en": "{{3:1:0600}}Don't let me keep you.",
+      "tr": "{{3:1:0600}}Seni yolundan alıkoymayayım."
+    },
+    {
+      "label": "Npc_HighMountain011_Near00",
+      "en": "Lookout duty is tough...",
+      "tr": "Gözcülük nöbeti zor iş..."
+    },
+    {
+      "label": "Npc_HighMountain011_Near01",
+      "en": "I should get some rest.",
+      "tr": "Biraz dinlensem iyi olacak."
+    },
+    {
+      "label": "0018",
+      "en": "Divine Beast?",
+      "tr": "İlahi Canavar mı?"
+    },
+    {
+      "label": "0019",
+      "en": "The dragon?",
+      "tr": "Ejderha mı?"
+    },
+    {
+      "label": "0020",
+      "en": "Can't talk now.",
+      "tr": "Şimdi konuşamam."
+    },
+    {
+      "label": "0021",
+      "en": "Tell me more!",
+      "tr": "Daha fazla anlat!"
+    },
+    {
+      "label": "0022",
+      "en": "Maybe later.",
+      "tr": "Belki sonra."
+    },
+    {
+      "label": "0023",
+      "en": "About Dinraal?",
+      "tr": "Dinraal hakkında?"
+    },
+    {
+      "label": "0024",
+      "en": "About Farosh?",
+      "tr": "Farosh hakkında?"
+    },
+    {
+      "label": "0025",
+      "en": "About Naydra?",
+      "tr": "Naydra hakkında?"
+    },
+    {
+      "label": "0026",
+      "en": "Tell me other things.",
+      "tr": "Başka şeyler anlat."
+    },
+    {
+      "label": "0027",
+      "en": "Let's talk dragons.",
+      "tr": "Ejderhaları konuşalım."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk17",
+      "en": "{{3:1:0B06}}Let me guess—you've come to see\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.{{1:5:1200130014000002}}",
+      "tr": "{{3:1:0B06}}Tahmin edeyim... {{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}}\ngörmeye geldin.{{1:5:1200130014000002}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk18",
+      "en": "{{3:1:0B06}}Let me guess—you've come to see\n{{0:3:0200}}Divine Beast Vah Medoh{{0:3:FFFF}}.{{1:5:12001B0014000002}}",
+      "tr": "{{3:1:0B06}}Tahmin edeyim... {{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}}\ngörmeye geldin.{{1:5:12001B0014000002}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk19",
+      "en": "{{3:1:0600}}Ah, yes.{{5:0}} There's no need for me to keep\nwatch on the dragon anymore.{{5:0}} It simply\ndoesn't seem to mean us any harm.\nThat's why I was able to return to\nthe village. I'm confident we're safe.{{0:4}}{{3:1:0B00}}Oh! That reminds me.{{5:0}} I've done a bit of\nresearch about the dragon...",
+      "tr": "{{3:1:0600}}Ah, evet.{{5:0}} Artık ejderhayı gözlemlememe\ngerek kalmadı.{{5:0}} Bize zarar verme niyeti\nyok gibi görünüyor.\nO yüzden köye dönebildim.\nGüvende olduğumuzdan eminim.{{0:4}}{{3:1:0B00}}Aa, bu arada!{{5:0}} Ejderha hakkında\nbiraz araştırma yaptım..."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk31",
+      "en": "{{3:1:0001}}Did you know...{{5:0}}that the dragon\nI mentioned before has a name?{{5:0}}\nIt's {{0:3:0200}}Dinraal{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Biliyor muydun...{{5:0}} Daha önce söz ettiğim\nejderhanın bir adı varmış.{{5:0}}\nAdı {{0:3:0200}}Dinraal{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk32",
+      "en": "{{3:1:0001}}That dragon...{{5:0}}is named {{0:3:0200}}Dinraal{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}O ejderhanın...{{5:0}} adı {{0:3:0200}}Dinraal{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk33",
+      "en": "{{3:1:0001}}Apparently there are two more of those\ncreatures in Hyrule.{{0:4}}{{3:1:0B00}}I believe the other ones are called...{{5:0}}\n{{0:3:0200}}Farosh {{0:3:FFFF}}and {{0:3:0200}}Naydra{{0:3:FFFF}}.{{1:4:150016000001}}",
+      "tr": "{{3:1:0001}}Görünüşe göre Hyrule'da bu canlılardan\niki tane daha varmış.{{0:4}}{{3:1:0B00}}Diğerlerinin adları sanırım...{{5:0}}\n{{0:3:0200}}Farosh {{0:3:FFFF}}ve {{0:3:0200}}Naydra{{0:3:FFFF}}.{{1:4:150016000001}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk20",
+      "en": "{{3:1:010B}}Ah.{{5:0}} So you're developing an interest\nin dragons too, I take it?{{1:6:1700180019001A000003}}",
+      "tr": "{{3:1:010B}}Aa.{{5:0}} Demek ejderhalar senin de ilgini\nçekmeye başladı?{{1:6:1700180019001A000003}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk21",
+      "en": "{{3:1:0600}}{{0:3:0200}}Dinraal {{0:3:FFFF}}is the one I journeyed all the way\nto {{0:3:0200}}Tanagar Canyon {{0:3:FFFF}}to see.\n\nI hear it's been spotted near the\n{{0:3:0200}}Eldin Mountains {{0:3:FFFF}}as well.\n\nThey say standing atop the massive fossil\ncalled the {{0:3:0200}}Eldin Great Skeleton {{0:3:FFFF}}is the\nbest way to see it.\n{{3:1:0109}}Then again, I have no idea how much of\nwhat I just relayed is true...",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Dinraal{{0:3:FFFF}}, görmek için ta {{0:3:0200}}Tanagar Kanyonu'na{{0:3:FFFF}}\nkadar gittiğim ejderha.\n\n{{0:3:0200}}Eldin Dağları{{0:3:FFFF}} civarında da görüldüğünü\nduydum.\n\nOnu görmenin en iyi yolu {{0:3:0200}}Eldin Büyük İskeleti{{0:3:FFFF}}\ndenen devasa fosilin tepesinde durmakmış.\n\n{{3:1:0109}}Gerçi bu anlattıklarımın ne kadarı doğru,\nhiçbir fikrim yok..."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk22",
+      "en": "{{3:1:0600}}Farosh has been spotted at {{0:3:0200}}Lake Hylia{{0:3:FFFF}}\nand {{0:3:0200}}Lake Floria{{0:3:FFFF}}.\n\nI hear you can get a breathtaking view\nof it {{5:1}}from dead center on the right\nside of the {{0:3:0200}}Bridge of Hylia{{0:3:FFFF}}.\n{{3:1:0600}}I would love to see such a sight.",
+      "tr": "{{3:1:0600}}Farosh, {{0:3:0200}}Hylia Gölü{{0:3:FFFF}} ve {{0:3:0200}}Floria Gölü{{0:3:FFFF}}\ncivarında görülmüş.\n\nDuyduğuma göre {{0:3:0200}}Hylia Köprüsü'nün{{0:3:FFFF}} sağ\ntarafının tam ortasından bakınca{{5:1}} nefes kesen\nbir manzarası oluyormuş.\n{{3:1:0600}}Böyle bir manzarayı görmeyi çok isterdim."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk23",
+      "en": "{{3:1:0600}}{{0:3:0200}}Naydra {{0:3:FFFF}}is usually associated with\n{{0:3:0200}}Mount Lanayru{{0:3:FFFF}}.{{0:4}}I hear it was also spotted {{0:3:0200}}east of\nLanayru Road{{0:3:FFFF}}.\n\n{{3:1:0B00}}Snowy mountains aren't a problem for\nRitos like myself,{{5:0}} but the journey might\nprove difficult for a Hylian like you.\n{{3:1:0000}}Be sure to prepare for extreme cold\nif you intend to go there.",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Naydra{{0:3:FFFF}} genellikle {{0:3:0200}}Lanayru Dağı{{0:3:FFFF}} ile anılır.{{0:4}}{{0:3:0200}}Lanayru Yolu'nun doğusunda{{0:3:FFFF}} da\ngörüldüğünü duydum.\n\n{{3:1:0B00}}Karlı dağlar benim gibi Ritolar için dert değil{{5:0}}\nama senin gibi bir Hylian için bu yolculuk\nzorlu geçebilir.\n{{3:1:0000}}Oraya gitmeye niyetlenirsen dondurucu soğuğa\nkarşı hazırlıklı ol."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk24",
+      "en": "{{3:1:0000}}Hmm.{{5:1}} {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}sure\ncaused a lot of turmoil around here...{{1:5:12001B0014000002}}",
+      "tr": "{{3:1:0000}}Hımm.{{5:1}} {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} buraları\nepey karıştırdı...{{1:5:12001B0014000002}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk25",
+      "en": "{{3:1:0000}}Is there anything else you'd like\nto chat about?{{1:6:1700180019001A000003}}",
+      "tr": "{{3:1:0000}}Sohbet etmek istediğin başka bir konu\nvar mı?{{1:6:1700180019001A000003}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk26",
+      "en": "{{3:1:0000}}I used to take lookout duty near\n{{0:3:0200}}Tanagar Canyon{{0:3:FFFF}} to keep an eye on\nthe {{0:3:0200}}dragon{{0:3:FFFF}} that appears there.\nIt is truly a sight to behold!{{0:4}}{{3:1:0B06}}Speaking of, you came to see the\n{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}at the top\nof our village, right?{{1:5:1200130014000002}}",
+      "tr": "{{3:1:0000}}Eskiden {{0:3:0200}}Tanagar Kanyonu{{0:3:FFFF}} yakınlarında nöbet\ntutar, orada beliren {{0:3:0200}}ejderhayı{{0:3:FFFF}} gözlerdim.\n\nGerçekten görülmeye değer bir manzara!{{0:4}}{{3:1:0B06}}Sahi, sen de köyümüzün tepesindeki\n{{0:3:0200}}İlahi Canavar Vah Medoh'yu{{0:3:FFFF}} görmeye geldin,\ndeğil mi?{{1:5:1200130014000002}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk27",
+      "en": "{{3:1:0001}}There was this big beast called\n{{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}flying above\nthe village up until a while ago.\nBut someone took care of it, and things\nhave finally settled down.",
+      "tr": "{{3:1:0001}}Kısa süre öncesine kadar köyün tepesinde\n{{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}} denen koca bir\ncanavar uçup duruyordu.\nAma biri icabına baktı da ortalık nihayet\nduruldu."
+    },
+    {
+      "label": "Npc_HighMountain011_Talk28",
+      "en": "{{3:1:0000}}After all that, I went to {{0:3:0200}}Tanagar Canyon{{0:3:FFFF}}\nto keep an eye on the{{0:3:0200}} dragon{{0:3:FFFF}} that is\nsaid to appear there.\nThe {{0:3:0200}}Divine Beast Vah Medoh {{0:3:FFFF}}and\na mysterious {{0:3:0200}}dragon{{0:3:FFFF}}...{{5:0}} Geez.\nWe can't catch a break!{{1:5:1200130014000002}}",
+      "tr": "{{3:1:0000}}Bütün bunlardan sonra orada belirdiği söylenen\n{{0:3:0200}}ejderhayı{{0:3:FFFF}} gözlemlemek için {{0:3:0200}}Tanagar Kanyonu'na{{0:3:FFFF}}\ngittim.\nBir yanda {{0:3:0200}}İlahi Canavar Vah Medoh{{0:3:FFFF}}, diğer yanda\ngizemli bir {{0:3:0200}}ejderha{{0:3:FFFF}}...{{5:0}} Heyhat.\nBir türlü nefes alamıyoruz!{{1:5:1200130014000002}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk29",
+      "en": "{{3:1:0001}}Any other questions?{{1:5:1200130014000002}}",
+      "tr": "{{3:1:0001}}Başka sorun var mı?{{1:5:1200130014000002}}"
+    },
+    {
+      "label": "Npc_HighMountain011_Talk30",
+      "en": "{{3:1:0001}}Any other questions?{{1:5:12001B0014000002}}",
+      "tr": "{{3:1:0001}}Başka sorun var mı?{{1:5:12001B0014000002}}"
+    },
+    {
+      "label": "0004",
+      "en": "Tell me about Revali.",
+      "tr": "Revali'yi anlat."
+    },
+    {
+      "label": "0016",
+      "en": "Where's Teba?",
+      "tr": "Teba nerede?"
+    },
+    {
+      "label": "0028",
+      "en": "The flame dragon?",
+      "tr": "Alev ejderhası mı?"
+    },
+    {
+      "label": "0029",
+      "en": "Diary of Revali?",
+      "tr": "Revali'nin Günlüğü mü?"
+    },
+    {
+      "label": "0005",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0006",
+      "en": "Tell me something else.",
+      "tr": "Başka bir şey anlat."
+    },
+    {
+      "label": "0007",
+      "en": "Sword?",
+      "tr": "Kılıç mı?"
+    },
+    {
+      "label": "0008",
+      "en": "Great Eagle Bow?",
+      "tr": "Büyük Kartal Yayı mı?"
+    },
+    {
+      "label": "0009",
+      "en": "Medoh?",
+      "tr": "Medoh mu?"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk00",
+      "en": "{{3:1:0000}}Hoo hoo...{{5:0}} Hello, Champion descendant.{{5:0}}\nYou look like you're sitting on a question\nthat would like to hatch.{{1:5:04001C0005000002}}",
+      "tr": "{{3:1:0000}}Hu huu...{{5:0}} Merhaba, Şampiyon'un torunu.{{5:0}}\nGörünüşe bakılırsa kuluçkaya yatmış,\nçatlamayı bekleyen bir sorun var.{{1:5:04001C0005000002}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk20",
+      "en": "{{3:1:0000}}Hoo?{{5:0}} Champion descendant...{{5:0}} You look\nlike you want to ask me something.{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Huu?{{5:0}} Şampiyon'un torunu...{{5:0}} Bana bir şey\nsormak istiyor gibisin.{{1:4:040005000001}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk01",
+      "en": "{{3:1:0600}}You're curious about {{0:3:0200}}Master Revali{{0:3:FFFF}}?{{5:1}}\nHoo hoo!{{5:0}} What perfect timing.\n\nWe recently found {{0:3:0200}}The Diary of Revali{{0:3:FFFF}}.{{5:0}}\nWe were all excited to locate such a\npersonal item of the Champion's.\nHowever, not just anyone has the right\nto read something of that nature...{{5:0}} \n\nThat's why I left {{0:3:0200}}Teba{{0:3:FFFF}} in charge of it,\nsince he so admires {{0:3:0200}}Master Revali{{0:3:FFFF}}.{{1:10:1D0001CD}}",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Usta Revali'yi{{0:3:FFFF}} mi merak ediyorsun?{{5:1}}\nHu huu!{{5:0}} Ne kusursuz bir zamanlama.\n\nGeçenlerde {{0:3:0200}}Revali'nin Günlüğü'nü{{0:3:FFFF}} bulduk.{{5:0}}\nŞampiyon'umuza ait böylesine kişisel bir\neşyayı bulunca hepimiz çok heyecanlandık.\nAncak öyle herkesin bu denli özel bir şeyi\nokuma hakkı yoktur...{{5:0}}\n\nBu yüzden günlüğü, {{0:3:0200}}Usta Revali'ye{{0:3:FFFF}} büyük\nhayranlık duyan {{0:3:0200}}Teba'ya{{0:3:FFFF}} emanet ettim.{{1:10:1D0001CD}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk17",
+      "en": "{{3:1:0604}}Hoo hoo...{{5:0}} The historic {{0:3:0200}}Diary of Revali{{0:3:FFFF}}\nwas recently found at the {{0:3:0200}}Flight Range{{0:3:FFFF}}\nour Champion so adored.\n{{0:3:0200}}Teba {{0:3:FFFF}}took the diary to {{0:3:0200}}his home{{0:3:FFFF}}\nfor safekeeping.",
+      "tr": "{{3:1:0604}}Hu huu...{{5:0}} Tarihi {{0:3:0200}}Revali'nin Günlüğü{{0:3:FFFF}},\nŞampiyon'umuzun pek sevdiği {{0:3:0200}}Uçuş Alanı'nda{{0:3:FFFF}}\nbulundu.\n{{0:3:0200}}Teba{{0:3:FFFF}} günlüğü güvende tutmak için\n{{0:3:0200}}kendi evine{{0:3:FFFF}} götürdü."
+    },
+    {
+      "label": "Npc_HighMountain004_Talk10",
+      "en": "{{3:1:0600}}Hoo hoo...{{5:0}} You wish to know where\n{{0:3:0200}}Teba{{0:3:FFFF}} is?{{5:1}} A good question.{{5:1}} All I know\nis he has not been in the village lately.\nHe always aspired to be like our\n{{0:3:0200}}Champion Revali{{0:3:FFFF}}...{{5:0}}to become a\nvalued warrior for Rito Village. \nHe also harbors the hope that his son,\nTulin,{{5:0}} will share in his dream of becoming\na great warrior like {{0:3:0200}}Master{{0:3:FFFF}} {{0:3:0200}}Revali{{0:3:FFFF}}.\n{{3:1:0B04}}Ah, yes... Perhaps {{0:3:0200}}Teba's{{0:3:FFFF}} {{0:3:0200}}wife,{{0:3:FFFF}} {{0:3:0200}}Saki{{0:3:FFFF}},\nknows where he is. \n\n{{3:1:0601}}If you're curious, {{0:3:0200}}Teba's home{{0:3:FFFF}} is {{0:3:0200}}right\nnext door{{0:3:FFFF}} to my own humble abode.",
+      "tr": "{{3:1:0600}}Hu huu...{{5:0}} {{0:3:0200}}Teba'nın{{0:3:FFFF}} nerede olduğunu mu\nbilmek istiyorsun?{{5:1}} Güzel soru.{{5:1}} Bildiğim tek\nşey son zamanlarda köyde olmadığı.\nO hep {{0:3:0200}}Şampiyon Revali{{0:3:FFFF}} gibi olmayı...{{5:0}}\nRito Köyü'nün değerli bir savaşçısına\ndönüşmeyi düşledi.\nOğlu Tulin'in de{{5:0}} {{0:3:0200}}Usta{{0:3:FFFF}} {{0:3:0200}}Revali{{0:3:FFFF}} gibi büyük\nbir savaşçı olma hayalini paylaşmasını umuyor.\n\n{{3:1:0B04}}Ah, evet... Belki {{0:3:0200}}Teba'nın{{0:3:FFFF}} {{0:3:0200}}eşi{{0:3:FFFF}} {{0:3:0200}}Saki{{0:3:FFFF}}\nnerede olduğunu biliyordur.\n\n{{3:1:0601}}Merak ediyorsan, {{0:3:0200}}Teba'nın evi{{0:3:FFFF}} benim\nmütevazı yuvamın {{0:3:0200}}hemen yanındadır{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_HighMountain004_Talk15",
+      "en": "{{3:1:0600}}Hoo hoo! So you wish to hear\nabout the {{0:3:0000}}blazing dragon{{0:3:FFFF}}?{{5:1}}{{0:4}}Well, you're in luck. A dragon was\nrecently spotted near {{0:3:0000}}Tanagar Canyon{{0:3:FFFF}}.\n\n{{3:1:0B00}}It's acting a bit odd, so we're concerned\nit may eventually cause trouble for\nour village.\n{{3:1:0000}}That is why I have asked the village\nguard, {{0:3:0200}}Mazli{{0:3:FFFF}}, to keep a close eye\non the creature.",
+      "tr": "{{3:1:0600}}Hu huu! Demek {{0:3:0000}}alevli ejderhayı{{0:3:FFFF}}\nduymak istiyorsun?{{5:1}}{{0:4}}Şanslısın. Yakın zamanda {{0:3:0000}}Tanagar Kanyonu{{0:3:FFFF}}\ncivarında bir ejderha görüldü.\n\n{{3:1:0B00}}Biraz tuhaf davrandığı için sonunda\nköyümüze zarar vermesinden endişe ediyoruz.\n\n{{3:1:0000}}Bu yüzden köy muhafızı {{0:3:0200}}Mazli'den{{0:3:FFFF}}\nyaratığı yakından izlemesini istedim."
+    },
+    {
+      "label": "Npc_HighMountain004_Talk02",
+      "en": "{{3:1:0600}}Hoo hoo...",
+      "tr": "{{3:1:0600}}Hu huu..."
+    },
+    {
+      "label": "Npc_HighMountain004_Talk19",
+      "en": "{{3:1:0514}}Hoo?{{5:1}} Ah... Never mind. {{5:0}}My apologies.\n\n\n{{3:1:0000}}Did you need something from me?{{1:5:04001C0005000002}}",
+      "tr": "{{3:1:0514}}Huu?{{5:1}} Ah... Boş ver.{{5:0}} Kusuruma bakma.\n\n\n{{3:1:0000}}Benden bir isteğin mi vardı?{{1:5:04001C0005000002}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk21",
+      "en": "{{3:1:0514}}Hoo?{{5:1}} Ah... Never mind.{{5:0}} My apologies.\n\n\n{{3:1:0000}}Did you need something from me?{{1:4:040005000001}}",
+      "tr": "{{3:1:0514}}Huu?{{5:1}} Ah... Boş ver.{{5:0}} Kusuruma bakma.\n\n\n{{3:1:0000}}Benden bir isteğin mi vardı?{{1:4:040005000001}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk04",
+      "en": "{{3:1:0000}}I am happy to answer anything I can.{{1:5:0400060005000002}}",
+      "tr": "{{3:1:0000}}Elimden geldiğince yanıtlamaktan\nmutluluk duyarım.{{1:5:0400060005000002}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk08",
+      "en": "{{3:1:0000}}I am happy to answer anything I can.{{1:6:04001000060005000003}}",
+      "tr": "{{3:1:0000}}Elimden geldiğince yanıtlamaktan\nmutluluk duyarım.{{1:6:04001000060005000003}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk12",
+      "en": "{{3:1:0000}}I am happy to answer anything I can.{{1:6:04001C00060005000003}}",
+      "tr": "{{3:1:0000}}Elimden geldiğince yanıtlamaktan\nmutluluk duyarım.{{1:6:04001C00060005000003}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk05",
+      "en": "{{3:1:0000}}What shall I speak of?{{1:6:07000800090005000003}}",
+      "tr": "{{3:1:0000}}Neden söz etmemi istersin?{{1:6:07000800090005000003}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk13",
+      "en": "{{3:1:0000}}What shall I speak of?{{1:6:10000700080005000003}}",
+      "tr": "{{3:1:0000}}Neden söz etmemi istersin?{{1:6:10000700080005000003}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk07",
+      "en": "{{3:1:0001}}Was there anything else?{{1:5:0400060005000002}}",
+      "tr": "{{3:1:0001}}Başka bir şey var mıydı?{{1:5:0400060005000002}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk09",
+      "en": "{{3:1:0001}}Was there anything else?{{1:6:04001000060005000003}}",
+      "tr": "{{3:1:0001}}Başka bir şey var mıydı?{{1:6:04001000060005000003}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk14",
+      "en": "{{3:1:0001}}Was there anything else?{{1:6:04001C00060005000003}}",
+      "tr": "{{3:1:0001}}Başka bir şey var mıydı?{{1:6:04001C00060005000003}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Talk16",
+      "en": "{{3:1:0001}}Was there anything else?{{1:5:04001C0005000002}}",
+      "tr": "{{3:1:0001}}Başka bir şey var mıydı?{{1:5:04001C0005000002}}"
+    },
+    {
+      "label": "Npc_HighMountain004_Near00",
+      "en": "Hoo hoo...",
+      "tr": "Hu huu..."
+    },
+    {
+      "label": "0010",
+      "en": "Tell me about Revali.",
+      "tr": "Revali'yi anlat."
+    },
+    {
+      "label": "0011",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0030",
+      "en": "The four targets trial?",
+      "tr": "Dört hedef sınavı mı?"
+    },
+    {
+      "label": "0012",
+      "en": "Take care.",
+      "tr": "Kendine iyi bak."
+    },
+    {
+      "label": "0013",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk00",
+      "en": "{{3:1:0006}}Hm?{{5:1}} What is it?{{5:1}} If I'm not mistaken,\nthere's something on your mind.{{1:4:0A000B000001}}",
+      "tr": "{{3:1:0006}}Hım?{{5:1}} Ne var?{{5:1}} Yanılmıyorsam\naklında bir şey var.{{1:4:0A000B000001}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk12",
+      "en": "{{3:1:0006}}Hm?{{5:1}} What is it?{{5:1}} If I'm not mistaken,\nthere's something on your mind.{{1:5:0A001E000B000002}}",
+      "tr": "{{3:1:0006}}Hım?{{5:1}} Ne var?{{5:1}} Yanılmıyorsam\naklında bir şey var.{{1:5:0A001E000B000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk16",
+      "en": "{{3:1:0000}}Hm? Was there anything else?{{1:5:0A001E000B000002}}",
+      "tr": "{{3:1:0000}}Hım? Başka bir şey mi vardı?{{1:5:0A001E000B000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk01",
+      "en": "{{3:1:0600}}Link.{{5:1}} As you know, us Rito use our wings\nto fly forward.{{5:0}} The wind lifts us up into\nthe glorious sky above.\nHowever, {{5:1}}we cannot ascend on our own.\n\n\nThe Rito tribe used to believe this was an\nirrevocable truth...{{5:0}}until {{5:0}}{{0:3:0200}}Master Revali{{0:3:FFFF}}'s\nfeat changed everything.\n{{3:1:0104}}He learned to create his own updraft and\ncrafted a unique skill that allowed him to\nascend straight up into the air.\n{{3:1:0000}}I'm sure you can understand the great\nadvantage of being above your foe.\nAs a warrior, I...{{5:1}}am lacking in that way.\nHowever,{{5:0}} I swear on the sacred sky\nabove that someday I will surpass\n{{0:3:0200}}Master Revali{{0:3:FFFF}}.\n{{3:1:0004}}To that end, I'm determined to master\nhis skill...{{5:1}}to teach myself {{0:3:0200}}Revali's Gale{{0:3:FFFF}}.",
+      "tr": "{{3:1:0600}}Link.{{5:1}} Bildiğin gibi biz Ritolar ileri\nuçmak için kanatlarımızı kullanırız.{{5:0}} Rüzgar\nbizi yüce göklere taşır.\nAncak{{5:1}} kendi başımıza dikey yükselemeyiz.\n\n\nRito kabilesi bunu değişmez bir gerçek\nsanırdı...{{5:0}} ta ki{{5:0}} {{0:3:0200}}Usta Revali'nin{{0:3:FFFF}}\nbaşarısı her şeyi değiştirene dek.\n{{3:1:0104}}Kendi yükselen hava akımını yaratmayı\nöğrendi ve dosdoğru göğe yükselmesini\nsağlayan eşsiz bir teknik geliştirdi.\n{{3:1:0000}}Düşmanın tepesinde olmanın ne büyük bir\navantaj sağladığını anlarsın.\nBir savaşçı olarak ben...{{5:1}} bu konuda eksiğim.\nYine de{{5:0}} şu kutsal gökyüzü üzerine yemin\nederim ki bir gün {{0:3:0200}}Usta Revali'yi{{0:3:FFFF}}\naşacağım.\n{{3:1:0004}}Bu uğurda onun tekniğinde ustalaşmaya...{{5:1}}\n{{0:3:0200}}Revali'nin Rüzgarı'nı{{0:3:FFFF}} kendi başıma öğrenmeye\nkararlıyım."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk15",
+      "en": "{{3:1:0600}}A challenge of {{0:3:0000}}four targets{{0:3:FFFF}}? {{5:0}}Hm, and you\nheard about it in a song?\n\n{{3:1:0000}}Shooting four targets...at once, perhaps?{{5:1}}\nWhy does that sound familiar?\n\nAh, of course! {{5:0}}I've heard {{0:3:0200}}Master Revali{{0:3:FFFF}}\naccomplished something similar at the\n{{0:3:0000}}Flight Range{{0:3:FFFF}}.\nAre you going to attempt the same, Link?{{5:1}}\nYes, of course you are. I can see it in\nyour eyes.",
+      "tr": "{{3:1:0600}}{{0:3:0000}}Dört hedef{{0:3:FFFF}} sınavı mı?{{5:0}} Hım, bunu bir\nşarkıda mı duydun?\n\n{{3:1:0000}}Dört hedefi... tek seferde vurmak mı?{{5:1}}\nBu bana neden bu kadar tanıdık geliyor?\n\nAh, tabii ya!{{5:0}} {{0:3:0200}}Usta Revali'nin{{0:3:FFFF}} de\n{{0:3:0000}}Uçuş Alanı'nda{{0:3:FFFF}} benzer bir şey başardığını\nduymuştum.\nAynısını sen de mi deneyeceksin, Link?{{5:1}}\nEvet, elbette deneyeceksin. Gözlerinden\nokunuyor."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk02",
+      "en": "{{3:1:0600}}I see.",
+      "tr": "{{3:1:0600}}Anladım."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk03",
+      "en": "{{3:1:0012}}Well then...\n\n\nMy wounds are just about healed,{{5:0}} so I \nguess it's time for me to take Tulin\nto the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\nI'm hoping Tulin grows up to be a\ndistinguished warrior like Master Revali.{{1:5:0A000C000D000002}}",
+      "tr": "{{3:1:0012}}Pekala...\n\n\nYaralarım neredeyse iyileşti,{{5:0}} artık Tulin'i\n{{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} götürme vaktim geldi.\n\nTulin'in büyüyünce Usta Revali gibi seçkin\nbir savaşçı olmasını umuyorum.{{1:5:0A000C000D000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk13",
+      "en": "{{3:1:0012}}Well then...\n\n\nMy wounds are just about healed,{{5:0}} so I \nguess it's time for me to take Tulin\nto the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\nI'm hoping Tulin grows up to be a\ndistinguished warrior like Master Revali.{{1:6:0A001E000C000D000003}}",
+      "tr": "{{3:1:0012}}Pekala...\n\n\nYaralarım neredeyse iyileşti,{{5:0}} artık Tulin'i\n{{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}} götürme vaktim geldi.\n\nTulin'in büyüyünce Usta Revali gibi seçkin\nbir savaşçı olmasını umuyorum.{{1:6:0A001E000C000D000003}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk04",
+      "en": "{{3:1:0012}}Well then...{{5:2}} I should probably get Tulin\nover to the {{0:3:0200}}Flight Range{{0:3:FFFF}}. {{1:5:0A000C000D000002}}",
+      "tr": "{{3:1:0012}}Pekala...{{5:2}} Artık Tulin'i {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürsem iyi olacak. {{1:5:0A000C000D000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk14",
+      "en": "{{3:1:0012}}Well then...{{5:2}} I should probably get Tulin\nover to the {{0:3:0200}}Flight Range{{0:3:FFFF}}. {{1:6:0A001E000C000D000003}}",
+      "tr": "{{3:1:0012}}Pekala...{{5:2}} Artık Tulin'i {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürsem iyi olacak. {{1:6:0A001E000C000D000003}}"
+    },
+    {
+      "label": "0014",
+      "en": "Sure thing.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0015",
+      "en": "Tell me about Revali.",
+      "tr": "Revali'yi anlat."
+    },
+    {
+      "label": "0017",
+      "en": "Where's Kaneli?",
+      "tr": "Kaneli nerede?"
+    },
+    {
+      "label": "0031",
+      "en": "The four targets trial?",
+      "tr": "Dört hedef sınavı mı?"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk05",
+      "en": "{{3:1:0002}}It's you...{{5:2}} Haven't seen you in a while.{{5:2}}\nNow that {{0:3:0200}}Medoh{{0:3:FFFF}}'s calmed down,{{5:0}} I've\nstarted training Tulin again.\nIf you have the time, would you mind\nshowing Tulin how you handle a bow?{{0:4}}He gets his bluntness from me, but he\ndoesn't mean anything by it.{{5:1}} Don't let\nwhatever he says get to you.{{1:5:0F0011000E000002}}",
+      "tr": "{{3:1:0002}}Sensin...{{5:2}} Epeydir görüşmedik.{{5:2}}\n{{0:3:0200}}Medoh{{0:3:FFFF}} sakinleştiğine göre{{5:0}} Tulin'in\neğitimine yeniden başladım.\nVaktin varsa Tulin'e yay kullanmayı\ngöstermek ister misin?{{0:4}}Sivri dilliliği bana çekmiş ama kötü bir\nniyeti yoktur.{{5:1}} Söylediklerini pek\numursama.{{1:5:0F0011000E000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk17",
+      "en": "{{3:1:0002}}It's you...{{5:2}} Haven't seen you in a while.{{5:2}}\nNow that {{0:3:0200}}Medoh{{0:3:FFFF}}'s calmed down,{{5:0}} I've\nstarted training Tulin again.\nIf you have the time, would you mind\nshowing Tulin how you handle a bow?{{0:4}}He gets his bluntness from me, but he\ndoesn't mean anything by it.{{5:1}} Don't let\nwhatever he says get to you.{{1:6:0F001F0011000E000003}}",
+      "tr": "{{3:1:0002}}Sensin...{{5:2}} Epeydir görüşmedik.{{5:2}}\n{{0:3:0200}}Medoh{{0:3:FFFF}} sakinleştiğine göre{{5:0}} Tulin'in\neğitimine yeniden başladım.\nVaktin varsa Tulin'e yay kullanmayı\ngöstermek ister misin?{{0:4}}Sivri dilliliği bana çekmiş ama kötü bir\nniyeti yoktur.{{5:1}} Söylediklerini pek\numursama.{{1:6:0F001F0011000E000003}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk06",
+      "en": "{{3:1:0600}}Would you mind showing Tulin how you\nhandle a bow?{{0:4}}Watching a master at work and trying to\ncopy their techniques is a good start\nwhen it comes to training, after all.{{1:5:0F0011000E000002}}",
+      "tr": "{{3:1:0600}}Tulin'e yay nasıl kullanılır göstermek\nister misin?{{0:4}}Ne de olsa eğitimde bir ustayı iş başında\nizleyip tekniklerini taklit etmeye çalışmak\niyi bir başlangıçtır.{{1:5:0F0011000E000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk18",
+      "en": "{{3:1:0600}}Would you mind showing Tulin how you\nhandle a bow?{{0:4}}Watching a master at work and trying to\ncopy their techniques is a good start\nwhen it comes to training, after all.{{1:6:0F001F0011000E000003}}",
+      "tr": "{{3:1:0600}}Tulin'e yay nasıl kullanılır göstermek\nister misin?{{0:4}}Ne de olsa eğitimde bir ustayı iş başında\nizleyip tekniklerini taklit etmeye çalışmak\niyi bir başlangıçtır.{{1:6:0F001F0011000E000003}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk07",
+      "en": "{{3:1:0600}}Show Tulin how you handle a bow.{{5:2}} It\ncould set a good example for him.{{1:5:0F0011000E000002}}",
+      "tr": "{{3:1:0600}}Tulin'e yay nasıl kullanılır göster.{{5:2}}\nOna güzel bir örnek olabilir.{{1:5:0F0011000E000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk19",
+      "en": "{{3:1:0600}}Show Tulin how you handle a bow.{{5:2}} It\ncould set a good example for him.{{1:6:0F001F0011000E000003}}",
+      "tr": "{{3:1:0600}}Tulin'e yay nasıl kullanılır göster.{{5:2}}\nOna güzel bir örnek olabilir.{{1:6:0F001F0011000E000003}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk08",
+      "en": "{{3:1:0600}}I'm counting on you, warrior.\nTulin is awaiting your arrival.",
+      "tr": "{{3:1:0600}}Sana güveniyorum, savaşçı.\nTulin seni bekliyor."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk09",
+      "en": "{{3:1:0606}}The {{0:3:0200}}elder{{0:3:FFFF}}?{{5:0}} I imagine he's at his home\nin {{0:3:0200}}Rito Village{{0:3:FFFF}}. Yes, it's safe to assume\nhe's in his favorite rocking chair.\nThat reminds me.{{5:0}} I was hoping the elder\ncould speak to Tulin about {{0:3:0200}}Master{{0:3:FFFF}} {{0:3:0200}}Revali{{0:3:FFFF}}.\n\n{{3:1:0B00}}Hmm... {{5:0}}But perhaps Tulin's training\nshould come first.",
+      "tr": "{{3:1:0606}}{{0:3:0200}}Bilge{{0:3:FFFF}} mi?{{5:0}} Sanırım {{0:3:0200}}Rito Köyü'ndeki{{0:3:FFFF}}\nevindedir. Evet, en sevdiği sallanan\nsandalyesinde oturuyordur kesin.\nSahi.{{5:0}} Bilge'nin Tulin'e {{0:3:0200}}Usta{{0:3:FFFF}} {{0:3:0200}}Revali'den{{0:3:FFFF}}\nsöz etmesini umuyordum.\n\n{{3:1:0B00}}Hımm...{{5:0}} Ama belki önce Tulin'in eğitimi\ngelmelidir."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk21",
+      "en": "{{3:1:0600}}A challenge of {{0:3:0000}}four targets{{0:3:FFFF}}? {{5:0}}Hm, and you\nheard about it in a song?\n\n{{3:1:0000}}Shooting four targets...at once, perhaps?{{5:1}}\nWhy does that sound familiar?\n\nAh, of course! {{5:0}}I've heard {{0:3:0200}}Master Revali{{0:3:FFFF}}\naccomplished something similar.\n\nAre you going to attempt the same, Link?{{5:1}}\nYes, of course you are. I can see it in\nyour eyes.",
+      "tr": "{{3:1:0600}}{{0:3:0000}}Dört hedef{{0:3:FFFF}} sınavı mı?{{5:0}} Hım, bunu bir\nşarkıda mı duydun?\n\n{{3:1:0000}}Dört hedefi... tek seferde vurmak mı?{{5:1}}\nBu bana neden bu kadar tanıdık geliyor?\n\nAh, tabii ya!{{5:0}} {{0:3:0200}}Usta Revali'nin{{0:3:FFFF}} de\nbenzer bir şey başardığını duymuştum.\n\nAynısını sen de mi deneyeceksin, Link?{{5:1}}\nEvet, elbette deneyeceksin. Gözlerinden\nokunuyor."
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk10",
+      "en": "{{3:1:0600}}Warrior...{{5:0}} Might I trouble you to show\nTulin how you handle a bow?{{1:5:0F0011000E000002}}",
+      "tr": "{{3:1:0600}}Savaşçı...{{5:0}} Zahmet olmazsa Tulin'e yay\nnasıl kullanılır gösterir misin?{{1:5:0F0011000E000002}}"
+    },
+    {
+      "label": "Npc_ValleyVillage010_Talk20",
+      "en": "{{3:1:0600}}Warrior...{{5:0}} Might I trouble you to show\nTulin how you handle a bow?{{1:6:0F001F0011000E000003}}",
+      "tr": "{{3:1:0600}}Savaşçı...{{5:0}} Zahmet olmazsa Tulin'e yay\nnasıl kullanılır gösterir misin?{{1:6:0F001F0011000E000003}}"
+    }
+  ]
+}

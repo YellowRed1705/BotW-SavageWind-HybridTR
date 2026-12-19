@@ -1,0 +1,81 @@
+{
+  "file": "QuestMsg/QL_Wind_Relic.msbt",
+  "entries": [
+    {
+      "label": "QL_Wind_Relic_Name",
+      "en": "Divine Beast Vah Medoh",
+      "tr": "İlahi Canavar Vah Medoh"
+    },
+    {
+      "label": "QL_Wind_Relic_Desc",
+      "en": "Kaneli, elder of Rito Village, wants you to help\na local soldier named Teba. You offered your\nassistance, but first you must find the soldier.\n\nTeba's wife {{0:3:0000}}Saki{{0:3:FFFF}} may know where he is. Ask\naround Rito Village to gather more information.",
+      "tr": "Rito Köyü'nün büyüğü Kaneli, Teba adlı yerel\nbir askere yardım etmeni istiyor. Yardımını\nsundun ama önce o askeri bulmalısın.\n\nTeba'nın eşi {{0:3:0000}}Saki{{0:3:FFFF}} nerede olduğunu biliyor\nolabilir. Daha fazla bilgi edinmek için Rito\nKöyü'nde etrafa sor."
+    },
+    {
+      "label": "QL_Wind_Relic_Saki",
+      "en": "You found Saki and asked where Teba went.\nIt sounds like he headed for the Flight Range.\n\nSearch the {{0:3:0000}}Flight Range {{0:3:FFFF}}for Teba.",
+      "tr": "Saki'yi buldun ve Teba'nın nereye gittiğini\nsordun. Görünüşe göre Uçuş Alanı'na doğru\nyola çıkmış.\n\n{{0:3:0000}}Uçuş Alanı'nda{{0:3:FFFF}} Teba'yı ara."
+    },
+    {
+      "label": "QL_Wind_Relic_Step1",
+      "en": "You found Teba at the Flight Range, but he has\nno intention of returning to the village before\nDivine Beast Vah Medoh has been appeased.\n\nHe intends to appease the Divine Beast\nhimself. You had better help him out.",
+      "tr": "Teba'yı Uçuş Alanı'nda buldun ama İlahi\nCanavar Vah Medoh yatıştırılmadan köye\ndönmeye hiç niyeti yok.\n\nİlahi Canavar'ı tek başına yatıştırmayı\nplanlıyor. Ona yardım etsen iyi olur."
+    },
+    {
+      "label": "QL_Wind_Relic_Parashawl",
+      "en": "Teba won't let you anywhere near\nDivine Beast Vah Medoh unless you can at\nleast hit the targets at the Flight Range.\n\nIf you catch an updraft with your paraglider, it'll\ncarry you high into the sky. Use this technique\nto destroy {{0:3:0000}}five targets {{0:3:FFFF}}with arrows within the time\nlimit to prove yourself to Teba.",
+      "tr": "En azından Uçuş Alanı'ndaki hedefleri\nvuramadığın sürece Teba seni İlahi Canavar\nVah Medoh'nun yanına bile yaklaştırmayacak.\n\nPlanörünle yukarı doğru esen bir hava akımı\nyakalarsan gökyüzünde yükselebilirsin. Teba'ya\nkendini kanıtlamak için bu tekniği kullanıp\nsüre dolmadan oklarla {{0:3:0000}}beş hedefi{{0:3:FFFF}} yok et."
+    },
+    {
+      "label": "QL_Wind_Relic_ParashawlPlaying",
+      "en": "You proved your mettle by hitting the targets at\nthe Flight Range.\n\nWhen it comes time to battle Divine Beast Vah\nMedoh, Teba will draw the focus of its attacks\nso you can focus on destroying its cannons.\n\nTeba will carry you into the sky where\nDivine Beast Vah Medoh awaits.",
+      "tr": "Uçuş Alanı'ndaki hedefleri vurarak cesaretini\nkanıtladın.\n\nİlahi Canavar Vah Medoh ile savaş vakti\ngeldiğinde Teba saldırıları üzerine çekecek,\nböylece sen de toplarını yok etmeye\nodaklanabileceksin.\n\nTeba seni İlahi Canavar Vah Medoh'nun\nbeklediği gökyüzüne taşıyacak."
+    },
+    {
+      "label": "QL_Wind_Relic_ParashawlSucceeded",
+      "en": ""
+    },
+    {
+      "label": "QL_Wind_Relic_ParashawlFailed",
+      "en": ""
+    },
+    {
+      "label": "QL_Wind_Relic_ParashawlFinished",
+      "en": "You proved your mettle by hitting the targets at\nthe Flight Range.\n\nWhen it comes time to battle Divine Beast Vah\nMedoh, Teba will draw the focus of its attacks\nso you can focus on destroying its cannons.\n\nTeba will carry you into the sky where\nDivine Beast Vah Medoh awaits.",
+      "tr": "Uçuş Alanı'ndaki hedefleri vurarak cesaretini\nkanıtladın.\n\nİlahi Canavar Vah Medoh ile savaş vakti\ngeldiğinde Teba saldırıları üzerine çekecek,\nböylece sen de toplarını yok etmeye\nodaklanabileceksin.\n\nTeba seni İlahi Canavar Vah Medoh'nun\nbeklediği gökyüzüne taşıyacak."
+    },
+    {
+      "label": "QL_Wind_Relic_Battle",
+      "en": "The battle with Divine Beast Vah Medoh\nhas begun!\n\nUse the paraglider to launch into the air for a\ngood vantage point, and then take out all\nthe {{0:3:0000}}cannons {{0:3:FFFF}}with your bomb arrows.\n\nBut be careful—if you get too close, you'll run\ninto the Divine Beast's barrier!",
+      "tr": "İlahi Canavar Vah Medoh ile savaş başladı!\n\nİyi bir görüş açısı yakalamak için planörle\nhavalan ve bomba oklarınla tüm {{0:3:0000}}topları{{0:3:FFFF}}\nyok et.\n\nAma dikkatli ol; çok yaklaşırsan İlahi\nCanavar'ın bariyerine çarparsın!"
+    },
+    {
+      "label": "QL_Wind_Relic_BattlePlaying",
+      "en": "You destroyed all of Divine Beast Vah Medoh's\ncannons and landed on its back, but Teba\nsuffered injuries and had to retreat.\n\nYou must finish what you both started. Enter\n{{0:3:0000}}Divine Beast Vah Medoh{{0:3:FFFF}} on your own to stop\nit once and for all!",
+      "tr": "İlahi Canavar Vah Medoh'nun tüm toplarını yok\nettin ve sırtına indin ama Teba yaralandığı\niçin geri çekilmek zorunda kaldı.\n\nİkinizin başlattığı işi senin bitirmen gerek.\nOnu tamamen durdurmak için tek başına\n{{0:3:0000}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}} içine gir!"
+    },
+    {
+      "label": "QL_Wind_Relic_BattleSucceeded",
+      "en": ""
+    },
+    {
+      "label": "QL_Wind_Relic_BattleEscape",
+      "en": ""
+    },
+    {
+      "label": "QL_Wind_Relic_BattleFinished",
+      "en": "You destroyed all of Divine Beast Vah Medoh's\ncannons and landed on its back, but Teba\nsuffered injuries and had to retreat.\n\nYou must finish what you both started. Enter\n{{0:3:0000}}Divine Beast Vah Medoh{{0:3:FFFF}} on your own to stop\nit once and for all!",
+      "tr": "İlahi Canavar Vah Medoh'nun tüm toplarını yok\nettin ve sırtına indin ama Teba yaralandığı\niçin geri çekilmek zorunda kaldı.\n\nİkinizin başlattığı işi senin bitirmen gerek.\nOnu tamamen durdurmak için tek başına\n{{0:3:0000}}İlahi Canavar Vah Medoh'nun{{0:3:FFFF}} içine gir!"
+    },
+    {
+      "label": "QL_Wind_Relic_Dungeon",
+      "en": "You defeated Windblight Ganon, which had\ninfested the insides of Divine Beast Vah Medoh.\n\nThe Divine Beast has been enshrined at the\nhighest point of Rito Village, and moreover,\nit looks like Teba was able to safely return\nto Rito Village.\n\nGo report to {{0:3:0000}}Kaneli{{0:3:FFFF}}.",
+      "tr": "İlahi Canavar Vah Medoh'nun içini saran\nRüzgar Laneti Ganon'u yendin.\n\nİlahi Canavar, Rito Köyü'nün en yüksek\nnoktasına yerleşti; üstelik Teba da Rito\nKöyü'ne sağ salim dönmüş görünüyor.\n\nGit ve {{0:3:0000}}Kaneli'ye{{0:3:FFFF}} haber ver."
+    },
+    {
+      "label": "QL_Wind_Relic_Finish",
+      "en": "You reported to Kaneli that Divine Beast Vah\nMedoh has regained its senses.\n\nYour efforts have earned you the power of the\nChampion Revali, Revali's Gale.",
+      "tr": "Kaneli'ye İlahi Canavar Vah Medoh'nun aklının\nbaşına geldiğini bildirdin.\n\nÇabaların sayesinde Şampiyon Revali'nin gücü\nolan Revali'nin Rüzgarı'nı kazandın."
+    }
+  ]
+}

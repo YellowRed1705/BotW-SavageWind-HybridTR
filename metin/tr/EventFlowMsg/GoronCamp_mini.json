@@ -1,0 +1,165 @@
+{
+  "file": "EventFlowMsg/GoronCamp_mini.msbt",
+  "entries": [
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0800}}{{0:2:7D00}}PUMP IT UP, BLOOD BROTHER!{{0:2:6400}}{{0:4}}{{3:1:0201}}You cleared our training program like\nit was nothin'!{{0:4}}{{3:1:0801}}But! I know your type. Your type is MY\ntype. You can't be satisfied with just\none victory. Can you, brother?\n{{3:1:0201}}To be a true Goron man, you've gotta\nbe unflinchingly dedicated to training!\nNo flinching whatsoever!\nLucky for you, I've prepared a training\nprogram to help you ascend to even\ngreater heights! I call it...{{0:4}}{{3:1:0800}}{{0:2:7D00}}Super Gut Check Challenge!!{{0:2:6400}}{{0:4}}{{3:1:0201}}So? Ready to take your training to the\nnext level of hard-core, my brother?{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}KASLARA KUVVET, KAN KARDEŞİM!{{0:2:6400}}{{0:4}}{{3:1:0201}}Antrenman programımızı çocuk oyuncağı\ngibi geçtin!{{0:4}}{{3:1:0801}}Ama! Senin gibileri iyi bilirim. Senin\nsoyundanım ben de. Tek bir zaferle\nyetinemezsin. Değil mi kardeşim?\n{{3:1:0201}}Gerçek bir Goron erkeği olmak için\ngözünü kırpmadan antrenmana adanmalısın!\nZerre tereddüt yok!\nŞanslısın ki seni daha da yükseklere\ntaşıyacak bir antrenman programı\nhazırladım! Adını da şöyle koydum...{{0:4}}{{3:1:0800}}{{0:2:7D00}}Süper Yürek Sınaması!!{{0:2:6400}}{{0:4}}{{3:1:0201}}Ee? Antrenmanını bir üst zorluk seviyesine\ntaşımaya hazır mısın kardeşim?{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0700}}I KNEW IT! Good answer, brother!\nI'm gonna train ya to smithereens,\nso I hope you're ready!\nYou already beat {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}},\nso that wouldn't be enough of a trial\nfor a brother like you.{{0:3:0000}}{{0:3:FFFF}}\nI recommend our hardest training\nprogram of all time. I call it...\n{{0:3:0000}}Super Gut Check Challenge{{0:3:FFFF}}!",
+      "tr": "{{3:1:0700}}BİLİYORDUM! Güzel cevap kardeşim!\nSeni pestilin çıkana kadar çalıştıracağım,\numarım hazırsındır!\n{{0:3:0000}}Yürek Sınamasını{{0:3:FFFF}} zaten geçtin, o yüzden\nsenin gibi bir kardeş için artık yeterince\nzorlu sayılmaz.{{0:3:0000}}{{0:3:FFFF}}\nTüm zamanların en çetin antrenman\nprogramını öneriyorum. Adı da...\n{{0:3:0000}}Süper Yürek Sınaması{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0801}}So? Which training program will it be?{{1:4:030004000002}}",
+      "tr": "{{3:1:0801}}Ee? Hangi antrenman programı olsun?{{1:4:030004000002}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0A00}}What?! You...DON'T wanna train?!\nI don't understand such things, brother.{{0:4}}When ya change your mind, come back.\nI'll be waitin' for ya to find your grit\nand rise to the challenge, little man!",
+      "tr": "{{3:1:0A00}}Ne?! Antrenman yapmak... İSTEMİYOR\nMUSUN?! Böyle şeyleri aklım almıyor\nkardeşim.{{0:4}}Fikrini değiştirdiğinde geri gel.\nYüreğini toplayıp sınava atılmanı\nbekleyeceğim ufaklık!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0800}}The rules are simple, brother!",
+      "tr": "{{3:1:0800}}Kurallar basit kardeşim!"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0209}}Our Gut Check Challenge training\nprogram costs {{0:3:0000}}50 rupees{{0:3:FFFF}} per try!{{1:8:050000000700380047006F0072006F006E00430061006D0070005F006D0069006E0069005F00430068006F006900630065004500780063006C0075006400650006000000FFFF00000002}}",
+      "tr": "{{3:1:0209}}Yürek Sınaması antrenman programımız\ndeneme başına {{0:3:0000}}50 rupidir{{0:3:FFFF}}!{{1:8:050000000700380047006F0072006F006E00430061006D0070005F006D0069006E0069005F00430068006F006900630065004500780063006C0075006400650006000000FFFF00000002}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0209}}The Super Gut Check Challenge training\nprogram will cost ya {{0:3:0000}}100 rupees{{0:3:FFFF}}\nper try, brother!{{1:4:050006000001}}",
+      "tr": "{{3:1:0209}}Süper Yürek Sınaması antrenman programı\ndeneme başına {{0:3:0000}}100 rupi{{0:3:FFFF}} tutar\nkardeşim!{{1:4:050006000001}}"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0204}}You've gotta collect {{0:3:0000}}100 rupees{{0:3:FFFF}} as you\ntrain! But if you're bringin' the heat like\na true Goron, that should be no problem.\nEven if ya reach the goal within the\ntime limit, without those rupees,\nyou fail. So don't fail, brother!\nNow then...{{5:2}} It's finally time for...",
+      "tr": "{{3:1:0204}}Antrenman sırasında {{0:3:0000}}100 rupi{{0:3:FFFF}} toplaman\ngerek! Ama gerçek bir Goron gibi ateşle\nsaldırıyorsan hiç sorun olmaz.\nSüre dolmadan hedefe ulaşsan bile o\nrupiler olmadan kalırsın. Sakın kalma\nkardeşim!\nÖyleyse...{{5:2}} Nihayet vakit geldi..."
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0201}}{{0:2:7D00}}Gut Check Challenge!!{{5:0}}{{0:4}}{{4:1:09CD}}Ready?! {{5:0}}GOOOOOO!!{{0:2:6400}}",
+      "tr": "{{3:1:0201}}{{0:2:7D00}}Yürek Sınaması!!{{5:0}}{{0:4}}{{4:1:09CD}}Hazır mısın?! {{5:0}}BAŞLAAAAA!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0900}}Pathetic answer, brother! I'm extremely\ndisappointed with your lack of grit.\n\n{{3:1:0800}}If ya change your mind, come on back!\nI'll be waitin' for ya to rethink your life\nand rise to the challenge!",
+      "tr": "{{3:1:0900}}Acınası bir cevap kardeşim! Bu yürek\neksikliğin beni fena halde hayal\nkırıklığına uğrattı.\n{{3:1:0800}}Fikrini değiştirirsen çık gel!\nHayatını gözden geçirip sınava\natılmanı bekleyeceğim!"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:022D}}That was the new recruit price! That offer\nhas expired, brother. I have my reasons...\nProtein doesn't buy itself, little man.",
+      "tr": "{{3:1:022D}}O acemi tarifesiydi! O kampanya sona\nerdi kardeşim. Kendimce sebeplerim var...\nProtein kendi kendini satın almıyor ufaklık."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0200}}You've gotta collect {{0:3:0000}}300 rupees{{0:3:FFFF}} as\nyou train! Go on, show me how\nmuch of a Goron you really are!\nEven if ya reach the goal within the\ntime limit, without those rupees,\nyou fail. So don't fail, brother!\nNow then...{{5:2}} It's finally time for...",
+      "tr": "{{3:1:0200}}Antrenman sırasında {{0:3:0000}}300 rupi{{0:3:FFFF}} toplaman\ngerek! Hadi bakalım, ne kadar Goron\nolduğunu göster bana!\nSüre dolmadan hedefe ulaşsan bile o\nrupiler olmadan kalırsın. Sakın kalma\nkardeşim!\nÖyleyse...{{5:2}} Nihayet vakit geldi..."
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0201}}{{0:2:7D00}}Super Gut Check Challenge!!{{5:0}}{{0:4}}{{4:1:09CD}}Ready?! {{5:0}}GOOOOOO!!{{0:2:6400}}",
+      "tr": "{{3:1:0201}}{{0:2:7D00}}Süper Yürek Sınaması!!{{5:0}}{{0:4}}{{4:1:09CD}}Hazır mısın?! {{5:0}}BAŞLAAAAA!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:022D}}Don't doubt yourself, brother! I believe\nin you and your tiny little muscles!",
+      "tr": "{{3:1:022D}}Kendinden şüphe etme kardeşim! Sana ve\no minicik kaslarına inanıyorum!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0800}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:2:6400}}",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0200}}Time for a gut check, tiny Hylian!\nYou ready to challenge yourself\nwith our extreme training program?!{{1:5:0000020001000002}}",
+      "tr": "{{3:1:0200}}Yürek yoklama vakti minik Hylialı!\nZorlu antrenman programımızla kendini\nsınamaya hazır mısın?!{{1:5:0000020001000002}}"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:070A}}{{0:2:7D00}}Unbelievable!!{{0:2:6400}}{{0:4}}{{0:2:7D00}}{{3:1:0701}}{{0:2:6400}}You annihilated our training like it was\na mere warm up, brother!{{0:4}}I knew I was right about you! You've got\nthe body of a bitty baby but the heart\nof a Goron warrior!",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}İnanılmaz!!{{0:2:6400}}{{0:4}}{{0:2:7D00}}{{3:1:0701}}{{0:2:6400}}Antrenmanımızı basit bir ısınma turuymuş\ngibi yerle bir ettin kardeşim!{{0:4}}Senin hakkında haklı olduğumu biliyordum!\nMinicik bir bebek bedenin var ama yüreğin\ntam bir Goron savaşçısı yüreği!"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0209}}Take this training as many times as ya\nwant, brother! In fact, I'll be waitin' here\nfor ya to challenge yourself again!",
+      "tr": "{{3:1:0209}}Bu antrenmana istediğin kadar katıl\nkardeşim! Hatta kendini tekrar sınamanı\ntam burada bekleyeceğim!"
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0204}}For passing our famous Super Gut Check\nChallenge, I'm gonna reward ya with an\n{{0:3:0200}}endura shroom{{0:3:FFFF}}! It's yours, brother!",
+      "tr": "{{3:1:0204}}Meşhur Süper Yürek Sınamamızı geçtiğin\niçin seni bir {{0:3:0200}}dayanıklılık mantarıyla{{0:3:FFFF}}\nödüllendireceğim! Senindir kardeşim!"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0209}}For passing the Gut Check Challenge,\nI'm gonna award ya with this fancy\n{{0:3:0200}}rushroom{{0:3:FFFF}}!",
+      "tr": "{{3:1:0209}}Yürek Sınamasını geçtiğin için seni şu\nhavalı {{0:3:0200}}hız mantarıyla{{0:3:FFFF}} ödüllendireceğim!"
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:0B13}}...That's what I was plannin' on, anyway.\nBut ya seem to have plenty already.\n\n{{3:1:0200}}I know! Take this instead, brother!",
+      "tr": "{{3:1:0B13}}...Yani niyetim oydu. Ama sende zaten\nbolca var gibi görünüyor.\n\n{{3:1:0200}}Buldum! Onun yerine bunu al kardeşim!"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}NO WAY!! So close and yet\nso far, brother!!{{0:4}}{{0:2:6400}}Sorry, but you're just barely short of the\nminimum rupee goal.{{0:4}}Tough luck, little guy! But no worries.\nI'll be waitin', so come back when\nyou're ready to challenge yourself again!",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}YOK ARTIK!! Bu kadar yaklaşıp\nkaçırmak var mı kardeşim!!{{0:4}}{{0:2:6400}}Üzgünüm ama asgari rupi hedefinin kıl\npayı gerisinde kaldın.{{0:4}}Şanssızlık ufaklık! Ama dert etme.\nBekleyeceğim, kendini tekrar sınamaya\nhazır olduğunda çık gel!"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0800}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:2:6400}}{{0:4}}{{3:1:0201}}Ya showed some real grit out there,\ntiny Hylian! In fact, I've got a new\nchallenge I'd like to run by ya.\nLemme know when you're ready to go,\nand I'll get to explainin', my brother.\nDon't keep me waitin' forever!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:2:6400}}{{0:4}}{{3:1:0201}}Orada gerçek bir yürek ortaya koydun\nminik Hylialı! Hatta sana sunmak istediğim\nyepyeni bir sınavım var.\nHazır olduğunda haber ver de anlatmaya\nbaşlayayım kardeşim. Beni sonsuza dek\nbekletme sakın!"
+    },
+    {
+      "label": "Talk_16",
+      "en": "Prove your grit, brother!",
+      "tr": "Yüreğini kanıtla kardeşim!"
+    },
+    {
+      "label": "0000",
+      "en": "I'm pumped, brother!",
+      "tr": "Hazırım kardeşim!"
+    },
+    {
+      "label": "0001",
+      "en": "I'm not pumped.",
+      "tr": "Havada değilim."
+    },
+    {
+      "label": "0002",
+      "en": "Explain the rules.",
+      "tr": "Kuralları anlat."
+    },
+    {
+      "label": "0003",
+      "en": "Gut Check Challenge.",
+      "tr": "Yürek Sınaması."
+    },
+    {
+      "label": "0004",
+      "en": "Super Gut Check.",
+      "tr": "Süper Yürek Sınaması."
+    },
+    {
+      "label": "0005",
+      "en": "Let's DO THIS!",
+      "tr": "HADİ YAPALIM!"
+    },
+    {
+      "label": "0006",
+      "en": "I'd rather not...",
+      "tr": "Almayayım..."
+    },
+    {
+      "label": "0007",
+      "en": "Did the price go up?",
+      "tr": "Fiyat mı arttı?"
+    }
+  ]
+}

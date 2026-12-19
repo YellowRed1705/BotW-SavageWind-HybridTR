@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_Zora029.msbt",
+  "entries": [
+    {
+      "label": "0002",
+      "en": "Deeply moved?",
+      "tr": "Derinden mi etkilendin?"
+    },
+    {
+      "label": "0003",
+      "en": "Climb waterfalls?",
+      "tr": "Şelale tırmanmak mı?"
+    },
+    {
+      "label": "0004",
+      "en": "Diving spot?",
+      "tr": "Atlayış noktası mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Hey.",
+      "tr": "{{3:1:0102}}Selam."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0A15}}Oh! A Hylian! You are a Hylian,\naren't you?!",
+      "tr": "{{3:1:0A15}}Aa! Bir Hylian! Hyliansın sen,\ndeğil mi?!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0A15}}Oh! {{5:0}}You! {{5:0}}Hi!\n\n\n{{3:1:0101}}It's me! {{5:0}}I'm the one {{0:3:0000}}Prince Sidon{{0:3:FFFF}} left at\nthe top of the tower! The name's Gruve!\n\n{{3:1:030C}}In the end, I wasn't able to join up with\n{{0:3:0000}}Prince Sidon{{0:3:FFFF}}...",
+      "tr": "{{3:1:0A15}}Aa! {{5:0}}Sensin! {{5:0}}Selam!\n\n\n{{3:1:0101}}Benim! {{5:0}}Hani şu {{0:3:0000}}Prens Sidon'un{{0:3:FFFF}} kulenin\ntepesinde bıraktığı kişi! Adım Gruve!\n\n{{3:1:030C}}Sonunda {{0:3:0000}}Prens Sidon'a{{0:3:FFFF}} katılmayı\nbaşaramadım..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0101}}Instead, I worked up some fighting spirit\nand jumped into {{0:3:0200}}Zora River{{0:3:FFFF}} from the top\nof the tower.{{5:0}} Then I came back here.\n{{3:1:0109}}I was...{{5:0}}deeply moved seeing my\nreflection on the water's surface\nas I dove in... {{5:0}}Yes. Deeply moved.{{1:10:020001CD}}",
+      "tr": "{{3:1:0101}}Onun yerine tüm cesaretimi toplayıp kulenin\ntepesinden {{0:3:0200}}Zora Nehri'ne{{0:3:FFFF}} atladım.{{5:0}}\nSonra da buraya döndüm.\n{{3:1:0109}}Suya dalarken suyun yüzeyindeki kendi\nyansımamı görünce...{{5:0}} derinden etkilendim...\n{{5:0}}Evet. Çok derinden etkilendim.{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:030C}}I don't expect you to understand this...{{5:0}}\nbut one's diving form is their truest and\nmost beautiful form... {{5:0}}Yes, truly.\nSo lately, I've been spending my days\nscouting out diving spots.\n\n{{3:1:010B}}When you learn how to {{0:3:0000}}climb waterfalls{{0:3:FFFF}},{{5:0}}\nplease show me your beautiful form.",
+      "tr": "{{3:1:030C}}Bunu anlamanı beklemiyorum...{{5:0}}\nama bir kişinin dalış duruşu, onun en gerçek\nve en zarif halidir... {{5:0}}Evet, kesinlikle.\nBu yüzden son günlerde vaktimi yeni atlayış\nnoktaları keşfederek geçiriyorum.\n\n{{3:1:010B}}Ne zaman {{0:3:0000}}şelale tırmanmayı{{0:3:FFFF}} öğrenirsen,{{5:0}}\nlütfen bana kendi zarif duruşunu göster."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0110}}Do you need something?{{1:8:FFFF00000300000004000000050000000003}}",
+      "tr": "{{3:1:0110}}Bir şeye mi ihtiyacın var?{{1:8:FFFF00000300000004000000050000000003}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0510}}Equipped like a normal Hylian, {{5:0}}you can't\nexperience the joy of climbing waterfalls.\n\n{{3:1:0B01}}But with the {{0:3:0000}}Zora armor {{0:3:FFFF}}that our\nprincesses are known to make...{{5:0}}\nWell, that's a completely different story.",
+      "tr": "{{3:1:0510}}Sıradan bir Hylian donanımıyla{{5:0}} şelale\ntırmanmanın keyfini yaşayamazsın.\n\n{{3:1:0B01}}Ama prenseslerimizin dikmesiyle ünlü olduğu\n{{0:3:0000}}Zora Zırhı {{0:3:FFFF}}üzerindeyken...{{5:0}}\nİşte o zaman işler tamamen değişir."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0110}}Is there anything else you'd like to ask?{{1:8:FFFF00000300000004000000050000000003}}",
+      "tr": "{{3:1:0110}}Sormak istediğin başka bir şey var mı?{{1:8:FFFF00000300000004000000050000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0109}}How is your diving form coming along?",
+      "tr": "{{3:1:0109}}Dalış duruşun nasıl gidiyor bakalım?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:010A}}My favorite diving spot of late{{5:0}} is\n{{0:3:0200}}Shatterback Point{{0:3:FFFF}} at the tip of\n{{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}.\nI can scarcely put it into words...{{5:0}}the joy\nof your own reflection when diving into\n{{0:3:0200}}East Reservoir Lake{{0:3:FFFF}} from there...\n{{3:1:0001}}However, a {{0:3:0200}}Lynel{{0:3:FFFF}} does reside on\n{{0:3:0200}}Ploymus Mountain{{0:3:FFFF}}.{{5:0}} If you go,\nbe prepared for the worst.",
+      "tr": "{{3:1:010A}}Son zamanlarda en sevdiğim atlayış noktası,{{5:0}}\n{{0:3:0200}}Ploymus Dağı'nın{{0:3:FFFF}} ucundaki\n{{0:3:0200}}Sırtkıran Burnu{{0:3:FFFF}}.\nKelimelerle tarif etmem imkansız...{{5:0}} Oradan\n{{0:3:0200}}Doğu Baraj Gölü'ne{{0:3:FFFF}} dalarken kendi\nyansımanı görmenin verdiği o eşsiz haz...\n{{3:1:0001}}Ancak {{0:3:0200}}Ploymus Dağı'nda{{0:3:FFFF}} bir {{0:3:0200}}Lynel{{0:3:FFFF}} yaşıyor.{{5:0}}\nOraya gidecek olursan en kötüsüne\nhazırlıklı ol."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0101}}I'm constantly finding more and more\ndiving spots to show off the beautiful\ndiving form.\n{{3:1:010B}}If you can climb waterfalls too,{{5:0}} I'd like to\nchallenge you to dive from as many\ndifferent waterfalls as you can!",
+      "tr": "{{3:1:0101}}Kusursuz dalış duruşumu sergilemek için\nsürekli yeni yeni atlayış noktaları buluyorum.\n\n{{3:1:010B}}Sen de şelalelere tırmanabiliyorsan,{{5:0}} mümkün\nolduğunca çok şelaleden dalış yapman için\nsana meydan okumak isterim!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}...\n\n\n{{3:1:0A15}}...Oh?!\n\n\n{{3:1:0101}}You're the Hylian looking to help\n{{0:3:0000}}Prince Sidon{{0:3:FFFF}}, aren't you?!",
+      "tr": "{{3:1:0001}}...\n\n\n{{3:1:0A15}}...Aa?!\n\n\n{{3:1:0101}}Sen {{0:3:0000}}Prens Sidon'a{{0:3:FFFF}} yardım etmek isteyen\no Hyliansın, değil mi?!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0113}}Sorry I didn't introduce myself sooner.{{5:0}}\nI'm Gruve.\n\nI used to help {{0:3:0000}}Prince Sidon{{0:3:FFFF}} with his\nsearch for a Hylian.\n\n{{3:1:070B}}For you to find him yourself is\na godsend!{{5:0}} Yes, it is!\n\n{{3:1:090C}}However, while searching for a Hylian,\n{{0:3:0000}}Prince Sidon{{0:3:FFFF}} left me stranded on\na tower...",
+      "tr": "{{3:1:0113}}Kendimi daha önce tanıtmadığım için kusura bakma.{{5:0}}\nBen Gruve.\n\nEskiden {{0:3:0000}}Prens Sidon'a{{0:3:FFFF}} Hylian arayışında\nyardım ediyordum.\n\n{{3:1:070B}}Onu bizzat kendi başına bulman gökten gelen\nbir lütuf!{{5:0}} Evet, kesinlikle öyle!\n\n{{3:1:090C}}Gerçi bir Hylian ararken {{0:3:0000}}Prens Sidon{{0:3:FFFF}} beni\nbir kulenin tepesinde mahsur bırakmıştı..."
+    }
+  ]
+}

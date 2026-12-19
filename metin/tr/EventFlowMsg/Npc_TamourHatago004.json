@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_TamourHatago004.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "No issues to report!",
+      "tr": "Bildirilecek bir sorun yok!"
+    },
+    {
+      "label": "0000",
+      "en": "It has.",
+      "tr": "Öyle oldu."
+    },
+    {
+      "label": "0001",
+      "en": "You think so?",
+      "tr": "Öyle mi dersin?"
+    },
+    {
+      "label": "0002",
+      "en": "Yes, I do.",
+      "tr": "Evet, biliyorum."
+    },
+    {
+      "label": "0003",
+      "en": "No, I don't.",
+      "tr": "Hayır, bilmiyorum."
+    },
+    {
+      "label": "0004",
+      "en": "Tell me.",
+      "tr": "Anlat."
+    },
+    {
+      "label": "0005",
+      "en": "No need.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Sir!",
+      "tr": "{{3:1:0000}}Efendim!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Good morning!",
+      "tr": "{{3:1:0000}}Günaydın!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Hello!",
+      "tr": "{{3:1:0000}}Merhaba!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Good evening!",
+      "tr": "{{3:1:0000}}İyi akşamlar!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}Geez, it's gotten dangerous around\nhere lately!{{1:4:000001000002}}",
+      "tr": "{{3:1:0B00}}Vay be, son zamanlarda buralar iyice\ntehlikeli oldu!{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}I've been on patrol duty lately.{{5:0}}\nThe name's Hoz!",
+      "tr": "{{3:1:0001}}Son zamanlarda devriye görevindeyim.{{5:0}}\nAdım Hoz!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0601}}Do you know...{{5:0}}{{0:3:0000}}Kilton{{0:3:FFFF}}?{{1:4:020003000002}}",
+      "tr": "{{3:1:0601}}{{0:3:0000}}Kilton'ı{{0:3:FFFF}}...{{5:0}} tanıyor musun?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A00}}Whaaa? {{5:0}}You've heard something?!",
+      "tr": "{{3:1:0A00}}Neee?{{5:0}} Bir şeyler mi duydun?!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0900}}I see...",
+      "tr": "{{3:1:0900}}Anladım..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}Well, if you see any suspicious people,\nplease tell me {{0:3:0000}}what they look like\nin detail{{0:3:FFFF}}!\nReally! If you see this {{0:3:0000}}Kilton {{0:3:FFFF}}character,{{5:0}}\nplease tell me all the {{0:3:0000}}juicy details{{0:3:FFFF}}.{{5:0}}\nI'm counting on you!",
+      "tr": "{{3:1:0001}}Şüpheli birilerini görürsen lütfen\n{{0:3:0000}}ne kadar ayrıntı varsa{{0:3:FFFF}} bana anlat!\n\nCidden! Bu {{0:3:0000}}Kilton{{0:3:FFFF}} denen tipi\ngörürsen{{5:0}} bana bütün {{0:3:0000}}ayrıntıları{{0:3:FFFF}}\nanlat.{{5:0}} Sana güveniyorum!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}Need info about {{0:3:0000}}Kilton{{0:3:FFFF}}?{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0000}}Kilton{{0:3:FFFF}} hakkında bilgi mi lazım?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0413}}Hm? {{0:3:0000}}{{5:2}}{{0:3:FFFF}}You've got information{{5:0}}\nabout {{0:3:0000}}Kilton{{0:3:FFFF}}?\n\n{{3:1:0001}}Allow me to take a look...",
+      "tr": "{{3:1:0413}}Hm?{{0:3:0000}}{{5:2}}{{0:3:FFFF}} {{0:3:0000}}Kilton{{0:3:FFFF}} hakkında{{5:0}} bilgin mi\nvar?\n\n{{3:1:0001}}Müsaade et bir bakayım..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}Well, I must return to my mission now.{{5:0}}\nFarewell!",
+      "tr": "{{3:1:0001}}Ben artık görevimin başına dönmeliyim.{{5:0}}\nHoşça kal!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}I wonder what kind of stuff {{0:3:0000}}Kilton{{0:3:FFFF}}'s\n{{0:3:0200}}Fang and Bone {{0:3:FFFF}}shop sells...{{5:0}}\n\n{{3:1:0B00}}Fangs?{{5:0}} Bones? {{5:0}}EVIL THINGS FOR EVIL?!{{5:2}}\nThe more I think about it, the more it\ngives me the creeps!",
+      "tr": "{{3:1:0001}}{{0:3:0000}}Kilton'ın{{0:3:FFFF}} {{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} dükkanında ne\ntür şeyler satılıyor acaba...{{5:0}}\n\n{{3:1:0B00}}Dişler mi?{{5:0}} Kemikler mi?{{5:0}} ŞER İŞLERİ İÇİN\nKÖTÜ ŞEYLER Mİ?!{{5:2}} Düşündükçe tüylerim\ndiken diken oluyor!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}{{0:3:0000}}Kilton{{0:3:FFFF}}...{{5:0}} I've finally seen you!",
+      "tr": "{{3:1:0001}}{{0:3:0000}}Kilton{{0:3:FFFF}}...{{5:0}} Sonunda seni gördüm!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0601}}I'll be waiting to see a close-up picture\nof him!",
+      "tr": "{{3:1:0601}}Onun yakından çekilmiş bir resmini\ngörmeyi bekliyorum!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0604}}Seriously, I can't thank you enough!{{5:2}}\nThis will surely help me hunt him down.\nReally, I must thank you somehow!",
+      "tr": "{{3:1:0604}}Cidden ne kadar teşekkür etsem az!{{5:2}}\nBu onun izini sürmeme kesinlikle yardım\nedecek. Sana mutlaka bir teşekkür\netmeliyim!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0610}}Raining already, eh...",
+      "tr": "{{3:1:0610}}Yağmur başladı bile, ha..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0610}}It sure is raining a lot.",
+      "tr": "{{3:1:0610}}Ne çok yağmur yağıyor."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0610}}Raining into the night, it seems...",
+      "tr": "{{3:1:0610}}Geceye kadar yağacak gibi..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}There are a few reports of people\nspotting {{0:3:0000}}Kilton {{0:3:FFFF}}at {{0:3:0000}}Skull Lake{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{0:3:0000}}Kilton'ı{{0:3:FFFF}} {{0:3:0000}}Kurukafa Gölü'nde{{0:3:FFFF}} gördüğünü\nsöyleyen birkaç kişi var."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0B00}}But I wonder why he only appears{{5:0}}\nat {{0:3:0000}}night{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Ama neden sadece{{5:0}} {{0:3:0000}}gece{{0:3:FFFF}} ortaya\nçıkıyor acaba."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0601}}Unfortunately, I can't leave this spot...{{5:0}}\nI'm on guard duty, after all.",
+      "tr": "{{3:1:0601}}Maalesef buradan ayrılamam...{{5:0}}\nNöbetteyim sonuçta."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}There are some reports of people\nspotting him around {{0:3:0200}}Hateno Village{{0:3:FFFF}}\nand {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Onu {{0:3:0200}}Hateno Köyü{{0:3:FFFF}} ve {{0:3:0200}}Lurelin Köyü{{0:3:FFFF}}\ncivarında gördüğünü söyleyenler var."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0001}}There are some reports of people\nspotting him{{5:0}} around {{0:3:0200}}Rito Village{{0:3:FFFF}}\nand {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Onu{{5:0}} {{0:3:0200}}Rito Köyü{{0:3:FFFF}} ve {{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}}\ncivarında gördüğünü söyleyenler var."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}There are some reports of people\nspotting him{{5:0}} around {{0:3:0200}}Zora's Domain{{0:3:FFFF}}\nand {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Onu{{5:0}} {{0:3:0200}}Zora Diyarı{{0:3:FFFF}} ve {{0:3:0200}}Kakariko Köyü{{0:3:FFFF}}\ncivarında gördüğünü söyleyenler var."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}There are some reports of people\nspotting him{{5:0}} around {{0:3:0200}}Lake Akkala{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Onu{{5:0}} {{0:3:0200}}Akkala Gölü{{0:3:FFFF}} civarında gördüğünü\nsöyleyenler var."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0601}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003000}}Yes!\n\n\nRecently I've been hearing about a\nsuspicious guy named {{0:3:0000}}Kilton{{0:3:FFFF}}...\n\nHe runs a shop called {{0:3:0200}}Fang and Bone{{0:3:FFFF}}.{{5:0}}\nThey say he goes around pushing some\nkind of cart {{0:3:0000}}night after night{{0:3:FFFF}}.\n{{4:1:0ECD}}He's been making people around here\nuncomfortable with his suspicious and\notherworldly activity...",
+      "tr": "{{3:1:0601}}{{4:2:1E00540061006C006B0050006F007300690074006900760065005F0030003000}}Evet!\n\n\nSon zamanlarda {{0:3:0000}}Kilton{{0:3:FFFF}} adında şüpheli\nbir adamdan bahsediliyor...\n\n{{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} diye bir dükkan\nişletiyormuş.{{5:0}} {{0:3:0000}}Gece gündüz demeden{{0:3:FFFF}}\nbir el arabası itip dolaşıyormuş.\n{{4:1:0ECD}}Şüpheli ve tekinsiz tavırlarıyla\nburalardaki halkı huzursuz ediyor..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0601}}You should watch out for him too!",
+      "tr": "{{3:1:0601}}Sen de ona karşı gözünü dört aç!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0601}}Nothing out of the ordinary to report\nat the moment!\n\nThis {{0:3:0000}}Kilton {{0:3:FFFF}}guy...{{5:2}} He doesn't seem to\nshow his face around the stables.",
+      "tr": "{{3:1:0601}}Şu an olağan dışı bir durum yok!\n\n\nBu {{0:3:0000}}Kilton{{0:3:FFFF}} denen tip...{{5:2}} Ahırların\netrafında pek görünmüyor gibi."
+    },
+    {
+      "label": "LookPicture",
+      "en": "{{3:1:0B00}}Heheheh.\n\n\nI see...\n\n\nHow strange.",
+      "tr": "{{3:1:0B00}}Heheheh.\n\n\nAnlıyorum...\n\n\nNe tuhaf."
+    }
+  ]
+}

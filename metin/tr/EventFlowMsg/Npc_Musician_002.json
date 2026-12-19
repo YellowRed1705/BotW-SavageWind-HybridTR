@@ -1,0 +1,40 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_002.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B00}}It's almost as if you possess the \nability to see into the future...{{5:1}}",
+      "tr": "{{3:1:0B00}}Sanki geleceği görme yeteneğin\nvarmış gibi...{{5:1}}"
+    },
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:0700}}Ah, we meet again!{{5:0}}\nI trust you're keeping well?",
+      "tr": "{{3:1:0700}}Ah, yine karşılaştık!{{5:0}}\nUmarım keyfin yerindedir?"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Gah!",
+      "tr": "Ah!"
+    }
+  ]
+}

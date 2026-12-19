@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_TripMaster_02.msbt",
+  "entries": [
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0714}}WOW! You came to the middle of\nnowhere in this weather just to see me?",
+      "tr": "{{3:1:0714}}VAY! Sırf beni görmek için bu havada\ndünyanın öbür ucuna mı geldin?"
+    },
+    {
+      "label": "talk_26",
+      "en": "{{3:1:0001}}This area gets super hot during the day,\nbut I won't fall to the heat!",
+      "tr": "{{3:1:0001}}Burası gündüzleri aşırı sıcak oluyor\nama sıcağa yenik düşmem!"
+    },
+    {
+      "label": "Near",
+      "en": "{{3:1:0301}}{{4:2:120043007500730074006F006D0048006F007400}}So hot...",
+      "tr": "{{3:1:0301}}{{4:2:120043007500730074006F006D0048006F007400}}Çok sıcak..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Owww!",
+      "tr": "Ahhh!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please stop!",
+      "tr": "Lütfen dur!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "WHOA NOW!",
+      "tr": "HOP DUR!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Haaaaeeeeee!",
+      "tr": "Haaaaaiiiii!"
+    },
+    {
+      "label": "TerrorLightning",
+      "en": "AHHH!",
+      "tr": "AHHH!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Eeeeeeeeek!",
+      "tr": "İiiiiiiik!"
+    },
+    {
+      "label": "TerrorGuardian",
+      "en": "Hyeeeeeeehh!",
+      "tr": "Hiyeeeeeehh!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Ohhh!",
+      "tr": "Ohhh!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "I don't like fire!",
+      "tr": "Ateşi sevmem!"
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "NOT BEES! AHHHH!",
+      "tr": "ARILAR OLMAZ! AHHHH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorAnimal",
+      "en": "Get back!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "{{4:1:10CD}}Phew...",
+      "tr": "{{4:1:10CD}}Oh..."
+    },
+    {
+      "label": "ClearTerrorGuardian",
+      "en": "{{4:1:10CD}}That was scary...",
+      "tr": "{{4:1:10CD}}Çok korkunçtu..."
+    }
+  ]
+}

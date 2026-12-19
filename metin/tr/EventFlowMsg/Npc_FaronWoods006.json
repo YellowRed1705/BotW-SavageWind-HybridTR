@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_FaronWoods006.msbt",
+  "entries": [
+    {
+      "label": "Wander00",
+      "en": "{{3:1:0006}}Hello?{{5:1}} Are you looking for someone to\nchat with too?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0006}}Merhaba?{{5:1}} Sen de sohbet edecek\nbirini mi arıyorsun?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "WanderRain00",
+      "en": "{{3:1:0002}}So... Think the rain will let up soon?{{1:4:010002000001}}",
+      "tr": "{{3:1:0002}}Eee... Yağmur yakında diner mi sence?{{1:4:010002000001}}"
+    },
+    {
+      "label": "Action5_00",
+      "en": "{{3:1:0012}}Ahhh... I'm exhausted.{{1:4:010002000001}}",
+      "tr": "{{3:1:0012}}Aaah... Bittim tükendim.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Action5_01",
+      "en": "{{3:1:0006}}Hello?{{5:1}} Are you taking a break?{{1:4:010002000001}}",
+      "tr": "{{3:1:0006}}Merhaba?{{5:1}} Mola mı veriyorsun?{{1:4:010002000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0001",
+      "en": "I need directions.",
+      "tr": "Yol tarifi lazım."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Wander01",
+      "en": "{{3:1:0000}}Just patrolling. This bridge is an\nimportant route.\n\nI keep really busy making sure monsters\ndon't nest here by chasing them off the\nbridge and stuff.",
+      "tr": "{{3:1:0000}}Devriye geziyorum. Bu köprü önemli\nbir geçiş yolu.\n\nCanavarlar buraya yuva yapmasın diye\nonları köprüden kovalayıp duruyorum,\nişim başımdan aşkın."
+    },
+    {
+      "label": "Wander02",
+      "en": "{{3:1:0B01}}Where do you want to go?{{1:6:03000400050002000003}}",
+      "tr": "{{3:1:0B01}}Nereye gitmek istiyorsun?{{1:6:03000400050002000003}}"
+    },
+    {
+      "label": "0003",
+      "en": "Kakariko Village.",
+      "tr": "Kakariko Köyü."
+    },
+    {
+      "label": "0004",
+      "en": "Hyrule Castle.",
+      "tr": "Hyrule Kalesi."
+    },
+    {
+      "label": "0005",
+      "en": "Great Plateau.",
+      "tr": "Büyük Plato."
+    },
+    {
+      "label": "Kakariko00",
+      "en": "{{3:1:0004}}Ah, I see. Kakariko Village is that way.",
+      "tr": "{{3:1:0004}}Ha, anladım. Kakariko Köyü o tarafta."
+    },
+    {
+      "label": "Kakariko01",
+      "en": "{{3:1:0000}}On the other side of the Dueling Peaks,\nthere's a stable. Stop there and ask\nsomeone for further directions.",
+      "tr": "{{3:1:0000}}Düello Zirveleri'nin diğer tarafında bir\nahır var. Oraya uğrayıp yolun devamını\nbirine sor."
+    },
+    {
+      "label": "Hyrule00",
+      "en": "{{3:1:0A00}}Hyrule Castle?!\n\n\nI don't know how many lives you've got,\nbut in a place with that many Guardians,\nI guarantee you it's not enough!",
+      "tr": "{{3:1:0A00}}Hyrule Kalesi mi?!\n\n\nKaç canın var bilmem ama o kadar\nMuhafızın olduğu bir yerde kesinlikle\nyetmeyeceğine bahse girerim!"
+    },
+    {
+      "label": "Hyrule01",
+      "en": "{{3:1:0000}}See that? You can see it in the distance.{{5:1}}\nHonestly, I think you're better off just\nlooking at it from here.",
+      "tr": "{{3:1:0000}}Şunu görüyor musun? Uzaktan görünüyor.{{5:1}}\nDoğrusu bence buradan bakmakla\nyetinsen daha iyi."
+    },
+    {
+      "label": "Colony00",
+      "en": "{{3:1:0006}}The Great Plateau? \n\n\nWhy would you possibly need to go to an\nabandoned place like that?{{5:1}} How would\nyou even begin to scale that cliff?",
+      "tr": "{{3:1:0006}}Büyük Plato mu?\n\n\nÖyle terk edilmiş bir yerde ne işin\nolabilir ki?{{5:1}} Hem o uçuruma nasıl\ntırmanacaksın?"
+    },
+    {
+      "label": "Colony01",
+      "en": "{{3:1:0000}}Well, in any case, it's over there.{{5:1}}\nThere are quite a few monsters about,\nthough. So be careful.",
+      "tr": "{{3:1:0000}}Neyse, o tarafta kalıyor.{{5:1}}\nAma etrafta epey canavar var,\ndikkatli ol."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}See ya.{{5:1}} Let's wish each other good luck,\neh? We'll need it!",
+      "tr": "{{3:1:0001}}Görüşürüz.{{5:1}} Birbirimize şans dileyelim,\nha? İhtiyacımız olacak!"
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0001}}Why not kill some time here?",
+      "tr": "{{3:1:0001}}Burada biraz vakit öldürsene?"
+    },
+    {
+      "label": "RunRain00",
+      "en": "{{3:1:000E}}Not now. Talk to me where it's dry!",
+      "tr": "{{3:1:000E}}Şimdi olmaz. Kuru bir yerde konuşalım!"
+    },
+    {
+      "label": "TalkLoop00",
+      "en": "{{3:1:0004}}Ask me whatever you want!{{5:1}} I'm happy to\nchat with you awhile.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0004}}Ne istersen sor!{{5:1}} Seninle biraz sohbet\netmekten memnuniyet duyarım.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Warning00",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}Hey! Don't be rash!{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}Hey! Acele karar verme!{{0:2:6400}}"
+    },
+    {
+      "label": "Warning01",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}{{0:2:6400}}Wait a minute! Please, think about what\nyou're doing!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}{{0:2:6400}}Bir dakika bekle! Lütfen ne yaptığını\ndüşün!"
+    },
+    {
+      "label": "Warning02",
+      "en": "{{3:1:0A01}}I'm young, but you're even younger.\n\n\nI'm trying my best out here, but I get the\nfeeling you're going to end up trying\neven harder in this world.\n{{3:1:0001}}That's the feeling I get when I look at\nyour face...{{5:1}} But maybe I'm nuts.",
+      "tr": "{{3:1:0A01}}Ben gencim ama sen benden de gençsin.\n\n\nBen burada elimden geleni yapıyorum\nama içimden bir ses senin bu dünyada\ndaha da çok çabalayacağını söylüyor.\n{{3:1:0001}}Yüzüne bakınca öyle hissediyorum...{{5:1}}\nBelki de ben kaçığım, bilmem."
+    },
+    {
+      "label": "Warning03",
+      "en": "{{3:1:0A01}}You won't change the world by jumping\ncarelessly to your doom, don't ya know!\n\nThat would only do one thing...{{5:1}}\nAnd that's...\n\n{{3:1:0800}}Drive me batty!\n\n\n{{3:1:0001}}Seriously! Think of the shock I'd suffer,\nseeing something like that!",
+      "tr": "{{3:1:0A01}}Böyle dikkatsizce ölüme atlayarak\ndünyayı değiştiremezsin, biliyorsun!\n\nBu tek bir işe yarar...{{5:1}}\nO da...\n\n{{3:1:0800}}Beni çıldırtmaya!\n\n\n{{3:1:0001}}Cidden! Öyle bir şey görsem geçireceğim\nşoku bir düşünsene!"
+    },
+    {
+      "label": "Warning04",
+      "en": "{{3:1:0600}}Now calm down and climb off that rail.\n{{5:1}}And don't climb down THAT way.\nClimb down THIS way!",
+      "tr": "{{3:1:0600}}Şimdi sakin ol ve o korkuluktan in.\n{{5:1}}O TARAFA değil, BU TARAFA in!"
+    },
+    {
+      "label": "Warning05",
+      "en": "{{3:1:0600}}You're fine. Just don't be so careless.{{5:1}}\nThere are too many enjoyable things in\nthe world to gamble with your life!",
+      "tr": "{{3:1:0600}}İyisin, sorun yok. Sadece bu kadar\ndikkatsiz olma.{{5:1}} Hayatını tehlikeye\natmak için dünyada çok fazla güzellik var!"
+    },
+    {
+      "label": "WarningClear00",
+      "en": "{{3:1:0912}}Man! Don't ever do something like that\nagain, got it? You almost gave me a\nheart attack. Seriously!",
+      "tr": "{{3:1:0912}}Dostum! Bir daha sakın böyle bir şey\nyapma, anlaşıldı mı? Az kalsın kalp\nkrizi geçiriyordum. Cidden!"
+    },
+    {
+      "label": "WarningClear01",
+      "en": "{{3:1:0912}}Phew! You had me worried there. \nDon't mess with people like that.",
+      "tr": "{{3:1:0912}}Oh! Beni çok korkuttun.\nİnsanlarla böyle şaka yapma."
+    },
+    {
+      "label": "WarningClear02",
+      "en": "{{3:1:0006}}I'll stay here and chat with you for a bit,\nif you'd like.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0006}}İstersen burada kalıp seninle biraz\nsohbet edebilirim.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:030C}}I may be somewhat used to seeing bad\nomens by now, but that...{{5:1}} Well, let's just\nsay it's badder than most.",
+      "tr": "{{3:1:030C}}Kötü alametler görmeye biraz alıştım\nama şu...{{5:1}} Eh, çoğu alametten daha\nkötü diyelim."
+    },
+    {
+      "label": "Talk01_1",
+      "en": "{{3:1:0606}}We're doomed! {{5:1}}I mean, don't panic!\nSorry, who are you? Have we met?\n\nWell, doesn't matter who you are, really.{{5:1}}\nI was getting tired of talking to myself,\nso you've come at a good time.\nBy the by, those strange things that\npopped out of the ground...{{5:1}}\nDid you see them?",
+      "tr": "{{3:1:0606}}Mahvolduk! {{5:1}}Yani, panik yapma!\nPardon, sen kimsin? Tanışıyor muyuz?\n\nGerçi kim olduğun önemli değil.{{5:1}}\nKendi kendime konuşmaktan sıkılmıştım,\niyi zamanda geldin.\nBu arada, yerden fırlayan o tuhaf\nşeyleri...{{5:1}} Gördün mü?"
+    },
+    {
+      "label": "Talk01_2",
+      "en": "{{3:1:0001}}I'm not talking about mushrooms here!\nI'm talking about those towers!\n\nThey seem to have popped up all over\nthe place!",
+      "tr": "{{3:1:0001}}Mantardan bahsetmiyorum!\nŞu kulelerden bahsediyorum!\n\nHer yerde mantar gibi bitmişler!"
+    },
+    {
+      "label": "Talk01_3",
+      "en": "{{3:1:0001}}And that's not the only strange thing\nthat's happened.{{5:1}} Those long-deserted\nshrines suddenly started glowing!\n{{4:1:0ACD}}You know what this means, don't you?{{5:1}}\nThe end is here!",
+      "tr": "{{3:1:0001}}Tek tuhaf şey bu da değil.{{5:1}} Yıllardır\nterk edilmiş tapınaklar birden parlamaya\nbaşladı!\n{{4:1:0ACD}}Bunun ne anlama geldiğini biliyorsun,\ndeğil mi?{{5:1}} Sonumuz geldi!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}With all this craziness happening,\nI've been keeping an eye on\nthat thing.\n{{3:1:0001}}Just to see if it suddenly starts moving,\nya know?{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:0000}}Bunca çılgınlık olurken ben de gözümü\nşu şeyin üzerinden ayırmıyorum.\n\n{{3:1:0001}}Birden hareket etmeye başlar mı diye\nbakıyorum işte.{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "1000",
+      "en": "What thing?",
+      "tr": "Ne şeyi?"
+    },
+    {
+      "label": "1001",
+      "en": "Yeah, good idea.",
+      "tr": "Evet, iyi fikir."
+    },
+    {
+      "label": "1002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0414}}I'm talking about that {{0:3:0200}}Guardian{{0:3:FFFF}},\nof course!{{5:1}} Haven't you heard the\nold stories about Hyrule?",
+      "tr": "{{3:1:0414}}Şu {{0:3:0200}}Muhafızdan{{0:3:FFFF}} bahsediyorum tabii ki!\n{{5:1}}Hyrule hakkındaki eski hikayeleri\nduymadın mı?"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0004}}Yeah, that {{0:3:0200}}Guardian {{0:3:FFFF}}is worth watching.\nIt's just like the ones from those\nold stories.",
+      "tr": "{{3:1:0004}}Evet, o {{0:3:0200}}Muhafızı{{0:3:FFFF}} gözlemekte fayda var.\nTıpkı eski hikayelerdekiler gibi."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0000}}See that thing over there?{{5:1}} The one\nshaped like an overturned urn?\nTHAT is what I'm talking about.",
+      "tr": "{{3:1:0000}}Şuradaki şeyi görüyor musun?{{5:1}} Ters\nçevrilmiş küpe benzeyen hani?\nİŞTE ondan bahsediyorum."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0B00}}Did you know some of them can move?\nOne of them once chased me down and\ntried to kill me!{{1:4:EB03EA030001}}",
+      "tr": "{{3:1:0B00}}Bazılarının hareket edebildiğini biliyor\nmuydun? Bir keresinde biri beni kovalayıp\nöldürmeye çalıştı!{{1:4:EB03EA030001}}"
+    },
+    {
+      "label": "1003",
+      "en": "This one here?",
+      "tr": "Buradaki mi?"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0B01}}No, it was a different one.\n\n\nThat one was closer to the castle but\nbefore the forest...\n\n{{3:1:0000}}When they spot you, they shoot blue\nbeams of light at you!\n\nMan, I was so sure that was the end\nfor me. I was prepared for the worst.\n\nBut I somehow managed to escape into\nthe nearby woods.\n\n{{3:1:0B06}}You think it was my lightning-fast\nreflexes that saved me?\n\nHa, I wish. Truth is, I just got lucky.\n\n\nAnyway, I hear Guardians like that still\nwander around Hyrule Castle.",
+      "tr": "{{3:1:0B01}}Hayır, başka biriydi.\n\n\nKaleye daha yakındı ama ormandan\nönceydi...\n\n{{3:1:0000}}Seni fark ettiklerinde mavi ışık\nhuzmeleri fırlatıyorlar!\n\nDostum, işimin bittiğine emindim.\nEn kötüsüne hazırlanmıştım.\n\nAma yakındaki ormana kaçmayı\nbaşardım.\n\n{{3:1:0B06}}Beni şimşek gibi reflekslerimin\nkurtardığını mı sanıyorsun?\n\nHa, keşke. Gerçek şu ki sadece şanslıydım.\n\n\nNeyse, o tür Muhafızların hala Hyrule\nKalesi civarında dolaştığını duydum."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0900}}*siiigh* Just when I find someone to\ntalk to... I wonder what I did to make\nhim hate me...",
+      "tr": "{{3:1:0900}}*iç çeker* Tam konuşacak birini\nbulmuşken... Benden nefret etmesi için\nne yaptım acaba..."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0001}}Be careful.",
+      "tr": "{{3:1:0001}}Dikkatli ol."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0ACD}}The end is here...",
+      "tr": "{{4:1:0ACD}}Sonumuz geldi..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:18CD}}♪Hm hm hmmmm...♪",
+      "tr": "{{4:1:18CD}}♪Hım hım hımmm...♪"
+    }
+  ]
+}

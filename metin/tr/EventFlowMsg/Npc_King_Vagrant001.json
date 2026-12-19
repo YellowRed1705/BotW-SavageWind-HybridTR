@@ -1,0 +1,260 @@
+{
+  "file": "EventFlowMsg/Npc_King_Vagrant001.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0002}}Hm? What's this?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0002}}Hı? Bu da ne?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Well, hello.{{5:1}} So we meet again...{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Vay, merhaba.{{5:1}} Yine karşılaştık...{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0006}}You'll catch a chill out there in the wild.{{5:1}}\nCome warm your bones by the fire.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Dışarıda ayazda üşüteceksin.{{5:1}}\nGel, ateşin başında kemiklerini ısıt.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0004}}Vicious beasts answer the night's call in\ngreater numbers.{{5:1}} Feel free to pass the\ntime here with me until the light of morn.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0004}}Gecenin çağrısına uyan vahşi canavarlar\nçoğalır.{{5:1}} Sabah ışıyana kadar burada\nbenimle vakit geçirebilirsin.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:000C}}Hrm?! What's that?{{5:1}} It seems there is\nno rest for the old and weary.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:000C}}Hım?! Ne oldu?{{5:1}} Yaşlı ve yorgunlara\nrahat yok anlaşılan.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho, what are you waiting for?{{5:1}}\nCome and sit by the fire.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho, ne bekliyorsun?{{5:1}}\nGel de ateşin başına otur.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0006}}I take it you are still searching for\nsome of the treasure hidden here\non the plateau, correct?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Anlaşılan hala bu platoda saklı hazineyi\narıyorsun, doğru mu?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0006}}So then... How goes your endeavor to\nexplore the shrines?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0006}}Eee... Tapınakları keşfetme çaban nasıl\ngidiyor?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Yes?{{5:1}} How might I be of service to you?{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Evet?{{5:1}} Sana nasıl yardımcı olabilirim?{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho! So you fancy yourself the\nstrong silent type, eh?{{1:8:FFFF0000E9032C004E00700063005F004B0069006E0067005F0043006F006D006D006F006E005F004B006F006B006F0068006100EA0342004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300031005F00430068006F006900630065004500780063006C00750064006500EB0300000003}}",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Oho ho! Demek kendini sessiz ve güçlü\ntipten sanıyorsun, ha?{{1:8:FFFF0000E9032C004E00700063005F004B0069006E0067005F0043006F006D006D006F006E005F004B006F006B006F0068006100EA0342004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300031005F00430068006F006900630065004500780063006C00750064006500EB0300000003}}"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0002}}Yes?{{1:8:FFFF0000E9032C004E00700063005F004B0069006E0067005F0043006F006D006D006F006E005F004B006F006B006F0068006100EA0342004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300031005F00430068006F006900630065004500780063006C00750064006500EB0300000003}}",
+      "tr": "{{3:1:0002}}Evet?{{1:8:FFFF0000E9032C004E00700063005F004B0069006E0067005F0043006F006D006D006F006E005F004B006F006B006F0068006100EA0342004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300031005F00430068006F006900630065004500780063006C00750064006500EB0300000003}}"
+    },
+    {
+      "label": "TalkHub1_01",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{1:8:FFFF0000E9032C004E00700063005F004B0069006E0067005F0043006F006D006D006F006E005F004B006F006B006F0068006100EA0342004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300031005F00430068006F006900630065004500780063006C00750064006500EB0300000003}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{1:8:FFFF0000E9032C004E00700063005F004B0069006E0067005F0043006F006D006D006F006E005F004B006F006B006F0068006100EA0342004E00700063005F004B0069006E0067005F00560061006700720061006E0074003000300031005F00430068006F006900630065004500780063006C00750064006500EB0300000003}}"
+    },
+    {
+      "label": "1001",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "1002",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "1003",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "Takibi00",
+      "en": "{{3:1:0001}}Oh... I was just feeling a chill.{{5:1}} A warm\nfire can do wonders for a weary soul.",
+      "tr": "{{3:1:0001}}Ah... Biraz üşümüştüm.{{5:1}} Sıcak bir\nateş yorgun bir ruha harika gelir."
+    },
+    {
+      "label": "Takibi01",
+      "en": "{{3:1:0001}}A campfire is a wonderful place to\npass the time.{{0:4}}Staring into these flames, it's easy to\nlose track of the hours...\n\n{{4:1:02CD}}Bah! Please ignore my ramblings.{{5:1}}\nFeel free to relax here for as long\nas you'd like.",
+      "tr": "{{3:1:0001}}Kamp ateşi vakit geçirmek için harika\nbir yerdir.{{0:4}}Bu alevlere dalıp gidince insan saatlerin\nnasıl geçtiğini unutuyor...\n\n{{4:1:02CD}}Neyse! Sayıklamalarıma aldırma.{{5:1}}\nİstediğin kadar burada dinlenebilirsin."
+    },
+    {
+      "label": "Takibi02",
+      "en": "{{3:1:0004}}A roaring fire makes it easy to pass\nthe time.{{5:1}} Feel free to relax here for\nas long as you'd like.",
+      "tr": "{{3:1:0004}}Harlı bir ateşin başında vakit çabuk\ngeçer.{{5:1}} İstediğin kadar burada\ndinlenebilirsin."
+    },
+    {
+      "label": "Takibi03",
+      "en": "{{3:1:0004}}I'm relaxing by the fireside, of course.{{5:1}}\nAlthough I'll need to cook myself another\nbaked apple at some point...\nSimple foods such as apples are fine to\neat raw, but roasting them on a fire\nmakes them tastier and more nutritious.",
+      "tr": "{{3:1:0004}}Ateşin başında dinleniyorum elbette.{{5:1}}\nGerçi bir ara kendime bir fırınlanmış\nelma daha pişirmem gerekecek...\nElma gibi basit yiyecekler çiğ de yenir\nama ateşte közleyince hem daha lezzetli\nhem daha besleyici olur."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}I look forward to seeing what type of\ntreasure you secure out there.",
+      "tr": "{{3:1:0001}}Orada ne tür bir hazine bulacağını\nmerakla bekliyorum."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} {{0:3:0200}}Planörü{{0:3:FFFF}} hala istiyorsan\nçaba göstermen gerek. Onu öylece\nvermeyeceğim, bilesin."
+    },
+    {
+      "label": "GoodBye02",
+      "en": "{{3:1:0200}}Hmph!{{5:1}} To an old man, a sound sleep is\nmore valuable than gold. Please do not\ndisturb me unless you have need of me.",
+      "tr": "{{3:1:0200}}Hıh!{{5:1}} Yaşlı bir adam için deliksiz bir\nuyku altından değerlidir. İşin düşmedikçe\nbeni rahatsız etme lütfen."
+    },
+    {
+      "label": "GoodBye03",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Ah, invigorating!{{5:1}} I encourage you to\njoin me by this warm fire.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ah, ne ferahlatıcı!{{5:1}} Sen de bu sıcak\nateşin başında bana katıl."
+    },
+    {
+      "label": "GoodBye04",
+      "en": "{{3:1:0001}}I shall be here for some time.{{5:1}}\nPlease let me know if I may\nbe of service.",
+      "tr": "{{3:1:0001}}Bir süre daha buralardayım.{{5:1}}\nYardımım gerekirse haber ver."
+    },
+    {
+      "label": "GoodBye05",
+      "en": "{{3:1:0001}}Do you not have somewhere else to be,\nyoung one?",
+      "tr": "{{3:1:0001}}Gidecek başka bir yerin yok mu, genç?"
+    },
+    {
+      "label": "Apple00",
+      "en": "{{3:1:000E}}I BEG YOUR PARDON! {{5:1}}I do believe that\nis my baked apple! You can't just go\nabout taking whatever you please!",
+      "tr": "{{3:1:000E}}PARDON AMA! {{5:1}}O benim közlenmiş\nelmam! Öyle kafana göre her şeyi\nalıp götüremezsin!"
+    },
+    {
+      "label": "Apple01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} Forgive me—I could not resist\npulling your leg.\n\n{{3:1:0001}}Please help yourself. An apple and an\nopen flame make for a succulent treat.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} Kusura bakma, biraz takılmadan\nedemedim.\n\n{{3:1:0001}}Afiyet olsun. Elma ve açık ateş\nnefis bir ikilidir."
+    },
+    {
+      "label": "Torch00",
+      "en": "{{3:1:0014}}Well then, just help yourself to that\ntorch there. {{5:1}}And how, may I ask,\nare you planning to use it?{{1:5:D007D107D2070002}}",
+      "tr": "{{3:1:0014}}Pekala, şu meşaleyi alabilirsin. {{5:1}}\nSorabilir miyim, onu nasıl kullanmayı\ndüşünüyorsun?{{1:5:D007D107D2070002}}"
+    },
+    {
+      "label": "2000",
+      "en": "As a weapon!",
+      "tr": "Silah olarak!"
+    },
+    {
+      "label": "2001",
+      "en": "To set things on fire!",
+      "tr": "Bir şeyleri yakmak için!"
+    },
+    {
+      "label": "2002",
+      "en": "It's a secret...",
+      "tr": "Sır..."
+    },
+    {
+      "label": "Torch01",
+      "en": "{{3:1:0005}}Innovative...{{5:1}} However, that is probably\nbest used to light fires. {{5:0}}If you need a\nweapon, you can find something better.",
+      "tr": "{{3:1:0005}}Yaratıcı...{{5:1}} Ama o en çok ateş\nyakmaya yarar. {{5:0}}Silah lazımsa daha\niyisini bulabilirsin."
+    },
+    {
+      "label": "Torch02",
+      "en": "Many beasts roam the land past this\npoint. You can take my axe with you,\nif you please. Assuming you can find it.",
+      "tr": "Buradan ileride çok canavar dolaşır.\nİstersen baltamı alabilirsin.\nTabii bulabilirsen."
+    },
+    {
+      "label": "Torch02_2",
+      "en": "Ah, I see you found my axe. I do believe\nit will be of more use to you than it is\nto me.",
+      "tr": "Ha, baltamı bulmuşsun demek. Bence\nsenin işine benden daha çok yarayacaktır."
+    },
+    {
+      "label": "Torch03",
+      "en": "{{3:1:0005}}That is rather{{5:1}}...unnerving.{{5:1}} Please be\ncautious with that around any dry\ngrass that might catch fire.\nYou know, there are plenty of monsters\nin this area. That torch would make\na good weapon, if need be.",
+      "tr": "{{3:1:0005}}Bu biraz{{5:1}}... ürkütücü.{{5:1}} Alev alabilecek\nkuru otların yanında dikkatli ol lütfen.\n\nBuralarda bolca canavar var. Gerekirse\no meşale iyi bir silah olur."
+    },
+    {
+      "label": "Torch04",
+      "en": "{{3:1:000E}}I see. {{5:1}}Well then, do as you please.\n\n\nThere are plenty of monsters ahead of\nhere, though. Remember that you can\nuse that as a weapon, if need be.",
+      "tr": "{{3:1:000E}}Anlıyorum. {{5:1}}Pekala, nasıl istersen.\n\n\nAma ileride bolca canavar var.\nGerekirse onu silah olarak kullanabileceğini\nunutma."
+    },
+    {
+      "label": "Torch05",
+      "en": "{{3:1:0009}}However, do not just swing it around\nwithout purpose. You must face your\nopponents and lock your sights on them!",
+      "tr": "{{3:1:0009}}Ama öyle gelişigüzel savurma.\nRakiplerine dönüp gözünü onlara\nkilitlemelisin!"
+    },
+    {
+      "label": "Near00_First",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!"
+    },
+    {
+      "label": "Near02",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near03",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir o?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcacık..."
+    },
+    {
+      "label": "TerrorInsect",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hım..."
+    }
+  ]
+}

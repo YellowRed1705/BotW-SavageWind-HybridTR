@@ -1,0 +1,30 @@
+{
+  "file": "QuestMsg/QL_FironeMini_HeartPond.msbt",
+  "entries": [
+    {
+      "label": "QL_FironeMini_HeartPond_Name",
+      "en": "A Gift of Nightshade",
+      "tr": "Gecegölgesi Armağanı"
+    },
+    {
+      "label": "QL_FironeMini_HeartPond_Desc",
+      "en": "Wabbin has fallen for a Gerudo woman, but he\ncan't work up the courage to talk to her. He's\nasked that you bring him some {{0:3:0000}}blue nightshade{{0:3:FFFF}}\nso that he can have an excuse to speak to her.",
+      "tr": "Wabbin bir Gerudo kadına gönlünü kaptırmış ama\ngidip onunla konuşacak cesareti bulamıyor.\nKonuşmaya bahane olsun diye senden biraz\n{{0:3:0000}}mavi gecegölgesi{{0:3:FFFF}} getirmeni istedi."
+    },
+    {
+      "label": "QL_FironeMini_HeartPond_GetFlower",
+      "en": "You brought {{0:3:0000}}blue nightshade{{0:3:FFFF}} to Wabbin, who\nhas fallen for a Gerudo woman named Perda—\na woman he's never spoken to. He hoped the\n{{0:3:0000}}blue nightshade{{0:3:FFFF}} would help him break the ice,\nbut he's so nervous he can't even move.\n\nWabbin has asked that you give the\n{{0:3:0000}}blue nightshade{{0:3:FFFF}} to the woman on his behalf.",
+      "tr": "Henüz hiç konuşmadığı Perda adlı Gerudo kadına\naşık olan Wabbin'e {{0:3:0000}}mavi gecegölgesi{{0:3:FFFF}} getirdin.\n{{0:3:0000}}Mavi gecegölgesinin{{0:3:FFFF}} buzları eriteceğini umuyordu\nama o kadar heyecanlı ki yerinden bile\nkıpırdayamıyor.\n\nWabbin, {{0:3:0000}}mavi gecegölgesini{{0:3:FFFF}} onun yerine kadına\nvermeni rica etti."
+    },
+    {
+      "label": "QL_FironeMini_HeartPond_PresentFlower",
+      "en": "You gave Perda the {{0:3:0000}}blue nightshade{{0:3:FFFF}} on\nWabbin's behalf since his nervousness had\nrendered him unable to move.",
+      "tr": "Heyecandan yerinden kıpırdayamayan Wabbin'in\nyerine {{0:3:0000}}mavi gecegölgesini{{0:3:FFFF}} Perda'ya verdin."
+    },
+    {
+      "label": "QL_FironeMini_HeartPond_Finish",
+      "en": "It turns out that while Wabbin was working up\nthe nerve to talk to Perda, she'd been waiting\nfor him to approach her! The confession of\nlove wasn't exactly ideal, but at least the\nsoul mates are both finally talking.",
+      "tr": "Meğer Wabbin konuşmak için cesaret toplamaya\nçalışırken Perda da onun yanına gelmesini\nbekliyormuş! Aşk itirafı pek de kusursuz\nolmadı ama en azından bu iki ruh eşi sonunda\nkonuşmaya başladı."
+    }
+  ]
+}

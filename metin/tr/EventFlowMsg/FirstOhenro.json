@@ -1,0 +1,220 @@
+{
+  "file": "EventFlowMsg/FirstOhenro.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kokiri001_R_001",
+      "en": "{{3:1:0000}}Oh! You! You're Mr. Hero, right?\nYou're gonna do the {{0:3:0000}}Korok Trial{{0:3:FFFF}},\nyes, yes?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Aa! Sen! Sen Bay Kahraman'sın, değil mi?\n{{0:3:0000}}Korok Sınavı'na{{0:3:FFFF}} gireceksin, değil mi,\ndeğil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sure.",
+      "tr": "Elbette."
+    },
+    {
+      "label": "0001",
+      "en": "Not right now.",
+      "tr": "Şimdi değil."
+    },
+    {
+      "label": "Npc_Kokiri001_R_002",
+      "en": "{{3:1:0700}}I knew it!{{5:0}}\nI'd like to ask you a favor, then!",
+      "tr": "{{3:1:0700}}Biliyordum!{{5:0}}\nÖyleyse senden bir iyilik isteyeceğim!"
+    },
+    {
+      "label": "Npc_Kokiri001_R_003",
+      "en": "{{3:1:0B01}}My little Oaki just now set off to do the\n{{0:3:0000}}Korok Trial{{0:3:FFFF}}...\n\nNormally I'd go along, too, but Oaki\ninsisted on going alone. I let Oaki go,\nbut...well, I'm just getting worried!\n{{3:1:0609}}Could you please follow Oaki without\nbeing seen? I want to be sure nothing\nbad happens...",
+      "tr": "{{3:1:0B01}}Benim minik Oaki az önce {{0:3:0000}}Korok Sınavı{{0:3:FFFF}}\niçin yola çıktı...\n\nNormalde ben de yanında giderdim ama\nOaki tek başına gitmekte tutturdu. İzin\nverdim ama... şey, içim hiç rahat değil!\n{{3:1:0609}}Lütfen görünmeden Oaki'yi takip eder\nmisin? Başına kötü bir şey gelmediğinden\nemin olmak istiyorum..."
+    },
+    {
+      "label": "Npc_Kokiri001_R_004",
+      "en": "{{3:1:0000}}Oh! I was wrong?\nSo, so sorry.",
+      "tr": "{{3:1:0000}}Aa! Yanılmış mıyım?\nÇok ama çok özür dilerim."
+    },
+    {
+      "label": "Npc_Kokiri001_R_005",
+      "en": "{{3:1:0000}}Oh, the man from before!{{5:0}}\nDid you change your mind? Do you\nwant to do the {{0:3:0000}}Korok Trial {{0:3:FFFF}}after all?{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Aa, az önceki adam!{{5:0}}\nFikrini mi değiştirdin? Yoksa sen de mi\n{{0:3:0000}}Korok Sınavı'na{{0:3:FFFF}} girmek istiyorsun?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "I'll do it.",
+      "tr": "Gireceğim."
+    },
+    {
+      "label": "0003",
+      "en": "I still don't want to.",
+      "tr": "Hala istemiyorum."
+    },
+    {
+      "label": "Npc_Kokiri001_R_006",
+      "en": "{{3:1:0000}}Yay, that's neat to hear! And since you're\ngoing to, I'd also like to ask you a favor!",
+      "tr": "{{3:1:0000}}Yaşasın, bunu duyduğuma çok sevindim!\nMadem gidiyorsun, senden bir de iyilik\nisteyeceğim!"
+    },
+    {
+      "label": "Npc_Kokiri001_R_007",
+      "en": "{{3:1:0000}}Oh, I was wrong again!\nSorry, sorry!",
+      "tr": "{{3:1:0000}}Aa, yine yanılmışım!\nKusura bakma, özür dilerim!"
+    },
+    {
+      "label": "Npc_Kokiri009_R_001",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}Waaaah?!{{0:2:6400}}{{0:4}}{{3:1:0800}}What are you doing, sneaking up on me\nlike that? You scared me!\n\nLeave me be, OK? I'm gonna do the{{0:3:0000}} trial{{0:3:FFFF}}\nall on my own! I've made up my mind!",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}Aaaaah?!{{0:2:6400}}{{0:4}}{{3:1:0800}}Ne diye arkamdan öyle sessizce\nyaklaşıyorsun? Ödümü kopardın!\n\nRahat bırak beni, tamam mı? {{0:3:0000}}Sınavı{{0:3:FFFF}} tek\nbaşıma geçeceğim! Kararımı verdim bir kere!"
+    },
+    {
+      "label": "Npc_Kokiri009_R_002",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}Hogeez!{{0:4}}{{0:2:6400}}I... I told you to stop scaring me!",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}Ayy!{{0:4}}{{0:2:6400}}B-beni korkutup durma demiştim sana!"
+    },
+    {
+      "label": "Npc_Kokiri001_R_Near",
+      "en": "Going alone? I dunno...",
+      "tr": "Tek başına mı? Bilemiyorum..."
+    },
+    {
+      "label": "Npc_Kokiri009_R_Near",
+      "en": "{{4:1:0ACD}}I'm not scared. I'm not...",
+      "tr": "{{4:1:0ACD}}Korkmuyorum. Korkmuyorum işte..."
+    },
+    {
+      "label": "Npc_Kokiri001_S1_001",
+      "en": "{{3:1:0000}}Oh! How's the {{0:3:0000}}trial{{0:3:FFFF}}?\nRemember not to get caught by Oaki!",
+      "tr": "{{3:1:0000}}Aa! {{0:3:0000}}Sınav{{0:3:FFFF}} nasıl gidiyor?\nUnutma, sakın Oaki'ye yakalanma!"
+    },
+    {
+      "label": "Npc_Kokiri001_S1_002",
+      "en": "{{3:1:0B00}}Oooh, Oaki saw you, huh?\nOaki can get a little nervous or antsy\nsometimes, that's for sure...\n{{3:1:0000}}Luckily, Oaki is planning on going to do\nthe trial again,{{5:0}} so you've got another\nchance to stealthily follow.\nThat's OK, right? It's OK? Good!{{5:0}}\nI'm counting on you!",
+      "tr": "{{3:1:0B00}}Aaa, Oaki seni gördü demek?\nOaki bazen biraz ürkek ve tedirgin\nolabiliyor, orası kesin...\n{{3:1:0000}}Neyse ki Oaki sınava tekrar girmeyi\nplanlıyor,{{5:0}} yani gizlice takip etmek için\nbir şansın daha var.\nOlur, değil mi? Olur mu? Harika!{{5:0}}\nSana güveniyorum!"
+    },
+    {
+      "label": "Npc_Kokiri001_S1_003",
+      "en": "{{3:1:0000}}Ahh, are you OK? It seems like you got\nturned around and lost in the woods.\n\nI was actually a bit surprised when Oaki\nbrought you back!\n\nAnyway, Oaki is going to head out alone\nagain. I was thinking you could try\nfollowing one more time...\nThat's OK, right? It's OK? Good!{{5:0}}\nI'm counting on you!",
+      "tr": "{{3:1:0000}}Ahh, iyi misin? Görünüşe göre ormanda\nyönünü şaşırıp kaybolmuşsun.\n\nDoğrusu Oaki'nin seni geri getirdiğini\ngörünce biraz şaşırdım!\n\nNeyse, Oaki yine tek başına yola\nçıkacak. Bir kez daha takip etmeyi\ndenersin diye düşündüm...\nOlur, değil mi? Olur mu? Harika!{{5:0}}\nSana güveniyorum!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near001",
+      "en": "{{4:1:0ACD}}The trial is this way...right?",
+      "tr": "{{4:1:0ACD}}Sınav bu tarafta... değil mi?"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near002",
+      "en": "{{4:1:12CD}}What was that?",
+      "tr": "{{4:1:12CD}}O ses neydi?"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near003",
+      "en": "{{4:1:28CD}}Everything is A-OK!",
+      "tr": "{{4:1:28CD}}Her şey yolunda!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near004",
+      "en": "{{4:1:02CD}}I remember this tree!",
+      "tr": "{{4:1:02CD}}Bu ağacı hatırlıyorum!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near005",
+      "en": "{{4:1:00CD}}This is the right way...",
+      "tr": "{{4:1:00CD}}Doğru yol burası..."
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near006_01",
+      "en": "{{4:1:07CD}}Oooh, pretty flowers!",
+      "tr": "{{4:1:07CD}}Ooo, ne güzel çiçekler!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near006_02",
+      "en": "{{4:1:01CD}}Halfway there!",
+      "tr": "{{4:1:01CD}}Yolu yarıladım!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near007",
+      "en": "{{4:1:2ACD}}Is... Is someone there?",
+      "tr": "{{4:1:2ACD}}O-orada biri mi var?"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near008",
+      "en": "AHH! A ghost!",
+      "tr": "AAH! Hayalet!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near009",
+      "en": "{{4:1:10CD}}Oh. It was just a shadow...",
+      "tr": "{{4:1:10CD}}Ha. Sadece gölgeymiş..."
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near010_01",
+      "en": "{{4:1:28CD}}This isn't so bad...",
+      "tr": "{{4:1:28CD}}O kadar da korkunç değilmiş..."
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near010_02",
+      "en": "{{4:1:0ACD}}I'm not scared one bit.",
+      "tr": "{{4:1:0ACD}}Zerre kadar korkmuyorum."
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near011",
+      "en": "{{4:1:1ECD}}OK... I'm a little bit scared.",
+      "tr": "{{4:1:1ECD}}Tamam... Azıcık korkuyorum."
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near012",
+      "en": "{{4:1:00CD}}I'm almost there!",
+      "tr": "{{4:1:00CD}}Neredeyse vardım!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near013",
+      "en": "{{4:1:07CD}}Aha! There's the shrine!",
+      "tr": "{{4:1:07CD}}Aha! İşte tapınak orada!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_Near014",
+      "en": "{{4:1:09CD}}Woo! I've finally made it!",
+      "tr": "{{4:1:09CD}}Yuppi! Sonunda başardım!"
+    },
+    {
+      "label": "Npc_Kokiri009_S1_001",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}KYAAH! A ghost!{{0:4}}{{0:2:6400}}...Wait, you're not a ghost!{{5:0}}\nWere you following me? I said I could do\nthis by myself!\nUgh, and now I'm not by myself...\nI'll have to do it all over again.",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}İYAAAH! Hayalet!{{0:4}}{{0:2:6400}}...Dur bir dakika, sen hayalet değilsin!{{5:0}}\nBeni mi takip ediyordun? Bunu kendi\nbaşıma yapabilirim demiştim!\nÖf ya, şimdi tek başıma sayılmam...\nEn baştan başlamam gerekecek."
+    },
+    {
+      "label": "Npc_Kokiri009_F1_001",
+      "en": "{{3:1:070A}}{{0:2:7D00}}Yay! I made it! I finished\nthe {{0:3:0000}}trial{{0:3:FFFF}}!{{0:2:6400}}",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}Yaşasın! Başardım! {{0:3:0000}}Sınavı{{0:3:FFFF}}\nbitirdim!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kokiri009_F1_002",
+      "en": "{{0:2:7D00}}{{3:1:0A15}}{{0:2:6400}}Wha? Who's there?{{5:1}}\nHey!{{5:0}} Are you that hero guy?{{5:0}}\nYou know—Mr. Hero?\n{{3:1:0001}}Guess what, Mr. Hero!{{5:1}}\nI did the trial all by myself!{{5:0}}\nAren't I brave?\n{{3:1:0A13}}Oh, yeah! You're probably here for the\nshrine.\n\n{{3:1:0701}}The Great Deku Tree said that the monk's\nblessing is waiting in the shrine ahead!{{5:1}}\nWhy don't you go take a look?",
+      "tr": "{{0:2:7D00}}{{3:1:0A15}}{{0:2:6400}}Ne? Kim var orada?{{5:1}}\nHey!{{5:0}} Sen şu kahraman çocuk musun?{{5:0}}\nHani şu... Bay Kahraman?\n{{3:1:0001}}Biliyor musun Bay Kahraman!{{5:1}}\nSınavı tek başıma tamamladım!{{5:0}}\nÇok cesurum, değil mi?\n{{3:1:0A13}}Ha, doğru ya! Sen herhalde tapınak\niçin geldin.\n\n{{3:1:0701}}Büyük Deku Ağacı ilerideki tapınakta\nkeşişin kutsamasının beklediğini söyledi!{{5:1}}\nGidip bir baksana!"
+    },
+    {
+      "label": "Npc_Kokiri001_S1_004",
+      "en": "Oh! How goes the {{0:3:0000}}trial{{0:3:FFFF}}?{{1:4:040005000001}}",
+      "tr": "Aa! {{0:3:0000}}Sınav{{0:3:FFFF}} nasıl gidiyor?{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Good, so far.",
+      "tr": "Şimdilik iyi."
+    },
+    {
+      "label": "0005",
+      "en": "I lost sight of him...",
+      "tr": "Onu gözden kaybettim..."
+    },
+    {
+      "label": "Npc_Kokiri001_S1_005",
+      "en": "{{0:2:7D00}}{{3:1:0A15}}What?! You lost sight of him?!{{0:4}}{{0:2:6400}}{{3:1:0000}}Oaki might have gotten lost...{{5:1}} I'll be\nright back. I've got to go check on him!",
+      "tr": "{{0:2:7D00}}{{3:1:0A15}}Ne?! Onu gözden mi kaybettin?!{{0:4}}{{0:2:6400}}{{3:1:0000}}Oaki kaybolmuş olabilir...{{5:1}} Hemen dönerim.\nGidip ona bir bakmam lazım!"
+    },
+    {
+      "label": "Npc_Kokiri001_S1_006",
+      "en": "{{3:1:0612}}*sigh*{{5:1}} The sound of the wind had him so\nscared, he couldn't move a muscle.{{5:1}}\nPoor kid...\nOaki's talking about trying again,\nthough... I'd be really happy if you could\ngo with him again, too!\nThat's OK, right?{{5:2}} I knew it would be.{{5:0}}\nThank you so much!",
+      "tr": "{{3:1:0612}}*iç çeker*{{5:1}} Rüzgarın sesi ödünü öyle bir\nkoparmış ki kılı bile kıpırdayamamış.{{5:1}}\nZavallı yavrucak...\nGerçi Oaki tekrar denemekten söz ediyor...\nSen de yine onunla gidersen çok ama\nçok sevinirim!\nOlur, değil mi?{{5:2}} Kabul edeceğini biliyordum.{{5:0}}\nÇok teşekkür ederim!"
+    },
+    {
+      "label": "Npc_Kokiri001_S1_007",
+      "en": "{{3:1:0700}}{{0:3:0000}}Make sure Oaki doesn't see you{{0:3:FFFF}}, OK?",
+      "tr": "{{3:1:0700}}{{0:3:0000}}Oaki'nin seni görmemesine dikkat et{{0:3:FFFF}},\ntamam mı?"
+    }
+  ]
+}

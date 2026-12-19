@@ -1,0 +1,235 @@
+{
+  "file": "EventFlowMsg/GoronsRock.msbt",
+  "entries": [
+    {
+      "label": "Goron_Son_Near01",
+      "en": "It's the secret of the hero!",
+      "tr": "Kahramanın sırrı orada!"
+    },
+    {
+      "label": "Goron_Son_Near02",
+      "en": "I need to eat soon!",
+      "tr": "Hemen bir şey yemeliyim!"
+    },
+    {
+      "label": "Goron_Son_Talk01",
+      "en": "{{3:1:000A}}Dig, dig, dig! Alls I wanna do is dig!\nI won't stop 'til I find the {{0:3:0000}}secret{{0:3:FFFF}}!\n\nWhat am I diggin' for? I told ya!\nIt's a {{0:3:0000}}secret{{0:3:FFFF}}!!",
+      "tr": "{{3:1:000A}}Kaz, kaz, kaz! Tek istediğim kazmak!\nO {{0:3:0000}}sırrı{{0:3:FFFF}} bulana kadar durmayacağım!\n\nNe için mi kazıyorum? Dedim ya!\nBu bir {{0:3:0000}}sır{{0:3:FFFF}}!!"
+    },
+    {
+      "label": "Goron_Son_Talk02",
+      "en": "{{3:1:092B}}*cough* *wheeze*\n{{5:1}}Phew! I'm spent.\n\nTo think that somewhere behind all this\nrubble is the {{0:3:0000}}secret of the hero{{0:3:FFFF}}...\n\nI know I'll become really great and\nimportant if I can find it!\n\n{{4:1:28CD}}My only problem is that I don't have the\nstrength to go on. {{5:0}}My belly's empty\nand rumblin' like mad! What to do...",
+      "tr": "{{3:1:092B}}*öksürür* *hırıldar*\n{{5:1}}Uf! Tükendim.\n\nTüm bu molozların ardında bir yerde\n{{0:3:0000}}kahramanın sırrının{{0:3:FFFF}} yattığını düşününce...\n\nOnu bulabilirsem çok büyük ve önemli\nbiri olacağımı biliyorum!\n\n{{4:1:28CD}}Tek sorunum devam edecek gücümün\nkalmaması. {{5:0}}Karnım bomboş ve deli gibi\ngurulduyor! Ne yapsam..."
+    },
+    {
+      "label": "Goron_Son_Talk02b",
+      "en": "{{3:1:092B}}Too hungry... Can't lift my arms\nanymore...",
+      "tr": "{{3:1:092B}}Çok açım... Kollarımı bile kaldıramıyorum\nartık..."
+    },
+    {
+      "label": "Goron_Son_Talk04_1",
+      "en": "{{3:1:0006}}Hm? Am I hunger-hallucinating,\nor do I really smell {{0:3:0000}}deliciously\ngrilled rock roast{{0:3:FFFF}}?!",
+      "tr": "{{3:1:0006}}Hım? Açlıktan hayal mi görüyorum, yoksa\ngerçekten {{0:3:0000}}nefis kızarmış kaya rostosu{{0:3:FFFF}}\nkokusu mu alıyorum?!"
+    },
+    {
+      "label": "Goron_Son_Talk04_2",
+      "en": "{{3:1:000B}}Look at this! It looks so tasty! I NEED to\neat it right away!",
+      "tr": "{{3:1:000B}}Şuna bak! Çok lezzetli görünüyor! HEMEN\nyemem lazım!"
+    },
+    {
+      "label": "Goron_Son_Talk04",
+      "en": "Yummy! Delicious! Incredible!\n\n\nThat texture! That crunch! Ooooh,\nand that gritty feeling as it glides\ndown my throat!\nOH! Yes! Can't forget that savory flavor\nof condensed minerals seared in high\nheat to perfection! It's a taste explosion!\nIt's restoring my strength! I'm like a\nphoenix reborn and ready to fly!\nIn fact, I AM Death Mountain!!",
+      "tr": "Nefis! Leziz! İnanılmaz!\n\n\nŞu dokuya bak! Şu çıtırtıya bak! Ooooh,\nboğazımdan kayarken bıraktığı şu taşlı\nhisse bak!\nAH! Evet! Yüksek ateşte kusursuzca\nmühürlenmiş yoğun minerallerin o enfes\nlezzeti unutulur mu! Tam bir tat patlaması!\nGücümü yerine getiriyor! Küllerinden\ndoğup uçmaya hazır bir anka kuşu gibiyim!\nHatta ben bizzat Ölüm Dağı'yım!!"
+    },
+    {
+      "label": "Goron_Son_Talk04_3",
+      "en": "{{4:1:09CD}}Your cookin' is the best of\nthe best, brother!",
+      "tr": "{{4:1:09CD}}Aşçılığın krallara layık kardeşim!"
+    },
+    {
+      "label": "Goron_Son_Talk04_4",
+      "en": "{{3:1:0012}}Now I'm full and my belly is happy!\nLet's do this!",
+      "tr": "{{3:1:0012}}Karnım doydu, keyfim yerine geldi!\nHadi bitirelim şu işi!"
+    },
+    {
+      "label": "Goron_Son_Talk05",
+      "en": "{{3:1:0010}}{{0:2:7D00}}Graaaarghhh!{{0:2:6400}}",
+      "tr": "{{3:1:0010}}{{0:2:7D00}}Graaaarghhh!{{0:2:6400}}"
+    },
+    {
+      "label": "Goron_Son_Talk05_2",
+      "en": "{{3:1:000A}}{{0:2:7D00}}GORON POWER, GOOOO!!!{{0:2:6400}}",
+      "tr": "{{3:1:000A}}{{0:2:7D00}}GORON GÜCÜ, İLERİİİ!!!{{0:2:6400}}"
+    },
+    {
+      "label": "Goron_Son_Talk06",
+      "en": "{{3:1:0101}}{{4:2:1000480061007000700079005F0030003000}}WOW! There it is! The {{0:3:0000}}hero's secret {{0:3:FFFF}}has\nrevealed itself to me!!\n\n{{4:1:04CD}}{{0:2:5000}}Weird... I feel like I've seen somethin' like this\nbefore in Goron City...{{0:2:6400}}",
+      "tr": "{{3:1:0101}}{{4:2:1000480061007000700079005F0030003000}}VAY CANINA! İşte orada! {{0:3:0000}}Kahramanın sırrı{{0:3:FFFF}}\nkendini bana gösterdi!!\n\n{{4:1:04CD}}{{0:2:5000}}Tuhaf... Goron Şehri'nde buna benzer bir şey\ngörmüştüm sanki...{{0:2:6400}}"
+    },
+    {
+      "label": "Goron_Son_Talk07",
+      "en": "{{3:1:0100}}Thanks for your help, brother! Now I've\ngotta get back to Goron City and tell\neveryone about my triumph!",
+      "tr": "{{3:1:0100}}Yardımın için sağ ol kardeşim! Şimdi\nGoron Şehri'ne dönüp zaferimi herkese\nanlatmalıyım!"
+    },
+    {
+      "label": "Goron_Father_Talk01",
+      "en": "{{3:1:0800}}My reckless brother hasn't come\nback yet.\n\n{{3:1:0901}}What in the world is he thinkin'?{{1:5:0000010004000003}}",
+      "tr": "{{3:1:0800}}Benim pervasız kardeşim hala dönmedi.\n\n\n{{3:1:0901}}Aklından ne geçiyor bu çocuğun acaba?{{1:5:0000010004000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Brother?",
+      "tr": "Kardeşin mi?"
+    },
+    {
+      "label": "0001",
+      "en": "Did he run away?",
+      "tr": "Evden mi kaçtı?"
+    },
+    {
+      "label": "Goron_Father_Talk14",
+      "en": "{{3:1:0800}}My little brother, Gonguron.{{5:0}}\nI'm really proud of him, but...\n\n{{3:1:0200}}He said he was gonna go dig up\n{{0:3:0000}}the secret of the hero{{0:3:FFFF}}, and then\nhe just took off!\n{{3:1:0901}}I really don't know what in the world\ngot into him...{{1:5:0200030004000003}}",
+      "tr": "{{3:1:0800}}Küçük kardeşim Gonguron.{{5:0}}\nOnunla gerçekten gurur duyuyorum ama...\n\n{{3:1:0200}}Gidip {{0:3:0000}}kahramanın sırrını{{0:3:FFFF}} kazıp\nçıkaracağını söyledi ve çekip gitti!\n\n{{3:1:0901}}Bu çocuğa ne oldu hiç aklım almıyor...{{1:5:0200030004000003}}"
+    },
+    {
+      "label": "Goron_Father_Talk15",
+      "en": "{{3:1:0800}}No way! If you're gonna run away,\nyou wouldn't first tell your bro you're\ngonna dig up the {{0:3:0000}}secret of the hero{{0:3:FFFF}}!\n{{3:1:0901}}What in the world is goin' on with\nthat kid...{{1:5:0200030004000003}}",
+      "tr": "{{3:1:0800}}Ne münasebet! Evden kaçacak olsan önce\nağabeyine gidip {{0:3:0000}}kahramanın sırrını{{0:3:FFFF}} kazıp\nçıkaracağını söylemezsin herhalde!\n{{3:1:0901}}Neler oluyor bu çocuğa böyle...{{1:5:0200030004000003}}"
+    },
+    {
+      "label": "0002",
+      "en": "Where did he go?",
+      "tr": "Nereye gitti?"
+    },
+    {
+      "label": "0003",
+      "en": "Secret of the hero?",
+      "tr": "Kahramanın sırrı mı?"
+    },
+    {
+      "label": "0004",
+      "en": "I understand.",
+      "tr": "Anlıyorum."
+    },
+    {
+      "label": "Goron_Father_Talk16",
+      "en": "{{3:1:0B00}}I'm certain my little brother went off to\n{{0:3:0200}}Gorko Tunnel{{0:3:FFFF}}, southwest of {{0:3:0200}}Gorko Lake{{0:3:FFFF}}.\n\n{{3:1:0000}}The bedrock in that tunnel is incredibly\nhard, so us Gorons gave up tryin' to\ndig it out ages ago.",
+      "tr": "{{3:1:0B00}}Küçük kardeşimin {{0:3:0200}}Gorko Gölü'nün{{0:3:FFFF}}\ngüneybatısındaki {{0:3:0200}}Gorko Tüneli'ne{{0:3:FFFF}}\ngittiğinden eminim.\n{{3:1:0000}}O tüneldeki ana kaya inanılmaz serttir,\no yüzden biz Goronlar orayı kazmaktan\nyıllar önce vazgeçmiştik."
+    },
+    {
+      "label": "Goron_Father_Talk20",
+      "en": "{{3:1:0B00}}Southwest of {{0:3:0200}}Gorko Lake{{0:3:FFFF}}, there's an\nabandoned spot called {{0:3:0200}}Gorko Tunnel{{0:3:FFFF}}.\n\n{{3:1:0601}}Behind that hard bedrock, there lies not\njust ore...but the {{0:3:0000}}secret of the hero{{0:3:FFFF}}!\n\n{{3:1:0000}}...Or so the legend goes. True or not,\nit makes for a good story.\n\nI heard it from my dad's cousin's\nneighbor's uncle.",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Gorko Gölü'nün{{0:3:FFFF}} güneybatısında {{0:3:0200}}Gorko\nTüneli{{0:3:FFFF}} adında terk edilmiş bir yer vardır.\n\n{{3:1:0601}}O sert ana kayanın ardında sadece cevher\ndeğil... {{0:3:0000}}kahramanın sırrı{{0:3:FFFF}} da yatarmış!\n\n{{3:1:0000}}...En azından efsane böyle der. Doğru\nmu değil mi bilinmez ama güzel hikayedir.\n\nBabamın kuzeninin komşusunun amcasından\nduymuştum."
+    },
+    {
+      "label": "Goron_Father_Talk23",
+      "en": "{{3:1:0A00}}You...{{5:0}}understand?! {{5:0}}You understand what\nmy little brother is thinkin'?\n\n{{0:2:5000}}{{3:1:0901}}I'm his brother, and I don't understand him at all...\nMakes me feel lonely...{{0:2:6400}}",
+      "tr": "{{3:1:0A00}}Sen...{{5:0}} anlıyor musun?! {{5:0}}Küçük kardeşimin\nne düşündüğünü anlıyor musun yani?\n\n{{0:2:5000}}{{3:1:0901}}Ağabeyi olduğum halde ben onu hiç anlamıyorum...\nYalnız hissettiriyor bu bana...{{0:2:6400}}"
+    },
+    {
+      "label": "Goron_Father_Talk24",
+      "en": "{{3:1:0900}}Instead of chasin' dreams, I'd prefer to\nsee him face reality and help us out with\nour important Goron work...",
+      "tr": "{{3:1:0900}}Hayal peşinde koşacağına gerçeklerle\nyüzleşip önemli Goron işlerimizde bize\nyardım etmesini tercih ederdim..."
+    },
+    {
+      "label": "Goron_Father_Talk10",
+      "en": "{{3:1:0800}}I wonder when my little brother will\ncome home...\n\n{{3:1:0B01}}He can't really be searchin' for the\n{{0:3:0000}}secret of the hero {{0:3:FFFF}}in the depths of\n{{0:3:0200}}Gorko Tunnel{{0:3:FFFF}}... Right?{{1:5:0500030004000003}}",
+      "tr": "{{3:1:0800}}Küçük kardeşim ne zaman eve dönecek\nacaba...\n\n{{3:1:0B01}}Gerçekten {{0:3:0200}}Gorko Tüneli'nin{{0:3:FFFF}} derinliklerinde\n{{0:3:0000}}kahramanın sırrını {{0:3:FFFF}}arıyor olamaz...\nDeğil mi?{{1:5:0500030004000003}}"
+    },
+    {
+      "label": "0005",
+      "en": "Gorko Tunnel?",
+      "tr": "Gorko Tüneli mi?"
+    },
+    {
+      "label": "Goron_Father_Talk11",
+      "en": "{{3:1:0004}}{{0:3:0200}}Gorko Tunnel {{0:3:FFFF}}is an abandoned spot\nsouthwest of {{0:3:0200}}Gorko Lake{{0:3:FFFF}}.\n\nThe bedrock's insanely hard in that area,\nso we gave up diggin' there ages ago.\n\n{{3:1:0B00}}They say the {{0:3:0000}}secret of the hero {{0:3:FFFF}}lies\nhidden beyond that bedrock.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Gorko Tüneli{{0:3:FFFF}}, {{0:3:0200}}Gorko Gölü'nün{{0:3:FFFF}}\ngüneybatısında terk edilmiş bir yerdir.\n\nO bölgedeki ana kaya akıl almaz derecede\nsert olduğu için yıllar önce orayı\nkazmayı bırakmıştık.\n{{3:1:0B00}}Söylenenlere göre o ana kayanın ardında\n{{0:3:0000}}kahramanın sırrı {{0:3:FFFF}}gizliymiş."
+    },
+    {
+      "label": "Goron_Father_Talk22",
+      "en": "{{3:1:0B00}}The {{0:3:0000}}secret of the hero{{0:3:FFFF}} is a fairy tale\nof sorts, passed down from Goron to\nGoron for ages.\nAs for me, I heard about it from my\ndad's cousin's neighbor's uncle.",
+      "tr": "{{3:1:0B00}}{{0:3:0000}}Kahramanın sırrı{{0:3:FFFF}}, asırlardır Goron'dan\nGoron'a aktarılan bir nevi masaldır.\n\nBana gelince, ben bunu babamın kuzeninin\nkomşusunun amcasından duymuştum."
+    },
+    {
+      "label": "Goron_Father_Talk18",
+      "en": "{{3:1:0800}}But I know better. It's just an excuse for\nhim to slack off and dream his life away!{{5:0}}\nI really wish he'd grow up a little...",
+      "tr": "{{3:1:0800}}Ama ben işin aslını biliyorum. Kaytarmak\nve ömrünü hayallerle geçirmek için bahane\nsadece!{{5:0}} Biraz büyüse keşke..."
+    },
+    {
+      "label": "Goron_Father_Talk02",
+      "en": "{{4:1:09CD}}Brother! So this is where you've been!",
+      "tr": "{{4:1:09CD}}Kardeşim! Demek buradaydın!"
+    },
+    {
+      "label": "Goron_Father_Talk03",
+      "en": "{{3:1:0000}}I tried to think like my brother and do\nwhat he would do so I could find him...",
+      "tr": "{{3:1:0000}}Onu bulabilmek için kardeşim gibi\ndüşünmeye ve onun yapacağı şeyi\nyapmaya çalıştım..."
+    },
+    {
+      "label": "Goron_Father_Talk04",
+      "en": "{{3:1:0004}}I need you to do me a favor!\nAs a brother, I can't just sit\nidly by. I have to help him!",
+      "tr": "{{3:1:0004}}Bana bir iyilik yapmanı istiyorum!\nBir ağabey olarak elim kolum bağlı\noturamam. Ona yardım etmeliyim!"
+    },
+    {
+      "label": "Goron_Father_Talk05",
+      "en": "{{3:1:0000}}I'm gonna get my cooking preparations\nall in order while I wait for you...",
+      "tr": "{{3:1:0000}}Seni beklerken yemek hazırlıklarını\ntamamlayacağım..."
+    },
+    {
+      "label": "Goron_Father_Talk06",
+      "en": "{{3:1:0700}}Hmmm...{{5:2}} It's amazing!\n\n\nThis is the finest {{0:3:0000}}rock roast{{0:3:FFFF}} I've ever laid\neyes on! I'm gonna cook it up right now!",
+      "tr": "{{3:1:0700}}Hımmm...{{5:2}} Muhteşem!\n\n\nBu hayatımda gördüğüm en kaliteli {{0:3:0000}}kaya\nrostosu{{0:3:FFFF}}! Hemen şimdi pişireceğim bunu!"
+    },
+    {
+      "label": "Goron_Father_Talk06_2",
+      "en": "{{4:3}}I did it! I made a {{0:3:0000}}deliciously grilled\nrock roast{{0:3:FFFF}}!",
+      "tr": "{{4:3}}Başardım! {{0:3:0000}}Nefis kızarmış kaya rostosu{{0:3:FFFF}}\nyaptım!"
+    },
+    {
+      "label": "Goron_Father_Talk07",
+      "en": "{{4:1:01CD}}Brother! It's ready! You're gonna eat it\nand LOVE IT, and everything will be as\nit should be again!",
+      "tr": "{{4:1:01CD}}Kardeşim! Hazır! Şimdi bunu yiyeceksin,\nBAYILACAKSIN ve her şey yeniden yoluna\ngirecek!"
+    },
+    {
+      "label": "Goron_Father_Talk08",
+      "en": "{{4:1:02CD}}So this is the {{0:3:0000}}secret of the hero{{0:3:FFFF}}, eh?\n\n\n{{4:1:04CD}}{{0:2:5000}}Hmm... It looks oddly familiar...{{0:2:6400}}\n\n\n{{4:1:09CD}}Anyway, what an amazing discovery!\nThat's my brother for ya!",
+      "tr": "{{4:1:02CD}}Demek {{0:3:0000}}kahramanın sırrı{{0:3:FFFF}} buymuş ha?\n\n\n{{4:1:04CD}}{{0:2:5000}}Hımm... Nedense pek tanıdık geliyor...{{0:2:6400}}\n\n\n{{4:1:09CD}}Her neyse, ne muhteşem bir keşif ama!\nBenim kardeşim işte!"
+    },
+    {
+      "label": "Goron_Father_Talk09",
+      "en": "{{3:1:0700}}Thanks for helpin' out my little bro!{{0:3:0200}}{{0:3:FFFF}}\n\n\nNow to return to Goron City with my\nwonderful and accomplished brother!",
+      "tr": "{{3:1:0700}}Küçük kardeşime yardım ettiğin için çok\nsağ ol!{{0:3:0200}}{{0:3:FFFF}}\n\nŞimdi harika ve başarılı kardeşimle\nbirlikte Goron Şehri'ne dönme vakti!"
+    },
+    {
+      "label": "Goron_Father_Near01",
+      "en": "Mmm, Goron grub...",
+      "tr": "Mmm, Goron yemeği..."
+    },
+    {
+      "label": "Goron_Father_Near02",
+      "en": "Where did he go?",
+      "tr": "Nereye gitti acaba?"
+    },
+    {
+      "label": "Goron_Father_Talk12",
+      "en": "{{3:1:0000}}Exit here and head {{0:3:0000}}down the hill{{0:3:FFFF}} to\nGortram Cliff. There you can find\n{{0:3:0000}}rock roasts {{0:3:FFFF}}rollin' around.\nI need ya to please grab one of 'em\nfor me.",
+      "tr": "{{3:1:0000}}Buradan çıkıp {{0:3:0000}}yokuş aşağı{{0:3:FFFF}} Gortram\nYamacı'na doğru in. Orada etrafta\nyuvarlanan {{0:3:0000}}kaya rostoları {{0:3:FFFF}}bulacaksın.\nBenim için onlardan bir tane kapıp\ngetirmeni rica ediyorum."
+    },
+    {
+      "label": "Goron_Father_Talk13",
+      "en": "{{3:1:0910}}I'd like more than anything to go there\nand get it myself. It's just...\n\nWell, I have a chronic condition. Yeah.\nIt's called Goron shoulder. Very serious.\nI'd rather not talk about it.\n{{3:1:0000}}Needless to say, I expect a lot from you!\nPlease don't let me down!",
+      "tr": "{{3:1:0910}}Gidip kendim getirmeyi her şeyden çok\nisterdim. Sadece...\n\nŞey, kronik bir rahatsızlığım var. Evet.\nGoron omzu derler. Çok ciddi bir durum.\nHakkında konuşmasak daha iyi.\n{{3:1:0000}}Söylememe gerek yok, senden beklentim\nbüyük! Lütfen yüzümü kara çıkarma!"
+    },
+    {
+      "label": "Goron_Father_Talk17",
+      "en": "{{3:1:0000}}Once you've secured a {{0:3:0000}}rock roast{{0:3:FFFF}},\njust drop it right into this pot.\nBOOM. Just like that.",
+      "tr": "{{3:1:0000}}Bir {{0:3:0000}}kaya rostosu{{0:3:FFFF}} bulduğunda doğrudan şu\nkazanın içine bırakıver.\nGÜM. İşte o kadar."
+    },
+    {
+      "label": "Goron_Father_Talk21",
+      "en": "{{3:1:0700}}Finally! I've been waitin' on ya! Go on— \ndrop the roast in the pot. Quickly!",
+      "tr": "{{3:1:0700}}Nihayet! Seni bekliyordum! Hadi durma -\nat rostoyu kazana. Çabuk!"
+    }
+  ]
+}

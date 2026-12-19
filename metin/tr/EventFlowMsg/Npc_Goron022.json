@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_Goron022.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{0:1:0100}}Hrmmm...{{0:1:FFFF}}",
+      "tr": "{{0:1:0100}}Hımmm...{{0:1:FFFF}}"
+    },
+    {
+      "label": "0000",
+      "en": "How did you know?",
+      "tr": "Nereden bildin?"
+    },
+    {
+      "label": "0001",
+      "en": "Gotta go.",
+      "tr": "Gitmeliyim."
+    },
+    {
+      "label": "0002",
+      "en": "A Divine Beast.",
+      "tr": "İlahi Canavar."
+    },
+    {
+      "label": "0003",
+      "en": "Pleasure!",
+      "tr": "Gezi!"
+    },
+    {
+      "label": "0004",
+      "en": "Business.",
+      "tr": "Ticaret."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0604}}{{0:2:7D00}}Well, lookee here...\n\n\nWelcome, Master Link!{{1:4:000001000001}}{{0:2:6400}}",
+      "tr": "{{3:1:0604}}{{0:2:7D00}}Vay, şuna da bakın...\n\n\nHoş geldiniz Efendi Link!{{1:4:000001000001}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{0:2:7D00}}{{3:1:0004}}Justice at long last!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0004}}Sonunda adalet yerini buldu!{{0:2:6400}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0301}}To be honest, we haven't had too many\nvisitors here since those {{0:3:0200}}magma bombs{{0:3:FFFF}}\nstarted fallin' from the sky.\nI'd be bored to tears if I didn't pass the\ntime pretendin' to greet the long lost\nHylian {{0:3:0200}}Champion{{0:3:FFFF}}, heh.",
+      "tr": "{{3:1:0301}}Doğrusu gökten şu {{0:3:0200}}magma bombaları{{0:3:FFFF}}\nyağmaya başladığından beri buralara\npek uğrayan olmadı.\nKayıp Hylialı {{0:3:0200}}Şampiyon'u{{0:3:FFFF}} karşılıyormuş\ngibi yapıp vakit geçirmesem sıkıntıdan\npatlardım, heh."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B01}}What brings ya all the way out here?{{1:6:02000300040001000003}}",
+      "tr": "{{3:1:0B01}}Seni taa buralara hangi rüzgar attı?{{1:6:02000300040001000003}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Oh, in case ya didn't know, Link is the\nlittle {{0:3:0200}}Hylian {{0:3:FFFF}}who fought alongside the\nGoron {{0:3:0200}}Champion{{0:3:FFFF}}, Daruk.\nIf ya wanna hear more, talk to the {{0:3:0200}}Boss{{0:3:FFFF}}.\nHe lives further in town.",
+      "tr": "{{3:1:0000}}Ha, bilmiyorsan söyleyeyim; Link,\nGoron {{0:3:0200}}Şampiyonu{{0:3:FFFF}} Daruk ile omuz omuza\nsavaşan ufak tefek {{0:3:0200}}Hylialıdır{{0:3:FFFF}}.\nDaha fazlasını duymak istersen {{0:3:0200}}Patron{{0:3:FFFF}} ile\nkonuş. Şehrin iç kısımlarında yaşıyor."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0002}}Hey there.{{5:1}} Nice day, isn't it?",
+      "tr": "{{3:1:0002}}Selam.{{5:1}} Güzel bir gün, değil mi?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0002}}Hey there.{{5:1}} It's hot out here. Again.",
+      "tr": "{{3:1:0002}}Selam.{{5:1}} Burası yine yanıyor."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0002}}Hey there.{{5:1}} Even the evening is hot...",
+      "tr": "{{3:1:0002}}Selam.{{5:1}} Akşamları bile çok sıcak..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0002}}Hey there!",
+      "tr": "{{3:1:0002}}Selam!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}See ya!",
+      "tr": "{{3:1:0004}}Görüşürüz!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0102}}Well, whatever brought ya here doesn't\nreally matter. Welcome, brother!\n\n{{3:1:0500}}Because of this extreme heat, {{5:0}}I actually\nhaven't seen any {{0:3:0200}}Hylians{{0:3:FFFF}} around lately...\n\n{{3:1:0000}}Welp, their loss! Enjoy your stay,\nlittle guy!",
+      "tr": "{{3:1:0102}}Neyse, seni buraya neyin getirdiği pek\nönemli değil. Hoş geldin kardeşim!\n\n{{3:1:0500}}Bu kavurucu sıcak yüzünden {{5:0}}son günlerde\netrafta hiç {{0:3:0200}}Hylialı{{0:3:FFFF}} görmemiştim...\n\n{{3:1:0000}}Eh, kendileri kaybeder! Keyfine bak\nufaklık!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0600}}Business, eh?\n\n\nIn the old days, you could easily find\n{{0:3:0200}}jewels{{0:3:FFFF}} in Goron City. To us, they're just\ngross snacks that are hard to eat. Yuck!\nSounds nuts, but lots of people actually\nbuy those abominations at a high price.\nCrazy, I know. But it's true!\n{{3:1:0700}}I don't get it, but that's why the {{0:3:0200}}Boss{{0:3:FFFF}}\nand Goron City make lots of money\nsellin' that weird food to crazy folks.",
+      "tr": "{{3:1:0600}}Ticaret ha?\n\n\nEski günlerde Goron Şehri'nde kolayca\n{{0:3:0200}}mücevher{{0:3:FFFF}} bulunurdu. Bize sorarsan\nyemesi zor, iğrenç atıştırmalıklardır. Öğk!\nDelice gelebilir ama bir sürü insan o\nucube taşları yüksek fiyattan satın alıyor.\nÇılgınlık biliyorum ama gerçek bu!\n{{3:1:0700}}Aklım almıyor doğrusu ama {{0:3:0200}}Patron{{0:3:FFFF}} ve\nGoron Şehri o tuhaf yiyecekleri kaçıklara\nsatarak bir dünya para kazanıyor."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0900}}Huh. {{5:0}}Sorry, I don't really know anything\nabout all that business.\n\n{{3:1:0000}}If you're lookin' for info, {{5:0}}I bet the {{0:3:0200}}Boss{{0:3:FFFF}}\nknows a thing or two about it.",
+      "tr": "{{3:1:0900}}Hım. {{5:0}}Kusura bakma, o konular hakkında\npek bir bilgim yok.\n\n{{3:1:0000}}Bilgi arıyorsan {{5:0}}bahse varım {{0:3:0200}}Patron{{0:3:FFFF}}\nbu konuda bir iki şey biliyordur."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0600}}I hear there are some valuable jewels on\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}.\n\n{{3:1:0101}}No one goes near there these days,\nso you could probably go dig it all up\nwithout much competition.",
+      "tr": "{{3:1:0600}}Duyduğuma göre {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} değerli\nmücevherler varmış.\n\n{{3:1:0101}}Bugünlerde kimse oralara yaklaşmıyor,\nyani gidip kimse karışmadan hepsini\nkazıp çıkarabilirsin."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0B00}}Well, just visiting is well and good, but...{{5:0}}\ncan you really bear this heat?\n\n{{3:1:0000}}There are some goods that might suit a\n{{0:3:0200}}Hylian {{0:3:FFFF}}tourist like you.\n\nIn fact, fire-resistant armor can\nbe purchased at a shop called\n{{0:3:0200}}Ripped and Shredded{{0:3:FFFF}}.\nIf that doesn't do it for ya, I also saw\nsomeone sellin' {{0:3:0200}}fireproof elixir{{0:3:FFFF}}...{{5:0}}\nYou should go check it out.",
+      "tr": "{{3:1:0B00}}Gezmeye gelmek güzel hoş da...{{5:0}}\nbu sıcağa gerçekten dayanabilecek misin?\n\n{{3:1:0000}}Senin gibi {{0:3:0200}}Hylialı{{0:3:FFFF}} bir turiste yarayacak\nbazı eşyalar var.\n\nMesela {{0:3:0200}}Sert ve Sağlam{{0:3:FFFF}} adlı dükkandan\nateşe dayanıklı zırh satın alabilirsin.\n\nO işini görmezse {{0:3:0200}}Yanmaz İksir{{0:3:FFFF}} satan\nbirini de görmüştüm...{{5:0}}\nGidip bir göz atmalısın."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0701}}By the way, mister... {{5:0}}I think you came at\na good time!\n\n{{3:1:0000}}Ever since that lizard monster lurking on\n{{0:3:0200}}Death Mountain {{0:3:FFFF}}was tamed, it's safe\nagain. That means you can take it easy!\n{{3:1:0601}}Then again, it may be safe, but it's still\npretty darn hot...",
+      "tr": "{{3:1:0701}}Bu arada bayım... {{5:0}}Bence çok iyi bir\nzamanda geldin!\n\n{{3:1:0000}}{{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} pusuya yatan o kertenkele\ncanavar dizginlendiğinden beri buralar\nyine güvenli. Yani rahatına bakabilirsin!\n{{3:1:0601}}Gerçi güvenli olmasına güvenli ama hala\ncehennem gibi sıcak..."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0500}}{{0:2:5000}}{{0:3:0300}}Hm? {{5:0}}I thought you said you were here for some\n\"divine bees\" earlier? Maybe I'm crazy...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0500}}{{0:2:5000}}{{0:3:0300}}Hm? {{5:0}}Az önce buraya \"ilahi can erik\" için geldiğini\nsöylememiş miydin? Belki de ben kafayı yedim...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0500}}{{0:3:0300}}{{0:2:5000}}Huh? {{5:0}}Didn't you say somethin' about being here \nfor pleasure before?{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0500}}{{0:3:0300}}{{0:2:5000}}Ha? {{5:0}}Daha önce buraya gezi için geldiğini\nsöylememiş miydin?{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0500}}{{0:3:0300}}{{0:2:5000}}Huh? {{5:0}}Didn't you say somethin' about being here \nfor business earlier?{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0500}}{{0:3:0300}}{{0:2:5000}}Ha? {{5:0}}Az önce buraya ticaret için geldiğini\nsöylememiş miydin?{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0900}}I don't know anything about a\n\"{{0:3:0200}}diving feast{{0:3:FFFF}}\" or whatever...\n\n{{3:1:0000}}I do know {{0:3:0200}}Boss {{0:3:FFFF}}drives a lizard monster\naway with a {{0:3:0000}}cannon{{0:3:FFFF}}, so you should ask\nhim if you wanna know more about that.\nBy the way, {{0:3:0200}}Boss {{0:3:FFFF}}is the old guy that lives\nin the deepest part of town.",
+      "tr": "{{3:1:0900}}\"{{0:3:0200}}İlahi kavurma{{0:3:FFFF}}\" mıdır nedir, öyle bir şey\nhakkında hiçbir bilgim yok...\n\n{{3:1:0000}}Bildiğim tek şey {{0:3:0200}}Patron'un{{0:3:FFFF}} bir {{0:3:0000}}topla{{0:3:FFFF}}\nkertenkele canavarı kovaladığı; ayrıntıları\nöğrenmek istiyorsan ona sormalısın.\nBu arada {{0:3:0200}}Patron{{0:3:FFFF}}, şehrin en dip\nkısmında yaşayan ihtiyar delikanlıdır."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0010}}The \"divine beat\"?{{5:2}} Oh! You mean that\nlizard monster, don't you?\n\n{{3:1:0501}}That thing {{5:0}}caused such a ruckus for us!\n\n\n{{3:1:0700}}Thanks to {{0:3:0200}}Yunobo{{0:3:FFFF}},{{5:0}} peace has finally\nbeen restored!",
+      "tr": "{{3:1:0010}}\"İlahi davar\" mı?{{5:2}} Aa! Şu kertenkele\ncanavarı diyorsun, değil mi?\n\n{{3:1:0501}}O şey {{5:0}}başımıza ne çoraplar ördü!\n\n\n{{3:1:0700}}{{0:3:0200}}Yunobo{{0:3:FFFF}} sayesinde{{5:0}} sonunda huzura\nkavuştuk!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0506}}What do ya mean?{{5:0}} More importantly,\nI hope ya made it past all those\n{{0:3:0200}}magma bombs{{0:3:FFFF}} without injury!",
+      "tr": "{{3:1:0506}}Ne demek istiyorsun?{{5:0}} Daha da önemlisi,\numarım o kadar {{0:3:0200}}magma bombasının{{0:3:FFFF}}\narasından yara almadan geçmişsindir!"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_002.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0104}}Yikes. That was close! {{5:0}}Good thing you\nshowed up.{{5:1}} Um, is this enough to return\nthe favor?",
+      "tr": "{{3:1:0104}}Vay canına, ucuz atlattım! {{5:0}}İyi ki\nyetiştin.{{5:1}} Şey, iyiliğinin karşılığı\nolarak bu yeter mi?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0104}}Way to show those monsters who's boss!",
+      "tr": "{{3:1:0104}}O canavarlara günlerini iyi gösterdin!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}Wow. I wish I had moves like yours!{{5:0}}\nThen maybe I wouldn't get in such\ntrouble with monsters all the time...",
+      "tr": "{{3:1:010B}}Vay be. Keşke bende de senin gibi\nhareketler olsaydı!{{5:0}} O zaman başım\nsürekli canavarlarla derde girmezdi..."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}I'd be a goner right now without you\nstepping in.{{5:1}} Thanks!{{5:0}} I mean that!",
+      "tr": "{{3:1:010B}}Sen yetişmesen işim bitikti.{{5:1}}\nTeşekkürler!{{5:0}} Gerçekten!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}I owe you my life!{{5:0}} I can't thank you\nenough! {{5:1}}This'll have to do...",
+      "tr": "{{3:1:0700}}Sana hayatımı borçluyum!{{5:0}} Ne kadar\nteşekkür etsem az! {{5:1}}Şimdilik bununla\nidare et..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0414}}How do you MOVE like that?! {{5:0}}It was\nalmost worth getting attacked to see it!{{5:1}}\nHere, take this! You deserve it!",
+      "tr": "{{3:1:0414}}Nasıl öyle HAREKET ediyorsun?! {{5:0}}\nBunu görmek için saldırıya uğramaya\nbile değerdi!{{5:1}} Al bunu, hak ettin!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Nothing but sand for miles in every\ndirection, and I STILL manage to run\ninto monsters? I have the worst luck.",
+      "tr": "{{3:1:0900}}Her yönde kilometrelerce kumdan başka\nbir şey yok, ben YİNE canavarlara\ndenk geliyorum! Şanssızlığın böylesi."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Ptoo! Ptui! Ugh... I got sand in my\nmouth.",
+      "tr": "{{3:1:0900}}Tüh! Püf! Öğk... Ağzıma kum doldu."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Aaaaaah!{{5:0}} Monsters! {{5:0}}Somebody do\nsomething!",
+      "tr": "{{3:1:032A}}Aaaaaah!{{5:0}} Canavarlar! {{5:0}}Biri bir şey\nyapsın!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:0320}}I refuse to let those monsters kill me\nafter coming all the way out here!",
+      "tr": "{{3:1:0320}}Buralara kadar geldikten sonra şu\ncanavarlara yem olmaya hiç niyetim yok!"
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:030C}}No! {{5:0}}Not Jora!{{5:1}} This is horrible... {{5:2}}I guess\nI'll have to live enough for the both of\nus from now on.",
+      "tr": "{{3:1:030C}}Hayır! {{5:0}}Jora olmaz!{{5:1}} Bu korkunç... {{5:2}}\nSanırım bundan sonra ikimiz için de\nyaşamam gerekecek."
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:0320}}Maybe I can at least still save myself...",
+      "tr": "{{3:1:0320}}Belki en azından kendimi kurtarabilirim..."
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:032A}}I want to run, but I can't! Not while\nJora still has a chance!",
+      "tr": "{{3:1:032A}}Kaçmak istiyorum ama kaçamam!\nJora'nın hala şansı varken olmaz!"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:032A}}You gotta save my friend!",
+      "tr": "{{3:1:032A}}Arkadaşımı kurtarmalısın!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}Run! Quickly! There's a Guardian coming!",
+      "tr": "{{3:1:041F}}Koş! Çabuk! Bir Muhafız geliyor!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0109}}Only women are allowed in Gerudo Town.\nWhat do you think they do all day\nin there?\nI betcha if I could get in somehow, I'd be\na big hit. The only man in a whole city\nof ladies...",
+      "tr": "{{3:1:0109}}Gerudo Kasabası'na sadece kadınlar\ngirebiliyor. İçeride bütün gün ne\nyapıyorlardır acaba?\nİçeri girmeyi bir başarsam kesin çok\nilgi görürdüm. Kadınlarla dolu koskoca\nşehirde tek erkek..."
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:0700}}You OK, buddy? {{5:0}}C'mon, there's no use\ncrying over spilled milk. {{5:0}}We're headed\nto Gerudo Town!\n{{3:1:0101}}I'll even let you lead the way!",
+      "tr": "{{3:1:0700}}İyi misin dostum? {{5:0}}Hadi, olan oldu\nartık. {{5:0}}Gerudo Kasabası'na gidiyoruz!\n\n{{3:1:0101}}Hatta önden gitmene bile izin veririm!"
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0900}}You've gotta be kidding me...",
+      "tr": "{{3:1:0900}}Şaka yapıyorsun herhalde..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}We're headed for Gerudo Town, a \nshimmering oasis in the desert.{{0:4}}{{3:1:070A}}Someone told us it's a whole city of\nfoxy ladies. {{5:0}}I bet they'll treat us two\nfine studs like kings!\n{{3:1:0013}}Say...{{5:1}} You're not jealous of our plan,\nare you? {{5:1}}Well, too bad! {{5:0}}No copying our\nidea! {{5:0}}We had it first!\nBesides, what woman would be\ninterested in a skinny twig like you?",
+      "tr": "{{3:1:0004}}Çölün ortasında parıldayan bir vaha\nolan Gerudo Kasabası'na gidiyoruz.{{0:4}}{{3:1:070A}}Biri orasının güzel kadınlarla dolu bir\nşehir olduğunu söyledi. {{5:0}}Bizim gibi iki\nyakışıklıyı krallar gibi ağırlarlar!\n{{3:1:0013}}Dur bakayım...{{5:1}} Planımızı kıskanmadın,\ndeğil mi? {{5:1}}Boşuna heveslenme! {{5:0}}Fikrimizi\nçalmak yok! {{5:0}}İlk bizim aklımıza geldi!\nHem senin gibi çelimsiz birine hangi\nkadın bakar ki?"
+    },
+    {
+      "label": "Near00",
+      "en": "Are we lost?",
+      "tr": "Kayıp mı olduk?"
+    }
+  ]
+}

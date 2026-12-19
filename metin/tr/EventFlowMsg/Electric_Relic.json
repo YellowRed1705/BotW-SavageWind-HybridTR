@@ -1,0 +1,670 @@
+{
+  "file": "EventFlowMsg/Electric_Relic.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0800}}You stand before {{0:3:0200}}Lady Riju{{0:3:FFFF}}, chief\nof the Gerudo! Declare your business,\nbut come no closer!",
+      "tr": "{{3:1:0800}}Gerudo şefi {{0:3:0200}}Leydi Riju'nun{{0:3:FFFF}}\nhuzurundasın! Derhal derdini söyle,\nama bir adım daha yaklaşma!"
+    },
+    {
+      "label": "Npc_oasis003_Ready_001",
+      "en": "{{3:1:0018}}Hold on, Buliara...{{5:2}} This one appears to\nbe more than a common traveler.\n\nYou there—{{5:0}}what is your name?",
+      "tr": "{{3:1:0018}}Dur bakalım, Buliara...{{5:2}} Bu kişi\nsıradan bir gezginden fazlasına benziyor.\n\nSen...{{5:0}} adın nedir?"
+    },
+    {
+      "label": "Npc_oasis003_Ready_002",
+      "en": "{{3:1:0017}}Link...{{5:2}} And what is it you've come all\nthe way here to tell me, Link?{{1:10:6C0001CD}}",
+      "tr": "{{3:1:0017}}Link...{{5:2}} Peki buralara kadar gelip\nbana ne anlatmak istedin, Link?{{1:10:6C0001CD}}"
+    },
+    {
+      "label": "0108",
+      "en": "I can calm Naboris.",
+      "tr": "Naboris'i sakinleştirebilirim."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0800}}You think you have what it takes to\nsubdue something so powerful as a\nDivine Beast?\nThe only ones who could ever control\nthem were Champions like Lady Urbosa.\n\nAnd all of the Champions died in the\n{{0:3:0000}}Calamity{{0:3:FFFF}} 100 years ago.",
+      "tr": "{{3:1:0800}}Bir İlahi Canavar kadar kudretli bir\nvarlığı dizginleyebilecek gücün\nolduğunu mu sanıyorsun?\nOnları kontrol edebilen tek kişiler,\nLeydi Urbosa gibi Şampiyonlardı.\n\nVe tüm Şampiyonlar 100 yıl önceki\n{{0:3:0000}}Felaket'te{{0:3:FFFF}} can verdi."
+    },
+    {
+      "label": "Npc_oasis003_Ready_012",
+      "en": "{{3:1:0B00}}Hmm...{{5:2}} Buliara, a memory just\njumped into my head—{{5:0}}something my\nmother spoke of.\nWhen the Calamity happened, {{5:0}}the\nprincess of Hyrule placed a fallen\nswordsman into a deep sleep.\nThat swordsman, much like our new\nfriend here, was named Link...{{5:1}}though it\nalways seemed more legend than fact.",
+      "tr": "{{3:1:0B00}}Hım...{{5:2}} Buliara, aklıma bir anı geldi...\n{{5:0}}Annemin anlattığı bir şey.\n\nFelaket koptuğunda {{5:0}}Hyrule prensesi,\nyaralı bir kılıç ustasını derin bir\nuykuya yatırmış.\nO kılıç ustasının adı da tıpkı yeni\ndostumuz gibi Link'miş...{{5:1}} Gerçi bana\nhep gerçeklikten çok efsane gibi gelirdi."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0510}}...I don't remember ever hearing of\na Hylian{{5:0}} vai{{5:0}} among the Champions.",
+      "tr": "{{3:1:0510}}...Şampiyonlar arasında Hylian bir{{5:0}}\nvai{{5:0}} olduğunu hiç duymamıştım."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:080E}}Wait a moment...{{5:1}} You're a voe!",
+      "tr": "{{3:1:080E}}Bir dakika...{{5:1}} Sen bir voe'sun!"
+    },
+    {
+      "label": "Npc_oasis003_Ready_011",
+      "en": "{{3:1:0009}}A voe within our walls is a great crime.{{5:0}}\nBut a voe who is a {{0:3:0200}}Champion{{0:3:FFFF}}...\n\nWell, we'd never mistreat a friend of\n{{0:3:0200}}Lady Urbosa{{0:3:FFFF}}.{{5:1}} And if you're here to help\nus with {{0:3:0200}}Naboris{{0:3:FFFF}}, then we are allies.",
+      "tr": "{{3:1:0009}}Surlarımızın içinde bir voe olması ağır\nbir suçtur.{{5:0}} Ama {{0:3:0200}}Şampiyon{{0:3:FFFF}} olan bir\nvoe...\n{{0:3:0200}}Leydi Urbosa'nın{{0:3:FFFF}} bir dostuna asla kötü\ndavranmayız.{{5:1}} Eğer {{0:3:0200}}Naboris{{0:3:FFFF}} konusunda\nbize yardıma geldiysen, müttefikiz."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}But, Lady Riju!{{5:1}} Do those same stories\nnot also say that the Hylian Champion\ncarried a {{0:3:0000}}legendary sword{{0:3:FFFF}}?\nI see no such weapon in this person's\ncare.",
+      "tr": "{{3:1:0000}}Ama Leydi Riju!{{5:1}} Aynı hikayeler, o\nHylian Şampiyonun {{0:3:0000}}efsanevi bir kılıç{{0:3:FFFF}}\ntaşıdığını söylemiyor mu?\nBu kişinin yanında öyle bir silah\ngörmüyorum."
+    },
+    {
+      "label": "Npc_oasis003_Ready_004",
+      "en": "{{3:1:0B10}}What of the device on this one's hip?{{5:0}}\nIt appears to be a precious relic of the\nSheikah.\nI can't imagine they would give\nsomething so valuable to a simple\ndrifter—can you?",
+      "tr": "{{3:1:0B10}}Ya belindeki o aygıt?{{5:0}} Sheikahların\nçok değerli bir yadigarına benziyor.\n\nBöyle kıymetli bir şeyi sıradan bir\ngezgine vereceklerini sanmıyorum,\nsence de öyle değil mi?"
+    },
+    {
+      "label": "Npc_oasis003_Ready_006",
+      "en": "{{3:1:0B00}}They do indeed...{{5:0}} If I recall correctly, it\nwas called the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}. \nThe Princess of Hyrule supposedly hid it\naway in {{0:3:0200}}a forest somewhere{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Öyle derler...{{5:0}} Yanlış hatırlamıyorsam\nadı {{0:3:0000}}karanlığı mühürleyen kılıçtı{{0:3:FFFF}}.\n\nHyrule Prensesi'nin onu {{0:3:0200}}bir ormana{{0:3:FFFF}}\nsakladığı söylenir."
+    },
+    {
+      "label": "Npc_oasis003_Ready_017",
+      "en": "{{3:1:0B00}}What of the device on this one's hip?{{5:0}}\nIt appears to be a precious relic of the\nSheikah.\nI can't imagine they would give\nsomething so valuable to a simple\ndrifter—can you?",
+      "tr": "{{3:1:0B00}}Ya belindeki o aygıt?{{5:0}} Sheikahların\nçok değerli bir yadigarına benziyor.\n\nBöyle kıymetli bir şeyi sıradan bir\ngezgine vereceklerini sanmıyorum,\nsence de öyle değil mi?"
+    },
+    {
+      "label": "Npc_oasis003_Ready_009",
+      "en": "{{3:1:0B00}}They do indeed...{{5:0}} If I recall correctly, it\nwas called the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}. \nThe Princess of Hyrule supposedly hid it\naway in {{0:3:0200}}the middle of a deep forest{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Öyle derler...{{5:0}} Yanlış hatırlamıyorsam\nadı {{0:3:0000}}karanlığı mühürleyen kılıçtı{{0:3:FFFF}}.\n\nHyrule Prensesi'nin onu {{0:3:0200}}derin bir\normanın ortasına{{0:3:FFFF}} sakladığı söylenir."
+    },
+    {
+      "label": "Npc_oasis003_Ready_015",
+      "en": "{{3:1:0B00}}They do indeed...{{5:0}} If I recall correctly, it\nwas called the {{0:3:0000}}sword that seals the\ndarkness{{0:3:FFFF}}. \nThe Princess of Hyrule supposedly hid it\naway in {{0:3:0000}}the Lost Woods{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Öyle derler...{{5:0}} Yanlış hatırlamıyorsam\nadı {{0:3:0000}}karanlığı mühürleyen kılıçtı{{0:3:FFFF}}.\n\nHyrule Prensesi'nin onu {{0:3:0000}}Kayıp Orman'a{{0:3:FFFF}}\nsakladığı söylenir."
+    },
+    {
+      "label": "Npc_oasis003_Ready_005",
+      "en": "{{3:1:0004}}You saw it on your way to our town.\n\n\n{{0:3:0200}}Divine Beast Vah Naboris{{0:3:FFFF}}, cloaked in\na massive sandstorm, hurling lightning at\nany who dare approach.",
+      "tr": "{{3:1:0004}}Kasabamıza gelirken onu görmüşsündür.\n\n\nDevasa bir kum fırtınasına bürünmüş,\nyaklaşmaya cüret eden herkese yıldırım\nyağdıran {{0:3:0200}}İlahi Canavar Vah Naboris{{0:3:FFFF}}."
+    },
+    {
+      "label": "Npc_oasis003_Ready_018",
+      "en": "{{3:1:0510}}We have to do something to stop it, but\nwe have yet to find any way to appease\nthe {{0:3:0200}}Divine Beast {{0:3:FFFF}}on our own.\n{{3:1:0000}}If you truly are a Champion, perhaps you\nwill be able to enter {{0:3:0200}}Naboris{{0:3:FFFF}} and\ncalm its anger.",
+      "tr": "{{3:1:0510}}Onu durdurmak için bir şey yapmalıyız\nama {{0:3:0200}}İlahi Canavar'ı{{0:3:FFFF}} kendi başımıza\nsakinleştirmenin yolunu bulamadık.\n{{3:1:0000}}Eğer gerçekten bir Şampiyonsan, belki\n{{0:3:0200}}Naboris'in{{0:3:FFFF}} içine girip öfkesini\ndindirebilirsin."
+    },
+    {
+      "label": "Npc_oasis003_Ready_008",
+      "en": "{{3:1:0B00}}Ah, yes... An interesting suggestion.",
+      "tr": "{{3:1:0B00}}Ah, evet... İlginç bir öneri."
+    },
+    {
+      "label": "Npc_oasis003_Ready_013",
+      "en": "{{3:1:0000}}You see, there is only one thing in all of\nHyrule that can withstand the {{0:3:0200}}lightning{{0:3:FFFF}}\nfrom {{0:3:0200}}Naboris{{0:3:FFFF}}.\nThe {{0:3:0000}}Thunder Helm{{0:3:FFFF}}, a family heirloom and\nrelic of the Gerudo.{{5:0}} But as Buliara says,\nit was stolen from us.",
+      "tr": "{{3:1:0000}}Tüm Hyrule'da {{0:3:0200}}Naboris'in{{0:3:FFFF}} {{0:3:0200}}yıldırımlarına{{0:3:FFFF}}\ndayanabilecek tek bir şey vardır.\n\nAile yadigarımız ve Gerudoların kutsal\nemaneti {{0:3:0000}}Yıldırım Miğferi{{0:3:FFFF}}.{{5:0}} Ama\nBuliara'nın dediği gibi, bizden çalındı."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}Lady Riju! I don't see how you can trust\na complete stranger with something as\nimportant as this task.",
+      "tr": "{{3:1:0B00}}Leydi Riju! Böylesine önemli bir görevde\nhiç tanımadığımız bir yabancıya nasıl\ngüvenirsiniz, aklım almıyor."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Perhaps if this person were first to prove\nhis worth by recovering your stolen\nThunder Helm...",
+      "tr": "{{3:1:0000}}Belki bu kişi önce çalınan Yıldırım\nMiğferi'nizi geri getirerek kendini\nkanıtlamalı..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}You needn't worry, Lady Riju.{{5:1}} If he truly\nis a Champion, this should be an easy\ntask for him.",
+      "tr": "{{3:1:0000}}Merak etmeyin, Leydi Riju.{{5:1}} Gerçekten\nbir Şampiyonsa, bu onun için çocuk\noyuncağı olmalı."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}Our soldiers can tell you all you need to\nknow about the thieves who stole Lady\nRiju's heirloom.",
+      "tr": "{{3:1:0004}}Askerlerimiz, Leydi Riju'nun yadigarını\nçalan hırsızlar hakkında bilmen gereken\nher şeyi anlatabilir."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Head through this arch. It will lead you\nto the barracks.{{5:2}} Then, seek out {{0:3:0200}}Captain\nTeake{{0:3:FFFF}}, and ask for a full report.",
+      "tr": "{{3:1:0000}}Bu kemerden geç. Seni kışlaya çıkarır.\n{{5:2}}Orada {{0:3:0200}}Yüzbaşı Teake'i{{0:3:FFFF}} bul ve\nayrıntılı rapor iste."
+    },
+    {
+      "label": "Npc_oasis003_Ready_010",
+      "en": "{{3:1:0B00}}Without my heirloom, you'll never be\nable to approach {{0:3:0200}}Naboris{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Yadigarım olmadan {{0:3:0200}}Naboris'e{{0:3:FFFF}} asla\nyaklaşamazsın."
+    },
+    {
+      "label": "Npc_oasis003_Ready_014",
+      "en": "{{3:1:0709}}Heh, you know...{{5:0}}",
+      "tr": "{{3:1:0709}}Heh, biliyor musun...{{5:0}}"
+    },
+    {
+      "label": "Npc_oasis003_Ready_016",
+      "en": "I take heart in having such a rare visitor\nas yourself.{{5:0}} {{0:3:0200}}Lady Urbosa{{0:3:FFFF}} must be\nlooking out for us.",
+      "tr": "Senin gibi nadir bir konuğun gelişi bana\numut veriyor.{{5:0}} {{0:3:0200}}Leydi Urbosa{{0:3:FFFF}} bizi\nkoruyor olmalı."
+    },
+    {
+      "label": "Npc_oasis024_Ready_001",
+      "en": "{{4:1:05CD}}Sound the alarm! A voe has been\ndetected! {{5:0}}Capture him at once!",
+      "tr": "{{4:1:05CD}}Alarm verin! İçeride bir voe var!\n{{5:0}}Derhal yakalayın!"
+    },
+    {
+      "label": "Npc_oasis024_Ready_005",
+      "en": "{{3:1:0800}}Voe are forbidden from entering this\ntown. This is Gerudo law. Do you\nunderstand?\nNever come back!",
+      "tr": "{{3:1:0800}}Voe'ların bu kasabaya girmesi yasaktır.\nGerudo kanunu budur. Anladın mı?\n\nBir daha sakın gelme!"
+    },
+    {
+      "label": "Npc_oasis024_Ready_006",
+      "en": "{{3:1:0800}}You again...{{5:2}} How many times must I tell\nyou—voe are not allowed within the\ntown walls!\nYou understand that you're a voe, right?{{5:0}}\nDo NOT return!",
+      "tr": "{{3:1:0800}}Yine mi sen...{{5:2}} Kaç kere söyleyeceğim,\nvoe'lar kasaba surlarından içeri\ngiremez!\nSenin bir voe olduğunu biliyorsun,\ndeğil mi?{{5:0}} Sakın bir daha GELME!"
+    },
+    {
+      "label": "Npc_oasis024_Ready_007",
+      "en": "{{3:1:0800}}Why, you pesky little... When will you\nlearn? {{5:1}}No voe are allowed within the\ntown! It's a rule of the Gerudo!\nDo not come back here! {{5:0}}Not ever!",
+      "tr": "{{3:1:0800}}Seni baş belası... Ne zaman akıllanacaksın?\n{{5:1}}Kasabaya voe giremez! Bu bir Gerudo\nkuralıdır!\nBir daha buraya gelme! {{5:0}}Asla!"
+    },
+    {
+      "label": "Npc_oasis003_GetBack_001",
+      "en": "{{3:1:0900}}I can't believe my {{0:3:0200}}heirloom {{0:3:FFFF}}was stolen!\n{{5:0}}This is probably the most discouraging\nevent this town has ever seen...\nI believe that Lady Urbosa and our other\nancestors must be looking down on us\nwith such shame right now.\nI wonder if my people can tell just how\npowerless their young ruler truly is...",
+      "tr": "{{3:1:0900}}{{0:3:0200}}Yadigarımın{{0:3:FFFF}} çalındığına inanamıyorum!\n{{5:0}}Bu kasabanın gördüğü en moral bozucu\nolay olsa gerek...\nLeydi Urbosa ve diğer atalarımız şimdi\nbize utançla bakıyor olmalı.\n\nHalkım genç şeflerinin aslında ne kadar\nçaresiz olduğunu fark ediyor mudur acaba..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_002",
+      "en": "{{3:1:0001}}My lady, do not take this crisis so\npersonally!\n\nThis failure rests entirely on myself and\non the soldiers tasked with protecting\nthe heirloom.\n{{3:1:0801}}If only I'd been more vigilant...",
+      "tr": "{{3:1:0001}}Leydim, bu krizi bu kadar şahsi\nalmayın!\n\nBu başarısızlık tamamen bana ve\nyadigarı korumakla görevli askerlere ait.\n\n{{3:1:0801}}Keşke daha tetikte olsaydım..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_003",
+      "en": "{{3:1:0900}}You needn't beat yourself up in my\nstead, Buliara... ",
+      "tr": "{{3:1:0900}}Benim yerime kendini hırpalamana gerek\nyok, Buliara..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_109",
+      "en": "{{3:1:0109}}I've been waiting for you...\n\n\n{{3:1:0000}}Oh, you needn't say a word.\n\n\nAs the chief of the Gerudo, I can sense\nthe power of the heirloom flowing from\nyou. I know that you've succeeded!",
+      "tr": "{{3:1:0109}}Seni bekliyordum...\n\n\n{{3:1:0000}}Tek kelime etmene gerek yok.\n\n\nGerudo şefi olarak yadigarın gücünün\nsenden yayıldığını hissedebiliyorum.\nBaşardığını biliyorum!"
+    },
+    {
+      "label": "Npc_oasis003_GetBack_101",
+      "en": "{{3:1:0000}}I am, as you have no doubt noticed,\nstill but a child.\n\n{{3:1:0B00}}The people look on me with nothing\nbut warmth in their eyes, but even this\nbrings me some pain, I must admit...\nI've tried so hard to be worthy of their\nlove, to be a worthy chief...and to prove\nto myself that I was worthy, too.\nWhen my family heirloom was stolen,\nI felt as though a shadow had fallen\nover me...",
+      "tr": "{{3:1:0000}}Senin de fark ettiğin gibi, ben hala\nbir çocuğum.\n\n{{3:1:0B00}}Halkım bana hep sevgi dolu gözlerle\nbakıyor ama itiraf etmeliyim ki bu bile\nbazen canımı acıtıyor...\nOnların sevgisine layık, iyi bir şef\nolmak ve bunu kendime de kanıtlamak\niçin çok çabaladım.\nAile yadigarım çalındığında üzerime\nkara bir gölge çökmüş gibi hissettim..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_118",
+      "en": "{{3:1:0000}}Yes, your arrival in the midst of all of this\nmust be the work of Lady Urbosa...\n\n{{3:1:0000}}Now, please give me the helm.",
+      "tr": "{{3:1:0000}}Evet, tam da böyle bir anda çıkıp\ngelmen Leydi Urbosa'nın işi olmalı...\n\n{{3:1:0000}}Şimdi, lütfen miğferi bana ver."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_103",
+      "en": "{{3:1:0001}}{{0:2:5000}}Um. How do I look?{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:5000}}Şey. Nasıl görünüyorum?{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis003_GetBack_117",
+      "en": "{{3:1:0013}}What's wrong? You're just staring...{{5:2}}\nAnyway, what matters now is...",
+      "tr": "{{3:1:0013}}Ne oldu? Öylece bakakaldın...{{5:2}}\nNeyse, asıl önemli olan..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_102",
+      "en": "{{3:1:0000}}How...{{5:0}}how is it?! \nDo I look all right?{{1:4:210022000002}}",
+      "tr": "{{3:1:0000}}Nasıl...{{5:0}} nasıl olmuş?!\nİyi görünüyor muyum?{{1:4:210022000002}}"
+    },
+    {
+      "label": "0033",
+      "en": "It looks good!",
+      "tr": "Çok yakıştı!"
+    },
+    {
+      "label": "0034",
+      "en": "It's a tad big...",
+      "tr": "Biraz büyük sanki..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_105",
+      "en": "{{3:1:0701}}I see...",
+      "tr": "{{3:1:0701}}Öyle mi..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_114",
+      "en": "{{3:1:0000}}...",
+      "tr": "{{3:1:0000}}..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_115",
+      "en": "{{3:1:0900}}...You don't say.",
+      "tr": "{{3:1:0900}}...Sahi mi."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_106",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}The threat {{0:3:0200}}Divine Beast Vah Naboris{{0:3:FFFF}}\nposes has only grown since we began\nsearching for the heirloom.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0200}}İlahi Canavar Vah Naboris'in{{0:3:FFFF}} oluşturduğu\ntehdit, biz yadigarı aramaya başladığımızdan\nberi daha da büyüdü."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_112",
+      "en": "{{3:1:0000}}I believe that Gerudo Town itself may\nbe in danger before too long...\n\nAs chief, and as a Gerudo, I must find\nsome way to stop that thing before it\nthreatens my people. Will you help me?{{1:4:7A007B000001}}",
+      "tr": "{{3:1:0000}}Çok geçmeden Gerudo Kasabası'nın da\ntehlikeye gireceğini düşünüyorum...\n\nBir şef ve bir Gerudo olarak, halkıma\nzarar vermeden onu durdurmanın bir\nyolunu bulmalıyım. Bana yardım eder misin?{{1:4:7A007B000001}}"
+    },
+    {
+      "label": "0122",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0123",
+      "en": "Er... Not right now...",
+      "tr": "Şey... Şimdi değil..."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_104",
+      "en": "{{3:1:0709}}Heheh, who would have thought that,\njust before such a momentous battle...\n\nhearing a simple, confident pledge of\nsupport from you would be what puts\nme at ease?\n{{3:1:0000}}I'll head out now. Let's meet up at the\n{{0:3:0000}}lookout post{{0:3:FFFF}} {{0:3:0200}}south of town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0709}}Heheh, böylesine büyük bir savaşın\neşığinde...\n\nsenden gelen basit ve kendinden emin\nbir destek sözünün içimi bu kadar\nrahatlatacağı kimin aklına gelirdi?\n{{3:1:0000}}Ben şimdiden çıkıyorum. {{0:3:0200}}Kasabanın\ngüneyindeki{{0:3:FFFF}} {{0:3:0000}}gözetleme kulesinde{{0:3:FFFF}} buluşalım."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_111",
+      "en": "{{3:1:0018}}Hah... I suppose that even a Champion\nsuch as yourself must need some time to\nprepare for such a battle.\nI will go on ahead. Once you have\nsteeled yourself, meet me at the \n{{0:3:0000}}lookout post{{0:3:FFFF}} {{0:3:0200}}south of town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0018}}Hah... Sanırım senin gibi bir Şampiyon\nbile böyle bir savaş öncesi hazırlanmak\niçin zamana ihtiyaç duyar.\nBen önden gidiyorum. Kendini hazır\nhissettiğinde {{0:3:0200}}kasabanın güneyindeki{{0:3:FFFF}}\n{{0:3:0000}}gözetleme kulesinde{{0:3:FFFF}} buluşalım."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_108",
+      "en": "{{3:1:0000}}There's only one way to get close to\n{{0:3:0200}}Naboris{{0:3:FFFF}}, and that's with the help of\na {{0:3:0200}}sand seal{{0:3:FFFF}}.\nThe {{0:3:0000}}lookout post{{0:3:FFFF}} isn't too far from town,\nbut you should take a {{0:3:0200}}sand seal {{0:3:FFFF}}there.\nYou can get some practice in that way.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Naboris'e{{0:3:FFFF}} yaklaşmanın tek yolu var,\no da bir {{0:3:0200}}kum foku{{0:3:FFFF}} kullanmak.\n\n{{0:3:0000}}Gözetleme kulesi{{0:3:FFFF}} kasabadan pek uzak\ndeğil ama oraya {{0:3:0200}}kum fokuyla{{0:3:FFFF}} gitmelisin.\nBöylece biraz pratik de yapmış olursun."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_107",
+      "en": "{{3:1:0000}}I'll be there waiting for you with my\nfavorite sand seal, Patricia.",
+      "tr": "{{3:1:0000}}En sevdiğim kum foku Patricia ile\norada seni bekliyor olacağım."
+    },
+    {
+      "label": "Npc_oasis003_GetBack_113",
+      "en": "{{3:1:0010}}Still...{{5:2}} It really is a little big...",
+      "tr": "{{3:1:0010}}Yine de...{{5:2}} Gerçekten biraz büyük..."
+    },
+    {
+      "label": "Npc_oasis007_GetBack_001",
+      "en": "{{3:1:0002}}What's wrong? If you truly are the\nChampion of legend, recovering the\nchief's heirloom should be simple.",
+      "tr": "{{3:1:0002}}Ne oldu? Gerçekten efsanevi Şampiyonsan,\nşefin yadigarını geri almak senin için\nkolay olmalı."
+    },
+    {
+      "label": "Npc_oasis007_GetBack_002",
+      "en": "{{3:1:0000}}If you want to know more about the\nthieves, then you should speak to\n{{0:3:0200}}Captain Teake{{0:3:FFFF}}.\nJust head down those stairs.",
+      "tr": "{{3:1:0000}}Hırsızlar hakkında daha fazla bilgi\nistiyorsan {{0:3:0200}}Yüzbaşı Teake{{0:3:FFFF}} ile\nkonuşmalısın.\nŞu merdivenlerden inmen yeterli."
+    },
+    {
+      "label": "Npc_oasis007_GetBack_003",
+      "en": "{{3:1:0609}}Use this chance to show us what you're\ncapable of!",
+      "tr": "{{3:1:0609}}Bu fırsatı kullanıp neler yapabildiğini\ngöster bize!"
+    },
+    {
+      "label": "Npc_oasis007_GetBack_101",
+      "en": "{{3:1:0002}}If you are looking for {{0:3:0200}}Lady Riju{{0:3:FFFF}}, she's\non the {{0:3:0000}}second floor{{0:3:FFFF}}.\n\nNormally people aren't allowed into\nher sleeping quarters, but she has given\nyou permission it seems...\n{{3:1:0800}}Be on your best manners. If she deems\nyou to be a disturbance to her, it will not\nend well for you!",
+      "tr": "{{3:1:0002}}{{0:3:0200}}Leydi Riju'yu{{0:3:FFFF}} arıyorsan, {{0:3:0000}}ikinci katta{{0:3:FFFF}}.\n\n\nNormalde yatak odasına kimsenin\ngirmesine izin verilmez ama sana izin\nvermiş anlaşılan...\n{{3:1:0800}}Edebini takın. Seni rahatsız edici\nbulursa sonun pek hayırlı olmaz!"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_001",
+      "en": "{{3:1:0004}}Our captain has instructed me to\ncooperate with you on this, but our info\nisn't entirely complete...{{1:5:1E001F0020000002}}",
+      "tr": "{{3:1:0004}}Yüzbaşımız bu konuda seninle işbirliği\nyapmamı emretti ama elimizdeki bilgiler\ntam değil...{{1:5:1E001F0020000002}}"
+    },
+    {
+      "label": "0030",
+      "en": "About the thieves...",
+      "tr": "Hırsızlar hakkında..."
+    },
+    {
+      "label": "0031",
+      "en": "Where's the hideout?",
+      "tr": "Sığınak nerede?"
+    },
+    {
+      "label": "0032",
+      "en": "That's all.",
+      "tr": "Hepsi bu kadar."
+    },
+    {
+      "label": "Npc_oasis042_GetBack_004",
+      "en": "{{3:1:0004}}These thieves are highly skilled in both\nstealth and disguise. They refer to\nthemselves as the Yiga.\nThey slipped into town in the dark of\nnight, stole the chief's heirloom, and\nvanished like smoke in the wind.\n{{3:1:0B00}}We believe them to be descendants of\nthe Sheikah tribe that splintered and\nturned to villainy.\nBut why would they want to steal the\n{{0:3:0200}}Thunder Helm{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}Bu hırsızlar hem gizlilik hem de kılık\ndeğiştirme konusunda çok ustalar.\nKendilerine Yiga diyorlar.\nGece karanlığında kasabaya sızıp şefin\nyadigarını çaldılar ve rüzgardaki duman\ngibi yok oldular.\n{{3:1:0B00}}Sheikah kabilesinden kopup kötülüğe\nyönelenlerin soyundan geldiklerine\ninanıyoruz.\nAma {{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} neden çalmak\nistesinler ki?"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_008",
+      "en": "{{3:1:0004}}These thieves are highly skilled in both\nstealth and disguise. They refer to\nthemselves as the Yiga.\nThey slipped into town in the dark of\nnight, stole the chief's heirloom, and\nvanished like smoke in the wind.\n{{3:1:0B00}}We believe them to be descendants of\nthe Sheikah tribe that splintered and\nturned to villainy.\nBut why would they want to steal the\n{{0:3:0200}}Thunder Helm{{0:3:FFFF}}?{{1:4:1F0020000001}}",
+      "tr": "{{3:1:0004}}Bu hırsızlar hem gizlilik hem de kılık\ndeğiştirme konusunda çok ustalar.\nKendilerine Yiga diyorlar.\nGece karanlığında kasabaya sızıp şefin\nyadigarını çaldılar ve rüzgardaki duman\ngibi yok oldular.\n{{3:1:0B00}}Sheikah kabilesinden kopup kötülüğe\nyönelenlerin soyundan geldiklerine\ninanıyoruz.\nAma {{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} neden çalmak\nistesinler ki?{{1:4:1F0020000001}}"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_005",
+      "en": "{{3:1:0B00}}We know that the thieves' hideout is in\n{{0:3:0000}}Karusa Valley{{0:3:FFFF}}. The path through the\nvalley is very difficult...\n{{3:1:0000}}Despite repeated attempts to infiltrate\nthe hideout, we haven't yet managed to\nset foot inside.\nPainful though it is to admit, it seems\npossible that some other group of\ndesert dwellers has bested us.{{1:4:1E0020000001}}",
+      "tr": "{{3:1:0B00}}Hırsızların sığınağının {{0:3:0000}}Karusa Vadisi'nde{{0:3:FFFF}}\nolduğunu biliyoruz. Vadiden geçen yol\nçok çetindir...\n{{3:1:0000}}Sığınağa defalarca sızmaya çalıştık\nama henüz içeri adım atamadık.\n\nİtiraf etmek acı olsa da başka bir çöl\ntopluluğu bizi alt etmiş gibi görünüyor.{{1:4:1E0020000001}}"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_009",
+      "en": "{{3:1:0B00}}We know that the thieves' hideout is in\n{{0:3:0000}}Karusa Valley{{0:3:FFFF}}. The path through the\nvalley is very difficult...\n{{3:1:0000}}Despite repeated attempts to infiltrate\nthe hideout, we haven't yet managed to\nset foot inside.\nPainful though it is to admit, it seems\npossible that some other group of\ndesert dwellers has bested us.",
+      "tr": "{{3:1:0B00}}Hırsızların sığınağının {{0:3:0000}}Karusa Vadisi'nde{{0:3:FFFF}}\nolduğunu biliyoruz. Vadiden geçen yol\nçok çetindir...\n{{3:1:0000}}Sığınağa defalarca sızmaya çalıştık\nama henüz içeri adım atamadık.\n\nİtiraf etmek acı olsa da başka bir çöl\ntopluluğu bizi alt etmiş gibi görünüyor."
+    },
+    {
+      "label": "Npc_oasis042_GetBack_006",
+      "en": "{{3:1:0000}}We're continuing our investigation\nthrough the heat of day and the cold of\nnight. So far, we know...{{1:5:1E001F0020000002}}",
+      "tr": "{{3:1:0000}}Gündüzün sıcağında, gecenin soğuğunda\nsoruşturmamızı sürdürüyoruz. Şu ana\nkadar bildiklerimiz...{{1:5:1E001F0020000002}}"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_007",
+      "en": "{{3:1:0004}}Ask the {{0:3:0200}}guard at the northwest gate{{0:3:FFFF}} to\npoint you toward the hideout.\n\nThe {{0:3:0200}}northwest gate{{0:3:FFFF}} is on the left as you\nexit these barracks.\n\nI'd walk you over there if I could, but\nthere is always trouble to deal with\nhere...\n{{3:1:0900}}Sometimes, I don't even know which\ncrisis to deal with first...",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kuzeybatı kapısındaki muhafızdan{{0:3:FFFF}} sana\nsığınağın yönünü göstermesini iste.\n\n{{0:3:0200}}Kuzeybatı kapısı{{0:3:FFFF}} bu kışladan çıkınca\nsoldadır.\n\nElimde olsa seni ben götürürdüm ama\nburada uğraşacak dert hiç bitmiyor...\n\n{{3:1:0900}}Bazen hangi krizle önce ilgileneceğimi\nbilemiyorum..."
+    },
+    {
+      "label": "Npc_oasis042_GetBack_201",
+      "en": "{{3:1:0013}}Hey, I haven't seen Barta. Where's she\ngone off to?",
+      "tr": "{{3:1:0013}}Hey, Barta'yı gören var mı? Nereye\ngitti o?"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_202",
+      "en": "{{3:1:0004}}She said she was going to scout the\nthieves' hideout, but then she left\nbefore we could say anything.\n{{3:1:0910}}Now that I think about it, she's been\ngone for two days. I wonder what\nhappened to her...",
+      "tr": "{{3:1:0004}}Hırsızların sığınağını gözetlemeye\ngideceğini söyledi, sonra biz bir şey\ndiyemeden çıkıp gitti.\n{{3:1:0910}}Şimdi düşündüm de iki gündür ortada\nyok. Başına ne geldi acaba..."
+    },
+    {
+      "label": "Npc_oasis042_GetBack_203",
+      "en": "{{3:1:0814}}{{0:2:7D00}}You—{{5:0}} Are you serious?!{{0:2:6400}}\n\n\n{{3:1:0000}}Why did you let her go by herself?!\nAnd why did you wait two days to\nreport this?!",
+      "tr": "{{3:1:0814}}{{0:2:7D00}}Sen...{{5:0}} Ciddi misin?!{{0:2:6400}}\n\n\n{{3:1:0000}}Tek başına gitmesine nasıl izin verdin?!\nHem bunu bildirmek için neden iki gün\nbekledin?!"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_204",
+      "en": "{{3:1:0904}}I'm—{{5:0}} I apologize... She said she just\nwanted to check it out and would be\ncareful, so I thought...",
+      "tr": "{{3:1:0904}}Ben...{{5:0}} Özür dilerim... Sadece şöyle bir\nbakıp geleceğim, dikkatli olurum deyince\nben de sandım ki..."
+    },
+    {
+      "label": "Npc_oasis042_GetBack_205",
+      "en": "{{3:1:0810}}Uuugghhh. As if we aren't busy enough\nsearching for the chief's heirloom, now\nwe have to find {{0:3:0200}}Barta{{0:3:FFFF}} too...\n{{3:1:0900}}If the captain hears about this fiasco,\nshe'll punish us for sure! Probably 100\nlaps around Gerudo Desert...again.",
+      "tr": "{{3:1:0810}}Offf! Şefin yadigarını aramak yetmezmiş\ngibi şimdi bir de {{0:3:0200}}Barta'yı{{0:3:FFFF}} bulmamız\ngerekecek...\n{{3:1:0900}}Yüzbaşı bu fiyaskoyu duyarsa bizi\nkesin cezalandırır! Muhtemelen Gerudo\nÇölü'nde 100 tur... hem de yine."
+    },
+    {
+      "label": "Npc_oasis042_GetBack_206",
+      "en": "{{3:1:0004}}Oh... Oh, no. What should we do?",
+      "tr": "{{3:1:0004}}Eyvah... Eyvahlar olsun. Ne yapacağız?"
+    },
+    {
+      "label": "Npc_oasis042_GetBack_207",
+      "en": "{{0:2:7D00}}{{3:1:0800}}I'm thinking about it!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}Düşünüyorum işte!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis004_GetBack_001",
+      "en": "{{3:1:0413}}Hey, what are you doing here?{{5:0}} This is\nthe hideout of those Yiga thieves who\nstole the {{0:3:0000}}Thunder Helm{{0:3:FFFF}}...\nIf they spot you, they'll {{0:3:0000}}call their friends{{0:3:FFFF}}\nfor sure. There's no way you can take\nthem all on.\n{{3:1:0B0C}}If only you had some way of distracting\nthem...but I don't know how.\n\nAll I ever see them do is patrol and eat\n{{0:3:0000}}bananas{{0:3:FFFF}}.{{5:0}} I haven't seen anything else\nthat you could exploit as a weakness.\n{{3:1:0000}}Listen, this place is dangerous.{{5:1}}\nYou should get out of here while you\ncan. I can take care of myself.",
+      "tr": "{{3:1:0413}}Hey, senin burada ne işin var?{{5:0}} Burası\n{{0:3:0000}}Yıldırım Miğferi'ni{{0:3:FFFF}} çalan Yiga\nhırsızlarının sığınağı...\nSeni görürlerse kesin {{0:3:0000}}arkadaşlarını\nçağırırlar{{0:3:FFFF}}. Hepsiyle birden başa\nçıkamazsın.\n{{3:1:0B0C}}Keşke dikkatlerini dağıtmanın bir yolu\nolsaydı... ama nasıl olur bilmiyorum.\n\nTek yaptıkları devriye gezip {{0:3:0000}}muz{{0:3:FFFF}}\nyemek.{{5:0}} Zayıf noktası sayılabilecek\nbaşka bir şeylerini görmedim.\n{{3:1:0000}}Bak, burası tehlikeli.{{5:1}} Fırsatın varken\nkaç buradan. Ben başımın çaresine\nbakarım."
+    },
+    {
+      "label": "Npc_oasis004_GetBack_004",
+      "en": "{{3:1:0413}}Why haven't you escaped yet?\n\n\nIf anyone spots you, they'll {{0:3:0000}}call their\nfriends {{0:3:FFFF}}for sure. There's no way you can\ntake them all on.\n{{3:1:0B0C}}All I ever see them do is patrol and eat\n{{0:3:0000}}bananas{{0:3:FFFF}}.{{5:0}} I haven't seen anything else\nthat you could exploit as a weakness.\nLike I said, this place is dangerous.{{5:1}}\n{{3:1:0000}}You should get out of here while you\ncan. I can take care of myself.",
+      "tr": "{{3:1:0413}}Hala neden kaçmadın?\n\n\nSeni biri görürse kesin {{0:3:0000}}arkadaşlarını\nçağırır{{0:3:FFFF}}. Hepsiyle birden başa\nçıkamazsın.\n{{3:1:0B0C}}Tek yaptıkları devriye gezip {{0:3:0000}}muz{{0:3:FFFF}}\nyemek.{{5:0}} Zayıf noktası sayılabilecek\nbaşka bir şeylerini görmedim.\nDediğim gibi, burası tehlikeli.{{5:1}}\n{{3:1:0000}}Fırsatın varken kaç buradan.\nBen başımın çaresine bakarım."
+    },
+    {
+      "label": "Npc_oasis004_GetBack_Near_001",
+      "en": "Gotta escape somehow...",
+      "tr": "Bir yolunu bulup kaçmalıyım..."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_022",
+      "en": "{{3:1:0004}}Well then... That's what you really look\nlike, huh...\n\n{{3:1:0000}}Hehe... With voe banned from town, it's\nnot very common for me to see someone\nlike you.",
+      "tr": "{{3:1:0004}}Demek... gerçek halin böyleymiş...\n\n\n{{3:1:0000}}Hehe... Kasabaya voe girmesi yasak\nolduğu için senin gibileri görmek pek\nnasip olmuyor."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_001",
+      "en": "{{3:1:0018}}What a sight. {{0:3:0000}}Divine Beast Vah Naboris{{0:3:FFFF}}\nis pretty intimidating...\n\nIf we want to get close enough to that\nthing, we'll need to use {{0:3:0200}}sand seals{{0:3:FFFF}}...\nAre you ready?{{1:4:640065000001}}",
+      "tr": "{{3:1:0018}}Ne manzara ama. {{0:3:0000}}İlahi Canavar Vah\nNaboris{{0:3:FFFF}} gerçekten ürkütücü...\n\nOna yeterince yaklaşmak için {{0:3:0200}}kum fokları{{0:3:FFFF}}\nkullanmamız gerekecek...\nHazır mısın?{{1:4:640065000001}}"
+    },
+    {
+      "label": "0100",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0101",
+      "en": "Give me some time...",
+      "tr": "Bana biraz zaman ver..."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_002",
+      "en": "{{3:1:0010}}I can't do this all on my own, so I'll wait\nuntil you're sure you're ready.",
+      "tr": "{{3:1:0010}}Bunu tek başıma yapamam, o yüzden\nhazır olana kadar bekleyeceğim."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_003",
+      "en": "{{3:1:0700}}Feeling confident? Good. Let's get\ngoing, then!",
+      "tr": "{{3:1:0700}}Kendinden emin misin? Güzel.\nHadi gidelim o zaman!"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_004",
+      "en": "{{3:1:0000}}First, we'll use the {{0:3:0200}}sand seals {{0:3:FFFF}}to get in\nreally close to that thing. I'll take the\nlead.\nI'm counting on you to {{0:3:0200}}shoot{{0:3:FFFF}} at its feet\nwith {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\n\nNaboris draws energy from the\nground to keep moving.{{5:0}} If you damage\nthe feet, I think you can stop it.\nThose lightning strikes, though...{{5:0}}\nGetting hit even once could prove fatal.",
+      "tr": "{{3:1:0000}}Önce {{0:3:0200}}kum foklarıyla{{0:3:FFFF}} ona iyice\nyaklaşacağız. Önden ben gideceğim.\n\nAyaklarına {{0:3:0200}}bomba oklarıyla{{0:3:FFFF}} {{0:3:0200}}ateş etmen{{0:3:FFFF}}\niçin sana güveniyorum.\n\nNaboris hareket etmek için yerden enerji\nçekiyor.{{5:0}} Ayaklarına hasar verirsen onu\ndurdurabilirsin diye düşünüyorum.\nAma o yıldırımlar...{{5:0}} Bir tanesine bile\nyakalanmak ölümcül olabilir."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_006",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Thunder Helm{{0:3:FFFF}} can repel the\nlightning strikes, protecting me\nfrom harm.\n{{4:1:0FCD}}But it can also shield a limited area\naround me...\n\n{{3:1:0000}}You'll have to stay close if you don't\nwant to be shocked.\n\n{{3:1:0B00}}And listen...{{5:1}} If you're too injured to keep\nfighting, promise me {{0:3:0000}}you'll retreat here,\nto the lookout post{{0:3:FFFF}}.\nDon't do anything reckless under any\ncircumstances.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}} yıldırımları savuşturup\nbeni koruyabiliyor.\n\n{{4:1:0FCD}}Ama çevremdeki sınırlı bir alanı da\nkoruma altına alabiliyor...\n\n{{3:1:0000}}Çarpılmak istemiyorsan bana yakın\ndurmalısın.\n\n{{3:1:0B00}}Ve dinle...{{5:1}} Savaşamayacak kadar\nyaralanırsan {{0:3:0000}}buraya, gözetleme kulesine\ngeri çekileceğine{{0:3:FFFF}} söz ver.\nNe olursa olsun pervasızca davranma."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_024",
+      "en": "{{3:1:0000}}Here are some Gerudo {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\nThere aren't many, so be sure to put\nthem to good use.",
+      "tr": "{{3:1:0000}}Al, bunlar Gerudo {{0:3:0200}}bomba okları{{0:3:FFFF}}.\nÇok fazla yok, o yüzden iyi değerlendir."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_025",
+      "en": "{{3:1:000E}}Hang on a second...{{0:3:0200}}{{0:3:FFFF}}\n\n\nYou don't have a lot of {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\nAre you really planning on going out\nlike that?\nI haven't got any on me to give to you...\n\n\n{{3:1:0000}}You can buy {{0:3:0200}}bomb arrows {{0:3:FFFF}}in town. I\nthink it'd be a good idea to stock up a\nbit before this fight...",
+      "tr": "{{3:1:000E}}Bir saniye...{{0:3:0200}}{{0:3:FFFF}}\n\n\nFazla {{0:3:0200}}bomba okun{{0:3:FFFF}} yok. Gerçekten bu\nhalde mi çıkmayı planlıyorsun?\n\nYanımda sana verebileceğim başka yok...\n\n\n{{3:1:0000}}Kasabadan {{0:3:0200}}bomba oku{{0:3:FFFF}} alabilirsin.\nBu savaştan önce biraz stok yapsan\niyi olur..."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_026",
+      "en": "{{3:1:000E}}Hang on a second...{{0:3:0200}}{{0:3:FFFF}}\n\n\nYou don't have a lot of {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\nAre you really planning on going out\nlike that?\nI was hanging on to these as an\nemergency supply. Looks like we\nneeded them!",
+      "tr": "{{3:1:000E}}Bir saniye...{{0:3:0200}}{{0:3:FFFF}}\n\n\nFazla {{0:3:0200}}bomba okun{{0:3:FFFF}} yok. Gerçekten bu\nhalde mi çıkmayı planlıyorsun?\n\nBunları acil durum yedeği olarak\nsaklıyordum. Lazım olacakmış demek!"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_027",
+      "en": "{{3:1:000E}}...Wait.{{5:2}}\n\n\nYou don't have a lot of {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\nAre you really planning on going out\nlike that?\nThese were basically my emergency,\nemergency supply. I entrust them to you,\nbut that really is all I've got!",
+      "tr": "{{3:1:000E}}...Dur.{{5:2}}\n\n\nFazla {{0:3:0200}}bomba okun{{0:3:FFFF}} yok. Gerçekten bu\nhalde mi çıkmayı planlıyorsun?\n\nBunlar acil durumun da acil durumu için\nyedeğimdi. Sana emanet ediyorum ama\nelimde gerçekten başka kalmadı!"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_023",
+      "en": "{{3:1:0000}}This is the last time I'll ask...{{5:0}}\nAre you ready?{{1:5:660067006A000002}}",
+      "tr": "{{3:1:0000}}Son kez soruyorum...{{5:0}}\nHazır mısın?{{1:5:660067006A000002}}"
+    },
+    {
+      "label": "0102",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0103",
+      "en": "The plan, once more.",
+      "tr": "Planı bir daha anlat."
+    },
+    {
+      "label": "0106",
+      "en": "Um... I... Well...",
+      "tr": "Şey... Ben..."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_007",
+      "en": "{{3:1:0000}}It is of the utmost importance that we\nmake it back unharmed. I can explain the\nplan as many times as you like.",
+      "tr": "{{3:1:0000}}Sağ salim dönmemiz her şeyden önemli.\nPlanı istediğin kadar tekrar\nanlatabilirim."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_008",
+      "en": "{{3:1:0018}}I can't take on this Divine Beast on my\nown, so I'll wait until you're sure\nyou're ready.",
+      "tr": "{{3:1:0018}}Bu İlahi Canavar'la tek başıma başa\nçıkamam, o yüzden hazır olana kadar\nbekleyeceğim."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_010",
+      "en": "{{3:1:0000}}Could you give me a bit of room, just\nfor a moment?",
+      "tr": "{{3:1:0000}}Bana bir anlığına biraz yer açabilir\nmisin?"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_011",
+      "en": "{{3:1:0001}}My name is Riju, descendant of the royal\nline and leader of the Gerudo people!\n\nWith the power of the heirloom passed\ndown in my family, I shall calm the\n{{0:3:0200}}Divine Beast Vah Naboris{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Ben Riju, kraliyet soyunun varisi ve\nGerudo halkının lideri!\n\nAilemden miras kalan bu yadigarın\ngücüyle {{0:3:0200}}İlahi Canavar Vah Naboris'i{{0:3:FFFF}}\nsakinleştireceğim."
+    },
+    {
+      "label": "Npc_oasis003_Strategy_020",
+      "en": "{{3:1:0000}}Ancestors of the Gerudo!\nAnswer my call! Aid me in this task!",
+      "tr": "{{3:1:0000}}Gerudo ataları!\nÇağrıma kulak verin! Bu görevde bana\nyardım edin!"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_012",
+      "en": "{{3:1:010B}}Oh, wow!{{5:1}} I can feel their power coursing\nthrough me!",
+      "tr": "{{3:1:010B}}Vay canına!{{5:1}} Güçlerinin içimde\naktığını hissedebiliyorum!"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_015",
+      "en": "{{3:1:0000}}Let's move!",
+      "tr": "{{3:1:0000}}Hadi gidelim!"
+    },
+    {
+      "label": "Npc_oasis003_Strategy_016",
+      "en": "{{3:1:0000}}{{0:3:0200}}Lady Urbosa{{0:3:FFFF}}...{{5:0}} Please grant Link and me\nyour protection...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Leydi Urbosa{{0:3:FFFF}}...{{5:0}} Lütfen Link'i ve beni\nkoru..."
+    },
+    {
+      "label": "Npc_oasis007_Strategy_001",
+      "en": "{{3:1:0000}}{{0:3:0200}}Lady Riju{{0:3:FFFF}} could tell who you were—what\nyou were capable of—all along.{{3:1:0B00}}\n\nI thought I was a good judge of\ncharacter, {{3:1:0000}}but clearly I still have a ways\nto go.\nLeave the town's defenses to me.\n{{0:3:0200}}{{3:1:0801}}Lady Riju {{0:3:FFFF}}needs you at the {{0:3:0000}}lookout post{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Leydi Riju{{0:3:FFFF}} senin kim olduğunu ve neler\nyapabileceğini en başından beri biliyordu.{{3:1:0B00}}\n\nİnsan sarrafı olduğumu sanırdım {{3:1:0000}}ama\nbelli ki hala öğrenecek çok şeyim var.\n\nKasabanın savunmasını bana bırak.\n{{0:3:0200}}{{3:1:0801}}Leydi Riju{{0:3:FFFF}} seni {{0:3:0000}}gözetleme kulesinde{{0:3:FFFF}}\nbekliyor."
+    },
+    {
+      "label": "Npc_oasis007_Strategy_003",
+      "en": "{{3:1:0000}}Truth be told, I didn't think you'd make it\nback with the helm. {{3:1:0B12}}I can only offer my\napologies for doubting you.\n{{3:1:0000}}I've dedicated my life to protecting Lady\nRiju and the Gerudo people, but against\nthis {{0:3:0200}}Divine Beast{{0:3:FFFF}}...{{5:1}}I'm powerless.\nIt's up to you and {{0:3:0200}}Lady Riju{{0:3:FFFF}}. She's\nwaiting for you at the{{0:3:0000}} lookout post{{0:3:FFFF}}.{{5:1}}\n{{0:3:0200}}{{3:1:0800}}{{0:3:FFFF}}Please take care of her. ",
+      "tr": "{{3:1:0000}}Doğrusunu istersen miğferle geri\ndönebileceğini sanmıyordum. {{3:1:0B12}}Senden\nşüphe ettiğim için özür dilerim.\n{{3:1:0000}}Hayatımı Leydi Riju'yu ve Gerudo halkını\nkorumaya adadım ama bu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}}\nkarşısında...{{5:1}} elim kolum bağlı.\nArtık iş sana ve {{0:3:0200}}Leydi Riju'ya{{0:3:FFFF}} kaldı.\nSeni {{0:3:0000}}gözetleme kulesinde{{0:3:FFFF}} bekliyor.{{5:1}}\n{{0:3:0200}}{{3:1:0800}}{{0:3:FFFF}}Lütfen ona iyi bak."
+    },
+    {
+      "label": "Npc_GerudoDesert001_Strategy_001",
+      "en": "{{3:1:0004}}I'm shocked... Despite what the chief\nsaid, I wasn't expecting someone as...\nshort as you.\nBut the {{0:3:0200}}chief{{0:3:FFFF}} must have her reasons for\nbelieving you can fight the {{0:3:0200}}Divine Beast{{0:3:FFFF}}.\n\nShe's waiting for you at the {{0:3:0000}}top of the\nlookout post{{0:3:FFFF}}. Hurry up.",
+      "tr": "{{3:1:0004}}Şaşırdım... Şefin anlattıklarından\nsonra bu kadar... kısa birini\nbeklemiyordum.\nAma {{0:3:0200}}şefin{{0:3:FFFF}}, {{0:3:0200}}İlahi Canavar'la{{0:3:FFFF}}\nsavaşabileceğine inanmak için kendi\nsebepleri vardır.\nSeni {{0:3:0000}}gözetleme kulesinin tepesinde{{0:3:FFFF}}\nbekliyor. Acele et."
+    },
+    {
+      "label": "Npc_GerudoDesert001_Strategy_002",
+      "en": "{{3:1:0000}}If you're looking for the {{0:3:0200}}chief{{0:3:FFFF}}, she's {{0:3:0000}}up\ntop{{0:3:FFFF}}. Don't make her wait forever.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şefi{{0:3:FFFF}} arıyorsan {{0:3:0000}}yukarıda{{0:3:FFFF}}. Onu fazla\nbekletme."
+    },
+    {
+      "label": "Npc_oasis003_Invasion_001",
+      "en": "{{3:1:0B00}}If we hadn't withdrawn, that could have\nbeen the end for me. {{5:0}}Don't worry, I'm\ndoing fine now.\nHow are you holding up? Don't forget to\nmake sure your {{0:3:0200}}bow{{0:3:FFFF}} isn't damaged and\nthat you've got enough {{0:3:0200}}bomb arrows{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Geri çekilmeseydik benim için yolun\nsonu olabilirdi. {{5:0}}Merak etme, şimdi\niyiyim.\nSen nasılsın? {{0:3:0200}}Yayının{{0:3:FFFF}} sağlam olduğunu\nve yeterince {{0:3:0200}}bomba okun{{0:3:FFFF}} bulunduğunu\nkontrol etmeyi unutma."
+    },
+    {
+      "label": "Npc_oasis003_Invasion_028",
+      "en": "{{3:1:0000}}We're going on the attack again!\nAre you ready?{{1:5:6E006F0070000002}}",
+      "tr": "{{3:1:0000}}Yeniden saldırıya geçiyoruz!\nHazır mısın?{{1:5:6E006F0070000002}}"
+    },
+    {
+      "label": "0110",
+      "en": "I'm ready!",
+      "tr": "Hazırım!"
+    },
+    {
+      "label": "0111",
+      "en": "The strategy, again?",
+      "tr": "Strateji neydi?"
+    },
+    {
+      "label": "0112",
+      "en": "Give me a bit...",
+      "tr": "Biraz bekle..."
+    },
+    {
+      "label": "Npc_oasis003_Invasion_002",
+      "en": "{{3:1:0018}}We can't take on the Divine Beast unless\nwe work together. I'll be right here until\nyou're ready to go.",
+      "tr": "{{3:1:0018}}Birlikte çalışmazsak İlahi Canavar'ı\ndurduramayız. Hazır olana kadar burada\nbekleyeceğim."
+    },
+    {
+      "label": "Npc_oasis003_Invasion_003",
+      "en": "{{3:1:0018}}It is of the utmost importance that we\nmake it back unharmed. I can explain the\nplan as many times as you like.",
+      "tr": "{{3:1:0018}}Sağ salim dönmemiz her şeyden önemli.\nPlanı istediğin kadar tekrar\nanlatabilirim."
+    },
+    {
+      "label": "Npc_oasis003_Invasion_004",
+      "en": "{{3:1:0000}}First, we'll use the {{0:3:0200}}sand seals {{0:3:FFFF}}to get in\nreally close to that thing. I'll take the\nlead.\nI'm counting on you to {{0:3:0200}}shoot{{0:3:FFFF}} at its feet\nwith your {{0:3:0200}}bomb arrows{{0:3:FFFF}}.\n\nNaboris draws energy from the\nground to keep moving.{{5:0}} If you damage\nthe feet, I think you can stop it.\nThose lightning strikes, though...{{5:0}}\nGetting hit even once could prove fatal.\n\n{{3:1:0000}}The Thunder Helm can repel the\nlightning strikes, protecting me\nfrom harm.\n{{3:1:0B11}}It can also shield a limited area around\nme, so you'll have to stay close if you\ndon't want to be shocked.\n{{3:1:0B00}}And listen...{{5:1}} If you're too injured to keep\nfighting, promise me {{0:3:0000}}you'll retreat here,\nto the lookout post{{0:3:FFFF}}.\nDon't do anything reckless under any\ncircumstances.\n\nThis is the last time I will ask...\nAre you ready?{{1:5:6E006F0070000002}}",
+      "tr": "{{3:1:0000}}Önce {{0:3:0200}}kum foklarıyla{{0:3:FFFF}} ona iyice\nyaklaşacağız. Önden ben gideceğim.\n\nAyaklarına {{0:3:0200}}bomba oklarıyla{{0:3:FFFF}} {{0:3:0200}}ateş etmen{{0:3:FFFF}}\niçin sana güveniyorum.\n\nNaboris hareket etmek için yerden enerji\nçekiyor.{{5:0}} Ayaklarına hasar verirsen onu\ndurdurabilirsin diye düşünüyorum.\nAma o yıldırımlar...{{5:0}} Bir tanesine bile\nyakalanmak ölümcül olabilir.\n\n{{3:1:0000}}Yıldırım Miğferi yıldırımları savuşturup\nbeni koruyabiliyor.\n\n{{3:1:0B11}}Çevremdeki sınırlı bir alanı da koruma\naltına alabiliyor, o yüzden çarpılmak\nistemiyorsan bana yakın durmalısın.\n{{3:1:0B00}}Ve dinle...{{5:1}} Savaşamayacak kadar\nyaralanırsan {{0:3:0000}}buraya, gözetleme kulesine\ngeri çekileceğine{{0:3:FFFF}} söz ver.\nNe olursa olsun pervasızca davranma.\n\n\nSon kez soruyorum...\nHazır mısın?{{1:5:6E006F0070000002}}"
+    },
+    {
+      "label": "Npc_oasis003_Invasion_005",
+      "en": "{{3:1:0000}}Let's move!",
+      "tr": "{{3:1:0000}}Hadi gidelim!"
+    },
+    {
+      "label": "Npc_oasis003_Invasion_006",
+      "en": "{{3:1:0000}}Link! If you get any farther away, you'll\nlose sight of {{0:3:0200}}Naboris{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Link! Daha fazla uzaklaşırsan\n{{0:3:0200}}Naboris'i{{0:3:FFFF}} gözden kaybedeceksin!"
+    },
+    {
+      "label": "Npc_oasis003_Invasion_007",
+      "en": "{{3:1:0013}}Do you want to retreat for now?{{1:4:710072000101}}",
+      "tr": "{{3:1:0013}}Şimdilik geri çekilelim mi?{{1:4:710072000101}}"
+    },
+    {
+      "label": "0113",
+      "en": "Retreat!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "label": "0114",
+      "en": "Keep up the fight!",
+      "tr": "Savaşa devam!"
+    },
+    {
+      "label": "Npc_oasis003_Invasion_008",
+      "en": "{{3:1:0018}}OK, that sounds good! Let's regroup\nback at the lookout post!",
+      "tr": "{{3:1:0018}}Tamam, anlaştık! Gözetleme kulesinde\ntekrar toplanalım!"
+    },
+    {
+      "label": "Npc_oasis003_Invasion_009",
+      "en": "{{3:1:0000}}Aim for the feet!\nYou can do this!",
+      "tr": "{{3:1:0000}}Ayaklarına nişan al!\nYapabilirsin!"
+    },
+    {
+      "label": "Npc_GerudoDesert001_Invasion_001",
+      "en": "{{3:1:0000}}The {{0:3:0200}}chief {{0:3:FFFF}}is upstairs.{{5:0}} She was pretty\nexhausted before, but it seems like\nshe's back to normal now.\nI'm annoyed that while she risked so\nmuch, there was nothing I could do to\nhelp...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şef{{0:3:FFFF}} yukarıda.{{5:0}} Az önce çok bitkin\ngörünüyordu ama şimdi toparlanmış gibi.\n\nO bu kadar risk alırken elimden hiçbir\nşey gelmemesi sinirimi bozuyor..."
+    },
+    {
+      "label": "Debug_Invasion_001",
+      "en": "(Receives final hit and screams)",
+      "tr": "(Son darbeyi alır ve çığlık atar)"
+    },
+    {
+      "label": "Npc_oasis003_Defeat_001",
+      "en": "{{3:1:0B18}}You know...{{5:1}}this might be the first time\nI've felt like I've lived up to the\nexpectations of being chief.\n{{3:1:0000}}I leave the rest to you. You're the only\none who can truly calm this beast.\n\nJust...{{5:0}}promise me you'll come back safe.",
+      "tr": "{{3:1:0B18}}Biliyor musun...{{5:1}} İlk kez şef olmanın\nhakkını verebilmiş gibi hissediyorum.\n\n{{3:1:0000}}Gerisini sana bırakıyorum. Bu canavarı\ngerçekten sakinleştirebilecek tek kişi\nsensin.\nSadece...{{5:0}} sağ salim döneceğine söz ver."
+    },
+    {
+      "label": "Npc_oasis007_Defeat_001",
+      "en": "{{3:1:0B00}}I was so worried that something horrible\nwould happen to the {{0:3:0200}}chief{{0:3:FFFF}}, I could barely\ncontain myself.\n{{3:1:0000}}But it seems like I had nothing to worry\nabout.\n\nActually...{{5:0}}and maybe I'm seeing things...{{5:0}}\nbut it really looks like the {{0:3:0200}}chief{{0:3:FFFF}} has\ngrown into a true leader.",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Şefin{{0:3:FFFF}} başına korkunç bir şey gelecek\ndiye o kadar endişelendim ki yerimde\nduramadım.\n{{3:1:0000}}Ama görünüşe göre boşuna telaşlanmışım.\n\n\nAslında...{{5:0}} belki de bana öyle geliyordur...\n{{5:0}}ama {{0:3:0200}}şef{{0:3:FFFF}} gerçekten de olgunlaşıp\nhakiki bir lidere dönüşmüş gibi."
+    },
+    {
+      "label": "Npc_GerudoDesert001_Defeat_001",
+      "en": "{{3:1:0000}}If you're looking for the {{0:3:0200}}chief{{0:3:FFFF}}, she's gone\nback to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}. {{5:0}}She looked\nabsolutely exhausted.\nI would be too, though. That battle\nlooked so intense. {{5:1}}I hope she didn't\noverdo it...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Şefi{{0:3:FFFF}} arıyorsan, {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}}\ndöndü. {{5:0}}Bitkin düşmüş gibiydi.\n\nBen olsam ben de öyle olurdum. Savaş\nçok çetin görünüyordu. {{5:1}}Umarım kendini\nfazla zorlamamıştır..."
+    },
+    {
+      "label": "Npc_oasis003_Finish_001",
+      "en": "{{3:1:0A0B}}Oh, you're back?!",
+      "tr": "{{3:1:0A0B}}Oh, döndün mü?!"
+    },
+    {
+      "label": "Npc_oasis003_Finish_003",
+      "en": "{{3:1:0512}}I'm glad you're OK...{{5:2}}\n\n\n{{3:1:0B01}}{{0:2:5000}}Truly, I am...{{5:2}}{{0:2:6400}}",
+      "tr": "{{3:1:0512}}İyi olduğuna sevindim...{{5:2}}\n\n\n{{3:1:0B01}}{{0:2:5000}}Gerçekten çok sevindim...{{5:2}}{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis003_Finish_004",
+      "en": "{{3:1:0000}}{{0:3:0200}}Naboris {{0:3:FFFF}}is no longer a threat to the\ntown...\n\nI'm still worried about the larger threat to\nHyrule, but at least my people won't be\ntroubled by {{0:3:0200}}Naboris {{0:3:FFFF}}anymore.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Naboris{{0:3:FFFF}} artık kasabamız için bir tehdit\ndeğil...\n\nHyrule'u bekleyen daha büyük tehdit için\nhala endişeliyim ama en azından halkım\nartık {{0:3:0200}}Naboris'ten{{0:3:FFFF}} korkmayacak."
+    },
+    {
+      "label": "Npc_oasis003_Finish_009",
+      "en": "{{3:1:0100}}I want to offer you these as thanks for\nyour help. I trust you'll accept them.",
+      "tr": "{{3:1:0100}}Yardımlarına teşekkür olarak bunları\nsana sunmak istiyorum. Kabul edeceğini\numuyorum."
+    },
+    {
+      "label": "Npc_oasis003_Finish_005",
+      "en": "{{3:1:0000}}These pieces of equipment are priceless\ntreasures of the Gerudo people.\nThey were once worn by {{0:3:0200}}Lady Urbosa{{0:3:FFFF}}.\n{{0:3:0200}}{{3:1:0109}}{{0:3:FFFF}}Since you and {{0:3:0200}}Lady Urbosa{{0:3:FFFF}} were friends,\nit's only right that you have them.",
+      "tr": "{{3:1:0000}}Bu ekipmanlar Gerudo halkının paha\nbiçilmez hazineleridir. Bir zamanlar\n{{0:3:0200}}Leydi Urbosa{{0:3:FFFF}} tarafından kullanılırlardı.\n{{0:3:0200}}{{3:1:0109}}{{0:3:FFFF}}{{0:3:0200}}Leydi Urbosa'nın{{0:3:FFFF}} dostu olduğuna göre,\nbunların sende olması en doğrusu."
+    },
+    {
+      "label": "Npc_oasis007_Finish_001",
+      "en": "{{3:1:0723}}You did it. You really did it.{{5:2}}\nPlease...{{5:0}} Let me know if there is anything\nat all I can do to help you from now on.",
+      "tr": "{{3:1:0723}}Başardın. Gerçekten başardın.{{5:2}}\nLütfen...{{5:0}} Bundan sonra senin için\nyapabileceğim bir şey olursa söyle."
+    },
+    {
+      "label": "Npc_GerudoDesert001_Finish_001",
+      "en": "{{3:1:0004}}I couldn't see all the details of what\nhappened out there, but I think you truly\nhave quieted the Divine Beast...",
+      "tr": "{{3:1:0004}}Orada tam olarak ne olduğunu göremedim\nama İlahi Canavar'ı gerçekten\nsakinleştirmişsin..."
+    }
+  ]
+}

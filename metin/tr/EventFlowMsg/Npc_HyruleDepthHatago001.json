@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleDepthHatago001.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B00}}Yes?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}Efendim?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0001",
+      "en": "Nothing.",
+      "tr": "Hiçbir şey."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0700}}Playing tag! You want to play?",
+      "tr": "{{3:1:0700}}Ebelemece oynuyorum! Sen de oynamak\nister misin?"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0800}}Thbbb!",
+      "tr": "{{3:1:0800}}Pırrr!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0900}}So hungry!",
+      "tr": "{{3:1:0900}}Çok acıktım!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0700}}I eat vegetables 'cause I wanna be big\nand strong!",
+      "tr": "{{3:1:0700}}Kocaman ve güçlü olmak için sebze\nyiyorum!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0900}}Splash splosh!",
+      "tr": "{{3:1:0900}}Şap şup!"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}I wish the rain would stop.",
+      "tr": "{{3:1:0000}}Keşke yağmur dursa."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0922}}Gonna sleep!",
+      "tr": "{{3:1:0922}}Uyuyacağım!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}So full...{{5:1}}\nSo sweepy...",
+      "tr": "{{3:1:0000}}Çok doydum...{{5:1}}\nÇok uykum geldi..."
+    },
+    {
+      "label": "Near00",
+      "en": "Heehee!",
+      "tr": "Hihi!"
+    },
+    {
+      "label": "Near01",
+      "en": "Din din!",
+      "tr": "Yemeeek!"
+    },
+    {
+      "label": "Near_RunRain00",
+      "en": "Raaaain!",
+      "tr": "Yağmuuur!"
+    },
+    {
+      "label": "Near_Sleep00",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "Near_Sleep01",
+      "en": "{{4:1:20CD}}*yawn*",
+      "tr": "{{4:1:20CD}}*esner*"
+    }
+  ]
+}

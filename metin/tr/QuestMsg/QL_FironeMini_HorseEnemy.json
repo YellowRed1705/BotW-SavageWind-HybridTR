@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_FironeMini_HorseEnemy.msbt",
+  "entries": [
+    {
+      "label": "QL_FironeMini_HorseEnemy_Name",
+      "en": "The Horseback Hoodlums ",
+      "tr": "Atlı Haydutlar"
+    },
+    {
+      "label": "QL_FironeMini_HorseEnemy_Desc",
+      "en": "Faron Grasslands is known for its horses.\n\nHowever, a gang of heathens has taken over\nthe area lately. This has caused Perosa and the\nother residents some strife.\n\nIf someone were willing to take on this group of\nhoodlums, it would definitely cheer up Perosa.",
+      "tr": "Faron Çayırları atlarıyla ünlüdür.\n\nNe var ki son zamanlarda bir haydut çetesi\nbölgeyi mesken tutmuş. Bu durum Perosa'yı ve\ndiğer bölge sakinlerini hayli huzursuz ediyor.\n\nBu serseri sürüsünün icabına bakan biri çıksa\nPerosa'nın keyfi kesinlikle yerine gelirdi."
+    },
+    {
+      "label": "QL_FironeMini_HorseEnemy_Exterminate",
+      "en": "You defeated all the {{0:3:0000}}gang{{0:3:FFFF}} {{0:3:0000}}members {{0:3:FFFF}}causing\ntrouble in the grasslands!\n\nPerosa will surely be happy to hear the news!",
+      "tr": "Çayırlarda huzur bırakmayan tüm {{0:3:0000}}çete{{0:3:FFFF}}\n{{0:3:0000}}üyelerini{{0:3:FFFF}} alt ettin!\n\nPerosa bu habere kesinlikle çok sevinecek!"
+    },
+    {
+      "label": "QL_FironeMini_HorseEnemy_Finish",
+      "en": "You defeated all the {{0:3:0000}}gang{{0:3:FFFF}} {{0:3:0000}}members {{0:3:FFFF}}causing\ntrouble in the grasslands!\n\nPerosa was so happy with the news, she gave\nyou an endura carrot as a reward for your\nhard work.\n\nIt's said that horses are quite fond of those...",
+      "tr": "Çayırlarda huzur bırakmayan tüm {{0:3:0000}}çete{{0:3:FFFF}}\n{{0:3:0000}}üyelerini{{0:3:FFFF}} alt ettin!\n\nPerosa bu habere o kadar sevindi ki emeğinin\nkarşılığı olarak sana bir zinde havuç verdi.\n\nSöylenene göre atlar buna bayılırmış..."
+    }
+  ]
+}

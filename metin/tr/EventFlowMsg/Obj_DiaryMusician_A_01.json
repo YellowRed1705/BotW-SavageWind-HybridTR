@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Obj_DiaryMusician_A_01.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "0001",
+      "en": "Last page.",
+      "tr": "Son sayfa."
+    },
+    {
+      "label": "0002",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    },
+    {
+      "label": "0003",
+      "en": "Next page.",
+      "tr": "Sonraki sayfa."
+    },
+    {
+      "label": "0004",
+      "en": "Previous page.",
+      "tr": "Önceki sayfa."
+    },
+    {
+      "label": "0005",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "label": "talk00",
+      "en": "\"I leave here a record of my search for\nthe ancient songs of Hyrule.\"\n- {{0:3:0200}}Kass{{0:3:FFFF}}{{1:5:0000010002000002}}",
+      "tr": "\"Hyrule'un kadim şarkılarının izini\nsürdüğüm yolculuğun kaydını buraya\nbırakıyorum.\" - {{0:3:0200}}Kass{{0:3:FFFF}}{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "\"The ancient song of {{0:3:0200}}Pagos Woods{{0:3:FFFF}}.\"\n\n\nIt seems that a song has been passed\ndown through the ages in the\n{{0:3:0200}}Pagos Woods {{0:3:FFFF}}area of Faron.\nThe song references mythical creatures\nsuch as dragons and giant serpents.\n\nI wonder if such creatures ever really\nexisted. Or perhaps they still exist today!{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Pagos Ormanı'nın{{0:3:FFFF}} kadim şarkısı.\"\n\n\nGörünüşe göre Faron'daki {{0:3:0200}}Pagos\nOrmanı{{0:3:FFFF}} civarında çağlar boyu aktarılan\nbir şarkı varmış.\nŞarkıda ejderhalar ve dev yılanlar gibi\nefsanevi yaratıklardan söz ediliyor.\n\nAcaba böyle yaratıklar gerçekten var oldu\nmu? Ya da belki bugün hala yaşıyorlardır!{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk02",
+      "en": "\"The ancient song of the\n{{0:3:0200}}West Hyrule Plains{{0:3:FFFF}}.\"\n\nOn the south side of the\nWest Hyrule Plains, there is a bridge\ncalled {{0:3:0200}}Jeddo Bridge{{0:3:FFFF}}.\nNear this bridge, there are a number of\ncircular rocks with holes in their centers.\n\nPeculiarly enough, these rocks are\napparently mentioned in an ancient song\nfrom the area.\nIt sounds rather odd, but I hope to find\nout more about this ancient rock song.{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Batı Hyrule Ovaları'nın{{0:3:FFFF}} kadim şarkısı.\"\n\n\nBatı Hyrule Ovaları'nın güneyinde\n{{0:3:0200}}Jeddo Köprüsü{{0:3:FFFF}} adında bir köprü var.\n\nBu köprünün yakınlarında ortası delik,\ndairesel bir dizi kaya bulunuyor.\n\nTuhaf ama bu kayalardan bölgenin kadim\nbir şarkısında söz ediliyormuş.\n\nKulağa epey garip geliyor ama bu kadim\nkaya şarkısı hakkında daha fazlasını\nöğrenmeyi umuyorum.{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk03",
+      "en": "\"The ancient song of {{0:3:0200}}Rabia Plain{{0:3:FFFF}}.\"\n\n\nApparently {{0:3:0200}}Rabia Plain {{0:3:FFFF}}in the northern\npart of Hateno is home to an ancient\nsong about beasts.\nRabia Plain is northeast of\n{{0:3:0200}}Kakariko Village{{0:3:FFFF}}. I'll likely stop by the\nvillage during my search for the song.{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Rabia Ovası'nın{{0:3:FFFF}} kadim şarkısı.\"\n\n\nAnlaşılan Hateno'nun kuzeyindeki {{0:3:0200}}Rabia\nOvası{{0:3:FFFF}}, canavarlar hakkında kadim bir\nşarkıya ev sahipliği yapıyormuş.\nRabia Ovası, {{0:3:0200}}Kakariko Köyü'nün{{0:3:FFFF}}\nkuzeydoğusunda kalıyor. Şarkıyı ararken\nmuhtemelen köye de uğrarım.{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk04",
+      "en": "\"The ancient song of {{0:3:0200}}Gerudo Tower{{0:3:FFFF}}.\"\n\n\nI've heard word there is an ancient\nsong about a tall structure called\n{{0:3:0200}}Gerudo Tower{{0:3:FFFF}}.\nI don't know where this {{0:3:0200}}Gerudo Tower {{0:3:FFFF}}is,\nbut mysterious towers have popped up\nall around Hyrule recently.\nThis {{0:3:0200}}Gerudo Tower {{0:3:FFFF}}may be the tower that\nappeared in the Gerudo region.{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Gerudo Kulesi'nin{{0:3:FFFF}} kadim şarkısı.\"\n\n\n{{0:3:0200}}Gerudo Kulesi{{0:3:FFFF}} denen yüksek bir yapı\nhakkında kadim bir şarkı olduğunu duydum.\n\nBu {{0:3:0200}}Gerudo Kulesi{{0:3:FFFF}} nerede bilmiyorum ama\nson zamanlarda Hyrule'un dört bir yanında\ngizemli kuleler yükseldi.\nBu {{0:3:0200}}Gerudo Kulesi{{0:3:FFFF}}, Gerudo bölgesinde\nortaya çıkan kule olabilir.{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk05",
+      "en": "\"The ancient song of {{0:3:0200}}Calora Lake{{0:3:FFFF}}.\"\n\n\nApparently there is an ancient song\nabout the giant boulder in {{0:3:0200}}Calora Lake{{0:3:FFFF}}\nin the Faron region.\nI hear that area is prone to violent\nthunderstorms. I'll need to prepare\nbefore I go searching for the song.{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Calora Gölü'nün{{0:3:FFFF}} kadim şarkısı.\"\n\n\nFaron bölgesindeki {{0:3:0200}}Calora Gölü'nde{{0:3:FFFF}}\nbulunan dev kaya hakkında kadim bir şarkı\nvarmış.\nO bölgede şiddetli gök gürültülü\nfırtınalar koparmış. Şarkıyı aramaya\nçıkmadan önce hazırlık yapmam gerekecek.{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk06",
+      "en": "\"The ancient song of {{0:3:0200}}Horon Lagoon{{0:3:FFFF}}.\"\n\n\nI hear there is an ancient song about a\nplace in Lanayru called {{0:3:0200}}Horon Lagoon{{0:3:FFFF}}.\n\nThe winds in {{0:3:0200}}Horon Lagoon{{0:3:FFFF}} are\nsupposed to be very intense. I may need\nto travel the area on foot.{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Horon Lagünü'nün{{0:3:FFFF}} kadim şarkısı.\"\n\n\nLanayru'daki {{0:3:0200}}Horon Lagünü{{0:3:FFFF}} denen bir\nyer hakkında kadim bir şarkı varmış.\n\n{{0:3:0200}}Horon Lagünü'nde{{0:3:FFFF}} rüzgarlar çok sert\nesermiş. O bölgeyi yürüyerek gezmem\ngerekebilir.{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk07",
+      "en": "\"The ancient song of {{0:3:0200}}Kitano Bay{{0:3:FFFF}}.\"\n\n\nIt seems there is an ancient song about\nan oddly shaped stone pillar in the open\nwater of {{0:3:0200}}Kitano Bay{{0:3:FFFF}}.\nIt details something that was hidden\nthere before the Great Calamity to be\nclaimed by a lost hero.\nI'm not sure what's hidden there, but if\nit's meant for a lost hero, it must be\nworth a fortune!{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Kitano Koyu'nun{{0:3:FFFF}} kadim şarkısı.\"\n\n\n{{0:3:0200}}Kitano Koyu'nun{{0:3:FFFF}} açık sularındaki tuhaf\nşekilli taş sütun hakkında kadim bir\nşarkı varmış.\nBüyük Felaket'ten önce kayıp bir\nkahramanın bulması için oraya gizlenen\nbir şeyi anlatıyormuş.\nOrada ne saklı bilmiyorum ama kayıp bir\nkahramana ayrıldıysa bir servet değerinde\nolmalı!{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "\"The ancient song of {{0:3:0200}}Washa's Bluff{{0:3:FFFF}}.\"\n\n\nI've heard whispers of an ancient song\nabout the \"night of the red moon\"\ntraditionally sung in {{0:3:0200}}Washa's Bluff{{0:3:FFFF}}.\nNo one quite knows why the red moon\nrises. Or what happens in the span of\nthat night.{{1:5:0300040005000002}}",
+      "tr": "\"{{0:3:0200}}Washa Kayalığı'nın{{0:3:FFFF}} kadim şarkısı.\"\n\n\n{{0:3:0200}}Washa Kayalığı'nda{{0:3:FFFF}} geleneksel olarak\nsöylenen, \"kızıl ay gecesi\" hakkında\nkadim bir şarkı fısıltıları duydum.\nKızıl ayın neden doğduğunu ya da o gece\nboyunca neler yaşandığını kimse tam\nolarak bilmiyor.{{1:5:0300040005000002}}"
+    },
+    {
+      "label": "talk09",
+      "en": "These are all of the ancient songs that I\nhave discovered.\n\nI will continue my journey, hoping the\nday will come when I can pass them on\nto the Champion of Hyrule.{{1:4:040005000001}}",
+      "tr": "Keşfettiğim tüm kadim şarkılar bunlar.\n\n\nOnları Hyrule Şampiyonu'na aktarabileceğim\ngünün gelmesi umuduyla yolculuğuma\ndevam edeceğim.{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "I have finally managed to pass all of the\nancient songs on to the Champion of\nHyrule.\nAnd I have finally fulfilled my promise to\nmy late teacher.\n\nI imagine I've made my teacher very\nhappy...wherever he is. But my family has\nbeen without me too long.\nMy quest complete, I now return to\n{{0:3:0200}}Rito Village{{0:3:FFFF}}.{{1:4:040005000001}}",
+      "tr": "Nihayet tüm kadim şarkıları Hyrule\nŞampiyonu'na aktarmayı başardım.\n\nMerhum ustama verdiğim sözü de sonunda\nyerine getirdim.\n\nNerede olursa olsun ustamı çok mutlu\nettiğimi umuyorum. Ama ailem benden çok\nuzun süredir ayrı kaldı.\nGörevim tamamlandı, artık {{0:3:0200}}Rito Köyü'ne{{0:3:FFFF}}\ndönüyorum.{{1:4:040005000001}}"
+    }
+  ]
+}

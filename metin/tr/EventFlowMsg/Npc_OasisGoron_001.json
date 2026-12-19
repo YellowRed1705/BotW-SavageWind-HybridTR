@@ -1,0 +1,45 @@
+{
+  "file": "EventFlowMsg/Npc_OasisGoron_001.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Gerudo Town really is full of women,\nisn't it?\n\n{{3:1:0700}}It really smells nice here...\n\n\n{{3:1:0B00}}Hang on...{{5:0}} I thought men weren't\nallowed in this town...{{5:1}}\nWhy did they let me in?",
+      "tr": "{{3:1:0000}}Gerudo Kasabası gerçekten kadınlarla\ndolu, değil mi?\n\n{{3:1:0700}}Burası gerçekten çok güzel kokuyor...\n\n\n{{3:1:0B00}}Dur bir dakika...{{5:0}} Bu kasabaya erkekler\ngiremiyor sanıyordum...{{5:1}} Beni neden\niçeri aldılar?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Um... Savasava? Sava...sotta?\nAnyway, good evening!\n\n{{3:1:0900}}Gerudo words are really hard to\nremember. I think \"sav\" is part of half of\nthem, but there's some starting with V...",
+      "tr": "{{3:1:0000}}Şey... Savasava? Sava... sotta?\nNeyse, iyi akşamlar!\n\n{{3:1:0900}}Gerudo kelimelerini akılda tutmak çok\nzor. Yarısında \"sav\" geçiyor galiba ama\nV ile başlayanlar da var..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Er... Sa...botta?\nWas that it? I can't tell...\n\n{{3:1:0900}}Apparently you really have to bite your\nlip to get that V sound out clearly.\n\nA little kid made fun of me yesterday for\nnot being able to get the pronunciation\nright.\nI don't know why, but it sounds the same\nto me no matter what I do...",
+      "tr": "{{3:1:0000}}Şey... Sa... botta?\nÖyle miydi? Anlayamıyorum...\n\n{{3:1:0900}}O V sesini net çıkarmak için dudağını\nısırman gerekiyormuş.\n\nDün küçük bir çocuk doğru telaffuz\nedemiyorum diye benimle dalga geçti.\n\nNeden bilmem ama ne yaparsam yapayım\nbana aynı geliyor..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Uhh... Sav'aaq!{{5:2}}\nThat V sound is really tricky to master...{{5:0}}\nI feel like I got it there, though.",
+      "tr": "{{3:1:0000}}Şey... Sav'aaq!{{5:2}}\nO V sesini tutturmak gerçekten zor...{{5:0}}\nAma bu sefer yaptım sanki."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}I was really shy, being all by myself and\nsurrounded by girls like that.\n\nBeing honest... {{5:2}}Even with Strade here,\nI still feel pretty shy...",
+      "tr": "{{3:1:0000}}Tek başıma böyle kızların ortasında\nkalınca çok utandım.\n\nDürüst olmak gerekirse... {{5:2}}Strade\nburadayken bile hala epey utanıyorum..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Sav'aaq! {{5:2}}See, I can do it right!",
+      "tr": "{{3:1:0000}}Sav'aaq! {{5:2}}Bak, doğru söyleyebiliyorum!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Sav'otta! {{5:2}}Hah! I got it!",
+      "tr": "{{3:1:0000}}Sav'otta! {{5:2}}Hah! Başardım!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Sav'saava!\n\n\nOh, wait... I think there's supposed to be\na B sound there?{{5:1}} Is it sab'saava?{{5:0}}\nSav'saaba?\nUgh, this language is hard...",
+      "tr": "{{3:1:0000}}Sav'saava!\n\n\nAh, dur... Orada B sesi mi olacaktı?{{5:1}}\nSab'saava mı?{{5:0}} Sav'saaba mı?\n\nOf, bu dil çok zor..."
+    }
+  ]
+}

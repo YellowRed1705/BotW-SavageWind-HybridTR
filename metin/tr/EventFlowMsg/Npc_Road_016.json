@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_016.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0506}}Are...{{5:0}} Are the monsters gone?",
+      "tr": "{{3:1:0506}}Canavarlar...{{5:0}} gitti mi?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0506}}So even the monsters are desperately\ntrying to survive...",
+      "tr": "{{3:1:0506}}Demek canavarlar da can havliyle\nhayatta kalmaya çalışıyor..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0310}}If I were to get injured here, I might not\nbe able to continue my travels...",
+      "tr": "{{3:1:0310}}Burada yaralansaydım yolculuğuma\ndevam edemeyebilirdim..."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0513}}Were you injured?",
+      "tr": "{{3:1:0513}}Yaralandın mı?"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0120}}That was scary...{{5:0}} Thank you.",
+      "tr": "{{3:1:0120}}Çok korkutucuydu...{{5:0}} Teşekkür ederim."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0120}}I don't know what else to say except...\n{{5:0}}Thank you.",
+      "tr": "{{3:1:0120}}Başka ne diyeceğimi bilmiyorum...\n{{5:0}}Teşekkür ederim."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:032C}}I might have twisted my ankle a little...\nBut I think I'm OK, overall.",
+      "tr": "{{3:1:032C}}Bileğimi biraz burkmuş olabilirim...\nAma genel olarak iyiyim galiba."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:032C}}I'm in a little bit of pain...{{5:1}} But I can still\nwalk, for sure.",
+      "tr": "{{3:1:032C}}Biraz ağrım var...{{5:1}} Ama hala\nyürüyebilirim, kesin."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030C}}If only these monsters didn't exist, I\ncould just take a nice, peaceful trip...",
+      "tr": "{{3:1:030C}}Şu canavarlar olmasaydı ne güzel,\nhuzurlu bir yolculuk yapardım..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:030C}}The monsters... {{5:0}}Looks like there's\nstill some left.",
+      "tr": "{{3:1:030C}}Canavarlar... {{5:0}}Hala birkaç tane\nkalmış gibi görünüyor."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:032A}}Run, quickly!{{5:0}} A {{0:3:0200}}Guardian{{0:3:FFFF}} is coming\nthis way!",
+      "tr": "{{3:1:032A}}Çabuk kaç!{{5:0}} Bir {{0:3:0200}}Muhafız{{0:3:FFFF}} bu tarafa\ngeliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0100}}Here...{{5:1}} This is a thank-you for saving me.",
+      "tr": "{{3:1:0100}}Al...{{5:1}} Beni kurtardığın için bir\nteşekkür hediyesi."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0BCD}}Oh, the dragons...",
+      "tr": "{{4:1:0BCD}}Ah, ejderhalar..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:0ECD}}I know dragons exist...",
+      "tr": "{{4:1:0ECD}}Ejderhaların var olduğunu biliyorum..."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:0ECD}}Where are the dragons?",
+      "tr": "{{4:1:0ECD}}Ejderhalar nerede?"
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:0BCD}}I want to see a dragon...",
+      "tr": "{{4:1:0BCD}}Bir ejderha görmek istiyorum..."
+    },
+    {
+      "label": "Near04",
+      "en": "{{4:1:0FCD}}It's started raining...",
+      "tr": "{{4:1:0FCD}}Yağmur başladı..."
+    },
+    {
+      "label": "MSG_Firo_00",
+      "en": "{{3:1:0000}}I'm on a journey, pursuing the legends\nI've heard about dragons. If you're a\ntraveler like me...\n{{3:1:0500}}Well, you should know that this region is\nfull of monsters and is quite dangerous.\nIt would be wise to pass through quickly.",
+      "tr": "{{3:1:0000}}Ejderhalar hakkında duyduğum\nefsanelerin peşinde bir yolculuktayım.\nSen de benim gibi gezginsen...\n{{3:1:0500}}Bilmelisin ki bu bölge canavarlarla\ndolu ve oldukça tehlikeli. Buradan\nhızlıca geçip gitmek akıllıca olur."
+    },
+    {
+      "label": "MSG_Firo_00_1",
+      "en": "{{3:1:0510}}This area is a dangerous region full of\nmonsters...{{5:0}} It may be prudent to pass\nthrough quickly before you're attacked.",
+      "tr": "{{3:1:0510}}Bu bölge canavarlarla dolu tehlikeli\nbir yer...{{5:0}} Saldırıya uğramadan hızlıca\ngeçip gitmek akıllıca olur."
+    },
+    {
+      "label": "MSG_Firo_01",
+      "en": "{{3:1:0013}}What? Me?{{5:1}} My name is Totsuna. I'm a\nhuge fan of pretty much anything and\neverything related to dragons!\n{{3:1:0000}}A traveler who got lost in {{0:3:0200}}Faron Woods{{0:3:FFFF}}\nsaid he saw a dragon-shaped river,\nwhich made me really curious...",
+      "tr": "{{3:1:0013}}Ha? Ben mi?{{5:1}} Adım Totsuna. Ejderhalarla\nilgili neredeyse her şeyin büyük bir\nhayranıyım!\n{{3:1:0000}}{{0:3:0200}}Faron Ormanı'nda{{0:3:FFFF}} kaybolan bir gezgin,\nejderha şeklinde bir nehir gördüğünü\nsöylemiş, bu da beni çok meraklandırdı..."
+    },
+    {
+      "label": "MSG_Firo_01_1",
+      "en": "{{3:1:0000}}A traveler who got lost in {{0:3:0200}}Faron Woods{{0:3:FFFF}}\nsaid he saw a river shaped like a dragon.\nSuch a thing piqued my curiosity...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Ormanı'nda{{0:3:FFFF}} kaybolan bir gezgin,\nejderha şeklinde bir nehir gördüğünü\nsöylemiş. Bu çok ilgimi çekti..."
+    },
+    {
+      "label": "MSG_Firo_02",
+      "en": "{{3:1:0000}}You might find this a bit strange,{{5:1}} but if I\ncould only ever think about dragons,\nI absolutely would...\n{{3:1:0100}}You know, if you stand on the shore of\n{{0:3:0200}}Lake Hylia{{0:3:FFFF}} and look at the sky, you can\nsometimes see dragon-shaped clouds!",
+      "tr": "{{3:1:0000}}Biraz tuhaf bulabilirsin,{{5:1}} ama elimde\nolsa sadece ejderhaları düşünürdüm,\nkesinlikle...\n{{3:1:0100}}Biliyor musun, {{0:3:0200}}Hylia Gölü{{0:3:FFFF}} kıyısında\ndurup gökyüzüne bakarsan bazen ejderha\nşeklinde bulutlar görebiliyorsun!"
+    },
+    {
+      "label": "MSG_Firo_02_1",
+      "en": "{{3:1:0109}}If you stand on the shore of {{0:3:0200}}Lake Hylia{{0:3:FFFF}}\nand gaze up at the sky,{{5:0}} sometimes the\nclouds look just like dragons!",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Hylia Gölü{{0:3:FFFF}} kıyısında durup gökyüzüne\nbakarsan{{5:0}} bazen bulutlar tıpkı\nejderhalara benziyor!"
+    },
+    {
+      "label": "MSG_Firo_03",
+      "en": "{{3:1:0109}}Sorry if I harp on too much about\ndragons, but... Well, I just know they\nexist! They have to!\n{{3:1:0000}}\"A dragon-shaped river doesn't prove\nthat dragons exist!\" they say...{{5:1}}\nPffft! It doesn't prove they don't, either!",
+      "tr": "{{3:1:0109}}Ejderhalardan çok bahsettiysem kusura\nbakma ama... Var olduklarını biliyorum!\nVar olmak zorundalar!\n{{3:1:0000}}\"Ejderha şeklindeki bir nehir ejderhaların\nvarlığını kanıtlamaz!\" diyorlar...{{5:1}}\nPeh! Olmadıklarını da kanıtlamaz ki!"
+    },
+    {
+      "label": "MSG_Firo_03_1",
+      "en": "{{3:1:0109}}I...{{5:0}}definitely believe that there are\ndragons in our world. I'm sure of it!\n\n{{3:1:0000}}People can claim they don't exist, but\nthat won't stop me from believing!",
+      "tr": "{{3:1:0109}}Ben...{{5:0}} dünyamızda ejderhalar olduğuna\nkesinlikle inanıyorum. Bundan eminim!\n\n{{3:1:0000}}İnsanlar yok diyebilir ama bu benim\ninanmama engel olamaz!"
+    },
+    {
+      "label": "MSG_Firo_04",
+      "en": "{{3:1:0102}}I'm on a journey, pursuing the legends\nI've heard about dragons.{{5:0}} Since you're\na traveler like me, here's a secret...\n{{3:1:0000}}If you keep following the {{0:3:0200}}Faron Highroad{{0:3:FFFF}}\nto the east, you'll reach {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\nThe fish there... {{5:1}}So good!",
+      "tr": "{{3:1:0102}}Ejderhalar hakkında duyduğum\nefsanelerin peşinde bir yolculuktayım.{{5:0}}\nSen de gezginsen sana bir sır vereyim...\n{{3:1:0000}}{{0:3:0200}}Faron Anayolu'nu{{0:3:FFFF}} doğuya doğru takip\nedersen {{0:3:0200}}Lurelin Köyü'ne{{0:3:FFFF}} ulaşırsın.\nOranın balıkları... {{5:1}}Çok güzel!"
+    },
+    {
+      "label": "MSG_Firo_04_1",
+      "en": "{{3:1:0000}}If you keep following the {{0:3:0200}}Faron Highroad{{0:3:FFFF}}\neast,{{5:0}} you will reach {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\nThe fish there are just{{5:0}} so {{5:0}}good.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Anayolu'nu{{0:3:FFFF}} doğuya doğru takip\nedersen{{5:0}} {{0:3:0200}}Lurelin Köyü'ne{{0:3:FFFF}} ulaşırsın.\nOranın balıkları{{5:0}} o kadar{{5:0}} güzel ki."
+    },
+    {
+      "label": "RetMSG_Firo_00",
+      "en": "{{3:1:0000}}I've been compelled to wander the land,\nsearching for the dragons I've heard\nso much about.{{5:1}} Let me tell you, though...\n{{3:1:0500}}This region is full of monsters and is\nquite dangerous. It would be wise to\npass through quickly.",
+      "tr": "{{3:1:0000}}Hakkında çok şey duyduğum ejderhaları\naramak için diyar diyar dolaşıyorum.{{5:1}}\nAma sana şunu söyleyeyim...\n{{3:1:0500}}Bu bölge canavarlarla dolu ve oldukça\ntehlikeli. Buradan hızlıca geçip gitmek\nakıllıca olur."
+    },
+    {
+      "label": "RetMSG_Firo_00_1",
+      "en": "{{3:1:0510}}This area is a dangerous region full of\nmonsters.{{5:0}} It'd be wise to pass through\nquickly, before you're attacked.",
+      "tr": "{{3:1:0510}}Bu bölge canavarlarla dolu tehlikeli\nbir yer.{{5:0}} Saldırıya uğramadan hızlıca\ngeçip gitmek akıllıca olur."
+    },
+    {
+      "label": "RetMSG_Firo_01",
+      "en": "{{3:1:0109}}I may not be showing it outwardly, but\nI'm really quite excited. This place just\nsupports dragon theory so well!\n{{3:1:0000}}Lightning in the sky...{{1:0:0A000000}} Rivers winding\nthrough the landscape...{{1:0:0A000000}} Almost like they\nwere carved...{{1:0:0A000000}} {{0:3:0200}}Faron{{0:3:FFFF}} is amazing!",
+      "tr": "{{3:1:0109}}Dışarıdan belli etmiyor olabilirim ama\ngerçekten çok heyecanlıyım. Burası\nejderha teorisini harika destekliyor!\n{{3:1:0000}}Gökte şimşekler...{{1:0:0A000000}} Toprakta kıvrılan\nnehirler...{{1:0:0A000000}} Sanki oyulmuş gibi...{{1:0:0A000000}}\n{{0:3:0200}}Faron{{0:3:FFFF}} muhteşem!"
+    },
+    {
+      "label": "RetMSG_Firo_01_1",
+      "en": "{{3:1:0109}}The scenery of {{0:3:0200}}Faron{{0:3:FFFF}} is just so perfect\nfor the legends surrounding dragons.\nIt all but confirms their existence!",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Faron'un{{0:3:FFFF}} manzarası ejderha efsanelerine\no kadar yakışıyor ki. Varlıklarını\nneredeyse kanıtlıyor!"
+    },
+    {
+      "label": "RetMSG_Firo_02",
+      "en": "{{3:1:0013}}What? Me?{{5:1}} My name is Totsuna. I'm a\nhuge fan of pretty much anything and\neverything related to dragons!\n{{3:1:0500}}I had a strange feeling when I was near\n{{0:3:0200}}Lake Floria{{0:3:FFFF}}... It felt exactly like how I'd\nimagine being near a dragon would feel!",
+      "tr": "{{3:1:0013}}Ha? Ben mi?{{5:1}} Adım Totsuna. Ejderhalarla\nilgili neredeyse her şeyin büyük bir\nhayranıyım!\n{{3:1:0500}}{{0:3:0200}}Floria Gölü{{0:3:FFFF}} yakınındayken tuhaf bir\nhisse kapıldım... Tam da bir ejderhanın\nyanında olmayı hayal ettiğim gibiydi!"
+    },
+    {
+      "label": "RetMSG_Firo_02_1",
+      "en": "{{3:1:0004}}I had a strange feeling when I was near\n{{0:3:0200}}Lake Floria{{0:3:FFFF}}... It felt exactly like how I'd\nimagine being near a dragon would feel!",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Floria Gölü{{0:3:FFFF}} yakınındayken tuhaf bir\nhisse kapıldım... Tam da bir ejderhanın\nyanında olmayı hayal ettiğim gibiydi!"
+    },
+    {
+      "label": "RetMSG_Firo_03",
+      "en": "{{3:1:0109}}I want to see one in person, not just in\nmy dreams... {{5:0}}Oh! I was just talking about\ndragons...\nPeople who've claimed to have seen a\ndragon have said that the dragon\nappeared to them at night...",
+      "tr": "{{3:1:0109}}Sadece rüyalarımda değil, gerçekte de\nbir tane görmek istiyorum... {{5:0}}Ah!\nEjderhalardan bahsediyordum...\nEjderha gördüğünü iddia edenler, onu\nhep gece gördüklerini söylüyor..."
+    },
+    {
+      "label": "RetMSG_Firo_03_1",
+      "en": "{{3:1:0109}}According to travelers who've spotted a\ndragon,{{5:0}} they all say they saw the\ndragon at night...",
+      "tr": "{{3:1:0109}}Ejderha gören gezginlerin hepsi{{5:0}}\nejderhayı gece gördüklerini söylüyor..."
+    },
+    {
+      "label": "RetMSG_Firo_04",
+      "en": "{{3:1:0506}}Whether this story is true or not is\nanyone's guess,{{5:0}} but it relates to\ndragons, so I love it all the same...\nApparently shooting a dragon with an\narrow will knock a scale free from its\nbody, and that scale can heal any illness.",
+      "tr": "{{3:1:0506}}Bu hikaye doğru mu değil mi bilinmez,{{5:0}}\nama ejderhalarla ilgili olduğu için yine\nde çok seviyorum...\nBir ejderhaya ok atarsan vücudundan\nbir pul düşermiş ve o pul her türlü\nhastalığı iyileştirirmiş."
+    },
+    {
+      "label": "RetMSG_Firo_04_1",
+      "en": "{{3:1:0506}}They say if you shoot an arrow at a\ndragon, you'll get a scale that can heal\nany kind of sickness...",
+      "tr": "{{3:1:0506}}Bir ejderhaya ok atarsan her türlü\nhastalığı iyileştiren bir pul elde\nedermişsin..."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0109}}My head is always so wrapped up in\ndragon stuff, I sometimes worry that I\nmight be a little obsessed...\nOh!{{5:0}} Have you ever noticed how, be it\nclouds in the sky, rivers in the forest, or\nlightning...{{5:1}}everything looks dragony?",
+      "tr": "{{3:1:0109}}Aklım hep ejderhalarla o kadar meşgul\nki bazen biraz takıntılı mıyım diye\nendişeleniyorum...\nAh!{{5:0}} Gökteki bulutlar, ormandaki\nnehirler ya da şimşekler...{{5:1}} Her şeyin\nejderhaya benzediğini hiç fark ettin mi?"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0109}}When it's all rainy outside, I like to let my\nimagination run wild with thoughts of all\nthe dragon stories I've heard.",
+      "tr": "{{3:1:0109}}Dışarıda yağmur yağarken duyduğum tüm\nejderha hikayeleriyle hayal gücümü\nserbest bırakmayı seviyorum."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0000}}It's always so rainy along the {{0:3:0200}}Faron\nHighroad{{0:3:FFFF}}... It's enough to make\ntravelers like us cry, isn't it?",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Faron Anayolu'nda{{0:3:FFFF}} hep yağmur yağar...\nBizim gibi gezginleri ağlatacak kadar\nhem de, değil mi?"
+    }
+  ]
+}

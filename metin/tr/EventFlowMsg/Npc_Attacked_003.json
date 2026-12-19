@@ -1,0 +1,90 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_003.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0109}}Whoa... Way to bail me out, guy. This is\nall I have for a reward, but it's yours!",
+      "tr": "{{3:1:0109}}Vay... İyi kurtardın dostum. Ödül\nolarak elimde bir tek bu var ama senin\nolsun!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0113}}Dang... {{5:0}}How did I miss those monsters\ncoming at me? {{5:1}}Well, they're gone now,\nand that's what matters. {{5:0}}Thanks, bud!",
+      "tr": "{{3:1:0113}}Tüh... {{5:0}}O canavarların geldiğini nasıl\nfark etmedim? {{5:1}}Neyse, gittiler ya,\nönemli olan o. {{5:0}}Sağ ol dostum!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:030C}}Whoa. {{5:0}}I was NOT looking forward to the\nrest of my life in that thing's stomach.{{0:4}}{{3:1:0001}}I don't have any fancy reward for you,\nbut I do have this. {{5:0}}And now it's yours.",
+      "tr": "{{3:1:030C}}Vay canına. {{5:0}}Ömrümün geri kalanını\no şeyin midesinde geçirmeye hiç\nniyetim yoktu.{{0:4}}{{3:1:0001}}Sana verecek süslü bir ödülüm yok ama\nbu var. {{5:0}}Artık senin."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:030C}}You sure saved my neck... {{5:0}}{{3:1:0001}}Too bad I got\nnothing to pay you back with but pocket\nlint. {{5:2}}Oh, and this, I guess.",
+      "tr": "{{3:1:030C}}Hayatımı kurtardın... {{5:0}}{{3:1:0001}}Keşke sana\nverecek cebimdeki tozdan başka bir\nşeyim olsaydı. {{5:2}}Ha, bir de bu var."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0709}}It blows my mind that anyone bothered\nto save a sad sack like me.{{5:0}} How can I\never thank you?{{5:1}} Uh...do you want this?",
+      "tr": "{{3:1:0709}}Benim gibi zavallıyı kurtarmaya\nuğraşmana inanamıyorum.{{5:0}} Sana nasıl\nteşekkür etsem?{{5:1}} Şey... bunu ister misin?"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0709}}I've never seen ANYONE take down one\nof those things! {{5:0}}Wh-who ARE you?!{{5:1}}\nWell, whoever you are, this is all yours!",
+      "tr": "{{3:1:0709}}O şeylerden birini deviren KİMSEYİ\ngörmemiştim! {{5:0}}Sen k-kimsin?!{{5:1}}\nHer kimsen, bu tamamen senin olsun!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}Owwww...what did they have to go and\ndo that for?",
+      "tr": "{{3:1:0900}}Ayyy... bunu yapmaları şart mıydı?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}Ow! Ow ow ow! Man...how come nothing\never goes my way?",
+      "tr": "{{3:1:0900}}Ah! Ah ah ah! Off... neden hiçbir şey\nistediğim gibi gitmiyor?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}No... All my stuff...",
+      "tr": "{{3:1:032A}}Hayır... Bütün eşyalarım..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:0800}}What the— Dude! Not cool! Don't just\nstand there—do something!",
+      "tr": "{{3:1:0800}}Ne oluyor... Dostum! Ayıp ama! Öyle\ndurup bakma, bir şey yap!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:032A}}Guardian! Guardian coming!",
+      "tr": "{{3:1:032A}}Muhafız! Muhafız geliyor!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0800}}Go ahead, laugh! I don't care! {{5:0}}Fishing\nis for suckers. {{5:0}}I can make plenty of\nmoney without sitting on a dock all day!",
+      "tr": "{{3:1:0800}}Gül bakalım, umurumda değil! {{5:0}}Balıkçılık\nenayilere göre. {{5:0}}Bütün gün iskelede\noturmadan da bolca para kazanırım!"
+    },
+    {
+      "label": "After01",
+      "en": "{{3:1:0900}}There I go, needing someone to bail me\nout again.{{0:4}}{{3:1:0000}}But there's no way I'm going back to\nLurelin Village! I gotta strike it rich so\nI can rub it in everyone's faces!",
+      "tr": "{{3:1:0900}}Yine birinin beni kurtarması gerekti.{{0:4}}{{3:1:0000}}Ama Lurelin Köyü'ne dönmeye hiç\nniyetim yok! Köşeyi dönüp hepsine\ngününü göstereceğim!"
+    },
+    {
+      "label": "After02",
+      "en": "{{3:1:0109}}The best part about scavenging is you\nnever know what kinda crazy stuff you'll\nfind if you poke around long enough.\nBusted Guardians...{{5:0}}old ruins... {{5:0}}It's all\nchock-full of neat gizmos you can sell\nfor beaucoup bucks!",
+      "tr": "{{3:1:0109}}Hurdacılığın en güzel yanı, yeterince\nkurcalarsan ne acaip şeyler bulacağını\nasla bilememen.\nBozuk Muhafızlar...{{5:0}} eski harabeler... {{5:0}}\nHepsi tonla para edecek harika\nıvır zıvırla dolu!"
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}I ran away from Lurelin Village just up\nthe road. {{5:0}}The whole place stinks of cut-\nup bait and fish guts.\nWell, that's no life for me!{{5:0}} I'm gonna\nmake my living as a scavenger, fishing\naround Hyrule's rubble for neat stuff!\n{{3:1:0900}}Not much choice, really, since I...{{5:0}}uh...{{5:0}}\n{{0:2:5000}}can't swim...{{0:2:6400}}",
+      "tr": "{{3:1:0004}}Hemen ilerideki Lurelin Köyü'nden\nkaçtım. {{5:0}}Her yer balık yemi ve kılçık\nkokuyor.\nBana göre değil o hayat!{{5:0}} Hurdacı\nolacağım, Hyrule'un enkazından\nharika şeyler çıkarıp satacağım!\n{{3:1:0900}}Pek seçeneğim de yok zaten, çünkü...{{5:0}}\nşey...{{5:0}} {{0:2:5000}}yüzme bilmiyorum...{{0:2:6400}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}That was too close...",
+      "tr": "{{4:1:10CD}}Kıl payı kurtuldum..."
+    },
+    {
+      "label": "Near01",
+      "en": "Where to scrounge next?",
+      "tr": "Sırada neresi var?"
+    }
+  ]
+}

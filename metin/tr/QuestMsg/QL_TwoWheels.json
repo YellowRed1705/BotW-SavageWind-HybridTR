@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_TwoWheels.msbt",
+  "entries": [
+    {
+      "label": "QL_TwoWheels_Name",
+      "en": "The Two Rings",
+      "tr": "İki Halka"
+    },
+    {
+      "label": "QL_TwoWheels_Desc",
+      "en": "Kass taught you an ancient song.\n\n\"When a single arrow threads two rings,\nthe shrine will rise like birds on wings.\"\n\nDoes the song reference something specific\nto the area?",
+      "tr": "Kass sana kadim bir şarkı öğretti.\n\n\"Tek bir ok iki halkayı delip geçtiğinde,\nTapınak yükselir kuşlar gibi göklerde.\"\n\nAcaba bu şarkı bu bölgeye özgü bir şeye mi\nişaret ediyor?"
+    },
+    {
+      "label": "QL_TwoWheels_Finish",
+      "en": "\"When a single arrow threads two rings,\nthe shrine will rise like birds on wings.\"\n\nAn ancient shrine appeared when you loosed\na single arrow through two ring-shaped rocks.",
+      "tr": "\"Tek bir ok iki halkayı delip geçtiğinde,\nTapınak yükselir kuşlar gibi göklerde.\"\n\nHalka biçimindeki iki kayanın içinden tek bir\nok geçirdiğinde kadim bir tapınak ortaya çıktı."
+    }
+  ]
+}

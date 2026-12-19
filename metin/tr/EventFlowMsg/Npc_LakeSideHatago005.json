@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/Npc_LakeSideHatago005.msbt",
+  "entries": [
+    {
+      "label": "talk_00",
+      "en": "{{0:3:0200}}{{3:1:0017}}{{0:3:FFFF}}Don't you think the waterfall flowing\ndown from {{0:3:0200}}Lake Floria {{0:3:FFFF}}is the very picture\nof perfection?{{0:4}}There is something strange at the {{0:3:0000}}top of\nthat waterfall{{0:3:FFFF}}, though...\n\nAnd even though it has shrunken over\ntime, you can still see a faint glow.",
+      "tr": "{{0:3:0200}}{{3:1:0017}}{{0:3:FFFF}}{{0:3:0200}}Floria Gölü'nden{{0:3:FFFF}} dökülen şelale sence\nde kusursuz bir tablo gibi değil mi?{{0:4}}Ama o {{0:3:0000}}şelalenin tepesinde{{0:3:FFFF}} tuhaf bir\nşey var...\n\nZamanla küçülmüş olsa da hala soluk\nbir parıltı görebiliyorsun."
+    },
+    {
+      "label": "talk_01",
+      "en": "{{3:1:0511}}Maybe I'm just imagining things...{{5:1}}\nWas it like that the whole time?",
+      "tr": "{{3:1:0511}}Belki de bana öyle geliyordur...{{5:1}}\nHep öyle miydi acaba?"
+    },
+    {
+      "label": "talk_02",
+      "en": "{{4:1:1FCD}}Zzz...zzz...",
+      "tr": "{{4:1:1FCD}}Zzz... zzz..."
+    }
+  ]
+}

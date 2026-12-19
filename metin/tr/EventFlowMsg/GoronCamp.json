@@ -1,0 +1,280 @@
+{
+  "file": "EventFlowMsg/GoronCamp.msbt",
+  "entries": [
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}By the gods, I love me some muscle.\nThis right here is our hard-core\ntraining ground, string bean.{{0:4}}This is where we come to get RIPPED.\nAND. SHREDDED. It's where Goron boys\nbecome Goron men, brother!{{1:4:070008000001}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Tanrılar şahidim olsun, kaslara bayılırım.\nBurası bizim en çetin antrenman sahamız\nsırık oğlan.{{0:4}}Buraya SERT. VE. SAĞLAM. olmaya geliriz.\nGoron oğlanlarının Goron erkeği olduğu\nyerdir burası kardeşim!{{1:4:070008000001}}"
+    },
+    {
+      "label": "0007",
+      "en": "Um...please move.",
+      "tr": "Şey... çekilir misin?"
+    },
+    {
+      "label": "0008",
+      "en": "Riiight. Leaving now.",
+      "tr": "Peeeki. Gidiyorum."
+    },
+    {
+      "label": "Talk_32",
+      "en": "{{0:2:7D00}}{{3:1:0804}}I AIN'T MOVIN' A MUSCLE,\nBROTHER! {{5:0}}Not a single,\nwell-defined muscle!{{0:4}}{{3:1:0201}}{{0:2:6400}}This is a special platform! Sacred even!{{5:0}}\nOnly real Goron men, as decided by us\nthree Goron Blood Brothers, are allowed.\nBesides, my littlest bro is in the middle\nof trainin' right now. A brother does NOT\ninterrupt a brother's trainin', brother!\n{{3:1:0B10}}But I gotta say...ya do seem like a real\nman of action. Almost like you have a\nGoron air about ya. I like it!\n{{3:1:0804}}{{0:2:7D00}}SO WHAT ARE YA WAITIN' FOR,\nBROTHER?! GET TRAININ'!{{0:4}}{{3:1:0001}}{{0:2:6400}}Yeah, that's it! {{0:3:0000}}If you can clear our\nhard-core training program, I'll move\noutta your way{{0:3:FFFF}}!{{1:4:030002000001}}",
+      "tr": "{{0:2:7D00}}{{3:1:0804}}TEK BİR KASIMI BİLE KIPIRDATMAM\nKARDEŞİM! {{5:0}}Tek bir biçimli\nkasımı bile!{{0:4}}{{3:1:0201}}{{0:2:6400}}Burası özel bir platform! Hatta kutsal!{{5:0}}\nBuraya yalnızca biz üç Goron Kan Kardeşinin\nonayladığı gerçek Goron erkekleri çıkabilir.\nAyrıca en küçük kardeşim şu an antrenmanın\ntam ortasında. Bir kardeş asla diğer\nkardeşin antrenmanını bölmez kardeşim!\n{{3:1:0B10}}Ama itiraf etmeliyim... tam bir icraat\nadamına benziyorsun. Sende neredeyse\nGoron havası var. Hoşuma gitti!\n{{3:1:0804}}{{0:2:7D00}}ÖYLEYSE NE DURUYORSUN\nKARDEŞİM?! BAŞLA ANTRENMANA!{{0:4}}{{3:1:0001}}{{0:2:6400}}Evet, işte bu! {{0:3:0000}}Çetin antrenman programımızı\ngeçebilirsen önünden çekilirim{{0:3:FFFF}}!{{1:4:030002000001}}"
+    },
+    {
+      "label": "Talk_33",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}By the gods, I love me some muscle.\nThis right here is our hard-core\ntraining ground, string bean.{{0:4}}This is where we come to get RIPPED.\nAND. SHREDDED. It's where Goron boys\nbecome Goron men, brother!\nBut if you can {{0:3:0000}}clear our hard-core\ntraining program, I'll move outta\nyour way{{0:3:FFFF}}!{{1:4:030002000001}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Tanrılar şahidim olsun, kaslara bayılırım.\nBurası bizim en çetin antrenman sahamız\nsırık oğlan.{{0:4}}Buraya SERT. VE. SAĞLAM. olmaya geliriz.\nGoron oğlanlarının Goron erkeği olduğu\nyerdir burası kardeşim!\nAma {{0:3:0000}}çetin antrenman programımızı\ngeçebilirsen önünden çekilirim{{0:3:FFFF}}!{{1:4:030002000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "I'll pass.",
+      "tr": "Ben almayayım."
+    },
+    {
+      "label": "0003",
+      "en": "Count me in, brother!",
+      "tr": "Beni de yaz kardeşim!"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0A00}}What?! You're backin' down from the\nchallenge? But you look so strong!\nMaybe I was wrong about you...\nCome back if ya change your mind.\nI'll be waitin'. {{5:0}}Really! I wanna see\nyou in action, tiny brother!",
+      "tr": "{{3:1:0A00}}Ne?! Sınavdan geri mi çekiliyorsun?\nOysa çok güçlü görünüyordun!\nBelki de senin hakkında yanılmışımdır...\nFikrini değiştirirsen geri gel.\nBekleyeceğim. {{5:0}}Gerçekten! Seni iş\nbaşında görmek istiyorum minik kardeşim!"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:070A}}Ha! Good answer, brother!{{5:0}}\nWe're gonna shred you to pieces,\nlittle man. Prepare your tiny self! \nOK, lemme explain how this hard-core\ntraining works.{{5:0}} The rules are dead\nsimple. Simple as a deadlift, brother!",
+      "tr": "{{3:1:070A}}Ha! Güzel cevap kardeşim!{{5:0}}\nSeni haşat edeceğiz ufaklık.\nHazırla o minik bedenini!\nPekala, bu çetin antrenmanın nasıl\nişlediğini anlatayım.{{5:0}} Kurallar ağırlık\nkaldırmak kadar basit kardeşim!"
+    },
+    {
+      "label": "Talk_22",
+      "en": "Startin' from the bottom, ya gotta climb\nback up here within the time limit.\n\nBUT! {{5:0}}Don't fool yourself into thinking it's\nonly a climbin' challenge, little man.{{5:0}}\nYou've gotta {{0:3:0000}}pick up rupees {{0:3:FFFF}}as ya go!\nGet up the cliff within the time limit,\nand grab a {{0:3:0000}}passable number of rupees{{0:3:FFFF}}.\nDo that, and you pass the test!\nIf ya run outta time or decide to give\nup halfway through your climb...\n\n{{0:2:7D00}}{{4:1:02CD}}You'll have to return all the\nrupees ya picked up!\nThat's life, brother.{{0:2:6400}}",
+      "tr": "En alttan başlayıp süre dolmadan tekrar\nburaya tırmanman gerekiyor.\n\nAMA! {{5:0}}Bunu sadece bir tırmanma sınavı\nsanıp kendini kandırma ufaklık.{{5:0}}\nTırmanırken {{0:3:0000}}rupi toplaman {{0:3:FFFF}}şart!\nSüre dolmadan yamacı tırman ve {{0:3:0000}}geçerli\nsayıda rupi{{0:3:FFFF}} topla. Bunu yaparsan sınavı\ngeçersin!\nSüren biterse ya da tırmanışın ortasında\npes etmeye karar verirsen...\n\n{{0:2:7D00}}{{4:1:02CD}}Topladığın tüm rupileri geri\nvermek zorunda kalırsın!\nHayat böyle kardeşim.{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:082D}}We're gonna help ya push past your\nlimits, brother. {{5:0}}Your physical, mental,\nAND emotional limits!\n{{3:1:0201}}OK, enough messin' around. It's time for\nthe hardest of hard-core feats...{{0:4}}{{3:1:0203}}{{0:2:7D00}}GUT CHECK CHALLENGE!{{0:2:6400}}",
+      "tr": "{{3:1:082D}}Sınırlarını aşmana yardım edeceğiz\nkardeşim. {{5:0}}Fiziksel, zihinsel VE duygusal\nsınırlarını!\n{{3:1:0201}}Tamam, oyalanmak yeter. En çetin\nhünerlerin şahı başlıyor...{{0:4}}{{3:1:0203}}{{0:2:7D00}}YÜREK SINAMASI!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0200}}Oh! Almost forgot a tiny detail, tiny man.{{5:0}}\nNo train, no gain. And no pay, no stay!{{5:0}}\nSo yeah. It's {{0:3:0000}}20 rupees {{0:3:FFFF}}per attempt.\nYou want summa this, brother?!{{1:5:0100040000000002}}",
+      "tr": "{{3:1:0200}}Ha! Ufak bir ayrıntıyı unutuyordum ufaklık.{{5:0}}\nTer yoksa kas yok. Para yoksa geçiş yok!{{5:0}}\nYani evet. Deneme başına {{0:3:0000}}20 rupi{{0:3:FFFF}}.\nVar mısın buna kardeşim?!{{1:5:0100040000000002}}"
+    },
+    {
+      "label": "Talk_25",
+      "en": "{{3:1:080E}}{{0:2:7D00}}BRUTAL!{{0:4}}{{3:1:0201}}{{0:2:6400}}Brutally rude, tiny Hylian! This sacred\nplatform is only for true Goron men,\nas decided by the Goron Blood Brothers.\nSo shove off, non-brother! {{0:3:0000}}If you want\nrespect, ya gotta train hard to earn it{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}ACIMASIZCA!{{0:4}}{{3:1:0201}}{{0:2:6400}}Acımasızca kabasın minik Hylialı! Bu kutsal\nplatform yalnızca Goron Kan Kardeşlerinin\nseçtiği gerçek Goron erkekleri içindir.\nO yüzden ikile yabancı! {{0:3:0000}}Saygı görmek\nistiyorsan sıkı çalışıp hak edeceksin{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Talk_30",
+      "en": "Show me your power!",
+      "tr": "Göster bana gücünü!"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:2:6400}}{{0:4}}{{0:2:7D00}}{{3:1:0201}}{{0:2:6400}}This hotness here is a training ground\nfor manly Goron men. {{5:0}}We climb this cliff\nlike it's nothin', to prove our grit!\nIf you've got some guts in that tiny\nbelly of yours, then talk to my {{0:3:0200}}big bro{{0:3:FFFF}}\nup top and prove it!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:2:6400}}{{0:4}}{{0:2:7D00}}{{3:1:0201}}{{0:2:6400}}Bu ateş gibi yer mert Goron erkeklerinin\nantrenman sahasıdır. {{5:0}}Yüreğimizi kanıtlamak\niçin bu yamacı çocuk oyuncağı gibi çıkarız!\nO minicik karnında biraz yürek varsa\nyukarıdaki {{0:3:0200}}ağabeyimle{{0:3:FFFF}} konuş da kanıtla\nbakalım!"
+    },
+    {
+      "label": "Talk_29",
+      "en": "Strength is king!",
+      "tr": "Güç her şeydir!"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:032B}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:4}}{{0:2:6400}}Hi...{{5:0}} I'm trainin'...and sweaty...{{5:0}}\nGo me...{{5:0}} I can do it...{{5:0}} Brother...\n\n{{4:1:0ACD}}Argh...{{5:0}} If I were a Rito...I could just fly\nright up there...{{5:0}} If only...",
+      "tr": "{{3:1:032B}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:4}}{{0:2:6400}}Selam...{{5:0}} Çalışıyorum... ve terliyorum...{{5:0}}\nHa gayret bana...{{5:0}} Yapabilirim...{{5:0}} Kardeşim...\n\n{{4:1:0ACD}}Ah...{{5:0}} Bir Rito olsaydım... şıp diye uçup\nçıkardım şuraya...{{5:0}} Keşke..."
+    },
+    {
+      "label": "Talk_28",
+      "en": "*pant* *pant*",
+      "tr": "*nefes nefese*"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0800}}You gonna show us your grit?!\nProps, brother! {{5:0}}OK, so one training\nsession'll cost ya {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{1:5:0100040000000002}}",
+      "tr": "{{3:1:0800}}Bize yüreğini mi göstereceksin?!\nHelal olsun kardeşim! {{5:0}}Pekala, bir\nantrenman seansı {{0:3:0000}}20 rupi{{0:3:FFFF}} tutar.{{1:5:0100040000000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "No pay, no way.",
+      "tr": "Para mara vermem."
+    },
+    {
+      "label": "0001",
+      "en": "Let's do this thing!",
+      "tr": "Hadi başlayalım!"
+    },
+    {
+      "label": "0004",
+      "en": "Explain the rules.",
+      "tr": "Kuralları anlat."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0815}}Your response is as weak as your biceps!{{5:0}}\nI'm disappointed in ya, brother!\n\n{{3:1:0201}}Find your grit and rethink some things\nin life, then come back. {{5:0}}I'll be waitin'!\nI wanna see what you're made of!",
+      "tr": "{{3:1:0815}}Cevabın da pazıların kadar cılız!{{5:0}}\nBeni hayal kırıklığına uğrattın kardeşim!\n\n{{3:1:0201}}Yüreğini topla, hayatını biraz gözden\ngeçir ve sonra geri gel. {{5:0}}Bekleyeceğim!\nNeyin nesi olduğunu görmek istiyorum!"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:020E}}Wha?! Ya don't have enough rupees!{{5:0}}\nThis is trainin', not charity, brother!",
+      "tr": "{{3:1:020E}}Ne?! Yeterince rupin yok ki!{{5:0}}\nBurası antrenman sahası, hayır kurumu\ndeğil kardeşim!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0804}}You've gotta collect {{0:3:0000}}100 rupees{{0:3:FFFF}} as ya\nclimb.{{5:0}} A hard-core Goron man should\nbe able to handle that no problem!\n{{3:1:0201}}Even if ya reach the goal before time\nruns out, if ya don't grab enough\nrupees, ya fail! DON'T FAIL, BROTHER!\nGot it? Good. Then it's finally time for...{{5:2}}",
+      "tr": "{{3:1:0804}}Tırmanırken {{0:3:0000}}100 rupi{{0:3:FFFF}} toplaman gerek.{{5:0}}\nSıkı bir Goron erkeği bunun altından\nrahatlıkla kalkar!\n{{3:1:0201}}Süre bitmeden hedefe ulaşsan bile\nyeterince rupi toplamazsan kalırsın!\nSAKINA KALMA KARDEŞİM!\nAnladın mı? Güzel. O zaman vakit geldi...{{5:2}}"
+    },
+    {
+      "label": "Talk_31",
+      "en": "{{3:1:0801}}{{0:2:7D00}}GUT CHECK CHALLENGE!!{{5:0}}{{0:4}}{{4:1:09CD}}GOOOO!{{0:2:6400}}",
+      "tr": "{{3:1:0801}}{{0:2:7D00}}YÜREK SINAMASI!!{{5:0}}{{0:4}}{{4:1:09CD}}BAŞLAAAA!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0200}}The rules are dead simple. Simple as a\ndeadlift, brother!{{5:0}} I'll explain them again,\nso listen closely this time!",
+      "tr": "{{3:1:0200}}Kurallar ağırlık kaldırmak kadar basit\nkardeşim!{{5:0}} Baştan anlatacağım, bu sefer\nkulağını dört aç da dinle!"
+    },
+    {
+      "label": "Talk_24",
+      "en": "{{3:1:0200}}That's all there is to it, brother!",
+      "tr": "{{3:1:0200}}Bütün mesele bundan ibaret kardeşim!"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:080E}}{{0:2:7D00}}BEYOND MACHO!!{{0:4}}{{3:1:0201}}{{0:2:6400}}The Gut Check Challenge is an incredibly\nmacho version of traditional Goron\n{{0:3:0000}}training{{0:3:FFFF}}, little man.\nIf ya wanna learn how it's done, go talk\nto my {{0:3:0200}}big bro{{0:3:FFFF}} on top of the cliff!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}MAÇOLUĞUN ÖTESİ!!{{0:4}}{{3:1:0201}}{{0:2:6400}}Yürek Sınaması, geleneksel Goron\n{{0:3:0000}}antrenmanının{{0:3:FFFF}} inanılmaz maço bir\nhalidir ufaklık.\nNasıl yapıldığını öğrenmek istiyorsan\nyamacın tepesindeki {{0:3:0200}}ağabeyimle{{0:3:FFFF}} konuş!"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:032B}}{{0:2:5000}}I'm a manly Goron man... {{5:0}}Brother...{{0:4}}{{0:2:6400}}Oh... {{5:0}}Are you takin' the Gut Check\nChallenge too...{{5:0}}brother?\n\nThat's so...manly... {{5:0}}So Goronly even...\n*sigh*{{5:0}} If only I had Rito wings...then I\ncould just fly right up there...{{5:0}} If only...",
+      "tr": "{{3:1:032B}}{{0:2:5000}}Ben mert bir Goron erkeğiyim... {{5:0}}Kardeşim...{{0:4}}{{0:2:6400}}Aa... {{5:0}}Sen de mi Yürek Sınamasına\ngiriyorsun...{{5:0}} kardeşim?\n\nNe kadar da... mertçe... {{5:0}}Tam Goron işi...\n*iç çeker*{{5:0}} Keşke Rito kanatlarım olsaydı...\nşıp diye uçardım yukarı...{{5:0}} Keşke..."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0A01}}Huh? {{5:0}}What do ya think you're\ndoin', brother?!{{5:0}} Ya went over\nthe time limit!\n{{3:1:0201}}I know it seems harsh, but I can't let ya\nkeep those rupees! Ya didn't earn 'em.\n\nTough luck, my minuscule friend.{{5:0}}\nBut I'll be waitin' if ya wanna take the\nchallenge again. Don't let me down!",
+      "tr": "{{3:1:0A01}}Ha? {{5:0}}Ne yaptığını sanıyorsun kardeşim?!{{5:0}}\nSüreyi aştın!\n\n{{3:1:0201}}Acımasızca gelebilir ama o rupileri sende\nbırakamam! Onları hak etmedin.\n\nŞansına küs minnacık dostum.{{5:0}}\nAma sınavı tekrar denemek istersen\nbeklerim. Yüzümü kara çıkarma!"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{0:2:7D00}}{{3:1:0807}}WAIT. ONE. MINUTE. BROTHER!{{0:2:6400}}{{0:4}}{{3:1:0201}}What are ya doin'?!{{5:0}} You're runnin'\naway? From training? From a challenge?!{{5:0}}\nUnthinkable! Unimaginable! Uncool!\nI'm afraid I'm gonna have to disqualify\nya this time.{{5:0}} That means you've gotta\ngimme back the rupees ya picked up.\nBut hey, I'll be here waitin' if ya ever\nwanna try the challenge again!",
+      "tr": "{{0:2:7D00}}{{3:1:0807}}DUR. BİR. DAKİKA. KARDEŞİM!{{0:2:6400}}{{0:4}}{{3:1:0201}}Ne yapıyorsun?!{{5:0}} Kaçıyor musun?\nAntrenmandan mı? Sınavdan mı?!{{5:0}}\nDüşünülemez! Akıl almaz! Yakışmaz!\nKorkarım bu seferlik seni diskalifiye\netmem gerekecek.{{5:0}} Yani topladığın\nrupileri bana geri vermelisin.\nAma hey, sınavı tekrar denemek istersen\nburada bekliyor olacağım!"
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0801}}{{0:2:7D00}}GOOOOOAAAAL!!{{0:4}}{{3:1:020A}}That was GLORIOUS!{{0:4}}{{0:2:6400}}Nice goin', brother!{{5:0}} Now let's see\nhow many rupees ya scored.\nLooks like ya got...{{0:4}}{{0:2:7D00}}{{0:3:0000}}{{3:1:0800}}{{2:18:3C00430075007200720065006E00740054006F00740061006C004700650074005200750070006500650049006E004D0069006E006900470061006D0065000000}} rupees{{0:3:FFFF}}!{{0:2:6400}}",
+      "tr": "{{3:1:0801}}{{0:2:7D00}}HEDEEEEEF!!{{0:4}}{{3:1:020A}}MUHTEŞEMDİ!{{0:4}}{{0:2:6400}}Helal olsun kardeşim!{{5:0}} Şimdi bakalım\nkaç rupi toplamışsın.\nGörünüşe göre tam...{{0:4}}{{0:2:7D00}}{{0:3:0000}}{{3:1:0800}}{{2:18:3C00430075007200720065006E00740054006F00740061006C004700650074005200750070006500650049006E004D0069006E006900470061006D0065000000}} rupi{{0:3:FFFF}}!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:070A}}{{0:2:7D00}}UNBELIEVABLE!!{{0:4}}{{3:1:0701}}{{0:2:6400}}You've passed our training with the grit\nof a true Goron, my brother! In fact...\nyou've earned the right to call yourself...{{0:4}}the fourth Goron Blood Brother!!\n\n\n{{4:1:02CD}}As promised, you are now allowed to\nstand on this sacred platform {{5:0}}of Goron\nmanliness.{{5:0}} A real honor, I know.\nYou're officially one of us now!\nOur true Goron brother, brother!\nWelcome to the family!",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}İNANILMAZ!!{{0:4}}{{3:1:0701}}{{0:2:6400}}Gerçek bir Goron yüreğiyle antrenmanımızı\ngeçtin kardeşim! Hatta kendine şu unvanı\nverme hakkını kazandın...{{0:4}}dördüncü Goron Kan Kardeşi!!\n\n\n{{4:1:02CD}}Söz verdiğim gibi, artık Goron mertliğinin\nbu kutsal platformunda{{5:0}} durmana izin var.{{5:0}}\nBüyük onur, biliyorum.\nArtık resmen bizden birisin!\nÖzbeöz Goron kardeşimizsin kardeşim!\nAileye hoş geldin!"
+    },
+    {
+      "label": "Talk_34",
+      "en": "{{3:1:0801}}And good news, fourth brother!\nThat means you can do the GUT\nCHECK CHALLENGE all you want!\nAs a Goron Blood Brother, you're ready\nfor the HARD stuff!{{5:0}} Just lemme know\nwhen you're pumped enough to try it!",
+      "tr": "{{3:1:0801}}Sana bir de müjdem var dördüncü kardeş!\nArtık YÜREK SINAMASINA istediğin kadar\ngirebilirsin!\nBir Goron Kan Kardeşi olarak ZORLU işlere\nhazırsın!{{5:0}} Deneyecek kadar gaza geldiğinde\nbana haber vermen yeter!"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0A15}}{{0:2:7D00}}What happened, brother?!{{0:4}}{{0:2:6400}}Is that really all the rupees you were\nable to collect?! That's hardly hard-core!{{0:4}}I just know this isn't your true power,\nlittle man!{{5:0}} Goron up and try again.\nI'll be waitin' for ya!",
+      "tr": "{{3:1:0A15}}{{0:2:7D00}}Ne oldu kardeşim?!{{0:4}}{{0:2:6400}}Toplayabildiğin bütün rupi gerçekten bu\nkadar mı?! Hiç de sıkı değilmiş!{{0:4}}Bunun senin gerçek gücün olmadığını\nadım gibi biliyorum ufaklık!{{5:0}} Goronlaş da\ntekrar dene. Seni bekleyeceğim!"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0A15}}{{0:2:7D00}}NO! Not good enough, brother!{{0:4}}{{0:2:6400}}Ya didn't pick up enough rupees!\nNot even close, tiny person.{{0:4}}But hey, I just know if ya try it again,\nyou'll find your inner Goron and prevail!{{5:0}}\nI'll be waitin' for ya, brother!",
+      "tr": "{{3:1:0A15}}{{0:2:7D00}}HAYIR! Yeterli değil kardeşim!{{0:4}}{{0:2:6400}}Yeterince rupi toplayamadın!\nYaklaşamadın bile minik insan.{{0:4}}Ama hey, tekrar denersen içindeki Goron'u\nbulup başaracağına eminim!{{5:0}}\nSeni bekleyeceğim kardeşim!"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}WHAAAT?! Tough luck, brother!{{0:4}}{{0:2:6400}}You were close, but ya didn't quite\nGoron up enough to get 100 rupees.{{0:4}}Better luck next time, tiny Hylian!{{5:0}}\nI know ya can do it if ya really try.\nI'll be waitin' for ya, brother!",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}NEEEE?! Şanssızlık be kardeşim!{{0:4}}{{0:2:6400}}Çok yaklaştın ama 100 rupiye ulaşacak\nkadar Goronlaşamadın.{{0:4}}Bir dahaki sefere artık minik Hylialı!{{5:0}}\nGerçekten çabalarsan yapacağını biliyorum.\nSeni bekleyeceğim kardeşim!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:080E}}{{0:2:7D00}}It's heatin' up!{{0:4}}{{3:1:0201}}{{0:2:6400}}Huh?!{{5:0}} You'd better hurry, brother!{{5:0}}\nYour training's already started!\n\nOr are ya here to give up and gimme\nback the rupees ya picked up?{{1:4:050006000002}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}Ortalık kızışıyor!{{0:4}}{{3:1:0201}}{{0:2:6400}}Ha?!{{5:0}} Acele etsen iyi olur kardeşim!{{5:0}}\nAntrenmanın çoktan başladı!\n\nYoksa pes edip topladığın rupileri geri\nvermeye mi geldin?{{1:4:050006000002}}"
+    },
+    {
+      "label": "0005",
+      "en": "I'll never give up!",
+      "tr": "Asla pes etmem!"
+    },
+    {
+      "label": "0006",
+      "en": "Yeah, I'm done.",
+      "tr": "Evet, benden paso."
+    },
+    {
+      "label": "Talk_26",
+      "en": "{{3:1:080B}}Well said, brother!{{0:4}}{{3:1:0201}}Now go! Use all the grit ya got to climb\nup to where my bro is! Get fired up!",
+      "tr": "{{3:1:080B}}Ağzına sağlık kardeşim!{{0:4}}{{3:1:0201}}Şimdi fırlat kendini! Tüm yüreğinle\nkardeşimin yanına tırman! Ateşlen bakalım!"
+    },
+    {
+      "label": "Talk_27",
+      "en": "{{3:1:0810}}Really? How disappointing. Well then,\nI guess I'll be takin' back those rupees\nyou collected.{{0:4}}{{3:1:0201}}I will say, for you to know and respect\nyour limits earns ya some props\nin my book.\nI commend your courageous retreat!{{5:0}}\nBut!{{5:0}} I'll be waitin' for the day ya\ncome back to try again, brother!",
+      "tr": "{{3:1:0810}}Gerçekten mi? Ne büyük hayal kırıklığı.\nPekala o zaman, topladığın şu rupileri\ngeri alayım bakalım.{{0:4}}{{3:1:0201}}Yine de kendi sınırlarını bilip buna saygı\nduyman benim gözümde sana artı puan\nkazandırdı.\nBu cesur geri çekilişini takdir ediyorum!{{5:0}}\nAma!{{5:0}} Tekrar denemek için döneceğin\ngünü bekleyeceğim kardeşim!"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:032B}}{{0:2:5000}}So manly... {{5:0}}Brother...{{0:4}}{{0:2:6400}}You're a true...{{5:0}}manly Goron man...{{5:0}}\nDo your best...{{5:0}} Brother...",
+      "tr": "{{3:1:032B}}{{0:2:5000}}Çok mertçe... {{5:0}}Kardeşim...{{0:4}}{{0:2:6400}}Sen gerçek...{{5:0}} mert bir Goron erkeğisin...{{5:0}}\nElinden geleni yap...{{5:0}} Kardeşim..."
+    },
+    {
+      "label": "Talk_50",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, you're the guy who won the {{0:3:0000}}contest\nof endurance{{0:3:FFFF}}! Welcome to our Goron\ntraining ground, the home of...\n{{0:2:7D00}}Gut Check Challenge!!{{0:4}}{{0:2:6400}}This is where we come to get RIPPED.\nAND. SHREDDED. It's where Goron boys\nbecome Goron men, brother!{{1:4:070008000001}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, sen {{0:3:0000}}dayanıklılık yarışmasını{{0:3:FFFF}} kazanan\nyiğitsin! Goron antrenman sahamıza, yani\nşunun yuvasına hoş geldin...\n{{0:2:7D00}}Yürek Sınaması!!{{0:4}}{{0:2:6400}}Buraya SERT. VE. SAĞLAM. olmaya geliriz.\nGoron oğlanlarının Goron erkeği olduğu\nyerdir burası kardeşim!{{1:4:070008000001}}"
+    },
+    {
+      "label": "Talk_51",
+      "en": "{{3:1:0800}}{{0:2:7D00}}I AIN'T MOVIN' A MUSCLE,\nBROTHER! {{5:0}}Not a single,\nwell-defined muscle!{{0:4}}{{0:2:6400}}{{3:1:0201}}This right here is a special platform\nthat's only for those who've conquered\nthe {{0:3:0000}}Gut Check Challenge{{0:3:FFFF}}!\nBesides, my littlest bro is in the middle\nof trainin' right now. A brother does NOT\ninterrupt a brother's trainin', brother!\n{{3:1:0B10}}That said...you ARE the guy who won\nthe {{0:3:0000}}contest of endurance{{0:3:FFFF}}. So I guess\nmy question is...\n{{3:1:0804}}{{0:2:7D00}}WHAT ARE YA WAITIN' FOR,\nBROTHER?! GET TRAININ'!{{0:4}}{{3:1:0201}}{{0:2:6400}}Yeah, that's it! {{0:3:0000}}If you can clear our\nextreme training program, I'll move\noutta your way{{0:3:FFFF}}!{{1:4:030002000001}}",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}TEK BİR KASIMI BİLE KIPIRDATMAM\nKARDEŞİM! {{5:0}}Tek bir biçimli\nkasımı bile!{{0:4}}{{0:2:6400}}{{3:1:0201}}Burası yalnızca {{0:3:0000}}Yürek Sınamasını{{0:3:FFFF}} fethedenlere\nayrılmış özel bir platformdur!\n\nAyrıca en küçük kardeşim şu an antrenmanın\ntam ortasında. Bir kardeş asla diğer\nkardeşin antrenmanını bölmez kardeşim!\n{{3:1:0B10}}Gerçi... sen {{0:3:0000}}dayanıklılık yarışmasını{{0:3:FFFF}}\nkazanan yiğitsin. O yüzden asıl sorum\nşu...\n{{3:1:0804}}{{0:2:7D00}}NE DURUYORSUN KARDEŞİM?!\nBAŞLA ANTRENMANA!{{0:4}}{{3:1:0201}}{{0:2:6400}}Evet, işte bu! {{0:3:0000}}Bu zorlu antrenman\nprogramımızı geçebilirsen önünden\nçekilirim{{0:3:FFFF}}!{{1:4:030002000001}}"
+    },
+    {
+      "label": "Talk_52",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, you're the guy who won the {{0:3:0000}}contest\nof endurance{{0:3:FFFF}}! Welcome to our Goron\ntraining ground, the home of...\n{{0:2:7D00}}Gut Check Challenge!{{0:4}}{{0:2:6400}}If you can {{0:3:0000}}clear this extreme training\nprogram, I'll move outta your way{{0:3:FFFF}},\nbrother!{{1:4:030002000001}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, sen {{0:3:0000}}dayanıklılık yarışmasını{{0:3:FFFF}} kazanan\nyiğitsin! Goron antrenman sahamıza, yani\nşunun yuvasına hoş geldin...\n{{0:2:7D00}}Yürek Sınaması!{{0:4}}{{0:2:6400}}{{0:3:0000}}Bu zorlu antrenman programını\ngeçebilirsen önünden çekilirim{{0:3:FFFF}}\nkardeşim!{{1:4:030002000001}}"
+    },
+    {
+      "label": "Talk_53",
+      "en": "{{3:1:080A}}{{0:2:7D00}}UNBELIEVABLE!!{{0:4}}{{3:1:0201}}{{0:2:6400}}You've passed our training with the\ngrit of a true Goron, my brother!!{{0:4}}Now that you've managed to clear our\nextreme training AND the {{0:3:0000}}contest of\nendurance{{0:3:FFFF}}...\nYou've earned the right to call yourself...\nthe fourth Goron Blood Brother!\n\nAs promised, you are now allowed to\nstand on this sacred platform {{5:0}}of Goron\nmanliness. {{5:0}}You're honored, I know.\nNow you're officially and irrevocably one\nof us! Our true Goron brother, brother!\nWelcome to the family!",
+      "tr": "{{3:1:080A}}{{0:2:7D00}}İNANILMAZ!!{{0:4}}{{3:1:0201}}{{0:2:6400}}Gerçek bir Goron yüreğiyle antrenmanımızı\ngeçtin kardeşim!!{{0:4}}Hem bu zorlu antrenmanımızı HEM DE\n{{0:3:0000}}dayanıklılık yarışmasını{{0:3:FFFF}} geçmeyi\nbaşardığına göre...\nKendine şu unvanı verme hakkını kazandın...\ndördüncü Goron Kan Kardeşi!\n\nSöz verdiğim gibi, artık Goron mertliğinin\nbu kutsal platformunda {{5:0}}durmana izin var.{{5:0}}\nOnur duydun, biliyorum.\nArtık resmen ve geri dönülmez biçimde\nbizden birisin! Özbeöz Goron kardeşimizsin\nkardeşim! Aileye hoş geldin!"
+    },
+    {
+      "label": "Talk_55",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oh! You're the guy who won the {{0:3:0000}}contest\nof endurance{{0:3:FFFF}}!\n\nSome undying need for gains must have\nguided you here. I'm sure of it. Welcome\nto our extreme Goron training ground!\nYou should talk to my {{0:3:0200}}big bro{{0:3:FFFF}} up at the\ntop so you can achieve full-on Goron\nmanliness, brother!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oo! Sen {{0:3:0000}}dayanıklılık yarışmasını{{0:3:FFFF}} kazanan\nyiğitsin!\n\nSeni buraya sönmek bilmeyen bir kas yapma\narzusu getirmiş olmalı. Adım gibi eminim.\nZorlu Goron antrenman sahamıza hoş geldin!\nTam anlamıyla Goron mertliğine erişmek\niçin en tepedeki {{0:3:0200}}ağabeyimle{{0:3:FFFF}} konuşmalısın\nkardeşim!"
+    },
+    {
+      "label": "Talk_60",
+      "en": "{{3:1:032B}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:4}}{{0:2:6400}}Oh... You're the guy...{{5:0}}from the {{0:3:0000}}contest\nof...endurance{{0:3:FFFF}}...{{5:0}} I can't climb...{{5:0}}\nthis cliff...{{5:0}}brother...\nBut you...{{5:0}} I bet you can do it...{{0:4}}*sigh*{{5:0}} If only I were a Rito...I could just\nfly right up there...{{5:0}} If only...",
+      "tr": "{{3:1:032B}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:4}}{{0:2:6400}}Aa... Sen...{{5:0}} {{0:3:0000}}dayanıklılık... yarışmasındaki{{0:3:FFFF}}\nkişisin...{{5:0}} Ben bu yamacı...{{5:0}}\ntırmanamıyorum...{{5:0}} kardeşim...\nAma sen...{{5:0}} Bence sen başarırsın...{{0:4}}*iç çeker*{{5:0}} Keşke bir Rito olsaydım... şıp\ndiye uçup çıkardım şuraya...{{5:0}} Keşke..."
+    },
+    {
+      "label": "Talk_70",
+      "en": "{{3:1:0A00}}{{0:2:7D00}}PUMP IT UP...BROTHER?!{{0:4}}{{0:2:6400}}Hey, you're the guy who gave up during\nthe {{0:3:0000}}contest of endurance{{0:3:FFFF}}!{{5:0}}\nDidn't think I'd see YOU here.\n{{3:1:0201}}This is our extremely hard-core Goron\ntraining ground, the home of...{{0:4}}{{3:1:0800}}{{0:2:7D00}}Gut Check Challenge!!{{0:4}}{{3:1:0201}}{{0:2:6400}}This is where we come to get RIPPED.\nAND. SHREDDED. It's where Goron boys\nbecome Goron men, brother!{{1:4:070008000001}}",
+      "tr": "{{3:1:0A00}}{{0:2:7D00}}KASLARA KUVVET... KARDEŞİM?!{{0:4}}{{0:2:6400}}Hey, sen {{0:3:0000}}dayanıklılık yarışması{{0:3:FFFF}} sırasında\npes eden kişisin!{{5:0}}\nSENİ burada göreceğimi hiç sanmazdım.\n{{3:1:0201}}Burası bizim aşırı çetin Goron antrenman\nsahamız, yani şunun yuvası...{{0:4}}{{3:1:0800}}{{0:2:7D00}}Yürek Sınaması!!{{0:4}}{{3:1:0201}}{{0:2:6400}}Buraya SERT. VE. SAĞLAM. olmaya geliriz.\nGoron oğlanlarının Goron erkeği olduğu\nyerdir burası kardeşim!{{1:4:070008000001}}"
+    },
+    {
+      "label": "Talk_71",
+      "en": "{{0:2:7D00}}{{3:1:080E}}I AIN'T MOVIN' A MUSCLE,\nBROTHER! {{5:0}}Not a single,\nwell-defined muscle!{{0:4}}{{3:1:0201}}{{0:2:6400}}This is a special platform! Sacred even!{{5:0}}\nOnly real Goron men, as decided by us\nthree Goron Blood Brothers, are allowed.\nBesides, my littlest bro is in the middle\nof trainin' right now. A brother does NOT\ninterrupt a brother's trainin', brother!\n{{3:1:0B10}}That said...you ARE the guy who failed\nthe {{0:3:0000}}contest of endurance{{0:3:FFFF}}. So there's\nonly one thing for you to do...\n{{3:1:0804}}{{0:2:7D00}}GET TRAININ', BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Yeah, that's it! {{0:3:0000}}If you can clear our\nhard-core training program, I'll move\noutta your way{{0:3:FFFF}}!{{1:4:030002000001}}",
+      "tr": "{{0:2:7D00}}{{3:1:080E}}TEK BİR KASIMI BİLE KIPIRDATMAM\nKARDEŞİM! {{5:0}}Tek bir biçimli\nkasımı bile!{{0:4}}{{3:1:0201}}{{0:2:6400}}Burası özel bir platform! Hatta kutsal!{{5:0}}\nBuraya yalnızca biz üç Goron Kan Kardeşinin\nonayladığı gerçek Goron erkekleri çıkabilir.\nAyrıca en küçük kardeşim şu an antrenmanın\ntam ortasında. Bir kardeş asla diğer\nkardeşin antrenmanını bölmez kardeşim!\n{{3:1:0B10}}Gerçi... sen {{0:3:0000}}dayanıklılık yarışmasında{{0:3:FFFF}}\nbaşarısız olan kişisin. O yüzden yapman\ngereken tek bir şey var...\n{{3:1:0804}}{{0:2:7D00}}BAŞLA ANTRENMANA KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Evet, işte bu! {{0:3:0000}}Çetin antrenman programımızı\ngeçebilirsen önünden çekilirim{{0:3:FFFF}}!{{1:4:030002000001}}"
+    },
+    {
+      "label": "Talk_72",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, {{5:0}}you're the guy who gave up during\nthe {{0:3:0000}}contest of endurance{{0:3:FFFF}}!\n\nThis is our extremely hard-core Goron\ntraining ground, the home of...\n\n{{3:1:0800}}{{0:2:7D00}}Gut Check Challenge!!{{0:4}}{{3:1:0201}}{{0:2:6400}}If you can {{0:3:0000}}clear this training program,\nI'll move outta your way{{0:3:FFFF}}!{{1:4:030002000001}}",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, {{5:0}}sen {{0:3:0000}}dayanıklılık yarışması{{0:3:FFFF}} sırasında\npes eden kişisin!\n\nBurası bizim aşırı çetin Goron antrenman\nsahamız, yani şunun yuvası...\n\n{{3:1:0800}}{{0:2:7D00}}Yürek Sınaması!!{{0:4}}{{3:1:0201}}{{0:2:6400}}{{0:3:0000}}Bu antrenman programını geçebilirsen\nönünden çekilirim{{0:3:FFFF}}!{{1:4:030002000001}}"
+    },
+    {
+      "label": "Talk_75",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, you're the guy who gave up during\nthe {{0:3:0000}}contest of endurance{{0:3:FFFF}}!\n\nIf you're serious about winnin' the\n{{0:3:0000}}contest{{0:3:FFFF}}, you should train here first!\n\nGo on, talk to my {{0:3:0200}}big bro{{0:3:FFFF}} up at the top\nso you can achieve full-on Goron\nmanliness, brother!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey, sen {{0:3:0000}}dayanıklılık yarışması{{0:3:FFFF}} sırasında\npes eden kişisin!\n\n{{0:3:0000}}Yarışmayı{{0:3:FFFF}} kazanmak konusunda ciddiysen\nönce burada antrenman yapmalısın!\n\nHadi durma, tam anlamıyla Goron mertliğine\nerişmek için en tepedeki {{0:3:0200}}ağabeyimle{{0:3:FFFF}}\nkonuş kardeşim!"
+    },
+    {
+      "label": "Talk_80",
+      "en": "{{3:1:032B}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:4}}{{0:2:6400}}Oh... You're the guy...{{5:0}}who turned\nhis back on...{{5:0}}the {{0:3:0000}}contest...{{5:0}}\nof endurance{{0:3:FFFF}}...\nBut hey...{{5:0}} I'm not one...{{5:0}}to judge...\n\n\n{{4:1:0ACD}}*sigh* If only I were a Rito...{{5:0}}then I could\njust fly right up there...{{5:0}} If only...",
+      "tr": "{{3:1:032B}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:4}}{{0:2:6400}}Aa... Sen...{{5:0}} {{0:3:0000}}dayanıklılık...{{5:0}} yarışmasına{{0:3:FFFF}}\nsırtını dönen...{{5:0}} kişisin...\n\nAma neyse...{{5:0}} Yargılamak...{{5:0}} bana düşmez...\n\n\n{{4:1:0ACD}}*iç çeker* Keşke bir Rito olsaydım...{{5:0}} şıp diye\nuçup çıkardım şuraya...{{5:0}} Keşke..."
+    }
+  ]
+}

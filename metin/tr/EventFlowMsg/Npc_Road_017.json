@@ -1,0 +1,200 @@
+{
+  "file": "EventFlowMsg/Npc_Road_017.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0510}}Is everything...OK now?",
+      "tr": "{{3:1:0510}}Her şey... yolunda mı artık?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0510}}Umm... {{5:0}}Are you OK?{{5:1}} You're not hurt,\nare you?",
+      "tr": "{{3:1:0510}}Şey... {{5:0}}İyi misin?{{5:1}} Yaralanmadın,\ndeğil mi?"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0112}}Thanks...{{5:0}} Th-thanks for helping me!",
+      "tr": "{{3:1:0112}}Sağ ol...{{5:0}} Y-yardım ettiğin için sağ ol!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0112}}Yikes... {{5:0}}I really hate monsters.{{5:1}}\nThanks for helping me!",
+      "tr": "{{3:1:0112}}Öf... {{5:0}}Canavarlardan gerçekten nefret\nediyorum.{{5:1}} Yardım ettiğin için sağ ol!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0512}}I was always so sure that if that ever\nhappened...{{5:0}}I'd just run away quickly.\n{{5:1}}But my knees wouldn't stop shaking!",
+      "tr": "{{3:1:0512}}Öyle bir şey başıma gelirse...{{5:0}} hemen\nkoşup kaçarım diye düşünürdüm hep.\n{{5:1}}Ama dizlerimin bağı çözüldü!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0512}}I thought both my trip AND my life had\ncome to an end here.{{5:1}} Thanks so much\nfor helping me!",
+      "tr": "{{3:1:0512}}Hem yolculuğumun HEM hayatımın burada\nbittiğini sandım.{{5:1}} Yardım ettiğin için\nçok teşekkürler!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:032A}}Where'd the monster go?{{5:1}} Is it gone?!{{5:1}}\nLet's get outta here while we still can!",
+      "tr": "{{3:1:032A}}Canavar nereye gitti?{{5:1}} Gitti mi?!{{5:1}}\nFırsatımız varken kaçalım buradan!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:092A}}Oh, what to do...{{5:1}} Monsters are such\na hindrance...",
+      "tr": "{{3:1:092A}}Ah, ne yapsam...{{5:1}} Canavarlar ne büyük\nengel..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Monsters are still about...{{5:1}}\nOh, what am I to do...",
+      "tr": "{{3:1:032A}}Canavarlar hala etrafta...{{5:1}}\nAh, ne yapacağım ben..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}If you tried to battle every monster,\nyou'd need more lives than a cat!",
+      "tr": "{{3:1:032A}}Her canavarla dövüşmeye kalksan\nkediden fazla canın olması gerekir!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:081F}}Run away! {{5:0}}Go on, hurry!{{5:0}} The {{0:3:0200}}Guardian{{0:3:FFFF}}'s\ngonna get you!",
+      "tr": "{{3:1:081F}}Kaç! {{5:0}}Hadi, çabuk!{{5:0}} {{0:3:0200}}Muhafız{{0:3:FFFF}} seni\nyakalayacak!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}I must find a way to thank you!",
+      "tr": "{{3:1:010B}}Sana teşekkür etmenin bir yolunu\nbulmalıyım!"
+    },
+    {
+      "label": "Near00",
+      "en": "What a lovely morning!",
+      "tr": "Ne güzel bir sabah!"
+    },
+    {
+      "label": "Near02",
+      "en": "Something feels off...",
+      "tr": "Bir tuhaflık var..."
+    },
+    {
+      "label": "Near03",
+      "en": "Maybe I'll take a nap...",
+      "tr": "Belki biraz kestiririm..."
+    },
+    {
+      "label": "Near04",
+      "en": "I was expecting it to rain...",
+      "tr": "Yağmur bekliyordum zaten..."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0000}}I doubt you can tell,{{5:0}} but this horse runs\nlike the wind! \n\nIt's a daily tradition for this horse and me\nto ride to the horse statue over at the\n{{0:3:0200}}Sanidin Park Ruins{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Fark etmemiş olabilirsin{{5:0}} ama bu at\nrüzgar gibi koşar!\n\nAtımla her gün {{0:3:0200}}Sanidin Park Harabeleri{{0:3:FFFF}}\ntarafındaki at heykeline sürmek bizim\ngünlük geleneğimizdir."
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0000}}It's a daily tradition for my horse and me\nto ride to the horse statue over at the\n{{0:3:0200}}Sanidin Park Ruins{{0:3:FFFF}}. Today's no different!",
+      "tr": "{{3:1:0000}}Atımla her gün {{0:3:0200}}Sanidin Park Harabeleri{{0:3:FFFF}}\ntarafındaki at heykeline sürmek günlük\ngeleneğimizdir. Bugün de farklı değil!"
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0B10}}I don't know why, but...{{5:0}}\n\n\nlooking at Hyrule Castle...{{5:0}}fills me with an\noverwhelming feeling of dread.",
+      "tr": "{{3:1:0B10}}Neden bilmiyorum ama...{{5:0}}\n\n\nHyrule Kalesi'ne bakmak...{{5:0}} içimi ağır\nbir dehşet duygusuyla dolduruyor."
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0510}}I don't know why, but...{{5:0}}looking at\nHyrule Castle fills me with an\noverwhelming feeling of dread.",
+      "tr": "{{3:1:0510}}Neden bilmiyorum ama...{{5:0}} Hyrule\nKalesi'ne bakmak içimi ağır bir dehşet\nduygusuyla dolduruyor."
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0000}}There are lots of hills past Manhala\nBridge up ahead, {{5:0}}so traveling by horse\nis the best option.\nBy the way, can you whistle?{{0:2:5000}}{{5:1}} {{0:2:6400}}I ask\nbecause that makes it much easier\nto call your horse.",
+      "tr": "{{3:1:0000}}İlerideki Manhala Köprüsü'nden sonra\nçok tepe var,{{5:0}} o yüzden atla gitmek\nen iyi seçenek.\nBu arada, ıslık çalabiliyor musun?{{0:2:5000}}{{5:1}} {{0:2:6400}}\nAtını çağırmayı çok kolaylaştırıyor da\no yüzden sordum."
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0000}}By the way, can you whistle?{{0:2:5000}}{{5:1}} {{0:2:6400}}I ask\nbecause that makes it much easier\nto call your horse.",
+      "tr": "{{3:1:0000}}Bu arada, ıslık çalabiliyor musun?{{0:2:5000}}{{5:1}} {{0:2:6400}}\nAtını çağırmayı çok kolaylaştırıyor da\no yüzden sordum."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0000}}If you're lucky, you might be able to\nsee a shooting star when gazing at\nthe night sky.\nIf you go to where a shooting star lands,{{5:0}}\nyou'll find treasure there!\n\n{{3:1:0B10}}...Or so I've heard. {{5:1}}I would love to see a\nshooting star at least once in my life!",
+      "tr": "{{3:1:0000}}Şanslıysan gece gökyüzüne bakarken\nkayan bir yıldız görebilirsin.\n\nYıldızın düştüğü yere gidersen{{5:0}} orada\nhazine bulursun!\n\n{{3:1:0B10}}...En azından öyle duydum. {{5:1}}Hayatımda\nbir kez olsun kayan yıldız görmek çok\nisterdim!"
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0000}}If you go to where a shooting star lands,{{5:0}}\napparently you'll find treasure there.\n\n{{3:1:0B10}}A shooting star...{{5:2}} Oh, how I'd love to see\none with my own eyes...",
+      "tr": "{{3:1:0000}}Kayan bir yıldızın düştüğü yere gidersen{{5:0}}\norada hazine buluyormuşsun.\n\n{{3:1:0B10}}Kayan bir yıldız...{{5:2}} Ah, kendi gözlerimle\nbir tane görmeyi ne çok isterdim..."
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0000}}Even from this park, if you take a look...{{5:0}}\nyou can see {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}. {{5:0}}See it?\n\n{{3:1:0B10}}However, I can't really enjoy the view.{{5:0}}\nI can't explain it, but I just feel uneasy\nwhen I look at it...",
+      "tr": "{{3:1:0000}}Bu parktan bile bakınca...{{5:0}} {{0:3:0200}}Hyrule\nKalesi{{0:3:FFFF}} görünüyor. {{5:0}}Görüyor musun?\n\n{{3:1:0B10}}Ama manzaranın tadını çıkaramıyorum.{{5:0}}\nAçıklayamıyorum ama ona bakınca içim\nhuzursuz oluyor..."
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0510}}The view of {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}from here...{{5:2}}\nWhen I see it, I become overwhelmed\nwith dread.",
+      "tr": "{{3:1:0510}}Buradan {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} manzarası...{{5:2}}\nOna bakınca içimi büyük bir dehşet\nkaplıyor."
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0000}}You probably know this, but there are\nmonsters that appear only at night.\nSkeletal monsters and flying monsters...{{5:0}}\nIf you have any sense at all, you don't\never want to see those things.",
+      "tr": "{{3:1:0000}}Biliyorsundur herhalde, sadece gece\nortaya çıkan canavarlar var.\nİskelet canavarlar, uçan canavarlar...{{5:0}}\nBiraz aklın varsa o şeylerle asla\nkarşılaşmak istemezsin."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0000}}Monsters that appear at night are very\ndangerous.{{5:2}} Skeletons and awful winged\ncreatures...{{5:2}} Just the thought terrifies me!",
+      "tr": "{{3:1:0000}}Gece çıkan canavarlar çok tehlikelidir.{{5:2}}\nİskeletler, korkunç kanatlı yaratıklar...{{5:2}}\nDüşüncesi bile ödümü patlatıyor!"
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0000}}Near here, there lives something called\n{{5:0}}the {{0:3:0000}}Lord of the Mountain{{0:3:FFFF}}, they say.\n\nI don't know if it's, like...a big fish or a\nstubborn old man or what. {{5:0}}Who knows!",
+      "tr": "{{3:1:0000}}Buralara yakın bir yerde {{5:0}}{{0:3:0000}}Dağın Efendisi{{0:3:FFFF}}\ndenen bir şey yaşıyormuş.\n\nBüyük bir balık mı, inatçı bir ihtiyar mı\nyoksa başka bir şey mi bilmem. {{5:0}}Kim bilir!"
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0000}}The {{0:3:0000}}Lord of the Mountain{{0:3:FFFF}} is said to live\nnear here...{{5:2}}\n\nIs it a big fish? A stubborn old man?{{5:0}}\nOr is it something else altogether...",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Dağın Efendisi{{0:3:FFFF}} buralara yakın bir yerde\nyaşıyormuş...{{5:2}}\n\nBüyük bir balık mı? İnatçı bir ihtiyar mı?{{5:0}}\nYoksa bambaşka bir şey mi..."
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0000}}There's an abandoned rest area on the\nhigh road. {{5:0}}It seems like someone once\nlived there.\nBut even if it's abandoned, a rest area is\na rest area.{{5:1}} I'm sure it's a great place\nfor travelers to relax!",
+      "tr": "{{3:1:0000}}Anayol üzerinde terk edilmiş bir\ndinlenme yeri var. {{5:0}}Bir zamanlar orada\nbiri yaşıyormuş gibi duruyor.\nTerk edilmiş de olsa dinlenme yeri\ndinlenme yeridir.{{5:1}} Gezginlerin soluklanması\niçin harika bir yerdir bence!"
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0000}}There's an abandoned rest area on the\nhigh road. {{5:1}}I'm sure it was once a great\nplace for travelers of yore to relax!",
+      "tr": "{{3:1:0000}}Anayol üzerinde terk edilmiş bir\ndinlenme yeri var. {{5:1}}Eski zamanların\ngezginleri için harika bir yermiş kesin!"
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0000}}The night belongs to the monsters.{{5:0}}\nWhen it gets dark, urge your horse to\nhustle and find a safe place to hide.",
+      "tr": "{{3:1:0000}}Gece canavarlara aittir.{{5:0}} Hava\nkararınca atını mahmuzlayıp saklanacak\ngüvenli bir yer bul."
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0000}}Night monsters are no joking matter.\n{{5:2}}When it gets dark, you'd better hurry\nand find somewhere safe to hide.",
+      "tr": "{{3:1:0000}}Gece canavarlarının şakası olmaz.\n{{5:2}}Hava kararınca acele edip saklanacak\ngüvenli bir yer bulsan iyi olur."
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0000}}I'm very cautious, so I don't like to go\nout on nights when monsters are about.\nIt's not that I'm scared or anything...",
+      "tr": "{{3:1:0000}}Çok tedbirliyimdir, o yüzden canavarların\ndolaştığı gecelerde dışarı çıkmam.\nKorktuğumdan değil yani..."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0000}}I'm very cautious,{{5:2}} so I don't go out on\nnights when monsters are about.",
+      "tr": "{{3:1:0000}}Çok tedbirliyimdir,{{5:2}} o yüzden canavarların\ndolaştığı gecelerde dışarı çıkmam."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}It feels amazing to gallop between the\n{{0:3:0200}}Outskirt Stable {{0:3:FFFF}}and {{0:3:0200}}Sanidin Park Ruins{{0:3:FFFF}}\non horseback.\nIt helps that my horse is beyond reliable.{{5:1}}\nI hope you find a good horse too!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Dış Mahalle Ahırı{{0:3:FFFF}} ile {{0:3:0200}}Sanidin Park\nHarabeleri{{0:3:FFFF}} arasında dörtnala at sürmek\nharika bir his.\nAtımın son derece güvenilir olması da\nişi kolaylaştırıyor.{{5:1}} Umarım sen de\niyi bir at bulursun!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:000C}}Rain is pure romance, but even still...{{5:0}}\nI don't feel like riding my horse\nright now.",
+      "tr": "{{3:1:000C}}Yağmur çok romantik ama yine de...{{5:0}}\nŞu an at süresim hiç yok."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:000C}}Nooo!{{5:0}} It's raining!{{5:1}} I guess I'll have to\nwait here...",
+      "tr": "{{3:1:000C}}Hayııır!{{5:0}} Yağmur yağıyor!{{5:1}} Burada\nbeklemem gerekecek galiba..."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "file": "EventFlowMsg/KorokMini_RodShiren.msbt",
+  "entries": [
+    {
+      "label": "Npc_kokiri012_R_Talk001",
+      "en": "{{3:1:0700}}Hey!{{5:0}} Are you the hero? Could it be?{{5:1}}\nWelcome to Korok Forest!\n\nYou're...{{5:1}}much, much cooler looking than\nI thought you'd be!\n\n{{3:1:0609}}But to be sure you're up to the task at\nhand...I prepared a {{0:3:0000}}trial{{0:3:FFFF}} for you!\n\nWhat do you think?!\nWill you accept my {{0:3:0000}}trial{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Hey!{{5:0}} Sen kahraman mısın? Yoksa o musun?{{5:1}}\nKorok Ormanı'na hoş geldin!\n\nDüşündüğümden...{{5:1}}çok, çok daha havalı\ngörünüyorsun!\n\n{{3:1:0609}}Ama bu görevin üstesinden gelebileceğinden\nemin olmak için... sana bir {{0:3:0000}}sınav{{0:3:FFFF}}\nhazırladım!\nNe dersin?!\n{{0:3:0000}}Sınavımı{{0:3:FFFF}} kabul ediyor musun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_kokiri012_R_Talk000",
+      "en": "{{3:1:0700}}Hey, Mr. Hero, sir!{{5:0}} We need to make sure\nyou're resourceful enough to shoulder\nHyrule's burden.\nThat's why I've prepared a {{0:3:0000}}trial{{0:3:FFFF}} just for\nyou! Are you ready?{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Hey, Bay Kahraman!{{5:0}} Hyrule'un yükünü\nomuzlayacak kadar becerikli olduğundan\nemin olmalıyız.\nBu yüzden sırf senin için bir {{0:3:0000}}sınav{{0:3:FFFF}}\nhazırladım! Hazır mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_kokiri012_R_Talk010",
+      "en": "{{3:1:0609}}We need to be sure you're resourceful\nenough to shoulder Hyrule's burden.\nWill you undergo my {{0:3:0000}}trial{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0609}}Hyrule'un yükünü omuzlayacak kadar\nbecerikli olduğunu görmeliyiz.\n{{0:3:0000}}Sınavıma{{0:3:FFFF}} girecek misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll do it!",
+      "tr": "Gireceğim!"
+    },
+    {
+      "label": "0001",
+      "en": "Maybe later...",
+      "tr": "Belki sonra..."
+    },
+    {
+      "label": "Npc_kokiri012_R_Talk020",
+      "en": "{{3:1:070A}}Hooray!{{5:0}} Show me a {{0:3:0000}}rod with the power\nof ice{{0:3:FFFF}}, please!\n\n{{3:1:0601}}You can wave this rod to freeze monsters\nin their tracks! {{0:3:0200}}Ice Wizzrobes{{0:3:FFFF}} love to\nwreak havoc with them.\n{{3:1:0B09}}If Mr. Hero were to wield a {{0:3:0000}}rod with the\npower of ice{{0:3:FFFF}}, {{5:0}}he would be even\nstronger...and cooler!",
+      "tr": "{{3:1:070A}}Yaşasın!{{5:0}} Lütfen bana {{0:3:0000}}buz gücüne sahip\nbir asa{{0:3:FFFF}} göster!\n\n{{3:1:0601}}Bu asayı sallayınca canavarlar olduğu\nyerde donup kalır! {{0:3:0200}}Buz Wizzrobeları{{0:3:FFFF}}\nonlarla ortalığı kasıp kavurmaya bayılır.\n{{3:1:0B09}}Bay Kahraman {{0:3:0000}}buz gücüne sahip bir asa{{0:3:FFFF}}\nkullansa, {{5:0}}hem daha güçlü... hem de\ndaha havalı olurdu!"
+    },
+    {
+      "label": "Npc_kokiri012_R_Talk030",
+      "en": "{{3:1:0900}}I see... {{5:0}}That's too bad.\nCome back if you change your mind!",
+      "tr": "{{3:1:0900}}Anladım... {{5:0}}Ne yazık.\nFikrini değiştirirsen yine gel!"
+    },
+    {
+      "label": "Npc_kokiri012_R_Talk040",
+      "en": "{{3:1:0A00}}Huh?!{{5:1}} What's that thing you're carrying?",
+      "tr": "{{3:1:0A00}}Haa?!{{5:1}} Yanında taşıdığın o şey ne?"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk000",
+      "en": "{{3:1:0000}}Show me a {{0:3:0000}}rod with the power of ice{{0:3:FFFF}}!\nWord in the wood is it's the\n{{0:3:0200}}Ice Wizzrobe{{0:3:FFFF}}'s weapon of choice.",
+      "tr": "{{3:1:0000}}Bana {{0:3:0000}}buz gücüne sahip bir asa{{0:3:FFFF}} göster!\nOrmanda konuşulanlara göre {{0:3:0200}}Buz Wizzrobe{{0:3:FFFF}}\nen çok bu silahı severmiş."
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk010",
+      "en": "{{3:1:0000}}Now where might one find an\n{{0:3:0200}}Ice Wizzrobe{{0:3:FFFF}}? I wonder what kind of\nclimate they prefer.",
+      "tr": "{{3:1:0000}}Peki bir {{0:3:0200}}Buz Wizzrobe{{0:3:FFFF}} nerede bulunur?\nAcaba nasıl bir iklimi seviyorlardır?"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk020",
+      "en": "{{3:1:0713}}Whoa! Looks like you've located an\n{{0:3:0000}}ice rod{{0:3:FFFF}}!\n\n{{3:1:0B01}}But...{{5:0}}you're going to have to equip it to\nimpress me!",
+      "tr": "{{3:1:0713}}Vay canına! Görünüşe göre bir\n{{0:3:0000}}Buz Asası{{0:3:FFFF}} bulmuşsun!\n\n{{3:1:0B01}}Ama...{{5:0}}beni etkilemek için onu kuşanıp\ngöstermelisin!"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk030",
+      "en": "{{3:1:0700}}Shimmering!{{5:0}} Sparkling!\nWhat a sight to behold!",
+      "tr": "{{3:1:0700}}Işıl ışıl!{{5:0}} Pırıl pırıl!\nNe muhteşem bir manzara!"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk031",
+      "en": "{{3:1:0B00}}That thing you're carrying on your\nback... There's no doubt about it—it's an\n{{0:3:0000}}ice rod{{0:3:FFFF}}! Show it to me, Mr. Hero!",
+      "tr": "{{3:1:0B00}}Sırtında taşıdığın o şey... Hiç şüphe\nyok, bu bir {{0:3:0000}}Buz Asası{{0:3:FFFF}}!\nBana da göster, Bay Kahraman!"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk040",
+      "en": "{{3:1:0A01}}Is that a {{0:3:0200}}blizzard rod{{0:3:FFFF}}?!{{5:0}}\nIncredible shimmer!{{5:0}}\nUnbelievable sparkle!",
+      "tr": "{{3:1:0A01}}O bir {{0:3:0200}}Tipi Asası{{0:3:FFFF}} mı?!{{5:0}}\nİnanılmaz bir ışıltı!{{5:0}}\nAkıl almaz bir parıltı!"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk041",
+      "en": "{{3:1:0B00}}Whoa whoa whoa!{{5:1}} Is that an {{0:3:0000}}ice rod{{0:3:FFFF}}\nstrapped to your back?",
+      "tr": "{{3:1:0B00}}Vay vay vay!{{5:1}} Sırtındaki şey bir\n{{0:3:0000}}Buz Asası{{0:3:FFFF}} mı yoksa?"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk050",
+      "en": "{{3:1:0701}}Thank you, Mr. Hero. Your weapon\nis so amazingly, wonderfully sparkly!\nI must give you something as thanks!",
+      "tr": "{{3:1:0701}}Teşekkürler, Bay Kahraman. Silahın\no kadar harika ve pırıl pırıl ki!\nTeşekkür olarak sana bir şey vermeliyim!"
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk060",
+      "en": "{{3:1:0700}}Clink! {{5:0}}Sparkle...",
+      "tr": "{{3:1:0700}}Çın! {{5:0}}Pırıl pırıl..."
+    },
+    {
+      "label": "Npc_kokiri012_F_Talk061",
+      "en": "{{3:1:0B00}}That thing on your back...{{5:1}}\nThat's an {{0:3:0200}}ice rod{{0:3:FFFF}}!{{0:4}}{{3:1:0A01}}Hold up. {{5:1}}I was sure you had something\nstronger! Equip it and show me.\nSHOW ME!",
+      "tr": "{{3:1:0B00}}Sırtındaki o şey...{{5:1}}\nO bir {{0:3:0200}}Buz Asası{{0:3:FFFF}}!{{0:4}}{{3:1:0A01}}Bir dakika. {{5:1}}Sende daha güçlüsü olduğuna\neminim! Kuşan da göster bana.\nGÖSTER BANA!"
+    },
+    {
+      "label": "Npc_kokiri012_R_Near000",
+      "en": "Mr. Hero...",
+      "tr": "Bay Kahraman..."
+    }
+  ]
+}

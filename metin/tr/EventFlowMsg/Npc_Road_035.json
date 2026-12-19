@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_035.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:010B}}I'm saved!",
+      "tr": "{{3:1:010B}}Kurtuldum!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}Looks like I'm gonna make it!",
+      "tr": "{{3:1:010B}}Kurtulacağım galiba!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0102}}Did...{{5:1}}did you save me?",
+      "tr": "{{3:1:0102}}Beni...{{5:1}} sen mi kurtardın?"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0002}}If you get chased by a monster,{{5:0}} your\nbest chance of escape is on horseback.",
+      "tr": "{{3:1:0002}}Bir canavar peşine düşerse{{5:0}} en iyi\nkaçış şansın at sırtındadır."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:030C}}But when it came down to it, I just froze.",
+      "tr": "{{3:1:030C}}Ama iş başa düşünce donakaldım."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:030C}}My plan was to escape on horseback.{{5:1}}\nBut plans don't mean anything.",
+      "tr": "{{3:1:030C}}Planım at sırtında kaçmaktı.{{5:1}}\nAma planların hiç anlamı yokmuş."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}Are those vile monsters gone?",
+      "tr": "{{3:1:030C}}O iğrenç canavarlar gitti mi?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}I'm worried about my horse...",
+      "tr": "{{3:1:030C}}Atım için endişeleniyorum..."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}I want to escape on horseback,{{5:0}} but I'm\nafraid to move from here.",
+      "tr": "{{3:1:032A}}At sırtında kaçmak istiyorum{{5:0}} ama\nburadan kıpırdamaya korkuyorum."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}What a disaster...",
+      "tr": "{{3:1:032A}}Ne felaket..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}RUN!{{5:0}} Run away from the {{0:3:0200}}Guardian{{0:3:FFFF}}!",
+      "tr": "{{3:1:041F}}KOŞ!{{5:0}} {{0:3:0200}}Muhafız'dan{{0:3:FFFF}} kaç!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0109}}It's not much, but please take this.",
+      "tr": "{{3:1:0109}}Çok bir şey değil ama lütfen bunu al."
+    },
+    {
+      "label": "Near00",
+      "en": "Carrots...",
+      "tr": "Havuçlar..."
+    },
+    {
+      "label": "Near01",
+      "en": "Paraglider? I wonder...",
+      "tr": "Planör mü? Acaba..."
+    },
+    {
+      "label": "Near02",
+      "en": "Whoa, boy...",
+      "tr": "Çüş, oğlum..."
+    },
+    {
+      "label": "Near03",
+      "en": "Mechanical horses? Bah!",
+      "tr": "Mekanik atlar mı? Peh!"
+    },
+    {
+      "label": "Near04",
+      "en": "*neigh*",
+      "tr": "*kişneme*"
+    },
+    {
+      "label": "MSG_Kyu_00",
+      "en": "{{3:1:0002}}There's one thing I absolutely can't\ntravel without.{{5:0}} Know what it is?\n\nIt's{{5:1}} my horse.\n\n\nAs long as I have my horse, I don't need\nanything else.{{5:0}} He's more important than\nI am, to be honest!",
+      "tr": "{{3:1:0002}}Olmadan asla yola çıkamayacağım bir\nşey var.{{5:0}} Ne olduğunu biliyor musun?\n\nO{{5:1}} benim atım.\n\n\nAtım yanımda olduğu sürece başka hiçbir\nşeye ihtiyacım yok.{{5:0}} Doğrusunu istersen\nbenden bile önemli!"
+    },
+    {
+      "label": "MSG_Kyu_00_1",
+      "en": "{{3:1:0004}}The thing I absolutely can't travel\nwithout {{5:0}}is my horse.",
+      "tr": "{{3:1:0004}}Olmadan asla yola çıkamayacağım şey{{5:0}}\natımdır."
+    },
+    {
+      "label": "MSG_Kyu_01",
+      "en": "{{3:1:0006}}Hmm?{{5:0}} Let me guess...{{5:2}}you want me to\ntell you about horses.\n\nWell, you're in luck.{{5:0}} I could talk about\nhorses all day.\n\nLet's see here... Do you know how to\nproperly praise your horse?\n\n{{3:1:010B}}Pet your horse when it follows directions.{{5:2}}\nPet it when it works hard.\n\n{{3:1:0001}}Praise your horse at the right time to\nreinforce good behavior.",
+      "tr": "{{3:1:0006}}Hım?{{5:0}} Tahmin edeyim...{{5:2}} sana atlardan\nbahsetmemi istiyorsun.\n\nŞanslısın.{{5:0}} Bütün gün atlardan\nkonuşabilirim.\n\nBakalım... Atını nasıl doğru öveceğini\nbiliyor musun?\n\n{{3:1:010B}}Sözünü dinlediğinde atını okşa.{{5:2}}\nÇok çalıştığında okşa.\n\n{{3:1:0001}}İyi davranışı pekiştirmek için atını\ndoğru zamanda öv."
+    },
+    {
+      "label": "MSG_Kyu_01_1",
+      "en": "{{3:1:010B}}Pet your horse when it follows directions.{{5:2}}\nPet it when it works hard.\n\n{{3:1:0001}}Praise your horse at the right time to\nreinforce good behavior.",
+      "tr": "{{3:1:010B}}Sözünü dinlediğinde atını okşa.{{5:2}}\nÇok çalıştığında okşa.\n\n{{3:1:0001}}İyi davranışı pekiştirmek için atını\ndoğru zamanda öv."
+    },
+    {
+      "label": "MSG_Kyu_02",
+      "en": "{{3:1:0002}}I'm glad you wanted to chat with me,{{5:0}} but\nI really only like to talk about horses.\nSo...\nDid you know that horses can swim in a\npinch?\n\nName another animal that can swim.{{5:1}}\nTrick question—you can't. But horses\nhave it down cold. {{5:0}}BOOM.",
+      "tr": "{{3:1:0002}}Benimle sohbet etmek istemene sevindim{{5:0}}\nama ben sadece atlardan konuşmayı\nseverim. Yani...\nAtların zorda kalınca yüzebildiğini\nbiliyor muydun?\n\nYüzebilen başka bir hayvan söyle.{{5:1}}\nTuzak soru, söyleyemezsin. Ama atlar\nbu işi çözmüş. {{5:0}}BUM."
+    },
+    {
+      "label": "MSG_Kyu_02_1",
+      "en": "{{3:1:0006}}Did you know that horses can swim in a\npinch?",
+      "tr": "{{3:1:0006}}Atların zorda kalınca yüzebildiğini\nbiliyor muydun?"
+    },
+    {
+      "label": "MSG_Kyu_03",
+      "en": "{{3:1:0002}}I'm the kind of guy who sees everything\nin his life through horse-tinted glasses.\n\nDid you know that some of the stables in\nHyrule have slightly different bridle and\nsaddle styles?\nI know of four for sure:\n\n\nWoodland Stable, Highland Stable,\nOutskirt Stable,{{5:1}}\nand South Akkala Stable...",
+      "tr": "{{3:1:0002}}Ben hayatındaki her şeye at gözlüğüyle\nbakan bir adamım.\n\nHyrule'daki bazı ahırların biraz farklı\ndizgin ve eyer tarzları olduğunu biliyor\nmuydun?\nKesin bildiğim dört tane var:\n\n\nOrmanlık Ahırı, Yayla Ahırı, Dış Mahalle\nAhırı{{5:1}} ve Güney Akkala Ahırı..."
+    },
+    {
+      "label": "MSG_Kyu_03_1",
+      "en": "{{3:1:0004}}I know of four stables in Hyrule that have\nslightly different bridle and saddle styles:\n\nWoodland Stable, Highland Stable,\nOutskirt Stable,{{5:1}} and South Akkala Stable.",
+      "tr": "{{3:1:0004}}Hyrule'da biraz farklı dizgin ve eyer\ntarzları olan dört ahır biliyorum:\n\nOrmanlık Ahırı, Yayla Ahırı, Dış Mahalle\nAhırı{{5:1}} ve Güney Akkala Ahırı."
+    },
+    {
+      "label": "MSG_Kyu_04",
+      "en": "{{3:1:0002}}I love every little thing about horses.\nI love their fur, the way they smell,\ntheir bones even.\nSpeaking of bones, I once rode a horse\nmade of nothing but bones! No lie! It\nwas up in the snowy mountains.\nWas I scared, you ask? Nope. I could\nnever be scared of a horse.\n\n{{3:1:010B}}That bony horse ran really well, and it\nwas actually a surprisingly comfortable\nride.",
+      "tr": "{{3:1:0002}}Atlarla ilgili her zerreyi severim.\nTüylerini, kokularını, hatta kemiklerini\nbile.\nKemik demişken, bir keresinde sırf\nkemikten oluşan bir ata bindim! Yalan\ndeğil! Karlı dağlardaydı.\nKorktum mu? Hayır. Bir attan asla\nkorkmam.\n\n{{3:1:010B}}O kemikli at çok iyi koşuyordu ve\nşaşırtıcı derecede rahattı."
+    },
+    {
+      "label": "MSG_Kyu_04_1",
+      "en": "{{3:1:010B}}The horse made of bones that I rode up\nin the snowy mountains was surprisingly\ncomfortable to mount.",
+      "tr": "{{3:1:010B}}Karlı dağlarda bindiğim o kemikten at\nşaşırtıcı derecede rahattı."
+    },
+    {
+      "label": "RetMSG_Kyu_00",
+      "en": "{{3:1:0002}}I'll tell you now, {{5:0}}you'd best give up hope\nof hearing about anything other than\nhorses from me.\nGirls often talk dreamily about princes on\nwhite horses or some odd nonsense...\n\nBut I couldn't care less about some\nstuffy prince. Give me the white horse!\n\n{{3:1:010B}}Pinto, chestnut, black...{{5:1}} Horse coats\ncome in many different colors,{{5:1}} but white\nhorses take my breath away.",
+      "tr": "{{3:1:0002}}Şimdiden söyleyeyim,{{5:0}} benden atlar\ndışında bir şey duymayı umma.\n\nKızlar hep beyaz atlı prenslerden falan\nhayalperestçe bahseder...\n\nAma sıkıcı bir prens umurumda değil.\nBana beyaz atı ver!\n\n{{3:1:010B}}Alaca, kestane, yağız...{{5:1}} Atların çok\nçeşitli donları vardır{{5:1}} ama beyaz atlar\nnefesimi keser."
+    },
+    {
+      "label": "RetMSG_Kyu_00_1",
+      "en": "{{3:1:010B}}Pinto, chestnut, black...{{5:1}} Horse coats\ncome in many different colors,{{5:1}} but pure-\nwhite horses take my breath away.",
+      "tr": "{{3:1:010B}}Alaca, kestane, yağız...{{5:1}} Atların çok\nçeşitli donları vardır{{5:1}} ama bembeyaz\natlar nefesimi keser."
+    },
+    {
+      "label": "RetMSG_Kyu_01",
+      "en": "{{3:1:0002}}I'm terrible at communicating with other\npeople,{{5:0}} but horses love me.\n\n{{3:1:0412}}You can't expect a horse to ride hard for\nyou if you don't have a meaningful\nconnection with it.\n{{3:1:0501}}Spending time with your horse is the\nbest way to establish a connection.",
+      "tr": "{{3:1:0002}}İnsanlarla iletişimde berbatım{{5:0}} ama\natlar beni sever.\n\n{{3:1:0412}}Aranızda gerçek bir bağ yoksa atının\nsenin için var gücüyle koşmasını\nbekleyemezsin.\n{{3:1:0501}}Bağ kurmanın en iyi yolu atınla vakit\ngeçirmektir."
+    },
+    {
+      "label": "RetMSG_Kyu_01_1",
+      "en": "{{3:1:0004}}You can't expect a horse to ride hard for\nyou if you don't have a meaningful\nconnection with it.",
+      "tr": "{{3:1:0004}}Aranızda gerçek bir bağ yoksa atının\nsenin için var gücüyle koşmasını\nbekleyemezsin."
+    },
+    {
+      "label": "RetMSG_Kyu_02",
+      "en": "{{3:1:0002}}I spend two-thirds of every day thinking\nabout horses{{5:0}} and the remaining third\ndreaming about them.\n{{3:1:0006}}Hey, did you know wild horses will run\nfrom you if they sense you approaching?\nIt can be pretty frustrating.\nBut the ones that are hard to catch\nusually perform the best.",
+      "tr": "{{3:1:0002}}Her günün üçte ikisini atları düşünerek,{{5:0}}\nkalan üçte birini de rüyamda görerek\ngeçiririm.\n{{3:1:0006}}Hey, yabani atların yaklaştığını\nsezerse kaçtığını biliyor muydun?\nEpey sinir bozucu olabiliyor.\nAma yakalaması zor olanlar genelde\nen iyi koşanlardır."
+    },
+    {
+      "label": "RetMSG_Kyu_02_1",
+      "en": "{{3:1:0004}}Remember, wild horses that are quicker\nto run from you are generally the best\nperformers.",
+      "tr": "{{3:1:0004}}Unutma, senden en çabuk kaçan yabani\natlar genelde en iyi koşanlardır."
+    },
+    {
+      "label": "RetMSG_Kyu_03",
+      "en": "{{3:1:0002}}If you came to ask me about\nHyrule Castle,{{5:0}} you're barking up\nthe wrong tree.\nHorses,{{5:0}} horses,{{5:1}} horses.\nThat's all I care about.\n\n{{3:1:0004}}Finding and taming a wild horse is like\nadopting a new family member...{{5:0}}\nthat you can sit on.\nOnce you register your horse companion\nat a stable,{{5:2}} it'll always be by your side.{{5:2}}\nForever. {{5:2}}Unless it dies.",
+      "tr": "{{3:1:0002}}Bana Hyrule Kalesi'ni sormaya geldiysen{{5:0}}\nyanlış kapı çaldın.\n\nAtlar,{{5:0}} atlar,{{5:1}} atlar.\nTek derdim budur.\n\n{{3:1:0004}}Yabani bir at bulup evcilleştirmek, yeni\nbir aile ferdi edinmek gibidir...{{5:0}} üstüne\noturabileceğin bir aile ferdi.\nAt dostunu ahıra kaydettirdin mi{{5:2}}\nhep yanında olur.{{5:2}} Sonsuza dek.{{5:2}}\nTabii ölmezse."
+    },
+    {
+      "label": "RetMSG_Kyu_03_1",
+      "en": "{{3:1:0004}}Once you tame a wild horse, it becomes\nfamily.{{5:0}} Register it at a stable to make it\nofficial.",
+      "tr": "{{3:1:0004}}Yabani bir atı evcilleştirince aileden\nolur.{{5:0}} Resmileştirmek için ahıra\nkaydettir."
+    },
+    {
+      "label": "RetMSG_Kyu_04",
+      "en": "{{3:1:0002}}If you get me started about horses, you'll\nbe here for a while.{{5:1}} I can go on about\nhorses longer than a horse's face.\nThis saddle fits my horse's back\nperfectly,{{5:1}} and it also fits my rear end\nperfectly. I'm mighty happy with it.\nThis bridle is easy to grasp,{{5:1}} and it's\npretty elastic, so it's easy to handle.\n\nWhen you register a wild horse at a\nstable,{{5:0}} they'll fit it with a saddle and\na bridle.\n{{3:1:0004}}Well, that's all I have to say about that.{{5:1}}\nDidn't go on as long as I thought I\nwould.",
+      "tr": "{{3:1:0002}}Beni atlar konusunda konuşturursan\nburadan zor kalkarsın.{{5:1}} At yüzü kadar\nuzun konuşabilirim.\nBu eyer atımın sırtına tam oturuyor,{{5:1}}\nbenim kıçıma da tam oturuyor. Ondan\nçok memnunum.\nBu dizgini tutması kolay,{{5:1}} esnek de,\no yüzden idare etmesi rahat.\n\nYabani bir atı ahıra kaydettirince{{5:0}}\nona eyer ve dizgin takarlar.\n\n{{3:1:0004}}Eh, bu konuda diyeceklerim bu kadar.{{5:1}}\nSandığım kadar uzun sürmedi."
+    },
+    {
+      "label": "RetMSG_Kyu_04_1",
+      "en": "{{3:1:0000}}When you register a wild horse at a\nstable,{{5:0}} they'll fit it with a saddle and\na bridle.",
+      "tr": "{{3:1:0000}}Yabani bir atı ahıra kaydettirince{{5:0}}\nona eyer ve dizgin takarlar."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}I talk about horses so much that my wife\nleft me...{{5:2}}for a horse.\n\nBut it's not all bad. Gives me more time\nto talk about horses.\n\n{{3:1:0004}}I heard that there's something special\nnear Satori Mountain northwest of\nthe Great Plateau.\nTo the east of the mountain, you'll find\nSanidin Park Ruins, and near there...\nis a special horse fit for a king.",
+      "tr": "{{3:1:0002}}Atlardan o kadar çok bahsettim ki karım\nbeni terk etti...{{5:2}} bir at için.\n\nAma o kadar da kötü değil. Atlardan\nkonuşmak için daha çok vaktim oluyor.\n\n{{3:1:0004}}Büyük Plato'nun kuzeybatısındaki Satori\nDağı yakınında özel bir şey varmış.\n\nDağın doğusunda Sanidin Park Harabeleri\nvar, onun yakınında da... bir krala\nyakışacak özel bir at."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0002}}I'm bored and it's raining, so how\nabout I give you a little horse quiz.\n\nWhite horse...{{5:0}} Giant horse...{{5:0}} Mechanical\nhorse... {{5:0}}Bone horse... {{5:2}}Now,{{5:0}} which of\nthese horses doesn't exist in this world?{{5:1}}\n{{3:1:0004}}The answer will be revealed someday,\nsomewhere.{{5:0}} It may even have already\nbeen revealed to you.",
+      "tr": "{{3:1:0002}}Canım sıkılıyor ve yağmur yağıyor,\no yüzden sana ufak bir at testi yapayım.\n\nBeyaz at...{{5:0}} Dev at...{{5:0}} Mekanik at... {{5:0}}\nKemik at... {{5:2}}Şimdi,{{5:0}} bu atlardan hangisi\nbu dünyada yoktur?{{5:1}}\n{{3:1:0004}}Cevap bir gün bir yerde ortaya çıkacak.{{5:0}}\nBelki de sana çoktan görünmüştür."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0510}}It's raining stallions and mares!",
+      "tr": "{{3:1:0510}}Gökten aygırlarla kısraklar yağıyor!"
+    }
+  ]
+}

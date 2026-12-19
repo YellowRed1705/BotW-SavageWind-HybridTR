@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_SearchStone.msbt",
+  "entries": [
+    {
+      "label": "QL_SearchStone_Name",
+      "en": "A Fragmented Monument",
+      "tr": "Parçalanmış Anıt"
+    },
+    {
+      "label": "QL_SearchStone_Desc",
+      "en": "Garini wants to know what the fragmented\nstone monument said when it was whole.\n\nHe's asked you to note down with whatever\ntools you have what each scattered fragment\nof the monument looks like.",
+      "tr": "Garini, parçalanmış taş anıtın bütün haldeyken\nne yazdığını öğrenmek istiyor.\n\nSenden, elindeki araçlarla anıtın etrafa\nsavrulmuş her bir parçasının görünümünü\nkaydetmeni istedi."
+    },
+    {
+      "label": "QL_SearchStone_Step1",
+      "en": "You took {{0:3:0000}}pictures {{0:3:FFFF}}of the scattered fragments\nof the stone monument and showed them\nto Garini.\n\nOnce assembled, you discovered that the\nwriting on the monument read as follows:\n\n\"When the two find their place and kneel\nin reverence, the shrine will reveal itself.\"\n",
+      "tr": "Taş anıtın etrafa dağılmış parçalarının\n{{0:3:0000}}fotoğraflarını{{0:3:FFFF}} çektin ve Garini'ye gösterdin.\n\nParçaları birleştirdiğinizde anıttaki yazının\nşöyle olduğunu keşfettin:\n\n\"İki kişi yerini alıp saygıyla diz çöktüğünde,\ntapınak kendini gösterecektir.\""
+    },
+    {
+      "label": "QL_SearchStone_Finish",
+      "en": "You knelt on one platform as Garini took his\nplace on the other, causing an ancient shrine\nto appear!\n\nGarini seemed satisfied as he gazed upon the\nnew discovery.",
+      "tr": "Garini diğer platformda yerini alırken sen de\nbirinin üzerinde diz çöktün ve kadim bir\ntapınak ortaya çıktı!\n\nGarini bu yeni keşfi izlerken epey memnun\ngörünüyordu."
+    }
+  ]
+}

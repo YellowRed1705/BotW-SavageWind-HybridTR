@@ -1,0 +1,140 @@
+{
+  "file": "Tips/TipsItem.msbt",
+  "entries": [
+    {
+      "label": "Weapon_00",
+      "en": "Where's the Fire?{{0:4}}When a wooden weapon or shield catches fire, you can extinguish\nit by unequipping the burning item.",
+      "tr": "Ateşi Söndür{{0:4}}Ahşap bir silahın veya kalkanın alev aldığında, yanan eşyayı\nüzerinden çıkararak söndürebilirsin."
+    },
+    {
+      "label": "Weapon_01",
+      "en": "Weapon Durability{{0:4}}Durability varies with every weapon. Always be aware of the condition\nof your equipment. A weapon breaking at the wrong time is never\na good thing.",
+      "tr": "Silah Dayanıklılığı{{0:4}}Her silahın dayanıklılığı farklıdır. Ekipmanının durumunu her zaman\ntakip et. Bir silahın en kritik anda kırılması hiç hoş olmaz."
+    },
+    {
+      "label": "Weapon_02",
+      "en": "Throwing Weapons{{0:4}}If your weapon is close to breaking, try throwing it at an enemy\nusing {{1:7:15CD}}. It will double your damage if it hits!",
+      "tr": "Silah Fırlatma{{0:4}}Silahın kırılmak üzereyse {{1:7:15CD}} ile onu bir düşmana fırlatmayı dene.\nİsabet ederse iki kat hasar verir!"
+    },
+    {
+      "label": "Weapon_03",
+      "en": "Special Bows{{0:4}}A few bows fire multiple arrows at once. They offer several times\nthe power of normal bows, while strangely only consuming one\narrow at a time.",
+      "tr": "Özel Yaylar{{0:4}}Bazı yaylar aynı anda birden fazla ok atar. Normal yayların birkaç\nkatı güç sunmalarına rağmen, ilginçtir ki yalnızca tek bir ok\nharcarlar."
+    },
+    {
+      "label": "Weapon_04",
+      "en": "More Than a Weapon{{0:4}}Metal weapons create sparks that can be used to light a fire.\nFurthermore, if you set a wooden weapon on fire, it can be\nused as a torch.",
+      "tr": "Silahtan Fazlası{{0:4}}Metal silahlar ateş yakmak için kullanabileceğin kıvılcımlar çıkarır.\nAyrıca ahşap bir silahı tutuşturarak meşale gibi kullanabilirsin."
+    },
+    {
+      "label": "Weapon_06",
+      "en": "Boomerangs{{0:4}}Throw a boomerang with {{1:7:15CD}}, and it will fly in a large arc before\nreturning to you. What goes around comes around!",
+      "tr": "Bumeranglar{{0:4}}Bir bumerangı {{1:7:15CD}} ile fırlattığında geniş bir yay çizerek sana geri\ndöner. Giden elbet geri döner!"
+    },
+    {
+      "label": "Weapon_07",
+      "en": "Weapon Bonuses{{0:4}}Some weapons you'll come across have special properties that set\nthem apart from others of their class, such as superior durability or\nabove-average attack power.",
+      "tr": "Silah Bonusları{{0:4}}Karşılaşacağın bazı silahlar, yüksek dayanıklılık ya da ortalamanın\nüstünde saldırı gücü gibi onları kendi sınıfındaki diğer silahlardan\nayıran özel niteliklere sahiptir."
+    },
+    {
+      "label": "Weapon_08",
+      "en": "Critical Hit{{0:4}}When using a weapon with this bonus, the last hit in a series of\nattacks will deal double the damage.",
+      "tr": "Kritik Vuruş{{0:4}}Bu bonusa sahip bir silah kullandığında, ardışık saldırılarının\nson darbesi iki kat hasar verir."
+    },
+    {
+      "label": "Weapon_09",
+      "en": "Master Sword{{0:4}}When your hearts are full, you can fire a beam from the sword\nwith {{1:7:15CD}}. The more Heart Containers you have, the further the\nbeam's range.",
+      "tr": "Usta Kılıç{{0:4}}Kalplerin doluyken {{1:7:15CD}} ile kılıçtan enerji ışını fırlatabilirsin.\nNe kadar çok Kalp Kabın varsa ışının menzili de o kadar uzar."
+    },
+    {
+      "label": "Armor_00",
+      "en": "Armor Sets{{0:4}}Wearing the top, bottom, and headwear from the same set can earn\nyou some bonus effects.",
+      "tr": "Zırh Takımları{{0:4}}Aynı takıma ait başlık, üst ve alt parçaları birlikte giymek\nsana ek etkiler kazandırabilir."
+    },
+    {
+      "label": "Material_00",
+      "en": "Collecting Ingredients{{0:4}}There are many more ingredients than those used for cooking food.\nCollect and experiment with different ingredients to make all sorts\nof things!",
+      "tr": "Malzeme Toplama{{0:4}}Yalnızca yemek pişirmek için kullanılanlardan çok daha fazla\nmalzeme vardır. Farklı malzemeler toplayıp deneyerek her türlü\nşeyi yapabilirsin!"
+    },
+    {
+      "label": "Material_01",
+      "en": "Cooking Secrets{{0:4}}Using more of an effect-imparting ingredient when cooking will\nincrease that effect in the resulting dish.",
+      "tr": "Pişirme Sırları{{0:4}}Yemek pişirirken özel etki veren bir malzemeden daha fazla koymak,\nhazırlanan yemeğin o etkisini güçlendirir."
+    },
+    {
+      "label": "Material_02",
+      "en": "Monster Ingredients{{0:4}}If you combine monster parts dropped by fallen foes in a cooking pot\nwith things like lizards and butterflies, you can create elixirs with\nspecial effects.",
+      "tr": "Canavar Malzemeleri{{0:4}}Yendiğin düşmanlardan düşen canavar parçalarını tencerede\nkertenkele ya da kelebek gibi canlılarla birleştirerek\nözel etkili iksirler yapabilirsin."
+    },
+    {
+      "label": "Material_03",
+      "en": "Roasting Ingredients{{0:4}}Throw ingredients like mushrooms or fish directly into a fire to roast \nthem and up their health benefits. Keep in mind that roasting an\ningredient won't activate its potential special effect.",
+      "tr": "Malzeme Közleme{{0:4}}Mantar ya da balık gibi malzemeleri doğrudan ateşe atıp közleyerek\nverdikleri canı artırabilirsin. Ancak közlemenin, malzemenin olası\nözel etkisini etkinleştirmeyeceğini unutma."
+    },
+    {
+      "label": "Material_04",
+      "en": "Fairy Effects{{0:4}}If you keep a fairy in your pouch, it will automatically restore some\nhearts when you fall in battle.",
+      "tr": "Peri Etkileri{{0:4}}Çantanda bir peri taşırsan, savaşta yenik düştüğünde otomatik olarak\nkalplerinin bir kısmını yeniler."
+    },
+    {
+      "label": "Material_05",
+      "en": "Gems{{0:4}}The gems that sometimes drop when you break ore deposits fetch\na high price when sold.",
+      "tr": "Değerli Taşlar{{0:4}}Maden yataklarını kırdığında bazen düşen değerli taşlar,\nsatıldığında yüksek fiyat getirir."
+    },
+    {
+      "label": "Material_06",
+      "en": "Cooking Pots{{0:4}}Cook up some wild cuisine by throwing together some ingredients\nand seeing what happens. You can't cook with an unlit pot.",
+      "tr": "Pişirme Tencereleri{{0:4}}Birkaç malzemeyi tencereye atıp ne çıkacağını görerek doğanın\nlezzetlerini keşfet. Altı yanmayan bir tencerede yemek\npişiremezsin."
+    },
+    {
+      "label": "Material_07",
+      "en": "Cutting Grass{{0:4}}Wildlife taking shelter in the grass will sometimes jump out when you\ncut down their hiding place.",
+      "tr": "Ot Biçme{{0:4}}Otların arasında gizlenen küçük canlılar, saklandıkları yeri\nbiçtiğinde bazen aniden dışarı fırlar."
+    },
+    {
+      "label": "Material_08",
+      "en": "No Stone Unturned{{0:4}}Wildlife taking shelter under a rock will sometimes jump out when you\nlift up their hiding place.",
+      "tr": "Taşların Altı{{0:4}}Bir kayanın altına gizlenen küçük canlılar, kayayı kaldırdığında\nbazen aniden dışarı fırlar."
+    },
+    {
+      "label": "Material_09",
+      "en": "Octo Balloon{{0:4}}When inflated, this sac obtained from defeating Octoroks is\nextremely buoyant. Place one near something you want to lift\nto make it float into the air.",
+      "tr": "Octo Balonu{{0:4}}Octorokları yenerek elde edilen bu kese şişirildiğinde son derece\nhafif olur. Havaya kaldırmak istediğin bir nesnenin yanına\nkoyarak onu uçurabilirsin."
+    },
+    {
+      "label": "Material_10",
+      "en": "Fairy Effects{{0:4}}If you have a fairy help you cook, the tonic you produce together\nrestores a great deal of hearts.",
+      "tr": "Peri Etkileri{{0:4}}Yemek pişirirken bir periden yardım alırsan, birlikte hazırladığınız\nşifa iksiri çok sayıda kalp yeniler."
+    },
+    {
+      "label": "Material_11",
+      "en": "Scorching Climates{{0:4}}In the extreme heat of volcanic regions, ingredients will cook simply\nby placing them on the ground. Use this to your advantage to\nprepare meals on the go.",
+      "tr": "Kavurucu İklimler{{0:4}}Volkanik bölgelerin aşırı sıcağında malzemeleri yalnızca yere\nbırakarak pişirebilirsin. Yolda yemek hazırlamak için bundan\nfaydalan."
+    },
+    {
+      "label": "Material_12",
+      "en": "Freezing Climates{{0:4}}Some ingredients will freeze if submerged in ice-cold water or when\nleft out in frigid regions. There are a few ingredients that taste\neven better frozen.",
+      "tr": "Dondurucu İklimler{{0:4}}Bazı malzemeler buz gibi suya bırakıldığında ya da dondurucu\nbölgelerde bekletildiğinde donar. Hatta bazıları donmuş haldeyken\ndaha da lezzetli olur."
+    },
+    {
+      "label": "Material_13",
+      "en": "Luring Fish{{0:4}}Tossing ingredients that serve as bait near fish in the water will\nattract them. Different bait works on different kinds of fish.",
+      "tr": "Balıkları Çekme{{0:4}}Suda yüzen balıkların yakınına yem olabilecek malzemeler atmak\nonları kendine çeker. Farklı balık türleri farklı yemleri sever."
+    },
+    {
+      "label": "Material_14",
+      "en": "What's That, Pooch?{{0:4}}If you befriend a dog, it may lead you to something interesting.",
+      "tr": "Ne Var Orada, Dostum?{{0:4}}Bir köpekle dost olursan, seni ilginç bir şeye götürebilir."
+    },
+    {
+      "label": "Material_15",
+      "en": "Ingredient Effects{{0:4}}Certain ingredients give elixirs or dishes special properties.\nBut don't get greedy: ingredients with different effects will\ncancel each other out.",
+      "tr": "Malzeme Etkileri{{0:4}}Bazı malzemeler yemeklere veya iksirlere özel etkiler kazandırır.\nAma açgözlülük etme: Farklı etkilere sahip malzemeler\nbirbirinin etkisini iptal eder."
+    },
+    {
+      "label": "Material_16",
+      "en": "Ingredient Effects{{0:4}}You can only enjoy one effect from a dish or elixir at any given time.\nIf you're relying on an active effect, be careful not to cancel it\nby eating something with a new effect.",
+      "tr": "Malzeme Etkileri{{0:4}}Aynı anda bir yemekten ya da iksirden yalnızca tek bir etki\nalabilirsin. Etkin bir özelliğe güveniyorsan, farklı etkili\nbir şey yiyerek onu iptal etmemeye dikkat et."
+    }
+  ]
+}

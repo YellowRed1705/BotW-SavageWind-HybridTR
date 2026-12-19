@@ -1,0 +1,300 @@
+{
+  "file": "EventFlowMsg/Gerudo_Ch_Poison.msbt",
+  "entries": [
+    {
+      "label": "oasis016_Talk20",
+      "en": "{{3:1:0900}}Ah... Vai-from-out-of-town...\nSav'otta...",
+      "tr": "{{3:1:0900}}Ah... Şehir dışından gelen vai...\nSav'otta..."
+    },
+    {
+      "label": "oasis016_Talk21",
+      "en": "{{3:1:0900}}Ah... Vai-from-out-of-town...\nSav'aaq...",
+      "tr": "{{3:1:0900}}Ah... Şehir dışından gelen vai...\nSav'aaq..."
+    },
+    {
+      "label": "oasis016_Talk22",
+      "en": "{{3:1:0900}}Ah... Vai-from-out-of-town...\nSav'saaba...",
+      "tr": "{{3:1:0900}}Ah... Şehir dışından gelen vai...\nSav'saaba..."
+    },
+    {
+      "label": "oasis016_Talk23",
+      "en": "{{3:1:0700}}Ah, vai-from-out-of-town!\nSav'otta!",
+      "tr": "{{3:1:0700}}Ah, şehir dışından gelen vai!\nSav'otta!"
+    },
+    {
+      "label": "oasis016_Talk24",
+      "en": "{{3:1:0700}}Ah, vai-from-out-of-town!\nSav'aaq!",
+      "tr": "{{3:1:0700}}Ah, şehir dışından gelen vai!\nSav'aaq!"
+    },
+    {
+      "label": "oasis016_Talk25",
+      "en": "{{3:1:0700}}Ah, vai-from-out-of-town!\nSav'saaba!",
+      "tr": "{{3:1:0700}}Ah, şehir dışından gelen vai!\nSav'saaba!"
+    },
+    {
+      "label": "oasis016_Talk00",
+      "en": "{{3:1:0925}}*sniff*\nI wanted to plant an orchard, so...\n\nI picked up trash... I pulled the weeds...\nI tilled the ground...\n\nI did all the stuff you're supposed to do\nto make the soil happy...\n\nBut...{{5:2}} But...{{5:2}}\n\n\nThe {{0:3:0000}}trash{{0:3:FFFF}}...{{5:2}}\n\n\n{{4:1:23CD}}All this {{0:3:0000}}trash{{0:3:FFFF}} keeps getting washed down\ninto the water trough, and now I can't\nuse the water there anymore.\nAnd if I can't use the water anymore... \nmy orchard is doomed!",
+      "tr": "{{3:1:0925}}*hıçk*\nMeyve bahçesi kurmak istiyordum, o yüzden...\n\nÇöpleri topladım... Otları yoldum...\nToprağı belledim...\n\nToprak mutlu olsun diye ne gerekiyorsa\nyaptım...\n\nAma...{{5:2}} Ama...{{5:2}}\n\n\n{{0:3:0000}}Çöpler{{0:3:FFFF}}...{{5:2}}\n\n\n{{4:1:23CD}}Bu {{0:3:0000}}çöpler{{0:3:FFFF}} hep su oluğuna akıp geliyor,\nartık oradaki suyu kullanamıyorum.\n\nSuyu kullanamazsam...\nmeyve bahçem mahvolur!"
+    },
+    {
+      "label": "oasis016_Talk19",
+      "en": "{{3:1:0925}}*sniff*\n\n\nI wanted to plant an orchard here...\n\n\nI picked up trash... I pulled the weeds...\nI tilled the ground...\n\nI did all the stuff you're supposed to do\nto make the earth happy...\n\nBut...{{5:2}} But...{{5:2}}\n\n\nThe {{0:3:0000}}trash{{0:3:FFFF}}...{{5:2}}\n\n\n{{4:1:23CD}}All this {{0:3:0000}}trash{{0:3:FFFF}} keeps getting washed down\ninto the water trough, and now I can't\nuse the water there anymore.\nAnd if I can't use the water anymore... \nmy orchard is doomed!",
+      "tr": "{{3:1:0925}}*hıçk*\n\n\nBuraya meyve bahçesi kurmak istiyordum...\n\n\nÇöpleri topladım... Otları yoldum...\nToprağı belledim...\n\nToprak mutlu olsun diye ne gerekiyorsa\nyaptım...\n\nAma...{{5:2}} Ama...{{5:2}}\n\n\n{{0:3:0000}}Çöpler{{0:3:FFFF}}...{{5:2}}\n\n\n{{4:1:23CD}}Bu {{0:3:0000}}çöpler{{0:3:FFFF}} hep su oluğuna akıp geliyor,\nartık oradaki suyu kullanamıyorum.\n\nSuyu kullanamazsam...\nmeyve bahçem mahvolur!"
+    },
+    {
+      "label": "oasis016_Talk09",
+      "en": "{{3:1:0900}}I...{{5:2}}can't grow my orchard...{{5:0}}ever?{{1:4:000001000001}}",
+      "tr": "{{3:1:0900}}Ben...{{5:2}} hiç meyve bahçesi...{{5:0}} yapamayacak\nmıyım?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Why not?",
+      "tr": "Neden ki?"
+    },
+    {
+      "label": "0001",
+      "en": "I'll leave you alone...",
+      "tr": "Seni yalnız bırakayım..."
+    },
+    {
+      "label": "oasis016_Talk10",
+      "en": "{{3:1:0925}}I...wanted to use that water and work\nreally hard to plant a fruit orchard...\n\nBut all this {{0:3:0000}}trash{{0:3:FFFF}} keeps flowing down...\n\n\nNo matter how many times I scoop it out,\nthere's always more...\n\nSometimes I think I should just give up\non the whole stupid thing...{{5:2}}\n\nBut I don't wanna give up...",
+      "tr": "{{3:1:0925}}O suyu kullanıp çok çalışarak bir meyve\nbahçesi dikmek istiyordum...\n\nAma hep bu {{0:3:0000}}çöpler{{0:3:FFFF}} akıp geliyor...\n\n\nKaç kere temizlersem temizleyeyim,\nhep yenisi geliyor...\n\nBazen bu aptal işten tamamen vazgeçsem\nmi diye düşünüyorum...{{5:2}}\n\nAma vazgeçmek istemiyorum..."
+    },
+    {
+      "label": "oasis016_Talk11",
+      "en": "{{3:1:0925}}{{0:2:7D00}}WAHHHH!{{0:2:6400}}\n\n\nWhy is so much {{0:3:0000}}trash{{0:3:FFFF}} flowing down the\nwaterway?\n\n{{0:2:7D00}}WHY?!{{0:2:6400}}",
+      "tr": "{{3:1:0925}}{{0:2:7D00}}ÜHÜÜÜ!{{0:2:6400}}\n\n\nSu kanalından niye bu kadar {{0:3:0000}}çöp{{0:3:FFFF}}\nakıyor?\n\n{{0:2:7D00}}NEDEN?!{{0:2:6400}}"
+    },
+    {
+      "label": "oasis016_Talk01",
+      "en": "{{3:1:0206}}I need to go see the orchard plot!\nMaybe there's no more garbage!",
+      "tr": "{{3:1:0206}}Bahçe yerime gidip bakmam lazım!\nBelki artık çöp yoktur!"
+    },
+    {
+      "label": "oasis016_Talk02",
+      "en": "{{3:1:0900}}Time to go back to Mother...{{5:2}}\n\n\nI hope the trash is all gone tomorrow...",
+      "tr": "{{3:1:0900}}Annemin yanına dönme vakti...{{5:2}}\n\n\nUmarım yarın bütün çöpler gitmiş olur..."
+    },
+    {
+      "label": "oasis016_Talk03",
+      "en": "{{0:2:5000}}...Dalia's orchard... *sniff...*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}...Dalia'nın bahçesi... *hıçk...*{{0:2:6400}}"
+    },
+    {
+      "label": "oasis016_Talk07",
+      "en": "{{3:1:0700}}Hey!{{5:0}} You! Listen to this!\nSome other vai I've never met before\nhelped me clean up the trash!\nAnd now the water trough is \ncompletely back to normal!\n\nYou told her about the trash, didn't you?\nSarqso!{{5:1}}\n\n{{3:1:0109}}Oh! I also got a hydromelon from the\nlady who cleaned it up! I'll share!\n\nIt's a sarqso for caring about me!",
+      "tr": "{{3:1:0700}}Hey!{{5:0}} Sen! Şunu dinle!\nHiç tanımadığım bir vai çöpleri\ntemizlememe yardım etti!\nArtık su oluğu tamamen eskisi gibi\noldu!\n\nÇöpleri ona sen söyledin, değil mi?\nSarqso!{{5:1}}\n\n{{3:1:0109}}Ah! Temizleyen abla bana bir de su kavunu\nverdi! Seninle paylaşayım!\n\nBenimle ilgilendiğin için sarqso!"
+    },
+    {
+      "label": "oasis016_Talk26",
+      "en": "{{3:1:0700}}Oh, yeah, {{5:0}}the lady who helped clean\ngave me some wildberries!\n\nSo now my field is gonna be a\nwildberry patch!\n\nYou can come eat the berries anytime\nyou like! It'll be great!",
+      "tr": "{{3:1:0700}}Ha, bir de {{5:0}}temizliğe yardım eden abla\nbana yabani meyve verdi!\n\nArtık tarlam yabani meyve bahçesi\nolacak!\n\nİstediğin zaman gelip meyvelerden\nyiyebilirsin! Harika olacak!"
+    },
+    {
+      "label": "oasis016_Talk16",
+      "en": "{{0:2:5000}}...Wildberries...so many...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}...Yabani meyveler... ne çok...{{0:2:6400}}"
+    },
+    {
+      "label": "oasis016_Talk17",
+      "en": "{{3:1:0000}}...{{5:0}}...{{5:0}}\n\n\n{{3:1:0A00}}Huh?{{5:2}}\n\n\nWell, vai... You seem to have a lot of\n{{0:3:0200}}hydromelons{{0:3:FFFF}} already.\n\n{{3:1:0000}}You don't need any more...",
+      "tr": "{{3:1:0000}}...{{5:0}}...{{5:0}}\n\n\n{{3:1:0A00}}Ha?{{5:2}}\n\n\nŞey, vai... Sende zaten bir sürü\n{{0:3:0200}}su kavunu{{0:3:FFFF}} var gibi.\n\n{{3:1:0000}}Daha fazlasına ihtiyacın yok..."
+    },
+    {
+      "label": "oasis016_Near00",
+      "en": "Unnh... Why...",
+      "tr": "Öff... Neden..."
+    },
+    {
+      "label": "Cariban_Talk00",
+      "en": "{{3:1:0800}}What's with you? How am I supposed to\nenjoy eating with you staring at me?\nBuzz off.",
+      "tr": "{{3:1:0800}}Neyin var senin? Sen bana öyle dik dik\nbakarken yemeğimin tadını nasıl çıkarayım?\nBas git."
+    },
+    {
+      "label": "Cariban_Talk01",
+      "en": "{{3:1:0800}}I mean it! I can't eat with your\njudgmental eyes on me!\n\nGo away!",
+      "tr": "{{3:1:0800}}Ciddiyim! O yargılayan bakışların\nüstümdeyken yemek yiyemiyorum!\n\nÇekil git!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0800}}What's with you? How can I enjoy my\nsnack with you staring at me, huh?!\nBuzz off!{{1:10:020001CD}}",
+      "tr": "{{3:1:0800}}Neyin var senin? Sen bana öyle bakarken\natıştırmamın tadını nasıl çıkarayım?!\nBas git!{{1:10:020001CD}}"
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0800}}I mean it! I can't enjoy this snack with\nsomeone staring at me!\n\nGo away!{{1:10:020001CD}}",
+      "tr": "{{3:1:0800}}Ciddiyim! Biri bana dik dik bakarken\nkeyifle atıştıramıyorum!\n\nÇekil git!{{1:10:020001CD}}"
+    },
+    {
+      "label": "0002",
+      "en": "Actually...",
+      "tr": "Aslında..."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0006}}What? Garbage?!\n\n\nA small vai is having trouble?",
+      "tr": "{{3:1:0006}}Ne? Çöp mü?!\n\n\nKüçük bir vai'nin başı mı dertte?"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0500}}Oh, sure, you spring this on me out of\nnowhere and expect me to change MY\nlifestyle. Well, no. I do what I want!",
+      "tr": "{{3:1:0500}}Tabii, pat diye karşıma çıkıp BENİM\nhayat tarzımı değiştirmemi bekle.\nKusura bakma, ben bildiğimi okurum!"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0806}}Aww... Don't look at me like that!\n\n\nFine! FINE! I get it!\n\n\nBut I need something from you in return.\nAltruism is for suckers.\n\n{{3:1:0000}}Just once...I'd like to eat a {{0:3:0200}}wildberry{{0:3:FFFF}}.\n\n\nYou bring me a {{0:3:0200}}wildberry{{0:3:FFFF}}, and I can hold\noff on eating so many melons.{{1:4:030004000001}}",
+      "tr": "{{3:1:0806}}Öff... Bana öyle bakma!\n\n\nTamam! TAMAM! Anladım!\n\n\nAma karşılığında senden bir şey isterim.\nBedavadan iyilik enayilere göredir.\n\n{{3:1:0000}}Bir kerecik... {{0:3:0200}}yabani meyve{{0:3:FFFF}} yemek\nistiyorum.\n\nBana {{0:3:0200}}yabani meyve{{0:3:FFFF}} getirirsen, bu kadar\nkavun yemeyi bırakabilirim.{{1:4:030004000001}}"
+    },
+    {
+      "label": "0003",
+      "en": "Got it.",
+      "tr": "Anlaşıldı."
+    },
+    {
+      "label": "0004",
+      "en": "I don't know...",
+      "tr": "Bilemedim..."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0004}}{{0:3:0200}}Wildberries{{0:3:FFFF}} grow in the {{0:3:0000}}snowy areas of\nthe Gerudo Highlands{{0:3:FFFF}}.\n\n{{3:1:0B00}}It's a dangerous region, so the fruit is\nkind of rare and hardly ever shows up at\nmarket...\n{{3:1:0000}}Ah. {{5:2}}\n\n\nNow that I think on it, there's barely a\npoint if you only bring me one...\n\n{{3:1:0B00}}Let's see...{{5:2}}\n\n\n{{3:1:0000}}Yes, I'll need at least {{0:3:0000}}10{{0:3:FFFF}}...",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Yabani meyveler{{0:3:FFFF}}, {{0:3:0000}}Gerudo Yaylaları'nın\nkarlı bölgelerinde{{0:3:FFFF}} yetişir.\n\n{{3:1:0B00}}Tehlikeli bir yer olduğu için nadir\nbulunur, pazara da pek düşmez...\n\n{{3:1:0000}}Ha. {{5:2}}\n\n\nŞimdi düşündüm de sadece bir tane\ngetirmenin pek anlamı yok...\n\n{{3:1:0B00}}Bakalım...{{5:2}}\n\n\n{{3:1:0000}}Evet, bana en az {{0:3:0000}}10{{0:3:FFFF}} tane lazım..."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0800}}Whaah?\n\n\nHow can you ask me to forgo my one\ngreat pleasure in life without offering a\nreplacement? It's common sense.\nNow, {{0:3:0200}}wildberries{{0:3:FFFF}} grow in the {{0:3:0000}}snows of\nthe Gerudo Highlands{{0:3:FFFF}}!\n\nAnd I'm not talking about just one!\nThat's wildberries, plural! I'll need at\nleast {{0:3:0000}}10{{0:3:FFFF}} if we're going to do this!\nYou got it? Good. Now scram!",
+      "tr": "{{3:1:0800}}Haaa?\n\n\nYerine bir şey koymadan hayattaki tek\nkeyfimden vazgeçmemi nasıl beklersin?\nMantık meselesi bu.\nDinle, {{0:3:0200}}yabani meyveler{{0:3:FFFF}} {{0:3:0000}}Gerudo\nYaylaları'nın karlı yerlerinde{{0:3:FFFF}} yetişir!\n\nVe bir taneden bahsetmiyorum!\nÇoğul konuşuyorum! Anlaşmak için en az\n{{0:3:0000}}10{{0:3:FFFF}} tane isterim!\nAnladın mı? Güzel. Şimdi toz ol!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0B04}}I can't believe the rinds I've been tossing\nare such a problem... They're organic!{{5:2}}\n\n{{3:1:0000}}And secretly eating melons here is my\none guilty pleasure.\n\nI feel bad about that little vai, but I'm\ngoing to need at least {{0:3:0000}}10 wildberrie{{0:3:FFFF}}{{0:3:0200}}{{0:3:0000}}s{{0:3:0200}} {{0:3:FFFF}}if\nyou want me to stop.{{1:4:050006000002}}",
+      "tr": "{{3:1:0B04}}Attığım kabukların bu kadar dert olacağına\ninanamıyorum... Organik sonuçta!{{5:2}}\n\n{{3:1:0000}}Burada gizlice kavun yemek benim tek\nsuçlu zevkim.\n\nO küçük vai için üzüldüm ama durmamı\nistiyorsan en az {{0:3:0000}}10 {{0:3:FFFF}}{{0:3:0200}}{{0:3:0000}}yabani{{0:3:0200}} meyveye{{0:3:FFFF}}\nihtiyacım var.{{1:4:050006000002}}"
+    },
+    {
+      "label": "0005",
+      "en": "Where are they?",
+      "tr": "Neredeler?"
+    },
+    {
+      "label": "0006",
+      "en": "I'll go look for some.",
+      "tr": "Aramaya gideyim."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}The {{0:3:0000}}Gerudo Highlands {{0:3:FFFF}}are pretty far.\nYou'll probably want to rent a {{0:3:0200}}sand seal{{0:3:FFFF}}.\n\n{{0:3:0300}}{{0:2:5000}}And I want to eat sooner rather than later...{{0:2:6400}}{{0:3:FFFF}}{{5:2}}",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0000}}Gerudo Yaylaları{{0:3:FFFF}} epey uzak.\nBir {{0:3:0200}}Kum Foku{{0:3:FFFF}} kiralasan iyi edersin.\n\n{{0:3:0300}}{{0:2:5000}}Hem ne kadar çabuk yersem o kadar iyi...{{0:2:6400}}{{0:3:FFFF}}{{5:2}}"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{0:3:0200}}{{3:1:0004}}Wildberries{{0:3:FFFF}} grow in the {{0:3:0000}}snows of the\nGerudo Highlands{{0:3:FFFF}}.\n\n{{3:1:0B00}}It's a dangerous region, so the fruit is\nkind of rare and hardly ever shows up at\nmarket...",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Yabani meyveler{{0:3:FFFF}}, {{0:3:0000}}Gerudo Yaylaları'nın\nkarlı yerlerinde{{0:3:FFFF}} yetişir.\n\n{{3:1:0B00}}Tehlikeli bir yer olduğu için nadir\nbulunur, pazara da pek düşmez..."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0004}}I haven't been thinking about trash at all.\nWho can think while in a melon trance?\n\n{{3:1:0500}}I just can't believe the rinds I'm tossing\nare such a problem... It's all organic\nmaterial, right?\n{{3:1:0000}}Well, anyway, I feel bad about the little\nvai, but I'm going to need at least \n{{0:3:0000}}10 {{0:3:FFFF}}{{0:3:0200}}{{0:3:0000}}wildberries{{0:3:0200}} {{0:3:FFFF}}if you want me to stop.{{1:10:070001CD}}",
+      "tr": "{{3:1:0004}}Çöpü hiç düşünmemiştim.\nKavun keyfindeyken kimin aklına gelir ki?\n\n{{3:1:0500}}Attığım kabukların bu kadar sorun\nolacağına inanamıyorum... Sonuçta\nhepsi organik, değil mi?\n{{3:1:0000}}Neyse, küçük vai için üzüldüm ama\ndurmamı istiyorsan en az\n{{0:3:0000}}10 {{0:3:FFFF}}{{0:3:0200}}{{0:3:0000}}yabani{{0:3:0200}} meyve{{0:3:FFFF}} isterim.{{1:10:070001CD}}"
+    },
+    {
+      "label": "0007",
+      "en": "Berry delivery!",
+      "tr": "Meyveler geldi!"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0213}}Huh?{{5:2}}\n\n\n{{0:2:5000}}One... Two... Three... Four...{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0800}}Wait! This isn't even enough! \nWhat kind of berry scam are you trying\nto pull here?\nOur bargain was for {{0:3:0000}}10{{0:3:FFFF}}, right?\nYou bring me {{0:3:0000}}10 at once{{0:3:FFFF}} or no deal!",
+      "tr": "{{3:1:0213}}Ha?{{5:2}}\n\n\n{{0:2:5000}}Bir... İki... Üç... Dört...{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0800}}Dur bir dakika! Bu yetmez ki!\nBana meyve dolandırıcılığı mı yapıyorsun?\n\nAnlaşmamız {{0:3:0000}}10{{0:3:FFFF}} taneydi, değil mi?\n{{0:3:0000}}10 taneyi birden{{0:3:FFFF}} getirmezsen anlaşma yok!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:070A}}{{0:2:7D00}}SWEEEETNESS!{{0:2:6400}}\n\n\nSo that's a {{0:3:0200}}wildberry{{0:3:FFFF}}...\n\n\nIt's delicious! And no rind to toss!\nWhat a magical fruit!",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}NEFİİİİS!{{0:2:6400}}\n\n\nDemek {{0:3:0200}}yabani meyve{{0:3:FFFF}} böyle bir şeymiş...\n\n\nÇok lezzetli! Üstelik atacak kabuğu da yok!\nNe büyülü bir meyve!"
+    },
+    {
+      "label": "Talk28",
+      "en": "{{3:1:0709}}If I have these, I might just give up on \nother fruit entirely!{{5:2}}",
+      "tr": "{{3:1:0709}}Bunlar varken diğer bütün meyvelerden\nvazgeçebilirim!{{5:2}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0900}}But...now I feel bad for the little vai.\n\n\n{{3:1:0000}}Now that my craving's been satisfied,\nI realize just how horribly selfish I've\nbeen... Shame on me.\nI'm going to go help clean up the trash!\n\n\nI've really caused a lot of trouble...but\nnow I'm going to make it right!\nSarqso!",
+      "tr": "{{3:1:0900}}Ama... şimdi o küçük vai için vicdanım\nsızlıyor.\n\n{{3:1:0000}}Nefsim körlendiğine göre ne kadar bencil\ndavrandığımı anladım... Yazıklar olsun\nbana.\nGidip çöpleri temizlemeye yardım edeceğim!\n\n\nÇok dert açtım... ama şimdi telafi\nedeceğim!\nSarqso!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0413}}Huh? Really?",
+      "tr": "{{3:1:0413}}Ha? Gerçekten mi?"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0109}}Oh, my, I sure caused a lot of trouble for\nyou, didn't I?\n\nAfter I saw that water trough completely\nfilled with trash and that poor little vai\ncrying for her lost orchard...\nI had a change of heart.\n\n\nI'll never litter again!{{1:5:080009000A000002}}",
+      "tr": "{{3:1:0109}}Ah, sana da ne çok zahmet verdim,\ndeğil mi?\n\nSu oluğunun çöple dolduğunu ve o zavallı\nküçük vai'nin bahçesi için ağladığını\ngörünce...\nFikrimi değiştirdim.\n\n\nBir daha asla yere çöp atmayacağım!{{1:5:080009000A000002}}"
+    },
+    {
+      "label": "Talk27",
+      "en": "{{3:1:0109}}Eating hydromelons while looking down\non everyone from a high place was nice\nand all, but...\nEating while watching people coming\nand going down the path here is pretty\nnice, too!{{1:5:080009000A000002}}",
+      "tr": "{{3:1:0109}}Yüksekten herkese tepeden bakarak\nsu kavunu yemek güzeldi ama...\n\nBurada yoldan gelip geçenleri izleyerek\nyemek de pek keyifliymiş!{{1:5:080009000A000002}}"
+    },
+    {
+      "label": "0008",
+      "en": "STILL with the rinds?",
+      "tr": "HALA mı kabuklar?"
+    },
+    {
+      "label": "0009",
+      "en": "So...the wildberries?",
+      "tr": "Peki... yabani meyveler?"
+    },
+    {
+      "label": "0010",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0004}}Hey, don't judge. It'd be a pain to toss\nthese a rind at a time.\n\nI'll just collect a bunch of them and\nthrow them away all at once later.",
+      "tr": "{{3:1:0004}}Hey, hemen yargılama. Kabukları tek tek\natmak zahmetli oluyor.\n\nHepsini biriktirip sonra topluca çöpe\natacağım."
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0800}}Why are you looking at me like that?!\n\n\nI stopped littering! I'm going to throw\nthese away later, all right? Calm down!",
+      "tr": "{{3:1:0800}}Bana niye öyle bakıyorsun?!\n\n\nYere çöp atmayı bıraktım! Bunları sonra\nçöpe atacağım, tamam mı? Sakin ol!"
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0104}}I gave those {{0:3:0200}}wildberries{{0:3:FFFF}} to the little vai\nto apologize for causing her so much\ntrouble with my rinds.\nI was completely satisfied with being able\nto try a single {{0:3:0200}}wildberry{{0:3:FFFF}} after wondering\nabout it for so long. No regrets.\nBesides, I guess I prefer {{0:3:0200}}hydromelons {{0:3:FFFF}}to\nanything, and I always will.\n\nThey were being sold at the fruit shop,\nso I bought some more.",
+      "tr": "{{3:1:0104}}Kabuklarımla o kadar dert açtığım için\nözür dilemek adına {{0:3:0200}}yabani meyveleri{{0:3:FFFF}}\nküçük vai'ye verdim.\nOnca zaman merak ettikten sonra bir tane\n{{0:3:0200}}yabani meyve{{0:3:FFFF}} tatmak bana yetti de arttı.\nHiç pişman değilim.\nZaten ben {{0:3:0200}}su kavununu{{0:3:FFFF}} her şeye tercih\nederim, hep de edeceğim.\n\nMeyvecide satılıyordu, biraz daha aldım."
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0109}}Sav'orq!",
+      "tr": "{{3:1:0109}}Sav'orq!"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "Near00",
+      "en": "*chomp...chomp*",
+      "tr": "*hart... hurt*"
+    },
+    {
+      "label": "Near01",
+      "en": "I did it!",
+      "tr": "Başardım!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_007.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0A14}}What?{{5:0}} So the hero's savings amount\nto nothing more than a single\n{{0:3:0200}}gold rupee{{0:3:FFFF}}?{{5:1}}\n{{3:1:0510}}Hmph, {{5:0}}well, hero though he was, \nhe was much more rich in character\nthan wealth...{{5:1}}\n{{3:1:0001}}Still...that is a fair sum.{{5:0}}\nI hope you'll make good use of it!",
+      "tr": "{{3:1:0A14}}Ne?{{5:0}} Demek kahramanın tüm birikimi\ntek bir {{0:3:0200}}altın rupiden{{0:3:FFFF}} ibaretmiş?{{5:1}}\n\n{{3:1:0510}}Hıh, {{5:0}}eh, kahraman da olsa servetten\nziyade gönlü zenginmiş demek...{{5:1}}\n\n{{3:1:0001}}Yine de... az para değil.{{5:0}}\nUmarım iyi bir yerde kullanırsın!"
+    },
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:070B}}How fortunate to cross paths with you\nagain!{{5:0}} Did you come to see the sea?",
+      "tr": "{{3:1:070B}}Yollarımızın yeniden kesişmesi ne\ngüzel!{{5:0}} Denizi görmeye mi geldin?"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    }
+  ]
+}

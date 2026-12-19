@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_034.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0102}}Thank you so much for driving off that\nvile monster!",
+      "tr": "{{3:1:0102}}O pis canavarı kovaladığın için çok\nteşekkürler!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0002}}Did you actually fight it? {{5:0}}Sorry, I had my\nback turned...y'know, running away as\nI was.",
+      "tr": "{{3:1:0002}}Gerçekten onunla dövüştün mü?{{5:0}} Kusura\nbakma, arkam dönüktü... yani kaçıyordum\nda."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:030C}}I thought I had a good method of\navoiding monsters, but alas...",
+      "tr": "{{3:1:030C}}Canavarlardan kaçmak için iyi bir\nyöntemim var sanıyordum ama heyhat..."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}I owe my life to you.",
+      "tr": "{{3:1:010B}}Sana can borçluyum."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0012}}You notice that there seem to be a lot\nmore monsters around these parts...",
+      "tr": "{{3:1:0012}}Buralarda çok daha fazla canavar\nvar gibi, fark ettin mi..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:010B}}I narrowly escaped. Thank you!",
+      "tr": "{{3:1:010B}}Kıl payı kurtuldum. Teşekkürler!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}I may have sprained my ankle... Hope it's\nnot too bad.",
+      "tr": "{{3:1:030C}}Bileğimi burktum galiba... Umarım ciddi\ndeğildir."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}And now my favorite outfit is dirty! {{5:0}}Ah\nwell, it's also my only outfit, so...what\nis one to do?",
+      "tr": "{{3:1:030C}}En sevdiğim kıyafetim de kirlendi!{{5:0}}\nGerçi tek kıyafetim de bu, yani...\nelden ne gelir?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0320}}*huff* *gasp* *wheeze*",
+      "tr": "{{3:1:0320}}*of* *puf* *hır*"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}M-m-m-monster...",
+      "tr": "{{3:1:032A}}C-c-c-canavar..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}Run! {{0:3:0200}}Guardian{{0:3:FFFF}} coming this way!",
+      "tr": "{{3:1:041F}}Kaç! Bu tarafa {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}I can't thank you enough! Take this.",
+      "tr": "{{3:1:010B}}Ne kadar teşekkür etsem az! Bunu al."
+    },
+    {
+      "label": "Near00",
+      "en": "DINAYROSH!",
+      "tr": "DİNAYROŞ!"
+    },
+    {
+      "label": "Near01",
+      "en": "Somewhere in the sky?",
+      "tr": "Gökyüzünde bir yerde mi?"
+    },
+    {
+      "label": "Near02",
+      "en": "I swear to...",
+      "tr": "Yemin ederim..."
+    },
+    {
+      "label": "Near03",
+      "en": "With my own eyes...",
+      "tr": "Kendi gözlerimle..."
+    },
+    {
+      "label": "Near04",
+      "en": "I can see clearly...",
+      "tr": "Net görebiliyorum..."
+    },
+    {
+      "label": "MSG_Kyu_00",
+      "en": "{{3:1:0002}}So what are you searching for on your\njourney? {{5:0}}Mine is about finding a certain\ncreature said to exist in Hyrule.\nThere are actually three of these long,\nlegendary creatures...\n\n{{3:1:0004}}I must find them on my own!\n",
+      "tr": "{{3:1:0002}}Peki sen yolculuğunda ne arıyorsun?{{5:0}}\nBenimki Hyrule'da yaşadığı söylenen\nbelli bir yaratığı bulmak.\nAslında bu uzun, efsanevi yaratıklardan\nüç tane varmış...\n\n{{3:1:0004}}Onları kendi başıma bulmalıyım!\n"
+    },
+    {
+      "label": "MSG_Kyu_00_1",
+      "en": "{{3:1:0004}}So what are you searching for on your\njourney? {{5:0}}Mine is about finding a certain\ncreature said to exist in Hyrule.\nThere are actually three of these long,\nlegendary creatures...I need to find them\non my own!\n",
+      "tr": "{{3:1:0004}}Peki sen yolculuğunda ne arıyorsun?{{5:0}}\nBenimki Hyrule'da yaşadığı söylenen\nbelli bir yaratığı bulmak.\nAslında bu uzun, efsanevi yaratıklardan\nüç tane varmış... Onları kendi başıma\nbulmalıyım!\n"
+    },
+    {
+      "label": "MSG_Kyu_01",
+      "en": "{{3:1:0002}}Had any memorable experiences during\nyour travels? \n\n{{3:1:0101}}I'm looking for a legendary creature,\nsome have called it a dragon.\n\n{{3:1:0104}}There's a legend about a dragon that\nremains near a sacred spring...",
+      "tr": "{{3:1:0002}}Yolculuklarında unutulmaz deneyimler\nyaşadın mı?\n\n{{3:1:0101}}Efsanevi bir yaratık arıyorum, bazıları\nona ejderha diyor.\n\n{{3:1:0104}}Kutsal bir pınarın yakınında bekleyen\nbir ejderha hakkında efsane var..."
+    },
+    {
+      "label": "MSG_Kyu_01_1",
+      "en": "{{3:1:0104}}I have a feeling that I will soon find this\ndragon I am searching for...\n\nThe legend says that one remains near a\nsacred spring!",
+      "tr": "{{3:1:0104}}Aradığım bu ejderhayı yakında bulacağım\ngibi bir his var içimde...\n\nEfsaneye göre biri kutsal bir pınarın\nyakınında beklermiş!"
+    },
+    {
+      "label": "MSG_Kyu_02",
+      "en": "{{3:1:0006}}I'm looking for a legendary dragon... One\nsaid to be so large that its body blocks\nout the sun when it rises into the sky.",
+      "tr": "{{3:1:0006}}Efsanevi bir ejderha arıyorum... Göğe\nyükseldiğinde gövdesinin güneşi kapattığı\nsöylenen devasa bir ejderha."
+    },
+    {
+      "label": "MSG_Kyu_02_1",
+      "en": "{{3:1:0004}}I'm looking for a legendary dragon...one\nthought to be of immense size.",
+      "tr": "{{3:1:0004}}Efsanevi bir ejderha arıyorum... akıl\nalmaz büyüklükte olduğu düşünülen bir\nejderha."
+    },
+    {
+      "label": "MSG_Kyu_03",
+      "en": "{{3:1:0002}}Have you ever seen a dragon of legend\nflying through the sky?\n\n{{3:1:010A}}Why do I still ask people this...{{5:0}}\nI seriously doubt you have.",
+      "tr": "{{3:1:0002}}Gökyüzünde uçan efsanevi bir ejderha\ngördün mü hiç?\n\n{{3:1:010A}}İnsanlara bunu hala neden soruyorum ki...{{5:0}}\nGördüğünü hiç sanmıyorum."
+    },
+    {
+      "label": "MSG_Kyu_03_1",
+      "en": "{{3:1:0510}}I wonder if anyone in Hyrule has actually\never seen a dragon...",
+      "tr": "{{3:1:0510}}Hyrule'da gerçekten ejderha görmüş\nbiri var mıdır acaba..."
+    },
+    {
+      "label": "MSG_Kyu_04",
+      "en": "{{3:1:0510}}Hey there, fellow traveler! You happen\nto know anything about a sacred spring?\n\n{{3:1:0001}}Supposedly there's a legend about a\ndragon and a spring, but...I don't know.{{5:0}}\nPeople just like to talk.",
+      "tr": "{{3:1:0510}}Hey, gezgin dostum! Kutsal bir pınar\nhakkında bir şey biliyor musun?\n\n{{3:1:0001}}Sözde bir ejderha ve bir pınar hakkında\nefsane varmış ama... bilmem.{{5:0}}\nİnsanlar konuşmayı sever."
+    },
+    {
+      "label": "MSG_Kyu_04_1",
+      "en": "{{3:1:0004}}There's an unfounded rumor that there's\na dragon who likes to hang out near a\nsacred spring...\nUnfounded as of right now, anyway.",
+      "tr": "{{3:1:0004}}Kutsal bir pınarın yakınında takılmayı\nseven bir ejderha olduğuna dair asılsız\nbir söylenti var...\nEn azından şimdilik asılsız."
+    },
+    {
+      "label": "RetMSG_Kyu_00",
+      "en": "{{3:1:0002}}Can you believe it? It's supposed to be\nthe length of 200 people! {{5:1}}Like, lying\ndown, not standing up...\nDon't tell me you've never heard of this\ncreature?! It's the stuff of legend! A\nreal dragon!",
+      "tr": "{{3:1:0002}}İnanabiliyor musun? 200 insan boyunda\nolduğu söyleniyor!{{5:1}} Yani uç uca uzanmış,\nayakta değil...\nBana bu yaratığı hiç duymadığını söyleme!\nEfsanelere konu olmuş! Gerçek bir ejderha!"
+    },
+    {
+      "label": "RetMSG_Kyu_00_1",
+      "en": "{{3:1:000B}}Legend speaks of a dragon the length\nof 200 people lying head to toe!",
+      "tr": "{{3:1:000B}}Efsaneler baş ucu ayak ucuna uzanmış\n200 insan boyunda bir ejderhadan\nbahseder!"
+    },
+    {
+      "label": "RetMSG_Kyu_01",
+      "en": "{{3:1:030C}}My neck hurts from staring up at the sky\nall the time.\n\n{{3:1:0001}}But I can't risk missing a dragon flying\nacross the sky. I can't!",
+      "tr": "{{3:1:030C}}Sürekli gökyüzüne bakmaktan boynum\nağrıdı.\n\n{{3:1:0001}}Ama gökten geçen bir ejderhayı kaçırma\nriskini alamam. Alamam!"
+    },
+    {
+      "label": "RetMSG_Kyu_01_1",
+      "en": "{{3:1:0004}}These dragons of legend that I keep\nhearing about... Do they live in the sky\nor down here with us?",
+      "tr": "{{3:1:0004}}Duyup durduğum bu efsanevi ejderhalar...\nGökyüzünde mi yaşıyorlar yoksa burada,\nbizimle mi?"
+    },
+    {
+      "label": "RetMSG_Kyu_02",
+      "en": "{{3:1:0510}}According to legend, I need the blessing\nof the Goddess Hylia before I can see\nthis legendary dragon.\n{{3:1:0001}}It all sounds like a fairy tale...",
+      "tr": "{{3:1:0510}}Efsaneye göre bu efsanevi ejderhayı\ngörebilmek için Tanrıça Hylia'nın\nkutsamasına ihtiyacım varmış.\n{{3:1:0001}}Kulağa masal gibi geliyor..."
+    },
+    {
+      "label": "RetMSG_Kyu_02_1",
+      "en": "{{3:1:0004}}It's said that in order for me to come\nface to face with a real, live dragon, I\nneed the blessing of the Goddess Hylia.",
+      "tr": "{{3:1:0004}}Gerçek, canlı bir ejderhayla yüz yüze\ngelebilmek için Tanrıça Hylia'nın\nkutsamasına ihtiyacım varmış."
+    },
+    {
+      "label": "RetMSG_Kyu_03",
+      "en": "{{3:1:0002}}You might think I'm a real weirdo{{5:0}}\nif I tell you about this, but I say a little\nprayer I made up every morning.\nIt's an incantation to pray that I'll{{5:0}}\nbe able to meet the legendary creature.",
+      "tr": "{{3:1:0002}}Bunu anlatırsam beni tuhaf bulabilirsin{{5:0}}\nama her sabah kendi uydurduğum küçük\nbir dua okurum.\nEfsanevi yaratıkla karşılaşabilmek için{{5:0}}\nokuduğum bir yakarış."
+    },
+    {
+      "label": "RetMSG_Kyu_03_1",
+      "en": "{{3:1:0004}}I recite a prayer every morning in the\nhope that I might be able to actually see\nthis legendary dragon!",
+      "tr": "{{3:1:0004}}Bu efsanevi ejderhayı görebilmek\numuduyla her sabah dua ediyorum!"
+    },
+    {
+      "label": "RetMSG_Kyu_04",
+      "en": "{{3:1:0510}}To the north and to the south, I've made\nthe journey countless times...{{5:0}}\nAnd now, I shall head south again.\n{{3:1:0001}}All the while, keeping my ear to the\nground for any rumblings on any\ndragon sightings!\nNow to {{0:3:0200}}Serenne Stable{{0:3:FFFF}}!",
+      "tr": "{{3:1:0510}}Kuzeye ve güneye sayısız kez yol\nyaptım...{{5:0}} Şimdi yine güneye gidiyorum.\n\n{{3:1:0001}}Bu arada ejderha görüldüğüne dair her\ntürlü fısıltıya kulağım açık!\n\nHaydi {{0:3:0200}}Serenne Ahırı'na{{0:3:FFFF}}!"
+    },
+    {
+      "label": "RetMSG_Kyu_04_1",
+      "en": "{{3:1:0004}}I'm heading south once again to\n{{0:3:0200}}Serenne Stable{{0:3:FFFF}}. Hopefully I can get some\ndragon information on the way there.",
+      "tr": "{{3:1:0004}}Bir kez daha güneye, {{0:3:0200}}Serenne Ahırı'na{{0:3:FFFF}}\ngidiyorum. Umarım yolda ejderhalar\nhakkında bilgi edinebilirim."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0300}}I need to see a dragon. I NEED to!",
+      "tr": "{{3:1:0300}}Bir ejderha görmem lazım. GÖRMEM lazım!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}I'm gonna rest until the rain stops. You\ncan only ride a horse so hard.",
+      "tr": "{{3:1:0000}}Yağmur dinene kadar dinleneceğim.\nAtı da bir yere kadar sürebilirsin."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0500}}This rain... It feels like a harbinger of...\n\n\n{{3:1:0001}}Eh. {{5:1}}It's probably just regular old, non-\nharbinger rain.",
+      "tr": "{{3:1:0500}}Bu yağmur... Sanki bir şeyin habercisi...\n\n\n{{3:1:0001}}Eh.{{5:1}} Muhtemelen sıradan, hiçbir şeyin\nhabercisi olmayan normal bir yağmurdur."
+    }
+  ]
+}

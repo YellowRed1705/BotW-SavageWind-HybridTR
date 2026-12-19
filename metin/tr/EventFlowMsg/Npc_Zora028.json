@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_Zora028.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:0119}}♪Prince Sidon...♪ ",
+      "tr": "{{3:1:0119}}♪Prens Sidon...♪ "
+    },
+    {
+      "label": "near01",
+      "en": "{{3:1:0119}}Amazing!",
+      "tr": "{{3:1:0119}}İnanılmaz!"
+    },
+    {
+      "label": "0000",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0002",
+      "en": "Prince Sidon?",
+      "tr": "Prens Sidon mu?"
+    },
+    {
+      "label": "0003",
+      "en": "Pack of geezers?",
+      "tr": "Moruklar sürüsü mü?"
+    },
+    {
+      "label": "0004",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0005",
+      "en": "Ruta?",
+      "tr": "Ruta mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Good morning.",
+      "tr": "{{3:1:0002}}Günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}Good day.",
+      "tr": "{{3:1:0002}}İyi günler."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0002}}Good evening.",
+      "tr": "{{3:1:0002}}İyi akşamlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0002}}Yes?",
+      "tr": "{{3:1:0002}}Efendim?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0006}}Do you need something?{{1:8:05002A004E00700063005F005A006F00720061003000320038005F00540061006C006B00520065006C00690063000200000003000000040000000003}}",
+      "tr": "{{3:1:0006}}Bir şey mi lazımdı?{{1:8:05002A004E00700063005F005A006F00720061003000320038005F00540061006C006B00520065006C00690063000200000003000000040000000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0A14}}Hm? {{5:0}}You don't have any fins...{{5:2}}\nAre you a Hylian?",
+      "tr": "{{3:1:0A14}}Hım? {{5:0}}Hiç yüzgecin yok...{{5:2}}\nHylian mısın sen?"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A14}}Oh! {{5:0}}Are you?!\n\n\n{{3:1:0B00}}I feel like we may or may not have\nmet before...{{5:0}}at {{0:3:0200}}Zora River{{0:3:FFFF}}...",
+      "tr": "{{3:1:0A14}}Aa! {{5:0}}Gerçekten mi?!\n\n\n{{3:1:0B00}}Sanki daha önce karşılaşmışız da...{{5:0}}\nkarşılaşmamışız gibi bir his var içimde...\n{{0:3:0200}}Zora Nehri'nde{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}I am the president of Prince Sidon's\nfan club. {{5:0}}My name is Tula.\n\n{{3:1:0006}}Do you...{{5:0}}know Prince Sidon?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Ben Prens Sidon hayran kulübünün\nbaşkanıyım. {{5:0}}Adım Tula.\n\n{{3:1:0006}}Sen...{{5:0}} Prens Sidon'u tanıyor musun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0012}}Farewell.",
+      "tr": "{{3:1:0012}}Elveda."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0012}}Ahhh... {{5:0}}Mmm... {{5:0}}Prince Sidon...{{5:2}}\nJust thinking of you turns me\nto mush...\n{{0:2:5000}}{{3:1:0B01}}On the other hand, if that pack of geezers shows\nup again, I swear...{{0:2:6400}}\n\n{{3:1:0510}}Oh! I'm sorry...\n\n\n*ahem* Anyway... {{5:0}}Prince Sidon is a man\nwith magnificent ideas.\n\nOh, I know! {{5:0}}Why don't you go and have\na chat with Prince Sidon? Yes, do!",
+      "tr": "{{3:1:0012}}Ahhh... {{5:0}}Mmm... {{5:0}}Prens Sidon...{{5:2}}\nSeni düşünmek bile içimi eritmeye\nyetiyor...\n{{0:2:5000}}{{3:1:0B01}}Öte yandan şu moruklar sürüsü bir kez daha\nortaya çıkarsa yemin ederim...{{0:2:6400}}\n\n{{3:1:0510}}Ay! Çok affedersin...\n\n\n*öhm* Her neyse... {{5:0}}Prens Sidon muhteşem\nfikirlere sahip biridir.\n\nBuldum! {{5:0}}Neden gidip Prens Sidon'la biraz\nsohbet etmiyorsun? Evet, kesinlikle git!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:010B}}That's just what I'd expect from our\nPrince Sidon! {{5:2}}His renown has even\nreached you, Hylian.",
+      "tr": "{{3:1:010B}}Bizim Prens Sidon'dan da bu beklenirdi! {{5:2}}\nŞöhreti senin gibi bir Hylianya kadar\nulaşmış demek."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:030C}}Oh. I see...",
+      "tr": "{{3:1:030C}}Ha, anlıyorum..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:3:0300}}{{0:2:5000}}{{3:1:0201}}You're...{{5:0}}in my way...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0300}}{{0:2:5000}}{{3:1:0201}}Önümü...{{5:0}} kapatıyorsun...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0006}}Do you have any more questions?{{1:8:05002A004E00700063005F005A006F00720061003000320038005F00540061006C006B00520065006C00690063000200000003000000040000000003}}",
+      "tr": "{{3:1:0006}}Başka bir sorun var mı?{{1:8:05002A004E00700063005F005A006F00720061003000320038005F00540061006C006B00520065006C00690063000200000003000000040000000003}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0B12}}He has shiny, glorious fangs...{{5:2}}\nand smooth, shimmering skin...\n\n{{3:1:0B12}}Just imagining Prince Sidon's fine form...{{5:0}}\nI just... {{5:0}}*siiiigh*",
+      "tr": "{{3:1:0B12}}Parlak, ihtişamlı sivri dişleri...{{5:2}}\npürüzsüz, ışıl ışıl parlayan teni...\n\n{{3:1:0B12}}Prens Sidon'un o kusursuz endamını hayal\netmek bile...{{5:0}} Beni... {{5:0}}*ahhh*"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0510}}The Zora elders intend for our people to\nstop {{0:3:0200}}Ruta{{0:3:FFFF}} {{5:0}}without any outside help.\n\n{{0:2:5000}}Even though touching {{0:3:0200}}shock arrows{{0:3:FFFF}} for an\nextended period of time{{5:0}} is impossible for us...{{0:2:6400}}\n\nPrince Sidon, on the other hand, {{5:0}}had the\nidea that we could ask an outsider to\nshoot the {{0:3:0200}}shock arrows{{0:3:FFFF}} for us!\n{{3:1:010B}}That's our Prince Sidon for you...{{5:0}}\nHe has such bold ideas!",
+      "tr": "{{3:1:0510}}Zora büyükleri, dışarıdan hiç yardım almadan{{5:0}}\n{{0:3:0200}}Ruta'yı{{0:3:FFFF}} kendi halkımızın durdurmasını istiyor.\n\n{{0:2:5000}}Halbuki {{0:3:0200}}Elektrik Oklarına{{0:3:FFFF}} uzun süre dokunmak{{5:0}}\nbizim için imkansız...{{0:2:6400}}\n\nPrens Sidon ise tam aksine, {{5:0}}bizim yerimize\n{{0:3:0200}}Elektrik Oklarını{{0:3:FFFF}} atması için dışarıdan\nbirinden yardım isteme fikrini ortaya attı!\n{{3:1:010B}}İşte bizim Prens Sidon...{{5:0}}\nNe kadar da cesur fikirleri var!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0004}}By {{0:3:0200}}Ruta{{0:3:FFFF}}, {{5:0}}I mean {{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}} in\n{{0:3:0200}}East Reservoir Lake{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Ruta{{0:3:FFFF}} derken, {{5:0}}{{0:3:0200}}Doğu Baraj Gölü'ndeki{{0:3:FFFF}}\n{{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}} kastediyorum."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}He's the culprit. The one who's making\nit rain and causing all this trouble.\n\nPrince Sidon needs {{0:3:0200}}shock arrows{{0:3:FFFF}}\nto stop {{0:3:0200}}Ruta{{0:3:FFFF}}... {{5:0}}That much he knows\nfor sure.\n{{3:1:0510}}But we Zora can only hold {{0:3:0200}}shock arrows{{0:3:FFFF}}\nfor a very limited time before...{{5:0}}you know.\nLet's just say it's very dangerous for us.\nHowever, if a Hylian like you were to help\nus out, {{5:0}}I know Prince Sidon would be\nvery grateful!",
+      "tr": "{{3:1:0001}}Bütün bunların sorumlusu o. Yağmur yağdırıp\nbaşımıza bunca derdi açan o.\n\nPrens Sidon'un {{0:3:0200}}Ruta'yı{{0:3:FFFF}} durdurmak için\n{{0:3:0200}}Elektrik Oklarına{{0:3:FFFF}} ihtiyacı var... {{5:0}}En azından\nbundan kesinlikle emin.\n{{3:1:0510}}Ama biz Zoralar {{0:3:0200}}Elektrik Oklarını{{0:3:FFFF}} sadece çok\nkısa bir süre tutabiliriz, yoksa...{{5:0}} bilirsin işte.\nBizim için son derece tehlikeli diyelim.\nFakat senin gibi bir Hylian bize yardım eli\nuzatırsa, {{5:0}}Prens Sidon'un minnettar kalacağına\nadım gibi eminim!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0013}}Speaking of which... {{5:0}}The bad weather\nseems to have calmed down a bit lately.\n\nIs it possible...{{5:0}}that Prince Sidon finally\nappeased {{0:3:0200}}Ruta{{0:3:FFFF}}?",
+      "tr": "{{3:1:0013}}Sözü açılmışken... {{5:0}}Kötü hava son zamanlarda\nbiraz yatışmış gibi görünüyor.\n\nYoksa...{{5:0}} Prens Sidon sonunda {{0:3:0200}}Ruta'yı{{0:3:FFFF}}\ndizginlemeyi başardı mı?"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:010B}}Yes, I've heard all about it.{{5:2}} You...{{5:0}}\nYou're an amazing guy, aren't you?\n\nYes, you are. You saved us all.{{5:0}}\nThank you.",
+      "tr": "{{3:1:010B}}Evet, olanların hepsini duydum.{{5:2}} Sen...{{5:0}}\nSen gerçekten inanılmaz birisin, değil mi?\n\nEvet, öylesin. Hepimizi kurtardın.{{5:0}}\nTeşekkür ederim."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:010B}}Thank you for saving the domain!",
+      "tr": "{{3:1:010B}}Diyarı kurtardığın için teşekkürler!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0101}}Now Lady Mipha's spirit can finally rest\nin peace.",
+      "tr": "{{3:1:0101}}Artık Leydi Mipha'nın ruhu nihayet huzur\niçinde uyuyabilir."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0A14}}Oh! {{5:0}}So the Hylian chosen by Prince\nSidon...{{5:0}} That's you, isn't it?",
+      "tr": "{{3:1:0A14}}Aa! {{5:0}}Demek Prens Sidon'un seçtiği Hylian...{{5:0}}\nSensin, değil mi?"
+    }
+  ]
+}

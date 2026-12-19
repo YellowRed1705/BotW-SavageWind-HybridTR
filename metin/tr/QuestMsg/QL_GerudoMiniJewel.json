@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_GerudoMiniJewel.msbt",
+  "entries": [
+    {
+      "label": "QL_GerudoMiniJewel_Name",
+      "en": "Tools of the Trade",
+      "tr": "Zanaatın Gereçleri"
+    },
+    {
+      "label": "QL_GerudoMiniJewel_Desc",
+      "en": "Isha, the jeweler, is in a bind. She ran out of\nthe flint she needs to keep making her\naccessories. She says that she can reopen her\nstore if you bring her {{0:3:0000}}10 pieces of flint{{0:3:FFFF}}.",
+      "tr": "Kuyumcu Isha zor durumda. Takı yapmaya devam\netmek için gereken çakmaktaşları tükenmiş.\nOna {{0:3:0000}}10 adet çakmaktaşı{{0:3:FFFF}} getirirsen dükkanını\nyeniden açabileceğini söylüyor."
+    },
+    {
+      "label": "QL_GerudoMiniJewel_Finished",
+      "en": "Isha, the jeweler, ran out of flint and was feeling\npretty worried. But since you brought her 10\npieces, she is able to reopen her store.",
+      "tr": "Çakmaktaşı kalmayan kuyumcu Isha epey\nendişeleniyordu. Ona 10 adet getirdiğin için\ndükkanını yeniden açabildi."
+    }
+  ]
+}

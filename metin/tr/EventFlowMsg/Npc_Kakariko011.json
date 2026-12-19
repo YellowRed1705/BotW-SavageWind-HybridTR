@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko011.msbt",
+  "entries": [
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0A2D}}Ack! {{5:2}}Are you...{{5:0}}a g-guest?\n{{5:0}}I suppose so...\n\n{{0:2:5000}}{{0:3:0300}}{{3:1:0000}}You s-scared me half to death...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0A2D}}Ay! {{5:2}}Sen...{{5:0}} m-müşteri misin?\n{{5:0}}Sanırım öylesin...\n\n{{0:2:5000}}{{0:3:0300}}{{3:1:0000}}Ö-ödümü kopardın...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0004}}Well...{{5:0}} The regular bed is {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{0:3:0000}}{{5:2}}{{0:3:FFFF}}\nAnd...{{5:1}}th-the soft bed is {{0:3:0000}}40 rupees{{0:3:FFFF}}.{{5:0}}\nI guess...{{1:6:00000100020009000003}}",
+      "tr": "{{3:1:0004}}Şey...{{5:0}} Normal yatak {{0:3:0000}}20 rupi{{0:3:FFFF}}.{{0:3:0000}}{{5:2}}{{0:3:FFFF}}\nY-yumuşak yatak da...{{5:1}} {{0:3:0000}}40 rupi{{0:3:FFFF}}.{{5:0}}\nGaliba...{{1:6:00000100020009000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Regular bed.",
+      "tr": "Normal yatak."
+    },
+    {
+      "label": "0001",
+      "en": "Soft bed.",
+      "tr": "Yumuşak yatak."
+    },
+    {
+      "label": "0002",
+      "en": "The difference?",
+      "tr": "Farkı ne?"
+    },
+    {
+      "label": "0009",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0004}}Th-thank you...{{5:0}} So, um...{{5:0}}\nWhen should I wake you?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0004}}T-teşekkürler...{{5:0}} Şey...{{5:0}}\nSeni ne zaman uyandırayım?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "0003",
+      "en": "Morning.",
+      "tr": "Sabah."
+    },
+    {
+      "label": "0004",
+      "en": "Noon.",
+      "tr": "Öğlen."
+    },
+    {
+      "label": "0005",
+      "en": "Night.",
+      "tr": "Gece."
+    },
+    {
+      "label": "0006",
+      "en": "Changed my mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0004}}Well...{{5:0}}d-do come again...{{5:0}}OK?{{5:0}}\nGood night...",
+      "tr": "{{3:1:0004}}Şey...{{5:0}} y-yine gel...{{5:0}} olur mu?{{5:0}}\nİyi geceler..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0010}}M-morning?{{5:0}} Alrighty.\nIf you insist.\n\n{{0:2:5000}}I wonder...{{5:0}}if I'll be awake...{{0:2:6400}}",
+      "tr": "{{3:1:0010}}S-sabah mı?{{5:0}} Pekala.\nMadem öyle diyorsun.\n\n{{0:2:5000}}Acaba ben...{{5:0}} uyanık olur muyum ki...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0010}}Noon?{{5:0}} Alrighty. If you insist.\n\n\n{{0:2:5000}}I wonder...{{5:0}}if I'll be awake...{{0:2:6400}}",
+      "tr": "{{3:1:0010}}Öğlen mi?{{5:0}} Pekala. Madem öyle diyorsun.\n\n\n{{0:2:5000}}Acaba ben...{{5:0}} uyanık olur muyum ki...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0010}}Night?{{5:0}} Got it. If you insist.\n\n\n{{0:2:5000}}I wonder...{{5:0}}if I'll be awake...{{0:2:6400}}",
+      "tr": "{{3:1:0010}}Gece mi?{{5:0}} Anlaşıldı. Madem öyle diyorsun.\n\n\n{{0:2:5000}}Acaba ben...{{5:0}} uyanık olur muyum ki...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0004}}Um...{{5:0}} Oh, my... It seems you don't...{{5:0}}\nhave enough rupees.",
+      "tr": "{{3:1:0004}}Şey...{{5:0}} Eyvah... Görünüşe göre...{{5:0}}\nyeterince rupin yok."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0010}}Hrm... {{5:0}}Well... I guess it's OK.{{5:0}}\nIt is your first time here...{{5:0}}right?\n\nI'll give you a freebie...{{5:0}}just this once.{{1:4:070008000001}}",
+      "tr": "{{3:1:0010}}Hrm... {{5:0}}Şey... Neyse, zarar yok.{{5:0}}\nBuraya ilk gelişin...{{5:0}} değil mi?\n\nSadece bu seferlik...{{5:0}} benden olsun.{{1:4:070008000001}}"
+    },
+    {
+      "label": "0007",
+      "en": "Thank you.",
+      "tr": "Teşekkürler."
+    },
+    {
+      "label": "0008",
+      "en": "Nah, never mind.",
+      "tr": "Yok, kalsın."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}Um...{{5:0}} Well...{{5:0}} OK, I guess.",
+      "tr": "{{3:1:0000}}Şey...{{5:0}} Peki...{{5:0}} Nasıl istersen."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0004}}Good m-morning.",
+      "tr": "{{3:1:0004}}G-günaydın."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0004}}Good m-morning.{{5:0}} Or wait... Good day.{{5:0}}\nI guess.",
+      "tr": "{{3:1:0004}}G-günaydın.{{5:0}} Ya da dur... İyi günler.{{5:0}}\nSanırım."
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0004}}Good mor...{{5:0}} Wait. I mean, good evening.{{5:0}}\nI guess.",
+      "tr": "{{3:1:0004}}Günay...{{5:0}} Dur. Yani, iyi akşamlar.{{5:0}}\nSanırım."
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0010}}The soft bed is stuffed with premium\nCucco feathers...{{5:0}}or something.{{5:0}}\nI think.\nSleep on that, and...{{5:0}} Um...{{5:0}} Ya know...{{5:0}}\nYou'll be more energized{{5:0}} than usual.",
+      "tr": "{{3:1:0010}}Yumuşak yatak birinci sınıf Cucco\ntüyleriyle dolu...{{5:0}} ya da öyle bir şey.{{5:0}}\nGaliba.\nOnda uyursan...{{5:0}} Şey...{{5:0}} Bilirsin işte...{{5:0}}\nNormalden daha dinç{{5:0}} uyanırsın."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0004}}Oh, OK... {{5:1}}You'd sleep great, though...",
+      "tr": "{{3:1:0004}}Ha, peki... {{5:1}}Mışıl mışıl uyurdun halbuki..."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0004}}When should I...{{5:0}}wake you up?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0004}}Seni ne zaman...{{5:0}} uyandırayım?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "Near01",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    }
+  ]
+}

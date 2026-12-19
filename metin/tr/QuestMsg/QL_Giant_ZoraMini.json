@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Giant_ZoraMini.msbt",
+  "entries": [
+    {
+      "label": "QL_Giant_ZoraMini_Name",
+      "en": "The Giant of Ralis Pond",
+      "tr": "Ralis Göleti'nin Devi"
+    },
+    {
+      "label": "QL_Giant_ZoraMini_Desc",
+      "en": "Torfeau of Zora's Domain tasked you with\nhunting a {{0:3:0000}}Hinox{{0:3:FFFF}}.\n\nThe giant in question is said to be at \n{{0:3:0000}}Ralis Pond{{0:3:FFFF}}.",
+      "tr": "Zora Diyarı'ndan Torfeau senden bir {{0:3:0000}}Hinox{{0:3:FFFF}}\navlamanı istedi.\n\nSöz konusu devin {{0:3:0000}}Ralis Göleti'nde{{0:3:FFFF}} olduğu\nsöyleniyor."
+    },
+    {
+      "label": "QL_Giant_ZoraMini_Step1",
+      "en": "You successfully defeated the Hinox at \nRalis Pond.\n\nGo report back to {{0:3:0000}}Torfeau{{0:3:FFFF}} in Zora's Domain.",
+      "tr": "Ralis Göleti'ndeki Hinox'u alt etmeyi\nbaşardın.\n\nZora Diyarı'na dönüp {{0:3:0000}}Torfeau'ya{{0:3:FFFF}} haber ver."
+    },
+    {
+      "label": "QL_Giant_ZoraMini_Finish",
+      "en": "You defeated the Hinox at Ralis Pond and\nreported it to Torfeau, who praised you.",
+      "tr": "Ralis Göleti'ndeki Hinox'u alt ettin ve\nTorfeau'ya haber verdin; o da seni övdü."
+    }
+  ]
+}

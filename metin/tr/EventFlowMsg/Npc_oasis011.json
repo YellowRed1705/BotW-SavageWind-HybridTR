@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_oasis011.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0700}}I... I was just pretending to be\na horse!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Ben... Sadece atçılık oynuyordum!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "A horse? Why?",
+      "tr": "At mı? Neden?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0A00}}What? You don't know about\nHorsey Fatback? You don't have\none where you're from?{{5:2}}\n{{3:1:0000}}There's this really big horse-thing that\nwalks around outside the village, like\nSTOMP STOMP.\nIf you get close to him, he goes...\n\n\n{{3:1:0700}}{{0:2:7D00}}KABOOM!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0000}}And...\n\n\n{{3:1:0700}}{{0:2:7D00}}BZZBZZ!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0000}}It's really exciting!\n\n\n{{3:1:0B00}}But I think Horsey Fatback is\nactually good! He's only in a bad mood\n'cause everyone keeps saying he's bad!",
+      "tr": "{{3:1:0A00}}Ne? Tombul Atçık'ı bilmiyor musun?\nSizin orada yok mu?{{5:2}}\n\n{{3:1:0000}}Köyün dışında kocaman ata benzeyen bir\nşey yürüyor, böyle KÜT KÜT diye.\n\nOna yaklaşırsan şöyle yapıyor...\n\n\n{{3:1:0700}}{{0:2:7D00}}GÜÜÜÜM!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0000}}Bir de...\n\n\n{{3:1:0700}}{{0:2:7D00}}CIZZZZ!{{5:2}}{{0:2:6400}}\n\n\n{{3:1:0000}}Çok heyecanlı!\n\n\n{{3:1:0B00}}Ama bence Tombul Atçık aslında iyi biri!\nHerkes ona kötü dediği için keyfi\nkaçmış sadece!"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0A00}}You don't know about Horsey Fatback?\nYou don't have one where you're from?\n\n{{3:1:0000}}There was this big horse-thing walking\naround like STOMP STOMP, but...{{5:2}}\n\n{{3:1:0900}}It looks like he went away somewhere...\n\n\n{{3:1:0800}}He must have left because everyone kept\nsaying he was a bad boy all the time!",
+      "tr": "{{3:1:0A00}}Tombul Atçık'ı bilmiyor musun?\nSizin orada yok mu?\n\n{{3:1:0000}}KÜT KÜT diye yürüyen kocaman ata\nbenzeyen bir şey vardı ama...{{5:2}}\n\n{{3:1:0900}}Bir yerlere gitmiş gibi görünüyor...\n\n\n{{3:1:0800}}Herkes ona hep yaramaz dediği için\nçekip gitmiştir!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0700}}Sav'orq!",
+      "tr": "{{3:1:0700}}Sav'orq!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{0:2:5000}}*STOMP...STOMP*{{0:2:6400}}",
+      "tr": "{{0:2:5000}}*KÜT... KÜT*{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0700}}It's dark out now, so I'm going back to\nmy vaba's booth!\n\nSav'orq!",
+      "tr": "{{3:1:0700}}Hava karardı, vaba'mın tezgahına\ndönüyorum!\n\nSav'orq!"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0700}}*STOMP...STOMP*\nI think I can see him!",
+      "tr": "{{3:1:0700}}*KÜT... KÜT*\nSanırım onu görebiliyorum!"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0900}}*STOMP...STOMP*\nHe went over there...\n\nI wonder if he's done stomping?",
+      "tr": "{{3:1:0900}}*KÜT... KÜT*\nŞu tarafa gitti...\n\nAcaba yürümesi bitti mi?"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0700}}What game should I play now...",
+      "tr": "{{3:1:0700}}Şimdi ne oyunu oynasam..."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0701}}{{4:1:19CD}}Sav'otta!{{5:2}}\nOh, wow! You're a vai from out of town!",
+      "tr": "{{3:1:0701}}{{4:1:19CD}}Sav'otta!{{5:2}}\nVay be! Şehir dışından gelen bir vai'sin!"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0701}}{{4:1:1ACD}}Sav'aaq!!{{5:2}}\nOh, wow! You're a vai from out of town!",
+      "tr": "{{3:1:0701}}{{4:1:1ACD}}Sav'aaq!!{{5:2}}\nVay be! Şehir dışından gelen bir vai'sin!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0701}}{{4:1:1BCD}}Sav'saaba!!{{5:2}}\nOh, wow! You're a vai from out of town!",
+      "tr": "{{3:1:0701}}{{4:1:1BCD}}Sav'saaba!!{{5:2}}\nVay be! Şehir dışından gelen bir vai'sin!"
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0700}}I'm on my way to watch Horsey Fatback!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Tombul Atçık'ı izlemeye gidiyorum!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0700}}I'm going with everyone now!{{5:1}}\nTalk to you later! Sav'orq!",
+      "tr": "{{3:1:0700}}Şimdi herkesle gidiyorum!{{5:1}}\nSonra konuşuruz! Sav'orq!"
+    }
+  ]
+}

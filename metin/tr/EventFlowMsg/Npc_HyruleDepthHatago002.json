@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleDepthHatago002.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0000}}Would you like to use the cooking pot?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Yemek tenceresini kullanmak ister\nmisin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Cooking pot?",
+      "tr": "Yemek tenceresi mi?"
+    },
+    {
+      "label": "0001",
+      "en": "I'll pass.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}We don't serve food at the stable.{{5:1}}\nPlease, use this cooking pot.",
+      "tr": "{{3:1:0000}}Ahırda yemek servisi yapmıyoruz.{{5:1}}\nLütfen bu tencereyi kullan."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Talk to our master Embry if you have\nneeds, {{5:1}}and ask the apprentice Trott if\nyou need directions.",
+      "tr": "{{3:1:0000}}Bir ihtiyacın olursa ustamız Embry ile\nkonuş,{{5:1}} yol tarifi lazımsa çırak\nTrott'a sor."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0300}}You'll get wet standing around outside.{{5:1}}\nPlease, use the stable for shelter.",
+      "tr": "{{3:1:0300}}Dışarıda dikilirsen ıslanırsın.{{5:1}}\nLütfen ahıra sığın."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0312}}Can't use the cooking pot in this rain...{{5:1}}\nWhy not stay the night?",
+      "tr": "{{3:1:0312}}Bu yağmurda tencere kullanılmaz...{{5:1}}\nGeceyi burada geçirmeye ne dersin?"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0312}}Huh?{{5:1}} It's late. We can talk later.",
+      "tr": "{{3:1:0312}}Ha?{{5:1}} Geç oldu. Sonra konuşuruz."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}Veggies are good for you, and they're\nvery yummy.{{5:1}} Mmm...",
+      "tr": "{{3:1:0000}}Sebzeler sağlıklıdır, hem de çok\nlezzetlidir.{{5:1}} Mmm..."
+    },
+    {
+      "label": "Near00",
+      "en": "All right now...",
+      "tr": "Hadi bakalım..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:01CD}}Dinnertime!",
+      "tr": "{{4:1:01CD}}Yemek vakti!"
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:07CD}}Eat up now.",
+      "tr": "{{4:1:07CD}}Afiyet olsun."
+    },
+    {
+      "label": "Near_RunRain00",
+      "en": "Don't want to...",
+      "tr": "İstemiyorum..."
+    },
+    {
+      "label": "Near_RunRain01",
+      "en": "Rain, hm...",
+      "tr": "Yağmur, hm..."
+    },
+    {
+      "label": "Near_Sleep00",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "Near_Sleep01",
+      "en": "{{4:1:20CD}}I overslept...",
+      "tr": "{{4:1:20CD}}Uyuyakalmışım..."
+    }
+  ]
+}

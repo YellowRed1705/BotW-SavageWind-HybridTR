@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/TwoWheels.msbt",
+  "entries": [
+    {
+      "label": "Text004",
+      "en": "{{1:3:EF010000}}{{1:1:CDCCCC3E}}When a single arrow{{5:1}} threads {{5:1}}two rings,{{1:0:AA000000}}\nthe {{0:3:0000}}shrine {{0:3:FFFF}}will rise{{5:1}} like birds on wings.",
+      "tr": "{{1:3:EF010000}}{{1:1:CDCCCC3E}}Tek bir ok{{5:1}} iki halkayı{{5:1}} delip geçerken,{{1:0:AA000000}}\n{{0:3:0000}}tapınak{{0:3:FFFF}} kanatlanır{{5:1}} kuşlar gibi yerden."
+    },
+    {
+      "label": "Text005",
+      "en": "{{3:1:0501}}Do you think the rings in the song refer\nto these oddly shaped rocks?{{5:1}} And what\nof the {{0:3:0000}}shrine{{0:3:FFFF}}?\n{{0:3:0000}}{{3:1:0510}}{{0:3:FFFF}}There's a mystery to be uncovered here,\nthat's for sure.{{5:1}} And I get the feeling the\ntruth is beyond my wildest imagination.\n{{3:1:0001}}May the light illuminate your path.",
+      "tr": "{{3:1:0501}}Şarkıdaki halkalar sence şu tuhaf\nşekilli kayalara mı işaret ediyor?{{5:1}}\nPeki ya {{0:3:0000}}tapınak{{0:3:FFFF}}?\n{{0:3:0000}}{{3:1:0510}}{{0:3:FFFF}}Burada çözülmeyi bekleyen bir gizem\nolduğu kesin.{{5:1}} Ve içimden bir ses,\ngerçeğin hayal gücümüzü bile aştığını\nsöylüyor.\n{{3:1:0001}}Işık yolunu aydınlatsın."
+    },
+    {
+      "label": "Npc_Musician_001_R_Near",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Text006",
+      "en": "...{{5:1}}",
+      "tr": "...{{5:1}}"
+    },
+    {
+      "label": "Text007",
+      "en": "{{3:1:0A14}}Oh!{{5:1}}",
+      "tr": "{{3:1:0A14}}Ah!{{5:1}}"
+    },
+    {
+      "label": "Text008",
+      "en": "{{3:1:0301}}I did not hear your approach.{{5:0}} I was lost\nin this song written by my late teacher.\n\n{{3:1:0001}}He passed away several years ago,\nyou see... And this was the last song\nhe taught me.",
+      "tr": "{{3:1:0301}}Yaklaştığını duymadım.{{5:0}} Merhum\nhocamın yazdığı bu şarkıya dalıp\ngitmiştim.\n{{3:1:0001}}Birkaç yıl önce vefat etti, bilirsin...\nBu da bana öğrettiği son şarkıydı."
+    }
+  ]
+}

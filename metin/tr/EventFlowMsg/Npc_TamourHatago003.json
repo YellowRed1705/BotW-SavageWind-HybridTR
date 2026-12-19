@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_TamourHatago003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "label": "0000",
+      "en": "Sounds yummy.",
+      "tr": "Lezzetli duruyor."
+    },
+    {
+      "label": "0001",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0002",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0004",
+      "en": "Here ya go.",
+      "tr": "Buyur."
+    },
+    {
+      "label": "talk00",
+      "en": "{{4:1:01CD}}{{3:1:0601}}Helloooo!{{5:0}}\n\n\nWelcome to {{0:3:0200}}East Akkala Stable{{0:3:FFFF}}!\nThe premiere stable of the east!",
+      "tr": "{{4:1:01CD}}{{3:1:0601}}Merhabaaaa!{{5:0}}\n\n\nDoğunun bir numaralı ahırı,\n{{0:3:0200}}Doğu Akkala Ahırı'na{{0:3:FFFF}} hoş geldin!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:060F}}See you around!",
+      "tr": "{{3:1:060F}}Görüşürüz!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}By the way, good sir...",
+      "tr": "{{3:1:0001}}Bu arada, beyefendi..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}The outside is crunchy while the inside\nis chewy.{{5:0}} Take one bite, and your {{0:3:0000}}energy\nwill go through the roof{{0:3:FFFF}}!\n{{3:1:0004}}Go on! Try one of our {{0:3:0200}}Akkala buns{{0:3:FFFF}}!{{5:0}}\nThey're a delicacy straight from\nthe {{0:3:0200}}East Akkala Stable{{0:3:FFFF}}!{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Dışı çıtır çıtır, içi yumuşacık.{{5:0}}\nTek lokma al, {{0:3:0000}}enerjin tavan\nyapsın{{0:3:FFFF}}!\n{{3:1:0004}}Hadi! {{0:3:0200}}Akkala çöreklerimizden{{0:3:FFFF}} bir tane\ndene!{{5:0}} {{0:3:0200}}Doğu Akkala Ahırı'nın{{0:3:FFFF}} özel\nlezzetidir!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0123}}Thank you soooo much!",
+      "tr": "{{3:1:0123}}Çoook teşekkürler!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0604}}Welcome!",
+      "tr": "{{3:1:0604}}Hoş geldin!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0601}}Oh, one thing to note... {{5:0}}{{0:3:0200}}Akkala buns{{0:3:FFFF}}\ngo bad fast since they're made of\nfresh ingredients.\nSo you'll have to eat it here, that way we\ncan ensure its quality. {{5:0}}That OK?{{1:4:020003000001}}",
+      "tr": "{{3:1:0601}}Ha, ufak bir ayrıntı...{{5:0}} {{0:3:0200}}Akkala\nçörekleri{{0:3:FFFF}} taze malzemelerle yapıldığı\niçin çabuk bayatlar.\nO yüzden tadından ödün vermemek için\nburada yemen gerek.{{5:0}} Uygun mu?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0101}}That'll be {{0:3:0000}}10 rupees{{0:3:FFFF}}, please!{{1:4:040003000001}}",
+      "tr": "{{3:1:0101}}{{0:3:0000}}10 rupi{{0:3:FFFF}} alayım, lütfen!{{1:4:040003000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0123}}Heheh, thanks for your business!{{5:0}}\nNow then, close your eyes and open\nyour mouth {{0:2:7D00}}wiiiiiiiiiiiide...{{0:2:6400}}",
+      "tr": "{{3:1:0123}}Heheh, alışveriş için sağ ol!{{5:0}}\nŞimdi gözlerini kapa ve ağzını\n{{0:2:7D00}}kocamaaaaan{{0:2:6400}} aç..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0601}}Come back soon!",
+      "tr": "{{3:1:0601}}Yine bekleriz!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0211}}Ohhh, {{5:0}}good sir...{{5:2}} I'm sorry, but you don't\nhave enough rupees!",
+      "tr": "{{3:1:0211}}Aaah,{{5:0}} beyefendi...{{5:2}} Üzgünüm ama\nyeterli rupin yok!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Now just{{5:0}} MUNCH 'N' CRUNCH!\n\n\n{{0:2:7D00}}And down the hatch it goes...{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Şimdi{{5:0}} KITIR KITIR ÇİĞNE!\n\n\n{{0:2:7D00}}Hop, doğru mideye...{{0:2:6400}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0709}}So how was it?!{{5:2}} Amazing, right?",
+      "tr": "{{3:1:0709}}Ee, nasıldı?!{{5:2}} Harika, değil mi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}Care to buy an {{0:3:0200}}Akkala bun{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Bir {{0:3:0200}}Akkala çöreği{{0:3:FFFF}} almak ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0B00}}Hm? {{5:0}}That's odd.\n\n\nYour {{0:3:0000}}energy {{0:3:FFFF}}didn't {{5:0}}{{0:3:0000}}go through the roof{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Hm?{{5:0}} Tuhaf.\n\n\n{{0:3:0000}}Enerjin{{0:3:FFFF}} {{5:0}}{{0:3:0000}}tavan yapmadı{{0:3:FFFF}} mı?"
+    }
+  ]
+}

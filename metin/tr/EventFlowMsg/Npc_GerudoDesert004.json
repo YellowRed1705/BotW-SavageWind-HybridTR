@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/Npc_GerudoDesert004.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0704}}Thanks to your break-in at the bandits'\nhideout, they spread their forces thin\nlooking for you.\nIt was just the opening I needed to bust\nout and return here. {{5:0}}I owe you my life!{{0:4}}{{3:1:0900}}Seriously... {{5:0}}If you hadn't shown up...{{5:2}}\nBest case scenario, I'd have been\ndoomed to an all-banana diet.",
+      "tr": "{{3:1:0704}}Haydutların sığınağını basman sayesinde\nseni aramak için güçlerini dağıttılar.\n\nKaçıp buraya dönmek için tam aradığım\nfırsattı. {{5:0}}Hayatımı sana borçluyum!{{0:4}}{{3:1:0900}}Cidden... {{5:0}}Sen çıkagelmeseydin...{{5:2}}\nEn iyi ihtimalle ömür boyu sadece muz\nyemeye mahkum olacaktım."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0004}}Hmm... {{5:0}}Aren't you the one who broke\ninto the Yiga Clan's hideout?{{0:4}}{{3:1:0109}}They spread their forces so thin looking\nfor you that I managed to bust out and\nreturn here. I owe you my life!\n{{3:1:0000}}{{0:2:5000}}Don't worry, I won't tell anyone you're voe.{{5:0}}\nIt's the least I can do.{{0:2:6400}}",
+      "tr": "{{3:1:0004}}Hmm... {{5:0}}Yiga Klanı'nın sığınağını basan\nkişi sen değil misin?{{0:4}}{{3:1:0109}}Seni aramak için güçlerini öyle bir\ndağıttılar ki kaçıp buraya dönebildim.\nHayatımı sana borçluyum!\n{{3:1:0000}}{{0:2:5000}}Merak etme, kimseye voe olduğunu söylemem.{{5:0}}\nEn azından bunu yapabilirim.{{0:2:6400}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0004}}It WAS you who saved me, right?\nI'm not mistaken?{{0:4}}I was so frustrated after being captured\nthat your face didn't quite register with\nme, but I definitely remember your voice.\n{{3:1:0900}}You have no idea how embarrassed I am\nfor getting an outsider caught up in our\nbusiness.\nAfter the stern talking-to I got from my\ncaptain, I think I'll stay on my best\nbehavior for a while.",
+      "tr": "{{3:1:0004}}Beni kurtaran SENDİN, değil mi?\nYanılmıyorum ya?{{0:4}}Yakalndığıma o kadar sinirliydim ki\nyüzünü tam seçemedim ama sesini\nkesinlikle hatırlıyorum.\n{{3:1:0900}}Yabancı birini bizim işlerimize bulaştırdığım\niçin ne kadar utandığımı bilemezsin.\n\nYüzbaşımdan yediğim sert azar sonrası\nbir süre uslu dursam iyi olacak."
+    },
+    {
+      "label": "Near_Raimei_001",
+      "en": "Ah, the Thunder Helm!",
+      "tr": "Ah, Yıldırım Miğferi!"
+    }
+  ]
+}

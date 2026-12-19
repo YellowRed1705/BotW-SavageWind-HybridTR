@@ -1,0 +1,435 @@
+{
+  "file": "EventFlowMsg/Npc_Road_044.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0001}}Hey now! Why not take a quick look\nat the ingredients I've gathered, eh?{{5:2}}\nThey're all fresh!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Hey! Topladığım malzemelere şöyle bir\ngöz atmaya ne dersin, ha?{{5:2}}\nHepsi taptaze!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}Do you need anything else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Başka bir şeye ihtiyacın var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I want to buy.",
+      "tr": "Almak istiyorum."
+    },
+    {
+      "label": "0001",
+      "en": "I want to sell.",
+      "tr": "Satmak istiyorum."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}I'm the traveling chef! {{5:1}}And don't you\nforget it!",
+      "tr": "{{3:1:0004}}Ben gezgin şefim!{{5:1}} Bunu sakın unutma!"
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}Wow!{{5:1}} Thanks for the help!",
+      "tr": "{{3:1:0112}}Vay canına!{{5:1}} Yardım için sağ ol!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}Thanks for helping me!",
+      "tr": "{{3:1:010B}}Bana yardım ettiğin için sağ ol!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0700}}Wow!{{5:0}} Thanks for the help!{{5:1}}\nReally, thanks so much!",
+      "tr": "{{3:1:0700}}Vay canına!{{5:0}} Yardım için sağ ol!{{5:1}}\nGerçekten çok teşekkürler!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0112}}Monsters are too scary!{{5:1}} Thank you for\nhelping me!",
+      "tr": "{{3:1:0112}}Canavarlar çok korkunç!{{5:1}} Bana yardım\nettiğin için teşekkürler!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}I barely made it out alive!",
+      "tr": "{{3:1:0700}}Canımı zor kurtardım!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0010}}How dare those nasty monsters come\nafter my ingredients!{{5:1}} Thanks to you,\nmy livelihood is safe!",
+      "tr": "{{3:1:0010}}O pis canavarlar malzemelerime nasıl\ngöz diker!{{5:1}} Sayende ekmek teknem\ngüvende!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0900}}You... {{5:0}}Are you OK?{{5:1}} I just about died\nof fright out there.",
+      "tr": "{{3:1:0900}}Sen...{{5:0}} İyi misin?{{5:1}} Az kalsın korkudan\nölüyordum."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0900}}I'm so scared I could cry!{{5:0}} Goodness!",
+      "tr": "{{3:1:0900}}Korkudan ağlayacağım!{{5:0}} Aman Allah'ım!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0020}}URP!{{5:1}} Yeesh, holding my breath isn't\nworking at all...",
+      "tr": "{{3:1:0020}}ÖĞK!{{5:1}} Of, nefesimi tutmak hiç işe\nyaramıyor..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}Monsters!{{5:1}} Maybe I should try throwing\na hard ingredient at them...",
+      "tr": "{{3:1:020E}}Canavarlar!{{5:1}} Onlara sert bir malzeme\nfırlatmayı denesem mi..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}It's after us! Ruuuun!",
+      "tr": "{{3:1:0416}}Peşimizde! Kaaaaaç!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}Consider this a thank-you. Go on,\nno need to be modest!",
+      "tr": "{{3:1:0101}}Bunu teşekkür niyetine kabul et. Hadi,\nçekinmeye gerek yok!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:18CD}}Mushrooms for aroma...",
+      "tr": "{{4:1:18CD}}Aroma için mantar..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:18CD}}Meat for power...",
+      "tr": "{{4:1:18CD}}Güç için et..."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:18CD}}Fish for nutrition...",
+      "tr": "{{4:1:18CD}}Besin için balık..."
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:18CD}}Fruit for dessert...",
+      "tr": "{{4:1:18CD}}Tatlı için meyve..."
+    },
+    {
+      "label": "Near04",
+      "en": "I don't wanna get wet...",
+      "tr": "Islanmak istemiyorum..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}What would you like to sell me?",
+      "tr": "{{4:1:02CD}}Bana ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "Hmm... {{5:0}}I can offer you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Hım...{{5:0}} Buna {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} teklif edebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Thanks!{{5:0}} Got anything else?",
+      "tr": "{{4:1:09CD}}Sağ ol!{{5:0}} Başka bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Thanks! {{5:0}}If you have anything else,\nlet me know and I'll buy it.",
+      "tr": "{{4:1:09CD}}Sağ ol!{{5:0}} Başka bir şeyin varsa söyle,\nalırım."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:02CD}}Thanks!{{5:0}} I can buy more, if you want.\nSo how about it?",
+      "tr": "{{4:1:02CD}}Sağ ol!{{5:0}} İstersen daha fazlasını\nalabilirim. Ne dersin?"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}You're a great customer!{{5:0}} If there's \nanything else you wanna sell,\njust say the word.",
+      "tr": "{{4:1:02CD}}Harika bir müşterisin!{{5:0}} Satmak\nistediğin başka bir şey varsa söylemen\nyeter."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:11CD}}I see, I see.",
+      "tr": "{{4:1:11CD}}Anladım, anladım."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Did you want me to buy something?",
+      "tr": "Benden bir şey almamı mı istedin?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Do you have anything you wanna sell?",
+      "tr": "Satmak istediğin bir şey var mı?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'll buy anything!{{5:0}} Really, I mean it!",
+      "tr": "Ne olsa alırım!{{5:0}} Gerçekten, ciddiyim!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "What do you want to buy?",
+      "tr": "Ne almak istiyorsun?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ACD}}Oh...{{5:0}} Sorry!{{5:0}} I'm all out at the moment.",
+      "tr": "{{4:1:0ACD}}Ah...{{5:0}} Kusura bakma!{{5:0}} Şu an hiç\nkalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:04CD}}HUH? {{5:0}}Rupees...{{5:0}} You don't seem to \nhave enough of them.",
+      "tr": "{{4:1:04CD}}HA?{{5:0}} Rupi...{{5:0}} Yeterli rupin yok gibi."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ECD}}Your pouch is full.{{5:0}} You'll have to sell or\ndiscard some of your stuff.",
+      "tr": "{{4:1:0ECD}}Çantan dolu.{{5:0}} Bazı eşyalarını satman\nya da atman gerekecek."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "Excellent choice! So wanna buy it?{{1:4:7E157F150001}}",
+      "tr": "Mükemmel seçim! Alıyor musun?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Thank you!",
+      "tr": "{{4:1:02CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Thanks!",
+      "tr": "{{4:1:09CD}}Sağ ol!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}Thank you!{{5:0}} Really!",
+      "tr": "{{4:1:09CD}}Teşekkürler!{{5:0}} Gerçekten!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:02CD}}Thank you so much.",
+      "tr": "{{4:1:02CD}}Çok teşekkürler."
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:09CD}}Take a good look! {{5:1}}Every item is\ntop of the line!",
+      "tr": "{{4:1:09CD}}İyice bir bak!{{5:1}} Her ürün birinci sınıf!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "I'd love to buy that!{{5:1}} How many will you\nsell me?{{1:5:7C1584157F150002}}",
+      "tr": "Onu almayı çok isterim!{{5:1}} Bana kaç\ntane satacaksın?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "Let's go with{{0:2:5000}}{{5:1}} {{0:2:6400}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nThat OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:2:5000}}{{5:1}} {{0:2:6400}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} diyelim.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ACD}}Oh...{{5:1}} Sorry, I can't buy that!",
+      "tr": "{{4:1:0ACD}}Ah...{{5:1}} Kusura bakma, bunu alamam!"
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ACD}}I'm happy to buy clothes from you but...\nnot ones you're currently wearing.",
+      "tr": "{{4:1:0ACD}}Senden kıyafet alırım ama... şu an\nüstünde olanları değil."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:09CD}}When the weather's bad, I gotta sell my\nbest goods to make up for it...{{5:1}} Like this!\n{{0:3:0000}}Goron spice {{0:3:FFFF}}is super rare!",
+      "tr": "{{4:1:09CD}}Hava kötüyken bunu telafi etmek için en\niyi mallarımı çıkarmam lazım...{{5:1}} Mesela\nbu! {{0:3:0000}}Goron baharatı{{0:3:FFFF}} çok nadirdir!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "So...{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}?{{5:1}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "Yani... {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane?{{5:1}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Great choice! How many?{{1:5:7E1583157F150002}}",
+      "tr": "Harika seçim! Kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Only one?{{5:0}} How about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nuygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "All of them?!{{5:2}} Of course!{{5:0}}\nSo for {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, that'll be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi?!{{5:2}} Elbette!{{5:0}}\n{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "You're gonna sell all of 'em?!{{5:2}}\nOK, so for {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, that'll be\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi satacaksın?!{{5:2}}\nTamam, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesine\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}Whoa! I'm all sold out!{{5:2}}\nGlad you like my ingredients!",
+      "tr": "{{4:1:09CD}}Vay canına! Her şey tükendi!{{5:2}}\nMalzemelerimi beğenmene sevindim!"
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:0ACD}}Oh, sorry! {{5:0}}I'm actually closed for the day.{{5:2}}\nIf you want, I can show you the list of\ningredients I'm looking to restock.{{1:4:7C157D150001}}",
+      "tr": "{{4:1:0ACD}}Ah, kusura bakma!{{5:0}} Bugünlük kapattım.{{5:2}}\nİstersen yeniden stoklayacağım\nmalzemelerin listesini gösterebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "Only one?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7E157F150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\ntutar!{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "Sounds good.",
+      "tr": "Bana uyar."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of 'em.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Ichika_00",
+      "en": "{{3:1:0000}}Are you looking for the traveling chef\ncalled Stamm?{{5:1}} It's your lucky day!{{5:1}}\nHe is me! Ha ha ha!\nI'm currently looking for the ultimate\ningredients {{5:0}}from {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}\nto {{0:3:0200}}Tarrey Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Stamm adındaki gezgin şefi mi\narıyorsun?{{5:1}} Şanslı günündesin!{{5:1}}\nO benim! Hahaha!\nŞu an {{0:3:0200}}Güney Akkala Ahırı'ndan{{0:3:FFFF}}\n{{0:3:0200}}Tarrey Kasabası'na{{0:3:FFFF}} kadar en iyi\nmalzemeleri{{5:0}} arıyorum."
+    },
+    {
+      "label": "MSG_Ichika_00_1",
+      "en": "{{3:1:0000}}I'm looking for the ultimate ingredients{{5:0}}\nfrom {{0:3:0200}}South Akkala Stable {{0:3:FFFF}}to {{0:3:0200}}Tarrey Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Güney Akkala Ahırı'ndan{{0:3:FFFF}} {{0:3:0200}}Tarrey\nKasabası'na{{0:3:FFFF}} kadar en iyi malzemeleri{{5:0}}\narıyorum."
+    },
+    {
+      "label": "MSG_Ichika_01",
+      "en": "{{3:1:0010}}When people call for the traveling chef,\nStamm appears!! {{5:1}}Whoopsie, did I just\ncall for myself? Ha ha ha!\nWhat I'm trying to do is create a dish\nthat anyone would desperately crave\nwhether they know it or not.\nFor example, if they're feeling sluggish,{{5:0}}\ncourser bee honey and an apple are just\nthe ticket.",
+      "tr": "{{3:1:0010}}İnsanlar gezgin şefi çağırınca Stamm\nçıkagelir!!{{5:1}} Ay, az önce kendimi mi\nçağırdım? Hahaha!\nYapmaya çalıştığım şey, herkesin farkında\nolmasa bile canının çekeceği o eşsiz\nyemeği yaratmak.\nMesela halsiz hissediyorlarsa{{5:0}} arı balı\nve elma tam aranan ilaçtır."
+    },
+    {
+      "label": "MSG_Ichika_01_1",
+      "en": "{{3:1:0000}}If you're feeling sluggish,{{5:0}}\ncourser bee honey and an\napple are just the ticket.",
+      "tr": "{{3:1:0000}}Halsiz hissediyorsan{{5:0}} arı balı ve elma\ntam aranan ilaçtır."
+    },
+    {
+      "label": "MSG_Ichika_02",
+      "en": "{{3:1:0000}}I'm the traveling chef,{{5:0}} Stamm!\n\n\nMeat dishes give you loads of energy!{{5:1}}\nAnd fish dishes are just plain special!\n\nTake advantage of each ingredient when \ncooking so you can make what your body\nneeds most!",
+      "tr": "{{3:1:0000}}Ben gezgin şef{{5:0}} Stamm!\n\n\nEt yemekleri bolca enerji verir!{{5:1}}\nBalık yemekleri de apayrı özeldir!\n\nVücudunun en çok ihtiyaç duyduğu şeyi\nyapmak için yemek pişirirken her\nmalzemeden faydalan!"
+    },
+    {
+      "label": "MSG_Ichika_02_1",
+      "en": "{{3:1:0000}}Meat dishes are a great pick-me-up! {{5:1}}\nFish dishes are yummy and special!{{5:2}}\nThese are good things to keep in mind!",
+      "tr": "{{3:1:0000}}Et yemekleri harika güç verir!{{5:1}}\nBalık yemekleri leziz ve özeldir!{{5:2}}\nBunları aklında tutmakta fayda var!"
+    },
+    {
+      "label": "MSG_Ichika_03",
+      "en": "{{3:1:0000}}You're an adventurer, aren't you?{{5:0}}\nWell then! You need to stock up\non some healthy foods! \nThink about it—{{5:1}}when you're in the\nmiddle of nowhere, there aren't a lot of\nshops selling quality ingredients.\nI'm willing to guess you don't have\ncooks that follow you around making you\ntasty treats. Nail on the head, hm?",
+      "tr": "{{3:1:0000}}Maceracısın, değil mi?{{5:0}} O zaman\nsağlıklı yiyecekler stoklaman gerek!\n\nDüşünsene—{{5:1}}ıssızlığın ortasındayken\nkaliteli malzeme satan pek dükkan\nbulunmaz.\nPeşinden gelip sana lezzetli yemekler\nyapan aşçıların da yoktur herhalde.\nTam isabet, değil mi?"
+    },
+    {
+      "label": "MSG_Ichika_03_1",
+      "en": "{{3:1:0000}}If you were my kid, I'd worry endlessly\nabout your health. {{5:0}}Oh, but one glance at\nyour face tells me how you're doing...\nYou're so-so right now.{{5:2}} But you can\ndo better! Ha ha ha!",
+      "tr": "{{3:1:0000}}Çocuğum olsaydın sağlığın için durmadan\nendişelenirdim.{{5:0}} Ama yüzüne bir bakışta\nnasıl olduğunu anlıyorum...\nŞu an idare edersin.{{5:2}} Ama daha iyi\nolabilirsin! Hahaha!"
+    },
+    {
+      "label": "MSG_Ichika_04",
+      "en": "{{3:1:0000}}I'm the traveling chef, Stamm! I may\nsound a tad arrogant,{{5:1}} but I'm very\nimportant, so what can be done?\nThey say that hunger is the best sauce...{{5:0}}\nor is it love? I forget.\n\n{{3:1:020E}}But that means us cooks will never be\nbetter than a starving chef or a fool\nin love. {{5:1}}I think that's bogus!",
+      "tr": "{{3:1:0000}}Ben gezgin şef Stamm! Biraz kibirli\ngelebilir{{5:1}} ama çok önemli biriyim,\nelden ne gelir?\nEn iyi sos açlıktır derler...{{5:0}} yoksa\naşk mıydı? Unuttum.\n\n{{3:1:020E}}Ama o zaman biz aşçılar aç bir şeften\nya da aşık bir budaladan asla daha iyi\nolamayız.{{5:1}} Bence bu saçmalık!"
+    },
+    {
+      "label": "MSG_Ichika_04_1",
+      "en": "{{3:1:0010}}They say that hunger is the best sauce...{{5:0}}\nor it might have been love, I dunno.\n\nRegardless, I intend to make people say\nnothing can compete with Stamm's food!\nI won't stop until I succeed!",
+      "tr": "{{3:1:0010}}En iyi sos açlıktır derler...{{5:0}} ya da\naşktı galiba, bilmem.\n\nHer neyse, insanlara Stamm'ın yemeğiyle\nhiçbir şey yarışamaz dedirtmeye kararlıyım!\nBaşarana kadar durmayacağım!"
+    },
+    {
+      "label": "RetMSG_Ichika_00",
+      "en": "{{3:1:0000}}I'm the traveling chef, Stamm! I believe\neverything is an ingredient waiting\nto happen.\nHowever, in reality, it's not always that\nsimple.{{5:0}} If I tried to stew a leather shoe\nand serve it, I bet it wouldn't go well.\n{{4:1:07CD}}Even so, I'm not giving up! ",
+      "tr": "{{3:1:0000}}Ben gezgin şef Stamm! Her şeyin\nkeşfedilmeyi bekleyen bir malzeme\nolduğuna inanırım.\nGerçi gerçekte o kadar basit değil.{{5:0}}\nDeri bir ayakkabıyı haşlayıp servis\netsem pek beğenilmezdi herhalde.\n{{4:1:07CD}}Yine de pes etmiyorum!"
+    },
+    {
+      "label": "RetMSG_Ichika_00_1",
+      "en": "{{3:1:0000}}When you use bugs and monster parts\nto cook, what you end up with are elixirs.\n\nChefs don't usually deal with bugs.{{5:2}}\nThat's perfect for someone like me\nwho's terrified of them!",
+      "tr": "{{3:1:0000}}Böcek ve canavar parçalarıyla pişirince\nelde ettiğin şey iksir olur.\n\nŞefler genelde böceklerle uğraşmaz.{{5:2}}\nOnlardan ödü kopan benim gibi biri için\nbu harika!"
+    },
+    {
+      "label": "RetMSG_Ichika_01",
+      "en": "{{3:1:010B}}Just south of this road, you'll find\n{{0:3:0200}}Lake Akkala{{0:3:FFFF}}! It's great!{{5:1}}{{3:1:0001}} Oh, whoa.{{5:0}}\nI'm not talking about the view.\nI'm talking about the ingredients that are\nswimming in the lake. I mean, come on.\nYou can't eat a view, right?{{5:1}}{{4:1:07CD}} Ha ha ha!",
+      "tr": "{{3:1:010B}}Bu yolun hemen güneyinde {{0:3:0200}}Akkala Gölü{{0:3:FFFF}}\nvar! Harika bir yer!{{5:1}}{{3:1:0001}} Dur, dur.{{5:0}}\nManzaradan bahsetmiyorum.\nGölde yüzen malzemelerden bahsediyorum.\nYani, manzarayı yiyemezsin, değil mi?{{5:1}}{{4:1:07CD}}\nHahaha!"
+    },
+    {
+      "label": "RetMSG_Ichika_01_1",
+      "en": "{{3:1:0000}}{{0:3:0200}}Lake Akkala {{0:3:FFFF}}has great ingredients just\nswimming around in all their glory\nand deliciousness!{{5:2}}\nThere are also ingredients that grow\nthere, and those that have fallen there,\nand those that fly around there...\nTo me, the world is a giant market!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Akkala Gölü'nde{{0:3:FFFF}} tüm ihtişamı ve\nlezzetiyle yüzen harika malzemeler var!{{5:2}}\n\nOrada yetişen, yere düşen, etrafta\nuçuşan malzemeler de cabası...\nBenim gözümde dünya dev bir pazar!"
+    },
+    {
+      "label": "RetMSG_Ichika_02",
+      "en": "{{3:1:0B10}}I'm the traveling chef, but...{{5:0}}\nI'm not always traveling.\n\nThere are times when I need to take a\nbreak from life on the road.\n\n{{3:1:0001}}Taking a nap at {{0:3:0200}}Lake Akkala {{0:3:FFFF}}to the east\nsounds nice...but I have customers\nwaiting at {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}!{{5:1}}{{4:1:07CD}} Ha ha ha!",
+      "tr": "{{3:1:0B10}}Gezgin şefim ama...{{5:0}} her zaman\nyollarda değilim.\n\nYol hayatına mola vermem gereken\nzamanlar da oluyor.\n\n{{3:1:0001}}Doğudaki {{0:3:0200}}Akkala Gölü'nde{{0:3:FFFF}} kestirmek\nkulağa hoş geliyor... ama {{0:3:0200}}Güney Akkala\nAhırı'nda{{0:3:FFFF}} müşterilerim bekliyor!{{5:1}}{{4:1:07CD}} Hahaha!"
+    },
+    {
+      "label": "RetMSG_Ichika_02_1",
+      "en": "{{3:1:0000}}Today I go from {{0:3:0200}}Lake Akkala {{0:3:FFFF}}to the east\nto {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}, to the west!{{5:0}}\nSuch is the life of a traveling chef!",
+      "tr": "{{3:1:0000}}Bugün doğudaki {{0:3:0200}}Akkala Gölü'nden{{0:3:FFFF}}\nbatıdaki {{0:3:0200}}Güney Akkala Ahırı'na{{0:3:FFFF}}\ngidiyorum!{{5:0}} Gezgin şefin hayatı böyle!"
+    },
+    {
+      "label": "RetMSG_Ichika_03",
+      "en": "{{3:1:0000}}I can't seem to make the dishes I picture\nin my head...{{5:1}} Blah, what happened to\nmy inspiration?!\nAt times like this, I always say...{{5:2}}\nnothing beats eating a delicious meal!\n\n{{3:1:070B}}It not only heals your heart and soul,{{5:0}}\nit can also make you heat, cold, shock,\nor fire resistant! Or even stealthier!\n{{3:1:0001}}Dishes are the best!{{5:1}} Thanks to cooking,\nI can move forward in life! I'm so glad I\nbecame a cook in this crazy world. {{5:1}}Ha!",
+      "tr": "{{3:1:0000}}Kafamda canlandırdığım yemekleri\nyapamıyorum bir türlü...{{5:1}} Of,\nilhamıma ne oldu?!\nBöyle zamanlarda hep derim ki...{{5:2}}\nleziz bir yemek yemekten iyisi yoktur!\n\n{{3:1:070B}}Sadece kalbine ve ruhuna iyi gelmez,{{5:0}}\nsıcağa, soğuğa, elektriğe veya ateşe\ndayanıklı da yapar! Hatta sessizleştirir!\n{{3:1:0001}}Yemekler en iyisidir!{{5:1}} Yemek pişirmek\nsayesinde hayatta ilerleyebiliyorum! Bu\nçılgın dünyada aşçı olduğuma çok\nseviniyorum.{{5:1}} Ha!"
+    },
+    {
+      "label": "RetMSG_Ichika_03_1",
+      "en": "{{3:1:0000}}When you don't know what to do,\njust eat!{{5:0}} Oh, and also eat when you're\nhungry. That's important too.\nIt not only heals your heart and soul,{{5:0}}\nit can also make you heat, cold, shock,\nor fire resistant!\n{{3:1:010B}}Wow, the dishes that exist in this world\nare really amazing!",
+      "tr": "{{3:1:0000}}Ne yapacağını bilmediğinde yemek ye!{{5:0}}\nBir de acıktığında ye. O da önemli.\n\nSadece kalbine ve ruhuna iyi gelmez,{{5:0}}\nsıcağa, soğuğa, elektriğe veya ateşe\ndayanıklı da yapar!\n{{3:1:010B}}Vay be, bu dünyadaki yemekler gerçekten\ninanılmaz!"
+    },
+    {
+      "label": "RetMSG_Ichika_04",
+      "en": "{{3:1:0000}}I'm the traveling chef, Stamm!\n\n\nI'm hunting for ingredients from north of\n{{0:3:0200}}Lake Akkala {{0:3:FFFF}}to the {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Ben gezgin şef Stamm!\n\n\n{{0:3:0200}}Akkala Gölü'nün{{0:3:FFFF}} kuzeyinden {{0:3:0200}}Güney Akkala\nAhırı'na{{0:3:FFFF}} kadar malzeme avındayım!"
+    },
+    {
+      "label": "RetMSG_Ichika_04_1",
+      "en": "{{3:1:0000}}I'm selling the ingredients I find when\nI go back and forth from north of\n{{0:3:0200}}Lake Akkala {{0:3:FFFF}}to {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}!{{5:0}}\nThey're all top quality ingredients!\nNaturally!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Akkala Gölü'nün{{0:3:FFFF}} kuzeyiyle {{0:3:0200}}Güney Akkala\nAhırı{{0:3:FFFF}} arasında gidip gelirken bulduğum\nmalzemeleri satıyorum!{{5:0}}\nHepsi birinci sınıf malzemeler!\nElbette!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}To make the ultimate dish, I'm looking for\nthe best ingredients.{{5:0}} \n\nThat's why I go back and forth between \n{{0:3:0200}}South Akkala Stable {{0:3:FFFF}}and {{0:3:0200}}Tarrey Town{{0:3:FFFF}}!\nI sell stuff too, so hit me up anytime!",
+      "tr": "{{3:1:0000}}En eşsiz yemeği yapmak için en iyi\nmalzemeleri arıyorum.{{5:0}}\n\nO yüzden {{0:3:0200}}Güney Akkala Ahırı{{0:3:FFFF}} ile\n{{0:3:0200}}Tarrey Kasabası{{0:3:FFFF}} arasında mekik dokuyorum!\nSatış da yapıyorum, ne zaman istersen\nuğra!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0004}}The rain helps grow lots of green plants!\nGreen plants help animals, and all of\nthat helps me too!\n{{3:1:010A}}My dishes help people, and the money\nI get from selling them helps me more!\nIt's a beautiful world, ha ha ha!",
+      "tr": "{{3:1:0004}}Yağmur bir sürü yeşil bitki yetiştirir!\nYeşil bitkiler hayvanlara, hepsi de bana\nyardım eder!\n{{3:1:010A}}Yemeklerim insanlara, onları satıp\nkazandığım para da bana yardım eder!\nNe güzel dünya, hahaha!"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0B10}}I don't want to get my ingredients wet...{{5:2}}\nMaybe I'll just stay here until the rain \nclears up!",
+      "tr": "{{3:1:0B10}}Malzemelerim ıslansın istemiyorum...{{5:2}}\nYağmur dinene kadar burada kalsam\niyi olacak!"
+    }
+  ]
+}

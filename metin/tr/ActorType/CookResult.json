@@ -1,0 +1,1790 @@
+{
+  "file": "ActorType/CookResult.msbt",
+  "entries": [
+    {
+      "label": "Item_Cook_B_02_BaseName",
+      "en": "Simmered Fruit",
+      "tr": "Haşlanmış Meyve"
+    },
+    {
+      "label": "Item_Cook_B_02_Name",
+      "en": "{{2:7}}Simmered Fruit",
+      "tr": "{{2:7}}Haşlanmış Meyve"
+    },
+    {
+      "label": "Item_Cook_B_02_Desc",
+      "en": "{{2:8}}This sweet dish is made by heaping tasty\nfruits into a pan and simmering until tender.",
+      "tr": "{{2:8}}Lezzetli meyvelerin tavada yumuşayana dek\nhaşlanmasıyla yapılan tatlı bir yemek."
+    },
+    {
+      "label": "Item_Cook_B_12_BaseName",
+      "en": "Copious Simmered Fruit",
+      "tr": "Bol Haşlanmış Meyve"
+    },
+    {
+      "label": "Item_Cook_B_12_Name",
+      "en": "{{2:7}}Copious Simmered Fruit",
+      "tr": "{{2:7}}Bol Haşlanmış Meyve"
+    },
+    {
+      "label": "Item_Cook_B_12_Desc",
+      "en": "{{2:8}}The flavors of the various fruits in this\nsimmered dish exist in perfect harmony.",
+      "tr": "{{2:8}}Bu haşlanmış yemek çeşitli meyvelerin\ntatlarını kusursuz bir uyumla buluşturur."
+    },
+    {
+      "label": "Item_Cook_A_01_BaseName",
+      "en": "Mushroom Skewer",
+      "tr": "Mantar Şiş"
+    },
+    {
+      "label": "Item_Cook_A_01_Name",
+      "en": "{{2:7}}Mushroom Skewer",
+      "tr": "{{2:7}}Mantar Şiş"
+    },
+    {
+      "label": "Item_Cook_A_01_Desc",
+      "en": "{{2:8}}This simple mushroom-packed skewer has its\ncolorful presentation to thank for its appeal.",
+      "tr": "{{2:8}}Bol mantarlı bu sade şiş, cazibesini\nrengarenk sunumuna borçludur."
+    },
+    {
+      "label": "Item_Cook_B_13_BaseName",
+      "en": "Copious Mushroom Skewers",
+      "tr": "Bol Mantar Şiş"
+    },
+    {
+      "label": "Item_Cook_B_13_Name",
+      "en": "{{2:7}}Copious Mushroom Skewers",
+      "tr": "{{2:7}}Bol Mantar Şiş"
+    },
+    {
+      "label": "Item_Cook_B_13_Desc",
+      "en": "{{2:8}}Fans of fungal cuisine can't resist this simple\nmushroom-skewer dish. Very filling.",
+      "tr": "{{2:8}}Mantar tutkunları bu sade mantar şişe\ndayanamaz. Üstelik son derece doyurucudur."
+    },
+    {
+      "label": "Item_Cook_B_01_BaseName",
+      "en": "Fried Wild Greens",
+      "tr": "Yabani Ot Kavurma"
+    },
+    {
+      "label": "Item_Cook_B_01_Name",
+      "en": "{{2:7}}Fried Wild Greens",
+      "tr": "{{2:7}}Yabani Ot Kavurma"
+    },
+    {
+      "label": "Item_Cook_B_01_Desc",
+      "en": "{{2:8}}A basic vegetable dish made by sautéing\nfresh wild plants.",
+      "tr": "{{2:8}}Taze yabani otların tavada sotelenmesiyle\nhazırlanan sade bir sebze yemeği."
+    },
+    {
+      "label": "Item_Cook_B_11_BaseName",
+      "en": "Copious Fried Wild Greens",
+      "tr": "Bol Yabani Ot Kavurma"
+    },
+    {
+      "label": "Item_Cook_B_11_Name",
+      "en": "{{2:7}}Copious Fried Wild Greens",
+      "tr": "{{2:7}}Bol Yabani Ot Kavurma"
+    },
+    {
+      "label": "Item_Cook_B_11_Desc",
+      "en": "{{2:8}}A healthy dish made by cooking mixed \ngreens over a strong flame.",
+      "tr": "{{2:8}}Karışık yeşilliklerin harlı ateşte\npişirilmesiyle yapılan sağlıklı bir yemek."
+    },
+    {
+      "label": "Item_Cook_B_05_BaseName",
+      "en": "Fish Skewer",
+      "tr": "Balık Şiş"
+    },
+    {
+      "label": "Item_Cook_B_05_Name",
+      "en": "{{2:7}}Fish Skewer",
+      "tr": "{{2:7}}Balık Şiş"
+    },
+    {
+      "label": "Item_Cook_B_05_Desc",
+      "en": "{{2:8}}A simple dish made by cooking chunks of\nfresh fish on a skewer.",
+      "tr": "{{2:8}}Taze balık parçalarının şişe dizilip\npişirilmesiyle yapılan sade bir yemek."
+    },
+    {
+      "label": "Item_Cook_B_23_BaseName",
+      "en": "Seafood Skewer",
+      "tr": "Deniz Mahsulü Şiş"
+    },
+    {
+      "label": "Item_Cook_B_23_Name",
+      "en": "{{2:7}}Seafood Skewer",
+      "tr": "{{2:7}}Deniz Mahsulü Şiş"
+    },
+    {
+      "label": "Item_Cook_B_23_Desc",
+      "en": "{{2:8}}The natural water in this medley of seafaring\ncreatures makes for a delicious broth.",
+      "tr": "{{2:8}}Bu deniz mahsulü karışımının kendi suyu,\nnefis bir lezzet bırakır."
+    },
+    {
+      "label": "Item_Cook_B_15_BaseName",
+      "en": "Copious Seafood Skewers",
+      "tr": "Bol Deniz Mahsulü Şiş"
+    },
+    {
+      "label": "Item_Cook_B_15_Name",
+      "en": "{{2:7}}Copious Seafood Skewers",
+      "tr": "{{2:7}}Bol Deniz Mahsulü Şiş"
+    },
+    {
+      "label": "Item_Cook_B_15_Desc",
+      "en": "{{2:8}}It's just a whole heap of stuff shoved on to a\nskewer, but it's still a pretty tasty dish.",
+      "tr": "{{2:8}}Şişe bir yığın malzeme doldurulmuş gibi\ngörünse de tadı epey lezzetlidir."
+    },
+    {
+      "label": "Item_Cook_B_06_BaseName",
+      "en": "Meat Skewer",
+      "tr": "Et Şiş"
+    },
+    {
+      "label": "Item_Cook_B_06_Name",
+      "en": "{{2:7}}Meat Skewer",
+      "tr": "{{2:7}}Et Şiş"
+    },
+    {
+      "label": "Item_Cook_B_06_Desc",
+      "en": "{{2:8}}A juicy, filling snack made by grilling small\nchunks of meat on a skewer.",
+      "tr": "{{2:8}}Küçük et parçalarının şişte ızgara\nedilmesiyle yapılan sulu, doyurucu bir öğün."
+    },
+    {
+      "label": "Item_Cook_B_16_BaseName",
+      "en": "Copious Meat Skewers",
+      "tr": "Bol Et Şiş"
+    },
+    {
+      "label": "Item_Cook_B_16_Name",
+      "en": "{{2:7}}Copious Meat Skewers",
+      "tr": "{{2:7}}Bol Et Şiş"
+    },
+    {
+      "label": "Item_Cook_B_16_Desc",
+      "en": "{{2:8}}Just shove a bunch of meat on to a skewer\nand you're good to go.",
+      "tr": "{{2:8}}Şişe bolca et dizip pişir; işte bu kadar\nkolay ve doyurucu."
+    },
+    {
+      "label": "Item_Cook_A_07_BaseName",
+      "en": "Fruit and Mushroom Mix",
+      "tr": "Meyveli Mantar Karışımı"
+    },
+    {
+      "label": "Item_Cook_A_07_Name",
+      "en": "{{2:7}}Fruit and Mushroom Mix",
+      "tr": "{{2:7}}Meyveli Mantar Karışımı"
+    },
+    {
+      "label": "Item_Cook_A_07_Desc",
+      "en": "{{2:8}}This dish contrasts the sweetness of fruit with\nthe savoriness of mushrooms.",
+      "tr": "{{2:8}}Bu yemek, meyvenin tatlılığıyla mantarın\nlezzetli aromasını dengeler."
+    },
+    {
+      "label": "Item_Cook_A_08_BaseName",
+      "en": "Fish and Mushroom Skewer",
+      "tr": "Mantarlı Balık Şiş"
+    },
+    {
+      "label": "Item_Cook_A_08_Name",
+      "en": "{{2:7}}Fish and Mushroom Skewer",
+      "tr": "{{2:7}}Mantarlı Balık Şiş"
+    },
+    {
+      "label": "Item_Cook_A_08_Desc",
+      "en": "{{2:8}}A simple dish made by cooking skewered,\nfresh fish alongside fragrant mushrooms.",
+      "tr": "{{2:8}}Taze balık ve mis kokulu mantarların şişte\nbirlikte pişirilmesiyle yapılan sade bir yemek."
+    },
+    {
+      "label": "Item_Cook_A_09_BaseName",
+      "en": "Meat and Mushroom Skewer",
+      "tr": "Mantarlı Et Şiş"
+    },
+    {
+      "label": "Item_Cook_A_09_Name",
+      "en": "{{2:7}}Meat and Mushroom Skewer",
+      "tr": "{{2:7}}Mantarlı Et Şiş"
+    },
+    {
+      "label": "Item_Cook_A_09_Desc",
+      "en": "{{2:8}}A filling dish made by grilling various\nmountain ingredients with meat.",
+      "tr": "{{2:8}}Çeşitli dağ ürünlerinin etle birlikte ızgara\nedilmesiyle yapılan doyurucu bir yemek."
+    },
+    {
+      "label": "Item_Cook_A_03_BaseName",
+      "en": "Steamed Fruit",
+      "tr": "Buharda Meyve"
+    },
+    {
+      "label": "Item_Cook_A_03_Name",
+      "en": "{{2:7}}Steamed Fruit",
+      "tr": "{{2:7}}Buharda Meyve"
+    },
+    {
+      "label": "Item_Cook_A_03_Desc",
+      "en": "{{2:8}}A regional dish made by steaming near-\nripened fruits in the leaves of fragrant plants.",
+      "tr": "{{2:8}}Olgunlaşmaya yakın meyvelerin mis kokulu bitki\nyapraklarında buharda pişirildiği yöresel lezzet."
+    },
+    {
+      "label": "Item_Cook_A_02_BaseName",
+      "en": "Steamed Mushrooms",
+      "tr": "Buharda Mantar"
+    },
+    {
+      "label": "Item_Cook_A_02_Name",
+      "en": "{{2:7}}Steamed Mushrooms",
+      "tr": "{{2:7}}Buharda Mantar"
+    },
+    {
+      "label": "Item_Cook_A_02_Desc",
+      "en": "{{2:8}}A healthy vegetable dish achieved by\nsteaming mushrooms in plant leaves.",
+      "tr": "{{2:8}}Mantarların bitki yapraklarına sarılıp buharda\npişirilmesiyle yapılan sağlıklı bir yemek."
+    },
+    {
+      "label": "Item_Cook_A_04_BaseName",
+      "en": "Steamed Fish",
+      "tr": "Buharda Balık"
+    },
+    {
+      "label": "Item_Cook_A_04_Name",
+      "en": "{{2:7}}Steamed Fish",
+      "tr": "{{2:7}}Buharda Balık"
+    },
+    {
+      "label": "Item_Cook_A_04_Desc",
+      "en": "{{2:8}}A refined dish made by wrapping a fresh fish\nin fragrant wild greens and cooking it.",
+      "tr": "{{2:8}}Taze balığın kokulu yabani otlara sarılıp\npişirilmesiyle yapılan zarif bir yemek."
+    },
+    {
+      "label": "Item_Cook_A_05_BaseName",
+      "en": "Steamed Meat",
+      "tr": "Buharda Et"
+    },
+    {
+      "label": "Item_Cook_A_05_Name",
+      "en": "{{2:7}}Steamed Meat",
+      "tr": "{{2:7}}Buharda Et"
+    },
+    {
+      "label": "Item_Cook_A_05_Desc",
+      "en": "{{2:8}}This meat dish has been wrapped in fragrant\nleaves and steamed to preserve its moisture.",
+      "tr": "{{2:8}}Suyunu kaybetmemesi için kokulu yapraklara\nsarılıp buharda pişirilmiş enfes bir et yemeği."
+    },
+    {
+      "label": "Item_Cook_D_01_BaseName",
+      "en": "Salt-Grilled Mushrooms",
+      "tr": "Tuzda Izgara Mantar"
+    },
+    {
+      "label": "Item_Cook_D_01_Name",
+      "en": "{{2:7}}Salt-Grilled Mushrooms",
+      "tr": "{{2:7}}Tuzda Izgara Mantar"
+    },
+    {
+      "label": "Item_Cook_D_01_Desc",
+      "en": "{{2:8}}A basic mushroom dish made by lightly\nsalting mushrooms and grilling them.",
+      "tr": "{{2:8}}Hafifçe tuzlanan mantarların ızgarada\npişirilmesiyle yapılan sade bir lezzet."
+    },
+    {
+      "label": "Item_Cook_D_02_BaseName",
+      "en": "Salt-Grilled Greens",
+      "tr": "Tuzda Izgara Yeşillik"
+    },
+    {
+      "label": "Item_Cook_D_02_Name",
+      "en": "{{2:7}}Salt-Grilled Greens",
+      "tr": "{{2:7}}Tuzda Izgara Yeşillik"
+    },
+    {
+      "label": "Item_Cook_D_02_Desc",
+      "en": "{{2:8}}A health-boosting dish made with leafy\ngreens and a touch of salt.",
+      "tr": "{{2:8}}Yeşilliklere bir tutam tuz eklenerek hazırlanan\nsağlıklı ve şifalı bir yemek."
+    },
+    {
+      "label": "Item_Cook_D_03_BaseName",
+      "en": "Salt-Grilled Fish",
+      "tr": "Tuzda Izgara Balık"
+    },
+    {
+      "label": "Item_Cook_D_03_Name",
+      "en": "{{2:7}}Salt-Grilled Fish",
+      "tr": "{{2:7}}Tuzda Izgara Balık"
+    },
+    {
+      "label": "Item_Cook_D_03_Desc",
+      "en": "{{2:8}}A simple dish made by rolling a whole fish in\nnatural rock salt before grilling it.",
+      "tr": "{{2:8}}Bütün balığın doğal kaya tuzuna bulanıp\nızgarada pişirilmesiyle yapılan sade bir yemek."
+    },
+    {
+      "label": "Item_Cook_D_09_BaseName",
+      "en": "Salt-Grilled Crab",
+      "tr": "Tuzda Izgara Yengeç"
+    },
+    {
+      "label": "Item_Cook_D_09_Name",
+      "en": "{{2:7}}Salt-Grilled Crab",
+      "tr": "{{2:7}}Tuzda Izgara Yengeç"
+    },
+    {
+      "label": "Item_Cook_D_09_Desc",
+      "en": "{{2:8}}Nine out of ten fishermen agree: crab is best\nenjoyed grilled and with just a bit of salt.",
+      "tr": "{{2:8}}On balıkçıdan dokuzu hemfikir: yengeç en güzel\nazıcık tuzla ızgarada pişince olur."
+    },
+    {
+      "label": "Item_Cook_D_04_BaseName",
+      "en": "Salt-Grilled Meat",
+      "tr": "Tuzda Izgara Et"
+    },
+    {
+      "label": "Item_Cook_D_04_Name",
+      "en": "{{2:7}}Salt-Grilled Meat",
+      "tr": "{{2:7}}Tuzda Izgara Et"
+    },
+    {
+      "label": "Item_Cook_D_04_Desc",
+      "en": "{{2:8}}Short on ingredients? Just rub some meat in\nsalt and cook it for a simple, tasty dish.",
+      "tr": "{{2:8}}Malzemen mi az? Eti biraz tuzla ovup pişir;\nhem sade hem lezzetli bir yemek hazır."
+    },
+    {
+      "label": "Item_Cook_D_05_BaseName",
+      "en": "Salt-Grilled Prime Meat",
+      "tr": "Tuzda Izgara Seçkin Et"
+    },
+    {
+      "label": "Item_Cook_D_05_Name",
+      "en": "{{2:7}}Salt-Grilled Prime Meat",
+      "tr": "{{2:7}}Tuzda Izgara Seçkin Et"
+    },
+    {
+      "label": "Item_Cook_D_05_Desc",
+      "en": "{{2:8}}A simple yet exquisite dish made by grilling\nhigh-quality meat on top of rock salt.",
+      "tr": "{{2:8}}Kaliteli etin kaya tuzu üzerinde ızgara\nedilmesiyle yapılan sade ama enfes bir yemek."
+    },
+    {
+      "label": "Item_Cook_D_06_BaseName",
+      "en": "Salt-Grilled Gourmet Meat",
+      "tr": "Tuzda Izgara Gurme Et"
+    },
+    {
+      "label": "Item_Cook_D_06_Name",
+      "en": "{{2:7}}Salt-Grilled Gourmet Meat",
+      "tr": "{{2:7}}Tuzda Izgara Gurme Et"
+    },
+    {
+      "label": "Item_Cook_D_06_Desc",
+      "en": "{{2:8}}This lavish grilled dish makes liberal use of\nhigh-quality cuts of meat.",
+      "tr": "{{2:8}}En kaliteli et parçalarının bolca kullanıldığı\ngösterişli bir ızgara ziyafeti."
+    },
+    {
+      "label": "Item_Cook_D_10_BaseName",
+      "en": "Crab Stir-Fry",
+      "tr": "Yengeç Kavurma"
+    },
+    {
+      "label": "Item_Cook_D_10_Name",
+      "en": "{{2:7}}Crab Stir-Fry",
+      "tr": "{{2:7}}Yengeç Kavurma"
+    },
+    {
+      "label": "Item_Cook_D_10_Desc",
+      "en": "{{2:8}}The Goron spice used in preparing this crab\npairs perfectly with the flavor of its meat.",
+      "tr": "{{2:8}}Bu yengeçte kullanılan Goron baharatı,\netinin tadıyla kusursuz bir uyum yakalar."
+    },
+    {
+      "label": "Item_Cook_D_08_BaseName",
+      "en": "Pepper Seafood",
+      "tr": "Biberli Deniz Mahsulleri"
+    },
+    {
+      "label": "Item_Cook_D_08_Name",
+      "en": "{{2:7}}Pepper Seafood",
+      "tr": "{{2:7}}Biberli Deniz Mahsulleri"
+    },
+    {
+      "label": "Item_Cook_D_08_Desc",
+      "en": "{{2:8}}The pepper seeds grilled with this seafood\ndraw out its taste and pleasant aroma.",
+      "tr": "{{2:8}}Deniz mahsulleriyle birlikte ızgara edilen\nbiber tohumları, tadı ve hoş aromayı öne çıkarır."
+    },
+    {
+      "label": "Item_Cook_D_07_BaseName",
+      "en": "Pepper Steak",
+      "tr": "Biberli Biftek"
+    },
+    {
+      "label": "Item_Cook_D_07_Name",
+      "en": "{{2:7}}Pepper Steak",
+      "tr": "{{2:7}}Biberli Biftek"
+    },
+    {
+      "label": "Item_Cook_D_07_Desc",
+      "en": "{{2:8}}The meat has been cooked in crushed\npeppers to accent its natural taste.",
+      "tr": "{{2:8}}Doğal lezzetini vurgulamak için ezilmiş\nbiberlerle pişirilmiş nefis bir et."
+    },
+    {
+      "label": "Item_Cook_B_17_BaseName",
+      "en": "Meat and Seafood Fry",
+      "tr": "Etli Deniz Mahsulü Tava"
+    },
+    {
+      "label": "Item_Cook_B_17_Name",
+      "en": "{{2:7}}Meat and Seafood Fry",
+      "tr": "{{2:7}}Etli Deniz Mahsulü Tava"
+    },
+    {
+      "label": "Item_Cook_B_17_Desc",
+      "en": "{{2:8}}A filling dish made by cooking fresh seafood\nand meat together.",
+      "tr": "{{2:8}}Taze deniz mahsulleriyle etin birlikte\npişirilmesiyle yapılan doyurucu bir yemek."
+    },
+    {
+      "label": "Item_Cook_B_18_BaseName",
+      "en": "Prime Meat and Seafood Fry",
+      "tr": "Seçkin Etli Deniz Mahsulü Tava"
+    },
+    {
+      "label": "Item_Cook_B_18_Name",
+      "en": "{{2:7}}Prime Meat and Seafood Fry",
+      "tr": "{{2:7}}Seçkin Etli Deniz Mahsulü Tava"
+    },
+    {
+      "label": "Item_Cook_B_18_Desc",
+      "en": "{{2:8}}This comfort dish is made with choice cuts\nof meat and seafood.",
+      "tr": "{{2:8}}Seçme et ve deniz mahsulleriyle hazırlanan,\niç ısıtan nefis bir yemek."
+    },
+    {
+      "label": "Item_Cook_B_19_BaseName",
+      "en": "Gourmet Meat and Seafood Fry",
+      "tr": "Gurme Etli Deniz Mahsulü Tava"
+    },
+    {
+      "label": "Item_Cook_B_19_Name",
+      "en": "{{2:7}}Gourmet Meat and Seafood Fry",
+      "tr": "{{2:7}}Gurme Etli Deniz Mahsulü Tava"
+    },
+    {
+      "label": "Item_Cook_B_19_Desc",
+      "en": "{{2:8}}A marriage of the choicest cuts of meat and\nseafood. As delicious as it is filling!",
+      "tr": "{{2:8}}En seçkin et ve deniz mahsullerinin eşsiz\nbuluşması. Doyurucu olduğu kadar lezzetli!"
+    },
+    {
+      "label": "Item_Cook_P_03_BaseName",
+      "en": "Spiced Meat Skewer",
+      "tr": "Çeşnili Et Şiş"
+    },
+    {
+      "label": "Item_Cook_P_03_Name",
+      "en": "{{2:7}}Spiced Meat Skewer",
+      "tr": "{{2:7}}Çeşnili Et Şiş"
+    },
+    {
+      "label": "Item_Cook_P_03_Desc",
+      "en": "{{2:8}}A special Goron spice covers up the scent\nof the meat, allowing its flavor to shine.",
+      "tr": "{{2:8}}Özel Goron baharatı etin ağır kokusunu\nbastırarak gerçek lezzetini öne çıkarır."
+    },
+    {
+      "label": "Item_Cook_P_04_BaseName",
+      "en": "Prime Spiced Meat Skewer",
+      "tr": "Seçkin Çeşnili Et Şiş"
+    },
+    {
+      "label": "Item_Cook_P_04_Name",
+      "en": "{{2:7}}Prime Spiced Meat Skewer",
+      "tr": "{{2:7}}Seçkin Çeşnili Et Şiş"
+    },
+    {
+      "label": "Item_Cook_P_04_Desc",
+      "en": "{{2:8}}The simple preparation of this steak dish\nbelies its complex taste profile.",
+      "tr": "{{2:8}}Hazırlanışı sade görünse de bu et yemeği\nzengin ve katmanlı bir tat sunar."
+    },
+    {
+      "label": "Item_Cook_P_05_BaseName",
+      "en": "Gourmet Spiced Meat Skewer",
+      "tr": "Gurme Çeşnili Et Şiş"
+    },
+    {
+      "label": "Item_Cook_P_05_Name",
+      "en": "{{2:7}}Gourmet Spiced Meat Skewer",
+      "tr": "{{2:7}}Gurme Çeşnili Et Şiş"
+    },
+    {
+      "label": "Item_Cook_P_05_Desc",
+      "en": "{{2:8}}The rich aroma and juicy texture of this high-\nquality meat puts it in a league of its own.",
+      "tr": "{{2:8}}Bu kaliteli etin zengin aroması ve sulu\ndokusu, onu bambaşka bir seviyeye taşır."
+    },
+    {
+      "label": "Item_Cook_P_01_BaseName",
+      "en": "Fragrant Mushroom Sauté",
+      "tr": "Aromatik Mantar Sote"
+    },
+    {
+      "label": "Item_Cook_P_01_Name",
+      "en": "{{2:7}}Fragrant Mushroom Sauté",
+      "tr": "{{2:7}}Aromatik Mantar Sote"
+    },
+    {
+      "label": "Item_Cook_P_01_Desc",
+      "en": "{{2:8}}The fragrant aroma of this sautéed spice and\nmushroom dish makes your mouth water.",
+      "tr": "{{2:8}}Baharat ve mantarla sotelenmiş bu yemeğin\nmis kokusu ağzını sulandırır."
+    },
+    {
+      "label": "Item_Cook_P_02_BaseName",
+      "en": "Herb Sauté",
+      "tr": "Ot Sote"
+    },
+    {
+      "label": "Item_Cook_P_02_Name",
+      "en": "{{2:7}}Herb Sauté",
+      "tr": "{{2:7}}Ot Sote"
+    },
+    {
+      "label": "Item_Cook_P_02_Desc",
+      "en": "{{2:8}}A fragrant mixture of herbs and spices.\nIt's easily recognized by its unique aroma.",
+      "tr": "{{2:8}}Ot ve baharatların mis kokulu karışımı.\nKendine özgü aromasıyla hemen tanınır."
+    },
+    {
+      "label": "Item_Cook_B_20_BaseName",
+      "en": "Meat-Stuffed Pumpkin",
+      "tr": "Etli Balkabağı Dolması"
+    },
+    {
+      "label": "Item_Cook_B_20_Name",
+      "en": "{{2:7}}Meat-Stuffed Pumpkin",
+      "tr": "{{2:7}}Etli Balkabağı Dolması"
+    },
+    {
+      "label": "Item_Cook_B_20_Desc",
+      "en": "{{2:8}}This hollow, meat-filled fortified pumpkin is a\nlocal specialty of Kakariko Village.",
+      "tr": "{{2:8}}İçi oyulup etle doldurulmuş bu sert balkabağı,\nKakariko Köyü'ne özgü bir yöresel lezzettir."
+    },
+    {
+      "label": "Item_Cook_B_22_BaseName",
+      "en": "Sautéed Nuts",
+      "tr": "Kavrulmuş Yemiş"
+    },
+    {
+      "label": "Item_Cook_B_22_Name",
+      "en": "{{2:7}}Sautéed Nuts",
+      "tr": "{{2:7}}Kavrulmuş Yemiş"
+    },
+    {
+      "label": "Item_Cook_B_22_Desc",
+      "en": "{{2:8}}These sautéed tree seeds are the perfect\nsnack for the busy adventurer on the go!",
+      "tr": "{{2:8}}Kavrulmuş bu ağaç tohumları, yoldaki meşgul\nmaceracılar için kusursuz bir atıştırmalıktır!"
+    },
+    {
+      "label": "Item_Cook_B_21_BaseName",
+      "en": "Sautéed Peppers",
+      "tr": "Biber Sote"
+    },
+    {
+      "label": "Item_Cook_B_21_Name",
+      "en": "{{2:7}}Sautéed Peppers",
+      "tr": "{{2:7}}Biber Sote"
+    },
+    {
+      "label": "Item_Cook_B_21_Desc",
+      "en": "{{2:8}}The spiciness of these sautéed peppers has\nbeen broken by the heat for a sweeter taste.",
+      "tr": "{{2:8}}Sotelenen biberlerin acısı ateşle kırılmış,\nyerini daha tatlı bir lezzete bırakmıştır."
+    },
+    {
+      "label": "Item_Cook_A_10_BaseName",
+      "en": "Omelet",
+      "tr": "Omlet"
+    },
+    {
+      "label": "Item_Cook_A_10_Name",
+      "en": "{{2:7}}Omelet",
+      "tr": "{{2:7}}Omlet"
+    },
+    {
+      "label": "Item_Cook_A_10_Desc",
+      "en": "{{2:8}}This simple dish is common all over Hyrule.\nSimply fry egg until it's nice and plump.",
+      "tr": "{{2:8}}Hyrule'un dört bir yanında sevilen sade bir\nyemek. Yumurtayı kabarıncaya dek pişirmek yeter."
+    },
+    {
+      "label": "Item_Cook_A_11_BaseName",
+      "en": "Glazed Mushrooms",
+      "tr": "Ballı Mantar"
+    },
+    {
+      "label": "Item_Cook_A_11_Name",
+      "en": "{{2:7}}Glazed Mushrooms",
+      "tr": "{{2:7}}Ballı Mantar"
+    },
+    {
+      "label": "Item_Cook_A_11_Desc",
+      "en": "{{2:8}}The honey in this mushroom dish gives it a\nsweet, complex taste and a savory finish.",
+      "tr": "{{2:8}}Bu mantar yemeğindeki bal, tatlı ve zengin bir\nlezzetle doyurucu bir bitiş sunar."
+    },
+    {
+      "label": "Item_Cook_A_14_BaseName",
+      "en": "Glazed Veggies",
+      "tr": "Ballı Sebze"
+    },
+    {
+      "label": "Item_Cook_A_14_Name",
+      "en": "{{2:7}}Glazed Veggies",
+      "tr": "{{2:7}}Ballı Sebze"
+    },
+    {
+      "label": "Item_Cook_A_14_Desc",
+      "en": "{{2:8}}Don't like the taste of vegetables? Simply\nsauté them in honey for a salty-sweet flavor!",
+      "tr": "{{2:8}}Sebze tadını sevmiyor musun? Balla soteleyip\ntatlı-tuzlu nefis bir lezzet yakala!"
+    },
+    {
+      "label": "Item_Cook_A_13_BaseName",
+      "en": "Glazed Seafood",
+      "tr": "Ballı Deniz Mahsulleri"
+    },
+    {
+      "label": "Item_Cook_A_13_Name",
+      "en": "{{2:7}}Glazed Seafood",
+      "tr": "{{2:7}}Ballı Deniz Mahsulleri"
+    },
+    {
+      "label": "Item_Cook_A_13_Desc",
+      "en": "{{2:8}}A seafood dish that you can actually\nwolf down whole!",
+      "tr": "{{2:8}}Tek lokmada mideye indirebileceğin kadar\nlezzetli bir deniz mahsulü yemeği!"
+    },
+    {
+      "label": "Item_Cook_A_12_BaseName",
+      "en": "Glazed Meat",
+      "tr": "Ballı Et"
+    },
+    {
+      "label": "Item_Cook_A_12_Name",
+      "en": "{{2:7}}Glazed Meat",
+      "tr": "{{2:7}}Ballı Et"
+    },
+    {
+      "label": "Item_Cook_A_12_Desc",
+      "en": "{{2:8}}The sweetness of the honey permeates the\nmeat, giving it a complex taste profile.",
+      "tr": "{{2:8}}Balın tatlılığı etin her yanına işleyerek\nzengin ve dengeli bir lezzet verir."
+    },
+    {
+      "label": "Item_Cook_H_01_BaseName",
+      "en": "Seafood Meunière",
+      "tr": "Tereyağlı Deniz Mahsulleri"
+    },
+    {
+      "label": "Item_Cook_H_01_Name",
+      "en": "{{2:7}}Seafood Meunière",
+      "tr": "{{2:7}}Tereyağlı Deniz Mahsulleri"
+    },
+    {
+      "label": "Item_Cook_H_01_Desc",
+      "en": "{{2:8}}Rich butter flanks fresh seafood. The secret\ningredient is lots and lots of love.",
+      "tr": "{{2:8}}Bol tereyağı taze deniz mahsullerine eşlik\neder. Gizli malzemesi ise bolca sevgidir."
+    },
+    {
+      "label": "Item_Cook_H_02_BaseName",
+      "en": "Porgy Meunière",
+      "tr": "Tereyağlı Mercan"
+    },
+    {
+      "label": "Item_Cook_H_02_Name",
+      "en": "{{2:7}}Porgy Meunière",
+      "tr": "{{2:7}}Tereyağlı Mercan"
+    },
+    {
+      "label": "Item_Cook_H_02_Desc",
+      "en": "{{2:8}}Popular among residents of coastal regions,\nthis juicy porgy is a delish dish.",
+      "tr": "{{2:8}}Kıyı halkının gözdesi olan bu sulu mercan,\nson derece nefis bir yemektir."
+    },
+    {
+      "label": "Item_Cook_H_03_BaseName",
+      "en": "Salmon Meunière",
+      "tr": "Tereyağlı Somon"
+    },
+    {
+      "label": "Item_Cook_H_03_Name",
+      "en": "{{2:7}}Salmon Meunière",
+      "tr": "{{2:7}}Tereyağlı Somon"
+    },
+    {
+      "label": "Item_Cook_H_03_Desc",
+      "en": "{{2:8}}The crispy skin of this fried hearty salmon\nputs its texture in a class all its own.",
+      "tr": "{{2:8}}Kızarmış doyurucu somonun çıtır derisi,\ndokusunu bambaşka bir seviyeye taşır."
+    },
+    {
+      "label": "Item_Cook_G_10_BaseName",
+      "en": "Seafood Fried Rice",
+      "tr": "Deniz Mahsullü Kavurma Pilav"
+    },
+    {
+      "label": "Item_Cook_G_10_Name",
+      "en": "{{2:7}}Seafood Fried Rice",
+      "tr": "{{2:7}}Deniz Mahsullü Kavurma Pilav"
+    },
+    {
+      "label": "Item_Cook_G_10_Desc",
+      "en": "{{2:8}}Various seafood has been sautéed with rice.\nThe stronger the flame, the tastier the dish!",
+      "tr": "{{2:8}}Çeşitli deniz mahsulleri pirinçle sotelenir.\nAteş ne kadar harlıysa tadı o kadar güzel olur!"
+    },
+    {
+      "label": "Item_Cook_G_16_BaseName",
+      "en": "Crab Omelet with Rice",
+      "tr": "Pilavlı Yengeç Omleti"
+    },
+    {
+      "label": "Item_Cook_G_16_Name",
+      "en": "{{2:7}}Crab Omelet with Rice",
+      "tr": "{{2:7}}Pilavlı Yengeç Omleti"
+    },
+    {
+      "label": "Item_Cook_G_16_Desc",
+      "en": "{{2:8}}The fluffy crab legs pair perfectly with the\nrice for a truly scrumptious dish.",
+      "tr": "{{2:8}}Yumuşacık yengeç bacakları pilavla kusursuz\nuyum sağlayarak enfes bir yemek ortaya çıkarır."
+    },
+    {
+      "label": "Item_Cook_N_01_BaseName",
+      "en": "Seafood Paella",
+      "tr": "Deniz Mahsullü Paella"
+    },
+    {
+      "label": "Item_Cook_N_01_Name",
+      "en": "{{2:7}}Seafood Paella",
+      "tr": "{{2:7}}Deniz Mahsullü Paella"
+    },
+    {
+      "label": "Item_Cook_N_01_Desc",
+      "en": "{{2:8}}No fisherman's birthday bash would be\ncomplete without this top-shelf seafood dish.",
+      "tr": "{{2:8}}Bu birinci sınıf deniz mahsulü yemeği olmadan\nhiçbir balıkçının doğum günü kutlaması olmaz."
+    },
+    {
+      "label": "Item_Cook_E_01_BaseName",
+      "en": "Poultry Pilaf",
+      "tr": "Kuş Etli Pilav"
+    },
+    {
+      "label": "Item_Cook_E_01_Name",
+      "en": "{{2:7}}Poultry Pilaf",
+      "tr": "{{2:7}}Kuş Etli Pilav"
+    },
+    {
+      "label": "Item_Cook_E_01_Desc",
+      "en": "{{2:8}}Sautéed Hylian rice steamed in poultry\nbroth. Cook on low heat until the rice is fluffy.",
+      "tr": "{{2:8}}Kuş suyuyla pişirilen kavrulmuş Hylian pirinci.\nTane tane olana dek kısık ateşte demlenir."
+    },
+    {
+      "label": "Item_Cook_E_02_BaseName",
+      "en": "Prime Poultry Pilaf",
+      "tr": "Seçkin Kuş Etli Pilav"
+    },
+    {
+      "label": "Item_Cook_E_02_Name",
+      "en": "{{2:7}}Prime Poultry Pilaf",
+      "tr": "{{2:7}}Seçkin Kuş Etli Pilav"
+    },
+    {
+      "label": "Item_Cook_E_02_Desc",
+      "en": "{{2:8}}The rice permeates the savory taste of the\npoultry in this Gerudo-region favorite.",
+      "tr": "{{2:8}}Gerudo bölgesinin bu sevilen yemeğinde pirinç,\nkuş etinin enfes lezzetini içine çeker."
+    },
+    {
+      "label": "Item_Cook_E_03_BaseName",
+      "en": "Gourmet Poultry Pilaf",
+      "tr": "Gurme Kuş Etli Pilav"
+    },
+    {
+      "label": "Item_Cook_E_03_Name",
+      "en": "{{2:7}}Gourmet Poultry Pilaf",
+      "tr": "{{2:7}}Gurme Kuş Etli Pilav"
+    },
+    {
+      "label": "Item_Cook_E_03_Desc",
+      "en": "{{2:8}}Made with the highest-quality poultry, every\nbite of this pilaf floods your mouth with flavor.",
+      "tr": "{{2:8}}En kaliteli kuş etiyle hazırlanan bu pilavın\nher lokması damağında eşsiz bir tat bırakır."
+    },
+    {
+      "label": "Item_Cook_G_11_BaseName",
+      "en": "Curry Pilaf",
+      "tr": "Köri Pilavı"
+    },
+    {
+      "label": "Item_Cook_G_11_Name",
+      "en": "{{2:7}}Curry Pilaf",
+      "tr": "{{2:7}}Köri Pilavı"
+    },
+    {
+      "label": "Item_Cook_G_11_Desc",
+      "en": "{{2:8}}The Goron spice used in this pilaf has given\nit a rich, spicy aroma.",
+      "tr": "{{2:8}}Bu pilavda kullanılan Goron baharatı, ona\nzengin ve iştah açıcı bir koku kazandırır."
+    },
+    {
+      "label": "Item_Cook_E_04_BaseName",
+      "en": "Fried Egg and Rice",
+      "tr": "Yumurtalı Pilav"
+    },
+    {
+      "label": "Item_Cook_E_04_Name",
+      "en": "{{2:7}}Fried Egg and Rice",
+      "tr": "{{2:7}}Yumurtalı Pilav"
+    },
+    {
+      "label": "Item_Cook_E_04_Desc",
+      "en": "{{2:8}}The soft egg yolk pairs well with the fresh\nrice in this simple dish.",
+      "tr": "{{2:8}}Bu sade yemekte yumuşak yumurta sarısı,\ntaze pilavla harika bir uyum yakalar."
+    },
+    {
+      "label": "Item_Cook_G_12_BaseName",
+      "en": "Mushroom Risotto",
+      "tr": "Mantarlı Risotto"
+    },
+    {
+      "label": "Item_Cook_G_12_Name",
+      "en": "{{2:7}}Mushroom Risotto",
+      "tr": "{{2:7}}Mantarlı Risotto"
+    },
+    {
+      "label": "Item_Cook_G_12_Desc",
+      "en": "{{2:8}}The tantalizing aroma of mushrooms and\nbutter beckons you to the table.",
+      "tr": "{{2:8}}Mantar ve tereyağının baştan çıkarıcı kokusu\nseni hemen sofraya çağırır."
+    },
+    {
+      "label": "Item_Cook_G_13_BaseName",
+      "en": "Vegetable Risotto",
+      "tr": "Sebzeli Risotto"
+    },
+    {
+      "label": "Item_Cook_G_13_Name",
+      "en": "{{2:7}}Vegetable Risotto",
+      "tr": "{{2:7}}Sebzeli Risotto"
+    },
+    {
+      "label": "Item_Cook_G_13_Desc",
+      "en": "{{2:8}}The sweetness of the ingredients\ngives this risotto a mild flavor.",
+      "tr": "{{2:8}}Malzemelerinin doğal tatlılığı bu risottoya\nyumuşak ve hoş bir lezzet verir."
+    },
+    {
+      "label": "Item_Cook_G_14_BaseName",
+      "en": "Salmon Risotto",
+      "tr": "Somonlu Risotto"
+    },
+    {
+      "label": "Item_Cook_G_14_Name",
+      "en": "{{2:7}}Salmon Risotto",
+      "tr": "{{2:7}}Somonlu Risotto"
+    },
+    {
+      "label": "Item_Cook_G_14_Desc",
+      "en": "{{2:8}}The rice used in this rich risotto permeates\nthe light flavor of the salmon.",
+      "tr": "{{2:8}}Bu zengin risottodaki pirinç, somonun hafif\nve zarif tadıyla kusursuzca bütünleşir."
+    },
+    {
+      "label": "Item_Cook_G_17_BaseName",
+      "en": "Crab Risotto",
+      "tr": "Yengeçli Risotto"
+    },
+    {
+      "label": "Item_Cook_G_17_Name",
+      "en": "{{2:7}}Crab Risotto",
+      "tr": "{{2:7}}Yengeçli Risotto"
+    },
+    {
+      "label": "Item_Cook_G_17_Desc",
+      "en": "{{2:8}}An everyday staple of seaside villages, the\nsecret to its delicious flavor lies in crab fat.",
+      "tr": "{{2:8}}Kıyı köylerinin vazgeçilmez yemeği; nefis\nlezzetinin sırrı yengeç yağında saklıdır."
+    },
+    {
+      "label": "Item_Cook_K_07_BaseName",
+      "en": "Cream of Vegetable Soup",
+      "tr": "Sütlü Sebze Çorbası"
+    },
+    {
+      "label": "Item_Cook_K_07_Name",
+      "en": "{{2:7}}Cream of Vegetable Soup",
+      "tr": "{{2:7}}Sütlü Sebze Çorbası"
+    },
+    {
+      "label": "Item_Cook_K_07_Desc",
+      "en": "{{2:8}}Made by simmering vegetables in milk, this\nhealthy dish is as simple as its ingredients.",
+      "tr": "{{2:8}}Sebzelerin sütte haşlanmasıyla yapılan bu\nsağlıklı çorba, malzemeleri kadar sadedir."
+    },
+    {
+      "label": "Item_Cook_K_06_BaseName",
+      "en": "Cream of Mushroom Soup",
+      "tr": "Kremalı Mantar Çorbası"
+    },
+    {
+      "label": "Item_Cook_K_06_Name",
+      "en": "{{2:7}}Cream of Mushroom Soup",
+      "tr": "{{2:7}}Kremalı Mantar Çorbası"
+    },
+    {
+      "label": "Item_Cook_K_06_Desc",
+      "en": "{{2:8}}This creamy mushroom and vegetable soup\nis so chunky it eats like a meal!",
+      "tr": "{{2:8}}Bu kremalı mantar ve sebze çorbası o kadar\nbol tanelidir ki tek başına bir öğün gibidir!"
+    },
+    {
+      "label": "Item_Cook_F_03_BaseName",
+      "en": "Veggie Cream Soup",
+      "tr": "Kremalı Sebze Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_03_Name",
+      "en": "{{2:7}}Veggie Cream Soup",
+      "tr": "{{2:7}}Kremalı Sebze Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_03_Desc",
+      "en": "{{2:8}}This creamy soup showcases the sweetness\nof vegetables in a veritable taste explosion.",
+      "tr": "{{2:8}}Bu kremalı çorba, sebzelerin tatlılığını tam\nbir lezzet patlamasına dönüştürür."
+    },
+    {
+      "label": "Item_Cook_F_04_BaseName",
+      "en": "Creamy Heart Soup",
+      "tr": "Kremalı Kalp Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_04_Name",
+      "en": "{{2:7}}Creamy Heart Soup",
+      "tr": "{{2:7}}Kremalı Kalp Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_04_Desc",
+      "en": "{{2:8}}Enjoying this sweet soup with another person\nwill bring you both closer together.",
+      "tr": "{{2:8}}Bu tatlı çorbayı bir başkasıyla paylaşmak\nikinizi birbirinize daha da yakınlaştırır."
+    },
+    {
+      "label": "Item_Cook_F_02_BaseName",
+      "en": "Creamy Seafood Soup",
+      "tr": "Kremalı Deniz Mahsulü Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_02_Name",
+      "en": "{{2:7}}Creamy Seafood Soup",
+      "tr": "{{2:7}}Kremalı Deniz Mahsulü Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_02_Desc",
+      "en": "{{2:8}}Thick-cut chunks of seafood and stock\nprovides a satisfying savoriness.",
+      "tr": "{{2:8}}İri doğranmış deniz mahsulleri ve zengin suyu\ndoyurucu, enfes bir tat sunar."
+    },
+    {
+      "label": "Item_Cook_F_01_BaseName",
+      "en": "Creamy Meat Soup",
+      "tr": "Kremalı Et Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_01_Name",
+      "en": "{{2:7}}Creamy Meat Soup",
+      "tr": "{{2:7}}Kremalı Et Çorbası"
+    },
+    {
+      "label": "Item_Cook_F_01_Desc",
+      "en": "{{2:8}}This nutritious soup contains serious portions\nof lightly-braised meat and many vegetables.",
+      "tr": "{{2:8}}Bu besleyici çorba, hafifçe pişmiş bol et\nparçaları ve çeşitli sebzelerle doludur."
+    },
+    {
+      "label": "Item_Cook_L_02_BaseName",
+      "en": "Monster Soup",
+      "tr": "Canavar Çorbası"
+    },
+    {
+      "label": "Item_Cook_L_02_Name",
+      "en": "{{2:7}}Monster Soup",
+      "tr": "{{2:7}}Canavar Çorbası"
+    },
+    {
+      "label": "Item_Cook_L_02_Desc",
+      "en": "{{2:8}}Using monster extract as a base, this soup's\ndistinct gaminess is either loved or hated.",
+      "tr": "{{2:8}}Canavar özüyle hazırlanan bu çorbanın keskin\ntadı ya çok sevilir ya da hiç sevilmez."
+    },
+    {
+      "label": "Item_Cook_K_08_BaseName",
+      "en": "Carrot Stew",
+      "tr": "Havuç Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_08_Name",
+      "en": "{{2:7}}Carrot Stew",
+      "tr": "{{2:7}}Havuç Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_08_Desc",
+      "en": "{{2:8}}This simple stew sat simmering for a long time\nto bring out the sweetness of the carrots.",
+      "tr": "{{2:8}}Havuçların tatlılığını ortaya çıkarmak için\nuzun süre kısık ateşte pişirilmiş sade bir yahni."
+    },
+    {
+      "label": "Item_Cook_K_03_BaseName",
+      "en": "Pumpkin Stew",
+      "tr": "Balkabağı Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_03_Name",
+      "en": "{{2:7}}Pumpkin Stew",
+      "tr": "{{2:7}}Balkabağı Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_03_Desc",
+      "en": "{{2:8}}Simply simmer a fortified pumpkin to make\nthis dish. A favorite in Kakariko Village.",
+      "tr": "{{2:8}}Bir sert balkabağını haşlayarak kolayca\nyapılır. Kakariko Köyü'nde çok sevilir."
+    },
+    {
+      "label": "Item_Cook_K_04_BaseName",
+      "en": "Clam Chowder",
+      "tr": "Salyangoz Çorbası"
+    },
+    {
+      "label": "Item_Cook_K_04_Name",
+      "en": "{{2:7}}Clam Chowder",
+      "tr": "{{2:7}}Salyangoz Çorbası"
+    },
+    {
+      "label": "Item_Cook_K_04_Desc",
+      "en": "{{2:8}}The nutritional value of hearty blueshell snail\ncombines with butter and milk in a rich soup.",
+      "tr": "{{2:8}}Doyurucu mavi kabuklu salyangozun besin değeri,\ntereyağı ve sütle zengin bir çorbada buluşur."
+    },
+    {
+      "label": "Item_Cook_K_01_BaseName",
+      "en": "Meat Stew",
+      "tr": "Et Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_01_Name",
+      "en": "{{2:7}}Meat Stew",
+      "tr": "{{2:7}}Et Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_01_Desc",
+      "en": "{{2:8}}The hearty meat in this mainstay dish leaves\nbellies satisfied all throughout Hyrule.",
+      "tr": "{{2:8}}Bu klasik yemekteki bol et, Hyrule'un dört\nbir yanında karınları doyurur."
+    },
+    {
+      "label": "Item_Cook_K_02_BaseName",
+      "en": "Prime Meat Stew",
+      "tr": "Seçkin Et Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_02_Name",
+      "en": "{{2:7}}Prime Meat Stew",
+      "tr": "{{2:7}}Seçkin Et Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_02_Desc",
+      "en": "{{2:8}}Letting the large portions of choice cuts of\nmeat simmer brought out their savoriness.",
+      "tr": "{{2:8}}İri ve seçme et parçalarının ağır ağır\npişmesi, tüm lezzetini ortaya çıkarmıştır."
+    },
+    {
+      "label": "Item_Cook_K_05_BaseName",
+      "en": "Gourmet Meat Stew",
+      "tr": "Gurme Et Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_05_Name",
+      "en": "{{2:7}}Gourmet Meat Stew",
+      "tr": "{{2:7}}Gurme Et Yahnisi"
+    },
+    {
+      "label": "Item_Cook_K_05_Desc",
+      "en": "{{2:8}}The meat has simmered for so long it melts in\nyour mouth. A true bucket-list meal!",
+      "tr": "{{2:8}}Et o kadar uzun pişmiş ki ağzında dağılıyor.\nÖlmeden önce mutlaka tadılması gereken bir yemek!"
+    },
+    {
+      "label": "Item_Cook_L_01_BaseName",
+      "en": "Monster Stew",
+      "tr": "Canavar Yahnisi"
+    },
+    {
+      "label": "Item_Cook_L_01_Name",
+      "en": "{{2:7}}Monster Stew",
+      "tr": "{{2:7}}Canavar Yahnisi"
+    },
+    {
+      "label": "Item_Cook_L_01_Desc",
+      "en": "{{2:8}}Meat and seafood simmered in monster\nextract. A savory dish despite its ingredients.",
+      "tr": "{{2:8}}Canavar özüyle pişirilmiş et ve deniz\nmahsulleri. Malzemelerine rağmen gayet lezzetli."
+    },
+    {
+      "label": "Item_Cook_J_01_BaseName",
+      "en": "Curry Rice",
+      "tr": "Körili Pilav"
+    },
+    {
+      "label": "Item_Cook_J_01_Name",
+      "en": "{{2:7}}Curry Rice",
+      "tr": "{{2:7}}Körili Pilav"
+    },
+    {
+      "label": "Item_Cook_J_01_Desc",
+      "en": "{{2:8}}A favorite all over Hyrule, this simple dish has\na flavor you just won't get tired of.",
+      "tr": "{{2:8}}Hyrule'un her yanında sevilen bu sade yemeğin\ntadına hiç doyamazsın."
+    },
+    {
+      "label": "Item_Cook_J_02_BaseName",
+      "en": "Vegetable Curry",
+      "tr": "Sebzeli Köri"
+    },
+    {
+      "label": "Item_Cook_J_02_Name",
+      "en": "{{2:7}}Vegetable Curry",
+      "tr": "{{2:7}}Sebzeli Köri"
+    },
+    {
+      "label": "Item_Cook_J_02_Desc",
+      "en": "{{2:8}}This healthy curry is popular for its mild flavor\nand moderate spiciness.",
+      "tr": "{{2:8}}Bu sağlıklı köri, yumuşak tadı ve kararında\nbaharatıyla çok sevilir."
+    },
+    {
+      "label": "Item_Cook_J_03_BaseName",
+      "en": "Seafood Curry",
+      "tr": "Deniz Mahsullü Köri"
+    },
+    {
+      "label": "Item_Cook_J_03_Name",
+      "en": "{{2:7}}Seafood Curry",
+      "tr": "{{2:7}}Deniz Mahsullü Köri"
+    },
+    {
+      "label": "Item_Cook_J_03_Desc",
+      "en": "{{2:8}}This dish brims with treasures from the sea.\nIts spice packs a kick, so it's not for kids.",
+      "tr": "{{2:8}}Denizin hazineleriyle dolu bir yemek.\nBaharatı epey keskin, çocuklara göre değil."
+    },
+    {
+      "label": "Item_Cook_J_04_BaseName",
+      "en": "Poultry Curry",
+      "tr": "Kuş Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_04_Name",
+      "en": "{{2:7}}Poultry Curry",
+      "tr": "{{2:7}}Kuş Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_04_Desc",
+      "en": "{{2:8}}The savory meat pairs well with the aroma\nof spice in this common curry.",
+      "tr": "{{2:8}}Bu sevilen köride lezzetli et, baharat\naromasıyla harika bir uyum sağlar."
+    },
+    {
+      "label": "Item_Cook_J_05_BaseName",
+      "en": "Prime Poultry Curry",
+      "tr": "Seçkin Kuş Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_05_Name",
+      "en": "{{2:7}}Prime Poultry Curry",
+      "tr": "{{2:7}}Seçkin Kuş Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_05_Desc",
+      "en": "{{2:8}}The secret to this curry's flavor is taking it off\nthe heat while you add the spices.",
+      "tr": "{{2:8}}Bu körinin lezzet sırrı, baharatları eklerken\ntencereyi ateşten indirmektir."
+    },
+    {
+      "label": "Item_Cook_J_08_BaseName",
+      "en": "Gourmet Poultry Curry",
+      "tr": "Gurme Kuş Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_08_Name",
+      "en": "{{2:7}}Gourmet Poultry Curry",
+      "tr": "{{2:7}}Gurme Kuş Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_08_Desc",
+      "en": "{{2:8}}Once served in Hyrule Castle, the poultry\nused in this dish is of immensely high quality.",
+      "tr": "{{2:8}}Bir zamanlar Hyrule Kalesi'nde sunulan bu\nyemekte son derece kaliteli kuş eti kullanılır."
+    },
+    {
+      "label": "Item_Cook_J_06_BaseName",
+      "en": "Meat Curry",
+      "tr": "Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_06_Name",
+      "en": "{{2:7}}Meat Curry",
+      "tr": "{{2:7}}Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_06_Desc",
+      "en": "{{2:8}}The heat from the spice allows you to enjoy\nthe large portion of the meat's savoriness.",
+      "tr": "{{2:8}}Baharatın acısı, bol porsiyon etin lezzetini\ndoyasıya hissetmeni sağlar."
+    },
+    {
+      "label": "Item_Cook_J_07_BaseName",
+      "en": "Prime Meat Curry",
+      "tr": "Seçkin Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_07_Name",
+      "en": "{{2:7}}Prime Meat Curry",
+      "tr": "{{2:7}}Seçkin Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_07_Desc",
+      "en": "{{2:8}}The high-quality meat in this curry has given\nit a deeper taste than most other curries.",
+      "tr": "{{2:8}}İçindeki kaliteli et, bu köriye diğer pek çok\nköriden daha derin bir tat kazandırır."
+    },
+    {
+      "label": "Item_Cook_J_09_BaseName",
+      "en": "Gourmet Meat Curry",
+      "tr": "Gurme Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_09_Name",
+      "en": "{{2:7}}Gourmet Meat Curry",
+      "tr": "{{2:7}}Gurme Etli Köri"
+    },
+    {
+      "label": "Item_Cook_J_09_Desc",
+      "en": "{{2:8}}The high-quality meat used in this prized\ndish satisfies meat and curry lovers alike.",
+      "tr": "{{2:8}}Bu gözde yemekteki kaliteli et, hem et hem de\nköri severleri fazlasıyla memnun eder."
+    },
+    {
+      "label": "Item_Cook_L_05_BaseName",
+      "en": "Monster Curry",
+      "tr": "Canavar Körisi"
+    },
+    {
+      "label": "Item_Cook_L_05_Name",
+      "en": "{{2:7}}Monster Curry",
+      "tr": "{{2:7}}Canavar Körisi"
+    },
+    {
+      "label": "Item_Cook_L_05_Desc",
+      "en": "{{2:8}}This unusual take on curry uses monster\nextract and doesn't rely only on spices.",
+      "tr": "{{2:8}}Körinin bu sıra dışı yorumunda yalnızca\nbaharat değil, canavar özü de kullanılır."
+    },
+    {
+      "label": "Item_Cook_N_04_BaseName",
+      "en": "Mushroom Omelet",
+      "tr": "Mantarlı Omlet"
+    },
+    {
+      "label": "Item_Cook_N_04_Name",
+      "en": "{{2:7}}Mushroom Omelet",
+      "tr": "{{2:7}}Mantarlı Omlet"
+    },
+    {
+      "label": "Item_Cook_N_04_Desc",
+      "en": "{{2:8}}The fluffy texture of this omelet is one of the\ngreat joys of this dish, as well as life.",
+      "tr": "{{2:8}}Bu omletin puf puf dokusu, hem yemeğin hem de\nhayatın en büyük keyiflerinden biridir."
+    },
+    {
+      "label": "Item_Cook_N_03_BaseName",
+      "en": "Vegetable Omelet",
+      "tr": "Sebzeli Omlet"
+    },
+    {
+      "label": "Item_Cook_N_03_Name",
+      "en": "{{2:7}}Vegetable Omelet",
+      "tr": "{{2:7}}Sebzeli Omlet"
+    },
+    {
+      "label": "Item_Cook_N_03_Desc",
+      "en": "{{2:8}}This home-style dish mixes fluffy eggs with\nchopped vegetables for nutritional balance.",
+      "tr": "{{2:8}}Bu ev usulü yemek, besleyici bir denge için\nkabarık yumurta ile doğranmış sebzeyi birleştirir."
+    },
+    {
+      "label": "Item_Cook_G_04_BaseName",
+      "en": "Mushroom Rice Balls",
+      "tr": "Mantarlı Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_04_Name",
+      "en": "{{2:7}}Mushroom Rice Balls",
+      "tr": "{{2:7}}Mantarlı Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_04_Desc",
+      "en": "{{2:8}}The aroma of the mushrooms tickles your\nnose as you peel back the leafy wrapping.",
+      "tr": "{{2:8}}Yaprak sargısını açtığın anda mantarların\nmis kokusu burnunu gıdıklar."
+    },
+    {
+      "label": "Item_Cook_G_03_BaseName",
+      "en": "Veggie Rice Balls",
+      "tr": "Sebzeli Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_03_Name",
+      "en": "{{2:7}}Veggie Rice Balls",
+      "tr": "{{2:7}}Sebzeli Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_03_Desc",
+      "en": "{{2:8}}This home-style dish of Kakariko Village is\nstuffed with the bounty of the mountains.",
+      "tr": "{{2:8}}Kakariko Köyü'ne özgü bu ev yemeği, dağların\nbereketiyle dopdoludur."
+    },
+    {
+      "label": "Item_Cook_G_02_BaseName",
+      "en": "Seafood Rice Balls",
+      "tr": "Deniz Mahsullü Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_02_Name",
+      "en": "{{2:7}}Seafood Rice Balls",
+      "tr": "{{2:7}}Deniz Mahsullü Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_02_Desc",
+      "en": "{{2:8}}Stuffed with aromatic seafood, the flavor can\nvary by ingredients but never disappoints.",
+      "tr": "{{2:8}}Aromalı deniz mahsulleriyle doldurulur; tadı\nmalzemeye göre değişse de asla yanıltmaz."
+    },
+    {
+      "label": "Item_Cook_G_15_BaseName",
+      "en": "Meaty Rice Balls",
+      "tr": "Etli Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_15_Name",
+      "en": "{{2:7}}Meaty Rice Balls",
+      "tr": "{{2:7}}Etli Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_G_15_Desc",
+      "en": "{{2:8}}The sweet and spicy meat stuffed into these\nrice balls will keep you full for some time.",
+      "tr": "{{2:8}}Bu pirinç toplarının içindeki tatlı ve\nbaharatlı et seni uzun süre tok tutar."
+    },
+    {
+      "label": "Item_Cook_L_04_BaseName",
+      "en": "Monster Rice Balls",
+      "tr": "Canavar Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_L_04_Name",
+      "en": "{{2:7}}Monster Rice Balls",
+      "tr": "{{2:7}}Canavar Pirinç Topu"
+    },
+    {
+      "label": "Item_Cook_L_04_Desc",
+      "en": "{{2:8}}Rice balls flavored with monster extract.\nTheir unique aroma is not for everyone.",
+      "tr": "{{2:8}}Canavar özüyle tatlandırılmış pirinç topları.\nKendine has kokusu herkese göre değildir."
+    },
+    {
+      "label": "Item_Cook_G_05_BaseName",
+      "en": "Meat and Rice Bowl",
+      "tr": "Etli Pilav Kasesi"
+    },
+    {
+      "label": "Item_Cook_G_05_Name",
+      "en": "{{2:7}}Meat and Rice Bowl",
+      "tr": "{{2:7}}Etli Pilav Kasesi"
+    },
+    {
+      "label": "Item_Cook_G_05_Desc",
+      "en": "{{2:8}}This dish of rice and lightly seared meat is a\nmainstay all throughout Hyrule.",
+      "tr": "{{2:8}}Pilav ve hafifçe mühürlenmiş etten oluşan bu\nyemek, Hyrule'un her yanında bir klasiktir."
+    },
+    {
+      "label": "Item_Cook_G_06_BaseName",
+      "en": "Prime Meat and Rice Bowl",
+      "tr": "Seçkin Etli Pilav Kasesi"
+    },
+    {
+      "label": "Item_Cook_G_06_Name",
+      "en": "{{2:7}}Prime Meat and Rice Bowl",
+      "tr": "{{2:7}}Seçkin Etli Pilav Kasesi"
+    },
+    {
+      "label": "Item_Cook_G_06_Desc",
+      "en": "{{2:8}}This bowl is loaded with high-quality meat.\nYour hunt for a serious meal ends here.",
+      "tr": "{{2:8}}Bu kase kaliteli etle ağzına kadar doludur.\nDoyurucu bir öğün arayışın burada son bulur."
+    },
+    {
+      "label": "Item_Cook_G_09_BaseName",
+      "en": "Gourmet Meat and Rice Bowl",
+      "tr": "Gurme Etli Pilav Kasesi"
+    },
+    {
+      "label": "Item_Cook_G_09_Name",
+      "en": "{{2:7}}Gourmet Meat and Rice Bowl",
+      "tr": "{{2:7}}Gurme Etli Pilav Kasesi"
+    },
+    {
+      "label": "Item_Cook_G_09_Desc",
+      "en": "{{2:8}}Only the most carefully selected cuts of high-\nquality meats go into this dish.",
+      "tr": "{{2:8}}Bu yemekte yalnızca özenle seçilmiş en\nkaliteli et parçaları kullanılır."
+    },
+    {
+      "label": "Item_Cook_M_01_BaseName",
+      "en": "Wheat Bread",
+      "tr": "Buğday Ekmeği"
+    },
+    {
+      "label": "Item_Cook_M_01_Name",
+      "en": "{{2:7}}Wheat Bread",
+      "tr": "{{2:7}}Buğday Ekmeği"
+    },
+    {
+      "label": "Item_Cook_M_01_Desc",
+      "en": "{{2:8}}Made with wheat from the Tabantha region,\nthis soft, springy bread smells just heavenly.",
+      "tr": "{{2:8}}Tabantha bölgesinin buğdayından yapılan bu\nyumuşacık, kabarık ekmek cennet gibi kokar."
+    },
+    {
+      "label": "Item_Cook_I_12_BaseName",
+      "en": "Nutcake",
+      "tr": "Yemişli Kek"
+    },
+    {
+      "label": "Item_Cook_I_12_Name",
+      "en": "{{2:7}}Nutcake",
+      "tr": "{{2:7}}Yemişli Kek"
+    },
+    {
+      "label": "Item_Cook_I_12_Desc",
+      "en": "{{2:8}}Forest nuts give this cake a pleasant texture\nand a simple, understated sweetness.",
+      "tr": "{{2:8}}Orman yemişleri bu keke hoş bir doku ile\nsade, abartısız bir tatlılık katar."
+    },
+    {
+      "label": "Item_Cook_N_02_BaseName",
+      "en": "Fruitcake",
+      "tr": "Meyveli Kek"
+    },
+    {
+      "label": "Item_Cook_N_02_Name",
+      "en": "{{2:7}}Fruitcake",
+      "tr": "{{2:7}}Meyveli Kek"
+    },
+    {
+      "label": "Item_Cook_N_02_Desc",
+      "en": "{{2:8}}Making ample use of fruits found all over\nHyrule, this cake is a must for celebrations.",
+      "tr": "{{2:8}}Hyrule'un dört bir yanından bolca meyveyle\nyapılan bu kek, kutlamaların vazgeçilmezidir."
+    },
+    {
+      "label": "Item_Cook_I_05_BaseName",
+      "en": "Carrot Cake",
+      "tr": "Havuçlu Kek"
+    },
+    {
+      "label": "Item_Cook_I_05_Name",
+      "en": "{{2:7}}Carrot Cake",
+      "tr": "{{2:7}}Havuçlu Kek"
+    },
+    {
+      "label": "Item_Cook_I_05_Desc",
+      "en": "{{2:8}}Even those who don't like carrots tend to\nenjoy the mild sweetness of this cake.",
+      "tr": "{{2:8}}Havuç sevmeyenler bile bu kekin hafif ve hoş\ntatlılığına bayılır."
+    },
+    {
+      "label": "Item_Cook_I_06_BaseName",
+      "en": "Pumpkin Pie",
+      "tr": "Balkabağı Turtası"
+    },
+    {
+      "label": "Item_Cook_I_06_Name",
+      "en": "{{2:7}}Pumpkin Pie",
+      "tr": "{{2:7}}Balkabağı Turtası"
+    },
+    {
+      "label": "Item_Cook_I_06_Desc",
+      "en": "{{2:8}}The intense sweetness of fortified pumpkins\nmakes this dessert popular among children.",
+      "tr": "{{2:8}}Sert balkabağının yoğun tatlılığı, bu tatlıyı\nçocuklar arasında çok popüler kılar."
+    },
+    {
+      "label": "Item_Cook_L_03_BaseName",
+      "en": "Monster Cake",
+      "tr": "Canavar Pastası"
+    },
+    {
+      "label": "Item_Cook_L_03_Name",
+      "en": "{{2:7}}Monster Cake",
+      "tr": "{{2:7}}Canavar Pastası"
+    },
+    {
+      "label": "Item_Cook_L_03_Desc",
+      "en": "{{2:8}}It's said that once you have a taste of this\ncake, you'll never forget its sweetness.",
+      "tr": "{{2:8}}Bu pastanın tadına bir kez bakanın, tatlılığını\nbir daha asla unutamadığı söylenir."
+    },
+    {
+      "label": "Item_Cook_I_10_BaseName",
+      "en": "Plain Crepe",
+      "tr": "Sade Krep"
+    },
+    {
+      "label": "Item_Cook_I_10_Name",
+      "en": "{{2:7}}Plain Crepe",
+      "tr": "{{2:7}}Sade Krep"
+    },
+    {
+      "label": "Item_Cook_I_10_Desc",
+      "en": "{{2:8}}The simplicity of this dish lets the flavor of its\ningredients shine.",
+      "tr": "{{2:8}}Bu tatlının sadeliği, malzemelerinin doğal\nlezzetini ön plana çıkarır."
+    },
+    {
+      "label": "Item_Cook_I_11_BaseName",
+      "en": "Wildberry Crepe",
+      "tr": "Yaban Meyveli Krep"
+    },
+    {
+      "label": "Item_Cook_I_11_Name",
+      "en": "{{2:7}}Wildberry Crepe",
+      "tr": "{{2:7}}Yaban Meyveli Krep"
+    },
+    {
+      "label": "Item_Cook_I_11_Desc",
+      "en": "{{2:8}}Sweet, tart wildberries are folded into thin,\nspringy dough to make this dessert.",
+      "tr": "{{2:8}}Tatlı ve mayhoş yaban meyveleri ince, esnek\nhamura sarılarak bu nefis tatlı yapılır."
+    },
+    {
+      "label": "Item_Cook_I_17_BaseName",
+      "en": "Honey Crepe",
+      "tr": "Ballı Krep"
+    },
+    {
+      "label": "Item_Cook_I_17_Name",
+      "en": "{{2:7}}Honey Crepe",
+      "tr": "{{2:7}}Ballı Krep"
+    },
+    {
+      "label": "Item_Cook_I_17_Desc",
+      "en": "{{2:8}}Honey has been drizzled over thin crepes to\nbring out their natural sweetness and flavor.",
+      "tr": "{{2:8}}İnce kreplerin üzerine bal gezdirilerek doğal\ntatlılığı ve lezzeti ortaya çıkarılır."
+    },
+    {
+      "label": "Item_Cook_I_01_BaseName",
+      "en": "Fruit Pie",
+      "tr": "Meyveli Turta"
+    },
+    {
+      "label": "Item_Cook_I_01_Name",
+      "en": "{{2:7}}Fruit Pie",
+      "tr": "{{2:7}}Meyveli Turta"
+    },
+    {
+      "label": "Item_Cook_I_01_Desc",
+      "en": "{{2:8}}A celebration isn't a celebration until this\nfruit-filled crust hits the table!",
+      "tr": "{{2:8}}Meyve dolgulu bu çıtır turta sofraya gelmeden\nhiçbir kutlama tamamlanmış sayılmaz!"
+    },
+    {
+      "label": "Item_Cook_I_02_BaseName",
+      "en": "Apple Pie",
+      "tr": "Elmalı Turta"
+    },
+    {
+      "label": "Item_Cook_I_02_Name",
+      "en": "{{2:7}}Apple Pie",
+      "tr": "{{2:7}}Elmalı Turta"
+    },
+    {
+      "label": "Item_Cook_I_02_Desc",
+      "en": "{{2:8}}The crispy, flaky pie crust and sweet apples\nare a match made in heaven.",
+      "tr": "{{2:8}}Çıtır çıtır turta hamuruyla tatlı elmalar\nbirbirleri için yaratılmıştır."
+    },
+    {
+      "label": "Item_Cook_I_15_BaseName",
+      "en": "Fish Pie",
+      "tr": "Balıklı Turta"
+    },
+    {
+      "label": "Item_Cook_I_15_Name",
+      "en": "{{2:7}}Fish Pie",
+      "tr": "{{2:7}}Balıklı Turta"
+    },
+    {
+      "label": "Item_Cook_I_15_Desc",
+      "en": "{{2:8}}A mainstay in any fisherman's home, the\ncrisp crust pairs well with the fishy flavor.",
+      "tr": "{{2:8}}Her balıkçı evinin vazgeçilmezi; çıtır hamuru\nbalık lezzetiyle mükemmel uyuşur."
+    },
+    {
+      "label": "Item_Cook_I_04_BaseName",
+      "en": "Meat Pie",
+      "tr": "Etli Turta"
+    },
+    {
+      "label": "Item_Cook_I_04_Name",
+      "en": "{{2:7}}Meat Pie",
+      "tr": "{{2:7}}Etli Turta"
+    },
+    {
+      "label": "Item_Cook_I_04_Desc",
+      "en": "{{2:8}}You'll need an extra napkin to deal with this\njuicy pie of perfectly baked minced meat.",
+      "tr": "{{2:8}}Tam kıvamında pişmiş sulu kıymalı bu turtayı\nyerken fazladan peçete gerekecek."
+    },
+    {
+      "label": "Item_Cook_I_03_BaseName",
+      "en": "Egg Tart",
+      "tr": "Yumurtalı Tart"
+    },
+    {
+      "label": "Item_Cook_I_03_Name",
+      "en": "{{2:7}}Egg Tart",
+      "tr": "{{2:7}}Yumurtalı Tart"
+    },
+    {
+      "label": "Item_Cook_I_03_Desc",
+      "en": "{{2:8}}You'll know this simple dessert is done\nbaking when it smells just delightful.",
+      "tr": "{{2:8}}Bu sade tatlının fırından çıkmaya hazır\nolduğunu mis gibi kokusundan anlarsın."
+    },
+    {
+      "label": "Item_Cook_I_16_BaseName",
+      "en": "Honey Candy",
+      "tr": "Ballı Şeker"
+    },
+    {
+      "label": "Item_Cook_I_16_Name",
+      "en": "{{2:7}}Honey Candy",
+      "tr": "{{2:7}}Ballı Şeker"
+    },
+    {
+      "label": "Item_Cook_I_16_Desc",
+      "en": "{{2:8}}A natural sweet, brimming with nutrition and\nmade by stewing fresh honey.",
+      "tr": "{{2:8}}Taze balın kaynatılmasıyla yapılan, besin\ndeğeri yüksek doğal bir şekerleme."
+    },
+    {
+      "label": "Item_Cook_I_09_BaseName",
+      "en": "Honeyed Fruits",
+      "tr": "Ballı Meyve"
+    },
+    {
+      "label": "Item_Cook_I_09_Name",
+      "en": "{{2:7}}Honeyed Fruits",
+      "tr": "{{2:7}}Ballı Meyve"
+    },
+    {
+      "label": "Item_Cook_I_09_Desc",
+      "en": "{{2:8}}A dish that combines the thick sweetness of\nhoney with the acidity of sour fruits.",
+      "tr": "{{2:8}}Balın yoğun tatlılığını ekşi meyvelerin\nferahlığıyla buluşturan bir lezzet."
+    },
+    {
+      "label": "Item_Cook_I_08_BaseName",
+      "en": "Honeyed Apple",
+      "tr": "Ballı Elma"
+    },
+    {
+      "label": "Item_Cook_I_08_Name",
+      "en": "{{2:7}}Honeyed Apple",
+      "tr": "{{2:7}}Ballı Elma"
+    },
+    {
+      "label": "Item_Cook_I_08_Desc",
+      "en": "{{2:8}}A juicy sweet-and-sour dish combining\nnewly ripened apples with honey. ",
+      "tr": "{{2:8}}Yeni olgunlaşmış elmaları balla buluşturan,\nsulu ve tatlı-ekşi bir lezzet."
+    },
+    {
+      "label": "Item_Cook_I_07_BaseName",
+      "en": "Hot Buttered Apple",
+      "tr": "Tereyağlı Sıcak Elma"
+    },
+    {
+      "label": "Item_Cook_I_07_Name",
+      "en": "{{2:7}}Hot Buttered Apple",
+      "tr": "{{2:7}}Tereyağlı Sıcak Elma"
+    },
+    {
+      "label": "Item_Cook_I_07_Desc",
+      "en": "{{2:8}}The apple's sweetness has been enhanced\nby smothering it with butter and baking it.",
+      "tr": "{{2:8}}Elmanın tatlılığı, bol tereyağına bulanıp\nfırınlanmasıyla daha da belirginleşir."
+    },
+    {
+      "label": "Item_Cook_I_13_BaseName",
+      "en": "Fried Bananas",
+      "tr": "Kızarmış Muz"
+    },
+    {
+      "label": "Item_Cook_I_13_Name",
+      "en": "{{2:7}}Fried Bananas",
+      "tr": "{{2:7}}Kızarmış Muz"
+    },
+    {
+      "label": "Item_Cook_I_13_Desc",
+      "en": "{{2:8}}Children love fried mighty bananas. The trick\nis frying them over very high heat.",
+      "tr": "{{2:8}}Çocuklar kızarmış güçlü muza bayılır. İşin\nsırrı çok yüksek ateşte kızartmaktır."
+    },
+    {
+      "label": "Item_Cook_I_14_BaseName",
+      "en": "Egg Pudding",
+      "tr": "Yumurtalı Puding"
+    },
+    {
+      "label": "Item_Cook_I_14_Name",
+      "en": "{{2:7}}Egg Pudding",
+      "tr": "{{2:7}}Yumurtalı Puding"
+    },
+    {
+      "label": "Item_Cook_I_14_Desc",
+      "en": "{{2:8}}Made by cooking eggs and milk in a special\nmold, its soft texture melts in your mouth.",
+      "tr": "{{2:8}}Yumurta ve sütün özel kalıpta pişirilmesiyle\nyapılır; yumuşacık dokusu ağzında erir."
+    },
+    {
+      "label": "Item_Cook_K_09_BaseName",
+      "en": "Warm Milk",
+      "tr": "Sıcak Süt"
+    },
+    {
+      "label": "Item_Cook_K_09_Name",
+      "en": "{{2:7}}Milk",
+      "tr": "{{2:7}}Süt"
+    },
+    {
+      "label": "Item_Cook_K_09_Desc",
+      "en": "{{2:8}}Make this by heating up some milk. Drink it\nbefore bed to ensure a good night's sleep.",
+      "tr": "{{2:8}}Biraz sütü ısıtarak kolayca yapılır. Yatmadan\nönce içersen deliksiz bir uyku çekersin."
+    },
+    {
+      "label": "Item_Cook_C_17_BaseName",
+      "en": "Elixir",
+      "tr": "İksir"
+    },
+    {
+      "label": "Item_Cook_C_17_Name",
+      "en": "{{2:7}}Elixir",
+      "tr": "{{2:7}}İksir"
+    },
+    {
+      "label": "Item_Cook_C_17_Desc",
+      "en": "{{2:8}}",
+      "tr": "{{2:8}}"
+    },
+    {
+      "label": "Item_Cook_C_17_00_BaseName",
+      "en": "{{2:7}}Elixir x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "{{2:7}}İksir x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Cook_C_17_00_Name",
+      "en": "{{2:7}}Elixir x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}",
+      "tr": "{{2:7}}İksir x{{2:14:1C0047006900760065004900740065006D004E0075006D006200650072000000}}"
+    },
+    {
+      "label": "Item_Cook_C_17_00_Desc",
+      "en": "{{2:8}}",
+      "tr": "{{2:8}}"
+    },
+    {
+      "label": "Item_Cook_C_16_BaseName",
+      "en": "Fairy Tonic",
+      "tr": "Peri Toniği"
+    },
+    {
+      "label": "Item_Cook_C_16_Name",
+      "en": "{{2:7}}Fairy Tonic",
+      "tr": "{{2:7}}Peri Toniği"
+    },
+    {
+      "label": "Item_Cook_C_16_Desc",
+      "en": "{{2:8}}This powerful recovery elixir harnesses the\npower of fairies. It has a sweet fragrance.",
+      "tr": "{{2:8}}Bu güçlü iyileştirici iksir, perilerin gücünü\nbarındırır. Tatlı ve hoş bir kokusu vardır."
+    },
+    {
+      "label": "Item_Cook_O_01_BaseName",
+      "en": "Dubious Food",
+      "tr": "Şüpheli Yemek"
+    },
+    {
+      "label": "Item_Cook_O_01_Name",
+      "en": "{{2:7}}Dubious Food",
+      "tr": "{{2:7}}Şüpheli Yemek"
+    },
+    {
+      "label": "Item_Cook_O_01_Desc",
+      "en": "It's too gross to even look at. A bizarre smell\nissues forth from this heap. Eating it won't\nhurt you, though...probably.",
+      "tr": "Bakmaya bile dayanılmayacak kadar berbat.\nBu yığından tuhaf bir koku yayılıyor. Yine de\nyemek sana zarar vermez... herhalde."
+    },
+    {
+      "label": "Item_Cook_O_02_BaseName",
+      "en": "Rock-Hard Food",
+      "tr": "Taş Gibi Yemek"
+    },
+    {
+      "label": "Item_Cook_O_02_Name",
+      "en": "{{2:7}}Rock-Hard Food",
+      "tr": "{{2:7}}Taş Gibi Yemek"
+    },
+    {
+      "label": "Item_Cook_O_02_Desc",
+      "en": "A dish gone awry after adding the wrong\ningredient. Chewing your way through this\nwon't be fun, but it will fill you up when\nyou're between a rock and a hard place.",
+      "tr": "Yanlış malzeme eklenince bozulan bir yemek.\nÇiğnemesi hiç keyifli olmasa da iki taş\narasında kaldığında karnını doyuracaktır."
+    }
+  ]
+}

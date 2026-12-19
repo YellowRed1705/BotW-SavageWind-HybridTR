@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage013.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "Hrgh...",
+      "tr": "Hırgh..."
+    },
+    {
+      "label": "0000",
+      "en": "Hullo!",
+      "tr": "Selam!"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0004",
+      "en": "I need to talk to you.",
+      "tr": "Seninle konuşmalıyım."
+    },
+    {
+      "label": "0005",
+      "en": "Calamity Ganon?",
+      "tr": "Felaket Ganon mu?"
+    },
+    {
+      "label": "0006",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0007",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0008",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}That {{0:3:0200}}flame{{0:3:FFFF}} is as beautiful as ever...",
+      "tr": "{{3:1:0000}}O {{0:3:0200}}alev{{0:3:FFFF}} her zamanki gibi büyüleyici..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}That flame... {{5:0}}Purah used to carry it\naround all the time a while ago.",
+      "tr": "{{3:1:0000}}O alev... {{5:0}}Bundan bir süre öncesine kadar\nPurah onu hep yanında gezdirirdi."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B00}}...Yes?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B00}}...Buyur?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}*sigh*",
+      "tr": "{{3:1:0001}}*iç çeker*"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:000C}}*sigh* {{5:0}}Hullo.",
+      "tr": "{{3:1:000C}}*iç çeker* {{5:0}}Selam."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0006}}What is it?{{1:4:040001000001}}",
+      "tr": "{{3:1:0006}}Ne var?{{1:4:040001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}To me? {{5:0}}About what?{{1:8:05002C0048006100740065006E006F004E00500043003000310033005F00470061006E006F006E00540061006C006B000600000007000000080000000003}}",
+      "tr": "{{3:1:0001}}Benimle mi? {{5:0}}Ne hakkında?{{1:8:05002C0048006100740065006E006F004E00500043003000310033005F00470061006E006F006E00540061006C006B000600000007000000080000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}Well...{{5:1}}it's a farm. But you knew that\nmuch, right?\n\n{{3:1:0006}}OH! Are you talking about that odd\nhouse up top there?",
+      "tr": "{{3:1:0001}}Şey...{{5:1}} burası bir çiftlik. O kadarını sen de\nanlamışsındır herhalde, değil mi?\n\n{{3:1:0006}}HA! Yukarıdaki şu tuhaf evden mi\nbahsediyorsun yoksa?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}The place on that hill to the east\nis the {{0:3:0200}}research lab{{0:3:FFFF}}.\n\nI heard a {{0:3:0200}}Sheikah tribe director{{0:3:FFFF}} is doing\nsome mysterious things up there.",
+      "tr": "{{3:1:0001}}Doğudaki o tepenin üstünde yer alan yapı\n{{0:3:0200}}araştırma laboratuvarıdır{{0:3:FFFF}}.\n\nDuyduğuma göre {{0:3:0200}}Sheikah kabilesinden bir\nmüdür{{0:3:FFFF}} yukarıda gizemli işlerle uğraşıyormuş."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0606}}Me? {{5:0}}Well, I'm just an old man.\n\n\n{{3:1:0001}}Nothing more to it than that.",
+      "tr": "{{3:1:0606}}Ben mi? {{5:0}}Eh, kendi halinde yaşlı bir adamım.\n\n\n{{3:1:0001}}Hepsi bu kadar."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0B06}}The {{0:3:0200}}Calamity{{0:3:FFFF}}?\n\n\nDid Uma put some ideas in your head?{{5:2}}\nWhat good is sniffing around on a thing\nthat happened 100 years ago?\n{{3:1:0001}}I can tell you what my father told me,\nbut I don't see what good it will do...",
+      "tr": "{{3:1:0B06}}{{0:3:0200}}Felaket{{0:3:FFFF}} mi?\n\n\nAklına Uma mı karpuz kabuğu düşürdü?{{5:2}}\n100 yıl önce olup bitmiş bir olayı\nkurcalamanın kime ne faydası var ki?\n{{3:1:0001}}Babamın bana anlattıklarını sana da\naktarabilirim ama ne işine yarayacak\nanlamıyorum..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Great Calamity {{0:3:FFFF}}was a catastrophe\nthat...contaminated {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.{{5:0}} That's\nhow I understood it, anyway.\nOur world was once filled with beautiful\ncities and prosperous villages, but the\n{{0:3:0200}}Calamity{{0:3:FFFF}} destroyed all of that.\nLuckily, Hateno Village was far enough\naway from {{0:3:0200}}Hyrule Castle{{0:3:FFFF}} that the damage\nhere was minor in comparison.\nAnd then there was something about a\nbrave soul that tried to stop the {{0:3:0200}}Calamity{{0:3:FFFF}},\nI think...\n{{3:1:000C}}I don't remember it all. What does it\nmatter, though? That's all in the past.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Büyük Felaket{{0:3:FFFF}}... {{0:3:0200}}Hyrule Kalesi'ni{{0:3:FFFF}} yozlaştırıp\nkirleten korkunç bir yıkımdı.{{5:0}} En azından\nben öyle anladım.\nDünyamız bir zamanlar güzel şehirler ve\nbereketli köylerle doluymuş; lakin {{0:3:0200}}Felaket{{0:3:FFFF}}\nbunların hepsini yerle bir etmiş.\nNeyse ki Hateno Köyü, {{0:3:0200}}Hyrule Kalesi'nden{{0:3:FFFF}}\nyeterince uzaktaymış da buradaki yıkım\nkıyasla hafif kalmış.\nBir de {{0:3:0200}}Felaket'i{{0:3:FFFF}} durdurmaya çalışan cesur\nbir ruhtan söz edilirdi sanırım...\n\n{{3:1:000C}}Tamamını hatırlamıyorum. Hem ne önemi\nvar ki? Hepsi geçmişte kaldı."
+    },
+    {
+      "label": "talk13",
+      "en": "{{0:2:5000}}{{3:1:0021}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{0:2:5000}}{{3:1:0021}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}What is Purah gonna do with this...",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Purah bununla ne yapacak acaba..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}That {{0:3:0200}}flame{{0:3:FFFF}}... The {{0:3:0200}}director {{0:3:FFFF}}used to carry\nthat around a while ago.",
+      "tr": "{{3:1:0000}}O {{0:3:0200}}alev{{0:3:FFFF}}... Bir süre öncesine kadar {{0:3:0200}}müdür{{0:3:FFFF}}\nonu hep yanında taşırdı."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0022}}Well, I guess I can say good-bye\nto sleep.",
+      "tr": "{{3:1:0022}}Eh, bu gece uykuya elveda diyebilirim\nsanırım."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0022}}I'm going to bed. See you.",
+      "tr": "{{3:1:0022}}Yatmaya gidiyorum. Görüşürüz."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}I'm heading out to my usual spot.{{5:0}} Out\nof the way, please!",
+      "tr": "{{3:1:0001}}Her zamanki köşeme geçiyorum.{{5:0}} Yoldan\nçekil lütfen!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}I don't mind chatting with you,{{5:0}} but let\nme have a seat first.",
+      "tr": "{{3:1:0001}}Seninle sohbet etmeye itirazım yok,{{5:0}} ama\nönce şöyle bir soluklanıp oturayım."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Any other business with me?{{1:8:05002C0048006100740065006E006F004E00500043003000310033005F00470061006E006F006E00540061006C006B000600000007000000080000000003}}",
+      "tr": "{{3:1:0001}}Benimle başka bir işin var mı?{{1:8:05002C0048006100740065006E006F004E00500043003000310033005F00470061006E006F006E00540061006C006B000600000007000000080000000003}}"
+    }
+  ]
+}

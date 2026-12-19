@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Gerudo_Ch_SandWarm.msbt",
+  "entries": [
+    {
+      "label": "QL_Gerudo_Ch_SandWarm_Name",
+      "en": "Medicinal Molduga",
+      "tr": "Şifalı Molduga"
+    },
+    {
+      "label": "QL_Gerudo_Ch_SandWarm_Desc",
+      "en": "Malena's husband has fallen ill. He needs the\n{{0:3:0000}}guts of a Molduga {{0:3:FFFF}}in order to get better. The\nMolduga is a ferocious monster that's sensitive\nto the slightest vibration, and it attacks anything\nthat comes near it. The woman is desperately\nlooking for help, but nobody seems capable...",
+      "tr": "Malena'nın kocası hastalanmış. İyileşebilmesi\niçin bir {{0:3:0000}}Molduga iç organına{{0:3:FFFF}} ihtiyacı var.\nMolduga, en ufak titreşime bile duyarlı olan\nve yaklaşan her şeye saldıran yırtıcı bir\ncanavar. Kadın çaresizce yardım arıyor ama\nkimse buna cesaret edemiyor gibi..."
+    },
+    {
+      "label": "QL_Gerudo_Ch_SandWarm_Finish",
+      "en": "You handed over the Molduga guts to Malena\nto help fix her husband's illness.\n\nShe was overjoyed and left to get her husband\nhealthy again.",
+      "tr": "Kocasının iyileşmesine yardım etmek için\nMolduga iç organını Malena'ya teslim ettin.\n\nSevinçten havalara uçan kadın, kocasını\nsağlığına kavuşturmak üzere ayrıldı."
+    }
+  ]
+}

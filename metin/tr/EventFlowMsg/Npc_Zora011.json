@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/Npc_Zora011.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:010A}}Waaa ha ha ha!",
+      "tr": "{{3:1:010A}}Vaaa ha ha ha!"
+    },
+    {
+      "label": "near01",
+      "en": "{{3:1:011A}}♪Hmm hm hmmm.♪",
+      "tr": "{{3:1:011A}}♪Hmm hm hmmm.♪"
+    },
+    {
+      "label": "0000",
+      "en": "I'm a Hylian!",
+      "tr": "Ben bir Hylianyım!"
+    },
+    {
+      "label": "0002",
+      "en": "What about your mom?",
+      "tr": "Peki ya annen?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0004",
+      "en": "Who's your dad?",
+      "tr": "Baban kim?"
+    },
+    {
+      "label": "0005",
+      "en": "Frogging?",
+      "tr": "Kurbağa avı mı?"
+    },
+    {
+      "label": "0006",
+      "en": "Have some frogs.",
+      "tr": "Al sana kurbağa."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}What is it?!{{5:2}} Oh! Hey, mister!",
+      "tr": "{{3:1:0102}}Ne oldu?!{{5:2}} Aa! Selam abi!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Heya, mister!",
+      "tr": "{{3:1:0102}}Selam abi!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0506}}You've got a weird face!{{1:10:000001CD}}",
+      "tr": "{{3:1:0506}}Çok tuhaf bir suratın var!{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0922}}So sleepy... {{5:0}}I should go to bed...",
+      "tr": "{{3:1:0922}}Çok uykum var... {{5:0}}Gidip yatsam iyi olacak..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}Zzz... Zzz...",
+      "tr": "{{3:1:0021}}Zzz... Zzz..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0006}}I'm heading to where Dad is,{{5:0}} but if\nyou're thinking of coming with me,\nyou should know it's a boring place.{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}",
+      "tr": "{{3:1:0006}}Babamın yanına gidiyorum{{5:0}} ama benimle\ngelmeyi düşünüyorsan oranın çok sıkıcı\nbir yer olduğunu bilmelisin.{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}You can hang out with me if you want,{{5:0}}\nbut you'll probably be bored to tears!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}",
+      "tr": "{{3:1:0006}}İstersen benimle takılabilirsin{{5:0}} ama\nmuhtemelen sıkıntıdan patlarsın!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0114}}Hy...leon?{{5:2}} Never met one of\nthose before!",
+      "tr": "{{3:1:0114}}Hay...liyalı mı?{{5:2}} Daha önce hiç öyle\nbiriyle tanışmamıştım!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B10}}If you're a Hy-leon,{{5:0}} that means you came\nfrom really far away, right?!\n\n{{3:1:0001}}You didn't happen to see my mom, Mei,\non the way here, did you?\n\nEver since the water monster went crazy,{{5:0}}\nMom hasn't come home...\n\n{{3:1:0B04}}But, I mean, I bet she'll come home\nsooner or later... Hopefully sooner.",
+      "tr": "{{3:1:0B10}}Hay-liyalı olduğuna göre{{5:0}} çok ama çok\nuzaklardan geldin, değil mi?!\n\n{{3:1:0001}}Buraya gelirken yolda annem Mei'yi\ngörmedin, değil mi?\n\nŞu su canavarı çıldırdığından beri{{5:0}} annem\neve dönmedi...\n\n{{3:1:0B04}}Gerçi er ya da geç eve döneceğine\neminim... Umarım erken döner."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:020E}}I'm busy!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}",
+      "tr": "{{3:1:020E}}Meşgulüm!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:020E}}I'm waiting for Dad to finish working!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}",
+      "tr": "{{3:1:020E}}Babamın işini bitirmesini bekliyorum!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0510}}My mom, Mei, has been gone ever since\nthat water monster went nuts.\n\nBut I'm pretty sure her work is just\ntaking longer than usual.{{5:0}} I bet she'll\ncome home any day now!",
+      "tr": "{{3:1:0510}}Annem Mei, o su canavarı delirdiğinden\nberi ortalarda yok.\n\nAma eminim sadece işi her zamankinden\nuzun sürmüştür.{{5:0}} Bugün yarın eve\ndöneceğine bahse girerim!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:070A}}{{0:2:7D00}}BAAAA HA HA HA!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}{{0:2:6400}}",
+      "tr": "{{3:1:070A}}{{0:2:7D00}}BAAAA HA HA HA!{{1:8:060026004E00700063005F005A006F00720061003000310031005F0047006F007400460072006F006700040024004E00700063005F005A006F00720061003000310031005F0046006100740068006500720002000000030000000003}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0104}}See ya!",
+      "tr": "{{3:1:0104}}Görüşürüz!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0109}}My dad, Fronk, {{5:0}}is Dento's apprentice!\n\n\nHe fixes up places around the domain...{{5:0}}\nIt's super cool!",
+      "tr": "{{3:1:0109}}Babam Fronk, {{5:0}}Dento'nun çırağıdır!\n\n\nDiyarın dört bir yanını onarır...{{5:0}}\nAşırı havalı bir iş!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0010}}I'm busy frogging!{{1:10:050001CD}}",
+      "tr": "{{3:1:0010}}Kurbağa avlamakla meşgulüm!{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0112}}Yep!{{5:2}} Since Mom hasn't come back from\nfishing yet...\n\nI've been catching {{0:3:0200}}hot-footed frogs{{0:3:FFFF}}\n{{5:0}}and selling them to earn some money\nfor our family.\n...\n\n\n{{3:1:0506}}You...were just pitying me, weren't you?{{5:0}}\nYou felt sorry for me...didn't you?!\n\nWell, I don't need your pity! If you wanna\nhelp, donate some {{0:3:0200}}hot-footed frogs{{0:3:FFFF}}!{{5:2}}\nYou can find them easily on rainy days.\n{{3:1:0109}}I...really need you to get some for me.\n{{0:3:0000}}Five frogs{{0:3:FFFF}} should be enough!{{5:0}} Got it?",
+      "tr": "{{3:1:0112}}Evet!{{5:2}} Annem henüz balıktan\ndönmediği için...\n\nAilemize biraz para kazanmak amacıyla\n{{0:3:0200}}çevik kurbağa{{0:3:FFFF}} yakalayıp{{5:0}} satıyorum.\n\n...\n\n\n{{3:1:0506}}Sen... az önce bana acıdın, değil mi?{{5:0}}\nHalime üzüldün... değil mi?!\n\nAcımana hiç ihtiyacım yok! Yardım etmek\nistiyorsan biraz {{0:3:0200}}çevik kurbağa{{0:3:FFFF}} bağışla!{{5:2}}\nYağmurlu günlerde kolayca bulabilirsin.\n{{3:1:0109}}Benim için... birkaç tane bulmana gerçekten\nihtiyacım var. {{0:3:0000}}Beş kurbağa{{0:3:FFFF}} yeter de artar!{{5:0}}\nAnlaştık mı?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0109}}OK, I'm gonna go ahead and count them!",
+      "tr": "{{3:1:0109}}Tamam, o zaman hemen sayıyorum!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0109}}So I'm catching frogs and selling them\nto earn money for our family! {{5:0}}Just until\nMom comes home.{{1:10:050001CD}}",
+      "tr": "{{3:1:0109}}Ailemize para kazanmak için kurbağa\nyakalayıp satıyorum! {{5:0}}Annem eve dönene\nkadar tabii.{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0414}}What? {{5:0}}Really?!",
+      "tr": "{{3:1:0414}}Ne? {{5:0}}Gerçekten mi?!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0413}}What the... Huh?!\n\n\nYou don't have ANY? None at all?",
+      "tr": "{{3:1:0413}}Ne bu şimdi... Ha?!\n\n\nSende HİÇ yok mu? Bir tane bile mi?"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0006}}One...",
+      "tr": "{{3:1:0006}}Bir..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0006}}One, {{5:0}}two...",
+      "tr": "{{3:1:0006}}Bir, {{5:0}}iki..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0004}}One, {{5:0}}two, {{5:0}}three...",
+      "tr": "{{3:1:0004}}Bir, {{5:0}}iki, {{5:0}}üç..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0004}}One, {{5:0}}two, {{5:0}}three, {{5:0}}four...",
+      "tr": "{{3:1:0004}}Bir, {{5:0}}iki, {{5:0}}üç, {{5:0}}dört..."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:010B}}One, {{5:0}}two, {{5:0}}three, {{5:0}}four...{{5:2}}FIVE!\n\n\n{{3:1:070A}}Wow!{{5:2}} You really brought them!\n\n\nHere, take this as thanks!",
+      "tr": "{{3:1:010B}}Bir, {{5:0}}iki, {{5:0}}üç, {{5:0}}dört...{{5:2}} BEŞ!\n\n\n{{3:1:070A}}Vay canına!{{5:2}} Gerçekten getirmişsin!\n\n\nAl bakalım, teşekkür hediyem olsun!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0B06}}Huh?! {{5:2}}Mister, you only have{{5:0}}\n{{0:3:0000}}{{2:15:28004E00700063005F005A006F00720061003000310031005F004800610076006500460072006F0067000000}}{{0:3:FFFF}} {{0:3:0200}}hot-footed frogs{{0:3:FFFF}}!",
+      "tr": "{{3:1:0B06}}Ha?! {{5:2}}Abi, sende sadece{{5:0}}\n{{0:3:0000}}{{2:15:28004E00700063005F005A006F00720061003000310031005F004800610076006500460072006F0067000000}}{{0:3:FFFF}} tane {{0:3:0200}}çevik kurbağa{{0:3:FFFF}} var!"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0109}}On {{0:3:0000}}rainy days{{0:3:FFFF}} like today,{{5:0}} the frogs come\nout in swarms. Now's my chance!",
+      "tr": "{{3:1:0109}}Bugünkü gibi {{0:3:0000}}yağmurlu günlerde{{0:3:FFFF}}{{5:0}}\nkurbağalar sürüyle ortaya çıkar.\nİşte benim fırsatım!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}OK! When you get {{0:3:0000}}five{{0:3:FFFF}} {{0:3:0200}}hot-footed frogs{{0:3:FFFF}},{{5:0}}\ncome back here and give them to me!",
+      "tr": "{{3:1:0001}}Tamamdır! {{0:3:0000}}Beş{{0:3:FFFF}} tane {{0:3:0200}}çevik kurbağa{{0:3:FFFF}}\nbulduğunda{{5:0}} buraya dönüp bana ver!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0512}}On {{0:3:0000}}sunny days{{0:3:FFFF}} like today,{{5:0}} those frogs\ndon't really come out much...",
+      "tr": "{{3:1:0512}}Bugünkü gibi {{0:3:0000}}güneşli günlerde{{0:3:FFFF}}{{5:0}} o\nkurbağalar pek ortalıkta görünmez..."
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0B06}}Well... I wanted to give you something,{{5:0}}\nbut you can't carry any more {{0:3:0200}}armoranth{{0:3:FFFF}},\ncan you?\n{{3:1:0601}}If you make room for more {{0:3:0200}}armoranth{{0:3:FFFF}},{{5:0}}\ncome back and see me!",
+      "tr": "{{3:1:0B06}}Şey... Sana bir şey verecektim{{5:0}} ama daha\nfazla {{0:3:0200}}zırh otu{{0:3:FFFF}} taşıyacak yerin yok,\ndeğil mi?\n{{3:1:0601}}{{0:3:0200}}Zırh otu{{0:3:FFFF}} için çantanda yer açtığında{{5:0}}\ntekrar yanıma uğra!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0109}}This is called {{0:3:0200}}armoranth{{0:3:FFFF}}!\n\n\nI picked it because it's unusual,{{5:0}}\nbut it doesn't really suit me...\nso it's all yours!",
+      "tr": "{{3:1:0109}}Buna {{0:3:0200}}zırh otu{{0:3:FFFF}} denir!\n\n\nİlginç göründüğü için toplamıştım{{5:0}}\nama pek bana göre değil...\no yüzden hepsi senin olsun!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0109}}My mom, Mei, sells the fish she catches\nat the general store!\n\nHer fish are always super fresh...{{5:0}}\nYeah! They're amazing!",
+      "tr": "{{3:1:0109}}Annem Mei, tuttuğu balıkları genel\ndükkanda satar!\n\nBalıkları her zaman taptazedir...{{5:0}}\nEvet! Harikadırlar!"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0506}}Do Hy-leons eat fish?",
+      "tr": "{{3:1:0506}}Hay-liyalılar balık yer mi?"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0109}}The fish my mom caught are being sold\nat the general store, so go have a look!",
+      "tr": "{{3:1:0109}}Annemin tuttuğu balıklar genel dükkanda\nsatılıyor, git bir göz at!"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0506}}Speaking of which, {{5:0}}do Hy-leons have any\nuse for frogs?\n\nIf you don't need your {{0:3:0200}}hot-footed frogs{{0:3:FFFF}},\nwhy not donate them to me?!{{5:2}} {{0:3:0000}}Five frogs{{0:3:FFFF}}\nshould do the trick!{{5:0}} Got it?",
+      "tr": "{{3:1:0506}}Sözü açılmışken, {{5:0}}kurbağalar Hay-liyalıların\nbir işine yarıyor mu?\n\n{{0:3:0200}}Çevik kurbağalara{{0:3:FFFF}} ihtiyacın yoksa bana\nbağışlasana!{{5:2}} {{0:3:0000}}Beş kurbağa{{0:3:FFFF}} işimi görür!{{5:0}}\nAnlaştık mı?"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:010B}}Thanks for those {{0:3:0200}}hot-footed frogs{{0:3:FFFF}}!{{5:1}}\nSee ya!",
+      "tr": "{{3:1:010B}}O {{0:3:0200}}çevik kurbağalar{{0:3:FFFF}} için sağ ol!{{5:1}}\nGörüşürüz!"
+    }
+  ]
+}

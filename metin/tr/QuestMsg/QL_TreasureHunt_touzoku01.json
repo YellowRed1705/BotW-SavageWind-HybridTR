@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku01.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku01_Name",
+      "en": "EX Treasure: Ancient Mask",
+      "tr": "EX Hazine: Kadim Maske"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku01_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. One of the items stolen\nwas an ancient mask.\n\nThere's a journal that places the location of this\ntreasure somewhere in the {{0:3:0000}}Outpost Ruins{{0:3:FFFF}}...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında kadim bir maske de vardı.\n\nBu hazinenin yerini gösteren bir günlük,\n{{0:3:0000}}Karakol Harabeleri'nde{{0:3:FFFF}} bir yerlerdeymiş..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku01_Step01",
+      "en": "\"The ancient mask lies {{0:3:0000}}at the ruins where\nsoldiers gathered{{0:3:FFFF}}. From there, {{0:3:0000}}the waters\nof Lake Kolomo are visible{{0:3:FFFF}}.\"\n\nMisko's EX Journal gives the location of\nthe ancient mask...but where could it be\ntalking about?",
+      "tr": "\"Kadim maske, {{0:3:0000}}askerlerin toplandığı\nharabelerde{{0:3:FFFF}} yatıyor. Oradan {{0:3:0000}}Kolomo Gölü'nün\nsuları görülebiliyor{{0:3:FFFF}}.\"\n\nMisko'nun EX Günlüğü kadim maskenin yerini\nveriyor... ama neresinden söz ediyor olabilir?"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku01_Finish",
+      "en": "\"The ancient mask lies at the ruins where\nsoldiers gathered. From there, the waters\nof Lake Kolomo are visible.\"\n\nYou found the treasure that was hidden\nat Kolomo Garrison Ruins and obtained\n{{0:3:0000}}Majora's Mask{{0:3:FFFF}}!",
+      "tr": "\"Kadim maske, askerlerin toplandığı\nharabelerde yatıyor. Oradan Kolomo Gölü'nün\nsuları görülebiliyor.\"\n\nKolomo Garnizonu Harabeleri'nde saklı\nhazineyi buldun ve {{0:3:0000}}Majora'nın Maskesi'ni{{0:3:FFFF}}\nelde ettin!"
+    }
+  ]
+}

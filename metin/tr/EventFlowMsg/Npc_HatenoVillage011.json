@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage011.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "near01",
+      "en": "*hic*",
+      "tr": "*hık*"
+    },
+    {
+      "label": "0000",
+      "en": "Goron City?",
+      "tr": "Goron Şehri mi?"
+    },
+    {
+      "label": "0001",
+      "en": "Gerudo Town?",
+      "tr": "Gerudo Kasabası mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Brother?",
+      "tr": "Kardeş mi?"
+    },
+    {
+      "label": "0003",
+      "en": "Bye.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0004",
+      "en": "Any other towns?",
+      "tr": "Başka yerler var mı?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:070A}}Hey there, brother!{{1:10:020001CD}}",
+      "tr": "{{3:1:070A}}Selamlar kardeşim!{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0419}}Well, that's the first time I've seen a {{0:3:0200}}blue\nflame{{0:3:FFFF}}.",
+      "tr": "{{3:1:0419}}Vay be, ömrümde ilk defa {{0:3:0200}}Mavi Alev{{0:3:FFFF}}\ngörüyorum."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0719}}I heard there's some kind of ceremony\nwhere they carry a {{0:3:0200}}blue flame {{0:3:FFFF}}around\nhere. Sounds wild!",
+      "tr": "{{3:1:0719}}Buralarda {{0:3:0200}}Mavi Alev{{0:3:FFFF}} taşıdıkları bir çeşit\ntören yapıldığını duymuştum. Kulağa çılgınca\ngeliyor!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0021}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0021}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}I could recognize a fellow traveler a\ncountry mile away! We share a unique\nbond, you and me!\nI've recently returned from both\nGoron City and Gerudo Town.\n\n{{3:1:0010}}You interested in hearing a bit about\nmy travels?{{1:6:00000100040003000003}}",
+      "tr": "{{3:1:0001}}Yoldaş bir gezgini bir fersah öteden tanırım!\nSeninle aramızda özel bir bağ var!\n\nYakın zamanda hem Goron Şehri'nden hem\nde Gerudo Kasabası'ndan döndüm.\n\n{{3:1:0010}}Seyahatlerimi biraz dinlemek ilgini çeker mi?{{1:6:00000100040003000003}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0604}}Hey, brother.",
+      "tr": "{{3:1:0604}}Selam kardeşim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}Wanna hear about all the places I've\nbeen to?{{1:6:00000100040003000003}}",
+      "tr": "{{3:1:0001}}Gezip gördüğüm yerleri dinlemek ister misin?{{1:6:00000100040003000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0606}}...Oh, it's you.",
+      "tr": "{{3:1:0606}}...Ha, sen misin."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0415}}Goron City is way north of Hateno Village\nout in the {{0:3:0200}}Eldin{{0:3:FFFF}} region. So hot there,\nit {{0:3:0000}}burns {{0:3:FFFF}}me just thinking about it!\n{{3:1:0001}}I had to turn back. I didn't actually make\nit all the way to Goron City.",
+      "tr": "{{3:1:0415}}Goron Şehri, Hateno Köyü'nün ta kuzeyinde,\n{{0:3:0200}}Eldin{{0:3:FFFF}} bölgesindedir. Orası öyle sıcak ki\ndüşünmesi bile içimi {{0:3:0000}}yakıp kavuruyor{{0:3:FFFF}}!\n{{3:1:0001}}Geri dönmek zorunda kaldım. Goron Şehri'ne\nkadar gidemedim aslında."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Gerudo Town is west of Hateno Village\nway out in the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}.\n\n{{3:1:0910}}Right when I was about to make my way\ninto Gerudo Town, the gatekeeper drove\nme off...\n{{3:1:0001}}Wasn't until later that I heard they only\nlet women in there!\n\n{{3:1:0900}}Now, had I known that beforehand, I\nwouldn't have trekked all the way across\nthat stinking wasteland of a desert!\n{{3:1:0B00}}But now I'm here wondering if I could've\nactually gotten in there if I'd {{0:3:0000}}fooled them\ninto thinking I belonged{{0:3:FFFF}}...",
+      "tr": "{{3:1:0001}}Gerudo Kasabası, Hateno Köyü'nün batısında,\nta {{0:3:0200}}Gerudo Çölü'nün{{0:3:FFFF}} içindedir.\n\n{{3:1:0910}}Tam Gerudo Kasabası'na adım atacakken\nkapı muhafızı beni kışkışladı...\n\n{{3:1:0001}}İçeriye yalnızca kadınları aldıklarını sonradan\nöğrendim!\n\n{{3:1:0900}}Bunu önceden bilseydim o Allah'ın belası\nçorak çölü baştan başa tepmezdim!\n\n{{3:1:0B00}}Gerçi şimdi oturmuş düşünüyorum da acaba\n{{0:3:0000}}onlardan biri olduğuma inandırıp kandırsaydım{{0:3:FFFF}}\niçeri girebilir miydim..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}Other places?\n\n\nWell, if you've got a taste for adventure,\nyou don't want to miss out on\nZora's Domain and Rito Village.\nThe road to Zora's Domain is dangerous,\nthough. And Rito Village is way far away.\nNeither are easy places to get to.",
+      "tr": "{{3:1:0B00}}Başka yerler mi?\n\n\nEh, macera ruhun varsa Zora Diyarı ile\nRito Köyü'nü kesinlikle kaçırmamalısın.\n\nAma Zora Diyarı'nın yolu tehlikelidir.\nRito Köyü ise dünyanın öbür ucunda.\nİkisine de ulaşmak hiç kolay değil anlayacağın."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0601}}See ya, brother.",
+      "tr": "{{3:1:0601}}Görüşürüz kardeşim."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0601}}Anything else you're interested in?{{1:6:00000100040003000003}}",
+      "tr": "{{3:1:0601}}Merak ettiğin başka bir yer var mı?{{1:6:00000100040003000003}}"
+    }
+  ]
+}

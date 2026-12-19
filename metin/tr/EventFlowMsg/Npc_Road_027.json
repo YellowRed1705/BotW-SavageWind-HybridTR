@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_027.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0312}}Phew... {{5:1}}That was a terrifying dilemma!",
+      "tr": "{{3:1:0312}}Oh... {{5:1}}Ne korkunç bir ikilemdi!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0312}}Ugh... {{5:1}}I'm totally dripping with a cold\nsweat after that!",
+      "tr": "{{3:1:0312}}Of... {{5:1}}Bundan sonra resmen soğuk terler\ndöktüm!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0312}}Phew...{{5:1}} My heart's beating a mile\na minute.",
+      "tr": "{{3:1:0312}}Oh...{{5:1}} Kalbim deli gibi atıyor."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0312}}Brrrr... {{5:0}}Those monsters are definitely\ngoing to make an appearance in my \ndreams. Will you rock me to sleep?",
+      "tr": "{{3:1:0312}}Brrr... {{5:0}}O canavarlar kesin rüyama\ngirecek. Beni uyutur musun?"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0312}}That was...{{5:1}}\nSo scary...",
+      "tr": "{{3:1:0312}}O...{{5:1}}\nÇok korkunçtu..."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:070B}}Huh? I'm...{{5:1}} I'm alive?!{{5:1}}\nIt's a miracle!",
+      "tr": "{{3:1:070B}}Ha? Ben...{{5:1}} Yaşıyor muyum?!{{5:1}}\nBu bir mucize!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:090C}}Huh? Where am I sore?{{5:1}}\n...{{5:2}}\n...{{5:2}}Everywhere...",
+      "tr": "{{3:1:090C}}Ha? Nerem mi ağrıyor?{{5:1}}\n...{{5:2}}\n...{{5:2}}Her yerim..."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}Oh, uh... {{5:0}}There was nothing I could do!",
+      "tr": "{{3:1:030C}}Ah, şey... {{5:0}}Elimden bir şey gelmedi!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Something tells me...{{5:0}}we aren't quite out\nof danger yet...",
+      "tr": "{{3:1:032A}}İçimden bir ses...{{5:0}} tehlikeyi henüz\natlatmadığımızı söylüyor..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}I don't see any more monsters, but... {{5:0}}\nI can feel their eyes on me.",
+      "tr": "{{3:1:032A}}Başka canavar görmüyorum ama... {{5:0}}\nGözlerini üstümde hissediyorum."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:021F}}It's coming!{{5:0}} A {{0:3:0200}}Guardian {{0:3:FFFF}}is coming!\n{{5:1}}Run for your lives!",
+      "tr": "{{3:1:021F}}Geliyor!{{5:0}} Bir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!\n{{5:1}}Canını kurtaran kaçsın!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Here, take this. For helping me out\nof that dilemma.",
+      "tr": "{{3:1:010B}}Al, bu senin. Beni o ikilemden\nkurtardığın için."
+    },
+    {
+      "label": "Near00",
+      "en": "Hmm... What should I do?",
+      "tr": "Hım... Ne yapsam?"
+    },
+    {
+      "label": "Near01",
+      "en": "Will I be OK like this?",
+      "tr": "Böyle iyi olacak mıyım?"
+    },
+    {
+      "label": "Near02",
+      "en": "Was that the right choice?",
+      "tr": "Doğru seçim bu muydu?"
+    },
+    {
+      "label": "Near03",
+      "en": "Should I get some sleep?",
+      "tr": "Biraz uyusam mı?"
+    },
+    {
+      "label": "Near04",
+      "en": "Maybe I should go home.",
+      "tr": "Eve mi dönsem acaba."
+    },
+    {
+      "label": "MSG_Orud_00",
+      "en": "{{3:1:0010}}Hmm... {{5:0}}Should I keep going, or should I\nturn back?{{5:1}} A troubling dilemma...\n\nBut is it even worth being troubled by?{{5:0}}\nNow that's troubling...",
+      "tr": "{{3:1:0010}}Hım... {{5:0}}Devam mı etsem yoksa geri mi\ndönsem?{{5:1}} Zorlu bir ikilem...\n\nAma dert etmeye bile değer mi ki?{{5:0}}\nİşte asıl dert bu..."
+    },
+    {
+      "label": "MSG_Orud_00_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}} Should I keep\nmoving forward, or should I turn back?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nİlerlemeye devam mı etsem yoksa geri\nmi dönsem?"
+    },
+    {
+      "label": "MSG_Orud_01",
+      "en": "{{3:1:0010}}Hmm... {{5:0}}Should I try to withstand the\nheat, or should I not even bother?{{5:1}}\nA troubling dilemma...\nNo matter the temperature of the sweat,\nI'm going to be soaked either way.",
+      "tr": "{{3:1:0010}}Hım... {{5:0}}Sıcağa dayanmaya mı çalışsam\nyoksa hiç uğraşmasam mı?{{5:1}} Zorlu bir\nikilem...\nTerin sıcaklığı ne olursa olsun her\nhalükarda sırılsıklam olacağım."
+    },
+    {
+      "label": "MSG_Orud_01_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}} \nCan I take the heat, or should I\nget out of the kitchen?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nSıcağa dayanabilir miyim yoksa pes mi\nedeyim?"
+    },
+    {
+      "label": "MSG_Orud_02",
+      "en": "{{3:1:0010}}Hmm...{{5:0}} Should I rest here, or should I\ntry to find a better spot?{{5:1}}\nA troubling dilemma...\nIt's not like I'd be able to get any rest\nright now, anyway...{{5:0}} Certainly not with\nall these troubles on my mind.",
+      "tr": "{{3:1:0010}}Hım...{{5:0}} Burada mı dinlensem yoksa daha\niyi bir yer mi arasam?{{5:1}} Zorlu bir ikilem...\n\nZaten şu an dinlenebileceğim de yok...{{5:0}}\nAklımda bu kadar dert varken hiç olmaz."
+    },
+    {
+      "label": "MSG_Orud_02_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}} To rest,\nor not to rest?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nDinlenmek mi, dinlenmemek mi?"
+    },
+    {
+      "label": "MSG_Orud_03",
+      "en": "{{3:1:0010}}Hmm...{{5:0}} Should I try to reach the volcano\nor take the easy way out and just not\nmake the trip?{{5:1}} A troubling dilemma...\nIf there are a lot of tourists hanging\naround up there...{{5:1}}there could be\nsome good selling to be had.",
+      "tr": "{{3:1:0010}}Hım...{{5:0}} Yanardağa ulaşmaya mı çalışsam\nyoksa kolaya kaçıp hiç gitmesem mi?{{5:1}}\nZorlu bir ikilem...\nYukarıda çok turist varsa...{{5:1}} iyi satış\nyapılabilir aslında."
+    },
+    {
+      "label": "MSG_Orud_03_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}}\nTo challenge the volcano, or to simply...{{5:2}}\nnot?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nYanardağa meydan okumak mı, yoksa\nsadece...{{5:2}} okumamak mı?"
+    },
+    {
+      "label": "MSG_Orud_04",
+      "en": "{{3:1:0010}}Hmm...{{5:0}} Should I check my map, or\nshould I go by intuition like the original\ntrailblazers?{{5:1}} A troubling dilemma...\nNow that I think about it, this is a\n{{0:3:0200}}volcanic road{{0:3:FFFF}}.{{5:0}} I'd better check my map.",
+      "tr": "{{3:1:0010}}Hım...{{5:0}} Haritama mı baksam yoksa ilk\nkaşifler gibi sezgilerime mi güvensem?{{5:1}}\nZorlu bir ikilem...\nDüşününce burası bir {{0:3:0200}}yanardağ yolu{{0:3:FFFF}}.{{5:0}}\nEn iyisi haritama bakayım."
+    },
+    {
+      "label": "MSG_Orud_04_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}}\nShould I follow my instincts or follow\nmy map?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nSezgilerimi mi takip edeyim yoksa\nharitamı mı?"
+    },
+    {
+      "label": "RetMSG_Orud_00",
+      "en": "{{3:1:0010}}Hmm... {{5:0}}Should I continue my adventure\nor quit while I'm ahead?{{5:1}} \nA troubling dilemma...\nBut I guess there is a secret third option.{{5:1}}\nI could take an hour-long nap.",
+      "tr": "{{3:1:0010}}Hım... {{5:0}}Macerama devam mı etsem yoksa\ntadında mı bıraksam?{{5:1}} Zorlu bir ikilem...\n\nAma gizli bir üçüncü seçenek var galiba.{{5:1}}\nBir saatlik şekerleme yapabilirim."
+    },
+    {
+      "label": "RetMSG_Orud_00_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}}\nTo continue my adventure, or to\nquit?{{5:2}} Or to take a nap...",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nMaceraya devam etmek mi, bırakmak mı?{{5:2}}\nYoksa kestirmek mi..."
+    },
+    {
+      "label": "RetMSG_Orud_01",
+      "en": "{{3:1:0010}}Hmm... {{5:0}}Should I bravely face these\nmonsters, or should I run away as fast as\nI can?{{5:1}} A troubling dilemma...{{5:1}}\nI shall run away as fast as I can.{{5:1}}\nBut I shall do so bravely!",
+      "tr": "{{3:1:0010}}Hım... {{5:0}}Bu canavarların karşısına\ncesurca mı dikilsem yoksa arkama\nbakmadan mı kaçsam?{{5:1}} Zorlu bir ikilem...{{5:1}}\nArkama bakmadan kaçacağım.{{5:1}}\nAma bunu cesurca yapacağım!"
+    },
+    {
+      "label": "RetMSG_Orud_01_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}}\nTo boldly fight, or to boldly run?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nCesurca dövüşmek mi, cesurca kaçmak mı?"
+    },
+    {
+      "label": "RetMSG_Orud_02",
+      "en": "{{3:1:0010}}Hmm...{{5:0}} Can I wrangle myself a\n{{0:3:0000}}fireproof elixir{{0:3:FFFF}}?{{5:1}} A troubling dilemma...\n\nEven if I can't get a {{0:3:0000}}fireproof elixir{{0:3:FFFF}},\nI guess I could always use a\n{{0:3:0000}}fireproof lizard {{0:3:FFFF}}and monster parts to...",
+      "tr": "{{3:1:0010}}Hım...{{5:0}} Kendime bir {{0:3:0000}}yanmaz iksir{{0:3:FFFF}}\nbulabilir miyim?{{5:1}} Zorlu bir ikilem...\n\n{{0:3:0000}}Yanmaz iksir{{0:3:FFFF}} bulamasam bile her zaman\nbir {{0:3:0000}}yanmaz kertenkele{{0:3:FFFF}} ve canavar\nparçalarıyla..."
+    },
+    {
+      "label": "RetMSG_Orud_02_1",
+      "en": "{{3:1:0010}}My next big life question...{{5:2}}\nIs a {{0:3:0000}}fireproof elixir {{0:3:FFFF}}within my grasp?!",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat sorum...{{5:2}}\n{{0:3:0000}}Yanmaz iksir{{0:3:FFFF}} bulmak elimde mi?!"
+    },
+    {
+      "label": "RetMSG_Orud_03",
+      "en": "{{3:1:0010}}Hmm...{{5:0}} Should I travel by horseback or\ncontinue on foot?{{5:1}} A troubling dilemma...\n\nMoreover, if I continue on foot, do I start\nwith my left foot or my right foot?{{5:1}}\nA less troubling dilemma...",
+      "tr": "{{3:1:0010}}Hım...{{5:0}} At sırtında mı gitsem yoksa\nyürüyerek mi devam etsem?{{5:1}} Zorlu bir\nikilem...\nÜstelik yürüyerek devam edersem sol\nayağımla mı başlayayım sağ ayağımla mı?{{5:1}}\nDaha az zorlu bir ikilem..."
+    },
+    {
+      "label": "RetMSG_Orud_03_1",
+      "en": "{{3:1:0010}}My next big life decision...{{5:2}} To save\nthe horse, or to save my feet?",
+      "tr": "{{3:1:0010}}Sıradaki büyük hayat kararım...{{5:2}}\nAtı mı yormayayım, ayaklarımı mı?"
+    },
+    {
+      "label": "RetMSG_Orud_04",
+      "en": "{{3:1:0010}}Hmm...{{5:0}} Should I head west or east?{{5:1}}\nA troubling dilemma... Wait a moment...{{5:0}}\n\nI just remembered I have no sense of\ndirection, so it doesn't matter which\nway I go.",
+      "tr": "{{3:1:0010}}Hım...{{5:0}} Batıya mı gitsem doğuya mı?{{5:1}}\nZorlu bir ikilem... Bir dakika...{{5:0}}\n\nYön duygum olmadığını az önce\nhatırladım, yani hangi yöne gittiğimin\nönemi yok."
+    },
+    {
+      "label": "RetMSG_Orud_04_1",
+      "en": "{{3:1:0010}}There's no decision to be made here.\n{{5:2}}East or west—it's all the same to me!",
+      "tr": "{{3:1:0010}}Burada verilecek bir karar yok.\n{{5:2}}Doğu ya da batı, bana hepsi aynı!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}There are so many troubling things in a\nbleak world such as this.{{5:1}} They only seem\nto cease when I take a break.",
+      "tr": "{{3:1:0002}}Böyle kasvetli bir dünyada o kadar çok\ndert var ki.{{5:1}} Sadece mola verdiğimde\ndiniyorlar sanki."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0004}}Listening to falling rain is the only thing\nin this world that isn't troubling to me.{{5:1}}\nCould you come back when it's over?",
+      "tr": "{{3:1:0004}}Yağmur sesini dinlemek bu dünyada bana\ndert olmayan tek şey.{{5:1}} Yağmur bitince\ngelir misin?"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0002}}A man whose brooding visage weighs\nheavy with countless troubled thoughts...{{5:1}}\nor a man who looks dashing in the rain...\nI wonder which one the ladies prefer.",
+      "tr": "{{3:1:0002}}Sayısız dertle ağırlaşmış düşünceli bir\nyüz mü...{{5:1}} yoksa yağmurda yakışıklı\nduran bir adam mı...\nHanımlar hangisini tercih eder acaba."
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage001.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "Greetings and saturations!",
+      "tr": "Renkli ve canlı günler dilerim!"
+    },
+    {
+      "label": "0001",
+      "en": "Yes, dye!",
+      "tr": "Evet, boyayalım!"
+    },
+    {
+      "label": "0002",
+      "en": "Wear clothes.",
+      "tr": "Kıyafet giy."
+    },
+    {
+      "label": "0003",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0004",
+      "en": "OK!",
+      "tr": "Tamam!"
+    },
+    {
+      "label": "0005",
+      "en": "Choose again.",
+      "tr": "Tekrar seç."
+    },
+    {
+      "label": "0006",
+      "en": "Actually, never mind.",
+      "tr": "Aslında vazgeçtim."
+    },
+    {
+      "label": "0007",
+      "en": "Let's do it!",
+      "tr": "Hadi yapalım!"
+    },
+    {
+      "label": "0008",
+      "en": "Tell me more.",
+      "tr": "Biraz daha anlat."
+    },
+    {
+      "label": "0009",
+      "en": "Choose a color.",
+      "tr": "Bir renk seç."
+    },
+    {
+      "label": "0010",
+      "en": "Change clothes.",
+      "tr": "Kıyafet değiştir."
+    },
+    {
+      "label": "0011",
+      "en": "Quit.",
+      "tr": "Çık."
+    },
+    {
+      "label": "0012",
+      "en": "Back to the original.",
+      "tr": "Eski rengine döndür."
+    },
+    {
+      "label": "0013",
+      "en": "Use these clothes.",
+      "tr": "Bu kıyafetleri kullan."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0709}}Welcome! If you were looking to add\nsome color to your wardrobe, you found\nthe right place! {{5:0}}Hue do you do?",
+      "tr": "{{3:1:0709}}Hoş geldin! Gardırobuna biraz renk katmak\nistiyorsan tam yerine düştün! {{5:0}}Hayat nasıl,\nrenkler yerinde mi?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B06}}Oh, no, no, no, no, no.{{5:1}} I'm sorry, but you\ndon't have {{0:3:0000}}20 rupees{{0:3:FFFF}}.\n\n{{3:1:0601}}Come on back some other time.",
+      "tr": "{{3:1:0B06}}Ah, hayır, hayır, hayır, olmaz.{{5:1}} Kusura bakma\nama üstünde {{0:3:0000}}20 rupi{{0:3:FFFF}} yok.\n\n{{3:1:0601}}Başka bir zaman yine uğra."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B01}}OK then,{{5:0}} that'll be {{0:3:0000}}20 rupees{{0:3:FFFF}}!{{1:4:040005000001}}",
+      "tr": "{{3:1:0B01}}Pekala öyleyse,{{5:0}} borcun {{0:3:0000}}20 rupi{{0:3:FFFF}}!{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B06}}Oh, no, no, no, no, no. {{5:0}}You don't even\nhave any {{0:3:0200}}dye ingredients{{0:3:FFFF}}!\n\n{{3:1:0001}}Come back later and we'll set you up.",
+      "tr": "{{3:1:0B06}}Ah, hayır, hayır, hayır, olmaz. {{5:0}}Yanında hiç\n{{0:3:0200}}boya malzemesi{{0:3:FFFF}} bile yok!\n\n{{3:1:0001}}Sonra yine gel de seni bir güzel donatalım."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0709}}Come 'round again! Every day is a good\nday to dye!",
+      "tr": "{{3:1:0709}}Yine bekleriz! Boyanmak için her gün\nharika bir gündür!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Wonderful. {{5:0}}Now go wait up there.{{5:0}}\nI'll just be a minute.",
+      "tr": "{{3:1:0000}}Şahane. {{5:0}}Şimdi çıkıp yukarıda bekle.{{5:0}}\nBir dakikaya geliyorum."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:070A}}Yeehoo!{{5:0}} We made something very special\nhere if I do say so myself!",
+      "tr": "{{3:1:070A}}Yihuu!{{5:0}} Kendi payıma söylüyorum, burada\nçok özel bir sanat eseri çıkardık ortaya!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} I'm pretty sure that's \nfrom the {{0:3:0200}}research lab{{0:3:FFFF}}, no?\n\n{{3:1:0709}}I wonder what that ol' {{0:3:0200}}director {{0:3:FFFF}}is up to\nthese days!\n\n{{3:1:0800}}I've always thought that director was real\nsketchy if you ask me! {{5:0}}Suspicious outfits!",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}} Yanılmıyorsam {{0:3:0200}}araştırma\nlaboratuvarından{{0:3:FFFF}} geliyor, değil mi?\n\n{{3:1:0709}}Acaba o ihtiyar {{0:3:0200}}müdür{{0:3:FFFF}} bugünlerde ne işler\nçeviriyor!\n\n{{3:1:0800}}Bana sorarsan o müdür hep çok tekinsiz\nbiriydi zaten! {{5:0}}Kıyafetleri bile şüpheli!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}That {{0:3:0200}}blue flame{{0:3:FFFF}}... {{5:0}}That belongs to the\n{{0:3:0200}}director {{0:3:FFFF}}at the {{0:3:0200}}research lab{{0:3:FFFF}}, right?\n\n{{3:1:0B00}}What is that weirdo up to these days?",
+      "tr": "{{3:1:0000}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}... {{5:0}}{{0:3:0200}}Araştırma laboratuvarındaki{{0:3:FFFF}}\n{{0:3:0200}}müdüre{{0:3:FFFF}} ait, değil mi?\n\n{{3:1:0B00}}O tuhaf tip bugünlerde ne peşinde acaba?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Which dye color would you like?",
+      "tr": "{{3:1:0000}}Hangi boya rengini istersin?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0709}}Come back again. Every day is a good\nday to dye!",
+      "tr": "{{3:1:0709}}Yine bekleriz. Boyanmak için her gün\nharika bir gündür!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}If you have any {{0:3:0200}}dye ingredients{{0:3:FFFF}}, it's\n{{0:3:0000}}20 rupees{{0:3:FFFF}} to dye an item...{{5:0}} That includes\nour service charge, of course.\n{{3:1:070A}}Let's get going and dye your getup to\nthe color of your choosing!{{1:5:0700080003000002}}",
+      "tr": "{{3:1:0004}}Yanında {{0:3:0200}}boya malzemesi{{0:3:FFFF}} varsa boyama\nişlemi {{0:3:0000}}20 rupi{{0:3:FFFF}} tutuyor...{{5:0}} Elbette buna\nhizmet bedelimiz de dahil.\n{{3:1:070A}}Hadi başlayalım da üstünü başını dilediğin\nrenge boyayalım!{{1:5:0700080003000002}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0704}}Here we go! For {{0:3:0000}}20 rupees {{0:3:FFFF}}total, I'll\ndye your {{0:3:0200}}clothes{{0:3:FFFF}} here to the color of\nyour choosing! \nOr would you like to get back to square\none and change your clothes back to\ntheir original color?{{1:6:010008000C0003000003}}",
+      "tr": "{{3:1:0704}}İşte başlıyoruz! Toplam {{0:3:0000}}20 rupiye{{0:3:FFFF}} üzerindeki\n{{0:3:0200}}kıyafetleri{{0:3:FFFF}} dilediğin renge boyarım!\n\nYoksa en başa dönüp kıyafetlerini ilk\nrengine geri mi çevirmek istersin?{{1:6:010008000C0003000003}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}All right, choose your {{0:3:0200}}dye color {{0:3:FFFF}}{{5:0}}or go\nahead and {{0:3:0200}}change clothes{{0:3:FFFF}}!{{1:5:09000A0006000002}}",
+      "tr": "{{3:1:0000}}Pekala, {{0:3:0200}}boya rengini{{0:3:FFFF}} seç {{5:0}}ya da buyur\n{{0:3:0200}}kıyafetini değiştir{{0:3:FFFF}}!{{1:5:09000A0006000002}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0506}}I love the fact that someone so young is\nso interested in our unique {{0:3:0200}}Hateno dyes{{0:3:FFFF}}.\n\n{{3:1:0601}}It is indeed part of my duty to keep the\nyoung people from losing their interest\nin the tradition...{{5:0}}\n{{3:1:0700}}Let me give you all the colorful details of\nhow the magic works!",
+      "tr": "{{3:1:0506}}Bu kadar genç birinin eşsiz {{0:3:0200}}Hateno boyalarımıza{{0:3:FFFF}}\nböylesine ilgi duymasına bayıldım.\n\n{{3:1:0601}}Gençlerin bu geleneğe olan ilgisini canlı\ntutmak elbette benim görevlerimden biri...{{5:0}}\n\n{{3:1:0700}}Gel sana bu büyünün nasıl işlediğini tüm\nrenkli ayrıntılarıyla anlatayım!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0700}}Wow! {{5:0}}Absolutely chromatic!",
+      "tr": "{{3:1:0700}}Vay canına! {{5:0}}Tepeden tırnağa kromatik!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0700}}By the tints!{{5:0}} We hardly ever get this\ncolor to come out!",
+      "tr": "{{3:1:0700}}Tonlar aşkına!{{5:0}} Bu rengi tutturmak her\nzaman nasip olmaz!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0700}}Yeehoo! What a wonderful tone that is!\n{{5:0}}I might try that out on one of my outfits!",
+      "tr": "{{3:1:0700}}Yihuu! Ne muazzam bir ton oldu bu böyle!\n{{5:0}}Kendi kıyafetlerimden birinde denesem mi acaba!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Do you find this palette-able?{{5:0}} If you'd\nlike to do a redye, just let me know!",
+      "tr": "{{3:1:0000}}Bu palet zevkine hitap etti mi?{{5:0}} Yeniden\nboyatmak istersen söylemen yeter!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}{{0:3:0200}}Hateno dyeing {{0:3:FFFF}}is a traditional craft of\nHateno Village. In days past, we'd\nuse our own prepared {{0:3:0200}}dye ingredients{{0:3:FFFF}}.\n{{3:1:0900}}But these days, there are so many\n{{0:3:0200}}monsters{{0:3:FFFF}} about, that it's difficult for\nus to gather {{0:3:0200}}ingredients{{0:3:FFFF}}... \n{{3:1:0601}}That's why we switched to the customer\nbringing us the {{0:3:0200}}dye ingredients{{0:3:FFFF}}, and in\nreturn, we have a small service charge.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Hateno boyacılığı{{0:3:FFFF}}, Hateno Köyü'nün geleneksel\nzanaatıdır. Eskiden kendi hazırladığımız\n{{0:3:0200}}boya malzemelerini{{0:3:FFFF}} kullanırdık.\n{{3:1:0900}}Fakat bugünlerde ortalıkta o kadar çok\n{{0:3:0200}}canavar{{0:3:FFFF}} var ki dışarı çıkıp {{0:3:0200}}malzeme{{0:3:FFFF}}\ntoplamamız çok güçleşti...\n{{3:1:0601}}Bu yüzden {{0:3:0200}}boya malzemelerini{{0:3:FFFF}} müşterinin\ngetirdiği bir düzene geçtik; karşılığında da\nküçük bir hizmet bedeli alıyoruz."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}All right! Choose your {{0:3:0200}}dye color {{0:3:FFFF}}wisely!{{5:0}}\nOr do you want to change clothes again?{{1:5:09000A0006000002}}",
+      "tr": "{{3:1:0000}}Pekala! {{0:3:0200}}Boya rengini{{0:3:FFFF}} akıllıca seç!{{5:0}}\nYoksa kıyafetini tekrar mı değiştireceksin?{{1:5:09000A0006000002}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:000B}}Thanks for the business!",
+      "tr": "{{3:1:000B}}Bizi tercih ettiğin için teşekkürler!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0B00}}You're wearing some clothes you {{0:3:0200}}actually\ncan't dye{{0:3:FFFF}}!{{5:0}} Is that OK?{{1:4:04000A000001}}",
+      "tr": "{{3:1:0B00}}Üzerinde {{0:3:0200}}aslında boyanamayan{{0:3:FFFF}} bazı kıyafetler\nvar!{{5:0}} Senin için sorun olur mu?{{1:4:04000A000001}}"
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0B00}}Only {{0:3:0200}}the clothes you're wearing that can\nbe dyed{{0:3:FFFF}} will change color!{{5:0}} Are you sure\nyou wanna go with this outfit?{{1:4:04000A000001}}",
+      "tr": "{{3:1:0B00}}Yalnızca {{0:3:0200}}üzerindeki boyanabilen kıyafetler{{0:3:FFFF}}\nrenk değiştirecek!{{5:0}} Bu takımla devam etmek\nistediğine emin misin?{{1:4:04000A000001}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0900}}Oh, we can't dye {{0:3:0200}}those clothes{{0:3:FFFF}}.\nIt's a fabric thing. {{5:0}}Wanna change?{{1:4:0A0006000001}}",
+      "tr": "{{3:1:0900}}Ah, {{0:3:0200}}bu kıyafetleri{{0:3:FFFF}} boyayamıyoruz.\nKumaşıyla alakalı bir durum. {{5:0}}Değiştirecek misin?{{1:4:0A0006000001}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0B06}}Hrm... You don't have any {{0:3:0200}}clothes that\ncan be dyed{{0:3:FFFF}}! {{3:1:0601}}Come back after you\ndevelop your wardrobe a bit.",
+      "tr": "{{3:1:0B06}}Hım... Yanında {{0:3:0200}}boyanabilen hiçbir kıyafet{{0:3:FFFF}}\nyok! {{3:1:0601}}Gardırobunu biraz zenginleştirdikten\nsonra tekrar uğra."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0900}}Hmm... You don't quite have enough\ningredients to dye to that color.{{5:0}} Sorry!",
+      "tr": "{{3:1:0900}}Hım... O renge boyamak için yeterli\nmalzemen yok ne yazık ki.{{5:0}} Kusura bakma!"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Choose {{0:3:0000}}five{{0:3:FFFF}} ingredients you'd like to use\nin your dye!",
+      "tr": "{{3:1:0000}}Boyanda kullanmak istediğin {{0:3:0000}}beş{{0:3:FFFF}} malzemeyi\nseç bakalım!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0601}}Did you want to try another color?{{5:0}} Or do\nyou want to stop here?{{1:4:05000B000001}}",
+      "tr": "{{3:1:0601}}Başka bir renk mi denemek istedin?{{5:0}} Yoksa\nburada bırakalım mı?{{1:4:05000B000001}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0004}}Sometimes it's necessary to reset\neverything! Throw it all out the window!\n\nLet's go right back to the way things\nwere, shall we?{{5:0}} Simpler times.\n\nThe clothes you're wearing now...are\nthose the ones we'll be changing? Or do\nyou need to change into something else?{{1:5:0D000A0006000002}}",
+      "tr": "{{3:1:0004}}Bazen her şeyi sıfırlamak gerekir! Hepsini\npencereden dışarı fırlat gitsin!\n\nHer şeyi eski haline döndürelim, ne dersin?{{5:0}}\nO sade günlere.\n\nŞu an üzerindeki kıyafetler... bunların mı\nrengini çıkaracağız? Yoksa üstüne başka\nbir şey mi giyeceksin?{{1:5:0D000A0006000002}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}So will it be the clothes you're wearing\nnow? Or do you need to change?{{1:5:0D000A0006000002}}",
+      "tr": "{{3:1:0000}}Şu an üzerindeki kıyafetler mi olacak?\nYoksa üstünü değiştirmen mi gerekiyor?{{1:5:0D000A0006000002}}"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0B06}}What do you know, you don't even have\nany {{0:3:0200}}dyed clothes{{0:3:FFFF}}! {{3:1:0601}}Let's get some color\ngoing here!",
+      "tr": "{{3:1:0B06}}İşe bak, sende hiç {{0:3:0200}}boyalı kıyafet{{0:3:FFFF}} bile\nyokmuş! {{3:1:0601}}Gel şuraya biraz renk katalım!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0B06}}All right, let's reset everything! OK?{{1:4:040003000001}}",
+      "tr": "{{3:1:0B06}}Pekala, her şeyi eski haline döndürüyoruz!\nTamam mı?{{1:4:040003000001}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:000B}}Well this isn't so bad!\n\n\n{{3:1:0601}}If you have need of my services at any\npoint,{{5:0}} don't hesitate to call on me!",
+      "tr": "{{3:1:000B}}Eh, böyle de hiç fena olmadı!\n\n\n{{3:1:0601}}Ne zaman hizmetime ihtiyaç duyarsan{{5:0}}\nçekinmeden uğrayabilirsin!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0606}}Hrm? {{5:0}}But the clothes you're wearing\nhaven't been dyed yet!\n\n{{3:1:0001}}Change your clothes or forget about it.\n{{5:0}}Your choice!{{1:4:0A000B000001}}",
+      "tr": "{{3:1:0606}}Hım? {{5:0}}Ama üzerindeki kıyafetler henüz\nboyanmamış ki!\n\n{{3:1:0001}}Ya kıyafetini değiştir ya da boş ver gitsin.\n{{5:0}}Seçim senin!{{1:4:0A000B000001}}"
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0704}}Now! {{5:0}}I'll dye your clothes to the color\nof your choosing for {{0:3:0000}}20 rupees{{0:3:FFFF}}. That\nincludes all consulting fees!{{1:5:0700080003000002}}",
+      "tr": "{{3:1:0704}}Şimdi! {{5:0}}{{0:3:0000}}20 rupiye{{0:3:FFFF}} kıyafetlerini seçtiğin\nrenge boyayacağım. Tüm danışmanlık\nücretleri de fiyata dahil!{{1:5:0700080003000002}}"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0000}}I can also {{0:3:0200}}remove color{{0:3:FFFF}} from dyed\nfabric so your clothes will be restored to\ntheir original, if not drab, luster.",
+      "tr": "{{3:1:0000}}Ayrıca boyalı kumaştan {{0:3:0200}}rengi söküp{{0:3:FFFF}}\nkıyafetlerini biraz soluk da olsa ilk günkü\ndoğal parlaklığına kavuşturabilirim."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0000}}Welcome to {{0:3:0200}}Kochi Dye Shop{{0:3:FFFF}}, where we\nlive to dye!",
+      "tr": "{{3:1:0000}}Boyamak için yaşadığımız {{0:3:0200}}Kochi Boya Dükkanı'na{{0:3:FFFF}}\nhoş geldin!"
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0700}}And the total price is {{5:0}}just {{0:3:0000}}20 rupees{{0:3:FFFF}}!{{5:2}}\nSo now...",
+      "tr": "{{3:1:0700}}Toplam ücreti de {{5:0}}yalnızca {{0:3:0000}}20 rupi{{0:3:FFFF}}!{{5:2}}\nÖyleyse şimdi..."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0900}}Hrm...I think nature's dye is pretty much\nas intended. Not much to do about that.\n\nPut some clothes on and we'll talk!{{1:4:020006000001}}",
+      "tr": "{{3:1:0900}}Hım... Doğanın kendi rengi zaten olması\ngerektiği gibi. Ona yapabileceğim pek bir\nşey yok.\nÜstüne bir şeyler giy de öyle konuşalım!{{1:4:020006000001}}"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0000}}These rainy days remind me of the most\nromantic date I ever went on.\n\nThere we were, standing in the soaking\nrain, and I got down on one knee to\npropose. {{5:1}}Couldn't have timed it better!",
+      "tr": "{{3:1:0000}}Böyle yağmurlu günler bana hayatımın en\nromantik buluşmasını hatırlatıyor.\n\nSağanak yağmurun altında sırılsıklam\ndikiliyorduk; tek dizimin üstüne çöküp evlenme\nteklif ettim. {{5:1}}Zamanlaması daha iyi olamazdı!"
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0709}}Hee har ha! {{5:0}}If you're not a pigment of\nmy imagination, you must be a customer!",
+      "tr": "{{3:1:0709}}Hahahaha! {{5:0}}Gözümün önünde çakan bir renk\nyansıması değilsen kesin müşterisin!"
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0000}}All right now... Hold your breath!",
+      "tr": "{{3:1:0000}}Pekala şimdi... Nefesini tut!"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}All right now... Stay like that and don't\nmove a muscle!",
+      "tr": "{{3:1:0000}}Pekala şimdi... Olduğun gibi kal ve kılını\nbile kıpırdatma!"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0000}}All right now...hold on to your britches!",
+      "tr": "{{3:1:0000}}Pekala şimdi... sıkı tutun bakalım!"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}Hue we go!",
+      "tr": "{{3:1:0000}}Renk şöleni başlıyor!"
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0004}}It's the Hateno tradition to dye a\nperson's {{0:3:0000}}whole outfit{{0:3:FFFF}}, from head to toe,\nall at once!",
+      "tr": "{{3:1:0004}}Kişinin tepeden tırnağa {{0:3:0000}}tüm takımını{{0:3:FFFF}} tek\nseferde boyamak Hateno geleneğidir!"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0006}}Get ready! Because we are going to dye{{5:0}}\nall the {{0:3:0000}}clothes you're wearing{{0:3:FFFF}} at once!",
+      "tr": "{{3:1:0006}}Hazırlan! Çünkü {{0:3:0000}}üzerindeki tüm kıyafetleri{{0:3:FFFF}}{{5:0}}\ntek seferde boyayacağız!"
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0009}}Another great day to dye that {{0:3:0000}}whole\noutfit{{0:3:FFFF}} all at once!",
+      "tr": "{{3:1:0009}}O {{0:3:0000}}tüm takımı{{0:3:FFFF}} tek seferde boyamak için\nyine harika bir gün!"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:000A}}It's time to tint! Another day to dye that\n{{0:3:0000}}whole outfit {{0:3:FFFF}}all at once!",
+      "tr": "{{3:1:000A}}Renk katma vakti! O {{0:3:0000}}tüm takımı{{0:3:FFFF}} tek seferde\nboyamak için yeni bir gün!"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0000}}And?! {{5:0}}How is it?",
+      "tr": "{{3:1:0000}}Eee?! {{5:0}}Nasıl olmuş?"
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0000}}You look great!",
+      "tr": "{{3:1:0000}}Harika görünüyorsun!"
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0000}}You look dashing!",
+      "tr": "{{3:1:0000}}Çok göz alıcı görünüyorsun!"
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0000}}It's downright miraculous what a\ndifference a new set of duds makes.{{5:1}}\nYou're looking very chic!",
+      "tr": "{{3:1:0000}}Yeni bir kıyafet takımının yarattığı fark\nresmen mucize gibi.{{5:1}}\nÇok şık görünüyorsun!"
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0000}}Let's get this right on our first dye!",
+      "tr": "{{3:1:0000}}Hadi ilk boyamada tam isabet tutturalım!"
+    }
+  ]
+}

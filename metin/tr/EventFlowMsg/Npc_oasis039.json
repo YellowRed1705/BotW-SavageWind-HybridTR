@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/Npc_oasis039.msbt",
+  "entries": [
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Hey, hey, hey!!{{0:2:6400}}\n\n\nOnly someone who has proven\nthemselves may touch that ancient item!\n\nDon't for a moment think you can just\nwalk up and touch it anytime you like!\nIt's not for you!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}Hey, hey, hey!!{{0:2:6400}}\n\n\nO kadim eşyaya yalnızca kendini\nkanıtlamış biri dokunabilir!\n\nÖylece gelip canın istediğinde\ndokunabileceğini sanma!\nO sana göre değil!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Hey, hey!{{5:0}} Hey, hey, hey!{{5:1}} Hey!!!{{0:2:6400}}\n\n\nThat item is only for those who have\nproven themselves in the {{0:3:0200}}sand-seal\nraces{{0:3:FFFF}}! {{5:0}}Hands off!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}Hey, hey!{{5:0}} Hey, hey, hey!{{5:1}} Hey!!!{{0:2:6400}}\n\n\nO eşya sadece {{0:3:0200}}Kum Foku yarışlarında{{0:3:FFFF}}\nkendini kanıtlayanlar içindir! {{5:0}}\nÇek ellerini!"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Hey, hey! Hey, hey! {{0:2:6400}}\n\n\nThat {{0:3:0200}}sand-seal race{{0:3:FFFF}} trophy is obviously\nonly for those who've proven themselves\nworthy!\nCool it with the grabby grabby!",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}Hey, hey! Hey, hey! {{0:2:6400}}\n\n\nO {{0:3:0200}}Kum Foku yarışı{{0:3:FFFF}} kupası elbette\nsadece layık olduğunu kanıtlayanlara\naittir!\nEllerine hakim ol bakalım!"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0800}}Is that any way to treat a fragile old\nwoman!",
+      "tr": "{{3:1:0800}}Yaşlı, narin bir kadına böyle mi\ndavranılır!"
+    }
+  ]
+}

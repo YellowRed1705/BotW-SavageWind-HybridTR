@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Remains_Fancier.msbt",
+  "entries": [
+    {
+      "label": "QL_Remains_Fancier_Name",
+      "en": "Guardian Slideshow",
+      "tr": "Muhafız Gösterisi"
+    },
+    {
+      "label": "QL_Remains_Fancier_Desc",
+      "en": "Loone, lover of all things ancient, can't bear to\npart with her precious orb, Roscoe. Although,\nif you could somehow show her images of\n{{0:3:0000}}three types of Guardians{{0:3:FFFF}}, she may change\nher tune.\n\nFigure out some way to safely show her what\nthe different Guardians look like. The three \ninclude small Guardians, flying Guardians, \nand Guardians that walk around.",
+      "tr": "Kadim her şeye hayran olan Loone, değerli\nküresi Roscoe'dan ayrılmaya bir türlü razı\nolmuyor. Ama ona {{0:3:0000}}üç farklı türde\nMuhafızın{{0:3:FFFF}} görüntülerini gösterebilirsen belki\nfikri değişebilir.\n\nFarklı Muhafızların neye benzediğini ona\ngüvenle göstermenin bir yolunu bul.\nBu üç tür; küçük Muhafızlar, uçan Muhafızlar\nve yürüyen Muhafızlar."
+    },
+    {
+      "label": "QL_Remains_Fancier_Step1",
+      "en": "Loone, lover of all things ancient, relinquished\nher orb once you showed her pictures of the\nthree types of Guardians.\n\nYou've decided to go place it in the {{0:3:0000}}pedestal{{0:3:FFFF}}.",
+      "tr": "Kadim her şeye hayran olan Loone, ona üç tür\nMuhafızın fotoğrafını gösterdiğinde küresinden\nvazgeçti.\n\nKüreyi {{0:3:0000}}kaideye{{0:3:FFFF}} yerleştirmeye karar verdin."
+    },
+    {
+      "label": "QL_Remains_Fancier_Finish",
+      "en": "Loone, lover of all things ancient, relinquished\nher orb once you showed her pictures of the\nthree types of Guardians.\n\nWhen you placed the orb into the pedestal,\nan ancient shrine appeared!",
+      "tr": "Kadim her şeye hayran olan Loone, ona üç tür\nMuhafızın fotoğrafını gösterdiğinde küresinden\nvazgeçti.\n\nKüreyi kaideye yerleştirdiğinde kadim bir\ntapınak ortaya çıktı!"
+    }
+  ]
+}

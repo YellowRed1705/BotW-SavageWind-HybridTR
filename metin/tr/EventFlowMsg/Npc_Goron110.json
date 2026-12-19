@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_Goron110.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0700}}Oh! You! You're the one who helped my\nlittle brother!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0700}}Aa! Sensin! Küçük kardeşime yardım\neden kişi sensin!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Your brother?",
+      "tr": "Kardeşin mi?"
+    },
+    {
+      "label": "0001",
+      "en": "How's the shoulder?",
+      "tr": "Omzun nasıl oldu?"
+    },
+    {
+      "label": "0002",
+      "en": "You're welcome.",
+      "tr": "Rica ederim."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}Even though we all thought it was just\na child's fairy tale, my brother actually\ndug up the {{0:3:0000}}secret of the hero{{0:3:FFFF}}.\n{{3:1:0700}}Now he's so into digging, he'll pretty\nmuch dig anywhere, anytime.\n\nI'm proud, but I'm also his big brother.\nI can't let him beat me! I'll have to stop\nskippin' leg day and train harder!\n{{3:1:0B00}}As a fellow Goron, of course I'm\nthrilled about it...\n\n{{3:1:0900}}But as a brother, I'm mostly just worried\nour house is gonna get all dug up\nbetween the two of us...",
+      "tr": "{{3:1:0000}}Hepimiz onu bir çocuk masalı sanıyorduk\nama kardeşim gerçekten de {{0:3:0000}}kahramanın\nsırrı{{0:3:FFFF}} denen şeyi kazıp çıkardı.\n{{3:1:0700}}Şimdi kazmaya öyle bir sardı ki nerede,\nne zaman olsa kazmaya hazır.\n\nOnunla gurur duyuyorum ama ben de\nağabeyiyim. Bana fark atmasına izin\nveremem! Bacak idmanını aksatmayacağım!\n{{3:1:0B00}}Bir Goron olarak elbette bu duruma\nçok seviniyorum...\n\n{{3:1:0900}}Ama bir ağabey olarak en büyük korkum,\nikimiz birden kazarken evin altını üstüne\ngetirmemiz..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0B01}}My shoulder? Huh?{{5:1}}\n...Ah! That's right!\n\n{{3:1:0000}}Well, the shock of seeing the {{0:3:0000}}secret of\nthe hero{{0:3:FFFF}} dug up totally cured me!\n\n{{3:1:0700}}The{{0:3:0000}} secret of the hero {{0:3:FFFF}}is amazing!\nUnbelievable!{{0:3:0000}}{{0:3:FFFF}}\n\n{{0:2:5000}}{{3:1:0000}}Although, it looks just like the shrine we have\nnear the city...{{0:2:6400}}",
+      "tr": "{{3:1:0B01}}Omzum mu? Ha?{{5:1}}\n...Aa! Doğru ya!\n\n{{3:1:0000}}Vallahi {{0:3:0000}}kahramanın sırrı{{0:3:FFFF}} gün yüzüne\nçıkınca yaşadığım şokla tamamen iyileştim!\n\n{{3:1:0700}}{{0:3:0000}}Kahramanın sırrı{{0:3:FFFF}} tek kelimeyle müthiş!\nİnanılmaz!{{0:3:0000}}{{0:3:FFFF}}\n\n{{0:2:5000}}{{3:1:0000}}Gerçi şehrin yakınındaki tapınağın tıpatıp\naynısına benziyor...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}I'll never forget the debt I owe you for\nall this, brother. Not in my entire life!\n\nWe'll pass down stories about it.\nNot just of the {{0:3:0000}}secret of the hero{{0:3:FFFF}},\nbut of you too!",
+      "tr": "{{3:1:0000}}Tüm bunlar için sana olan minnet borcumu\nasla unutmayacağım kardeşim. Ömrüm boyunca!\n\nBunu nesilden nesile anlatacağız.\nSadece {{0:3:0000}}kahramanın sırrı{{0:3:FFFF}} efsanesini değil,\nseni de anlatacağız!"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0900}}I'm happy to see my little brother so\nmotivated and all, but...\n\nI'm worried he's gonna end up digging\nthe house to pieces!",
+      "tr": "{{3:1:0900}}Küçük kardeşimi böyle hevesli görmek\nbeni mutlu ediyor etmesine ama...\n\nKorkarım sonunda evi kazıp paramparça\nedecek!"
+    },
+    {
+      "label": "Talk30",
+      "en": "Hrnghhh... Grrrghh...",
+      "tr": "Hrnghhh... Grrrghh..."
+    },
+    {
+      "label": "Near00",
+      "en": "Hrnghhh...",
+      "tr": "Hrnghhh..."
+    }
+  ]
+}

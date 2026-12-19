@@ -1,0 +1,320 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis008.msbt",
+  "entries": [
+    {
+      "label": "Npc_SmallOasis008_001",
+      "en": "{{3:1:0004}}I thought I'd find some troubled\nmerchants around here and trade with\nthem...\nBut for some reason, I just can't take my\neyes off that {{0:3:0200}}Divine Beast{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Buralarda darda kalmış birkaç tüccar\nbulup ticaret yaparım sanmıştım...\n\nAma nedendir bilmem, gözümü şu\n{{0:3:0200}}İlahi Canavar'dan{{0:3:FFFF}} alamıyorum."
+    },
+    {
+      "label": "Npc_SmallOasis008_006",
+      "en": "{{3:1:0000}}Oh, my, it's you...{{5:2}}\nYou came back?{{5:2}}",
+      "tr": "{{3:1:0000}}Ay, canım, sen misin...{{5:2}}\nGeri mi döndün?{{5:2}}"
+    },
+    {
+      "label": "Npc_SmallOasis008_007",
+      "en": "{{3:1:0004}}Teehee...{{5:2}}\nI knew you'd come back.",
+      "tr": "{{3:1:0004}}Hihi...{{5:2}}\nDöneceğini biliyordum."
+    },
+    {
+      "label": "Near_00",
+      "en": "It's a little hot...",
+      "tr": "Hava biraz sıcak..."
+    },
+    {
+      "label": "Near_01",
+      "en": "It's a bit chilly...",
+      "tr": "Hava biraz serin..."
+    },
+    {
+      "label": "Near_02",
+      "en": "This view is the best...",
+      "tr": "Bu manzara harika..."
+    },
+    {
+      "label": "Near_03",
+      "en": "It's moved, huh?",
+      "tr": "Yer değiştirmiş, ha?"
+    },
+    {
+      "label": "Near_04",
+      "en": "I wonder if it'll come back.",
+      "tr": "Geri döner mi acaba."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B00}}You know...\n\n\nIt was a bit of effort on my part to pick\nout just the right clothes for you. To see\nyou out of that outfit now...\n{{3:1:0000}}Would you like to change back into your\nGerudo clothing?{{1:4:070008000001}}",
+      "tr": "{{3:1:0B00}}Biliyor musun...\n\n\nSana en yakışacak kıyafetleri seçmek\niçin epey uğraşmıştım. Şimdi seni o\nkıyafetin dışında görmek...\n{{3:1:0000}}Tekrar Gerudo kıyafetlerini giymek\nister misin?{{1:4:070008000001}}"
+    },
+    {
+      "label": "0007",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0008",
+      "en": "No, thank you.",
+      "tr": "Hayır, teşekkürler."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}I knew it. You look adorable! Absolutely\nadorable!",
+      "tr": "{{3:1:0000}}Biliyordum. Çok şirin görünüyorsun!\nKesinlikle çok şirin!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0708}}...Just so adorable.{{5:2}}\n\n\n{{3:1:0000}}Teehee. Anyway, sav'orq!",
+      "tr": "{{3:1:0708}}...Gerçekten çok şirin.{{5:2}}\n\n\n{{3:1:0000}}Hihi. Neyse, sav'orq!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B00}}Really? That's too bad.{{5:2}} When you were\nwearing those clothes, you just looked\nso seriously cute...",
+      "tr": "{{3:1:0B00}}Öyle mi? Ne yazık.{{5:2}} O kıyafetlerin\niçinde gerçekten de pek bir tatlı\ngörünüyordun..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0708}}You're so adorable...{{5:2}}\n\n\n{{3:1:0000}}Teehee. I'll always be here, so if you\nwant to change your clothes, don't\nhesitate to come speak with me, OK?",
+      "tr": "{{3:1:0708}}Çok tatlısın...{{5:2}}\n\n\n{{3:1:0000}}Hihi. Ben hep buradayım, kıyafetlerini\ndeğiştirmek istersen çekinmeden gelip\nbana söyle, tamam mı?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}I knew that'd look adorable on you.",
+      "tr": "{{3:1:0000}}Sana çok yakışacağını biliyordum."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0708}}Hehe... You're so cute!",
+      "tr": "{{3:1:0708}}Hihi... Ne kadar da tatlısın!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0104}}Heheh... You look so cute when you're\nblushing like that...\n\nI'll always be here if you ever want to\nchange again. Come by anytime!\n\nI'll even personally help you, if you\nneed it... Teehee!",
+      "tr": "{{3:1:0104}}Hihi... Böyle kızarınca çok şirin\noluyorsun...\n\nTekrar üstünü değiştirmek istersen hep\nburadayım. Ne zaman istersen uğra!\n\nİhtiyacın olursa bizzat yardım bile\nederim... Hihi!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}What can I do for you?{{1:4:020003000002}}",
+      "tr": "{{3:1:0000}}Senin için ne yapabilirim?{{1:4:020003000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "I'd like to change!",
+      "tr": "Üstümü değiştirmek istiyorum!"
+    },
+    {
+      "label": "0003",
+      "en": "I want clothes.",
+      "tr": "Kıyafet istiyorum."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0018}}Hm...hold on a second.",
+      "tr": "{{3:1:0018}}Hım... bir saniye bekle."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0B06}}Oh, my, you little prankster! Were you\nplaying a joke on me? A gag at my\nexpense?",
+      "tr": "{{3:1:0B06}}Ay, seni küçük şakacı! Bana şaka mı\nyapıyordun? Benimle dalga mı geçtin?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0807}}{{0:2:7D00}}Well, you better watch it!{{0:2:6400}}\n\n\n{{0:2:7D00}}{{3:1:0000}}{{0:2:6400}}*ahem* Just kidding... Hehe.",
+      "tr": "{{3:1:0807}}{{0:2:7D00}}Ayağını denk al bak!{{0:2:6400}}\n\n\n{{0:2:7D00}}{{3:1:0000}}{{0:2:6400}}*öhöm* Şaka yaptım... Hihi."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0B0D}}The outfit only really works if you’re\nwearing the whole set... Which piece\nof clothing did you want?{{1:6:04000500060009000003}}",
+      "tr": "{{3:1:0B0D}}Bu kıyafet ancak bütün takımı giyersen\nişe yarar... Hangi parçayı istiyorsun?{{1:6:04000500060009000003}}"
+    },
+    {
+      "label": "0004",
+      "en": "A Gerudo veil.",
+      "tr": "Gerudo peçesi."
+    },
+    {
+      "label": "0005",
+      "en": "A Gerudo top.",
+      "tr": "Gerudo üstü."
+    },
+    {
+      "label": "0006",
+      "en": "A Gerudo sirwal.",
+      "tr": "Gerudo şalvarı."
+    },
+    {
+      "label": "0009",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0010",
+      "en": "Please!",
+      "tr": "Lütfen!"
+    },
+    {
+      "label": "0011",
+      "en": "No, thank you.",
+      "tr": "Hayır, teşekkürler."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}Going shopping when you don't have any\nmoney... You're such a tease, toying with\na lady's emotions like that...",
+      "tr": "{{3:1:0B00}}Cebinde para yokken alışverişe\nçıkmak ha... Bir hanımefendinin\nduygularıyla böyle oynamak ne ayıp..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0807}}{{0:2:7D00}}I can make you squeal, you jerk!{{5:2}}\n\n\n{{3:1:0000}}{{0:2:6400}}Teehee, just kidding.\nIf you're really in need of money, you\ncould sell me something...{{1:4:070008000001}}",
+      "tr": "{{3:1:0807}}{{0:2:7D00}}Seni ciyaklatırım, seni terbiyesiz!{{5:2}}\n\n\n{{3:1:0000}}{{0:2:6400}}Hihi, şaka yaptım.\nGerçekten paraya ihtiyacın varsa bana\nbir şeyler satabilirsin...{{1:4:070008000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Gerudo veil{{0:3:FFFF}} is {{0:3:0000}}200 rupees{{0:3:FFFF}}.\nIs that OK?{{1:4:070008000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Gerudo peçesi{{0:3:FFFF}} {{0:3:0000}}200 rupi{{0:3:FFFF}}.\nUygun mu?{{1:4:070008000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Gerudo top{{0:3:FFFF}} is {{0:3:0000}}200 rupees{{0:3:FFFF}}.\nIs that OK?{{1:4:070008000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Gerudo üstü{{0:3:FFFF}} {{0:3:0000}}200 rupi{{0:3:FFFF}}.\nUygun mu?{{1:4:070008000001}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Gerudo sirwal{{0:3:FFFF}} is {{0:3:0000}}200 rupees{{0:3:FFFF}}.\nIs that OK?{{1:4:070008000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Gerudo şalvarı{{0:3:FFFF}} {{0:3:0000}}200 rupi{{0:3:FFFF}}.\nUygun mu?{{1:4:070008000001}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}Heheh... Take good care of it.{{5:0}}\nDo you want something else?{{1:6:04000500060009000003}}",
+      "tr": "{{3:1:0004}}Hihi... Ona iyi bak.{{5:0}}\nBaşka bir şey istiyor musun?{{1:6:04000500060009000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0406}}You've changed your mind?{{5:0}}\nYou don't want anything?{{1:6:04000500060009000003}}",
+      "tr": "{{3:1:0406}}Fikrini mi değiştirdin?{{5:0}}\nBir şey istemiyor musun?{{1:6:04000500060009000003}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Hehe...satisfied?{{5:2}} If so, I hope you come\nback again.",
+      "tr": "{{3:1:0004}}Hihi... memnun kaldın mı?{{5:2}} Öyleyse\nyine beklerim."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0004}}Teehee...satisfied?\n\n\nIf you feel better now, then I hope you'll\ncome back again later.",
+      "tr": "{{3:1:0004}}Hihi... memnun kaldın mı?\n\n\nİçin rahatladıysa sonra yine gelmeni\numuyorum."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0004}}Um... Your inventory is completely full.\nI know you're not carrying a purse and\nall, but still...\nI can help you with the situation by\nbuying some things, if you want.{{1:4:070008000001}}",
+      "tr": "{{3:1:0004}}Şey... Çantan ağzına kadar dolu.\nEl çantası taşımadığını biliyorum ama\nyine de...\nİstersen senden bir şeyler satın alıp\nyer açmana yardım edebilirim.{{1:4:070008000001}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B0D}}What a shame...",
+      "tr": "{{3:1:0B0D}}Ne yazık..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:04CD}}What would you like to sell me?",
+      "tr": "{{4:1:04CD}}Bana ne satmak istersin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:16CD}}Hehe... I hope I was helpful.",
+      "tr": "{{4:1:16CD}}Hihi... Umarım yardımcı olabilmişimdir."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:15CD}}Heheh, you make some adorable faces\nwhen you're deep in thought.",
+      "tr": "{{4:1:15CD}}Hihi, derin düşüncelere dalınca yüzün\nçok tatlı oluyor."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}Well, what do you want to do? Did you\nneed anything else?",
+      "tr": "{{3:1:0000}}Eee, ne yapmak istersin? Başka bir\nihtiyacın var mıydı?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}How many?{{1:5:7C1584157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Let's see... For {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them...\nIt'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Bakalım... {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}I'm sorry, I don't think I can take that\noff your hands...",
+      "tr": "{{4:1:0ECD}}Üzgünüm, bunu senden alamayacağım..."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:07CD}}Oh, a clothing item? You'll have to take it\noff before you sell it to me...",
+      "tr": "{{4:1:07CD}}Ah, kıyafet mi? Bana satmadan önce\nüstünden çıkarman gerek..."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}One, then?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. \nThat work for you?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.\nİşine gelir mi?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:16CD}}Thank you. Or as the Gerudo say...\nSarqso.",
+      "tr": "{{4:1:16CD}}Teşekkürler. Ya da Gerudoların dediği\ngibi... Sarqso."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:02CD}}Thank you. I bought some really nice\nthings from you.",
+      "tr": "{{4:1:02CD}}Teşekkürler. Senden gerçekten güzel\nşeyler aldım."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}Teehee...",
+      "tr": "{{4:1:02CD}}Hihi..."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Is that all you needed? Don't be shy—\nyou can tell me.",
+      "tr": "Hepsi bu mu? Çekinme, söyleyebilirsin."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "If there's something you want to sell,\ndon't be shy. Go on and tell me.",
+      "tr": "Satmak istediğin bir şey varsa çekinme.\nHadi söyle."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "Finished already?\nI'll buy as much as you want.",
+      "tr": "Bu kadar çabuk mu bitti?\nİstediğin kadarını alırım."
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "Oh, all of them? That'll be...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupees{{0:3:FFFF}}! That work for ya?{{1:4:7C157D150001}}",
+      "tr": "Ah, hepsini mi? Toplam... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}\nrupi{{0:3:FFFF}}! İşine gelir mi?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yep.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "Nope.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

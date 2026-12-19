@@ -1,0 +1,295 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko014.msbt",
+  "entries": [
+    {
+      "label": "Talk04",
+      "en": "{{3:1:070B}}Thanks!\n\n\nHey, while you're here, maybe you\nshould take a look around and see\nif there's anything else you want.",
+      "tr": "{{3:1:070B}}Teşekkürler!\n\n\nHazır buradayken etrafa biraz daha\ngöz at istersen; belki beğeneceğin\nbaşka bir şey çıkar."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:070B}}All of our produce is freshly picked,\nstraight from the field to you.\nSo you KNOW it's gonna be tasty.",
+      "tr": "{{3:1:070B}}Mahsullerimizin hepsi taptaze toplanır,\ntarladan doğruca tezgaha gelir.\nLezzetine diyecek yoktur anlayacağın!"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:070B}}Right now is when everything is at\nits freshest. Better get it while the\ngettin's good!",
+      "tr": "{{3:1:070B}}Şu an her şeyin en taze olduğu vakit.\nHazır bulmuşken kaçırma derim!"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:070B}}Thanks much. My mister'll be happy\nabout this too.",
+      "tr": "{{3:1:070B}}Çok sağ olasın. Bizim bey de buna\nçok sevinecek."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:070B}}It can't be... {{5:1}}I don't believe it...{{5:2}}\nWe sold them all?!\n\nWell, that's just dandy!{{5:0}}\nI'm so grateful!",
+      "tr": "{{3:1:070B}}Olamaz... {{5:1}}İnanamıyorum...{{5:2}}\nHepsini sattık mı?!\n\nVay canına, harika oldu bu!{{5:0}}\nNe kadar teşekkür etsem az!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0102}}Hello, weary traveler...{{5:0}} Welcome to\nKakariko Village!{{5:2}} Here we are blessed\nwith the protection of the Goddess.\nThat's why we have so many healthy,\nhappy animals and an abundance of\nfine crops.\nMy products are all locally grown, fresh,\nand seasonal. Truly choice goods that\nbring something special to any recipe.\n{{4:1:09CD}}Go on, grab one!{{5:0}} Oh, or are you here for\nsomething else?{{1:6:00000100060002000003}}",
+      "tr": "{{3:1:0102}}Merhaba yorgun gezgin...{{5:0}} Kakariko\nKöyü'ne hoş geldin!{{5:2}} Burası Tanrıça'nın\nkorumasıyla kutsanmış bir yerdir.\nBu sayede bir sürü sağlıklı, mutlu\nhayvanımız ve bereketli mi bereketli\nmahsullerimiz var.\nÜrünlerimin hepsi yerli, taze ve mevsimliktir.\nHer tarife ayrı bir lezzet katan seçme\nmallardır.\n{{4:1:09CD}}Haydi, al bir tane!{{5:0}} Ha, yoksa başka bir\nşey için mi gelmiştin?{{1:6:00000100060002000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Recommendations?",
+      "tr": "Ne önerirsin?"
+    },
+    {
+      "label": "0001",
+      "en": "I want to cook!",
+      "tr": "Yemek pişireceğim!"
+    },
+    {
+      "label": "0006",
+      "en": "I want to sell!",
+      "tr": "Bir şey satacağım!"
+    },
+    {
+      "label": "0002",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0004}}Recommendations... {{5:1}}Let me think...{{5:2}}\nWell, everything I sell, really.\n\n{{3:1:0100}}But if you want specifics, there's always\n{{0:3:0200}}swift carrots{{0:3:FFFF}}. My mister grows 'em.\nThey put Kakariko Village on the map.\n{{3:1:0701}}Actually...to be honest, there's one\nother crop Kakariko is known for:\n{{0:3:0200}}{{5:1}}fortified pumpkins{{0:3:FFFF}}.\n{{3:1:0900}}I'd sell them here, but you see...\nmy mister and the pumpkin farmer—{{5:0}}\nthey don't exactly get along.\n{{3:1:0100}}So if you want {{0:3:0200}}fortified pumpkins{{0:3:FFFF}},{{5:0}}\nyou'll have to get some straight\nfrom {{0:3:0000}}Olkin's patch{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Öneri demek... {{5:1}}Dur bir düşüneyim...{{5:2}}\nDoğrusu sattığım her şeyi öneririm.\n\n{{3:1:0100}}Ama özellikle bir şey soruyorsan tabii ki\n{{0:3:0200}}hızlı havuç{{0:3:FFFF}} derim. Bizim bey yetiştiriyor.\nKakariko Köyü'nün adını duyuran mahsuldür.\n{{3:1:0701}}Gerçi... dürüst olmak gerekirse Kakariko'nun\nmeşhur olduğu bir mahsul daha var:\n{{0:3:0200}}{{5:1}}sert balkabağı{{0:3:FFFF}}.\n{{3:1:0900}}Burada onları da satardım ama gel gör ki...\nbizim beyle balkabağı çiftçisinin{{5:0}}\narası pek iyi sayılmaz.\n{{3:1:0100}}O yüzden {{0:3:0200}}sert balkabağı{{0:3:FFFF}} istiyorsan{{5:0}}\ndoğrudan {{0:3:0000}}Olkin'in tarlasından{{0:3:FFFF}}\nalman gerekecek."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0004}}Recommendations... Let me think...{{5:2}}\nWell, everything I sell, really.\n\n{{3:1:0100}}But if you want specifics, there's always\n{{0:3:0200}}swift carrots{{0:3:FFFF}}. My mister grows 'em.\nThey put Kakariko Village on the map.\n{{3:1:0701}}We're all out of them at the moment,\nbut I'll ask him to restock for me.{{5:0}}\n{{4:1:09CD}}Come back soon!",
+      "tr": "{{3:1:0004}}Öneri demek... Dur bir düşüneyim...{{5:2}}\nDoğrusu sattığım her şeyi öneririm.\n\n{{3:1:0100}}Ama özellikle bir şey soruyorsan tabii ki\n{{0:3:0200}}hızlı havuç{{0:3:FFFF}} derim. Bizim bey yetiştiriyor.\nKakariko Köyü'nün adını duyuran mahsuldür.\n{{3:1:0701}}Şu an elimizde hiç kalmadı ama bizim\nbeyden yenilerini getirmesini isterim.{{5:0}}\n{{4:1:09CD}}Yakında yine uğra!"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0104}}Just put some ingredients into a {{0:3:0200}}pot {{0:3:FFFF}}and\ncook 'em up good. You can use the one\noutside if you like. Really, I don't mind.",
+      "tr": "{{3:1:0104}}Malzemeleri {{0:3:0200}}kazana{{0:3:FFFF}} atıp güzelce pişirmen\nyeterli. İstersen dışarıdakini rahatça\nkullanabilirsin. Hiç çekinme."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0701}}Stop by anytime.",
+      "tr": "{{3:1:0701}}Her zaman beklerim."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0100}}{{4:1:00CD}}Hello there.{{5:0}} Do you need something?{{1:6:00000100060002000003}}",
+      "tr": "{{3:1:0100}}{{4:1:00CD}}Merhaba.{{5:0}} Bir şey mi lazımdı?{{1:6:00000100060002000003}}"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0104}}Do you need something else?{{1:6:00000100060002000003}}",
+      "tr": "{{3:1:0104}}Başka bir isteğin var mı?{{1:6:00000100060002000003}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0700}}All sold out...{{5:2}} I can picture my\nmister smiling about it already!{{5:1}}\nHow very wonderful.\n{{4:1:02CD}}But this also means...{{5:0}}I'll need him to get\nout there and grow some new goods!{{1:6:00000100060002000003}}",
+      "tr": "{{3:1:0700}}Hepsi tükendi...{{5:2}} Bizim beyin sevincini\nşimdiden gözümün önüne getirebiliyorum!{{5:1}}\nNe kadar da güzel.\n{{4:1:02CD}}Ama bu aynı zamanda...{{5:0}} kolları sıvayıp yeni\nmahsuller yetiştirmesi gerektiği anlamına\ngeliyor!{{1:6:00000100060002000003}}"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0102}}Oh... {{5:0}}Welcome.{{5:1}}\n*sigh*\n\n{{3:1:0010}}I tell ya, my mister only has eyes\nfor me.{{5:1}} He loses his focus with\neverything else...\nThe shop is completely empty, and he\ndoesn't even realize it...{{5:1}}\nWhatever shall I do with him?\n{{3:1:0700}}{{0:2:5000}}Though, I do find it kinda charming...{{0:2:6400}}\n\n\n{{3:1:0100}}Hm? {{5:0}}Oh, I'm sorry...{{5:0}}\nDo you need something?{{1:6:00000100060002000003}}",
+      "tr": "{{3:1:0102}}Aa... {{5:0}}Hoş geldin.{{5:1}}\nAh ah...\n\n{{3:1:0010}}İnanır mısın, bizim beyin gözü benden\nbaşkasını görmüyor.{{5:1}} Başka her şeyi\nunutup gidiyor...\nDükkan bomboş kalmış, ruhu bile\nduymuyor...{{5:1}}\nNe yapacağım ben bu adamla?\n{{3:1:0700}}{{0:2:5000}}Gerçi bu hali hoşuma gitmiyor da değil...{{0:2:6400}}\n\n\n{{3:1:0100}}Hm? {{5:0}}Ay, kusura bakma...{{5:0}}\nBir şey mi lazımdı?{{1:6:00000100060002000003}}"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0102}}Oh... {{5:0}}Welcome.{{5:1}}\n*sigh*\n\n{{3:1:0010}}I tell ya, my mister only has eyes\nfor me.{{5:1}} He loses his focus with\neverything else...\n{{3:1:0100}}Don't mind him.{{5:0}} Browse as much as\nyou like.\n\nOr do you need something else?{{1:6:00000100060002000003}}",
+      "tr": "{{3:1:0102}}Aa... {{5:0}}Hoş geldin.{{5:1}}\nAh ah...\n\n{{3:1:0010}}İnanır mısın, bizim beyin gözü benden\nbaşkasını görmüyor.{{5:1}} Başka her şeyi\nunutup gidiyor...\n{{3:1:0100}}Sen ona aldırma.{{5:0}} İstediğin kadar\nrahatça bakabilirsin.\n\nYoksa başka bir şey mi lazımdı?{{1:6:00000100060002000003}}"
+    },
+    {
+      "label": "Near00",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "label": "Near01",
+      "en": "Wonderful.",
+      "tr": "Harika."
+    },
+    {
+      "label": "Near03",
+      "en": "Yes, indeed.",
+      "tr": "Evet, kesinlikle."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}What are you selling?",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Ne satıyorsun bakalım?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}I can offer {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Buna {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{0:3:0200}}{{3:1:0700}}{{0:3:FFFF}}To think I'd luck into something as neat\nas this... My mister will be pleased too.",
+      "tr": "{{0:3:0200}}{{3:1:0700}}{{0:3:FFFF}}Şansıma böyle güzel bir şey denk\ngelecekmiş demek... Bizim bey de\nçok sevinecek."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Heh... {{5:0}}No need to rush yourself.",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Heh... {{5:0}}Hiç acele etmene gerek yok."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Anything else? Take your time.",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Başka bir şey var mı? Rahatça bak."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}And how many?{{1:5:7C1584157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Peki kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}All right, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}... That'll be...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Pekala, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane... Toplamda\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0910}}That's not something we can buy here...",
+      "tr": "{{3:1:0910}}Bunu burada satın alamıyoruz maalesef..."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0910}}Hrm. It would be nice if you could\nremove it first...",
+      "tr": "{{3:1:0910}}Hrm. Önce üstünden çıkarabilirsen\nçok iyi olur..."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Just one{{0:3:0200}} {{0:3:FFFF}}comes to...{{5:0}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Bir tanesi{{0:3:0200}} {{0:3:FFFF}}toplam...{{5:0}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}So... That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Şey... Bunun fiyatı {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_51",
+      "en": "{{0:3:0200}}{{3:1:0704}}{{0:3:FFFF}}And how many?{{1:5:7C1583157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0704}}{{0:3:FFFF}}Peki kaç tane?{{1:5:7C1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_52",
+      "en": "{{3:1:0701}}For {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}... I'd say {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nHow's that?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.\nNasıl, uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Well, take your time.",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Peki, rahatça bakabilirsin."
+    },
+    {
+      "label": "Com_Talk_54",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Sorry, but my mister will get in a tizzy\nif I give away our stuff for free.",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Kusura bakma, mallarımızı bedavaya\ndağıtırsam bizim bey küplere biner."
+    },
+    {
+      "label": "Com_Talk_55",
+      "en": "{{3:1:0706}}Your pouch seems to be full. Come back\nwhen you have more space.\n\nIf there's anything you don't need,\nI'm happy to buy it off ya.",
+      "tr": "{{3:1:0706}}Çantan dolmuş gibi görünüyor. Biraz yer\naçtığında yine gel.\n\nİşine yaramayan bir şey varsa senden\nmemnuniyetle satın alabilirim."
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "{{3:1:0701}}For one,{{5:0}} that'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0701}}Bir tanesi{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:060B}}Never thought I'd get my hands\non something as lovely as this!\nIt...it almost feels like stealing!",
+      "tr": "{{3:1:060B}}Elimize böyle güzel bir şey geçeceği\nhiç aklıma gelmezdi!\nNeredeyse bedavaya kapatmış gibi hissediyorum!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:070B}}Well, that's just lovely.",
+      "tr": "{{3:1:070B}}Ay, ne kadar da hoş!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:070B}}Go ahead and count 'em—the rupees are\nall there. {{5:0}}Ahhh, doesn't a tidy bit of\nfree trade just warm your heart?",
+      "tr": "{{3:1:070B}}İstersen say, rupilerin hepsi tam.{{5:0}}\nAhhh, şöyle güzel bir alışveriş insanın\niçini ısıtmıyor mu?"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}If you need anything else, don't hesitate\nto let me know.",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Başka bir şeye ihtiyacın olursa hiç\nçekinmeden söyle."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Is that all? Are you sure?",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Bu kadar mı? Emin misin?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Please don't feel rushed. Take your time,\nand let me know if you need anything.",
+      "tr": "{{0:3:0200}}{{3:1:0701}}{{0:3:FFFF}}Lütfen acele etme. Rahat rahat bak,\nbir şeye ihtiyacın olursa haber ver."
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy!",
+      "tr": "Alıyorum!"
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5504",
+      "en": "I wanna buy.",
+      "tr": "Satın alacağım."
+    },
+    {
+      "label": "5505",
+      "en": "I wanna sell.",
+      "tr": "Bir şey satacağım."
+    },
+    {
+      "label": "5506",
+      "en": "Never mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0109}}I don't get to leave this place too often...{{5:2}}\n\n\n{{3:1:0701}}That said, I really appreciate you\nshowing me your exotic wares.",
+      "tr": "{{3:1:0109}}Buradan dışarı pek sık çıkamıyorum...{{5:2}}\n\n\n{{3:1:0701}}O yüzden bana böyle nadir eşyalar\ngöstermen gerçekten çok hoşuma gitti."
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "So then, how many?{{1:5:7E1583157F150002}}",
+      "tr": "Öyleyse kaç tane?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "Well now, all of them will cost you\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that OK?{{1:4:7C157D150001}}",
+      "tr": "Pekala, hepsi toplamda\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutuyor. Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "All of them, eh?{{5:2}} I'd say that adds up to\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. Is that OK?{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi?{{5:2}} Hesaplayınca toplam\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} ediyor. Uygun mu?{{1:4:7C157D150001}}"
+    }
+  ]
+}

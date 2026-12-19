@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaBridgeHatago004.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0004}}I don't see any bugs here...",
+      "tr": "{{3:1:0004}}Burada hiç böcek göremiyorum..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Where...{{5:1}}do all the rare bugs like to\nhang out?",
+      "tr": "{{3:1:0000}}Bütün o nadir böcekler...{{5:1}} nerede\ntakılıyor acaba?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Oh...{{5:0}}you!",
+      "tr": "{{3:1:0000}}Ah...{{5:0}} sen!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}The {{0:3:0200}}old painter {{0:3:FFFF}}had to head out, but he\nasked me to say hi to you for him...{{5:0}}\nSo, uh, hi!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yaşlı ressamın{{0:3:FFFF}} gitmesi gerekti ama\nsana selam söylememi istedi...{{5:0}}\nYani, şey, selam!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0700}}Guess what, though!{{5:0}} I got him to paint\nme a picture of a bug!\nIt's all mine! Hehehe...",
+      "tr": "{{3:1:0700}}Ama bil bakalım ne oldu!{{5:0}} Ona kendim\niçin bir böcek resmi çizdirdim!\nSadece benim! Hehehe..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0701}}{{0:3:0200}}The old painter{{0:3:FFFF}}...{{5:1}}painted a bug picture\nfor me. Just for me.{{5:1}} Hehehe...",
+      "tr": "{{3:1:0701}}{{0:3:0200}}Yaşlı ressam{{0:3:FFFF}}...{{5:1}} benim için bir böcek\nresmi çizdi. Sadece benim için.{{5:1}} Hehehe..."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0100}}I'm waiting for the bug guy...{{5:1}}\nHe's on his way!",
+      "tr": "{{3:1:0100}}Böcekçi adamı bekliyorum...{{5:1}}\nYoldaymış!"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0700}}He's got a bug...{{5:0}}on his back.{{5:1}}\nLucky...",
+      "tr": "{{3:1:0700}}Sırtında...{{5:0}} bir böcek var.{{5:1}}\nNe şanslı..."
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0701}}Boy, I really wish I had a backpack.{{0:4}}{{3:1:0001}}When I grow up, I'm going to buy a\nHUGE backpack with a million little\nbackpacks inside!",
+      "tr": "{{3:1:0701}}Ah, keşke benim de bir sırt çantam\nolsaydı.{{0:4}}{{3:1:0001}}Büyüyünce içinde bir milyon küçük sırt\nçantası olan KOCAMAN bir sırt çantası\nalacağım!"
+    },
+    {
+      "label": "talk60",
+      "en": "{{0:2:5000}}{{4:1:1FCD}}...Buncha bugs...{{5:0}}all crawlin' all over the place.{{5:1}}\nHehe...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:1FCD}}...Bir sürü böcek...{{5:0}} her yerde\nvızır vızır geziyor.{{5:1}} Hehe...{{0:2:6400}}"
+    },
+    {
+      "label": "talk61",
+      "en": "{{3:1:0900}}Not many rare bugs today either...{{5:1}}\nThis stinks...",
+      "tr": "{{3:1:0900}}Bugün de pek nadir böcek yok...{{5:1}}\nNe sıkıcı..."
+    },
+    {
+      "label": "talk70",
+      "en": "{{3:1:0000}}I want to go outside...{{5:1}}but the rain.",
+      "tr": "{{3:1:0000}}Dışarı çıkmak istiyorum...{{5:1}} ama yağmur\nyağıyor."
+    },
+    {
+      "label": "talk71",
+      "en": "{{3:1:0701}}It's weird that some bugs only come out\nwhen it rains.{{5:1}} Like {{0:3:0200}}thunderwing\nbutterflies{{0:3:FFFF}}.",
+      "tr": "{{3:1:0701}}Bazı böceklerin sadece yağmurda ortaya\nçıkması çok tuhaf.{{5:1}} {{0:3:0200}}Yıldırımkanat\nkelebekleri{{0:3:FFFF}} gibi."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_009.msbt",
+  "entries": [
+    {
+      "label": "Talk08",
+      "en": "{{3:1:070B}}Good to see you again!{{5:0}}\nI trust you're keeping well?\n\n{{3:1:0001}}You've come quite some distance.\n{{5:1}}Even I, blessed with the gift of flight, \nstruggled a bit to make it here.{{3:1:0501}}\n...{{5:1}}My teacher was the court poet in the\nemploy of the Hyrulean royal family.\n\nOne hundred years ago, he came \nface-to-face with the Calamity at \n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}} and was forced to flee.\n{{3:1:090D}}It was a perilous journey—very different\nfrom my own travels, I imagine. Danger\nwas his constant companion...\n{{3:1:0000}}Anyway,{{5:0}} I should return to my task.",
+      "tr": "{{3:1:070B}}Seni tekrar görmek ne güzel!{{5:0}}\nUmarım keyfin yerindedir?\n\n{{3:1:0001}}Epey yol katetmişsin.{{5:1}} Uçma nimetine\nsahip ben bile buraya gelmekte biraz\nzorlandım.{{3:1:0501}}\n...{{5:1}}Ustam, Hyrule kraliyet ailesinin\nhizmetinde bir saray şairiydi.\n\nYüz yıl önce {{0:3:0200}}Hyrule Kalesi'nde{{0:3:FFFF}}\nFelaket'le yüz yüze gelmiş ve kaçmak\nzorunda kalmış.\n{{3:1:090D}}Benim yolculuklarımdan çok farklı,\ntehlikelerle dolu bir kaçışmış. Ölüm\nher an ensesindeymiş...\n{{3:1:0000}}Neyse,{{5:0}} işime dönsem iyi olur."
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    }
+  ]
+}

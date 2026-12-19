@@ -1,0 +1,430 @@
+{
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "entries": [
+    {
+      "label": "Talk12",
+      "en": "{{0:2:5000}}Master Link...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Efendi Link...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0414}}M-Master Link!{{5:1}}{{0:4}}{{3:1:0600}}Is anything the matter? Anything at all?{{5:0}}\nCan I help you in any way?!{{1:6:01000200030004000003}}",
+      "tr": "{{3:1:0414}}E-Efendi Link!{{5:1}}{{0:4}}{{3:1:0600}}Bir sorun mu var? Herhangi bir şey?{{5:0}}\nSize yardımcı olabileceğim bir şey var mı?!{{1:6:01000200030004000003}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}Please don't hesitate to let me know\nif I can ever be of service!{{1:6:01000200030004000003}}",
+      "tr": "{{3:1:0000}}Size bir konuda hizmetim dokunabilirse\nlütfen söylemekten çekinmeyin!{{1:6:01000200030004000003}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0000}}If th-there's any other way I can\nbe of service to you, {{5:0}}please don't\nhesitate to ask!{{1:5:0200030004000002}}",
+      "tr": "{{3:1:0000}}Size y-yardımcı olabileceğim başka bir\nkonu varsa, {{5:0}}lütfen söylemekten\nçekinmeyin!{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "0001",
+      "en": "What's that ball?",
+      "tr": "Şu küre de ne?"
+    },
+    {
+      "label": "0002",
+      "en": "This village?",
+      "tr": "Bu köy nasıl bir yer?"
+    },
+    {
+      "label": "0003",
+      "en": "What's your story?",
+      "tr": "Senin hikayen nedir?"
+    },
+    {
+      "label": "0004",
+      "en": "I'm good, thanks.",
+      "tr": "İyiyim, teşekkürler."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0004}}This... This priceless artifact here?\nIs that what you want to know about?{{5:0}}{{0:4}}{{3:1:0500}}This is a {{0:3:0200}}Sheikah heirloom {{0:3:FFFF}}that we have\nlong protected.{{5:0}}{{0:4}}{{3:1:0000}}{{0:3:0000}}\"The hero, as chosen by the Sheikah\nheirloom, will be gifted the blessing\nof antiquity.\"{{0:3:FFFF}}{{5:2}}{{0:4}}{{3:1:0000}}With these words as our guide, we have\nwatched over this sacred artifact since\nmy grandmother's grandmother's time...\nAnd even since HER grandmother's\ngrandmother's time before that!{{0:4}}{{3:1:0500}}I cannot say that I entirely know the\nmeaning of these words.{{5:0}} But now that\nI think about it...\n\"{{0:3:0000}}The hero, as chosen by the Sheikah\nheirloom{{0:3:FFFF}}...\" {{5:0}}Could it be...",
+      "tr": "{{3:1:0004}}Bu... Buradaki paha biçilmez eseri mi\nmerak ediyorsunuz?{{5:0}}{{0:4}}{{3:1:0500}}Bu, çok uzun zamandır koruduğumuz bir\n{{0:3:0200}}Sheikah yadigarı{{0:3:FFFF}}.{{5:0}}{{0:4}}{{3:1:0000}}{{0:3:0000}}\"Sheikah yadigarının seçtiği kahramana\nkadim çağların lütfu bahşedilecek.\"{{0:3:FFFF}}{{5:2}}{{0:4}}{{3:1:0000}}Bu sözlerin ışığında, büyükannemin\nbüyükannesinin zamanından beri bu kutsal\nyadigara göz kulak olduk...\nHatta ONUN da büyükannesinin\nbüyükannesinin zamanından beri!{{0:4}}{{3:1:0500}}Bu sözlerin anlamını tam olarak\nbildiğimi söyleyemem.{{5:0}} Ama şimdi\ndüşünüyorum da...\n\"{{0:3:0000}}Sheikah yadigarının seçtiği\nkahraman{{0:3:FFFF}}...\" {{5:0}}Yoksa..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0006}}We {{0:3:0200}}Sheikah {{0:3:FFFF}}{{5:0}}have long served the\nroyal family of Hyrule in secret.\n\n{{3:1:0300}}During the {{0:3:0000}}Great Calamity {{0:3:FFFF}}of 100 years\nago...{{5:0}}the royal family was destroyed,\nand the members of our tribe scattered.\n{{3:1:0301}}Sadly,{{5:0}} there were some who swore\nallegiance to {{0:3:0000}}Ganon {{0:3:FFFF}}at that time.\n\nThey joined together as the Yiga Clan,\nseeking out all who opposed {{0:3:0000}}Ganon{{0:3:FFFF}}...{{5:0}}\ncutting them down, one after another.\n{{3:1:0000}}Master Link, now that you are awake,{{5:0}}\nyou are surely the most formidable\nopponent standing against them!\nNo doubt they will come for you,{{5:0}}\nemploying whatever underhanded\nmethods they can devise...\n{{3:1:050C}}Oh, but of course, if there's anything\nI can do to help you, all you have to\ndo is ask!{{5:1}}",
+      "tr": "{{3:1:0006}}Biz {{0:3:0200}}Sheikah{{0:3:FFFF}} halkı{{5:0}} çok uzun zamandır\nHyrule kraliyet ailesine gizlice hizmet\nettik.\n{{3:1:0300}}100 yıl önceki {{0:3:0000}}Büyük Felaket{{0:3:FFFF}} sırasında...{{5:0}}\nkraliyet ailesi yıkıma uğradı ve\nkabilemizin üyeleri dört bir yana dağıldı.\n{{3:1:0301}}Ne yazık ki,{{5:0}} o dönemde {{0:3:0000}}Ganon'a{{0:3:FFFF}} bağlılık\nyemini edenler de oldu.\n\nYiga Klanı adıyla bir araya gelip\n{{0:3:0000}}Ganon'a{{0:3:FFFF}} karşı duran herkesin peşine\ndüştüler...{{5:0}} Teker teker katlettiler.\n{{3:1:0000}}Efendi Link, artık uyandığınıza göre,{{5:0}}\nkarşılarındaki en çetin hasım hiç\nşüphesiz sizsiniz!\nAklınıza gelebilecek her türlü sinsi\nyönteme başvurup{{5:0}} mutlaka peşinize\ndüşeceklerdir...\n{{3:1:050C}}Ah, elbette size yardım edebileceğim\nherhangi bir şey olursa söylemeniz\nyeterli!{{5:1}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0004}}{{0:3:0000}}The Great Fairy Cotera{{0:3:FFFF}}...{{5:0}}{{0:4}}Only a few remain who know this,{{5:0}}\nbut this village was built under her\nwatchful eye.\nThe mysterious power of {{0:3:0000}}Cotera{{0:3:FFFF}}\nis that of sacred protection...{{5:0}}\nI suggest you seek her out.",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Büyük Peri Cotera{{0:3:FFFF}}...{{5:0}}{{0:4}}Bunu bilen çok az kişi kaldı,{{5:0}} ama\nbu köy onun koruyucu bakışları altında\nkuruldu.\n{{0:3:0000}}Cotera'nın{{0:3:FFFF}} gizemli gücü kutsal bir\nkoruma bahşeder...{{5:0}}\nOnu arayıp bulmanızı öneririm."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0000}}{{0:3:0200}}The Great Fairy {{0:3:FFFF}}resides {{0:3:0000}}behind the shrine\nthat overlooks this village{{0:3:FFFF}}.{{5:0}} That is where\nyou should seek her.\nYou can put your trust in the {{0:3:0200}}Great Fairy{{0:3:FFFF}}.{{5:0}}\nI can't think of any reason she wouldn't\nbe happy to help you, Master Link.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Büyük Peri{{0:3:FFFF}}, {{0:3:0000}}bu köye tepeden bakan\ntapınağın arkasında{{0:3:FFFF}} yaşar.{{5:0}} Onu orada\naramalısınız.\n{{0:3:0200}}Büyük Peri'ye{{0:3:FFFF}} güvenebilirsiniz.{{5:0}} Size\nseve seve yardım etmemesi için hiçbir\nneden göremiyorum, Efendi Link."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0001}}You...{{5:0}} I...{{5:0}} Me...{{5:0}}{{0:4}}{{0:2:7D00}}{{3:1:0A2A}}You want to know my st-story?{{5:2}}{{0:2:6400}}",
+      "tr": "{{3:1:0001}}Siz...{{5:0}} Ben...{{5:0}} Benim...{{5:0}}{{0:4}}{{0:2:7D00}}{{3:1:0A2A}}Benim h-hikayemi mi öğrenmek\nistiyorsunuz?{{5:2}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0501}}Well...{{5:2}} My name is Paya.",
+      "tr": "{{3:1:0501}}Şey...{{5:2}} Benim adım Paya."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0501}}Th-the reason I was named Paya{{5:0}}\nis because I have a birthmark\nshaped like a papaya seed...{{1:4:070006000001}}",
+      "tr": "{{3:1:0501}}B-bana Paya adının verilmesinin sebebi,{{5:0}}\npapaya çekirdeğine benzeyen bir doğum\nlekemin olması...{{1:4:070006000001}}"
+    },
+    {
+      "label": "0007",
+      "en": "Where is it?",
+      "tr": "Nerede peki?"
+    },
+    {
+      "label": "0006",
+      "en": "Really, though?",
+      "tr": "Gerçekten mi ama?"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:052A}}Well... It's kinda...{{5:1}}",
+      "tr": "{{3:1:052A}}Şey... Biraz...{{5:1}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0004}}Um, Master Link...{{5:2}}{{0:4}}I advise you to change the subject.",
+      "tr": "{{3:1:0004}}Şey, Efendi Link...{{5:2}}{{0:4}}Konuyu değiştirmenizi tavsiye ederim."
+    },
+    {
+      "label": "Talk29",
+      "en": "{{3:1:0500}}I'll answer you some d-day...\nJust...just not today!",
+      "tr": "{{3:1:0500}}Bir g-gün size söylerim...\nAma... ama bugün değil!"
+    },
+    {
+      "label": "Talk49",
+      "en": "{{3:1:0300}}And, well...{{5:1}}in any case...{{5:2}}",
+      "tr": "{{3:1:0300}}Hem, şey...{{5:1}} her neyse...{{5:2}}"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{3:1:0000}}I must protect the heirloom...",
+      "tr": "{{3:1:0000}}Yadigarı korumalıyım..."
+    },
+    {
+      "label": "Talk46",
+      "en": "{{3:1:030D}}Oh, it was always trouble taking care of\nthe Sheikah heirloom. But...I've grown\nquite lonely now that it's gone...",
+      "tr": "{{3:1:030D}}Ah, Sheikah yadigarıyla ilgilenmek hep\nzahmetliydi. Ama... şimdi o gidince\nkendimi epey yalnız hissettim..."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}N-normally only Kakariko villagers are\npermitted inside...\n\nBut we'll gladly receive you whenever\nyou'd like, Master Link!",
+      "tr": "{{3:1:0000}}N-normalde içeriye yalnızca Kakariko\nköylülerinin girmesine izin verilir...\n\nAma sizi dilediğiniz her zaman\nmemnuniyetle ağırlarız, Efendi Link!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}G-good luck...",
+      "tr": "{{3:1:0000}}İ-iyi şanslar..."
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0414}}M-Master Link!{{5:0}}{{0:4}}{{3:1:0000}}Wh-whatever is the matter at this hour?{{5:0}}\nDark magic preys upon the land when\ndarkness falls...\nPlease, promise to take care!",
+      "tr": "{{3:1:0414}}E-Efendi Link!{{5:0}}{{0:4}}{{3:1:0000}}B-bu saatte ne oldu böyle?{{5:0}}\nKaranlık çöktüğünde kara büyü bu\ntopraklarda kol gezer...\nLütfen dikkatli olacağınıza söz verin!"
+    },
+    {
+      "label": "Talk22",
+      "en": "{{3:1:0414}}M-Master Link!{{0:4}}{{3:1:0500}}Th-this is my private bedroom!\nKindly take your leave!",
+      "tr": "{{3:1:0414}}E-Efendi Link!{{0:4}}{{3:1:0500}}B-burası benim özel yatak odam!\nLütfen dışarı çıkın!"
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0A00}}P-please don't frighten me like that!\nDo you need something from me at\nthis hour?{{1:6:080009000A000B000003}}",
+      "tr": "{{3:1:0A00}}L-lütfen beni böyle korkutmayın!\nGecenin bu saatinde benden bir isteğiniz\nmi var?{{1:6:080009000A000B000003}}"
+    },
+    {
+      "label": "0008",
+      "en": "Whatcha doin'?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0009",
+      "en": "Aren't you tired?",
+      "tr": "Yorulmadın mı?"
+    },
+    {
+      "label": "0010",
+      "en": "What's on your face?",
+      "tr": "Yüzündeki ne?"
+    },
+    {
+      "label": "0011",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{3:1:0414}}I'm just j-jotting down some thoughts...{{5:0}}\nJust my boring daily affairs and such.\nReally! Th-that's all it is!",
+      "tr": "{{3:1:0414}}Sadece birkaç düşünce k-karalıyorum...{{5:0}}\nGünlük sıkıcı işlerim falan işte.\nGerçekten! H-hepsi bu kadar!"
+    },
+    {
+      "label": "Talk21",
+      "en": "{{3:1:0004}}I'm seeing to the upkeep of the heirloom\nin Grandmother's stead...{{5:0}}p-paying tribute\nto our guardian deities.\nI spend my days praying{{5:0}} so that no\ndisaster befalls the people or the village.\n\n{{3:1:000B}}When I finish and take a look around,{{5:0}}\nit's already almost sunrise again...\n\n{{3:1:0100}}But that's OK! I always remind myself\nthat I'm doing this for the sake of\nour people!\nCompared to that, {{5:0}}sleep seems\ninconsequential.",
+      "tr": "{{3:1:0004}}Büyükannemin yerine yadigarın bakımıyla\nilgileniyor...{{5:0}} k-koruyucu ilahlarımıza\nhürmetlerimi sunuyorum.\nHalkımızın ya da köyün başına hiçbir\nfelaket gelmesin diye{{5:0}} günlerimi dua\nederek geçiriyorum.\n{{3:1:000B}}İşimi bitirip etrafıma baktığımda,{{5:0}}\nneredeyse yine şafak sökmüş oluyor...\n\n{{3:1:0100}}Ama hiç sorun değil! Bunu halkımızın\niyiliği için yaptığımı hep kendime\nhatırlatıyorum!\nBunun yanında{{5:0}} uykunun pek bir önemi\nkalmıyor."
+    },
+    {
+      "label": "Talk37",
+      "en": "{{3:1:0004}}I'm seeing to the upkeep of the heirloom\nin Grandmother's stead...{{5:0}}p-paying tribute\nto our guardian deities.\nI spend my days praying{{5:0}} so that no\ndisaster befalls the people or the village.\n\nWhen I finish and take a look around,\nit's already almost sunrise again... \n\n{{3:1:010B}}But thanks to you,{{5:0}} the heirloom has\nfinally fulfilled its sacred purpose!\nI can relax a bit more{{5:0}} now that it's gone.",
+      "tr": "{{3:1:0004}}Büyükannemin yerine yadigarın bakımıyla\nilgileniyor...{{5:0}} k-koruyucu ilahlarımıza\nhürmetlerimi sunuyorum.\nHalkımızın ya da köyün başına hiçbir\nfelaket gelmesin diye{{5:0}} günlerimi dua\nederek geçiriyorum.\nİşimi bitirip etrafıma baktığımda,\nneredeyse yine şafak sökmüş oluyor...\n\n{{3:1:010B}}Ama sayenizde{{5:0}} yadigar nihayet kutsal\namacını yerine getirdi!\nArtık burada olmadığına göre{{5:0}} biraz daha\nrahatlayabilirim."
+    },
+    {
+      "label": "Talk23",
+      "en": "{{3:1:0A2A}}Wh-wh-what?!{{5:2}} There's something on\nmy face? What are you speaking of...\n\n{{3:1:0013}}Oh! {{5:0}}Are you perhaps referring to\nthis crest?\n\n{{3:1:0000}}This symbol is a sort of talisman for\nthe Sheikah. It wards off evil.\n\nIt is customary for those with a long\nSheikah lineage to have this crest inked\nonto their skin to honor their past.",
+      "tr": "{{3:1:0A2A}}N-n-ne?!{{5:2}} Yüzümde bir şey mi var?\nNeden bahsediyorsunuz...\n\n{{3:1:0013}}Ah! {{5:0}}Yoksa şu armadan mı\nsöz ediyorsunuz?\n\n{{3:1:0000}}Bu sembol Sheikah halkı için bir tür\ntılsımdır. Kötülüğü uzak tutar.\n\nKöklü bir Sheikah soyundan gelenlerin,\ngeçmişlerini onurlandırmak için bu armayı\ntenlerine işletmeleri adettendir."
+    },
+    {
+      "label": "Talk24",
+      "en": "{{3:1:0000}}It's almost dawn.{{5:0}} If you haven't slept yet,\nyou really should...{{5:1}} Staying up late can't\nbe great for your health.",
+      "tr": "{{3:1:0000}}Neredeyse şafak sökecek.{{5:0}} Henüz\nuyumadıysanız mutlaka uyumalısınız...{{5:1}}\nGeç saatlere kadar ayakta kalmak sağlığa\niyi gelmez."
+    },
+    {
+      "label": "Talk32",
+      "en": "{{3:1:0000}}Is that...OK with you?{{1:6:080009000A000B000003}}",
+      "tr": "{{3:1:0000}}Sizin için de... uygun mu?{{1:6:080009000A000B000003}}"
+    },
+    {
+      "label": "Talk35",
+      "en": "{{3:1:0013}}Link...are you leaving now?\n\n\nDarkness and evil are oft bedfellows.{{5:0}}\nBeware the roads at night...",
+      "tr": "{{3:1:0013}}Link... Şimdi yola mı çıkıyorsunuz?\n\n\nKaranlık ve kötülük çoğu zaman kol kola\ngezer.{{5:0}} Gece vakti yollarda dikkatli olun..."
+    },
+    {
+      "label": "Talk33",
+      "en": "{{3:1:0414}}Oh!{{5:0}} It's you, Master Link.\nPlease don't sneak up on me like that...{{5:1}}\nIs something the matter?{{5:0}}\nDo you need something from me?{{1:4:08000B000001}}",
+      "tr": "{{3:1:0414}}Ah!{{5:0}} Siz misiniz, Efendi Link?\nLütfen bana öyle sessizce yaklaşmayın...{{5:1}}\nBir sorun mu var?{{5:0}}\nBenden bir isteğiniz mi var?{{1:4:08000B000001}}"
+    },
+    {
+      "label": "Talk34",
+      "en": "{{3:1:0004}}I was just polishing the guardian deities.{{0:4}}These deities are like signposts that\nguide us through our lives.\n\nMaster Link, I want you to know that the\npath you are walking down is one we\nshould all follow.\nI...I'm afraid doing stuff like this{{5:0}} is the\nonly thing I can do to help you...",
+      "tr": "{{3:1:0004}}Koruyucu ilahların heykellerini\nparlatıyordum.{{0:4}}Bu ilahlar hayat yolculuğumuzda bize yön\ngösteren işaret taşları gibidir.\n\nEfendi Link, yürüdüğünüz bu yolun\nhepimizin izlemesi gereken yol olduğunu\nbilmenizi isterim.\nK-korkarım size yardım etmek için{{5:0}}\nelimden yalnızca böyle işler geliyor..."
+    },
+    {
+      "label": "Talk44",
+      "en": "{{3:1:0004}}There are those who hate the rain...\nI don't understand that.\n\n{{3:1:0101}}It nourishes all plant life, and its sound is\nsoothing to the hearts of all.\n\nI am thankful, even for the rain.\nIt is truly a blessing.",
+      "tr": "{{3:1:0004}}Yağmurdan nefret edenler var...\nBunu hiç anlayamıyorum.\n\n{{3:1:0101}}Tüm bitkilere can verir, sesi de herkesin\nyüreğini huzurla doldurur.\n\nYağmur için bile şükrediyorum.\nGerçekten büyük bir nimet."
+    },
+    {
+      "label": "Talk38",
+      "en": "{{3:1:0006}}It's a little lonely here now that the\nSheikah heirloom is gone...\n\n{{3:1:010B}}Still, I'm so happy it was of use to you.\n\n\nFrom now on, if there's anything I can\ndo for you,{{5:0}} please promise you won't\nhesitate to let me know!{{1:5:0200030004000002}}",
+      "tr": "{{3:1:0006}}Sheikah yadigarı gidince burası biraz\nyalnız kaldı...\n\n{{3:1:010B}}Yine de işinize yaradığı için çok\nmutluyum.\n\nBundan böyle sizin için yapabileceğim bir\nşey olursa,{{5:0}} lütfen çekinmeden\nsöyleyeceğinize söz verin!{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Talk39",
+      "en": "{{3:1:030C}}You don't want to talk to me?",
+      "tr": "{{3:1:030C}}Benimle konuşmak istemiyor musunuz?"
+    },
+    {
+      "label": "Talk40",
+      "en": "{{3:1:0525}}It's on my l-left... Well...{{5:0}}\n*ahem*",
+      "tr": "{{3:1:0525}}S-sol tarafımda... Şey...{{5:0}}\n*öhöm*"
+    },
+    {
+      "label": "Talk41",
+      "en": "{{3:1:0416}}It's smack in the middle of her\nleft butt cheek!",
+      "tr": "{{3:1:0416}}Sol kalçasının tam ortasında!"
+    },
+    {
+      "label": "Talk42",
+      "en": "{{3:1:0416}}!!!{{5:0}}{{0:4}}{{0:2:7D00}}GRANDMOTHER!!!{{0:2:6400}}",
+      "tr": "{{3:1:0416}}!!!{{5:0}}{{0:4}}{{0:2:7D00}}BÜYÜKANNE!!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk43",
+      "en": "{{3:1:0325}}Oh, dear...{{5:1}} I... Um... {{5:1}}Is there anything\nelse I can h-help you with?{{1:5:0200030004000002}}",
+      "tr": "{{3:1:0325}}Aman Tanrım...{{5:1}} Ben... Şey... {{5:1}}Size\ny-yardımcı olabileceğim başka bir konu\nvar mı?{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "Talk25",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}You m-m-mustn't!{{0:2:6400}}",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}O-o-okuyamazsınız!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{3:1:0200}}It's nothing more than a s-simple journal\nwhere I jot down my personal thoughts.{{5:1}}\nPlease don't trouble yourself over it.",
+      "tr": "{{3:1:0200}}Yalnızca şahsi düşüncelerimi karaladığım\nb-basit bir günlük o kadar.{{5:1}}\nLütfen onunla hiç zahmet etmeyin."
+    },
+    {
+      "label": "Talk45",
+      "en": "{{3:1:042A}}M-Master Link!{{5:1}}\nTh-that immodest outfit is quite\nunbecoming of a hero like you.\nP-please cover yourself up this instant!",
+      "tr": "{{3:1:042A}}E-Efendi Link!{{5:1}}\nB-bu uygunsuz haliniz sizin gibi bir\nkahramana hiç yakışmıyor.\nL-lütfen derhal üzerinize bir şeyler giyin!"
+    },
+    {
+      "label": "DiaryFirst",
+      "en": "{{1:2}}It looks like Paya's Diary.\nMust not look...\nMust not look...{{1:5:1400150016000002}}",
+      "tr": "{{1:2}}Paya'nın Günlüğü gibi görünüyor.\nBakmamalıyım...\nBakmamalıyım...{{1:5:1400150016000002}}"
+    },
+    {
+      "label": "DiaryFirst_ch2",
+      "en": "{{1:2}}This looks like Paya's Diary... It seems\nshe's only just started writing in it...{{1:4:1A0016000001}}",
+      "tr": "{{1:2}}Bu Paya'nın Günlüğü gibi görünüyor...\nAnlaşılan yazmaya henüz yeni başlamış...{{1:4:1A0016000001}}"
+    },
+    {
+      "label": "Diary00",
+      "en": "{{1:2}}I spoke to Grandmother about what's\nbeen weighing on my mind lately.\n\nFor the first time...my heart knows what\nit means to love.\n\nThough it may be a love that is never\nshared or returned, just having it for\nmyself is gift enough.\nSeeing him brings me great joy...\nI bet he has that effect on everyone.\n\nI have only gratitude toward him for\nshowing me what it's like to feel this\nway about someone.{{5:2}}{{1:4:180019000101}}",
+      "tr": "{{1:2}}Son günlerde aklımı kurcalayan meseleyi\nBüyükanne ile konuştum.\n\nKalbim ilk kez... sevmenin ne demek\nolduğunu öğrendi.\n\nHiçbir zaman paylaşılmayacak ya da\nkarşılık bulmayacak bir sevgi olsa da,\nbu duyguyu yaşamak bile büyük bir armağan.\nOnu görmek içimi tarifsiz bir sevinçle\ndolduruyor... Eminim herkesin üzerinde\nböyle bir etkisi vardır.\nBana birine karşı böyle hissetmenin nasıl\nbir şey olduğunu öğrettiği için ona\nyalnızca minnet duyuyorum.{{5:2}}{{1:4:180019000101}}"
+    },
+    {
+      "label": "Diary01",
+      "en": "{{1:2}}After sleeping for ages, Master Link has\nfinally awoken. It seems his memory is\ncompletely gone...\n{{1:2}}But that hardly mattered to Grandmother.\nI believe this is the first time I've ever\nseen her quite so happy. \n{{1:2}}Master Link himself looks so gallant...\nHe is the very picture of the hero\nI always imagined.\n{{1:2}}His blond sideburns flow like a golden\nwaterfall over his dignified, pointy ears.\n\n{{1:2}}And the way his hair is so perfectly\nparted to the side, wow!{{0:4}}{{1:2}}I don't know why, but my heart won't\nstop beating a mile a minute...{{1:4:180019000101}}",
+      "tr": "{{1:2}}Uzun yıllar süren uykusunun ardından\nEfendi Link nihayet uyandı. Görünüşe göre\nhafızasını tamamen yitirmiş...\n{{1:2}}Ama Büyükanne bunu hiç dert etmedi.\nSanırım onu ilk kez bu kadar mutlu\ngörüyorum.\n{{1:2}}Efendi Link de öyle yiğit görünüyor ki...\nHayalimde canlandırdığım kahramanın\nta kendisi.\n{{1:2}}Sarı favorileri, asil ve sivri kulaklarının\nüzerinden altın bir şelale gibi süzülüyor.\n\n{{1:2}}Saçlarının yana doğru kusursuzca ayrılışı\nyok mu, tek kelimeyle harika!{{0:4}}{{1:2}}Neden bilmiyorum ama kalbim deli gibi\nçarpıp duruyor...{{1:4:180019000101}}"
+    },
+    {
+      "label": "Diary09",
+      "en": "{{1:2}}After sleeping for ages, Master Link has\nfinally awoken. It seems his memory is\ncompletely gone...\n{{1:2}}But that hardly mattered to Grandmother.\nI believe this is the first time I've ever\nseen her quite so happy. \n{{1:2}}Master Link himself looks so gallant...\nHe is the very picture of the hero\nI always imagined.\n{{1:2}}His blond sideburns flow like a golden\nwaterfall over his dignified, pointy ears.\n\n{{1:2}}And the way his hair is so perfectly\nparted to the side, wow!{{0:4}}{{1:2}}I don't know why, but my heart won't\nstop beating a mile a minute...{{1:5:1700180019000002}}",
+      "tr": "{{1:2}}Uzun yıllar süren uykusunun ardından\nEfendi Link nihayet uyandı. Görünüşe göre\nhafızasını tamamen yitirmiş...\n{{1:2}}Ama Büyükanne bunu hiç dert etmedi.\nSanırım onu ilk kez bu kadar mutlu\ngörüyorum.\n{{1:2}}Efendi Link de öyle yiğit görünüyor ki...\nHayalimde canlandırdığım kahramanın\nta kendisi.\n{{1:2}}Sarı favorileri, asil ve sivri kulaklarının\nüzerinden altın bir şelale gibi süzülüyor.\n\n{{1:2}}Saçlarının yana doğru kusursuzca ayrılışı\nyok mu, tek kelimeyle harika!{{0:4}}{{1:2}}Neden bilmiyorum ama kalbim deli gibi\nçarpıp duruyor...{{1:5:1700180019000002}}"
+    },
+    {
+      "label": "Diary02",
+      "en": "{{1:2}}Grandmother says she conspired with\nPrincess Zelda and Auntie Purah\n100 years ago.\n{{1:2}}They decided to put a lone swordsman\ninto a long sleep so as to prepare for\na time that was foretold in legends.\n{{1:2}}The name of that swordsman...\nis Link.\n\n{{1:2}}Since then, Grandmother has been\nwaiting for him to reappear after\nall this time.\n{{1:2}}I, too, pray that he awakens soon.\nFor the sake of Hyrule...and for\nGrandmother's sake as well.",
+      "tr": "{{1:2}}Büyükanne, 100 yıl önce Prenses Zelda ve\nPurah Teyze ile gizli bir plan yaptıklarını\nanlattı.\n{{1:2}}Efsanelerde kehanet edilen vakte\nhazırlanmak amacıyla yalnız bir kılıç\nustasını uzun bir uykuya yatırmışlar.\n{{1:2}}O kılıç ustasının adı...\nLink imiş.\n\n{{1:2}}Büyükanne o günden beri, bunca yılın\nardından onun yeniden ortaya çıkmasını\nbekliyor.\n{{1:2}}Ben de yakında uyanması için dua\nediyorum. Hem Hyrule'un... hem de\nBüyükanne'nin hatırı için."
+    },
+    {
+      "label": "Diary08",
+      "en": "{{1:2}}Grandmother says that she conspired\nwith Princess Zelda and Auntie Purah\n100 years ago.\n{{1:2}}They decided to put a lone swordsman\ninto a long sleep in order to prepare\nfor an event that was foretold.\n{{1:2}}Since then, Grandmother has been\nwaiting for him to reappear after\nall these years.\n{{1:2}}I, too, pray that he comes soon.\nFor the sake of Hyrule...and for\nGrandmother's sake as well.{{1:4:170019000001}}",
+      "tr": "{{1:2}}Büyükanne, 100 yıl önce Prenses Zelda ve\nPurah Teyze ile gizli bir plan yaptıklarını\nanlattı.\n{{1:2}}Kehanet edilen bir olaya hazırlanmak\namacıyla yalnız bir kılıç ustasını uzun\nbir uykuya yatırmışlar.\n{{1:2}}Büyükanne o günden beri, bunca yılın\nardından onun yeniden ortaya çıkmasını\nbekliyor.\n{{1:2}}Ben de yakında gelmesi için dua\nediyorum. Hem Hyrule'un... hem de\nBüyükanne'nin hatırı için.{{1:4:170019000001}}"
+    },
+    {
+      "label": "Diary03",
+      "en": "{{1:2}}I must admit that I'm still not great at\ninteracting with young men.{{0:4}}{{1:2}}But I think I am finally able to speak\nto Master Link while looking him in\nthe eyes! Those wonderful eyes...\n{{1:2}}Naturally I still get a little embarrassed...\nbut I can't help it! I always follow his\ngorgeous gaze with my own.\n{{1:2}}I blame his beautiful blue eyes. Ugh.\nThis is all so strange...{{1:4:180019000101}}",
+      "tr": "{{1:2}}İtiraf etmeliyim ki genç erkeklerle iletişim\nkurmakta pek başarılı sayılmam.{{0:4}}{{1:2}}Ama sanırım artık Efendi Link ile gözlerinin\niçine bakarak konuşabiliyorum!\nO harika gözlerinin...\n{{1:2}}Elbette yine biraz utanıyorum... ama\nkendime engel olamıyorum! Bakışlarım hep\nonun büyüleyici gözlerine takılıyor.\n{{1:2}}Hepsi o güzel mavi gözlerinin suçu. Of.\nBütün bunlar öyle tuhaf ki...{{1:4:180019000101}}"
+    },
+    {
+      "label": "Diary10",
+      "en": "{{1:2}}I must admit that I'm still not great at\ninteracting with young men.{{0:4}}{{1:2}}But I think I am finally able to speak\nto Master Link while looking him in\nthe eyes! Those wonderful eyes...\n{{1:2}}Naturally I still get a little embarrassed...\nbut I can't help it! I always follow his\ngorgeous gaze with my own.\n{{1:2}}I blame his beautiful blue eyes. Ugh.\nThis is all so strange...{{1:5:1700180019000002}}",
+      "tr": "{{1:2}}İtiraf etmeliyim ki genç erkeklerle iletişim\nkurmakta pek başarılı sayılmam.{{0:4}}{{1:2}}Ama sanırım artık Efendi Link ile gözlerinin\niçine bakarak konuşabiliyorum!\nO harika gözlerinin...\n{{1:2}}Elbette yine biraz utanıyorum... ama\nkendime engel olamıyorum! Bakışlarım hep\nonun büyüleyici gözlerine takılıyor.\n{{1:2}}Hepsi o güzel mavi gözlerinin suçu. Of.\nBütün bunlar öyle tuhaf ki...{{1:5:1700180019000002}}"
+    },
+    {
+      "label": "Diary04",
+      "en": "{{1:2}}I wonder if Master Link is in love with\nPrincess Zelda...\n\n{{1:2}}If so, I think they suit each other quite\nsplendidly. If they became a couple,\nI'd give that pairing my full support.\n{{1:2}}Though just the thought of that makes\nmy heart hurt...\n\n{{1:2}}I wonder if I'm coming down with\nsomething. I'll ask Grandmother for\nsome medicine tomorrow.{{1:4:180019000101}}",
+      "tr": "{{1:2}}Acaba Efendi Link, Prenses Zelda'ya\naşık mı...\n\n{{1:2}}Öyleyse birbirlerine fevkalade\nyakıştıklarını düşünüyorum. Birlikte\nolurlarsa onları tüm kalbimle desteklerim.\n{{1:2}}Gerçi bunu düşünmek bile kalbimi\nsızlatıyor...\n\n{{1:2}}Acaba bir hastalığa mı yakalanıyorum?\nYarın Büyükanne'den biraz ilaç\nisteyeceğim.{{1:4:180019000101}}"
+    },
+    {
+      "label": "Diary11",
+      "en": "{{1:2}}I wonder if Master Link is in love with\nPrincess Zelda...\n\n{{1:2}}If so, I think they suit each other quite\nsplendidly. If they became a couple,\nI'd give that pairing my full support.\n{{1:2}}Though just the thought of that makes\nmy heart hurt...\n\n{{1:2}}I wonder if I'm coming down with\nsomething. I'll ask Grandmother for\nsome medicine tomorrow.{{1:5:1700180019000002}}",
+      "tr": "{{1:2}}Acaba Efendi Link, Prenses Zelda'ya\naşık mı...\n\n{{1:2}}Öyleyse birbirlerine fevkalade\nyakıştıklarını düşünüyorum. Birlikte\nolurlarsa onları tüm kalbimle desteklerim.\n{{1:2}}Gerçi bunu düşünmek bile kalbimi\nsızlatıyor...\n\n{{1:2}}Acaba bir hastalığa mı yakalanıyorum?\nYarın Büyükanne'den biraz ilaç\nisteyeceğim.{{1:5:1700180019000002}}"
+    },
+    {
+      "label": "Diary05",
+      "en": "{{1:2}}When I asked Grandmother for some\nmedicine, she just sat there with a grin\non her face.\n{{1:2}}I went to Cado and Dorian to ask them\nwhat that meant, but they just grinned\nat me too.\n{{1:2}}In the end, I wasn't able to get any\nmedicine...{{1:4:180019000101}}",
+      "tr": "{{1:2}}Büyükanne'den ilaç istediğimde yüzünde\nbir tebessümle öylece oturup baktı.\n\n{{1:2}}Bunun ne anlama geldiğini sormak için\nCado ve Dorian'ın yanına gittim ama\nonlar da bana bakıp sırıttılar.\n{{1:2}}Sonunda hiç ilaç alamadım...{{1:4:180019000101}}"
+    },
+    {
+      "label": "Diary12",
+      "en": "{{1:2}}When I asked Grandmother for some\nmedicine, she just sat there with a grin\non her face.\n{{1:2}}I went to Cado and Dorian to ask them\nwhat that meant, but they just grinned\nat me too.\n{{1:2}}In the end, I wasn't able to get any\nmedicine...{{1:5:1700180019000002}}",
+      "tr": "{{1:2}}Büyükanne'den ilaç istediğimde yüzünde\nbir tebessümle öylece oturup baktı.\n\n{{1:2}}Bunun ne anlama geldiğini sormak için\nCado ve Dorian'ın yanına gittim ama\nonlar da bana bakıp sırıttılar.\n{{1:2}}Sonunda hiç ilaç alamadım...{{1:5:1700180019000002}}"
+    },
+    {
+      "label": "Diary06",
+      "en": "{{1:2}}I wonder where Master Link is now\nand what he's doing...\n\n{{1:2}}What kind of dreams flit through that\nhead of his as he sleeps?{{0:4}}{{1:2}}Thinking of him keeps me awake at night.{{0:4}}{{1:2}}Oh, Link...{{1:5:1700180019000002}}",
+      "tr": "{{1:2}}Acaba Efendi Link şu an nerede ve\nne yapıyor...\n\n{{1:2}}Uyurken aklından nasıl rüyalar\ngeçiyor acaba?{{0:4}}{{1:2}}Onu düşünmekten geceleri gözüme uyku\ngirmiyor.{{0:4}}{{1:2}}Ah, Link...{{1:5:1700180019000002}}"
+    },
+    {
+      "label": "0020",
+      "en": "First page.",
+      "tr": "İlk sayfa."
+    },
+    {
+      "label": "0021",
+      "en": "Final entry.",
+      "tr": "Son yazı."
+    },
+    {
+      "label": "0022",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    },
+    {
+      "label": "0023",
+      "en": "Next page.",
+      "tr": "Sonraki sayfa."
+    },
+    {
+      "label": "0024",
+      "en": "Previous page.",
+      "tr": "Önceki sayfa."
+    },
+    {
+      "label": "0025",
+      "en": "Stop reading.",
+      "tr": "Okumayı bırak."
+    },
+    {
+      "label": "0026",
+      "en": "Read.",
+      "tr": "Oku."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0900}}Oh...{{0:3:0200}}Master{{0:3:FFFF}} Link...{{5:0}}{{0:4}}Because I wasn't there...{{5:0}}the heirloom...{{5:0}}\nOur precious Sheikah heirloom...{{1:10:0F0001CD}}",
+      "tr": "{{3:1:0900}}Ah... {{0:3:0200}}Efendi{{0:3:FFFF}} Link...{{5:0}}{{0:4}}Ben başında olmadığım için...{{5:0}} yadigar...{{5:0}}\nKıymetli Sheikah yadigarımız...{{1:10:0F0001CD}}"
+    },
+    {
+      "label": "0015",
+      "en": "Actually...",
+      "tr": "Aslında..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0414}}{{0:2:7D00}}What?!{{5:2}}{{0:4}}{{0:2:6400}}Oh... So that means the heirloom...{{5:0}}\nhas finally fulfilled its purpose.",
+      "tr": "{{3:1:0414}}{{0:2:7D00}}Ne?!{{5:2}}{{0:4}}{{0:2:6400}}Ah... Demek ki yadigar...{{5:0}}\nnihayet amacını yerine getirdi."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0112}}Thank goodness!{{5:2}}{{0:4}}{{3:1:0100}}It doesn't matter how it happened,{{5:0}}\nso long as the object we have guarded\npreciously for generations...\nSo long as it was able to help you out in\nsome way, {{5:2}}I couldn't be happier!{{0:4}}I pray that the protection of the gods\nof old{{5:0}} follows you wherever you go...",
+      "tr": "{{3:1:0112}}Çok şükür!{{5:2}}{{0:4}}{{3:1:0100}}Nasıl olduğunun hiçbir önemi yok;{{5:0}}\nnesiller boyu gözümüz gibi koruduğumuz\nbu emanet...\nSize azıcık da olsa faydası dokunduysa,{{5:2}}\nbundan daha büyük mutluluk olamaz!{{0:4}}Kadim tanrıların korumasının{{5:0}} gittiğiniz\nher yerde sizinle olması için dua ediyorum..."
+    },
+    {
+      "label": "Near01",
+      "en": "Ahhhh...",
+      "tr": "Ahhhh..."
+    },
+    {
+      "label": "Near02",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "Near03",
+      "en": "I love the sound of rain...",
+      "tr": "Yağmurun sesini çok seviyorum..."
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Please cover yourself up...",
+      "tr": "Lütfen üzerinizi örtün..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Calm down!",
+      "tr": "Sakin olun!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "You're scaring me!",
+      "tr": "Beni korkutuyorsunuz!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "P-please stop!",
+      "tr": "L-lütfen durun!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "M-Master Link!",
+      "tr": "E-Efendi Link!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "S-sweltering!",
+      "tr": "Ç-çok yakıcı!"
+    }
+  ]
+}

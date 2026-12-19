@@ -1,0 +1,105 @@
+{
+  "file": "EventFlowMsg/HyruleDepthMini_WhiteHorse.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "A long time back, my grandfather told me\nthat he once saw the royal family's\n{{0:3:0000}}white horse {{0:3:FFFF}}grazing on {{0:3:0200}}Safula Hill{{0:3:FFFF}}...",
+      "tr": "Çok eskiden dedem bana, kraliyet\nailesinin {{0:3:0000}}beyaz atını{{0:3:FFFF}} {{0:3:0200}}Safula Tepesi'nde{{0:3:FFFF}}\notlarken gördüğünü anlatmıştı..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0A00}}Oh! You—\nThat {{0:3:0000}}white horse{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A00}}Ah! Sen...\nO {{0:3:0000}}beyaz at{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0A15}}Oh! You—\nThat {{0:3:0000}}white horse{{0:3:FFFF}}!\n\n{{3:1:0401}}You can {{0:3:0200}}register that beauty {{0:3:FFFF}}at  this\nstable's reception desk.{{5:0}} Go {{0:3:0200}}register{{0:3:FFFF}} the\n{{0:3:0000}}white horse {{0:3:FFFF}}and then come right back!",
+      "tr": "{{3:1:0A15}}Ah! Sen...\nO {{0:3:0000}}beyaz at{{0:3:FFFF}}!\n\n{{3:1:0401}}O güzelliği bu ahırın danışmasında\n{{0:3:0200}}kayıt ettirebilirsin{{0:3:FFFF}}.{{5:0}} Hadi {{0:3:0000}}beyaz atı{{0:3:FFFF}}\n{{0:3:0200}}kayıt ettir{{0:3:FFFF}} de hemen gel!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0B10}}The thing is...{{5:1}}just the other day, one of\nour customers said he saw a {{0:3:0000}}white horse{{0:3:FFFF}}\non {{0:3:0200}}Safula Hill {{0:3:FFFF}}recently...\n{{3:1:0000}}Could it be a relative of the royal family's\n{{0:3:0000}}white horse {{0:3:FFFF}}from my grandfather's day?\n\nWell, if you happen to see a {{0:3:0000}}white horse{{0:3:FFFF}}\non your travels,{{5:1}} do you think you could\nbring it back to me?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B10}}Şey...{{5:1}} Geçen gün müşterilerimizden\nbiri, yakın zamanda {{0:3:0200}}Safula Tepesi'nde{{0:3:FFFF}}\n{{0:3:0000}}beyaz bir at{{0:3:FFFF}} gördüğünü söyledi...\n{{3:1:0000}}Acaba dedemin zamanındaki kraliyet\nailesinin {{0:3:0000}}beyaz atının{{0:3:FFFF}} soyundan mı?\n\nYolculukların sırasında {{0:3:0000}}beyaz bir ata{{0:3:FFFF}}\nrastlarsan{{5:1}} onu bana getirir misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Leave it to me!",
+      "tr": "Bana bırak!"
+    },
+    {
+      "label": "0001",
+      "en": "Not worth my time.",
+      "tr": "Vaktim yok."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0714}}Thank you!{{5:1}} If you see the {{0:3:0000}}white horse{{0:3:FFFF}},\nplease {{0:3:0200}}register it {{0:3:FFFF}}at a stable and bring\nit to me.\n{{3:1:0000}}The {{0:3:0000}}white horse {{0:3:FFFF}}on {{0:3:0200}}Safula Hill{{0:3:FFFF}}\nsupposedly has a beautiful, pure-white\ncoat without any mottling.\nI hear it's very elusive, though.\nGood luck.",
+      "tr": "{{3:1:0714}}Teşekkürler!{{5:1}} Eğer {{0:3:0000}}beyaz atı{{0:3:FFFF}} görürsen,\nlütfen bir ahırda {{0:3:0200}}kayıt ettirip{{0:3:FFFF}} bana\ngetir.\n{{3:1:0000}}{{0:3:0200}}Safula Tepesi'ndeki{{0:3:FFFF}} {{0:3:0000}}beyaz atın{{0:3:FFFF}}\nhiç lekesiz, bembeyaz bir postu\nolduğu söyleniyor.\nAma yakalaması çok zormuş.\nİyi şanslar."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}A traveler...{{5:1}} Tell me, have you seen a\n{{0:3:0000}}pure-white horse{{0:3:FFFF}} anywhere?",
+      "tr": "{{3:1:0000}}Bir gezgin...{{5:1}} Söylesene, herhangi bir\nyerde {{0:3:0000}}bembeyaz bir at{{0:3:FFFF}} gördün mü?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0100}}Oh, did you decide to take on my request\nafter all?",
+      "tr": "{{3:1:0100}}Ah, ricamı kabul etmeye mi karar\nverdin?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:090C}}I understand. {{5:1}}It's likely a wild-goose\nchase anyway...",
+      "tr": "{{3:1:090C}}Anlıyorum.{{5:1}} Zaten boş bir hayal peşinde\nkoşmak gibi bir şey bu..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}The {{0:3:0000}}white horse {{0:3:FFFF}}on {{0:3:0200}}Safula Hill{{0:3:FFFF}}\nsupposedly has a beautiful pure-white\ncoat without any mottling...\nThey say it roams by itself,{{5:0}} apart\nfrom other groups of horses.\n\nIf you end up finding it and {{0:3:0200}}registering it{{0:3:FFFF}}\nat a stable, I'd really love to see it.\nThanks.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Safula Tepesi'ndeki{{0:3:FFFF}} {{0:3:0000}}beyaz atın{{0:3:FFFF}}\nhiç lekesiz, bembeyaz bir postu\nolduğu söyleniyor...\nDiğer at sürülerinden ayrı,{{5:0}} tek başına\ndolaşırmış.\n\nOnu bulup bir ahırda {{0:3:0200}}kayıt ettirirsen{{0:3:FFFF}},\ngörmeyi çok isterim. Teşekkürler."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0A00}}What?{{5:1}} You brought the royal family's\n{{0:3:0000}}white horse{{0:3:FFFF}}?{{5:1}} Well I'll be...{{5:1}}\nGrandpa wasn't lying!\n{{3:1:0101}}Son, you just made my life. Staying alive\nin this godforsaken land may just have\nbeen worth it after all.\n{{3:1:0001}}I've got a surprise for you. My grandpa\nhanded this down to me, and now I'm\nhanding it down to you.\nI present to you...the royal family's\nsaddle and bridle!{{5:1}} Custom fitted for\nthe white royal horse!",
+      "tr": "{{3:1:0A00}}Ne?{{5:1}} Kraliyet ailesinin {{0:3:0000}}beyaz atını{{0:3:FFFF}}\nmı getirdin?{{5:1}} Vay canına...{{5:1}}\nDedem yalan söylemiyormuş!\n{{3:1:0101}}Evlat, ömrüme ömür kattın. Bu zorlu\ntopraklarda hayatta kalmama değmiş\ndemek ki.\n{{3:1:0001}}Sana bir sürprizim var. Dedem bunu\nbana emanet etmişti, şimdi ben de\nsana devrediyorum.\nKarşında... kraliyet eyeri ve dizgini!{{5:1}}\nKraliyet beyaz atı için özel olarak\nyapılmıştır!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0A00}}What?!{{5:1}} You found the {{0:3:0000}}white horse{{0:3:FFFF}}?{{5:1}}\nWell {{0:3:0200}}register it{{0:3:FFFF}} and bring it here! ",
+      "tr": "{{3:1:0A00}}Ne?!{{5:1}} {{0:3:0000}}Beyaz atı{{0:3:FFFF}} mı buldun?{{5:1}}\nHemen {{0:3:0200}}kayıt ettir{{0:3:FFFF}} de buraya getir!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0701}}The{{0:3:0000}} white horse {{0:3:FFFF}}that {{0:3:0200}}Princess{{0:3:FFFF}} {{0:3:0200}}Zelda{{0:3:FFFF}}\nrode. The one my grandfather told me\nabout when I was little...\n{{3:1:0101}}The sight of the princess riding atop the\n{{0:3:0000}}white horse {{0:3:FFFF}}was supposed to be a beauty\nbeyond words...\n{{3:1:0109}}There's no doubt about it, this {{0:3:0000}}horse{{0:3:FFFF}} is\nthe grandchild of that horse of long ago.{{5:2}}\nSo beautiful...{{5:1}} So pure...{{5:1}}",
+      "tr": "{{3:1:0701}}{{0:3:0200}}Prenses{{0:3:FFFF}} {{0:3:0200}}Zelda'nın{{0:3:FFFF}} bindiği {{0:3:0000}}beyaz at{{0:3:FFFF}}.\nKüçükken dedemin bana anlattığı at...\n\n{{3:1:0101}}Prensesin bu {{0:3:0000}}beyaz atın{{0:3:FFFF}} sırtındaki\ngörünüşü kelimelerle anlatılamayacak\nkadar güzelmiş...\n{{3:1:0109}}Hiç şüphe yok, bu {{0:3:0000}}at{{0:3:FFFF}} o eski atın\ntorunu.{{5:2}} Ne kadar güzel...{{5:1}}\nNe kadar saf...{{5:1}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}You can {{0:3:0200}}register your horse{{0:3:FFFF}} here at the\nstable's reception desk!{{5:1}} Talk to me again\nafter you've {{0:3:0200}}registered {{0:3:FFFF}}your {{0:3:0000}}white horse{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Bu ahırın danışmasında {{0:3:0200}}atını kayıt\nettirebilirsin{{0:3:FFFF}}!{{5:1}} {{0:3:0000}}Beyaz atını{{0:3:FFFF}} {{0:3:0200}}kayıt\nettirdikten{{0:3:FFFF}} sonra tekrar konuş benimle!"
+    },
+    {
+      "label": "Near00",
+      "en": "Pure white...horse...",
+      "tr": "Bembeyaz... bir at..."
+    },
+    {
+      "label": "Near01",
+      "en": "Long...ago...",
+      "tr": "Çok... eskiden..."
+    },
+    {
+      "label": "Near02",
+      "en": "Princess Zelda's horse...",
+      "tr": "Prenses Zelda'nın atı..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:070B}}My grandpa's stories were true?{{5:1}}\nThe {{0:3:0000}}white horse{{0:3:FFFF}} I dreamed of is right\nbefore my eyes!",
+      "tr": "{{3:1:070B}}Dedemin hikayeleri gerçekmiş demek?{{5:1}}\nHayalini kurduğum {{0:3:0000}}beyaz at{{0:3:FFFF}} tam\nkarşımda duruyor!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:070B}}There's something I'd like to present you\nwith! These are the royal family's saddle\nand bridle!\n{{3:1:0001}}The royal saddle and bridle are custom\nfit for this {{0:3:0000}}white horse{{0:3:FFFF}}!",
+      "tr": "{{3:1:070B}}Sana armağan etmek istediğim bir şey\nvar! Bunlar kraliyet ailesinin eyeri\nve dizgini!\n{{3:1:0001}}Kraliyet eyeri ve dizgini bu {{0:3:0000}}beyaz at{{0:3:FFFF}}\niçin özel olarak yapılmıştır!"
+    }
+  ]
+}

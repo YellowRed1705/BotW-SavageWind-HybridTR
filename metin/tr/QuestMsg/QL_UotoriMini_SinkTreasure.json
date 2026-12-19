@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_UotoriMini_SinkTreasure.msbt",
+  "entries": [
+    {
+      "label": "QL_UotoriMini_SinkTreasure_Name",
+      "en": "Sunken Treasure",
+      "tr": "Batık Hazine"
+    },
+    {
+      "label": "QL_UotoriMini_SinkTreasure_Desc",
+      "en": "The retired fisherman Rozel lives a quiet life,\nspending each day simply staring at the sea.\n\nHe shared a legend of a {{0:3:0000}}sunken treasure{{0:3:FFFF}}:\n\n\"The treasure sleeps in the center of the\ngolden triangle.\"\n\nYou should check it out.",
+      "tr": "Emekli balıkçı Rozel sakin bir hayat sürüyor,\nher gününü yalnızca denizi izleyerek geçiriyor.\n\nSeninle bir {{0:3:0000}}batık hazine{{0:3:FFFF}} efsanesini paylaştı:\n\n\"Hazine, altın üçgenin ortasında uyur.\"\n\nBir gidip baksan iyi olur."
+    },
+    {
+      "label": "QL_UotoriMini_SinkTreasure_Salvage",
+      "en": "\"The treasure sleeps in the center of the\ngolden triangle.\"\n\nYou pinpointed the location referred to by\nthe legend and retrieved the treasure from\nthe waters off Clarnet Coast.\n\nYou should tell Rozel the good news.",
+      "tr": "\"Hazine, altın üçgenin ortasında uyur.\"\n\nEfsanenin işaret ettiği yeri tespit ettin ve\nClarnet Sahili açıklarındaki sulardan hazineyi\nçıkardın.\n\nRozel'e bu iyi haberi vermelisin."
+    },
+    {
+      "label": "QL_UotoriMini_SinkTreasure_Finish",
+      "en": "Rozel looked happy when he heard about\nthe treasure.\n\nThe idea that there may be more treasure\nstill waiting in the ocean depths tickles your\nsense of adventure.",
+      "tr": "Rozel hazineyi duyunca çok mutlu göründü.\n\nOkyanusun derinliklerinde hala bekleyen başka\nhazineler olabileceği fikri macera duygunu\nkamçılıyor."
+    }
+  ]
+}

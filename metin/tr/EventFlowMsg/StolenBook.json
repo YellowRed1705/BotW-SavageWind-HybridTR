@@ -1,0 +1,620 @@
+{
+  "file": "EventFlowMsg/StolenBook.msbt",
+  "entries": [
+    {
+      "label": "Npc_Kakariko002_Near",
+      "en": "{{4:1:23CD}}This is awful...",
+      "tr": "{{4:1:23CD}}Bu korkunç bir şey..."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near002",
+      "en": "{{3:1:020E}}How could they?",
+      "tr": "{{3:1:020E}}Bunu nasıl yaparlar?"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near003",
+      "en": "I must do something.",
+      "tr": "Bir şeyler yapmalıyım."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near004",
+      "en": "I should turn back...",
+      "tr": "Geri dönsem iyi olur..."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near007",
+      "en": "Sure is quiet out here...",
+      "tr": "Buralar da pek sessizmiş..."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near008",
+      "en": "{{3:1:0413}}What was that?!",
+      "tr": "{{3:1:0413}}Ne sesiydi o?!"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near009",
+      "en": "Must be imagining things.",
+      "tr": "Bana öyle geldi herhalde."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near010",
+      "en": "{{3:1:020E}}Show yourself!",
+      "tr": "{{3:1:020E}}Çık ortaya!"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near012",
+      "en": "I can't believe this.",
+      "tr": "Buna inanamıyorum."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_Near013",
+      "en": "Who did this?",
+      "tr": "Bunu kim yaptı?"
+    },
+    {
+      "label": "Npc_Kakariko002_R_001",
+      "en": "{{3:1:0925}}{{0:3:0200}}Link{{0:3:FFFF}}...{{5:2}}{{0:4}}I swear I only took my eyes off it for a\nsecond!{{5:2}}{{0:4}}What should I...{{5:2}}\nWhat should I do?{{1:4:000001000002}}",
+      "tr": "{{3:1:0925}}{{0:3:0200}}Link{{0:3:FFFF}}...{{5:2}}{{0:4}}Yemin ederim gözümü üzerinden yalnızca\nbir saniyeliğine ayırdım!{{5:2}}{{0:4}}Ne yapacağım...{{5:2}}\nŞimdi ne yapacağım ben?{{1:4:000001000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "What's wrong?",
+      "tr": "Sorun nedir?"
+    },
+    {
+      "label": "0001",
+      "en": "Keep your chin up.",
+      "tr": "Üzülme, dik dur."
+    },
+    {
+      "label": "Npc_Kakariko002_R_002",
+      "en": "{{3:1:0901}}The {{0:3:0200}}Sheikah heirloom{{0:3:FFFF}}...{{5:2}}{{0:4}}{{0:2:7D00}}{{3:1:0325}}The{{0:3:0200}} heirloom {{0:3:FFFF}}has been stolen!{{0:2:6400}}{{5:2}}{{0:4}}And just when I had finally discovered\nthe {{0:3:0200}}heirloom{{0:3:FFFF}}'s secret...{{5:2}}",
+      "tr": "{{3:1:0901}}{{0:3:0200}}Sheikah yadigarı{{0:3:FFFF}}...{{5:2}}{{0:4}}{{0:2:7D00}}{{3:1:0325}}{{0:3:0200}}Yadigar{{0:3:FFFF}} çalındı!{{0:2:6400}}{{5:2}}{{0:4}}Hem de tam {{0:3:0200}}yadigarın{{0:3:FFFF}} sırrını nihayet\nçözmüşken...{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko002_R_003",
+      "en": "{{3:1:020E}}Keep my chin up?{{5:0}}\nDo you even realize how bad this is?!{{5:2}}\n\n{{3:1:0901}}The {{0:3:0200}}Shiekah heirloom{{0:3:FFFF}}...{{5:2}}{{0:4}}{{0:2:7D00}}{{3:1:0325}}The {{0:3:0200}}heirloom {{0:3:FFFF}}has been stolen!{{0:2:6400}}{{5:2}}{{0:4}}And just when I had finally discovered\nthe {{0:3:0200}}heirloom{{0:3:FFFF}}'s secret.{{5:2}}",
+      "tr": "{{3:1:020E}}Dik mi durayım?{{5:0}}\nDurumun ne kadar vahim olduğunun\nfarkında mısınız?!{{5:2}}\n{{3:1:0901}}{{0:3:0200}}Sheikah yadigarı{{0:3:FFFF}}...{{5:2}}{{0:4}}{{0:2:7D00}}{{3:1:0325}}{{0:3:0200}}Yadigar{{0:3:FFFF}} çalındı!{{0:2:6400}}{{5:2}}{{0:4}}Hem de tam {{0:3:0200}}yadigarın{{0:3:FFFF}} sırrını nihayet\nçözmüşken.{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko002_R_004",
+      "en": "{{3:1:0504}}{{0:3:0000}}\"The hero, as chosen by the Sheikah\nheirloom, will be gifted the blessing\nof antiquity.\"{{0:3:FFFF}}{{5:2}}{{0:4}}{{3:1:0000}}Paya thinks \"{{0:3:0000}}The hero, as chosen by the\nSheikah heirloom{{0:3:FFFF}}\" is you,{{5:0}} so she stayed\nup all night researching the {{0:3:0200}}heirloom{{0:3:FFFF}}.\n{{3:1:0000}}She came to the conclusion that\n\"{{0:3:0000}}the blessing of antiquity{{0:3:FFFF}}\"{{5:0}} refers to\none of those {{0:3:0000}}ancient shrines{{0:3:FFFF}}.\nAnd that the {{0:3:0200}}heirloom{{0:3:FFFF}} is the {{0:3:0000}}key that\nopens the shrine{{0:3:FFFF}}.\n\n{{3:1:0911}}And just before we were able to tell\nyou this, the thing is stolen!",
+      "tr": "{{3:1:0504}}{{0:3:0000}}\"Sheikah yadigarının seçtiği kahramana\nkadim çağların lütfu bahşedilecek.\"{{0:3:FFFF}}{{5:2}}{{0:4}}{{3:1:0000}}Paya, \"{{0:3:0000}}Sheikah yadigarının seçtiği\nkahraman{{0:3:FFFF}}\" sözünün seni işaret ettiğini\ndüşündü;{{5:0}} bütün gece {{0:3:0200}}yadigarı{{0:3:FFFF}} araştırdı.\n{{3:1:0000}}Sonunda \"{{0:3:0000}}kadim çağların lütfu{{0:3:FFFF}}\"{{5:0}} ifadesinin\nşu {{0:3:0000}}kadim tapınaklardan{{0:3:FFFF}} birini anlattığı\nsonucuna vardı.\nVe {{0:3:0200}}yadigarın{{0:3:FFFF}} da {{0:3:0000}}o tapınağı açan\nanahtar{{0:3:FFFF}} olduğunu anladı.\n\n{{3:1:0911}}Tam bunu sana söyleyecektik ki\nyadigar çalındı!"
+    },
+    {
+      "label": "Npc_Kakariko002_R_006",
+      "en": "{{3:1:0925}}I had been cleaning the{{0:3:0200}} heirloom{{0:3:FFFF}}\nregularly{{5:0}} every day from morning\nto dusk.\nSomeone must have stolen it during {{5:0}}\nthe deepest hour of the night.{{5:2}}\n\n{{3:1:0B01}}This place is off-limits to outsiders...{{5:2}}{{0:4}}And no one from the village would do\nsuch a thing!{{5:2}} Would they?{{5:1}}",
+      "tr": "{{3:1:0925}}{{0:3:0200}}Yadigarı{{0:3:FFFF}} her gün sabahtan akşama dek{{5:0}}\ndüzenli olarak temizliyordum.\n\nBirisi gecenin{{5:0}} en karanlık vaktinde\nçalmış olmalı.{{5:2}}\n\n{{3:1:0B01}}Buraya yabancıların girmesi yasaktır...{{5:2}}{{0:4}}Köyden kimse de böyle bir şey yapmaz!{{5:2}}\nYapmaz, değil mi?{{5:1}}"
+    },
+    {
+      "label": "Npc_Kakariko002_R_009",
+      "en": "{{3:1:0301}}Someone with evil intent came into this\nsacred place.\n\n{{3:1:0501}}I'm glad Grandmother is safe,{{5:2}} but I still\nfeel so...{{5:1}}violated.",
+      "tr": "{{3:1:0301}}Kötü niyetli biri bu kutsal mekana\ngirmiş.\n\n{{3:1:0501}}Büyükannem güvende olduğu için\nşükrediyorum{{5:2}} ama kendimi çok...{{5:1}}\nsavunmasız hissediyorum."
+    },
+    {
+      "label": "Npc_Kakariko002_R_010",
+      "en": "{{3:1:0511}}Link...{{5:0}} Paya is afraid that the thief may\nstill be nearby. Would you please stay by\nher side today?",
+      "tr": "{{3:1:0511}}Link...{{5:0}} Paya hırsızın yakınlarda\nolabileceğinden korkuyor. Bugün onun\nyanında kalır mısın?"
+    },
+    {
+      "label": "Npc_Kakariko002_R_011",
+      "en": "{{3:1:0112}}Master Link...\n\n\nThank you for staying by my side for the\nwhole day.\n\nI see now that crying and feeling scared\nwon't help us get the {{0:3:0200}}heirloom {{0:3:FFFF}}back.\n\n{{3:1:0000}}I checked with Dorian and Cado, but they\nsaid they didn't see anyone other than\nvillagers around.{{5:2}}\n{{3:1:050C}}I'll try again to remember all I can about\nthe night the {{0:3:0200}}heirloom {{0:3:FFFF}}was stolen,\nbut the thief may still be hiding nearby.{{5:0}}{{0:4}}{{3:1:0000}}I have a bad feeling. If you spot any\nsuspicious movement at night, {{0:3:0000}}don't\napproach{{0:3:FFFF}}...",
+      "tr": "{{3:1:0112}}Efendi Link...\n\n\nBütün gün yanımda kaldığınız için\nteşekkür ederim.\n\nArtık ağlayıp korkmanın {{0:3:0200}}yadigarı{{0:3:FFFF}} geri\nalmamıza yardım etmeyeceğini biliyorum.\n\n{{3:1:0000}}Dorian ve Cado'ya sordum ama etrafta\nköylülerden başka kimseyi\ngörmediklerini söylediler.{{5:2}}\n{{3:1:050C}}{{0:3:0200}}Yadigarın{{0:3:FFFF}} çalındığı geceye dair her şeyi\nhatırlamaya çalışacağım ama hırsız\nyakınlarda saklanıyor olabilir.{{5:0}}{{0:4}}{{3:1:0000}}İçimde kötü bir his var. Gece vakti\nşüpheli bir hareketlilik fark ederseniz,\n{{0:3:0000}}sakın yaklaşmayın{{0:3:FFFF}}..."
+    },
+    {
+      "label": "Npc_Kakariko002_R_008",
+      "en": "{{3:1:050C}}I clean the {{0:3:0200}}heirloom {{0:3:FFFF}}during the day,{{5:0}}\nso the thief must have snuck in\nat night.\n{{3:1:0000}}I checked with Dorian and Cado, but\nthey've only seen other villagers around.\n\n{{3:1:0B0C}}And I can't think that anyone in this\nvillage would do something like this.{{5:2}}\n\n{{3:1:0000}}Since the {{0:3:0200}}heirloom {{0:3:FFFF}}was stolen recently,\nthe thief could still be hiding nearby.{{5:0}}{{0:4}}{{3:1:0301}}Just to be safe—if you see someone\nacting suspiciously at night,\n{{0:3:0000}}don't approach them{{0:3:FFFF}}.{{5:2}}",
+      "tr": "{{3:1:050C}}Gündüzleri {{0:3:0200}}yadigarı{{0:3:FFFF}} temizlediğim için,{{5:0}}\nhırsız gece vakti gizlice girmiş olmalı.\n\n{{3:1:0000}}Dorian ve Cado'ya sordum ama etrafta\nyalnızca köylüleri görmüşler.\n\n{{3:1:0B0C}}Bu köyden herhangi birinin böyle bir şey\nyapabileceğine ihtimal vermiyorum.{{5:2}}\n\n{{3:1:0000}}{{0:3:0200}}Yadigar{{0:3:FFFF}} daha yeni çalındığına göre,\nhırsız yakınlarda saklanıyor olabilir.{{5:0}}{{0:4}}{{3:1:0301}}Ne olur ne olmaz - gece vakti şüpheli\ndavranan birini görürseniz,\n{{0:3:0000}}sakın yanına yaklaşmayın{{0:3:FFFF}}.{{5:2}}"
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:030C}}Link.{{0:4}}We were standing guard the whole time,{{5:0}}\nand yet this awful thing still happened.\n\n{{3:1:0B10}}How could we have let someone sneak\nright past us?",
+      "tr": "{{3:1:030C}}Link.{{0:4}}Sürekli nöbetteydik,{{5:0}} buna rağmen bu\nkorkunç olay yaşandı.\n\n{{3:1:0B10}}Birinin burnumuzun dibinden gizlice\ngeçmesine nasıl göz yumabildik?"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B0C}}Someone snuck in {{5:0}}and stole Lady Paya's\nmost prized possession...",
+      "tr": "{{3:1:0B0C}}Birisi gizlice içeri sızıp{{5:0}} Leydi Paya'nın\nen kıymetli emanetini çalmış..."
+    },
+    {
+      "label": "Talk10",
+      "en": "I'm sure Lady Paya would feel a little\nmore at ease if she saw Master Link's\nface.",
+      "tr": "Eminim Leydi Paya, Efendi Link'in yüzünü\ngörürse biraz olsun rahatlayacaktır."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_001",
+      "en": "{{3:1:0B10}}But who could have stolen the {{0:3:0200}}heirloom{{0:3:FFFF}}?{{5:2}}{{0:4}}There were some people visiting\nthe manor, but they were all\nknown villagers.\n{{3:1:0001}}I don't remember seeing anyone\nsuspicious.{{1:4:020003000001}}",
+      "tr": "{{3:1:0B10}}Ama {{0:3:0200}}yadigarı{{0:3:FFFF}} kim çalmış olabilir ki?{{5:2}}{{0:4}}Konağı ziyaret eden birkaç kişi oldu\nama hepsi tanıdığımız köylülerdi.\n\n{{3:1:0001}}Şüpheli kimseyi gördüğümü\nhatırlamıyorum.{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Who came by?",
+      "tr": "Kimler uğradı?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0B10}}The only people who came by yesterday\nwere...{{5:2}}{{0:4}}{{0:3:0200}}Lasli{{0:3:FFFF}} from the clothing shop{{5:2}} and\n{{0:3:0200}}Grandma{{0:3:FFFF}} {{0:3:0200}}Mellie{{0:3:FFFF}} from the plum garden.{{5:1}}\nThat's about it.{{5:2}}\n{{3:1:0001}}I didn't see anyone else.",
+      "tr": "{{3:1:0B10}}Dün buraya uğrayan tek kişiler...{{5:2}}{{0:4}}Giysi dükkanından {{0:3:0200}}Lasli{{0:3:FFFF}}{{5:2}} ve erik\nbahçesinden {{0:3:0200}}Mellie{{0:3:FFFF}} {{0:3:0200}}Nine{{0:3:FFFF}} idi.{{5:1}}\nHepsi bu kadar.{{5:2}}\n{{3:1:0001}}Başka kimseyi görmedim."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:050C}}The thief may still be nearby.{{5:1}}\n\n\nPlease take care of yourself, Master Link.",
+      "tr": "{{3:1:050C}}Hırsız yakınlarda olabilir.{{5:1}}\n\n\nLütfen kendinize dikkat edin, Efendi Link."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:080E}}That filthy thief!{{0:4}}Me and {{0:3:0200}}Dorian {{0:3:FFFF}}were standing guard the\nentire time!{{5:0}} How did they get past us?!\n\n{{3:1:0B10}}The only people we let through were\nknown villagers...{{1:4:060003000001}}",
+      "tr": "{{3:1:080E}}O alçak hırsız!{{0:4}}{{0:3:0200}}Dorian{{0:3:FFFF}} ile birlikte aralıksız nöbet\ntutuyorduk!{{5:0}} Bizi nasıl atlatabildi?!\n\n{{3:1:0B10}}İçeri girmesine izin verdiğimiz kişiler\nyalnızca tanıdığımız köylülerdi...{{1:4:060003000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Villagers?",
+      "tr": "Köylüler mi?"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0012}}Why isn't Dorian back yet?{{5:2}}\n\n\n{{3:1:0B10}}He said he was going to the area {{0:3:0200}}above\nthe village{{0:3:FFFF}}, but he should've been back\nby now.",
+      "tr": "{{3:1:0012}}Dorian neden dönmedi acaba?{{5:2}}\n\n\n{{3:1:0B10}}{{0:3:0200}}Köyün yukarısındaki{{0:3:FFFF}} bölgeye gideceğini\nsöylemişti ama şimdiye dek dönmüş\nolmalıydı."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0004}}Yes, known villagers are free to come and\ngo as they please.{{0:4}}I think the only people that stopped by\naround the time the heirloom went\nmissing were Lasli and Mellie.\n{{3:1:0B10}}They used to come around noonish,\nbut lately they've been stopping by\nat night.\n{{3:1:0009}}They must be too busy to stop by\nduring the day.",
+      "tr": "{{3:1:0004}}Evet, tanıdığımız köylüler diledikleri\ngibi girip çıkabilirler.{{0:4}}Yadigarın kaybolduğu sıralarda buraya\nuğrayan tek kişiler sanırım Lasli ve\nMellie idi.\n{{3:1:0B10}}Eskiden öğle saatlerinde gelirlerdi ama\nson günlerde gece vakti uğruyorlar.\n\n{{3:1:0009}}Gündüz vakti uğrayamayacak kadar\nmeşgul olmalılar."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0204}}We're on high alert for the time being.{{5:0}}\n{{0:3:0200}}Dorian{{0:3:FFFF}} and I will be on guard around\nthe clock.\nThe village should be safe,{{5:0}} but please do\nbe careful at night, Master Link...",
+      "tr": "{{3:1:0204}}Şimdilik teyakkuzdayız.{{5:0}} {{0:3:0200}}Dorian{{0:3:FFFF}} ve ben\ngece gündüz nöbet tutacağız.\n\nKöy güvende olacaktır,{{5:0}} ama siz yine de\ngeceleri dikkatli olun, Efendi Link..."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_1",
+      "en": "{{3:1:0416}}Whoa!{{5:1}} Well if it isn't Master Link.\nWhat are you doing wandering around\nin the dead of night?{{1:4:070003000001}}",
+      "tr": "{{3:1:0416}}Vay!{{5:1}} Efendi Link, siz miydiniz?\nGecenin bir yarısı buralarda ne arıyorsunuz\nböyle?{{1:4:070003000001}}"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_7",
+      "en": "{{3:1:0404}}Well, if it isn't Master Link...",
+      "tr": "{{3:1:0404}}Vay, Efendi Link..."
+    },
+    {
+      "label": "0007",
+      "en": "What are you doing?",
+      "tr": "Sen ne yapıyorsun?"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_2",
+      "en": "{{3:1:0A15}}Me? Um...{{5:0}}\nI was just...\n\n{{3:1:0B10}}The village...{{5:2}}\n\n\n{{3:1:080E}}Yes! {{5:1}}I was patrolling the village!{{5:1}}\nThe thief could be hiding anywhere,\nyou know!\nBut I should probably get back to my\npost. Leaving Cado alone on guard duty\nis dangerous.\nStay safe out here.",
+      "tr": "{{3:1:0A15}}Ben mi? Şey...{{5:0}}\nBen sadece...\n\n{{3:1:0B10}}Köyü...{{5:2}}\n\n\n{{3:1:080E}}Evet! {{5:1}}Köyde devriye geziyordum!{{5:1}}\nHırsız her yerde saklanıyor olabilir,\nbilirsiniz!\nAma görev yerime dönsem iyi olacak.\nCado'yu nöbette yalnız bırakmak\ntehlikelidir.\nDışarıda dikkatli olun."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_3",
+      "en": "{{3:1:0404}}You should really stop stalking about at\nnight like this, or someone may mistake\nyou for the thief.\nP-{{5:0}}please do be careful, Master Link.",
+      "tr": "{{3:1:0404}}Gece vakti böyle sessizce dolaşmayı\nbıraksanız iyi olur, yoksa biri sizi\nhırsız sanabilir.\nL-{{5:0}}lütfen dikkatli olun, Efendi Link."
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_4",
+      "en": "{{3:1:0A16}}Whoa!{{5:1}} Master Link?{{5:2}}\n\n\n{{3:1:0510}}I...uh, didn't expect to run into you\nhere!{{1:4:070003000001}}",
+      "tr": "{{3:1:0A16}}Vay!{{5:1}} Efendi Link?{{5:2}}\n\n\n{{3:1:0510}}Şey... burada sizinle karşılaşmayı hiç\nbeklemiyordum!{{1:4:070003000001}}"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_5",
+      "en": "{{3:1:0510}}You know,{{5:0}} stalking about at night around\nhere makes you look pretty suspicious.{{5:0}}\nSomeone may mistake you for the thief!\n{{3:1:0009}}Hahaha!",
+      "tr": "{{3:1:0510}}Biliyor musunuz,{{5:0}} gece vakti buralarda\ngizlice dolaşmanız epey şüphe çekiyor.{{5:0}}\nBiri sizi hırsız sanabilir!\n{{3:1:0009}}Hahaha!"
+    },
+    {
+      "label": "Npc_Kakariko007_S1_002_6",
+      "en": "{{3:1:0415}}What am I doing?{{5:2}}\n\n\n{{3:1:0B10}}I was...{{5:2}}just...{{5:2}}walking.\n\n\n{{3:1:0001}}Yes!{{5:0}} I was taking a walk at night!\n\n\nBut it seems I've walked a bit too far.{{5:1}}\nExcuse me.{{5:0}} I'm going to head back.",
+      "tr": "{{3:1:0415}}Ben ne mi yapıyorum?{{5:2}}\n\n\n{{3:1:0B10}}Ben...{{5:2}} sadece...{{5:2}} yürüyordum.\n\n\n{{3:1:0001}}Evet!{{5:0}} Gece yürüyüşüne çıkmıştım!\n\n\nAma görünüşe göre biraz fazla\nuzaklaşmışım.{{5:1}} İzninizle.{{5:0}} Geri döneceğim."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_001",
+      "en": "{{3:1:0702}}We're open every day!\nPrepare to be...{{5:1}}{{0:3:0200}}Enchanted{{0:3:FFFF}}!{{1:4:080003000001}}",
+      "tr": "{{3:1:0702}}Her gün açığız!\n{{5:1}}{{0:3:0200}}Büyülenmeye{{0:3:FFFF}} hazır olun!{{1:4:080003000001}}"
+    },
+    {
+      "label": "0008",
+      "en": "Nighttime activities?",
+      "tr": "Gece ne yapıyorsun?"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0206}}Excuse me?{{5:2}}\n\n\n{{3:1:0801}}It's none of your business what I do at\nnight!\n\n{{3:1:080E}}Maybe think about finding a new pick-up\nline.",
+      "tr": "{{3:1:0206}}Efendim?{{5:2}}\n\n\n{{3:1:0801}}Geceleri ne yaptığım seni hiç\nilgilendirmez!\n\n{{3:1:080E}}Bence git kendine daha iyi bir tanışma\nbahanesi bul."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0006}}So you thought you'd just chat me up\nout of the blue?{{5:2}}{{0:4}}{{3:1:0B01}}Are you...{{5:2}}{{0:4}}{{3:1:0714}}Are you hitting on me?{{5:2}}{{0:4}}Look, you're a good-looking guy and all,{{5:0}}\nbut I just got out of a toxic relationship.{{5:0}}\nSorry!",
+      "tr": "{{3:1:0006}}Demek durup dururken yanıma gelip\nlaflayabileceğini sandın?{{5:2}}{{0:4}}{{3:1:0B01}}Yoksa sen...{{5:2}}{{0:4}}{{3:1:0714}}Bana kur mu yapıyorsun?{{5:2}}{{0:4}}Bak, yakışıklı çocuksun falan ama,{{5:0}}\nyıpratıcı bir ilişkiden daha yeni çıktım.{{5:0}}\nKusura bakma!"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_002",
+      "en": "{{3:1:0414}}Who's there?{{5:0}}",
+      "tr": "{{3:1:0414}}Kim var orada?{{5:0}}"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003",
+      "en": "{{3:1:0501}}Is someone...{{5:1}} {{0:4}}{{3:1:0A14}}Is someone stalking me right now?!{{5:2}}{{0:4}}{{3:1:080E}}If you're following me, Jarod...{{5:1}}\nI told you it's over between us!\n\nSo stop following me!",
+      "tr": "{{3:1:0501}}Birisi...{{5:1}} {{0:4}}{{3:1:0A14}}Birisi beni gizlice takip mi ediyor?!{{5:2}}{{0:4}}{{3:1:080E}}Peşimdeki sensen Jarod...{{5:1}}\nAramızdaki her şeyin bittiğini sana\nsöylemiştim!\nArtık peşimi bırak!"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_1",
+      "en": "{{3:1:0416}}{{0:2:7D00}}AHHHH!{{0:2:6400}}{{5:2}}",
+      "tr": "{{3:1:0416}}{{0:2:7D00}}AAAAH!{{0:2:6400}}{{5:2}}"
+    },
+    {
+      "label": "0005",
+      "en": "Where's the heirloom?",
+      "tr": "Yadigar nerede?"
+    },
+    {
+      "label": "Npc_Kakariko016_001",
+      "en": "{{3:1:080E}}WHAT?!{{5:2}}\nWhat do you want?\n\nI'm just on my way to the shop!{{5:0}}\nStop following me!",
+      "tr": "{{3:1:080E}}NE?!{{5:2}}\nNe istiyorsun?\n\nSadece dükkana gidiyorum!{{5:0}}\nBeni takip etmeyi kes!"
+    },
+    {
+      "label": "Npc_Kakariko016_002",
+      "en": "{{3:1:0800}}WHAT?!{{5:1}}\nWhat do you want?\n\n{{3:1:0413}}Are you...{{5:2}}{{0:4}}{{3:1:0506}}Are you some kind of stalker?!{{5:2}}{{0:4}}Get out of here before I call for Dorian!",
+      "tr": "{{3:1:0800}}NE?!{{5:1}}\nNe istiyorsun?\n\n{{3:1:0413}}Yoksa sen...{{5:2}}{{0:4}}{{3:1:0506}}Sapık falan mısın?!{{5:2}}{{0:4}}Dorian'ı çağırmadan defol git buradan!"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_2",
+      "en": "{{3:1:090C}}I guess I can't keep it a secret any\nlonger.{{0:4}}Not even Claree knows...{{5:2}}{{0:4}}{{3:1:0501}}This is...{{5:2}}where the love of my life sleeps.{{5:2}}\nNo other guy has been able to stack up.{{0:4}}He passed a long time ago,{{5:0}} but I come\nhere every now and then to be with him.{{1:10:050001CD}}",
+      "tr": "{{3:1:090C}}Sanırım bunu daha fazla sır olarak\nsaklayamayacağım.{{0:4}}Claree bile bilmiyor...{{5:2}}{{0:4}}{{3:1:0501}}Burası...{{5:2}} hayatımın aşkının uyuduğu yer.{{5:2}}\nBaşka hiçbir erkek onun yerini tutamadı.{{0:4}}Çok uzun zaman önce hayata veda etti,{{5:0}}\nama arada sırada onunla olmak için\nburaya geliyorum.{{1:10:050001CD}}"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_6",
+      "en": "{{3:1:0000}}This is...{{5:1}}where the love of my life sleeps.{{0:4}}He got attacked by a monster and...{{5:2}}{{0:4}}{{3:1:0B00}}He promised...{{5:0}}he would always...{{5:0}}\nprotect me...{{5:2}}{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0000}}Burası...{{5:1}} hayatımın aşkının uyuduğu yer.{{0:4}}Bir canavarın saldırısına uğradı ve...{{5:2}}{{0:4}}{{3:1:0B00}}Beni her zaman...{{5:0}} koruyacağına...{{5:0}}\nsöz vermişti...{{5:2}}{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "0012",
+      "en": "So... Did you steal it?",
+      "tr": "Peki... Sen mi çaldın?"
+    },
+    {
+      "label": "0013",
+      "en": "Sorry for your loss...",
+      "tr": "Başın sağ olsun..."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_7",
+      "en": "{{3:1:0800}}Are you kidding me?\n\n\n{{3:1:0801}}I'm pouring my heart out, and you're\ngoing on about that stupid {{0:3:0200}}heirloom{{0:3:FFFF}}?!{{0:4}}Besides, how could I steal it when\nDorian and the others are guarding\nit all the time?\n{{3:1:080E}}There's no way I could do that without\nthem noticing!",
+      "tr": "{{3:1:0800}}Şaka mı yapıyorsun sen?\n\n\n{{3:1:0801}}Ben burada içimi döküyorum, sense\nşu aptal {{0:3:0200}}yadigardan{{0:3:FFFF}} bahsediyorsun?!{{0:4}}Hem Dorian ve diğerleri sürekli başında\nnöbet tutarken onu nasıl çalabilirim ki?\n\n{{3:1:080E}}Onlara fark ettirmeden böyle bir şey\nyapmam imkansız!"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_8",
+      "en": "{{3:1:0800}}Thanks, I guess.{{5:2}}{{0:4}}{{3:1:080E}}But next time, try to be a little more\nsensitive to people you don't know.{{0:4}}{{3:1:080E}}Everyone has their own issues to deal\nwith.",
+      "tr": "{{3:1:0800}}Sağ ol bari.{{5:2}}{{0:4}}{{3:1:080E}}Ama bir dahaki sefere tanımadığın\ninsanlara karşı biraz daha düşünceli\nolmaya çalış.{{0:4}}{{3:1:080E}}Herkesin kendine göre bir derdi var."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_3",
+      "en": "{{3:1:0506}}{{0:3:0200}}Heirloom{{0:3:FFFF}}?{{0:4}}You mean that thing in Impa's house?{{1:10:090001CD}}",
+      "tr": "{{3:1:0506}}{{0:3:0200}}Yadigar{{0:3:FFFF}} mı?{{0:4}}Impa'nın evindeki şu şeyden mi\nbahsediyorsun?{{1:10:090001CD}}"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_4",
+      "en": "{{3:1:080E}}How awful of you...{{5:2}}",
+      "tr": "{{3:1:080E}}Ne kadar kabasın...{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko012_S1_003_5",
+      "en": "{{3:1:0006}}What?!{{5:2}}{{0:4}}Why would I steal something like that?\n\n\n{{3:1:0B0C}}Are you...{{5:2}} Are you following me because\nyou think I'm a suspect?!{{5:2}}",
+      "tr": "{{3:1:0006}}Ne?!{{5:2}}{{0:4}}Öyle bir şeyi neden çalayım ki?\n\n\n{{3:1:0B0C}}Yoksa sen...{{5:2}} Benden şüphelendiğin için\nmi peşime takıldın?!{{5:2}}"
+    },
+    {
+      "label": "0009",
+      "en": "Did you steal it?",
+      "tr": "Onu sen mi çaldın?"
+    },
+    {
+      "label": "Npc_Kakariko016_100",
+      "en": "{{3:1:0A14}}What?!{{5:1}}\n\n\n{{3:1:0506}}Why are you even talking to me at this\nhour?\n\n{{0:3:0300}}{{0:2:5000}}Is this guy some kind of stalker?{{5:0}} He's a stalker!{{5:1}}\nI'm being stalked!{{5:1}} So this is what it's like...{{5:0}}\nI guess I'll have to visit him later.{{5:2}}{{0:2:6400}}\n{{3:1:0000}}{{0:3:FFFF}}It... It sure is dangerous to be out alone\nat night, huh? Maybe I'll just...head back\nto the shop.",
+      "tr": "{{3:1:0A14}}Ne?!{{5:1}}\n\n\n{{3:1:0506}}Gecenin bu saatinde neden benimle\nkonuşuyorsun ki?\n\n{{0:3:0300}}{{0:2:5000}}Bu adam gizli takipçi falan mı?{{5:0}} Kesin peşimde!{{5:1}}\nTakip ediliyorum!{{5:1}} Demek böyle bir hismiş...{{5:0}}\nSonra yanına uğramam gerekecek sanırım.{{5:2}}{{0:2:6400}}\n{{3:1:0000}}{{0:3:FFFF}}Gece... Gece vakti tek başına dışarıda\nolmak gerçekten tehlikeli, değil mi?\nEn iyisi... dükkana geri döneyim."
+    },
+    {
+      "label": "Npc_Kakariko016_101",
+      "en": "{{3:1:0306}}I need to be alone for a while...",
+      "tr": "{{3:1:0306}}Bir süre yalnız kalmaya ihtiyacım var..."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_Near001",
+      "en": "Any minute now...",
+      "tr": "Neredeyse vakti geldi..."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_Near002",
+      "en": "Nobody knows...",
+      "tr": "Kimse bilmiyor..."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_Near003",
+      "en": "I wonder if anyone knows.",
+      "tr": "Acaba bilen var mıdır."
+    },
+    {
+      "label": "Npc_Kakariko012_S1_Near004",
+      "en": "Phew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "Npc_Kakariko007_101",
+      "en": "{{3:1:080E}}I know you're there!{{5:2}}\nShow yourself!",
+      "tr": "{{3:1:080E}}Orada olduğunu biliyorum!{{5:2}}\nÇık ortaya!"
+    },
+    {
+      "label": "Npc_Assassin_1",
+      "en": "{{4:1:00CD}}You don't have to shout.{{5:0}} I'm right here.",
+      "tr": "{{4:1:00CD}}Bağırmana gerek yok.{{5:0}} Tam karşındayım."
+    },
+    {
+      "label": "Npc_Kakariko007_102",
+      "en": "{{3:1:0806}}So you're the ones who stole\nthe heirloom!",
+      "tr": "{{3:1:0806}}Demek yadigarı çalan sizdiniz!"
+    },
+    {
+      "label": "Npc_Assassin_0",
+      "en": "Heh... Such anger.{{0:4}}It seems this thing is truly special to the\nfools of this village.",
+      "tr": "Heh... Ne büyük bir öfke.{{0:4}}Anlaşılan bu nesne şu köyün ahmakları\niçin gerçekten çok kıymetli."
+    },
+    {
+      "label": "Npc_Kakariko007_103",
+      "en": "{{3:1:080E}}Why would you steal it?",
+      "tr": "{{3:1:080E}}Onu neden çaldınız?"
+    },
+    {
+      "label": "Npc_Assassin_2",
+      "en": "Don't play dumb, Dorian.{{0:4}}You knew what you were getting yourself\ninto when you decided to leave the\norganization.\nYou forfeited your life the moment you\nleft.",
+      "tr": "Aptalı oynama, Dorian.{{0:4}}Örgütten ayrılmaya karar verdiğinde\nnasıl bir işe kalkıştığını çok iyi\nbiliyordun.\nAyrıldığın an canından vazgeçmiştin\nzaten."
+    },
+    {
+      "label": "Npc_Kakariko007_104",
+      "en": "{{3:1:082C}}Hnng...{{5:2}}",
+      "tr": "{{3:1:082C}}Hıgh...{{5:2}}"
+    },
+    {
+      "label": "Npc_Assassin_3",
+      "en": "You did well to tell us about\nthe heirloom.",
+      "tr": "Bize yadigardan bahsetmekle iyi iş\nçıkardın."
+    },
+    {
+      "label": "Npc_Assassin_4",
+      "en": "Unfortunately, your usefulness has come\nto an end, as must you.{{5:2}} But first...",
+      "tr": "Ne yazık ki artık işimize yaramıyorsun;\nsenin de sonun geldi.{{5:2}} Ama önce..."
+    },
+    {
+      "label": "Npc_Assassin_5",
+      "en": "It appears we have an audience!",
+      "tr": "Görünüşe göre bir seyircimiz var!"
+    },
+    {
+      "label": "Npc_Assassin_6",
+      "en": "It appears we have an audience!\n\n\nFOR MY FALLEN MASTER!",
+      "tr": "Görünüşe göre bir seyircimiz var!\n\n\nYENİLEN EFENDİMİZ UĞRUNA!"
+    },
+    {
+      "label": "Npc_Kakariko007_105",
+      "en": "{{3:1:0510}}I can't believe I was being followed.\n\n\nI'm sure you've figured it out, but all of\nthis is my fault...",
+      "tr": "{{3:1:0510}}Takip edildiğime inanamıyorum.\n\n\nÇoktan anlamışsınızdır; bütün bunların\ntek suçlusu benim..."
+    },
+    {
+      "label": "Npc_Kakariko007_109",
+      "en": "{{3:1:0301}}There's no point in trying to hide it.{{5:2}}\n\n\n{{3:1:0B0C}}I am...{{5:2}}a member of the Yiga Clan.{{5:1}}\nOr I used to be, anyway.\n\n{{3:1:0501}}But then I met the most incredible\nwoman who blessed me with two\namazing children.\nAnd so I tried to change my ways.\nTried to leave the clan.\n\n{{3:1:090C}}But the Yiga...{{5:1}} They took my wife's life\nas punishment.{{5:2}}",
+      "tr": "{{3:1:0301}}Artık saklamanın bir anlamı yok.{{5:2}}\n\n\n{{3:1:0B0C}}Ben...{{5:2}} Yiga Klanı'nın bir üyesiyim.{{5:1}}\nYa da en azından eskiden öyleydim.\n\n{{3:1:0501}}Fakat sonra harikulade bir kadınla\ntanıştım ve bana iki muhteşem evlat\narmağan etti.\nBen de yolumu değiştirmeye,\nklandan ayrılmaya çalıştım.\n\n{{3:1:090C}}Ama Yiga...{{5:1}} Ceza olarak eşimin\ncanını aldı.{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko007_111",
+      "en": "{{3:1:0201}}I couldn't let them hurt my children,{{5:0}} so I\nused my position as gatekeeper to\ngather information for the Yiga.\nI told them about you and about the\nvillage in exchange for safety.{{5:2}}",
+      "tr": "{{3:1:0201}}Çocuklarıma zarar vermelerine göz\nyumamazdım;{{5:0}} bu yüzden kapı muhafızlığı\ngörevimi Yiga'ya bilgi toplamak için\nkullandım.\nGüvenliğimiz karşılığında onlara sizden\nve köyden bahsettim.{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko007_106",
+      "en": "{{3:1:020C}}But my grief over losing my wife\nconsumed me, and I finally decided to\ncut ties with the Yiga completely!\nI decided I could protect my children\nfrom the Yiga. I wasn't afraid of them.\n\n{{3:1:082D}}But the Yiga are pure evil. They told\nme they would kill both Impa and Paya if\nI didn't play along!",
+      "tr": "{{3:1:020C}}Fakat eşimi kaybetmenin acısı içimi\nyiyip bitirdi ve sonunda Yiga ile tüm\nbağımı koparmaya karar verdim!\nÇocuklarımı Yiga'dan koruyabileceğime\ninandım. Onlardan korkmuyordum.\n\n{{3:1:082D}}Ama Yiga saf kötülükten ibaret.\nDediklerini yapmazsam hem Impa'yı hem\nde Paya'yı öldüreceklerini söylediler!"
+    },
+    {
+      "label": "Npc_Kakariko007_107",
+      "en": "{{3:1:0001}}Paya figured out that this {{0:3:0200}}heirloom{{0:3:FFFF}}{{5:0}} is the\n{{0:3:0000}}key to opening an ancient shrine{{0:3:FFFF}}.\n\nWe weren't able to make it work,{{5:0}}\nbut Paya thinks that maybe you can.",
+      "tr": "{{3:1:0001}}Paya bu {{0:3:0200}}yadigarın{{0:3:FFFF}},{{5:0}} {{0:3:0000}}kadim bir tapınağı\naçan anahtar{{0:3:FFFF}} olduğunu çözdü.\n\nBiz çalıştırmayı başaramadık,{{5:0}} ama Paya\nbelki sizin başarabileceğinizi düşünüyor."
+    },
+    {
+      "label": "Npc_Kakariko007_112",
+      "en": "{{3:1:0501}}Paya...{{5:1}}and all of us{{5:1}} are devoted to\nhelping you in your quest.",
+      "tr": "{{3:1:0501}}Paya...{{5:1}} ve hepimiz{{5:1}} bu yolculuğunuzda\nsize yardım etmeye baş koyduk."
+    },
+    {
+      "label": "Npc_Kakariko007_117",
+      "en": "{{3:1:0001}}Now, please restore this {{0:3:0200}}heirloom{{0:3:FFFF}}\n{{0:3:0000}}to its pedestal{{0:3:FFFF}}.{{5:2}}",
+      "tr": "{{3:1:0001}}Şimdi lütfen bu {{0:3:0200}}yadigarı{{0:3:FFFF}}\n{{0:3:0000}}kaidesine{{0:3:FFFF}} yerleştirin.{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko007_118",
+      "en": "{{3:1:0414}}The shrine!\n",
+      "tr": "{{3:1:0414}}Tapınak!\n"
+    },
+    {
+      "label": "Npc_Kakariko007_119",
+      "en": "{{3:1:0000}}So the heirloom WAS the key to opening\nthe shrine. Incredible...{{5:2}}\n\nMaster Link, I...",
+      "tr": "{{3:1:0000}}Demek yadigar GERÇEKTEN de tapınağı açan\nanahtarmış. İnanılmaz...{{5:2}}\n\nEfendi Link, ben..."
+    },
+    {
+      "label": "Npc_Kakariko007_108",
+      "en": "{{3:1:0510}}I'm very sorry for all of this.\n\n\nI know it's a selfish request,{{5:0}} but do you\nthink you could keep what really\nhappened a secret?\nI truly don't deserve mercy, but I don't\nwant my children, Koko and Cottla, to{{5:0}}\nsuffer anymore.\n{{3:1:0001}}I know it doesn't make up for what I've \ndone, but{{5:0}} I pledge to protect the village\nand my family from now on.\nNo matter the cost.",
+      "tr": "{{3:1:0510}}Yaşanan her şey için çok özür dilerim.\n\n\nBencilce bir istek olduğunu biliyorum,{{5:0}}\nama burada yaşananları aramızda sır\nolarak saklayabilir misiniz?\nMerhameti hiç hak etmiyorum ama\nyavrularım Koko ile Cottla'nın{{5:0}} daha fazla\nacı çekmesini istemiyorum.\n{{3:1:0001}}Yaptıklarımı telafi etmeye yetmez,\nbiliyorum; ama{{5:0}} bundan böyle köyü ve\nailemi koruyacağıma ant içerim.\nBedeli ne olursa olsun."
+    },
+    {
+      "label": "Npc_Kakariko007_110",
+      "en": "{{3:1:080E}}It won't be an easy fight, but he's just\none man. To arms!",
+      "tr": "{{3:1:080E}}Kolay bir dövüş olmayacak ama karşımızda\ntek bir adam var. Silah başına!"
+    },
+    {
+      "label": "Npc_Kakariko007_113",
+      "en": "{{3:1:0004}}Go ahead and place the {{0:3:0200}}heirloom{{0:3:FFFF}}\non its {{0:3:0000}}pedestal{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Buyurun, {{0:3:0200}}yadigarı{{0:3:FFFF}} {{0:3:0000}}kaidesine{{0:3:FFFF}}\nyerleştirin."
+    },
+    {
+      "label": "Npc_Kakariko007_114",
+      "en": "{{3:1:080E}}If we let him go, there's no telling what\nhe might do! Let's finish this!",
+      "tr": "{{3:1:080E}}Kaçmasına izin verirsek ne yapacağı\nbelli olmaz! Bitirelim şu işi!"
+    },
+    {
+      "label": "Npc_Kakariko007_115",
+      "en": "{{3:1:0004}}Where are you going, Master Link?\nI thought you were going to {{0:3:0000}}return{{0:3:FFFF}}\nthe {{0:3:0200}}heirloom {{0:3:FFFF}}to its pedestal.",
+      "tr": "{{3:1:0004}}Nereye gidiyorsunuz, Efendi Link?\n{{0:3:0000}}Geri koymak{{0:3:FFFF}} üzere {{0:3:0200}}yadigarı{{0:3:FFFF}}\nkaidesine götüreceğinizi sanıyordum."
+    },
+    {
+      "label": "Npc_Kakariko008_01",
+      "en": "{{3:1:050D}}I can tell you're into older women, {{5:1}}but\nI'm married. Give it up.",
+      "tr": "{{3:1:050D}}Olgun kadınlardan hoşlandığın belli, {{5:1}}ama\nben evliyim. Vazgeç bu sevdadan."
+    },
+    {
+      "label": "Npc_Kakariko008_02",
+      "en": "{{3:1:0510}}So you're still here...{{5:2}}{{0:4}}There's only one reason to follow around\nan old woman in the wee hours of the\nnight...\n{{3:1:0A14}}{{0:2:7D00}}HELP! I'M BEING ROBBED!{{5:2}}{{0:4}}{{3:1:0501}}{{0:2:6400}}Or maybe you're just bored.{{5:1}} Either way,\nI'm sick of looking at your mug.\n\n{{0:2:5000}}{{0:3:0300}}The sun will be up before I know it.{{0:3:FFFF}}{{5:0}}\n{{0:3:0300}}Must hurry...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0510}}Demek gitmemişsin...{{5:2}}{{0:4}}Gecenin köründe yaşlı bir kadının\npeşine düşmenin tek bir sebebi olabilir...\n\n{{3:1:0A14}}{{0:2:7D00}}İMDAT! SOYULUYORUM!{{5:2}}{{0:4}}{{3:1:0501}}{{0:2:6400}}Ya da canın sıkılmıştır.{{5:1}} Her iki durumda\nda suratını görmekten bıktım.\n\n{{0:2:5000}}{{0:3:0300}}Göz açıp kapayıncaya kadar güneş doğacak.{{0:3:FFFF}}{{5:0}}\n{{0:3:0300}}Acele etmeliyim...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kakariko008_03",
+      "en": "{{3:1:0A14}}Who's there?!{{0:4}}Hmph... Following a weak, old woman\naround like some kind of creepy\ndelinquent!{{5:2}}\n{{3:1:0506}}Are you into older women or something?{{0:4}}Well, there's nothing wrong with that...\nbut I'm married to a fightin' man, I'll have\nyou know!",
+      "tr": "{{3:1:0A14}}Kim var orada?!{{0:4}}Hıh... Tekinsiz bir serseri gibi güçsüz,\nyaşlı bir kadının peşine takılıyorsun ha!{{5:2}}\n{{3:1:0506}}Olgun kadınlardan falan mı\nhoşlanıyorsun?{{0:4}}Gerçi bunda yanlış bir taraf yok...\nama bilesin ki kavgacı bir adamla\nevliyim ben!"
+    },
+    {
+      "label": "Npc_Kakariko008_04",
+      "en": "{{3:1:0006}}What is it you want?{{1:4:080003000001}}",
+      "tr": "{{3:1:0006}}Ne istiyorsun?{{1:4:080003000001}}"
+    },
+    {
+      "label": "Npc_Kakariko008_06",
+      "en": "{{3:1:0A14}}At night?{{0:4}}{{0:2:5000}}{{3:1:0B01}}{{0:3:0300}}So he knows...{{0:3:FFFF}}{{5:2}}\n{{5:2}}{{0:3:0300}}I didn't think anyone had seen me.{{0:3:FFFF}}{{5:2}}\n\n{{3:1:0009}}{{0:2:6400}}Nighttime,{{5:0}} huh?{{5:1}} WelI,{{5:0}} I sleep at night.{{5:1}}\nIn my house.{{5:1}} On a bed.{{5:1}} That's about it.",
+      "tr": "{{3:1:0A14}}Gece mi?{{0:4}}{{0:2:5000}}{{3:1:0B01}}{{0:3:0300}}Demek biliyor...{{0:3:FFFF}}{{5:2}}\n{{5:2}}{{0:3:0300}}Kimsenin beni görmediğini sanıyordum.{{0:3:FFFF}}{{5:2}}\n\n{{3:1:0009}}{{0:2:6400}}Geceleri,{{5:0}} ha?{{5:1}} Şey,{{5:0}} gece uyurum ben.{{5:1}}\nEvimde.{{5:1}} Yatağımda.{{5:1}} Hepsi bu kadar."
+    },
+    {
+      "label": "Npc_Kakariko008_07",
+      "en": "{{3:1:0709}}Heh... You sure gave me a fright talking\nto me out of the blue.\n\n{{0:2:5000}}{{0:3:0300}}Could it be...he knows?{{0:3:FFFF}}{{5:2}}\n{{0:3:0300}}No...{{0:3:FFFF}}{{5:2}} {{0:3:0300}}Nobody knows about that.{{5:2}}{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0709}}Heh... Durup dururken benimle konuşunca\nödümü kopardın.\n\n{{0:2:5000}}{{0:3:0300}}Yoksa... biliyor mu?{{0:3:FFFF}}{{5:2}}\n{{0:3:0300}}Hayır...{{0:3:FFFF}}{{5:2}} {{0:3:0300}}Bunu kimse bilmiyor.{{5:2}}{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kakariko008_18",
+      "en": "{{3:1:0201}}{{0:2:5000}}You won't tell anyone about...{{5:1}}the carrots...{{5:1}}right?{{5:1}}\nI'm trusting you!{{0:2:6400}}",
+      "tr": "{{3:1:0201}}{{0:2:5000}}Havuç meselesini...{{5:1}} kimseye söylemezsin...{{5:1}}\ndeğil mi?{{5:1}} Sana güveniyorum!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Kakariko008_19",
+      "en": "{{3:1:0A14}}At night?{{5:2}}{{0:4}}{{0:2:5000}}{{3:1:0801}}Remember to keep the carrot thing a secret!{{0:2:6400}}{{5:2}}",
+      "tr": "{{3:1:0A14}}Gece mi?{{5:2}}{{0:4}}{{0:2:5000}}{{3:1:0801}}Havuç meselesini sır olarak saklamayı unutma!{{0:2:6400}}{{5:2}}"
+    },
+    {
+      "label": "Npc_Kakariko008_05",
+      "en": "{{3:1:042C}}Grah!",
+      "tr": "{{3:1:042C}}Hıgh!"
+    },
+    {
+      "label": "Npc_Kakariko008_08",
+      "en": "{{3:1:090D}}Heh... You caught me orange-handed.",
+      "tr": "{{3:1:090D}}Heh... Havuçüstü yakaladın beni."
+    },
+    {
+      "label": "Npc_Kakariko008_14",
+      "en": "{{3:1:0510}}Yes, I'm a big fan of carrots.{{5:1}} But my\nold man hates them.\n\nSo sometimes I sneak out at night to\nget my fill.\n\n{{3:1:0001}}Please don't tell my husband!{{1:10:050001CD}}",
+      "tr": "{{3:1:0510}}Evet, havuca bayılırım.{{5:1}} Ama benim\nbey nefret eder.\n\nBu yüzden bazen geceleri gizlice dışarı\nsüzülüp tıka basa havuç yerim.\n\n{{3:1:0001}}Lütfen kocama söyleme!{{1:10:050001CD}}"
+    },
+    {
+      "label": "Npc_Kakariko008_11",
+      "en": "{{3:1:090D}}You caught me...{{5:2}}{{0:4}}{{3:1:0701}}I simply can't get enough of the\nbittersweet and nutty flavor that lies\nbeneath its fiery exterior.",
+      "tr": "{{3:1:090D}}Yakaladın beni...{{5:2}}{{0:4}}{{3:1:0701}}O ateş rengi kabuğunun altındaki tatlı,\nhafif buruk ve fındıksı lezzete bir türlü\ndoyamıyorum."
+    },
+    {
+      "label": "Npc_Kakariko008_15",
+      "en": "{{3:1:090D}}There is no greater food.{{0:4}}But seeing how those two are acting, I'm\nnot about to admit to having a love affair\nwith carrots.{{1:4:0A000B000001}}",
+      "tr": "{{3:1:090D}}Bundan daha güzel bir yiyecek yok.{{0:4}}Ama o ikisinin tavırlarını gördükten\nsonra havuçlarla gizli bir aşk yaşadığımı\nitiraf edecek değilim.{{1:4:0A000B000001}}"
+    },
+    {
+      "label": "0010",
+      "en": "Did you steal it?",
+      "tr": "Onu sen mi çaldın?"
+    },
+    {
+      "label": "0011",
+      "en": "...Right.",
+      "tr": "...Peki."
+    },
+    {
+      "label": "Npc_Kakariko008_09",
+      "en": "{{3:1:0B06}}You mean that garish thing in Impa's\nhouse?{{1:10:090001CD}}",
+      "tr": "{{3:1:0B06}}Impa'nın evindeki şu cafcaflı zımbırtıyı\nmı diyorsun?{{1:10:090001CD}}"
+    },
+    {
+      "label": "Npc_Kakariko008_10",
+      "en": "{{3:1:0A14}}*cough cough*",
+      "tr": "{{3:1:0A14}}*öhö öhö*"
+    },
+    {
+      "label": "Npc_Kakariko008_16",
+      "en": "{{3:1:0800}}Is that any way to talk to an old woman?\n{{5:2}}I almost choked on my carrot!\n\n{{3:1:020E}}Impa GAVE me the plum-tree orchard!{{5:2}}\nAnd yes, the orchard may be an heirloom\nof this village, {{5:0}}but it's technically mine!\n{{0:3:0300}}{{0:2:5000}}You young people...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0800}}Yaşlı bir kadınla böyle mi konuşulur?\n{{5:2}}Az kalsın havuç boğazıma kaçıyordu!\n\n{{3:1:020E}}Erik bahçesini bana Impa VERDİ!{{5:2}}\nEvet, bahçe bu köyün bir yadigarı\nolabilir, {{5:0}}ama resmen bana ait!\n{{0:3:0300}}{{0:2:5000}}Ah şu gençler...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "Npc_Kakariko008_12",
+      "en": "{{3:1:0A14}}*cough cough*",
+      "tr": "{{3:1:0A14}}*öhö öhö*"
+    },
+    {
+      "label": "Npc_Kakariko008_17",
+      "en": "{{3:1:080E}}What's with these accusations?\nIs that any way to talk to an old woman?\n{{5:2}}I almost choked on my carrot!\n{{3:1:020E}}Impa GAVE me the plum-tree orchard!{{5:2}}\nAnd yes, the orchard may be an heirloom\nof this village, {{5:0}}but it's technically mine!\n{{0:3:0300}}{{0:2:5000}}You young people...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:080E}}Bu suçlamalar da neyin nesi?\nYaşlı bir kadınla böyle mi konuşulur?\n{{5:2}}Az kalsın havuç boğazıma kaçıyordu!\n{{3:1:020E}}Erik bahçesini bana Impa VERDİ!{{5:2}}\nEvet, bahçe bu köyün bir yadigarı\nolabilir, {{5:0}}ama resmen bana ait!\n{{0:3:0300}}{{0:2:5000}}Ah şu gençler...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "Npc_Kakariko008_13",
+      "en": "{{3:1:0004}}I'm counting on you not to tell my old\nman about this.",
+      "tr": "{{3:1:0004}}Bunu benim beye söylemeyeceğine\ngüveniyorum."
+    },
+    {
+      "label": "Near00",
+      "en": "Is my old man gone?",
+      "tr": "Benim bey gitti mi acaba?"
+    },
+    {
+      "label": "Near01",
+      "en": "Just act naturally...",
+      "tr": "Doğal davran..."
+    },
+    {
+      "label": "Near02",
+      "en": "I made it this far...",
+      "tr": "Buraya kadar gelebildim..."
+    },
+    {
+      "label": "Near03",
+      "en": "Phew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "Npc_Kakariko006_01",
+      "en": "{{3:1:0002}}Have you come to look at the castle too?{{0:4}}{{3:1:0B10}}I know the light swirling around the\ncastle is the manifestation of pure evil\nand all,{{5:1}} but it's kind of beautiful.\n{{3:1:0B0D}}I sometimes come up here at night to\nlook at it, but I could never tell my old\nlady or the village about it.",
+      "tr": "{{3:1:0002}}Sen de mi kaleye bakmaya geldin?{{0:4}}{{3:1:0B10}}Kalenin etrafında dönüp duran ışığın\nsaf kötülüğün tezahürü olduğunu\nbiliyorum,{{5:1}} ama bir bakıma çok güzel.\n{{3:1:0B0D}}Bazen geceleri onu izlemek için buraya\nçıkarım ama bunu ne bizim hanıma ne de\nköylülere söyleyebilirim."
+    },
+    {
+      "label": "Npc_Kakariko006_02",
+      "en": "{{3:1:0006}}Have you come to look at the castle too?{{0:4}}I know the light swirling around the\ncastle is the manifestation of pure evil\nand all,{{5:1}} but it's kind of beautiful.\n{{3:1:0B00}}Although I'm surprised to see so many\npeople up here tonight. I just saw Dorian\nrun off to the {{0:3:0000}}hills back there{{0:3:FFFF}}.\n{{3:1:0000}}He seemed like he was in a hurry, so \nI didn't get a chance to speak with him.",
+      "tr": "{{3:1:0006}}Sen de mi kaleye bakmaya geldin?{{0:4}}Kalenin etrafında dönüp duran ışığın\nsaf kötülüğün tezahürü olduğunu\nbiliyorum,{{5:1}} ama bir bakıma çok güzel.\n{{3:1:0B00}}Gerçi bu gece burada bu kadar çok insan\ngörmek beni şaşırttı. Az önce Dorian'ın\n{{0:3:0000}}arkadaki tepelere{{0:3:FFFF}} doğru koştuğunu gördüm.\n{{3:1:0000}}Acelesi var gibiydi, o yüzden onunla\nkonuşmaya fırsat bulamadım."
+    },
+    {
+      "label": "Npc_Kakariko006_03",
+      "en": "{{3:1:0002}}What a nice day today was.\n\n\nI think I'll go for a little walk, and then\nhead home.",
+      "tr": "{{3:1:0002}}Bugün ne güzel bir gündü.\n\n\nSanırım kısa bir yürüyüş yapıp sonra\neve döneceğim."
+    },
+    {
+      "label": "Npc_Kakariko006_Near",
+      "en": "Humm da dumm...",
+      "tr": "Hım da hımm..."
+    }
+  ]
+}

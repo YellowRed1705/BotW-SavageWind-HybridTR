@@ -1,0 +1,75 @@
+{
+  "file": "EventFlowMsg/Npc_OasisSoldier_C.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0806}}Can't you tell that we're on high\nalert right now?!{{5:0}} And no, you can't help!\nOutsiders must stay out of it!",
+      "tr": "{{3:1:0806}}Şu an yüksek alarmda olduğumuzu\ngörmüyor musun?!{{5:0}} Hayır, yardım\nedemezsin! Yabancılar karışmasın!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0806}}As you can see, we are in the middle of\nspear training!\n\nTeake's permission or no, I would ask\nthat you not interfere!",
+      "tr": "{{3:1:0806}}Gördüğün gibi mızrak eğitiminin tam\nortasındayız!\n\nTeake'nin izni olsun olmasın, araya\ngirmemeni rica ediyorum!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0806}}Despite my warnings, you and this vai\nhere keep wandering into the barracks!\n\nKnow that the only reason you're not\nalready sliced into pieces is because\nwe are otherwise occupied!",
+      "tr": "{{3:1:0806}}Uyarılarıma rağmen sen ve şu vai\nkışlaya dalıp duruyorsunuz!\n\nŞimdiye dek doğranmadıysanız tek\nsebebi şu an meşgul olmamızdır!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B00}}I'd like to help that vai out, but...\n\n\nA {{0:3:0200}}{{3:1:0000}}Molduga{{0:3:FFFF}} is a much stronger foe\nthan even I can handle. It would be\nimpossible for an average soldier.",
+      "tr": "{{3:1:0B00}}Şu vai'ye yardım etmek isterdim ama...\n\n\nBir {{0:3:0200}}{{3:1:0000}}Molduga{{0:3:FFFF}} benim bile başa\nçıkamayacağım kadar güçlü bir düşman.\nSıradan bir asker için imkansız."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:002E}}You're not going to hear any gratitude\nfrom me.\n\nI got too wrapped up in coaching my\nsubordinates and fell behind is all.\n\nAs a member of the Gerudo, it is my duty\nto prevent something like this from ever\nhappening again!\nI will protect the town and Lady Riju with\nall my strength.{{5:1}} And you'd better not\nget in the way!",
+      "tr": "{{3:1:002E}}Benden teşekkür falan duymayacaksın.\n\n\nSadece astlarımı eğitmeye fazla\ndaldığım için geride kaldım, hepsi bu.\n\nBir Gerudo olarak böyle bir olayın bir\ndaha yaşanmasını önlemek benim görevim!\n\nKasabayı ve Leydi Riju'yu tüm gücümle\nkoruyacağım.{{5:1}} Sakın yoluma çıkma!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:082E}}Now that the chief's heirloom has been\nreturned, we must prevent such a crime\nfrom happening again!\n{{3:1:0000}}I must never neglect my training. My\ndiligence will inspire each and every one\nof those who strive to be like me!",
+      "tr": "{{3:1:082E}}Şefin yadigarı geri getirildiğine göre\nböyle bir suçun bir daha işlenmesine\nasla izin vermemeliyiz!\n{{3:1:0000}}Eğitimimi asla aksatmamalıyım. Azmim,\nbenim gibi olmaya çalışan herkese ilham\nverecek!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:002E}}Heh...\nMy brave, strong appearance...\n\nI can feel the gazes of those weaker than\nI am.\n\nIf you want to be like me, too, then\nyou must never neglect your training!",
+      "tr": "{{3:1:002E}}Heh...\nCesur, güçlü duruşum...\n\nBenden güçsüzlerin bakışlarını üstümde\nhissedebiliyorum.\n\nSen de benim gibi olmak istiyorsan\neğitimini asla aksatmamalısın!"
+    },
+    {
+      "label": "Near_00",
+      "en": "Put your back into it!",
+      "tr": "Yüklen bakalım!"
+    },
+    {
+      "label": "Near_01",
+      "en": "Hah! Hah!",
+      "tr": "Hah! Hah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "You wanna throw down?!",
+      "tr": "Kapışmak mı istiyorsun?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What's that?",
+      "tr": "Bu da ne?"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "An ambush!",
+      "tr": "Pusu!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Wh-what?!",
+      "tr": "N-ne?!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Hot! That's hot!",
+      "tr": "Sıcak! Çok sıcak!"
+    }
+  ]
+}

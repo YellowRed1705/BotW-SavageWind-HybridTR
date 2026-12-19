@@ -1,0 +1,300 @@
+{
+  "file": "EventFlowMsg/MiniGame_Bowling.msbt",
+  "entries": [
+    {
+      "label": "Initial",
+      "en": "{{3:1:0600}}Hail, kiddums!{{5:1}} Nice to meet a fresh face\nin these parts.{{5:1}} It's not every day I get\ncompany this high in the hills.\nCan't give you a warm welcome...buuuut\nhow about a game I made up:{{5:0}} {{0:3:0000}}Snowball\nBowling{{0:3:FFFF}}!{{5:1}} Or as I call it, {{0:3:0000}}Snowling{{0:3:FFFF}}!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0600}}Selam ufaklık!{{5:1}} Buralarda yeni bir yüz\ngörmek ne güzel.{{5:1}} Tepelerin bu kadar\nyükseğine her gün misafir gelmiyor.\nSana sıcak bir karşılama sunamam... amaaa\nkendi uydurduğum şu oyuna ne dersin:{{5:0}} {{0:3:0000}}Kartopu\nBovlingi{{0:3:FFFF}}!{{5:1}} Ya da benim deyişimle, {{0:3:0000}}Karling{{0:3:FFFF}}!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Initial_00",
+      "en": "{{3:1:0104}}Hallooooo, kiddums! If you wanted to try\na round of {{0:3:0000}}Snowball Bowling{{0:3:FFFF}}, then you're\nin luck, because this is the place!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0104}}Selamlaaaar ufaklık! Bir el {{0:3:0000}}Kartopu Bovlingi{{0:3:FFFF}}\ndenemek istediysen şanslısın, çünkü tam\nyerine geldin!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll try it!",
+      "tr": "Deneyeceğim!"
+    },
+    {
+      "label": "0001",
+      "en": "How does it work?",
+      "tr": "Nasıl oynanıyor?"
+    },
+    {
+      "label": "0002",
+      "en": "Not interested.",
+      "tr": "İlgilenmiyorum."
+    },
+    {
+      "label": "0003",
+      "en": "Explain again?",
+      "tr": "Tekrar anlatır mısın?"
+    },
+    {
+      "label": "0004",
+      "en": "I've lost interest.",
+      "tr": "Hevesim kaçtı."
+    },
+    {
+      "label": "0005",
+      "en": "OK!",
+      "tr": "Tamam!"
+    },
+    {
+      "label": "0006",
+      "en": "I'll pass.",
+      "tr": "Kalsın."
+    },
+    {
+      "label": "0007",
+      "en": "I have to split.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "0008",
+      "en": "It's nothing.",
+      "tr": "Bir şey yok."
+    },
+    {
+      "label": "0009",
+      "en": "I quit!",
+      "tr": "Bırakıyorum!"
+    },
+    {
+      "label": "0010",
+      "en": "I'll keep at it.",
+      "tr": "Devam edeceğim."
+    },
+    {
+      "label": "0011",
+      "en": "Oops. My mistake.",
+      "tr": "Pardon, yanlış oldu."
+    },
+    {
+      "label": "0012",
+      "en": "I'll do it!",
+      "tr": "Oynayacağım!"
+    },
+    {
+      "label": "ask_payment",
+      "en": "{{3:1:0109}}Ah, the sweet music of \"yes\"!{{5:1}} There's a\ncatch, though.{{5:0}} One game costs a cool\n{{0:3:0000}}20 rupees {{0:3:FFFF}}to play. Still up for a round?{{1:4:050006000001}}",
+      "tr": "{{3:1:0109}}Ah, \"evet\" kelimesi kulağa ne tatlı geliyor!{{5:1}}\n Küçük bir şartım var tabii.{{5:0}} Bir oyun oynamak\nbuz gibi {{0:3:0000}}20 rupi{{0:3:FFFF}} tutar. Hala var mısın?{{1:4:050006000001}}"
+    },
+    {
+      "label": "explanation_00",
+      "en": "{{3:1:0104}}What a sweet boy to show an interest!{{5:0}}\nIf you don't know the rules, I can\nexplain them in a flurry.{{0:4}}At the foot of the hill, we have 10, count\n'em, 10 pillars or \"pins.\"",
+      "tr": "{{3:1:0104}}İlgi göstermene ne kadar sevindim!{{5:0}}\nKuralları bilmiyorsan fırtına hızıyla\nanlatıvereyim.{{0:4}}Tepenin eteğinde tam 10 tane sütun,\nyani \"lobut\" dizili."
+    },
+    {
+      "label": "explanation_01",
+      "en": "{{3:1:0000}}Give that snowball a good, hearty toss\nfrom the tippy-top of the hill to try and\nknock over all the pins you can!",
+      "tr": "{{3:1:0000}}Tepenin en ucundan o kartopunu var\ngücünle yuvarla ve devirebildiğin kadar\nlobut devirmeye çalış!"
+    },
+    {
+      "label": "explanation_02",
+      "en": "{{3:1:010B}}The ball might take a few detours on its\nride down the hill, but any pins it hits\nwhen it reaches bottom are done for!",
+      "tr": "{{3:1:010B}}Kartopu yamaçtan aşağı inerken biraz\nsapabilir ama dibe vardığında çarptığı\nher lobut devrilir gider!"
+    },
+    {
+      "label": "ask_again",
+      "en": "{{3:1:0000}}There's no cooler feeling than smashing\nall the pins at once!{{5:1}} But see for yourself!\n{{5:0}}Go on, have a ball!{{1:5:0000030004000002}}",
+      "tr": "{{3:1:0000}}Tüm lobutları tek seferde devirmekten\ndaha havalı bir his yoktur!{{5:1}} Kendin gör!\n{{5:0}}Hadi bakalım, yuvarla gitsin!{{1:5:0000030004000002}}"
+    },
+    {
+      "label": "refuse",
+      "en": "{{3:1:0510}}Is this all of the rupees you have?{{5:0}}\nThere's snow way this is enough!",
+      "tr": "{{3:1:0510}}Bütün rupin bu kadar mı?{{5:0}}\nBuz gibi ortada, bu kadarı yetmez!"
+    },
+    {
+      "label": "end",
+      "en": "{{3:1:0910}}Ooooookaaaaay.{{5:1}} Ice of you to stop by!{{5:0}}\nIf you're in the mood, I'll always be\nhappy to line 'em up for you!{{5:2}}",
+      "tr": "{{3:1:0910}}Peeeekalaaaa.{{5:1}} Uğraman bile içimi ısıttı!{{5:0}}\nCanın ne zaman oynamak isterse lobutları\nsenin için seve seve dizerim!{{5:2}}"
+    },
+    {
+      "label": "break_00",
+      "en": "{{3:1:0B00}}Hrm? {{5:0}}Something on your mind, kiddums?{{1:4:070008000001}}",
+      "tr": "{{3:1:0B00}}Hım? {{5:0}}Aklına bir şey mi takıldı ufaklık?{{1:4:070008000001}}"
+    },
+    {
+      "label": "break_01",
+      "en": "{{3:1:0501}}Snowly moly! You're tired already?!{{5:0}}\nI didn't have you pinned as the quitting\ntype!",
+      "tr": "{{3:1:0501}}Vay karına! Şimdiden yoruldun mu?!{{5:0}}\nSeni hiç yarı yolda pes edecek biri\ngibi görmemiştim!"
+    },
+    {
+      "label": "break_02",
+      "en": "{{3:1:0000}}If your throwing arm is frozen solid,\nsuit yourself, but I'm keeping the fee.{{5:1}}\nThink of it as learning the hard way!{{1:4:09000A000001}}",
+      "tr": "{{3:1:0000}}Atış kolun buz kestiyse sen bilirsin,\nama ücreti geri vermem.{{5:1}}\nBunu da tecrübe bedeli say!{{1:4:09000A000001}}"
+    },
+    {
+      "label": "game_start",
+      "en": "{{3:1:0004}}This is the snowball you'll use.{{5:0}} It might\nnot look like much, but it's snow joke.{{5:1}}\nYou get two rolls. Knock 'em flat!",
+      "tr": "{{3:1:0004}}Kullanacağın kartopu işte bu.{{5:0}} Gözüne\nküçük görünebilir ama şakaya gelmez.{{5:1}}\nİki atış hakkın var. Dümdüz et hepsini!"
+    },
+    {
+      "label": "game_start_01",
+      "en": "{{3:1:0000}}If you can knock over all 10 pins in one\nroll, that's a {{0:3:0000}}strike{{0:3:FFFF}}.{{5:1}} Only the most\nsnowtorious bowlers can pull that off!\nA {{0:3:0000}}spare{{0:3:FFFF}} is when it takes both tries to\nfinish the job.{{5:1}} Not as good as a strike,\nbut nothing to sneeze at!",
+      "tr": "{{3:1:0000}}10 lobutun hepsini tek atışta devirirsen\nbuna {{0:3:0000}}strike{{0:3:FFFF}} denir.{{5:1}} Bunu ancak en\nusta kar bovlingcileri başarabilir!\nİşi iki denemede bitirmeye ise {{0:3:0000}}spare{{0:3:FFFF}}\ndenir.{{5:1}} Strike kadar olmasa da hiç\nküçümsenecek iş değildir!"
+    },
+    {
+      "label": "game_start_00",
+      "en": "{{3:1:0000}}Aha! Play bells are ringing! {{5:1}}I gotta set up\nthe pins, but I'll be back in a flurry.",
+      "tr": "{{3:1:0000}}Aha! Oyun çanları çalıyor! {{5:1}}Gidip lobutları\ndizeyim, fırtına gibi dönerim."
+    },
+    {
+      "label": "about_snowbowl_03",
+      "en": "{{3:1:0004}}Ooookaaaaay!{{5:0}} Here{{5:1}} we {{5:1}}snooooow!{{5:2}}",
+      "tr": "{{3:1:0004}}Peeeekalaaa!{{5:0}} Baş{{5:1}}lı{{5:1}}yoruuuz!{{5:2}}"
+    },
+    {
+      "label": "about_snowbowl_04",
+      "en": "{{3:1:0004}}Well, good luck!",
+      "tr": "{{3:1:0004}}Hadi bol şans!"
+    },
+    {
+      "label": "area_out_00",
+      "en": "{{3:1:0403}}Are you flaking out?! {{5:1}}You haven't\nfinished your round of SNOW BOWLING!{{1:4:070008000001}}",
+      "tr": "{{3:1:0403}}Su mu koyuveriyorsun?! {{5:1}}Daha KAR\nBOVLİNGİ turunu bitirmedin!{{1:4:070008000001}}"
+    },
+    {
+      "label": "area_out_01",
+      "en": "{{3:1:0000}}Oh... {{5:0}}Whoopsie-doodle!{{5:1}} Hold on a tick!{{5:2}}",
+      "tr": "{{3:1:0000}}Aa... {{5:0}}Hay aksi!{{5:1}} Bir saniye bekle!{{5:2}}"
+    },
+    {
+      "label": "area_out_02",
+      "en": "{{3:1:0000}}Sorry about that, kiddums! {{5:0}}'Til I learn to\ncontrol the weather, there's not much I\ncan do about these icy slopes.{{5:2}}",
+      "tr": "{{3:1:0000}}Kusura bakma ufaklık! {{5:0}}Havayı kontrol\netmeyi öğrenene kadar bu buzlu\nyamaçlara yapabileceğim bir şey yok.{{5:2}}"
+    },
+    {
+      "label": "area_out_03",
+      "en": "{{3:1:0000}}Skate just a minute there!{{5:0}} I bet you'll\nscore more points if you come back over\nthis way.{{5:2}}",
+      "tr": "{{3:1:0000}}Kaymadan dur bakalım!{{5:0}} Bu tarafa geri\ngelirsen bahse varım çok daha fazla\npuan toplarsın.{{5:2}}"
+    },
+    {
+      "label": "area_out_04",
+      "en": "{{3:1:020E}}Snowly moly...{{5:0}} What's gotten into you?{{5:0}}\n{{0:3:0000}}Snowball Bowling {{0:3:FFFF}}is {{1:1:0000003F}}a civilized game.{{1:1:0000803F}}{{5:0}}\nThere are rules!{{5:2}}",
+      "tr": "{{3:1:020E}}Vay karına...{{5:0}} Ne oldu sana böyle?{{5:0}}\n{{0:3:0000}}Kartopu Bovlingi{{0:3:FFFF}} {{1:1:0000003F}}medeni bir oyundur.{{1:1:0000803F}}{{5:0}}\nKuralları vardır!{{5:2}}"
+    },
+    {
+      "label": "result_00",
+      "en": "{{3:1:0210}}With both throws together, you got...{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}.{{5:1}}\nNot as easy as it looks, eh, kiddums?{{5:2}}",
+      "tr": "{{3:1:0210}}İki atışın toplamında devirdiğin... {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}.{{5:1}}\nGöründüğü kadar kolay değilmiş ha ufaklık?{{5:2}}"
+    },
+    {
+      "label": "result_01",
+      "en": "{{3:1:0310}}Your total is...how many {{0:3:0000}}pins{{0:3:FFFF}}? Just {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?\nI know you can do better than that!{{5:0}}\nKeep your eye on the snowball!",
+      "tr": "{{3:1:0310}}Toplamda... kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin? Sadece {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?\nBundan daha iyisini yapabileceğini biliyorum!{{5:0}}\nGözünü kartopundan ayırma!"
+    },
+    {
+      "label": "result_02",
+      "en": "{{3:1:0004}}Your total is...how many {{0:3:0000}}pins{{0:3:FFFF}}? {{5:1}}\nWow, {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?!{{5:1}} Ice work, kiddums!",
+      "tr": "{{3:1:0004}}Toplamda... kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin? {{5:1}}\nVay, {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?!{{5:1}} Havalı iş çıkardın ufaklık!"
+    },
+    {
+      "label": "result_03",
+      "en": "{{3:1:010B}}Your total is...how many {{0:3:0000}}pins{{0:3:FFFF}}? {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?! {{5:1}}\nSnow close...and yet snow far.",
+      "tr": "{{3:1:010B}}Toplamda... kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin? {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?! {{5:1}}\nKıl payı... hem o kadar yakın hem uzak."
+    },
+    {
+      "label": "result_04",
+      "en": "{{3:1:040B}}Your total is...how many {{0:3:0000}}pins{{0:3:FFFF}}? {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?! {{5:1}}\nThat was your second throw, so it counts\nas a {{0:3:0000}}spare{{0:3:FFFF}}! Snow 'em how it's done!",
+      "tr": "{{3:1:040B}}Toplamda... kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin? {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?! {{5:1}}\nBu ikinci atışındı, yani {{0:3:0000}}spare{{0:3:FFFF}} sayılır!\nGöster onlara gününü!"
+    },
+    {
+      "label": "result_11",
+      "en": "{{3:1:0001}}You knocked over how many {{0:3:0000}}pins{{0:3:FFFF}}? {{0:3:0000}}{{2:14:44004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D005300650063006F006E0064000000}}{{0:3:FFFF}}?!",
+      "tr": "{{3:1:0001}}Kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin bakalım? {{0:3:0000}}{{2:14:44004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D005300650063006F006E0064000000}}{{0:3:FFFF}} mi?!"
+    },
+    {
+      "label": "result_05",
+      "en": "{{3:1:0210}}You got...how many {{0:3:0000}}pins{{0:3:FFFF}}? Er, {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?{{5:1}}\nNot as easy as it looks, eh, kiddums?{{5:1}}\nBut hey, one throw left! Make it count!",
+      "tr": "{{3:1:0210}}Kaç {{0:3:0000}}lobut{{0:3:FFFF}} aldın... Şey, {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?{{5:1}}\nGöründüğü kadar kolay değilmiş ha ufaklık?{{5:1}}\nAma dur, bir atışın daha var! İyi değerlendir!"
+    },
+    {
+      "label": "result_06",
+      "en": "{{3:1:0310}}You knocked over...how many {{0:3:0000}}pins{{0:3:FFFF}}? {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?!{{5:1}}\nI know you can do better than that!{{5:1}}\nYou got one throw left! Make it count!",
+      "tr": "{{3:1:0310}}Kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin... {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?!{{5:1}}\nBundan daha iyisini yapabileceğini biliyorum!{{5:1}}\nBir atış hakkın daha var! Boşa harcama!"
+    },
+    {
+      "label": "result_07",
+      "en": "{{3:1:0004}}You knocked over...how many {{0:3:0000}}pins{{0:3:FFFF}}? \nOh, {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?!{{5:1}} Ice work, kiddums! Fingers \ncrossed for a {{0:3:0000}}spare{{0:3:FFFF}} on the second throw!",
+      "tr": "{{3:1:0004}}Kaç {{0:3:0000}}lobut{{0:3:FFFF}} devirdin...\nOo, {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?!{{5:1}} Güzel iş çıkardın ufaklık!\nİkinci atışta {{0:3:0000}}spare{{0:3:FFFF}} gelir umarım!"
+    },
+    {
+      "label": "result_08",
+      "en": "{{3:1:000B}}You got...how many {{0:3:0000}}pins{{0:3:FFFF}}? {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}?!{{5:1}}\nSnow close...and yet snow far...\n\nOne throw left, though! Put your back\ninto it this time!",
+      "tr": "{{3:1:000B}}Kaç {{0:3:0000}}lobut{{0:3:FFFF}} aldın... {{5:1}}{{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi?!{{5:1}}\nÇok yaklaştın... ama kıl payı kaçtı...\n\nYine de bir atışın daha var! Bu sefer\nvar gücünle asıl bakalım!"
+    },
+    {
+      "label": "result_09",
+      "en": "{{3:1:040B}}WHOA! All {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}} pins{{0:3:FFFF}}! That there's a {{0:3:0000}}strike{{0:3:FFFF}}!{{5:1}}\nSnow 'em how it's done, kiddums!{{5:2}}",
+      "tr": "{{3:1:040B}}VAY CANINA! {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}} lobutun{{0:3:FFFF}} hepsi! İşte bu {{0:3:0000}}strike{{0:3:FFFF}}!{{5:1}}\nGöster onlara nasıl oynanırmış ufaklık!{{5:2}}"
+    },
+    {
+      "label": "result_10",
+      "en": "{{3:1:0004}}Take a deep breath, and go for broke on\nyour second throw!",
+      "tr": "{{3:1:0004}}Derin bir nefes al ve ikinci atışında\nher şeyini ortaya koy!"
+    },
+    {
+      "label": "prize_00",
+      "en": "{{3:1:0000}}You gotta look at your pins and see the\nball hitting 'em in your mind. {{5:1}}That's the\nkey to it all!{{5:2}}",
+      "tr": "{{3:1:0000}}Lobutlara bakıp kartopunun onlara\nçarptığını zihninde canlandırmalısın. {{5:1}}İşin\nbütün sırrı burada!{{5:2}}"
+    },
+    {
+      "label": "prize_01",
+      "en": "{{3:1:0310}}Only {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}... {{5:0}}That's gotta sting.{{5:1}} My advice?{{5:0}}\nStay frosty and play again!{{5:2}}",
+      "tr": "{{3:1:0310}}Sadece {{0:3:0000}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}... {{5:0}}İnsanın içine oturur be.{{5:1}} Tavsiyem mi?{{5:0}}\nSoğukkanlılığını koru ve tekrar oyna!{{5:2}}"
+    },
+    {
+      "label": "prize_02",
+      "en": "How many {{0:3:0000}}pins{{0:3:FFFF}}? Eh, {{0:3:0000}}{{3:1:0004}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}}? {{5:1}}That's decent.{{5:1}}\nTell you what, I'll give you a sampler\nprize to get you shivering for more!",
+      "tr": "Kaç {{0:3:0000}}lobut{{0:3:FFFF}}? Ha, {{0:3:0000}}{{3:1:0004}}{{2:14:38004D0069006E006900470061006D0065005F0042006F0077006C0069006E0067005F0042007200650061006B00500069006E004E0075006D000000}}{{0:3:FFFF}} mi? {{5:1}}Hiç fena değil.{{5:1}}\nBak ne diyeceğim, iştahını kabartsın diye\nsana tadımlık bir ödül vereceğim!"
+    },
+    {
+      "label": "prize_03",
+      "en": "{{3:1:010B}}Ooooh, snow close! A throw like that\ndeserves some kinda prize. Here ya go!{{5:2}}",
+      "tr": "{{3:1:010B}}Ooo, kıl payı! Böyle güzel bir atış\nödülü hak eder. Al bakalım!{{5:2}}"
+    },
+    {
+      "label": "prize_04",
+      "en": "{{3:1:040B}}Well, bowl me over, kiddums!{{5:0}} A snowing\nlike that deserves an ice prize.{{5:1}} How's\nabout this snowball-making doohickey?{{5:2}}",
+      "tr": "{{3:1:040B}}Beni benden aldın ufaklık!{{5:0}} Böyle bir\ngösteriye buz gibi havalı bir ödül yakışır.{{5:1}}\nŞu kartopu yapan zımbırtıya ne dersin?{{5:2}}"
+    },
+    {
+      "label": "prize_09",
+      "en": "{{3:1:040B}}Well, whaddaya know, kiddums! {{5:1}}Just for\nthat, you get a prize.",
+      "tr": "{{3:1:040B}}Vay be, helal olsun ufaklık! {{5:1}}Sırf bunun\niçin bir ödülü hak ettin."
+    },
+    {
+      "label": "prize_05",
+      "en": "{{3:1:0000}}I hear this'll freeze things but good.",
+      "tr": "{{3:1:0000}}Duyduğuma göre bu zımbırtı her şeyi\nkaskatı donduruyormuş."
+    },
+    {
+      "label": "prize_06",
+      "en": "{{3:1:0000}}I'm too chill to fight, so I've never\nseen it in action with my own two\npeepers.",
+      "tr": "{{3:1:0000}}Ben dövüşemeyecek kadar serinkanlı biriyim,\no yüzden nasıl çalıştığını kendi gözlerimle\nhiç görmedim."
+    },
+    {
+      "label": "prize_07",
+      "en": "{{3:1:0000}}Leastways, I'd offer it to you if you\nweren't snowverloaded with stuff.{{5:0}} Will\nthis do instead?{{5:2}}",
+      "tr": "{{3:1:0000}}En azından çantan ağzına kadar dolu\nolmasaydı onu verecektim.{{5:0}} Onun yerine\nşu işini görür mü?{{5:2}}"
+    },
+    {
+      "label": "prize_08",
+      "en": "{{3:1:070B}}You {{0:3:0000}}knocked 'em all down {{0:3:FFFF}}flat! That\nwas no mean sleet, kiddums.{{5:0}} I got you\na special prize for pulling that one off!{{5:2}}",
+      "tr": "{{3:1:070B}}{{0:3:0000}}Hepsini birden{{0:3:FFFF}} dümdüz ettin! Hiç kolay\niş değildi ufaklık.{{5:0}} Bunu başardığın için\nsana özel bir ödülüm var!{{5:2}}"
+    },
+    {
+      "label": "restart",
+      "en": "{{3:1:0000}}Soooooooo... {{5:0}}What do you think about\ngiving it one more whirl?{{1:4:0C0004000001}}",
+      "tr": "{{3:1:0000}}Eeeeee... {{5:0}}Bir el daha yuvarlamaya\nne dersin?{{1:4:0C0004000001}}"
+    },
+    {
+      "label": "restart_end",
+      "en": "{{3:1:0004}}No problem. {{5:0}}I love the pins too much to\never leave!{{5:0}} You bet your snowball I'll be\nhere when you're ready for more.{{5:2}}",
+      "tr": "{{3:1:0004}}Sorun değil. {{5:0}}Lobutlarımı bırakıp hiçbir\nyere gidemeyecek kadar çok seviyorum!{{5:0}}\nCanın ne zaman çekerse burada olacağım.{{5:2}}"
+    }
+  ]
+}

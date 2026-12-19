@@ -1,0 +1,55 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage014.msbt",
+  "entries": [
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0B06}}Hrm...{{5:1}} What was written on \nthis stone monument?",
+      "tr": "{{3:1:0B06}}Hım...{{5:1}} Bu taş anıtın üzerinde\nne yazıyordu acaba?"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0100}}Oh, it's you! The shrine's glowing\ntoday, too!\n\n{{3:1:0B01}}You aren't just a normal lad, are you?{{5:1}}\n\n\n{{3:1:0601}}I'm just happy that the mystery was \nsolved!{{5:0}} I don't want to do more \nsnooping than is absolutely necessary!",
+      "tr": "{{3:1:0100}}Aa, sensin! Tapınak bugün de ışıl ışıl\nparlıyor!\n\n{{3:1:0B01}}Sen sıradan bir delikanlı değilsin, değil mi?{{5:1}}\n\n\n{{3:1:0601}}Ben sadece gizemin çözüldüğüne seviniyorum!{{5:0}}\nGereğinden fazla burnumu sokmak istemem!"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0A0B}}Whoa! {{5:1}}I don't know what was closer to\nbowling me over, the surprise or the\nway the ground was shaking! {{5:0}}Haha!",
+      "tr": "{{3:1:0A0B}}Vay canına! {{5:1}}Beni hangisi daha çok devirecekti\nbilemedim; yaşadığım şaşkınlık mı yoksa\nyerin sarsılması mı! {{5:0}}Haha!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}So the two who needed to \"find their\nplace\" were you and me...{{5:0}} Makes sense.\n\nGood job figuring that one out!{{5:2}}\n{{0:2:5000}}I sure never would have...{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Demek \"yerini bulması\" gereken o iki kişi\nsen ve benmişiz...{{5:0}} Mantıklı.\n\nBunu çözdüğün için helal olsun!{{5:2}}\n{{0:2:5000}}Ben hayatta çözemezdim...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0513}}Huh? {{5:0}}You're fixing to go explore\nthat shrine?{{0:4}}{{3:1:0000}}Oh, sorry. {{5:0}}I won't keep you any longer.\nOff you go!",
+      "tr": "{{3:1:0513}}Ha? {{5:0}}Şu tapınağı keşfetmeye mi\nhazırlanıyorsun?{{0:4}}{{3:1:0000}}Aa, kusura bakma. {{5:0}}Seni daha fazla tutmayayım.\nHaydi yolun açık olsun!"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0B00}}There really does seem to be something\nspecial about you, though...\n\n{{3:1:0601}}But I'm just happy that the riddle is\nsolved!{{5:0}} You're a clever, mystery-solving\nguy, and that's all I need to know!",
+      "tr": "{{3:1:0B00}}Sende gerçekten özel bir şeyler var gibi\ngörünüyor...\n\n{{3:1:0601}}Ama ben bilmecenin çözüldüğüne memnunum!{{5:0}}\nZeki, gizem çözen bir delikanlısın; benim için\nbu kadarını bilmek yeterli!"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0100}}The shrine's beautiful today, too!",
+      "tr": "{{3:1:0100}}Tapınak bugün de çok güzel görünüyor!"
+    },
+    {
+      "label": "LookPicture",
+      "en": "Oh!",
+      "tr": "Aa!"
+    },
+    {
+      "label": "LookPicture_00",
+      "en": "Hrm...hrm...",
+      "tr": "Hım... hım..."
+    },
+    {
+      "label": "LookPicture_01",
+      "en": "That's amazing!",
+      "tr": "İnanılmaz!"
+    }
+  ]
+}

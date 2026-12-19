@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_RitoMini_Flint.msbt",
+  "entries": [
+    {
+      "label": "QL_RitoMini_Flint_Name",
+      "en": "The Spark of Romance",
+      "tr": "Aşkın Kıvılcımı"
+    },
+    {
+      "label": "QL_RitoMini_Flint_Desc",
+      "en": "Jogo is in Rito Village on his honeymoon,\nand he wants his new wife's favorite treat:\nbaked apples. The snag in the plan so far\nis that he has no fire to bake with.\n\nBring Jogo some {{0:3:0000}}flint{{0:3:FFFF}} so he can light a fire.",
+      "tr": "Jogo balayı için Rito Köyü'nde ve yeni eşine\nen sevdiği ikram olan közlenmiş elmadan\nhazırlamak istiyor. Şimdilik plandaki tek\naksaklık, pişirecek ateşinin olmaması.\n\nAteş yakabilmesi için Jogo'ya biraz\n{{0:3:0000}}çakmaktaşı{{0:3:FFFF}} götür."
+    },
+    {
+      "label": "QL_RitoMini_Flint_Finish",
+      "en": "You gave Jogo, who is honeymooning in\nRito Village, some flint and received a\ntidy sum of rupees in return.\n\nJogo is planning to feed his wife as many\nbaked apples as he can cook. He'll gladly\ntake all the {{0:3:0000}}flint{{0:3:FFFF}} you're willing to deliver.",
+      "tr": "Rito Köyü'nde balayında olan Jogo'ya biraz\nçakmaktaşı verdin ve karşılığında hatırı\nsayılır miktarda rupi aldın.\n\nJogo eşine pişirebildiği kadar çok közlenmiş\nelma yedirmeyi planlıyor. Getireceğin tüm\n{{0:3:0000}}çakmaktaşlarını{{0:3:FFFF}} memnuniyetle alacaktır."
+    }
+  ]
+}

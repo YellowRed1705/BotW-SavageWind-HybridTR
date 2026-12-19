@@ -1,0 +1,30 @@
+{
+  "file": "EventFlowMsg/Npc_FaronWoods008.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:0600}}That horse is gigantic!\n\n\nI don't think normal-sized horse stuff\nwill even fit a horse that big!",
+      "tr": "{{3:1:0600}}O at devasa!\n\n\nNormal at eşyalarının bu kadar büyük\nbir ata olacağını hiç sanmam!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0600}}That horse is enormous!{{5:0}} With muscles\nthat big, I bet it has an insane amount\nof endurance too!",
+      "tr": "{{3:1:0600}}O at muazzam!{{5:0}} Bu kadar iri kaslarla\ndayanıklılığı da inanılmazdır kesin!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0600}}That horse is SO BIG!{{5:0}}\n\n\nWith that kind of bulk, I wonder if it\ncould even knock back monsters as\nit runs...",
+      "tr": "{{3:1:0600}}O at ÇOK BÜYÜK!{{5:0}}\n\n\nBu cüsseyle koşarken canavarları bile\nsavurup atar mı acaba..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0600}}That giant horse seems pretty wild, eh?{{5:0}}\nI doubt it'll listen to you.",
+      "tr": "{{3:1:0600}}O dev at epey vahşi görünüyor, ha?{{5:0}}\nSeni dinleyeceğini pek sanmam."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0600}}You didn't bring the giant horse with ya?{{5:0}}\nToo bad, I'd really like to see it again.",
+      "tr": "{{3:1:0600}}Dev atı yanında getirmedin mi?{{5:0}}\nTüh, onu tekrar görmeyi çok isterdim."
+    }
+  ]
+}

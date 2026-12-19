@@ -1,0 +1,185 @@
+{
+  "file": "EventFlowMsg/Npc_TamourPlainHatago_001.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0002",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0003",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0004",
+      "en": "Nothing...",
+      "tr": "Hiçbir şey..."
+    },
+    {
+      "label": "0006",
+      "en": "Someone suspicious?",
+      "tr": "Şüpheli biri mi?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Good morning.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Good day.",
+      "tr": "{{3:1:0000}}İyi günler."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Good evening.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0613}}Ah...",
+      "tr": "{{3:1:0613}}Ah..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0610}}Umm...",
+      "tr": "{{3:1:0610}}Şey..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B06}}You're a customer...{{5:0}}right?{{1:10:000001CD}}",
+      "tr": "{{3:1:0B06}}Müşterisin...{{5:0}} değil mi?{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}OK, good.",
+      "tr": "{{3:1:0000}}Tamam, güzel."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0A2A}}No...",
+      "tr": "{{3:1:0A2A}}Hayır..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0400}}That outfit... {{5:0}}Please don't.",
+      "tr": "{{3:1:0400}}O kıyafet...{{5:0}} Lütfen yapma."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0814}}Argh! {{5:0}}Please...{{5:0}}get off that horse!\n\n\n{{3:1:0601}}*ahem* {{5:0}}I'm sorry.{{5:1}} I'm just worried you'll\nscare the sheep.",
+      "tr": "{{3:1:0814}}Ay!{{5:0}} Lütfen...{{5:0}} şu attan in!\n\n\n{{3:1:0601}}*öhöm*{{5:0}} Özür dilerim.{{5:1}} Sadece koyunları\nkorkutursun diye endişelendim."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0610}}You'll scare the sheep,{{5:0}} so please stop\nriding your horse around here!",
+      "tr": "{{3:1:0610}}Koyunları korkutacaksın,{{5:0}} lütfen\nburada at sürmeyi bırak!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B00}}Do you need something?{{1:6:02000600030004000003}}",
+      "tr": "{{3:1:0B00}}Bir şey mi lazımdı?{{1:6:02000600030004000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}{{0:3:0300}}{{0:2:5000}}Again...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{3:1:0001}}{{0:3:0300}}{{0:2:5000}}Yine mi...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0601}}Bye.",
+      "tr": "{{3:1:0601}}Hoşça kal."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0A15}}Me?!\n\n\nYou can't just ask me out of the blue\nlike that...{{5:0}} I'm not mentally prepared\nfor this!",
+      "tr": "{{3:1:0A15}}Ben mi?!\n\n\nBöyle pat diye soramazsın ki...{{5:0}}\nBuna zihnen hazır değilim!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}This is the {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Burası {{0:3:0200}}Güney Akkala Ahırı{{0:3:FFFF}}."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}People usually say stuff like,{{5:0}}\n\"Isn't this more of a {{0:3:0200}}sheep stable{{0:3:FFFF}}\nthan a horse stable?\"\n{{3:1:0901}}I may be bad at raising horses,\nbut I can't help the fact that we've\nhad a lot of sheep births here!\n{{3:1:080E}}Who cares anyway? What's so wrong\nabout that?!\n\n...\n\n\n...\n\n\n{{3:1:0A13}}*ahem* {{5:0}}I'm sorry.\n\n\nIt seems I've done it again...",
+      "tr": "{{3:1:0000}}İnsanlar genelde,{{5:0}} \"Burası at ahırından\nçok {{0:3:0200}}koyun ağılına{{0:3:FFFF}} benzemiyor mu?\" gibi\nşeyler söylüyor.\n{{3:1:0901}}At yetiştirmekte pek iyi olmayabilirim\nama burada bir sürü koyun doğduysa\nbenim suçum ne!\n{{3:1:080E}}Kime ne zaten? Bunda ne kötülük var?!\n\n\n...\n\n\n...\n\n\n{{3:1:0A13}}*öhöm*{{5:0}} Özür dilerim.\n\n\nYine kendimi kaptırdım galiba..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0900}}I really don't care if you start calling this\nplace the {{0:3:0200}}Akkala Sheep Stable{{0:3:FFFF}}. Really.\nSee. If. I. Care.",
+      "tr": "{{3:1:0900}}Buraya {{0:3:0200}}Akkala Koyun Ağılı{{0:3:FFFF}} demeye\nbaşlasan da hiç umurumda değil. Cidden.\nHiç. Umurumda. Değil."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0B00}}They say he's the owner of something\ncalled the {{0:3:0200}}Fang and Bone{{0:3:FFFF}}.{{5:0}} It only\nappears at {{0:3:0000}}night{{0:3:FFFF}}, or so they say.",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} diye bir yerin sahibiymiş.\n{{5:0}}Sadece {{0:3:0000}}geceleri{{0:3:FFFF}} ortaya çıkıyormuş,\nöyle diyorlar."
+    },
+    {
+      "label": "talk20",
+      "en": "{{0:2:5000}}{{3:1:0B01}}*inhale* {{5:2}}*exhale*{{0:2:6400}}\n\n\n{{3:1:0601}}Hi. I'm Kaifa.\n\n\nI'm the eldest daughter.{{5:2}}\nAnd...",
+      "tr": "{{0:2:5000}}{{3:1:0B01}}*nefes alır*{{5:2}} *nefes verir*{{0:2:6400}}\n\n\n{{3:1:0601}}Merhaba. Ben Kaifa.\n\n\nEn büyük kızım.{{5:2}}\nVe..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0901}}I'm...{{5:0}}I'm sorry.",
+      "tr": "{{3:1:0901}}Ben...{{5:0}} özür dilerim."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}Be careful out there.",
+      "tr": "{{3:1:0001}}Dışarıda dikkatli ol."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0B01}}We should probably do that, too...",
+      "tr": "{{3:1:0B01}}Biz de öyle yapsak iyi olur aslında..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0601}}It seems the {{0:3:0200}}East Akkala Stable{{0:3:FFFF}} up north{{5:0}}\nis hiring soldiers for protection because\nof the rumors about {{0:3:0000}}Kilton{{0:3:FFFF}}.",
+      "tr": "{{3:1:0601}}Kuzeydeki {{0:3:0200}}Doğu Akkala Ahırı{{0:3:FFFF}},{{5:0}} {{0:3:0000}}Kilton{{0:3:FFFF}}\nhakkındaki söylentiler yüzünden koruma\niçin asker tutmuş galiba."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}Other than Father, it's just women here.{{5:0}}\nI don't feel as secure as I'd like to...",
+      "tr": "{{3:1:0001}}Babam dışında burada sadece kadınlar\nvar.{{5:0}} Kendimi pek güvende hissetmiyorum..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}Do you need anything else?{{1:6:02000600030004000003}}",
+      "tr": "{{3:1:0001}}Başka bir şey lazım mı?{{1:6:02000600030004000003}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}There's a rumor that a suspicious person\nnamed {{0:3:0000}}Kilton{{0:3:FFFF}}{{5:0}} appears at {{0:3:0000}}Skull Lake{{0:3:FFFF}},\njust north of here.",
+      "tr": "{{3:1:0000}}Hemen kuzeyimizdeki {{0:3:0000}}Kurukafa Gölü'nde{{0:3:FFFF}}\n{{0:3:0000}}Kilton{{0:3:FFFF}}{{5:0}} adında şüpheli birinin\ngörüldüğüne dair söylenti var."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Lately a suspicious person named\n{{0:3:0000}}Kilton{{0:3:FFFF}}{{5:0}} has been showing up in\n{{0:3:0000}}various regions across the land{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Son zamanlarda {{0:3:0000}}Kilton{{0:3:FFFF}}{{5:0}} adında şüpheli\nbiri {{0:3:0000}}ülkenin çeşitli bölgelerinde{{0:3:FFFF}}\nortaya çıkıyormuş."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0610}}What depressing weather we're having,\nand so early in the day...",
+      "tr": "{{3:1:0610}}Günün bu kadar erken saatinde ne\niç karartıcı bir hava..."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0B00}}I wonder if it's gonna rain all day...",
+      "tr": "{{3:1:0B00}}Acaba bütün gün yağmur mu yağacak..."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0B00}}This rain... My poor sheep...",
+      "tr": "{{3:1:0B00}}Bu yağmur... Zavallı koyunlarım..."
+    }
+  ]
+}

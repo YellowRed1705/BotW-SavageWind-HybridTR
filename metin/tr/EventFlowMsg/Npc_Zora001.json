@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_Zora001.msbt",
+  "entries": [
+    {
+      "label": "0003",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0004",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0006",
+      "en": "What?",
+      "tr": "Efendim?"
+    },
+    {
+      "label": "0007",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0009",
+      "en": "It's not much.",
+      "tr": "Pek bir şey değil."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0A14}}Oh! {{5:1}}You're that Hylian I met at\n{{0:3:0200}}Zora River{{0:3:FFFF}}!\n\n{{3:1:0001}}Are you here at Prince Sidon's request?\n\n\n{{3:1:0004}}Well, King Dorephan and Prince Sidon\nare waiting for you.{{5:1}} Please help them!",
+      "tr": "{{3:1:0A14}}Aa! {{5:1}}Sen {{0:3:0200}}Zora Nehri'nde{{0:3:FFFF}} karşılaştığım\no Hyliansın!\n\n{{3:1:0001}}Prens Sidon'un ricası üzerine mi geldin?\n\n\n{{3:1:0004}}Kral Dorephan ve Prens Sidon seni\nbekliyor.{{5:1}} Lütfen onlara yardım et!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B04}}Ohoho... {{5:1}}So you're back.{{5:0}}\nYou're that Hylian our Prince Sidon\nbrought here, aren't you?\nPlease go and meet with him right away.",
+      "tr": "{{3:1:0B04}}Ohoho... {{5:1}}Demek döndün.{{5:0}}\nPrens Sidon'umuzun buraya getirdiği\no Hyliansın, değil mi?\nLütfen vakit kaybetmeden yanına git."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}Good morning.",
+      "tr": "{{3:1:0102}}Günaydın."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0102}}Good day.",
+      "tr": "{{3:1:0102}}İyi günler."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0102}}Good evening.",
+      "tr": "{{3:1:0102}}İyi akşamlar."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:002D}}Yes, sir! {{5:0}}Nothing to report, sir!",
+      "tr": "{{3:1:002D}}Emredersiniz! {{5:0}}Vukuat yok komutanım!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}...Yes? {{5:0}}Did you need something?{{1:8:FFFF00000300000004000000050000000003}}",
+      "tr": "{{3:1:0001}}...Evet? {{5:0}}Bir şeye mi ihtiyacın vardı?{{1:8:FFFF00000300000004000000050000000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Ohoho, a Hylian, eh?{{5:1}} The path\nto {{0:3:0200}}Zora's Domain{{0:3:FFFF}} is paved with\nmonsters, is it not?\nHere in the domain, {{5:0}}we are currently\nrecruiting warriors to join Prince Sidon\nin his fight.\nPlease hurry up and meet with him.",
+      "tr": "{{3:1:0004}}Ohoho, bir Hylian ha?{{5:1}} {{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}}\ngelen yol canavarlarla kaynıyor,\ndeğil mi?\nŞu sıralar diyarda, {{5:0}}Prens Sidon'un\nmücadelesine katılacak savaşçılar\narıyoruz.\nLütfen acele et ve kendisiyle görüş."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:002D}}Farewell!",
+      "tr": "{{3:1:002D}}Uğurlar olsun!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}At the top of these stairs is the throne\nroom of King Dorephan and his son,\nPrince Sidon.",
+      "tr": "{{3:1:0004}}Bu merdivenlerin en üstünde Kral Dorephan\nve oğlu Prens Sidon'un taht odası\nbulunur."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}Here in {{0:3:0200}}Zora's Domain{{0:3:FFFF}}, we're currently\nrecruiting warriors to join Prince Sidon\nin his noble struggle.\n{{3:1:0510}}However, the elders are...stubborn.{{5:0}}\nThey are wholly against outsiders\ngetting involved in Zora affairs.\nBut King Dorephan, as well as the young\nfolk, are ready to accept anyone's help...{{5:0}}\nWell, so long as they are trustworthy.\nIf you wish to learn more, please go and\nspeak with King Dorephan directly.",
+      "tr": "{{3:1:0001}}Şu sıralar {{0:3:0200}}Zora Diyarı'nda{{0:3:FFFF}} Prens Sidon'un\nasil mücadelesine katılacak savaşçılar\narıyoruz.\n{{3:1:0510}}Gelgelelim yaşlılar... biraz inatçıdır.{{5:0}}\nYabancıların Zora meselelerine\nkarışmasına kesinlikle karşılar.\nAncak Kral Dorephan ve gençler yardım\netmek isteyen herkese kapılarını açmaya\nhazır...{{5:0}} Tabii güvenilir oldukları sürece.\nDaha fazlasını öğrenmek istersen lütfen\ndoğrudan Kral Dorephan ile konuş."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0406}}Me?",
+      "tr": "{{3:1:0406}}Ben mi?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}My name is Tottika.{{5:0}} I'm a novice soldier.",
+      "tr": "{{3:1:0001}}Adım Tottika.{{5:0}} Acemi bir askerim."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0113}}By the way...{{5:0}}HYLIAN...{{1:10:060001CD}}",
+      "tr": "{{3:1:0113}}Bu arada...{{5:0}} HYLİALI...{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}You managed to make it to {{0:3:0200}}Zora's Domain{{0:3:FFFF}}\nall by yourself, eh?\n\n{{3:1:0109}}That would mean you've got a pretty\nreliable weapon on you, yes?{{1:4:070009000001}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Zora Diyarı'na{{0:3:FFFF}} tek başına ulaşmayı\nbaşardın ha?\n\n{{3:1:0109}}Demek ki yanında oldukça güvenilir bir\nsilah taşıyorsun, değil mi?{{1:4:070009000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0510}}I see.\n\n\nI've been supplied a {{0:3:0200}}silverscale spear{{0:3:FFFF}}.{{5:0}}\nI have no complaints about it, but...\n\n{{3:1:0104}}There are rumors of a {{0:3:0000}}legendary blade{{0:3:FFFF}}...{{5:0}}\none that chooses its wielder.",
+      "tr": "{{3:1:0510}}Anlıyorum.\n\n\nBana bir {{0:3:0200}}gümüş pullu mızrak{{0:3:FFFF}} verildi.{{5:0}}\nSilahımdan bir şikayetim yok ama...\n\n{{3:1:0104}}Sahibini kendi seçen {{0:3:0000}}efsanevi bir kılıç{{0:3:FFFF}}{{5:0}}\nhakkında söylentiler dolaşıyor."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0501}}I want to become an important soldier...{{5:0}}\none who's worthy of being chosen by\na legendary weapon!",
+      "tr": "{{3:1:0501}}Önemli bir asker olmak istiyorum...{{5:0}}\nefsanevi bir silah tarafından seçilmeye\nlayık biri!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0414}}Hylian!{{5:0}} Have you seen?!\n\n\nThe rain that has been falling ever since\n{{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}} was angered...{{5:0}}\nhas finally stopped!\nWas that you and Prince Sidon?",
+      "tr": "{{3:1:0414}}Hylian!{{5:0}} Gördün mü?!\n\n\n{{0:3:0200}}İlahi Canavar Vah Ruta{{0:3:FFFF}} öfkelendiğinden\nberi dinmek bilmeyen o yağmur...{{5:0}}\nsonunda durdu!\nBunu sen ve Prens Sidon mu başardınız?"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0414}}Oh! {{5:0}}Hylian!{{5:0}} You have done us a\ngreat service!\n\n{{3:1:0101}}Captain Bazz filled me in.{{5:0}} He told me you\nare the Champion who visited Zora's\nDomain 100 years ago. Or...something.",
+      "tr": "{{3:1:0414}}Aa! {{5:0}}Hylian!{{5:0}} Bize çok büyük bir iyilik\nyaptın!\n\n{{3:1:0101}}Yüzbaşı Bazz bana her şeyi anlattı.{{5:0}} Senin\n100 yıl önce Zora Diyarı'nı ziyaret eden\nŞampiyon olduğunu söyledi. Ya da... öyle bir şey."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0014}}Great Hylian Champion...{{5:0}} Thank you so\nmuch for all you have done for us.",
+      "tr": "{{3:1:0014}}Yüce Hylian Şampiyon...{{5:0}} Bizim için\nyaptığın her şeye çok teşekkür ederim."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Now, even the elders who were so down\non you are likely looking upon you with\nregard and triumph!",
+      "tr": "{{3:1:0001}}Artık sana tepeden bakan o yaşlılar bile\nsana saygı ve hayranlıkla bakıyordur!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Because of your glorious deeds, I'm sure\nthe elders will be content to let the\nsubject of Mipha finally wash away.",
+      "tr": "{{3:1:0001}}Şanlı başarıların sayesinde eminim yaşlılar\nda artık Mipha meselesinin sularla akıp\ngitmesine razı olacaktır."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "file": "EventFlowMsg/Npc_Road_020.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0001}}Hey, question for you!{{5:0}}\n\n\nDo you have any interest in Guardian\nremains?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Hey, sana bir sorum var!{{5:0}}\n\n\nMuhafız kalıntılarına ilgin var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Do you need anything else?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Başka bir şeye ihtiyacın var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "What have you got?",
+      "tr": "Elinde neler var?"
+    },
+    {
+      "label": "0001",
+      "en": "Can I sell something?",
+      "tr": "Bir şey satabilir miyim?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}For now,{{5:0}} farewell...",
+      "tr": "{{3:1:0004}}Şimdilik{{5:0}} hoşça kal..."
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:070B}}If it hadn't been for you, why, I'd be\nmonster grub right now!{{5:1}} Well, maybe\nthat's an exaggeration—but it feels true!",
+      "tr": "{{3:1:070B}}Sen olmasaydın şu an canavar yemi\nolmuştum!{{5:1}} Belki biraz abarttım ama\ngerçekten öyle hissettirdi!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0109}}Fancy that!{{5:0}} A seasoned treasure hunter\nlike myself, rescued by a wandering hero\nlike you! It's the stuff of fairy tales!",
+      "tr": "{{3:1:0109}}Şu işe bak!{{5:0}} Benim gibi tecrübeli bir\nhazine avcısı, senin gibi gezgin bir\nkahraman tarafından kurtarılıyor! Masal\ngibi!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0112}}That was close...{{5:1}} A little too close for my\ntastes.{{5:1}} I'm lucky you were here for me.",
+      "tr": "{{3:1:0112}}Ucuz atlattık...{{5:1}} Fazla ucuz hem de.{{5:1}}\nİyi ki yanımdaydın."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0112}}I was convinced my treasure-hunting\ndays were over!{{5:2}} Thanks for saving my\nskin, pal.",
+      "tr": "{{3:1:0112}}Hazine avcılığı günlerim bitti sandım!{{5:2}}\nCanımı kurtardığın için sağ ol dostum."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:070B}}I thought for sure I was a goner.{{5:1}} I'm\nnever going to forget this, pal.",
+      "tr": "{{3:1:070B}}Kesin gittim sanmıştım.{{5:1}}\nBunu asla unutmayacağım dostum."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:070B}}This is no exaggeration, but{{5:1}} if you\nhadn't come along,{{5:0}} I wouldn't be\nalive right now. I just know it.",
+      "tr": "{{3:1:070B}}Abartmıyorum,{{5:1}} sen çıkagelmeseydin{{5:0}}\nşu an hayatta değildim. Buna eminim."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:092A}}There aren't any more monsters around, \nright?{{5:2}} Right?",
+      "tr": "{{3:1:092A}}Etrafta başka canavar kalmadı,\ndeğil mi?{{5:2}} Değil mi?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:090C}}Oof...{{5:0}} The life of a treasure hunter is\nfraught with danger, but I never thought\nthis would happen to me.",
+      "tr": "{{3:1:090C}}Of...{{5:0}} Hazine avcılığı tehlikeli iştir\nama bunun başıma geleceğini hiç\ndüşünmemiştim."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:030C}}I'm a treasure hunter,{{5:0}} not a monster\nhunter...",
+      "tr": "{{3:1:030C}}Ben hazine avcısıyım,{{5:0}} canavar\navcısı değil..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:030C}}The thing about being a treasure hunter\nis...if you're smart, then you wait until\nthe monsters are gone before you start.",
+      "tr": "{{3:1:030C}}Hazine avcılığının kuralı şudur... aklın\nvarsa başlamadan önce canavarların\ngitmesini beklersin."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}That {{0:3:0200}}Guardian{{0:3:FFFF}}'s still moving!{{5:1}} No way I'm\ngoing near one of those if it's still got\nany life left in it!",
+      "tr": "{{3:1:0416}}O {{0:3:0200}}Muhafız{{0:3:FFFF}} hala hareket ediyor!{{5:1}} İçinde\nhala can varsa yanına asla yaklaşmam!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0101}}Please take this as a sign of my\ngratitude.",
+      "tr": "{{3:1:0101}}Minnettarlığımın nişanesi olarak bunu\nkabul et lütfen."
+    },
+    {
+      "label": "Near00",
+      "en": "Hm. Ancient parts...",
+      "tr": "Hım. Kadim parçalar..."
+    },
+    {
+      "label": "Near01",
+      "en": "An ancient screw...",
+      "tr": "Kadim bir vida..."
+    },
+    {
+      "label": "Near02",
+      "en": "Hm. An ancient gear...",
+      "tr": "Hım. Kadim bir dişli..."
+    },
+    {
+      "label": "Near03",
+      "en": "An ancient core?",
+      "tr": "Kadim bir çekirdek mi?"
+    },
+    {
+      "label": "Near04",
+      "en": "Great, rain...",
+      "tr": "Harika, yağmur..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}What did you want to sell?",
+      "tr": "{{4:1:02CD}}Ne satmak istemiştin?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "Sure. Let's do {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nDo we have a deal?{{1:4:7C157D150001}}",
+      "tr": "Olur. {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} diyelim.\nAnlaştık mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:09CD}}Thanks!{{5:0}} Anything else you needed?",
+      "tr": "{{4:1:09CD}}Sağ ol!{{5:0}} Başka bir şeye ihtiyacın var mı?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:02CD}}Thanks!",
+      "tr": "{{4:1:02CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}I do appreciate it!",
+      "tr": "{{4:1:09CD}}Çok memnun oldum!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:02CD}}Great, thanks.",
+      "tr": "{{4:1:02CD}}Harika, teşekkürler."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ACD}}That's a shame.",
+      "tr": "{{4:1:0ACD}}Yazık oldu."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "I'll buy anything!",
+      "tr": "Ne olsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "I'm in the market for all sorts of things.",
+      "tr": "Her türlü eşyaya açığım."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'll buy anything—not just ancient parts!",
+      "tr": "Sadece kadim parçalar değil, her şeyi\nalırım!"
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "What are you interested in?",
+      "tr": "Neyle ilgileniyorsun?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ACD}}Sorry.{{5:0}} I'm out of that.",
+      "tr": "{{4:1:0ACD}}Üzgünüm.{{5:0}} Ondan kalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:04CD}}You don't have enough rupees.{{5:0}} Come\nback and talk to me when you've got\nsome money.",
+      "tr": "{{4:1:04CD}}Yeterli rupin yok.{{5:0}} Biraz paran olunca\ntekrar gelip konuş."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:04CD}}Your inventory is full.{{5:0}} Make a little room\nbefore you try buying anything.",
+      "tr": "{{4:1:04CD}}Çantan dolu.{{5:0}} Bir şey almadan önce\nbiraz yer aç."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "You're sure about that?{{1:4:7E157F150001}}",
+      "tr": "Emin misin?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:02CD}}Thank you!",
+      "tr": "{{4:1:02CD}}Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:09CD}}Thank you!{{5:1}}\n\n\nI mean it. Thank you so much.",
+      "tr": "{{4:1:09CD}}Teşekkürler!{{5:1}}\n\n\nCiddiyim. Çok teşekkür ederim."
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}Thank you very much!",
+      "tr": "{{4:1:09CD}}Çok teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:02CD}}Yes, yes.{{5:0}} Thank you!",
+      "tr": "{{4:1:02CD}}Evet, evet.{{5:0}} Teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:17CD}}What catches your eye?",
+      "tr": "{{4:1:17CD}}Gözüne ne çarptı?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "How many did you want to sell?{{1:5:7C1584157F150002}}",
+      "tr": "Kaç tane satmak istiyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "All right. I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}total.\nIs that going to be all right?{{1:4:7C157D150001}}",
+      "tr": "Tamam. Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.\nUygun mudur?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}Sorry, I can't buy that from you.",
+      "tr": "{{4:1:0ECD}}Üzgünüm, bunu senden alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ECD}}I think it's common sense to take off\nthe clothing you are wearing before\nyou try selling them.",
+      "tr": "{{4:1:0ECD}}Üstündeki kıyafetleri satmaya kalkmadan\nönce çıkarman gerekir, bu sağduyu\nmeselesi."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:17CD}}Bad weather always puts a damper on\npeople's desire to shop,{{5:1}} so how's about\nI put my best ancient parts on sale!",
+      "tr": "{{4:1:17CD}}Kötü hava insanların alışveriş hevesini\nhep kaçırır,{{5:1}} o yüzden en iyi kadim\nparçalarımı tezgaha çıkarayım!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "That will come to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} {{0:3:0000}}rupees{{0:3:FFFF}}\naltogether. Are you OK with that?{{1:4:7E157F150001}}",
+      "tr": "Hepsi toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}}{{0:3:FFFF}} {{0:3:0000}}rupi{{0:3:FFFF}}\ntutuyor. Uygun mu?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "Found something you like, huh?{{5:2}}\nHow many do you want?{{1:5:7E1583157F150002}}",
+      "tr": "Hoşuna giden bir şey buldun, ha?{{5:2}}\nKaç tane istiyorsun?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just the one?{{5:0}} Let's say {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\ndiyelim!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "You... You want all of them?{{5:0}} That sounds\nfine. That's {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Sen... Hepsini mi istiyorsun?{{5:0}} Olur.\n{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "You wanna sell them all? I'll be happy to\nbuy them.{{5:2}} I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}for\nthe lot of 'em.{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi satacaksın? Memnuniyetle\nalırım.{{5:2}} Tümüne {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nveririm.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}Looks like I've got nothing left to sell!{{5:2}}\nThanks for being such a good customer.",
+      "tr": "{{4:1:09CD}}Satacak hiçbir şeyim kalmadı!{{5:2}}\nBöyle iyi bir müşteri olduğun için\nteşekkürler."
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:17CD}}Sorry. Junk shop's all closed up until I\nget some more junk.{{5:2}} You wanna take a\nlook at what I'll be selling next?{{1:4:7C157D150001}}",
+      "tr": "{{4:1:17CD}}Kusura bakma. Hurda dükkanı yeni mal\ngelene kadar kapalı.{{5:2}} Bir dahaki sefere\nneler satacağıma bakmak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, if you don't\nmind.{{1:4:7E157F150001}}",
+      "tr": "Sakıncası yoksa {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\ntutar.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "I'll buy.",
+      "tr": "Alıyorum."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Hey.{{5:0}} The name's Teli! I'm a bit of a\ntreasure hunter, if you get my drift.",
+      "tr": "{{3:1:0102}}Hey.{{5:0}} Adım Teli! Bir nevi hazine\navcısıyım, anlarsın ya."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Hey.{{5:2}} You're probably wondering, \"Is this\nthe guy everyone's talking about?\"{{5:0}}\n\n\"The dashing treasure hunter Teli, with\nhis roguish good looks?\" Yep, that's me.",
+      "tr": "{{3:1:0102}}Hey.{{5:2}} Muhtemelen merak ediyorsundur,\n\"Herkesin bahsettiği adam bu mu?\" diye.{{5:0}}\n\n\"Karizmatik ve yakışıklı hazine avcısı\nTeli?\" Evet, o benim."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0006}}Have you noticed all the wreckage\naround here?{{5:1}} It's the remains of\n{{0:3:0200}}Guardians{{0:3:FFFF}}, destroyed long ago...\nThe villagers thought that they would\nprotect them from any enemies...{{5:0}}\n\nTake a look around you. Everywhere you\nlook, you'll see it. The ruined dreams of\nthose villagers.",
+      "tr": "{{3:1:0006}}Etraftaki tüm bu enkazı fark ettin mi?{{5:1}}\nUzun zaman önce yok edilmiş\n{{0:3:0200}}Muhafızların{{0:3:FFFF}} kalıntıları...\nKöylüler onların kendilerini düşmanlardan\nkoruyacağını sanmıştı...{{5:0}}\n\nEtrafına bir bak. Nereye baksan bunu\ngörürsün. O köylülerin yıkılmış\nhayallerini."
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0001}}{{0:3:0200}}Guardians {{0:3:FFFF}}were built as a weapon to fend\noff enemies...{{5:2}} That's what the people\nwho made them wanted, at any rate.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Muhafızlar{{0:3:FFFF}} düşmanları püskürtecek bir\nsilah olarak yapılmıştı...{{5:2}} En azından\nonları yapanların niyeti buydu."
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0004}}Go far to the north, up to {{0:3:0200}}Akkala{{0:3:FFFF}}, and\nyou'll find a man who deals in {{0:3:0200}}Guardian{{0:3:FFFF}}\nparts.\nHe's half my business, truth be told.{{5:0}} As\nlong as he's in the market, I can keep\ntreasure hunting until I get my big break.",
+      "tr": "{{3:1:0004}}Çok kuzeye, {{0:3:0200}}Akkala'ya{{0:3:FFFF}} gidersen\n{{0:3:0200}}Muhafız{{0:3:FFFF}} parçalarıyla uğraşan bir adam\nbulursun.\nDoğrusunu istersen işimin yarısı o.{{5:0}}\nO alıcı olduğu sürece büyük vurgunu\nyapana kadar hazine avcılığına devam\nedebilirim."
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0001}}If you head far north from here up to\n{{0:3:0200}}Akkala{{0:3:FFFF}}, you'll find the man who deals\nin the {{0:3:0200}}Guardian {{0:3:FFFF}}parts I sell.",
+      "tr": "{{3:1:0001}}Buradan çok kuzeye, {{0:3:0200}}Akkala'ya{{0:3:FFFF}}\ngidersen sattığım {{0:3:0200}}Muhafız{{0:3:FFFF}} parçalarını\nalan adamı bulursun."
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0006}}You smell that?{{5:1}} That's the smell\nof grease—not for cooking, but\nfor keeping machines running!\nI've got a lot of {{0:3:0200}}Guardian {{0:3:FFFF}}parts on me,\nall day, every day, so that smell of grease\nfollows me everywhere I go.",
+      "tr": "{{3:1:0006}}Bu kokuyu alıyor musun?{{5:1}} Makine yağı\nkokusu—yemeklik değil, makineleri\nçalıştıran yağ!\nHer gün üstümde bir sürü {{0:3:0200}}Muhafız{{0:3:FFFF}}\nparçası taşıdığım için o yağ kokusu\ngittiğim her yere peşimden geliyor."
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0B10}}I spend so much time around these\nmachines that I'm starting to think\nI've got grease for blood.\n{{3:1:0001}}When you spend your whole life around\n{{0:3:0200}}Guardian {{0:3:FFFF}}wreckage and parts,{{5:0}} your mind\nstarts playing tricks on you.",
+      "tr": "{{3:1:0B10}}Bu makinelerle o kadar çok vakit\ngeçiriyorum ki damarlarımda kan yerine\nmakine yağı akıyor sanmaya başladım.\n{{3:1:0001}}Ömrünü {{0:3:0200}}Muhafız{{0:3:FFFF}} enkazı ve parçaları\narasında geçirince{{5:0}} aklın sana oyunlar\noynamaya başlıyor."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0B10}}It's a sad story, when you think about it.{{5:0}}\n\n\n{{3:1:0001}}These {{0:3:0200}}Guardians{{0:3:FFFF}} now hunt down the\npeople they were made to protect.",
+      "tr": "{{3:1:0B10}}Düşününce hüzünlü bir hikaye.{{5:0}}\n\n\n{{3:1:0001}}Bu {{0:3:0200}}Muhafızlar{{0:3:FFFF}} artık korumak için\nyapıldıkları insanları avlıyor."
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0001}}The {{0:3:0200}}Guardians {{0:3:FFFF}}were made to defend\npeople.{{5:0}} It must be so hard to see\nwhat they've become...",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Muhafızlar{{0:3:FFFF}} insanları savunmak için\nyapılmıştı.{{5:0}} Neye dönüştüklerini görmek\nçok acı olmalı..."
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0604}}There's supposed to be a research nut\naround here too, but no one's seen\nher in a while.\nMaybe I should go hit up the lab, see if\nthey'd be interested in {{0:3:0200}}Guardian {{0:3:FFFF}}parts.",
+      "tr": "{{3:1:0604}}Buralarda bir araştırma delisi daha\nvarmış ama bir süredir gören olmamış.\n\nBelki laboratuvara uğrayıp {{0:3:0200}}Muhafız{{0:3:FFFF}}\nparçalarıyla ilgileniyorlar mı diye\nsormalıyım."
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0001}}I wonder what the researchers around\nthese parts do all day...",
+      "tr": "{{3:1:0001}}Buralardaki araştırmacılar bütün gün\nne yapıyor acaba..."
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0B01}}What am I doing, you ask?{{5:1}} Good \nquestion, I say! I am on a mission,\ncollecting ancient parts.{{5:0}}\n{{3:1:070B}}You guessed it!{{5:0}} I'm a treasure hunter!\nAnd there are a LOT of ruined {{0:3:0200}}Guardians{{0:3:FFFF}}\naround here, so I'm a little bit excited!",
+      "tr": "{{3:1:0B01}}Ne mi yapıyorum?{{5:1}} Güzel soru!\nKadim parçaları toplama görevindeyim.{{5:0}}\n\n{{3:1:070B}}Doğru bildin!{{5:0}} Hazine avcısıyım!\nBuralarda BİR SÜRÜ bozuk {{0:3:0200}}Muhafız{{0:3:FFFF}} var,\no yüzden biraz heyecanlıyım!"
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0101}}There are lots of ruined {{0:3:0200}}Guardians{{0:3:FFFF}}\naround here,{{5:0}} which is good news\nfor treasure hunters.",
+      "tr": "{{3:1:0101}}Buralarda bir sürü bozuk {{0:3:0200}}Muhafız{{0:3:FFFF}} var,{{5:0}}\nbu da hazine avcıları için iyi haber."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:0001}}It's just a short hike west from here to\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}}. Let's see... What can I\ntell you about that place...\n{{4:1:0ECD}}Um...{{5:1}} Eh, nothing really comes to mind.",
+      "tr": "{{3:1:0001}}Buradan batıya kısa bir yürüyüşle\n{{0:3:0200}}Hateno Kalesi'ne{{0:3:FFFF}} varırsın. Bakalım...\nOrası hakkında ne anlatabilirim...\n{{4:1:0ECD}}Şey...{{5:1}} Eh, aklıma pek bir şey gelmedi."
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:0001}}If you head west a bit farther, you'll\nhit {{0:3:0200}}Fort Hateno{{0:3:FFFF}}!{{5:2}} Watch your back, if\nyou do go. There be monsters about!",
+      "tr": "{{3:1:0001}}Batıya biraz daha gidersen {{0:3:0200}}Hateno\nKalesi'ne{{0:3:FFFF}} ulaşırsın!{{5:2}} Gidersen arkanı\nkolla. Etrafta canavarlar var!"
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0B10}}I know what you're thinking.{{5:0}} \"A treasure\nhunter? Why, that's nothing but a\nglorified junk collector!\"\n{{3:1:0001}}First of all, that's really harsh.{{5:1}} And\nsecond, it's tougher than it looks. I get\nattacked by monsters all the time!",
+      "tr": "{{3:1:0B10}}Ne düşündüğünü biliyorum.{{5:0}} \"Hazine\navcısı mı? Süslü bir hurdacıdan başka\nbir şey değil!\"\n{{3:1:0001}}Birincisi, bu çok ağır oldu.{{5:1}} İkincisi,\ngöründüğünden zor iş. Sürekli\ncanavarların saldırısına uğruyorum!"
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0001}}My job?{{5:0}} I suppose my business cards\nwould read \"treasure hunter,\" but some\nfolks might call me a junk collector...\n{{3:1:030C}}Look, I know it may not seem it at first\nglance, but this is a TOUGH job. And\nnobody understands... It makes me sad...",
+      "tr": "{{3:1:0001}}İşim mi?{{5:0}} Kartvizitimde \"hazine avcısı\"\nyazardı ama bazıları bana hurdacı\ndiyebilir...\n{{3:1:030C}}Bak, ilk bakışta öyle durmasa da bu\nZOR bir iş. Kimse de anlamıyor...\nBu beni üzüyor..."
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0B01}}You wanna know what I do{{5:0}} with all the\n{{0:3:0200}}Guardian {{0:3:FFFF}}parts I find?\n\n{{3:1:010B}}There's a gentleman who works at the\n{{0:3:0200}}Akkala Ancient Tech Lab{{0:3:FFFF}}. He never turns\ndown the parts I bring him.{{5:1}}\n{{3:1:0B01}}Hey, hang on a minute...\n\n\n{{3:1:0414}}You don't suppose he's actually\nrepairing the {{0:3:0200}}Guardians{{0:3:FFFF}}, do you?!",
+      "tr": "{{3:1:0B01}}Bulduğum tüm {{0:3:0200}}Muhafız{{0:3:FFFF}} parçalarıyla{{5:0}}\nne yaptığımı mı merak ediyorsun?\n\n{{3:1:010B}}{{0:3:0200}}Akkala Kadim Teknoloji Laboratuvarı'nda{{0:3:FFFF}}\nçalışan bir beyefendi var. Getirdiğim\nparçaları hiç geri çevirmez.{{5:1}}\n{{3:1:0B01}}Hey, bir dakika...\n\n\n{{3:1:0414}}Yoksa {{0:3:0200}}Muhafızları{{0:3:FFFF}} tamir ediyor\nolmasın?!"
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0B10}}There's a scientist of some sort over at\nthe {{0:3:0200}}Akkala Ancient Tech Lab {{0:3:FFFF}}who loves\nit when I bring him {{0:3:0200}}Guardian{{0:3:FFFF}} parts.\n{{3:1:0001}}Wait, what if he's repairing {{0:3:0200}}Guardians{{0:3:FFFF}}?\nThat would be bad...",
+      "tr": "{{3:1:0B10}}{{0:3:0200}}Akkala Kadim Teknoloji Laboratuvarı'nda{{0:3:FFFF}}\n{{0:3:0200}}Muhafız{{0:3:FFFF}} parçası getirmeme bayılan bir\nbilim insanı var.\n{{3:1:0001}}Dur, ya {{0:3:0200}}Muhafızları{{0:3:FFFF}} tamir ediyorsa?\nİşte o kötü olur..."
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0119}}I'm collecting ancient parts{{5:0}} from any\nruined {{0:3:0200}}Guardian {{0:3:FFFF}}remains I find near\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}}!\nDon't judge me.",
+      "tr": "{{3:1:0119}}{{0:3:0200}}Hateno Kalesi{{0:3:FFFF}} civarında bulduğum\nbozuk {{0:3:0200}}Muhafız{{0:3:FFFF}} kalıntılarından{{5:0}} kadim\nparçalar topluyorum!\nBeni yargılama."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0001}}I'm out collecting ancient parts from\nruined {{0:3:0200}}Guardian {{0:3:FFFF}}remains near\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}}!{{5:0}} Don't you beat me to 'em!",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Hateno Kalesi{{0:3:FFFF}} civarındaki bozuk\n{{0:3:0200}}Muhafız{{0:3:FFFF}} kalıntılarından kadim parçalar\ntopluyorum!{{5:0}} Benden önce kapma sakın!"
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0601}}I'm salvaging any ancient parts I can\nfind from the {{0:3:0200}}Guardian {{0:3:FFFF}}remains near\n{{0:3:0200}}Fort Hateno{{0:3:FFFF}}...{{5:0}}\n{{3:1:0119}}You know what they say—one man's\ntrash is another man's treasure!",
+      "tr": "{{3:1:0601}}{{0:3:0200}}Hateno Kalesi{{0:3:FFFF}} civarındaki {{0:3:0200}}Muhafız{{0:3:FFFF}}\nkalıntılarından bulabildiğim tüm kadim\nparçaları topluyorum...{{5:0}}\n{{3:1:0119}}Ne demişler—birinin çöpü, diğerinin\nhazinesidir!"
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0001}}Business really suffers on rainy days\nlike this.{{5:1}} I'm not sure if these hunks of\njunk rust, but I wouldn't want to find out.",
+      "tr": "{{3:1:0001}}Böyle yağmurlu günlerde işler kesat\ngidiyor.{{5:1}} Bu hurda yığınları paslanır mı\nbilmem ama öğrenmek de istemem."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0B01}}It's coming down hard...{{5:1}} I guess I'll have\nto wait here until it clears up.",
+      "tr": "{{3:1:0B01}}Bardaktan boşanırcasına yağıyor...{{5:1}}\nHava açana kadar burada bekleyeceğim\ngaliba."
+    }
+  ]
+}

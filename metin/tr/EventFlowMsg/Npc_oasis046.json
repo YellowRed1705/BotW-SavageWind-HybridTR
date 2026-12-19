@@ -1,0 +1,235 @@
+{
+  "file": "EventFlowMsg/Npc_oasis046.msbt",
+  "entries": [
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0109}}Good mauning!",
+      "tr": "{{3:1:0109}}Güneydın!"
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0109}}Hi-low!",
+      "tr": "{{3:1:0109}}Merheba!"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0109}}Good ebbning!",
+      "tr": "{{3:1:0109}}İyi akşemlar!"
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:0104}}Hey there, have you heard?\n\n\nIt looks like our chief was able to calm\n{{0:3:0200}}Naboris{{0:3:FFFF}} down! She may be small, but\nshe's still really something else.\nI bet the secret to her training is eating\na lot of meat.\n\nIf you ate a lot of meat, I think you'd\nhave the same secret strength as\nthe {{0:3:0200}}chief{{0:3:FFFF}}!\nI'm pretty sure that's true, anyway!{{1:4:010002000001}}",
+      "tr": "{{3:1:0104}}Hey, duydun mu?\n\n\nGörünüşe göre şefimiz {{0:3:0200}}Naboris'i{{0:3:FFFF}}\nsakinleştirmiş! Ufak tefek olabilir ama\ngerçekten bambaşka biri.\nBahse girerim eğitiminin sırrı bol bol\net yemektir.\n\nSen de bol bol et yersen {{0:3:0200}}şefle{{0:3:FFFF}} aynı\ngizli güce kavuşursun!\n\nBunun doğru olduğundan epey eminim!{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_24",
+      "en": "{{3:1:0104}}Hey there, have you heard?\n\n\nIt looks like our chief was able to calm\n{{0:3:0200}}Naboris{{0:3:FFFF}} down! She may be small, but\nshe's still really something else.\nI bet the secret to her training is eating\na lot of meat.\n\nWe're always getting new stock in. If you\nate a lot of meat, I think you'd have the\nsame secret strength as the {{0:3:0200}}chief{{0:3:FFFF}}!\nI'm pretty sure that's true, anyway!{{1:4:010002000001}}",
+      "tr": "{{3:1:0104}}Hey, duydun mu?\n\n\nGörünüşe göre şefimiz {{0:3:0200}}Naboris'i{{0:3:FFFF}}\nsakinleştirmiş! Ufak tefek olabilir ama\ngerçekten bambaşka biri.\nBahse girerim eğitiminin sırrı bol bol\net yemektir.\n\nTezgahımıza hep taze mal gelir. Sen de\nbol bol et yersen {{0:3:0200}}şefle{{0:3:FFFF}} aynı gizli\ngüce kavuşursun!\nBunun doğru olduğundan epey eminim!{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0102}}Good mauning!\n\n\nWhat do you eat for breakfast?{{1:4:050006000001}}",
+      "tr": "{{3:1:0102}}Güneydın!\n\n\nKahvaltıda ne yersin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0102}}Good effernoon!\n\n\nWhat do you eat for lunch?{{1:4:050006000001}}",
+      "tr": "{{3:1:0102}}Tüneydın!\n\n\nÖğle yemeğinde ne yersin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0102}}Good ebbning!\n\n\nWhat do you eat for dinner?{{1:4:050006000001}}",
+      "tr": "{{3:1:0102}}İyi akşemlar!\n\n\nAkşam yemeğinde ne yersin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0109}}Hey there, customer!{{5:0}}\nFeeling so good now that the beast\nis calm. {{5:0}}Sarq—I mean tanks again!{{1:4:010002000001}}",
+      "tr": "{{3:1:0109}}Hey müşteri!{{5:0}} Canavar sakinleştiğine\ngöre keyfim çok yerinde.{{5:0}} Sarq— yani,\ntekrar teşekürler!{{1:4:010002000001}}"
+    },
+    {
+      "label": "0005",
+      "en": "Meat.",
+      "tr": "Et."
+    },
+    {
+      "label": "0006",
+      "en": "Vegetables.",
+      "tr": "Sebze."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0019}}Good choice! You've got great taste!{{1:4:010002000001}}",
+      "tr": "{{3:1:0019}}Güzel seçim! Damak tadın harika!{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{0:2:7D00}}{{3:1:0006}}{{0:2:6400}}You must mean... {{0:2:7D00}}Meat!!!{{0:2:6400}}{{5:2}}\n\n\nThat's what you meant, right?\nBecause it's so good!{{1:4:010002000001}}",
+      "tr": "{{0:2:7D00}}{{3:1:0006}}{{0:2:6400}}Herhalde... {{0:2:7D00}}Et!!!{{0:2:6400}}{{5:2}} demek istedin!\n\n\nÖyle demek istedin, değil mi?\nÇünkü et çok güzeldir!{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0000}}I once traveled across all of Hyrule,\nsearching for the best meats ever.\n\nI learned some of the correct ways to say\ncommon Hylian words. Just the basics,\nlike \"tank you\" and \"good mauning.\"\nPretty amazing, huh?{{1:4:010002000001}}",
+      "tr": "{{3:1:0000}}Bir zamanlar en iyi etleri aramak için\ntüm Hyrule'u dolaştım.\n\nYaygın Hylian kelimelerinin doğru\nsöylenişini öğrendim. \"Teşekürler\" ve\n\"güneydın\" gibi temel şeyler işte.\nHarika değil mi?{{1:4:010002000001}}"
+    },
+    {
+      "label": "0001",
+      "en": "Buy from me?",
+      "tr": "Benden bir şey alır mısın?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0109}}Tank you! Good-bye!",
+      "tr": "{{3:1:0109}}Teşekürler! Hoşça kal!"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0B00}}That Rito vai keeps shooting me the\nstink eye... Does she have something\nagainst meat?{{5:1}}\n{{3:1:0000}}{{0:2:5000}}No, that's impossible...{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}Şu Rito vai bana ters ters bakıp\nduruyor... Et ile bir derdi mi var?{{5:1}}\n\n{{3:1:0000}}{{0:2:5000}}Yok, imkansız...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0700}}Sarqso...{{5:2}} Wait, I mean tank you!",
+      "tr": "{{3:1:0700}}Sarqso...{{5:2}} Dur, yani teşekürler!"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0709}}Good purchases, one and all!",
+      "tr": "{{3:1:0709}}Hepsi birbirinden güzel seçimler!"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0709}}Tank you very much.",
+      "tr": "{{3:1:0709}}Çok teşekürler."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0109}}Enjoy! I'll grill some more and restock\nlater.",
+      "tr": "{{3:1:0109}}Afiyet olsun! Biraz daha ızgara yapıp\ntezağı yenileyeceğim."
+    },
+    {
+      "label": "Near001",
+      "en": "Willcome!",
+      "tr": "Hoş geldinis!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0004}}Sure! What have you got?",
+      "tr": "{{3:1:0004}}Olur! Neler var elinde?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{3:1:0000}}How's {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0009}}Tank you!",
+      "tr": "{{3:1:0009}}Teşekürler!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0B00}}What? You changed your mind?",
+      "tr": "{{3:1:0B00}}Ne? Fikrini mi değiştirdin?"
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}You sure there isn't anything else you'd\nlike to sell?",
+      "tr": "{{3:1:0000}}Satmak istediğin başka bir şey\nolmadığına emin misin?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{3:1:0000}}How many?{{1:5:7C1584157F150002}}",
+      "tr": "{{3:1:0000}}Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{3:1:0000}}That's {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them, you said?\nOK, then... How's {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} sound?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi dedin?\nTamam o zaman... {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0B00}}I'm prepared to buy almost anything\nfrom you—almost. Don't you have\nanything else?",
+      "tr": "{{3:1:0B00}}Senden neredeyse her şeyi alırım ama\nneredeyse. Başka bir şeyin yok mu?"
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0013}}Wait, wait, wait. It wouldn't be sanitary\nfor me to take the clothes right off your\nbody!",
+      "tr": "{{3:1:0013}}Dur, dur, dur. Üstündeki kıyafeti\nsırtından almak hiç hijyenik olmaz!"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{3:1:0000}}Just one, right?{{5:0}} Let's say {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}Sadece bir tane, değil mi?{{5:0}}\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} diyelim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{3:1:0000}}Wanna buy that for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}Bunu {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} almak ister misin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{3:1:0109}}Hey!{{5:2}} Is this some kind of haggling\ntechnique? Are you pretending not to\nbe interested so I'll lower the price?",
+      "tr": "{{3:1:0109}}Hey!{{5:2}} Bu bir tür pazarlık taktiği mi?\nFiyatı düşüreyim diye ilgilenmiyormuş\ngibi mi yapıyorsun?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0009}}Tank you for your patronage.",
+      "tr": "{{3:1:0009}}Alışverişin için teşekürler."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Tank you very much.",
+      "tr": "{{4:1:09CD}}Çok teşekürler."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}Sarqso! Oh...darn...",
+      "tr": "{{4:1:09CD}}Sarqso! Ah... tüh..."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0000}}Sell me all you got!",
+      "tr": "{{3:1:0000}}Elinde ne varsa sat bana!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0000}}I'll buy it all.",
+      "tr": "{{3:1:0000}}Hepsini alırım."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0000}}Take a good look! You sure there isn't\nanything else you'd like to sell?",
+      "tr": "{{3:1:0000}}İyi bak! Satmak istediğin başka bir şey\nolmadığına emin misin?"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "Oh, all {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them?\nI'll buy them for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Oo, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesinin hepsi mi?\nHepsini {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}} alırım.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsi."
+    }
+  ]
+}

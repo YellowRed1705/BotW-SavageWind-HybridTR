@@ -1,0 +1,520 @@
+{
+  "file": "StaticMsg/CookEffect.msbt",
+  "entries": [
+    {
+      "label": "GutsRecover_Name",
+      "en": "Energizing ",
+      "tr": "Canlandırıcı "
+    },
+    {
+      "label": "GutsRecover_Name_Masculine",
+      "en": "Energizing ",
+      "tr": "Canlandırıcı "
+    },
+    {
+      "label": "GutsRecover_Name_Feminine",
+      "en": "Energizing ",
+      "tr": "Canlandırıcı "
+    },
+    {
+      "label": "GutsRecover_Name_Neuter",
+      "en": "Energizing ",
+      "tr": "Canlandırıcı "
+    },
+    {
+      "label": "GutsRecover_Name_Plural",
+      "en": "Energizing ",
+      "tr": "Canlandırıcı "
+    },
+    {
+      "label": "GutsRecover_Desc",
+      "en": "Instantly refills some of your Stamina Wheel.\n",
+      "tr": "Dayanıklılık Çarkını anında bir miktar doldurur.\n"
+    },
+    {
+      "label": "ExGutsMaxUp_Name",
+      "en": "Enduring ",
+      "tr": "Zinde "
+    },
+    {
+      "label": "ExGutsMaxUp_Name_Masculine",
+      "en": "Enduring ",
+      "tr": "Zinde "
+    },
+    {
+      "label": "ExGutsMaxUp_Name_Feminine",
+      "en": "Enduring ",
+      "tr": "Zinde "
+    },
+    {
+      "label": "ExGutsMaxUp_Name_Neuter",
+      "en": "Enduring ",
+      "tr": "Zinde "
+    },
+    {
+      "label": "ExGutsMaxUp_Name_Plural",
+      "en": "Enduring ",
+      "tr": "Zinde "
+    },
+    {
+      "label": "ExGutsMaxUp_Desc",
+      "en": "Restores and overfills your Stamina Wheel.\n",
+      "tr": "Dayanıklılık Çarkını doldurur ve genişletir.\n"
+    },
+    {
+      "label": "LifeMaxUp_Name",
+      "en": "Hearty ",
+      "tr": "Doyurucu "
+    },
+    {
+      "label": "LifeMaxUp_Name_Masculine",
+      "en": "Hearty ",
+      "tr": "Doyurucu "
+    },
+    {
+      "label": "LifeMaxUp_Name_Feminine",
+      "en": "Hearty ",
+      "tr": "Doyurucu "
+    },
+    {
+      "label": "LifeMaxUp_Name_Neuter",
+      "en": "Hearty ",
+      "tr": "Doyurucu "
+    },
+    {
+      "label": "LifeMaxUp_Name_Plural",
+      "en": "Hearty ",
+      "tr": "Doyurucu "
+    },
+    {
+      "label": "LifeMaxUp_Desc",
+      "en": "Restores your health and temporarily\nincreases your maximum hearts.\n",
+      "tr": "Canını yeniler ve geçici olarak\nmaksimum kalp sayını artırır.\n"
+    },
+    {
+      "label": "ResistHot_Name",
+      "en": "Chilly ",
+      "tr": "Serinletici "
+    },
+    {
+      "label": "ResistHot_Name_Masculine",
+      "en": "Chilly ",
+      "tr": "Serinletici "
+    },
+    {
+      "label": "ResistHot_Name_Feminine",
+      "en": "Chilly ",
+      "tr": "Serinletici "
+    },
+    {
+      "label": "ResistHot_Name_Neuter",
+      "en": "Chilly ",
+      "tr": "Serinletici "
+    },
+    {
+      "label": "ResistHot_Name_Plural",
+      "en": "Chilly ",
+      "tr": "Serinletici "
+    },
+    {
+      "label": "ResistHot_Desc",
+      "en": "Grants low-level heat resistance.\n",
+      "tr": "Düşük düzeyde sıcak direnci sağlar.\n"
+    },
+    {
+      "label": "ResistHot_Desc_02",
+      "en": "Grants mid-level heat resistance.\n",
+      "tr": "Orta düzeyde sıcak direnci sağlar.\n"
+    },
+    {
+      "label": "ResistCold_Name",
+      "en": "Spicy ",
+      "tr": "Baharatlı "
+    },
+    {
+      "label": "ResistCold_Name_Masculine",
+      "en": "Spicy ",
+      "tr": "Baharatlı "
+    },
+    {
+      "label": "ResistCold_Name_Feminine",
+      "en": "Spicy ",
+      "tr": "Baharatlı "
+    },
+    {
+      "label": "ResistCold_Name_Neuter",
+      "en": "Spicy ",
+      "tr": "Baharatlı "
+    },
+    {
+      "label": "ResistCold_Name_Plural",
+      "en": "Spicy ",
+      "tr": "Baharatlı "
+    },
+    {
+      "label": "ResistCold_Desc",
+      "en": "Grants low-level cold resistance.\n",
+      "tr": "Düşük düzeyde soğuk direnci sağlar.\n"
+    },
+    {
+      "label": "ResistCold_Desc_02",
+      "en": "Grants mid-level cold resistance.\n",
+      "tr": "Orta düzeyde soğuk direnci sağlar.\n"
+    },
+    {
+      "label": "ResistElectric_Name",
+      "en": "Electro ",
+      "tr": "Elektrikli "
+    },
+    {
+      "label": "ResistElectric_Name_Masculine",
+      "en": "Electro ",
+      "tr": "Elektrikli "
+    },
+    {
+      "label": "ResistElectric_Name_Feminine",
+      "en": "Electro ",
+      "tr": "Elektrikli "
+    },
+    {
+      "label": "ResistElectric_Name_Neuter",
+      "en": "Electro ",
+      "tr": "Elektrikli "
+    },
+    {
+      "label": "ResistElectric_Name_Plural",
+      "en": "Electro ",
+      "tr": "Elektrikli "
+    },
+    {
+      "label": "ResistElectric_Desc",
+      "en": "Grants low-level electricity resistance.\n",
+      "tr": "Düşük düzeyde elektrik direnci sağlar.\n"
+    },
+    {
+      "label": "ResistElectric_Desc_02",
+      "en": "Grants mid-level electricity resistance.\n",
+      "tr": "Orta düzeyde elektrik direnci sağlar.\n"
+    },
+    {
+      "label": "ResistElectric_Desc_03",
+      "en": "Grants high-level electricity resistance.\n",
+      "tr": "Yüksek düzeyde elektrik direnci sağlar.\n"
+    },
+    {
+      "label": "AllSpeed_Name",
+      "en": "Hasty ",
+      "tr": "Hızlı "
+    },
+    {
+      "label": "AllSpeed_Name_Masculine",
+      "en": "Hasty ",
+      "tr": "Hızlı "
+    },
+    {
+      "label": "AllSpeed_Name_Feminine",
+      "en": "Hasty ",
+      "tr": "Hızlı "
+    },
+    {
+      "label": "AllSpeed_Name_Neuter",
+      "en": "Hasty ",
+      "tr": "Hızlı "
+    },
+    {
+      "label": "AllSpeed_Name_Plural",
+      "en": "Hasty ",
+      "tr": "Hızlı "
+    },
+    {
+      "label": "AllSpeed_Desc",
+      "en": "Grants a low-level movement-speed boost.\n",
+      "tr": "Düşük düzeyde hareket hızı artışı sağlar.\n"
+    },
+    {
+      "label": "AllSpeed_Desc_02",
+      "en": "Grants a mid-level movement-speed boost.\n",
+      "tr": "Orta düzeyde hareket hızı artışı sağlar.\n"
+    },
+    {
+      "label": "AllSpeed_Desc_03",
+      "en": "Grants a high-level movement-speed boost.\n",
+      "tr": "Yüksek düzeyde hareket hızı artışı sağlar.\n"
+    },
+    {
+      "label": "AttackUp_Name",
+      "en": "Mighty ",
+      "tr": "Güçlü "
+    },
+    {
+      "label": "AttackUp_Name_Masculine",
+      "en": "Mighty ",
+      "tr": "Güçlü "
+    },
+    {
+      "label": "AttackUp_Name_Feminine",
+      "en": "Mighty ",
+      "tr": "Güçlü "
+    },
+    {
+      "label": "AttackUp_Name_Neuter",
+      "en": "Mighty ",
+      "tr": "Güçlü "
+    },
+    {
+      "label": "AttackUp_Name_Plural",
+      "en": "Mighty ",
+      "tr": "Güçlü "
+    },
+    {
+      "label": "AttackUp_Desc",
+      "en": "Grants a low-level attack-power boost.\n",
+      "tr": "Düşük düzeyde saldırı gücü artışı sağlar.\n"
+    },
+    {
+      "label": "AttackUp_Desc_02",
+      "en": "Grants a mid-level attack-power boost.\n",
+      "tr": "Orta düzeyde saldırı gücü artışı sağlar.\n"
+    },
+    {
+      "label": "AttackUp_Desc_03",
+      "en": "Grants a high-level attack-power boost.\n",
+      "tr": "Yüksek düzeyde saldırı gücü artışı sağlar.\n"
+    },
+    {
+      "label": "DefenseUp_Name",
+      "en": "Tough ",
+      "tr": "Sağlam "
+    },
+    {
+      "label": "DefenseUp_Name_Masculine",
+      "en": "Tough ",
+      "tr": "Sağlam "
+    },
+    {
+      "label": "DefenseUp_Name_Feminine",
+      "en": "Tough ",
+      "tr": "Sağlam "
+    },
+    {
+      "label": "DefenseUp_Name_Neuter",
+      "en": "Tough ",
+      "tr": "Sağlam "
+    },
+    {
+      "label": "DefenseUp_Name_Plural",
+      "en": "Tough ",
+      "tr": "Sağlam "
+    },
+    {
+      "label": "DefenseUp_Desc",
+      "en": "Grants a low-level defense boost.\n",
+      "tr": "Düşük düzeyde savunma artışı sağlar.\n"
+    },
+    {
+      "label": "DefenseUp_Desc_02",
+      "en": "Grants a mid-level defense boost.\n",
+      "tr": "Orta düzeyde savunma artışı sağlar.\n"
+    },
+    {
+      "label": "DefenseUp_Desc_03",
+      "en": "Grants a high-level defense boost.\n",
+      "tr": "Yüksek düzeyde savunma artışı sağlar.\n"
+    },
+    {
+      "label": "Quietness_Name",
+      "en": "Sneaky ",
+      "tr": "Sessiz "
+    },
+    {
+      "label": "Quietness_Name_Masculine",
+      "en": "Sneaky ",
+      "tr": "Sessiz "
+    },
+    {
+      "label": "Quietness_Name_Feminine",
+      "en": "Sneaky ",
+      "tr": "Sessiz "
+    },
+    {
+      "label": "Quietness_Name_Neuter",
+      "en": "Sneaky ",
+      "tr": "Sessiz "
+    },
+    {
+      "label": "Quietness_Name_Plural",
+      "en": "Sneaky ",
+      "tr": "Sessiz "
+    },
+    {
+      "label": "Quietness_Desc",
+      "en": "Grants a low-level stealth boost.\n",
+      "tr": "Düşük düzeyde gizlilik artışı sağlar.\n"
+    },
+    {
+      "label": "Quietness_Desc_02",
+      "en": "Grants a mid-level stealth boost.\n",
+      "tr": "Orta düzeyde gizlilik artışı sağlar.\n"
+    },
+    {
+      "label": "Quietness_Desc_03",
+      "en": "Grants a high-level stealth boost.\n",
+      "tr": "Yüksek düzeyde gizlilik artışı sağlar.\n"
+    },
+    {
+      "label": "Fireproof_Name",
+      "en": "Fireproof ",
+      "tr": "Yanmaz "
+    },
+    {
+      "label": "Fireproof_Name_Masculine",
+      "en": "Fireproof ",
+      "tr": "Yanmaz "
+    },
+    {
+      "label": "Fireproof_Name_Feminine",
+      "en": "Fireproof ",
+      "tr": "Yanmaz "
+    },
+    {
+      "label": "Fireproof_Name_Neuter",
+      "en": "Fireproof ",
+      "tr": "Yanmaz "
+    },
+    {
+      "label": "Fireproof_Name_Plural",
+      "en": "Fireproof ",
+      "tr": "Yanmaz "
+    },
+    {
+      "label": "Fireproof_Desc",
+      "en": "Grants a fireproof effect, protecting you from\ncatching fire in hot environments.\n",
+      "tr": "Yanmazlık etkisi sağlayarak sıcak\nortamlarda alev almanı önler.\n"
+    },
+    {
+      "label": "Fireproof_Desc_02",
+      "en": "Grants a high-level fireproof effect, protecting\nyou from catching fire in hot environments.\n",
+      "tr": "Yüksek düzeyde yanmazlık etkisi sağlayarak\nsıcak ortamlarda alev almanı önler.\n"
+    },
+    {
+      "label": "GutsRecover_MedicineDesc",
+      "en": "Restores your stamina, which is used when\nperforming physical actions such as \nclimbing walls or swimming.",
+      "tr": "Duvara tırmanma ve yüzme gibi fiziksel\neylemlerde harcadığın dayanıklılığı yeniler."
+    },
+    {
+      "label": "ExGutsMaxUp_MedicineDesc",
+      "en": "Restores stamina and temporarily extends\nyour Stamina Wheel. The additional stamina\nwill disappear as it's used.",
+      "tr": "Dayanıklılığını yeniler ve geçici olarak\nDayanıklılık Çarkını genişletir. Ekstra\ndayanıklılık kullanıldıkça tükenir."
+    },
+    {
+      "label": "LifeMaxUp_MedicineDesc",
+      "en": "Restores you to full health and increases\nyour maximum hearts. The additional hearts\nare lost as you take damage.",
+      "tr": "Canını tamamen yeniler ve maksimum kalp\nsayını artırır. Ekstra kalpler hasar\naldıkça kaybolur."
+    },
+    {
+      "label": "ResistHot_MedicineDesc",
+      "en": "Grants a low-level cooling effect, raising\nyour body's resistance to heat. Crucial for\nlong journeys through the desert.",
+      "tr": "Düşük düzeyde serinletici etki sağlayarak\nvücudunun sıcağa direncini artırır. Çölde\nuzun yolculuklar için hayati önem taşır."
+    },
+    {
+      "label": "ResistHot_MedicineDesc_02",
+      "en": "Grants a high-level cooling effect, raising\nyour body's resistance to heat. Crucial for\nlong journeys through the desert.",
+      "tr": "Yüksek düzeyde serinletici etki sağlayarak\nvücudunun sıcağa direncini artırır. Çölde\nuzun yolculuklar için hayati önem taşır."
+    },
+    {
+      "label": "ResistCold_MedicineDesc",
+      "en": "Grants a low-level warming effect, increasing\nyour resistance to cold environments. Very\nuseful when exploring snow-covered\nmountains.",
+      "tr": "Düşük düzeyde ısıtıcı etki sağlayarak soğuk\nortamlara direncini artırır. Karlı dağları\nkeşfederken çok işe yarar."
+    },
+    {
+      "label": "ResistCold_MedicineDesc_02",
+      "en": "Grants a high-level warming effect,\nincreasing your resistance to cold\nenvironments. Very useful when exploring\nsnow-covered mountains.",
+      "tr": "Yüksek düzeyde ısıtıcı etki sağlayarak soğuk\nortamlara direncini artırır. Karlı dağları\nkeşfederken çok işe yarar."
+    },
+    {
+      "label": "ResistElectric_MedicineDesc",
+      "en": "Grants a low-level resistance to electricity.\nUseful against enemies with electrical\nattacks.",
+      "tr": "Düşük düzeyde elektrik direnci sağlar.\nElektrikli saldırılar yapan düşmanlara\nkarşı işe yarar."
+    },
+    {
+      "label": "ResistElectric_MedicineDesc_02",
+      "en": "Grants a mid-level resistance to electricity.\nUseful against enemies with electrical\nattacks.",
+      "tr": "Orta düzeyde elektrik direnci sağlar.\nElektrikli saldırılar yapan düşmanlara\nkarşı işe yarar."
+    },
+    {
+      "label": "ResistElectric_MedicineDesc_03",
+      "en": "Grants a high-level resistance to electricity.\nUseful against enemies with electrical\nattacks.",
+      "tr": "Yüksek düzeyde elektrik direnci sağlar.\nElektrikli saldırılar yapan düşmanlara\nkarşı işe yarar."
+    },
+    {
+      "label": "AllSpeed_MedicineDesc",
+      "en": "Grants a low-level haste effect, which\nboosts your movement speed while\nrunning, swimming, or climbing.",
+      "tr": "Düşük düzeyde hız etkisi sağlayarak\nkoşarken, yüzerken veya tırmanırken\nhareket hızını artırır."
+    },
+    {
+      "label": "AllSpeed_MedicineDesc_02",
+      "en": "Grants a mid-level haste effect, which\nboosts your movement speed while\nrunning, swimming, or climbing.",
+      "tr": "Orta düzeyde hız etkisi sağlayarak\nkoşarken, yüzerken veya tırmanırken\nhareket hızını artırır."
+    },
+    {
+      "label": "AllSpeed_MedicineDesc_03",
+      "en": "Grants a high-level haste effect, which\nboosts your movement speed while\nrunning, swimming, or climbing.",
+      "tr": "Yüksek düzeyde hız etkisi sağlayarak\nkoşarken, yüzerken veya tırmanırken\nhareket hızını artırır."
+    },
+    {
+      "label": "AttackUp_MedicineDesc",
+      "en": "Grants a low-level might effect, which\nstrengthens your body and mind to boost\nyour attack power with all weapons.",
+      "tr": "Düşük düzeyde güç etkisi sağlayarak bedenini\nve zihnini kuvvetlendirir; tüm silahlardaki\nsaldırı gücünü artırır."
+    },
+    {
+      "label": "AttackUp_MedicineDesc_02",
+      "en": "Grants a mid-level might effect, which\nstrengthens your body and mind to boost\nyour attack power with all weapons.",
+      "tr": "Orta düzeyde güç etkisi sağlayarak bedenini\nve zihnini kuvvetlendirir; tüm silahlardaki\nsaldırı gücünü artırır."
+    },
+    {
+      "label": "AttackUp_MedicineDesc_03",
+      "en": "Grants a high-level might effect, which\nstrengthens your body and mind to boost\nyour attack power with all weapons.",
+      "tr": "Yüksek düzeyde güç etkisi sağlayarak bedenini\nve zihnini kuvvetlendirir; tüm silahlardaki\nsaldırı gücünü artırır."
+    },
+    {
+      "label": "DefenseUp_MedicineDesc",
+      "en": "Grants a low-level toughness effect, which\nfortifies your bones to strengthen your\ndefense. Best to use before facing off\nagainst hard-hitting enemies.",
+      "tr": "Düşük düzeyde sağlamlık etkisiyle kemiklerini\npekiştirir ve savunmanı güçlendirir. Ağır\nvuran düşmanlardan önce kullanmak en iyisidir."
+    },
+    {
+      "label": "DefenseUp_MedicineDesc_02",
+      "en": "Grants a mid-level toughness effect, which\nfortifies your bones to strengthen your\ndefense. Best to use before facing off\nagainst hard-hitting enemies.",
+      "tr": "Orta düzeyde sağlamlık etkisiyle kemiklerini\npekiştirir ve savunmanı güçlendirir. Ağır\nvuran düşmanlardan önce kullanmak en iyisidir."
+    },
+    {
+      "label": "DefenseUp_MedicineDesc_03",
+      "en": "Grants a high-level toughness effect, which\nfortifies your bones to strengthen your\ndefense. Best to use before facing off\nagainst hard-hitting enemies.",
+      "tr": "Yüksek düzeyde sağlamlık etkisiyle kemiklerini\npekiştirir ve savunmanı güçlendirir. Ağır\nvuran düşmanlardan önce kullanmak en iyisidir."
+    },
+    {
+      "label": "Quietness_MedicineDesc",
+      "en": "Grants a low-level stealth effect, which\ncalms the nerves and silences footfalls.\nAllows you to move about undetected by\nmonsters and animals.",
+      "tr": "Düşük düzeyde gizlilik etkisiyle sinirlerini\nyatıştırır ve ayak seslerini susturur.\nCanavarlara ve hayvanlara fark edilmeden\nhareket etmeni sağlar."
+    },
+    {
+      "label": "Quietness_MedicineDesc_02",
+      "en": "Grants a mid-level stealth effect, which\ncalms the nerves and silences footfalls.\nAllows you to move about undetected by\nmonsters and animals.",
+      "tr": "Orta düzeyde gizlilik etkisiyle sinirlerini\nyatıştırır ve ayak seslerini susturur.\nCanavarlara ve hayvanlara fark edilmeden\nhareket etmeni sağlar."
+    },
+    {
+      "label": "Quietness_MedicineDesc_03",
+      "en": "Grants a high-level stealth effect, which\ncalms the nerves and silences footfalls.\nAllows you to move about undetected by\nmonsters and animals.",
+      "tr": "Yüksek düzeyde gizlilik etkisiyle sinirlerini\nyatıştırır ve ayak seslerini susturur.\nCanavarlara ve hayvanlara fark edilmeden\nhareket etmeni sağlar."
+    },
+    {
+      "label": "Fireproof_MedicineDesc",
+      "en": "Grants a fireproof effect, which prevents your\nbody from catching fire.\nBe sure to pack this when venturing out\nto explore Death Mountain.",
+      "tr": "Yanmazlık etkisi sağlayarak vücudunun alev\nalmasını önler. Ölüm Dağı'nı keşfe çıkarken\nyanına almayı unutma."
+    },
+    {
+      "label": "Fireproof_MedicineDesc_02",
+      "en": "Grants a high-level fireproof effect, which\nprevents your body from catching fire.\nBe sure to pack this when venturing out\nto explore Death Mountain.",
+      "tr": "Yüksek düzeyde yanmazlık etkisi sağlayarak\nvücudunun alev almasını önler. Ölüm Dağı'nı\nkeşfe çıkarken yanına almayı unutma."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/NPC_oasis004.msbt",
+  "entries": [
+    {
+      "label": "Talk_022",
+      "en": "I want to go to the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}, but...\n\n\nIt gets {{0:3:0200}}scorching hot{{0:3:FFFF}} during the day and\n{{0:3:0200}}freezing cold{{0:3:FFFF}} at night. And then there are\nall the monsters to worry about, too...\n{{3:1:0B00}}If you dress right, you can mitigate\nhow much the climate affects you,\nof course.\nBut with the gear I've got, those\nmonsters would have me for lunch faster\nthan you can say, \"{{5:0}}AHHHHHHHHHHHH!\"\n{{3:1:0000}}*ahem*{{5:1}} It'd be a different story if I had\nthat {{0:3:0000}}legendary sword{{0:3:FFFF}} I keep hearing\neveryone talk about...{{1:5:0000010002000002}}",
+      "tr": "{{0:3:0200}}Gerudo Çölü'ne{{0:3:FFFF}} gitmek istiyorum ama...\n\n\nGündüzleri {{0:3:0200}}kavurucu sıcak{{0:3:FFFF}}, geceleri ise\n{{0:3:0200}}dondurucu soğuk{{0:3:FFFF}} oluyor. Bir de üstüne\ncanavarlar var tabii...\n{{3:1:0B00}}Doğru giyinirsen iklimin etkisini\nhafifletebiliyorsun elbette.\n\nAma bendeki bu teçhizatla canavarlar\nben daha \"{{5:0}}AAAHHHHHHH!\" diyemeden\nbeni mideye indirir.\n{{3:1:0000}}*öhöm*{{5:1}} Herkesin dilindeki o {{0:3:0000}}efsanevi\nkılıcım{{0:3:FFFF}} olsaydı işler değişirdi tabii...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Hot and cold? Really?",
+      "tr": "Sıcak ve soğuk, ciddi mi?"
+    },
+    {
+      "label": "0001",
+      "en": "A legendary sword?",
+      "tr": "Efsanevi kılıç mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Gotta go.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0600}}The temperature in the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}\nswings dramatically between the day and\nnight.\nIf you haven't got the right clothing for\nhot and cold weather, your health will\ncertainly suffer.\nSpend too much time in a temperature\nyou can't handle and your goose is\ncooked. {{5:0}}Or frozen, I guess.\n{{3:1:0300}}Even horses don't like going into the\ndesert. That really tells you something...\n\n{{3:1:0900}}And of course, when you add monsters\nto that mix... It's just a nightmare of a\nplace.\n{{3:1:0000}}That's what got me thinking that having a\n{{0:3:0000}}legendary sword{{0:3:FFFF}} would make a serious\ndifference. I'd be safe with that.{{1:4:010002000001}}",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Gerudo Çölü'nde{{0:3:FFFF}} sıcaklık gündüzle gece\narasında korkunç derecede değişir.\n\nSıcağa ve soğuğa uygun kıyafetlerin\nyoksa sağlığın kesin bozulur.\n\nDayanamayacağın bir sıcaklıkta fazla\nkalırsan işin biter. Pişersin. {{5:0}}Ya da\ndonarsın işte.\n{{3:1:0300}}Atlar bile çöle girmek istemiyor.\nBu bile her şeyi anlatıyor...\n\n{{3:1:0900}}Bir de işin içine canavarlar girince...\nTam bir kabus yeri.\n\n{{3:1:0000}}İşte bu yüzden o {{0:3:0000}}efsanevi kılıca{{0:3:FFFF}} sahip\nolmak büyük fark yaratırdı diye\ndüşünüyorum. Onunla güvende olurdum.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0600}}I'm talking about the {{0:3:0000}}legendary sword{{0:3:FFFF}}\nthat's supposedly sleeping in a forest in\nHyrule, awaiting its owner's return.\nI thought it was a pretty well-known\nstory...{{5:1}} You've never heard it?\n\nWell, anyway... I think it's in the\n{{0:3:0200}}Great Hyrule Forest {{0:3:FFFF}}in the Eldin region.\n\nFairies live there, and someone once told\nme that if you enter their forest, they'll\nget you all turned around and confused.\nIf the legendary sword does exist, I'd\nlove to even just get to see it, just once.\n\n{{3:1:0000}}But I get lost in the woods when there\naren't fairies messing with me, so I'd\nnever survive the {{0:3:0200}}Great Hyrule Forest{{0:3:FFFF}}...",
+      "tr": "{{3:1:0600}}Hyrule'daki bir ormanda uyuyup sahibinin\ndönüşünü beklediği söylenen {{0:3:0000}}efsanevi\nkılıçtan{{0:3:FFFF}} söz ediyorum.\nÇok bilinen bir hikaye sanıyordum...\n{{5:1}}Hiç duymadın mı?\n\nNeyse... Bence Eldin bölgesindeki\n{{0:3:0200}}Büyük Hyrule Ormanı'nda{{0:3:FFFF}}.\n\nOrada periler yaşarmış ve ormanlarına\ngirersen seni şaşırtıp yolunu\nkaybettirirlermiş.\nEfsanevi kılıç gerçekten varsa, bir\nkerecilik bile olsa görmeyi çok isterdim.\n\n{{3:1:0000}}Ama ben periler kafamı karıştırmadan da\normanda kayboluyorum, {{0:3:0200}}Büyük Hyrule\nOrmanı'ndan{{0:3:FFFF}} hayatta sağ çıkamam..."
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0600}}The temperature in the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}\nswings dramatically between the day and\nnight.\nIf you haven't got the right clothing for\nhot and cold weather, your health will\ncertainly suffer.\nSpend too much time in a temperature\nyou can't handle and your goose is\ncooked. {{5:0}}Or frozen, I guess.\n{{3:1:0300}}Even horses don't like going into the\ndesert. That really tells you something...\n\n{{3:1:0900}}And of course, when you add monsters\nto that mix... It's just a nightmare of a\nplace.\n{{3:1:0000}}That's what got me thinking that having a\n{{0:3:0000}}legendary sword{{0:3:FFFF}} would make a serious\ndifference. I'd be safe with that.",
+      "tr": "{{3:1:0600}}{{0:3:0200}}Gerudo Çölü'nde{{0:3:FFFF}} sıcaklık gündüzle gece\narasında korkunç derecede değişir.\n\nSıcağa ve soğuğa uygun kıyafetlerin\nyoksa sağlığın kesin bozulur.\n\nDayanamayacağın bir sıcaklıkta fazla\nkalırsan işin biter. Pişersin. {{5:0}}Ya da\ndonarsın işte.\n{{3:1:0300}}Atlar bile çöle girmek istemiyor.\nBu bile her şeyi anlatıyor...\n\n{{3:1:0900}}Bir de işin içine canavarlar girince...\nTam bir kabus yeri.\n\n{{3:1:0000}}İşte bu yüzden o {{0:3:0000}}efsanevi kılıca{{0:3:FFFF}} sahip\nolmak büyük fark yaratırdı diye\ndüşünüyorum. Onunla güvende olurdum."
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0600}}I'm talking about the {{0:3:0000}}legendary sword{{0:3:FFFF}}\nthat's supposedly sleeping in a forest in\nHyrule, awaiting its owner's return.\nI thought it was a pretty well-known\nstory...{{5:1}} You've never heard it?\n\nWell, anyway... I think it's in the\n{{0:3:0200}}Great Hyrule Forest {{0:3:FFFF}}in the Eldin region.\n\nFairies live there, and someone once told\nme that if you enter their forest, they'll\nget you all turned around and confused.\nIf the legendary sword does exist, I'd\nlove to even just get to see it, just once.\n\n{{3:1:0000}}But I get lost in the woods when there\naren't fairies messing with me, so I'd\nnever survive the {{0:3:0200}}Great Hyrule Forest{{0:3:FFFF}}...{{1:4:000002000001}}",
+      "tr": "{{3:1:0600}}Hyrule'daki bir ormanda uyuyup sahibinin\ndönüşünü beklediği söylenen {{0:3:0000}}efsanevi\nkılıçtan{{0:3:FFFF}} söz ediyorum.\nÇok bilinen bir hikaye sanıyordum...\n{{5:1}}Hiç duymadın mı?\n\nNeyse... Bence Eldin bölgesindeki\n{{0:3:0200}}Büyük Hyrule Ormanı'nda{{0:3:FFFF}}.\n\nOrada periler yaşarmış ve ormanlarına\ngirersen seni şaşırtıp yolunu\nkaybettirirlermiş.\nEfsanevi kılıç gerçekten varsa, bir\nkerecilik bile olsa görmeyi çok isterdim.\n\n{{3:1:0000}}Ama ben periler kafamı karıştırmadan da\normanda kayboluyorum, {{0:3:0200}}Büyük Hyrule\nOrmanı'ndan{{0:3:FFFF}} hayatta sağ çıkamam...{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk_005",
+      "en": "{{3:1:0600}}Y'know, a capable adventurer...{{5:1}}is one\nwho considers the big picture and\ndoesn't just act rashly. {{5:1}}Right?",
+      "tr": "{{3:1:0600}}Bilirsin, yetenekli bir maceracı...{{5:1}}\nbüyük resmi gören ve fevri davranmayan\nkişidir. {{5:1}}Değil mi?"
+    },
+    {
+      "label": "Talk_019",
+      "en": "{{3:1:0600}}Y'know, a capable adventurer...{{5:1}}is more\nconcerned with the reality of a situation\nthan the romantic notion. {{5:1}}Right?",
+      "tr": "{{3:1:0600}}Bilirsin, yetenekli bir maceracı...{{5:1}}\nromantik hayallerden çok işin gerçeğine\nbakar. {{5:1}}Değil mi?"
+    },
+    {
+      "label": "Talk_006",
+      "en": "{{3:1:0000}}Hey, we meet again!",
+      "tr": "{{3:1:0000}}Hey, yine karşılaştık!"
+    },
+    {
+      "label": "Talk_018",
+      "en": "{{3:1:0000}}Oh, you came along at just the right\nmoment.",
+      "tr": "{{3:1:0000}}Oh, tam zamanında geldin."
+    },
+    {
+      "label": "Talk_008",
+      "en": "{{3:1:0000}}You should hear about what I've been\ngoing through.\n\nSo I've really been struggling with\nwhether or not I should venture into the\n{{0:3:0200}}Gerudo Desert{{0:3:FFFF}}...{{1:4:030004000002}}",
+      "tr": "{{3:1:0000}}Nelerle uğraştığımı bir bilsen.\n\n\n{{0:3:0200}}Gerudo Çölü'ne{{0:3:FFFF}} gitsem mi gitmesem mi\ndiye kendimi yiyip bitiriyorum...{{1:4:030004000002}}"
+    },
+    {
+      "label": "0003",
+      "en": "Why not do it?",
+      "tr": "Neden gitmeyesin?"
+    },
+    {
+      "label": "0004",
+      "en": "No way.",
+      "tr": "Sakın gitme."
+    },
+    {
+      "label": "Talk_012",
+      "en": "{{3:1:0B00}}Yeah, I could forget about it...{{5:0}}\nIt is either blazing hot in the day or\nbitterly cold at night.\nIf you haven't got the right clothing for\nhot and cold weather, you're just\nthrowing your life away...\n{{3:1:0900}}And of course, when you add monsters\njust rolling around all over the place...\n\nUgh, I must sound like such a sheltered\nperson right now. I'm just not one to\npick a fight I can't win, you know?\n{{3:1:0000}}Although... {{5:0}}If I had that {{0:3:0000}}legendary sword{{0:3:FFFF}},\nthen maybe even I would stand a\nchance...{{1:4:010002000001}}",
+      "tr": "{{3:1:0B00}}Evet, boş verebilirim...{{5:0}} Gündüzleri\nkavurucu sıcak, geceleri dondurucu soğuk.\n\nSıcağa ve soğuğa uygun kıyafetlerin\nyoksa bile bile ölüme yürümek gibi...\n\n{{3:1:0900}}Bir de her yerde cirit atan canavarlar\nvar tabii...\n\nOf, çok nazlı biri gibi konuştum değil mi?\nSadece kazanamayacağım kavgaya girmem,\nanlarsın ya?\n{{3:1:0000}}Gerçi... {{5:0}}O {{0:3:0000}}efsanevi kılıcım{{0:3:FFFF}} olsaydı,\nbelki benim bile bir şansım olurdu...{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_009",
+      "en": "{{3:1:0006}}You've never heard of the {{0:3:0000}}legendary\nsword{{0:3:FFFF}}? The one that can only be wielded\nby the chosen hero? Weird...\nWell, personally, I think it must be in the\n{{0:3:0200}}Great Hyrule Forest {{0:3:FFFF}}in the Eldin region.\n\nI mean, the whole reason they call it the\n{{0:3:0200}}Lost Woods {{0:3:FFFF}}is because you always lose\nyour way and end up back at the start.\nIf someone wanted to hide a {{0:3:0000}}legendary\nsword{{0:3:FFFF}}, is there really a better place than\nthat to do it?\nBut I get lost in the woods without magic\nmaking it happen, so there's no way I'm\ngoing in there.",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Efsanevi kılıcı{{0:3:FFFF}} hiç duymadın mı? Sadece\nseçilmiş kahramanın kullanabildiği kılıç?\nTuhaf...\nBana sorarsan Eldin bölgesindeki\n{{0:3:0200}}Büyük Hyrule Ormanı'nda{{0:3:FFFF}} olmalı.\n\nOraya {{0:3:0200}}Kayıp Orman{{0:3:FFFF}} demelerinin sebebi,\nhep yolunu kaybedip başa dönmen zaten.\n\nBiri {{0:3:0000}}efsanevi bir kılıcı{{0:3:FFFF}} saklamak\nistese bundan daha iyi bir yer bulabilir\nmi?\nAma ben büyü olmasa da ormanda\nkaybolurum, oraya hayatta girmem."
+    },
+    {
+      "label": "Talk_010",
+      "en": "{{3:1:0B00}}So the {{0:3:0200}}winterwing butterfly {{0:3:FFFF}}this\nweird guy is selling...{{5:2}}\n\nI hear that mixing it with {{0:3:0200}}monster parts{{0:3:FFFF}}\nwill produce an elixir that can improve\nyour heat tolerance...\nShould I buy one? Should I not buy\none? {{5:1}}...Such a hard choice.{{1:4:050004000002}}",
+      "tr": "{{3:1:0B00}}Şu tuhaf adamın sattığı {{0:3:0200}}kışkanat\nkelebeği{{0:3:FFFF}}...{{5:2}}\n\nDuyduğuma göre {{0:3:0200}}canavar parçalarıyla{{0:3:FFFF}}\nkarıştırınca sıcağa dayanıklılık veren\nbir iksir oluyormuş...\nAlsam mı? Almasam mı? {{5:1}}...Ne zor karar.{{1:4:050004000002}}"
+    },
+    {
+      "label": "Talk_013",
+      "en": "{{3:1:0B00}}So the {{0:3:0200}}warm darner {{0:3:FFFF}}this weird guy is\nselling...{{5:2}}\n\nI hear that mixing it with {{0:3:0200}}monster parts{{0:3:FFFF}}\nwill produce an elixir that can improve\nyour tolerance to cold...\nShould I buy one? Should I not buy\none? {{5:1}}...Such a hard choice.{{1:4:050004000002}}",
+      "tr": "{{3:1:0B00}}Şu tuhaf adamın sattığı {{0:3:0200}}sıcak\nyusufçuk{{0:3:FFFF}}...{{5:2}}\n\nDuyduğuma göre {{0:3:0200}}canavar parçalarıyla{{0:3:FFFF}}\nkarıştırınca soğuğa dayanıklılık veren\nbir iksir oluyormuş...\nAlsam mı? Almasam mı? {{5:1}}...Ne zor karar.{{1:4:050004000002}}"
+    },
+    {
+      "label": "0005",
+      "en": "Why not buy one?",
+      "tr": "Al gitsin."
+    },
+    {
+      "label": "Talk_014",
+      "en": "{{3:1:0B00}}That's the thing... I could buy one, but...\n\n\nWhen the desert gets extremely cold at\nnight, I'm sure I'll wish I'd bought the\n{{0:3:0200}}warm darner {{0:3:FFFF}}instead.\n{{3:1:0000}}But right now...\n\n\n{{3:1:0900}}Also... I only have {{0:3:0000}}19 rupees{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Mesele şu... Alabilirim ama...\n\n\nGece çöl buz kestiğinde keşke onun\nyerine {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}} alsaydım diye\npişman olacağım kesin.\n{{3:1:0000}}Ama şu an...\n\n\n{{3:1:0900}}Hem... cebimde sadece {{0:3:0000}}19 rupi{{0:3:FFFF}} var."
+    },
+    {
+      "label": "Talk_017",
+      "en": "{{3:1:0B00}}Yeah, but I keep thinking...\n\n\nThe desert at night also gets cold, so I\ncan't just get the {{0:3:0200}}winterwing butterfly{{0:3:FFFF}}.\n\nI'm pretty sure I'll need the\n{{0:3:0200}}warm darner{{0:3:FFFF}} too.\n\n{{3:1:0900}}And at the moment... {{5:2}}I only have {{0:3:0000}}19\nrupees{{0:3:FFFF}}...",
+      "tr": "{{3:1:0B00}}Evet ama hep şunu düşünüyorum...\n\n\nÇöl gece de soğuk oluyor, yani sadece\n{{0:3:0200}}kışkanat kelebeği{{0:3:FFFF}} almak yetmez.\n\nEminim {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}} da gerekecektir.\n\n\n{{3:1:0900}}Ve şu an... {{5:2}}cebimde sadece {{0:3:0000}}19 rupi{{0:3:FFFF}}\nvar..."
+    },
+    {
+      "label": "Talk_015",
+      "en": "{{3:1:0B00}}Yeah, but...\n\n\nWhen the desert gets extremely hot\nduring the day, I'm sure I'll wish I'd\nbought the {{0:3:0200}}winterwing butterfly {{0:3:FFFF}}instead.\n{{3:1:0900}}Also... I only have {{0:3:0000}}19 rupees{{0:3:FFFF}}.{{5:2}}",
+      "tr": "{{3:1:0B00}}Evet ama...\n\n\nGündüz çöl fırın gibi olduğunda keşke\nonun yerine {{0:3:0200}}kışkanat kelebeği{{0:3:FFFF}} alsaydım\ndiye pişman olacağım kesin.\n{{3:1:0900}}Hem... cebimde sadece {{0:3:0000}}19 rupi{{0:3:FFFF}} var.{{5:2}}"
+    },
+    {
+      "label": "Talk_016",
+      "en": "{{3:1:0B00}}I mean, yeah, but...\n\n\nThe desert also gets hot during the day,\nso I can't just get the {{0:3:0200}}warm darner{{0:3:FFFF}}.\n\nI'm pretty sure I'd need the\n{{0:3:0200}}winterwing butterfly{{0:3:FFFF}} too.\n\n{{3:1:0900}}And at the moment... {{5:2}}I only have {{0:3:0000}}19\nrupees{{0:3:FFFF}}...",
+      "tr": "{{3:1:0B00}}Yani evet ama...\n\n\nÇöl gündüz de sıcak oluyor, yani sadece\n{{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}} almak yetmez.\n\nEminim {{0:3:0200}}kışkanat kelebeği{{0:3:FFFF}} de\ngerekecektir.\n\n{{3:1:0900}}Ve şu an... {{5:2}}cebimde sadece {{0:3:0000}}19 rupi{{0:3:FFFF}}\nvar..."
+    },
+    {
+      "label": "Talk_020",
+      "en": "{{3:1:0000}}It's starting to get colder... Is this when\nI'm supposed to go into the desert?\n\nIt doesn't feel so bad right now, but the\ndesert gets really, really cold at night.\n\nYou've absolutely got to have clothing\nthat resists the cold weather, or you'll be\nin serious trouble.\nOh, and there are more monsters out at\nnight too. Desert monsters are\nparticularly fierce, I've heard.\nIf only I had that {{0:3:0000}}legendary sword{{0:3:FFFF}}...\nI'm sure I'd be all right then...{{1:4:010002000001}}",
+      "tr": "{{3:1:0000}}Hava soğumaya başladı... Çöle şimdi mi\ngirmem gerekiyor acaba?\n\nŞu an fena gelmiyor ama çöl gece\ngerçekten buz gibi olur.\n\nSoğuğa dayanıklı kıyafetin mutlaka\nolmalı, yoksa başın büyük belaya girer.\n\nHa, bir de gece daha çok canavar çıkar.\nÇöl canavarları özellikle vahşi olurmuş.\n\nAh, o {{0:3:0000}}efsanevi kılıcım{{0:3:FFFF}} olsaydı...\nO zaman kesin idare ederdim...{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_021",
+      "en": "{{3:1:0900}}Man, I just cannot make up my mind\nabout this \"go into the hot and cold\ndesert\" thing.\nI'm not in any rush, though. Maybe I'll\nmake a decision tomorrow. Maybe...",
+      "tr": "{{3:1:0900}}Dostum, şu \"sıcak ve soğuk çöle gitme\"\nişinde bir türlü karar veremiyorum.\n\nAma acelem de yok. Belki yarın karar\nveririm. Belki..."
+    },
+    {
+      "label": "Talk_101",
+      "en": "{{0:2:7D00}}{{4:1:1FCD}}Snrrk... Snrrk...{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{4:1:1FCD}}Horrr... Horrr...{{0:2:6400}}"
+    }
+  ]
+}

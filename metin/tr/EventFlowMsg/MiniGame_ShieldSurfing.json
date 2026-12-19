@@ -1,0 +1,645 @@
+{
+  "file": "EventFlowMsg/MiniGame_ShieldSurfing.msbt",
+  "entries": [
+    {
+      "label": "EntranceTalk_Beginner",
+      "en": "Huh... {{5:0}}Welcome to the middle of\nnowhere.{{5:0}} Population: us.",
+      "tr": "Haa... {{5:0}}Hiçliğin tam ortasına hoş geldin.{{5:0}}\nNüfus: sadece ikimiz."
+    },
+    {
+      "label": "EntranceTalk_Beginner_SP",
+      "en": "If you're carrying THAT shield, then...\nWhoa. This is big!",
+      "tr": "Sırtında O kalkanı taşıdığına göre...\nVay canına. Bu çok büyük bir olay!"
+    },
+    {
+      "label": "EntranceTalk_Beginner_Default",
+      "en": "Hey...wait a second...",
+      "tr": "Hey... bir saniye dur bakalım..."
+    },
+    {
+      "label": "EntranceTalk_Beginner_Default_00",
+      "en": "I'll watch you surf. {{5:1}}If you don't mind a\nlittle attention from a former pro, that is.",
+      "tr": "Sörf yapışını izleyeceğim. {{5:1}}Tabii eski\nbir profesyonelin ufak ilgisinden\nrahatsız olmazsan."
+    },
+    {
+      "label": "EntranceTalk_Beginner_Default_01",
+      "en": "Not for free, though. There's a {{0:3:0000}}20-rupee\nfee {{0:3:FFFF}}for every try.{{1:4:020004000001}}",
+      "tr": "Ama bedava değil tabii. Her deneme için\n{{0:3:0000}}20 rupi ücret{{0:3:FFFF}} alırım.{{1:4:020004000001}}"
+    },
+    {
+      "label": "EntranceTalk_Beginner_Default_02",
+      "en": "{{3:1:0000}}I will need you to cough up {{0:3:0000}}20 rupees{{0:3:FFFF}}\nas a course fee.{{1:4:020004000001}}",
+      "tr": "{{3:1:0000}}Parkur ücreti olarak {{0:3:0000}}20 rupi{{0:3:FFFF}} sökülmen\ngerekecek.{{1:4:020004000001}}"
+    },
+    {
+      "label": "EntranceTalk_No_Shield",
+      "en": "{{3:1:0401}}{{4:2:12004E006F0074006900630065005F0030003000}}...Huh?{{5:1}} You don't have a shield!\n\n\n{{3:1:0000}}Self-sufficiency is the foundation of\nshield surfing.{{5:1}} Go find a shield and\ncome back!",
+      "tr": "{{3:1:0401}}{{4:2:12004E006F0074006900630065005F0030003000}}...Hı?{{5:1}} Senin kalkanın bile yok!\n\n\n{{3:1:0000}}Kendi başının çaresine bakmak kalkan\nsörfünün temelidir.{{5:1}} Git kendine bir\nkalkan bul da öyle gel!"
+    },
+    {
+      "label": "AskPurpose_Beginner",
+      "en": "You hiked all this way to meet the best\nthere ever was at shield surfing, right?{{1:4:000001000001}}",
+      "tr": "Kalkan sörfünün gelmiş geçmiş en iyi\nustasıyla tanışmak için buralara kadar\ntırmandın, değil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "AskTraining_Beginner",
+      "en": "{{3:1:0104}}Knew it! {{5:0}}Too bad for you that I'm retired,\nhuh?{{5:1}} It's been years since anyone knew\nme as the Duchess of Downhill.\n{{3:1:0001}}But if you don't mind a few pointers from\na has-been, I'd be happy to critique\nyour technique.{{1:4:020003000001}}",
+      "tr": "{{3:1:0104}}Biliyordum! {{5:0}}Emekli olmam senin için\nkötü oldu tabii, ha?{{5:1}} Bana Yamaçların\nDüşesi dedikleri günler geride kaldı.\n{{3:1:0001}}Ama eski bir şampiyondan birkaç tüyo\nalmaya hayır demezsen, tekniğini\ndeğerlendirmekten memnuniyet duyarım.{{1:4:020003000001}}"
+    },
+    {
+      "label": "TellRupee_Beginner",
+      "en": "{{3:1:0109}}Such enthusiasm! {{5:0}}I haven't seen anyone\nwith passion like that since...well, me!{{0:4}}{{3:1:0001}}But I'm not just any surfer-come-lately.\nI was the BEST. {{5:1}}And that means my\nadvice isn't free.",
+      "tr": "{{3:1:0109}}Amma da heveslisin! {{5:0}}Böylesi bir tutkuyu\nen son... şey, kendimde görmüştüm!{{0:4}}{{3:1:0001}}Ama ben dünkü sörfçülerden değilim.\nZirvenin EN İYİSİYDİM. {{5:1}}Yani tavsiyelerim\nbedava değil."
+    },
+    {
+      "label": "AskRupee_Beginner",
+      "en": "How does... {{5:0}}Hmmm... {{5:1}}Is {{0:3:0000}}20 rupees{{0:3:FFFF}}\na session OK with you?{{1:4:020004000001}}",
+      "tr": "Ne dersin... {{5:0}}Hımm... {{5:1}}Seans başına\n{{0:3:0000}}20 rupi{{0:3:FFFF}} senin için uygun mu?{{1:4:020004000001}}"
+    },
+    {
+      "label": "TalkForPay_Beginner",
+      "en": "{{3:1:0119}}Smart choice.{{5:0}} I always say, if you're not\nwilling to put your money where your\nmouth is, how serious are you really?",
+      "tr": "{{3:1:0119}}Akıllıca seçim.{{5:0}} Her zaman derim, elini\ncebine atmaya niyetin yoksa bu işte\nne kadar ciddi olabilirsin ki?"
+    },
+    {
+      "label": "EntranceExplain_Beginner",
+      "en": "What I suggest is starting simple with\na basic course,{{5:0}} so we can take a look at\nyour downhill fundamentals.",
+      "tr": "Önerim, yokuş aşağı temel becerilerini\ngörebilmemiz için basit bir başlangıç\nparkuruyla başlamamız.{{5:0}}"
+    },
+    {
+      "label": "AboutCourse_Beginner",
+      "en": "{{4:1:07CD}}Straight down from here, you'll see a\nbig bridge.{{5:1}} Why don't you start by\nsurfing your way there?\nIt's a pretty no-frills course, but it'll\nhelp me get a bead on where you're at\nwith your technique.",
+      "tr": "{{4:1:07CD}}Buradan dümdüz aşağı indiğinde büyük\nbir köprü göreceksin.{{5:1}} Önce oraya kadar\nkalkanla kaymaya ne dersin?\nGösterişsiz, düz bir parkurdur ama\ntekniğinin ne seviyede olduğunu\nanlamama yardımcı olur."
+    },
+    {
+      "label": "HintNextStep_Beginner",
+      "en": "If I dig the way you surf, I'll let you\nadvance to the next step. But we can\ngo down that hill when we get to it.",
+      "tr": "Kayış tarzın hoşuma giderse bir sonraki\naşamaya geçmene izin veririm. Ama o\nyokuşa gelince bakarız."
+    },
+    {
+      "label": "Goal_BadTime_Beginner",
+      "en": "{{3:1:0312}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nDon't take this the wrong way, but you\nhave some serious practicing to do.\n{{3:1:0001}}You can't move on to the trickier slopes\nuntil you've learned to keep your mind\non what's in front of you now.{{5:1}}\nWhat seems like a smooth stretch can\nbe bumpier than it looks!",
+      "tr": "{{3:1:0312}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nYanlış anlama ama ciddi anlamda\nantrenman yapman gerekiyor.\n{{3:1:0001}}Zihnini tam önündeki yola vermeyi\nöğrenmeden daha zorlu yamaçlara\ngeçemezsin.{{5:1}}\nDüzmüş gibi görünen bir düzlük,\ngöründüğünden çok daha engebeli olabilir!"
+    },
+    {
+      "label": "Goal_CommonTime_Beginner",
+      "en": "{{3:1:0006}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nPretty average time, all told. I'm not too\nkeen on letting you move on, but...\nWell, I'll make it your call. You comfy\nwhere you are, or do you want to push\nahead anyway?{{1:4:0A000B000001}}",
+      "tr": "{{3:1:0006}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nAçıkçası oldukça ortalama bir derece.\nSeni üst seviyeye geçirmeye pek gönlüm\nyok ama...\nNeyse, kararı sana bırakıyorum. Olduğun\nyerden memnun musun, yoksa yine de\nileri atılmak ister misin?{{1:4:0A000B000001}}"
+    },
+    {
+      "label": "AskAboutShieldSurfing_Beginner",
+      "en": "Hmmm. {{5:0}}Let's put the test aside for now\nand just ask you straight out...{{0:4}}{{1:1:0000003F}}What does {{0:2:7D00}}shield surfing {{0:2:6400}}really mean\nto you?{{1:4:0C000D000002}}",
+      "tr": "Hımm. {{5:0}}Testi şimdilik bir kenara bırakalım\nda sana açıkça sorayım...{{0:4}}{{1:1:0000003F}}{{0:2:7D00}}Kalkan sörfü{{0:2:6400}} senin için gerçekte ne\nifade ediyor?{{1:4:0C000D000002}}"
+    },
+    {
+      "label": "IfAnswerSurface_Beginner",
+      "en": "{{3:1:0B10}}Life? {{5:0}}It's your whole life? That's your\nanswer?{{5:1}} *sigh*{{0:4}}Slipping, {{1:0:04000000}}crashing, {{1:0:04000000}}and falling over\ncliffs is no kind of a life for anybody.{{5:0}}\nTrust me—I know.\n{{3:1:0001}}If that's how you see things, you're in no\nshape to advance yet.{{5:1}} Sorry, but I'll have\nto ask you to {{0:3:0000}}do the basic course again{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B10}}Hayat mı? {{5:0}}Bütün hayatın bu mu yani?\nCevabın bu mu?{{5:1}} *iç çeker*{{0:4}}Kaymak, {{1:0:04000000}}çakılmak {{1:0:04000000}}ve uçurumlardan\nyuvarlanmak kimse için bir hayat biçimi\nolamaz.{{5:0}} İnan bana, tecrübeyle sabit.\n{{3:1:0001}}Olaya böyle bakıyorsan henüz bir üst\naşamaya hazır değilsin.{{5:1}} Üzgünüm ama\n{{0:3:0000}}başlangıç parkurunu tekrar geçmeni{{0:3:FFFF}}\nisteyeceğim."
+    },
+    {
+      "label": "IfAnswerFact_Beginner",
+      "en": "{{3:1:0006}}Uh...are you pulling my leg?{{5:1}} Though...{{5:0}}\nThese days I'd probably answer the\nsame way.\nShield surfing is how we express a\npassion that we can't put into words.{{5:1}}\nSurfing is its own meaning.\nFunny,{{5:0}} I started out thinking I'd teach\nyou a few tricks, but I ended up learning\nsomething pretty important.\n{{3:1:0109}}I think you'll be just fine on the\n{{0:3:0000}}advanced course{{0:3:FFFF}}. {{5:1}}But don't make me\nregret that decision, OK?{{5:0}} Haha...",
+      "tr": "{{3:1:0006}}Şey... benimle kafa mı buluyorsun?{{5:1}}\nGerçi...{{5:0}} Bugünlerde olsa ben de\nmuhtemelen aynı cevabı verirdim.\nKalkan sörfü, kelimelere dökemediğimiz\nbir tutkuyu dışa vurma biçimimizdir.{{5:1}}\nSörfün anlamı bizzat kendisidir.\nNe tuhaf,{{5:0}} sana birkaç numara öğretirim\ndiye başlamıştım ama sonunda ben çok\nönemli bir şey öğrendim.\n{{3:1:0109}}Bence {{0:3:0000}}ileri seviye parkurda{{0:3:FFFF}} gayet iyi iş\nçıkaracaksın. {{5:1}}Ama beni bu kararıma\npişman etme, tamam mı?{{5:0}} Haha..."
+    },
+    {
+      "label": "IfAnswerRetry_Beginner",
+      "en": "{{3:1:0009}}Good. {{5:1}}Knowing your limits is important\nwhen it comes to a hobby that involves\nscreaming down the side of a mountain.\nYou know, you've got a good head on\nyour shoulders. {{5:0}}Let's keep it there.",
+      "tr": "{{3:1:0009}}Güzel. {{5:1}}Dağ yamacından çığlık çığlığa\naşağı uçmayı içeren bir hobide kendi\nsınırlarını bilmek önemlidir.\nAklı başında birine benziyorsun.\n{{5:0}}O aklı yerinde tutalım."
+    },
+    {
+      "label": "Goal_GoodTime_Beginner",
+      "en": "{{3:1:0109}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nGreat run! I'm definitely seeing some\ntalent in you.\n{{3:1:0001}}I'd like to see what you can do on a\nharder slope now. {{5:0}}You can consider the\n{{0:3:0000}}advanced course {{0:3:FFFF}}open for business!\nMake me proud, OK?",
+      "tr": "{{3:1:0109}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nHarika bir inişti! Sende kesinlikle iş var.\n\n{{3:1:0001}}Şimdi daha zorlu bir yamaçta neler\nyapabileceğini görmek istiyorum. {{5:0}}Artık\n{{0:3:0000}}ileri seviye parkur{{0:3:FFFF}} emrine amade!\nGöğsümü kabart bakalım, tamam mı?"
+    },
+    {
+      "label": "AskRetry_Beginner",
+      "en": "So want to hit the slope again?\nIt'll be another {{0:3:0000}}20 rupees{{0:3:FFFF}} for the\ncourse fee.{{1:4:020006000001}}",
+      "tr": "Ee, yamaca bir daha çıkmak ister misin?\nParkur ücreti yine {{0:3:0000}}20 rupi{{0:3:FFFF}} olacak.{{1:4:020006000001}}"
+    },
+    {
+      "label": "EntranceTalk_Expert_SP",
+      "en": "You're practically a pro yourself these\ndays. {{5:1}}You won't forget who taught you\neverything you know, right?",
+      "tr": "Bugünlerde sen de neredeyse profesyonel\noldun çıktın. {{5:1}}Bildiğin her şeyi sana kimin\nöğrettiğini unutmazsın, değil mi?"
+    },
+    {
+      "label": "EntranceTalk_Expert_Default",
+      "en": "Hey there. Everything going OK?\n{{5:1}}What, me? Psh, like anything\never gets me down!",
+      "tr": "Selam. Her şey yolunda mı?\n{{5:1}}Ne, ben mi? Hah, sanki beni herhangi\nbir şey yıkabilirmiş gibi!"
+    },
+    {
+      "label": "AskPurpose_Expert",
+      "en": "So what brings you out here today? {{5:0}}\nWanna show me the results of all that\ntraining I'm sure you've been doing?{{1:4:020001000001}}",
+      "tr": "Ee, bugün seni buralara hangi rüzgar\nattı? {{5:0}}Kesin bol bol yaptığın o sıkı\nantrenmanların sonucunu mu göstereceksin?{{1:4:020001000001}}"
+    },
+    {
+      "label": "AskCourse_Expert",
+      "en": "{{3:1:0109}}That's my boy. {{5:1}}Which slope were you\nthinking for today?{{1:5:0F000E0010000002}}",
+      "tr": "{{3:1:0109}}İşte benim öğrencim. {{5:1}}Bugün hangi\nyamacı gözüne kestirdin?{{1:5:0F000E0010000002}}"
+    },
+    {
+      "label": "IfSelectBeginnerCourse_Expert",
+      "en": "{{3:1:0006}}Oh, really? {{5:1}}Yeah, sometimes it's good to\nreview the fundamentals.",
+      "tr": "{{3:1:0006}}Aa, ciddi misin? {{5:1}}Gerçi evet, bazen temel\nbilgileri tazelemek iyidir."
+    },
+    {
+      "label": "IfSelectExpertCourse_Expert",
+      "en": "{{3:1:0004}}Sure. {{5:0}}Let's see just how far your practice\nhas gotten you.{{0:4}}Once you clear the advanced course,\nyou can earn special shields for beating\ncertain times. How's that for incentive?",
+      "tr": "{{3:1:0004}}Elbette. {{5:0}}Bakalım antrenmanların seni\nnereye kadar taşımış.{{0:4}}İleri seviye parkuru tamamladığında,\nbelirli süreleri geçersen özel kalkanlar\nkazanabilirsin. Teşvik diye buna derim!"
+    },
+    {
+      "label": "IfSelectExpertCourse_Expert1",
+      "en": "Sure. {{5:0}}Let's see just how far your practice\nhas gotten you.{{0:4}}Once you clear the advanced course,\nyou can earn special shields for beating\ncertain times. How's that for incentive?\nExcept...{{1:0:14000000}}it looks like you have all the\nshields you can carry.{{5:1}} Ditch one or I\ncan't give you your proper reward!",
+      "tr": "Elbette. {{5:0}}Bakalım antrenmanların seni\nnereye kadar taşımış.{{0:4}}İleri seviye parkuru tamamladığında,\nbelirli süreleri geçersen özel kalkanlar\nkazanabilirsin. Teşvik diye buna derim!\nYalnız...{{1:0:14000000}} taşıyabileceğin kadar kalkanın\nvar gibi görünüyor.{{5:1}} Birini bırakmazsan\nsana hak ettiğin ödülü veremem!"
+    },
+    {
+      "label": "AskRupee_Expert",
+      "en": "The same charge as usual applies.{{5:0}}\nYou have that {{0:3:0000}}20 rupees{{0:3:FFFF}} for the course\nfee, right?{{1:4:020003000001}}",
+      "tr": "Her zamanki tarife geçerli.{{5:0}}\nParkur ücreti olan {{0:3:0000}}20 rupi{{0:3:FFFF}} yanında,\ndeğil mi?{{1:4:020003000001}}"
+    },
+    {
+      "label": "CautionBigDoor_Expert",
+      "en": "{{3:1:000C}}Oh, one more thing! {{5:0}}{{0:3:0000}}Watch where you\nsurf{{0:3:FFFF}}!{{0:4}}If you go the wrong way, you're bound\nto slam into this {{0:3:0000}}giant stone door{{0:3:FFFF}}. Take\nmy word for it...that thing hurts.",
+      "tr": "{{3:1:000C}}Ha, bir şey daha! {{5:0}}{{0:3:0000}}Kaydığın yöne çok\ndikkat et{{0:3:FFFF}}!{{0:4}}Yanlış yola saparsan o {{0:3:0000}}dev taş kapıya{{0:3:FFFF}}\ntoslayacağın kesin. Sözüme güven...\nfena can yakıyor."
+    },
+    {
+      "label": "Goal_BadTime_Expert_rupi",
+      "en": "{{3:1:0013}}Did you...{{5:0}}pick up a shield along the way?{{5:1}}\nI could swear there was room in your\npack when you left...\n{{3:1:0501}}It's fine.{{5:0}} It's fine. {{5:0}}I'll just hold on to it\nuntil the next time you surf with some\nfree space in your gear.",
+      "tr": "{{3:1:0013}}Sen... {{5:0}}yolda kalkan mı topladın?{{5:1}}\nYemin ederim yola çıktığında çantanda\nyer vardı...\n{{3:1:0501}}Sorun değil.{{5:0}} Hiç sorun değil. {{5:0}}Bir dahaki\nsefere çantanda boş yerle kaymaya\ngelene kadar onu senin için saklarım."
+    },
+    {
+      "label": "Goal_BadTime_Expert_rupi_01",
+      "en": "{{3:1:0013}}Whoops!{{5:0}} This is the same shield I gave\nyou last time, huh?{{0:4}}Uh...how about some rupees as a\nconsolation prize?",
+      "tr": "{{3:1:0013}}Hop!{{5:0}} Bu geçen sefer sana verdiğim\nkalkanın aynısı, değil mi?{{0:4}}Şey... teselli ödülü olarak biraz rupiye\nne dersin?"
+    },
+    {
+      "label": "Goal_BadTime_Expert_rupi_02",
+      "en": "{{3:1:0A15}}Wow—{{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}?! {{5:0}}Are you for\nreal?! {{5:0}}{{3:1:0001}}You're better than I ever was...{{5:1}}\nYou could be a pro if you wanted!",
+      "tr": "{{3:1:0A15}}Vay canına - {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}} mi?! {{5:0}}Şaka mı\nyapıyorsun?! {{5:0}}{{3:1:0001}}Benim en iyi halimden bile\ndaha iyisin...{{5:1}} İstesen profesyonel olursun!"
+    },
+    {
+      "label": "Goal_BadTime_Expert_rupi_03",
+      "en": "{{3:1:0109}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nThat's on par with my best time!{{0:4}}You should be proud. {{5:0}}The only other\nones on that level are Rito, and they\ntend to cheat by flying.",
+      "tr": "{{3:1:0109}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nBenim en iyi derecemle kafa kafaya!{{0:4}}Gurur duymalısın. {{5:0}}Bu seviyeye çıkabilen\ndiğer tek kişiler Ritolar, onlar da genelde\nuçarak hile yapıyor."
+    },
+    {
+      "label": "Goal_BadTime_Expert_rupi_04",
+      "en": "{{3:1:0006}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nDecent enough.{{5:0}} You might be playing it\ntoo safe, though.\nYou want to really build up speed before\nyou hit the turns.",
+      "tr": "{{3:1:0006}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nFena değil.{{5:0}} Ama biraz fazla temkinli\nkayıyor olabilirsin.\nVirajlara girmeden önce iyice hız\nkazanman lazım."
+    },
+    {
+      "label": "Goal_BadTime_Expert_rupi_05",
+      "en": "{{3:1:0010}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nLet's face it. You need to get serious.{{0:4}}Remember, {{0:3:0000}}your shield doesn't take\ndamage{{0:3:FFFF}} on snow or sand, so surf those\ndunes all you want for practice.",
+      "tr": "{{3:1:0010}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nKendimizi kandırmayalım, ciddileşmen şart.{{0:4}}Unutma, karda ya da kumda {{0:3:0000}}kalkanın\nhasar almaz{{0:3:FFFF}}; o yüzden antrenman için\ntepelerde dilediğin kadar kayabilirsin."
+    },
+    {
+      "label": "Goal_BadTime_Expert_dame",
+      "en": "{{3:1:030C}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nIs it me, or have you gotten worse?{{0:4}}Maybe you should hit the beginner\nslopes a few more times to bone up on\nthe fundamentals.",
+      "tr": "{{3:1:030C}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nBana mı öyle geliyor, yoksa geriledin mi?{{0:4}}Belki de temelleri tazelemek için\nbaşlangıç yamaçlarında birkaç tur daha\natmalısın."
+    },
+    {
+      "label": "Goal_BadTime_Expert_dame1",
+      "en": "{{3:1:0319}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}... {{5:1}}I guess\nyou're getting the hang of it by now.{{0:4}}This is about the time I knew the whole\nsurfing thing might be going somewhere.{{5:1}}\nI hope you have as much fun as I did!",
+      "tr": "{{3:1:0319}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}... {{5:1}}Sanırım\nartık bu işin püf noktasını kapıyorsun.{{0:4}}Ben de tam bu aşamadayken sörf işinde\nbir yerlere varabileceğimi anlamıştım.{{5:1}}\nUmarım sen de benim kadar eğlenirsin!"
+    },
+    {
+      "label": "Goal_BadTime_Expert_Present",
+      "en": "Take this shield and keep practicing\nwith it.",
+      "tr": "Bu kalkanı al ve onunla antrenman\nyapmaya devam et."
+    },
+    {
+      "label": "Goal_CommonTime_Expert_Present",
+      "en": "Take this shield and use it the next time\nyou hit the slopes.",
+      "tr": "Bu kalkanı al, bir dahaki sefere yamaca\nçıktığında kullanırsın."
+    },
+    {
+      "label": "Goal_GoodTime_Expert_Present",
+      "en": "Consider this a graduation gift. It's all\nyours, champ!",
+      "tr": "Bunu mezuniyet hediyesi say. Hepsi\nsenindir şampiyon!"
+    },
+    {
+      "label": "Goal_GoodTime_Expert_Present1",
+      "en": "A shiny new record deserves a shiny new\nshield. Here y'go!",
+      "tr": "Yepyeni, parlak bir rekora yepyeni bir\nkalkan yakışır. Al bakalım!"
+    },
+    {
+      "label": "Goal_BadTime_Expert_Present1",
+      "en": "Well...{{5:0}}you made it to the goal. {{5:0}}Everyone\nhas to start somewhere. {{5:1}}Take this,\nand don't give up, OK?",
+      "tr": "Eh... {{5:0}}en azından bitişe ulaştın. {{5:0}}Herkes\nbir yerden başlamalı. {{5:1}}Bunu al ve sakın\npes etme, tamam mı?"
+    },
+    {
+      "label": "Goal_CommonTime_Expert_Present1",
+      "en": "I'm giving you this but only so you can\nuse it to learn to do better. {{5:0}}I wanna see\nyou give it all you got next time.",
+      "tr": "Bunu sana sadece daha iyisini yapmayı\nöğrenirken kullan diye veriyorum. {{5:0}}Bir\ndahaki sefere her şeyini ortaya koy!"
+    },
+    {
+      "label": "Goal_GoodTime_Expert_Present2",
+      "en": "Nice time! That deserves a prize.",
+      "tr": "Güzel süre! Bu bir ödülü hak ediyor."
+    },
+    {
+      "label": "Goal_BadTime_Expert",
+      "en": "{{3:1:0010}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nLet's face it. You need to get serious.{{0:4}}Remember, {{0:3:0000}}your shield doesn't take\ndamage{{0:3:FFFF}} on snow or sand, so surf those\ndunes all you want for practice.",
+      "tr": "{{3:1:0010}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nKendimizi kandırmayalım, ciddileşmen şart.{{0:4}}Unutma, karda ya da kumda {{0:3:0000}}kalkanın\nhasar almaz{{0:3:FFFF}}; o yüzden antrenman için\ntepelerde dilediğin kadar kayabilirsin."
+    },
+    {
+      "label": "Goal_CommonTime_Expert",
+      "en": "{{3:1:0006}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nDecent enough.{{5:0}} Could be faster, though.\n\nYou want to really build up speed before\nyou hit the turns.",
+      "tr": "{{3:1:0006}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nFena değil.{{5:0}} Ama daha hızlı olabilirdi.\n\nVirajlara girmeden önce iyice hız\nkazanman lazım."
+    },
+    {
+      "label": "Goal_CommonTime_Expert1",
+      "en": "{{3:1:0004}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}} That's\npretty fast, as these things go!{{0:4}}Stay focused, believe in yourself, and\nyou'll be setting new records like it's\nnothing!",
+      "tr": "{{3:1:0004}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}} Bu\nparkur için epey hızlı bir derece!{{0:4}}Odağını koru ve kendine inan; çocuk\noyuncağıymış gibi yeni rekorlar\nkıracaksın!"
+    },
+    {
+      "label": "Goal_CommonTime_Expert2",
+      "en": "{{3:1:0004}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}} That's not\ntoo far off my own record.{{0:4}}That takes some serious skills!{{5:1}} I'll admit,\nyou've impressed me.",
+      "tr": "{{3:1:0004}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}} Benim\nkendi rekorumdan pek de uzak değil.{{0:4}}Bunun için ciddi yetenek gerekir!{{5:1}} İtiraf\nedeyim, beni etkiledin."
+    },
+    {
+      "label": "Goal_GoodTime_Expert",
+      "en": "{{3:1:0109}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nThat's on par with my best time!{{0:4}}You should be proud. {{5:0}}The only other\nones on that level are Rito, and they\ntend to cheat by {{0:3:0000}}flying{{0:3:FFFF}}.\nI'm out of things to teach you.",
+      "tr": "{{3:1:0109}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nBenim en iyi derecemle kafa kafaya!{{0:4}}Gurur duymalısın. {{5:0}}Bu seviyeye çıkabilen\ndiğer tek kişiler Ritolar, onlar da genelde\n{{0:3:0000}}uçarak{{0:3:FFFF}} hile yapıyor.\nSana öğretecek bir şeyim kalmadı."
+    },
+    {
+      "label": "Goal_GoodTime_Expert1",
+      "en": "{{3:1:0415}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}?!{{5:1}} That's...\nThat's better than I've ever done...\nYou beat my record.\nWhat are you still paying me instruction\nfees for? {{5:0}}There's nothing else I can\nteach you. {{5:1}}Well done, champ.",
+      "tr": "{{3:1:0415}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}} mi?!{{5:1}} Bu...\nBenim bugüne dek yaptığım her şeyden\ndaha iyi... Rekorumu kırdın.\nHala bana ne diye eğitmen ücreti\nödüyorsun ki? {{5:0}}Sana öğretebileceğim hiçbir\nşey kalmadı. {{5:1}}Helal olsun şampiyon."
+    },
+    {
+      "label": "Goal_WonderfulTime_Expert",
+      "en": "{{3:1:0A15}}Wow—{{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}?!{{3:1:0001}} You're no\nslouch! {{5:1}}Keep that up, and you could\neasily go pro someday.",
+      "tr": "{{3:1:0A15}}Vay canına - {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}} mi?!{{3:1:0001}} Hiç de\nhafife alınacak biri değilsin! {{5:1}}Böyle devam\nedersen bir gün rahat profesyonel olursun."
+    },
+    {
+      "label": "GoalBeginnerCourse_BadTime_Expert",
+      "en": "{{3:1:0006}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nHonestly, I think you can do better.{{0:4}}It might feel like you're only making\ntiny gains, but they add up. {{5:0}}Keep at it!",
+      "tr": "{{3:1:0006}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nDürüst olmak gerekirse daha iyisini\nyapabilirsin bence.{{0:4}}Sadece ufacık ilerlemeler kaydediyormuş\ngibi hissedebilirsin ama damlaya damlaya\ngöl olur. {{5:0}}Aynen devam!"
+    },
+    {
+      "label": "GoalBeginnerCourse_GoodTime_Expert",
+      "en": "{{3:1:0004}}You clocked in at {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nSee? I knew you had it in you. {{5:0}}That's\nwhy I let you move up to the real course.\nA showing like this was a matter of when,\nnot if.",
+      "tr": "{{3:1:0004}}Süren {{0:3:0000}}{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006E007500740065000000}}:{{2:19:46004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074005300650063006F006E0064000000}}.{{2:19:50004D0069006E006900470061006D0065005F0053006800690065006C006400530075007200660069006E0067005F0052006500730075006C0074004D0069006C006C0069005300650063006F006E0064000000}}{{0:3:FFFF}}...{{5:1}}\nGördün mü? Sende bu cevherin olduğunu\nbiliyordum. {{5:0}}Bu yüzden gerçek parkura\ngeçmene izin verdim.\nBöyle bir performans sergilemen an\nmeselesiydi."
+    },
+    {
+      "label": "AskRetry_Expert",
+      "en": "So wanna hit the slope one more time?{{1:5:0F000E0006000002}}",
+      "tr": "Ee, yamaca bir kez daha çıkmak ister\nmisin?{{1:5:0F000E0006000002}}"
+    },
+    {
+      "label": "ChangeBeginnerToExpert_Expert",
+      "en": "{{3:1:0019}}Now let's see you hang on the advanced\nslope.{{5:1}} It's longer than the beginner\ncourse, but stick with it!\nThe upside for the advanced course?{{5:0}}\nFinish it, and I'll give you a nice shield.{{5:0}}\nHow nice all depends on your time!",
+      "tr": "{{3:1:0019}}Şimdi ileri seviye yamaçta neler\nyapacaksın görelim.{{5:1}} Başlangıç parkurundan\ndaha uzundur ama sakın bırakma!\nİleri seviye parkurun güzelliği ne mi?{{5:0}}\nBitirirsen sana güzel bir kalkan veririm.{{5:0}}\nNe kadar güzel olacağı sürene bağlı!"
+    },
+    {
+      "label": "ChangeBeginnerToExpert_Expert1",
+      "en": "{{3:1:0019}}Now let's see you hang on the advanced\nslope.{{5:1}} It's longer than the beginner\ncourse, but stick with it!\nYou already won all the shields, so how\nabout I give you rupees instead?{{5:1}}\nThe faster you finish, the more you get!",
+      "tr": "{{3:1:0019}}Şimdi ileri seviye yamaçta neler\nyapacaksın görelim.{{5:1}} Başlangıç parkurundan\ndaha uzundur ama sakın bırakma!\nBütün kalkanları zaten kazandın, o\nyüzden onun yerine rupi vermeme ne\ndersin?{{5:1}} Ne kadar hızlı bitirirsen o kadar çok!"
+    },
+    {
+      "label": "ExplainExpertCourseToBeginner_Expert_00",
+      "en": "Getting stranded on a long course is no\nfun at all. Make sure you keep your goal\nin the back of your mind, OK?",
+      "tr": "Uzun bir parkurda mahsur kalmak hiç\neğlenceli değildir. Hedefini hep aklının\nbir köşesinde tut, tamam mı?"
+    },
+    {
+      "label": "ExplainExpertCourseToBeginner_Expert_01",
+      "en": "{{4:1:04CD}}First, {{0:3:0000}}go straight{{0:3:FFFF}} under the same bridge\nthat was your goal for the beginners'\ncourse.",
+      "tr": "{{4:1:04CD}}Önce, başlangıç parkurunda bitiş noktası\nolan aynı köprünün altından {{0:3:0000}}dümdüz geç{{0:3:FFFF}}."
+    },
+    {
+      "label": "ExplainExpertCourseToBeginner_Expert_02",
+      "en": "Once you're through there, make a\n{{0:3:0000}}sharp turn {{0:3:FFFF}}before going down a {{0:3:0000}}long\nstraightaway{{0:3:FFFF}}.\nYou should be able to see a pair of {{0:3:0000}}big\nflags {{0:3:FFFF}}marking the finish line. {{5:0}}Head for\nthose and you can't go wrong.\nIf you do manage to veer too far off\ncourse, I'll just drag you back here.",
+      "tr": "Oradan geçtikten sonra {{0:3:0000}}uzun bir düzlüğe{{0:3:FFFF}}\ninmeden önce {{0:3:0000}}keskin bir dönüş{{0:3:FFFF}} yap.\n\nBitiş çizgisini belirleyen bir çift {{0:3:0000}}büyük\nbayrak{{0:3:FFFF}} göreceksin. {{5:0}}Onlara doğru gidersen\nyolu şaşırmazsın.\nParkurun çok dışına savrulmayı\nbaşarırsan seni sürükleye sürükleye\nburaya geri getiririm."
+    },
+    {
+      "label": "ChangeExpertToBeginner_Expert",
+      "en": "{{3:1:0019}}Fine with me. Let's see how you handle\nthe beginner course.{{5:1}} I'm very curious to\nsee if you can improve your old time.",
+      "tr": "{{3:1:0019}}Bana uyar. Bakalım başlangıç parkurunun\nüstesinden nasıl geleceksin.{{5:1}} Eski süreni\ngeliştirip geliştiremeyeceğini çok merak ediyorum."
+    },
+    {
+      "label": "Check_Money00",
+      "en": "{{3:1:0000}}Of course, you still have to pay the\ninstructor's fee, even on the advanced\ncourse. Still {{0:3:0000}}20 rupees{{0:3:FFFF}}, if you wondered.{{1:5:02000F0010000002}}",
+      "tr": "{{3:1:0000}}Tabii ileri seviye parkurda bile eğitmen\nücretini ödemen gerekiyor. Merak ettiysen\nsöyleyeyim, hala {{0:3:0000}}20 rupi{{0:3:FFFF}}.{{1:5:02000F0010000002}}"
+    },
+    {
+      "label": "Check_Money02",
+      "en": "{{3:1:0000}}Of course, I'll still need that course fee\nof {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{1:4:020006000001}}",
+      "tr": "{{3:1:0000}}Tabii yine o {{0:3:0000}}20 rupilik{{0:3:FFFF}} parkur ücretini\nalmam gerekecek.{{1:4:020006000001}}"
+    },
+    {
+      "label": "Pouch_Check00",
+      "en": "{{3:1:0000}}Hey, look who made some room in their\npack! {{5:0}}I got that shield I promised you\nright here.",
+      "tr": "{{3:1:0000}}Hey, şuna bakın, çantasında yer açmış!\n{{5:0}}Sana söz verdiğim kalkan tam burada\nhazır bekliyor."
+    },
+    {
+      "label": "Pouch_Check01",
+      "en": "{{3:1:0006}}I wish I could give you that prize shield\nfor the advance course I was holding\nfor you...{{5:1}}",
+      "tr": "{{3:1:0006}}Keşke ileri seviye parkur için senin adına\nsakladığım şu ödül kalkanı şimdi\nverebilseydim...{{5:1}}"
+    },
+    {
+      "label": "Pouch_Check02",
+      "en": "{{3:1:0500}}Buuuut you still haven't made any room\nfor it in your pack. {{5:1}}So I'll keep holding\non to it for the next time you stop by!",
+      "tr": "{{3:1:0500}}Amaaa çantanda hala yer açmamışsın.\n{{5:1}}O yüzden bir dahaki uğrayışına kadar\nonu senin için saklamaya devam edeceğim!"
+    },
+    {
+      "label": "Pouch_Check03",
+      "en": "{{3:1:0000}}C'mon, let's head back to the cabin.",
+      "tr": "{{3:1:0000}}Hadi, kulübeye dönelim."
+    },
+    {
+      "label": "Pouch_Check04",
+      "en": "{{3:1:0000}}When you find some room in your pack,\nlet me know!",
+      "tr": "{{3:1:0000}}Çantanda biraz yer açtığında bana haber\nver!"
+    },
+    {
+      "label": "Pouch_Check05",
+      "en": "I want to see you shred on that shield\nI gave you...{{5:1}} Show me what you got!{{1:5:0F000E0010000002}}",
+      "tr": "Sana verdiğim o kalkanla tozu dumana\nkatmanı görmek istiyorum...{{5:1}} Göster\nhünerini!{{1:5:0F000E0010000002}}"
+    },
+    {
+      "label": "Initial_GoldenShield",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}That's a Gerudo shield! The Gerudo\nare famous for it!{{5:0}} Wow, they put actual\nthought into making it surfable.",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Bu bir Gerudo kalkanı! Gerudolar bununla\nünlüdür!{{5:0}} Vay be, sörfe uygun olsun diye\ngerçekten kafa yormuşlar."
+    },
+    {
+      "label": "Initial_MoonlightShield",
+      "en": "{{3:1:0413}}*sigh...{{5:1}}* Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}That's a radiant shield! You wouldn't\nbelieve how rare those things are!{{5:0}} You\npractically never see them anymore...",
+      "tr": "{{3:1:0413}}*iç çeker...{{5:1}}* Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Bu bir Parıldayan Kalkan! Bunların ne\nkadar nadir olduğuna inanamazsın!{{5:0}} Artık\nneredeyse hiç rastlanmıyor..."
+    },
+    {
+      "label": "Initial_SunShield",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}A Daybreaker!{{5:0}} Am I dreaming?!{{5:1}}\nI've wanted that shield so bad that I've\nseen it in my dreams...",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Şafak Söken!{{5:0}} Rüya mı görüyorum ben?!{{5:1}}\nBu kalkanı o kadar çok istedim ki\nrüyalarıma bile girdi..."
+    },
+    {
+      "label": "Initial_SpikeShield",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}It's a steel Lizal shield! {{5:0}}That spike is\nworth major style points for when you\nwant to look hard-core on the slope!",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Çelik Lizal Kalkanı bu! {{5:0}}Yamaçta sert ve\nhavalı görünmek istediğinde şu sivri uç\ntek başına tarz puanı kazandırır!"
+    },
+    {
+      "label": "Initial_GlassShield",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}A royal guard's shield... {{5:1}}*yawn*{{5:0}}\nThose flimsy pieces of garbage are\nworthless to serious surfers.",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Kraliyet Muhafızı Kalkanı... {{5:1}}*esner*{{5:0}}\nO dayanıksız çöp parçaları ciddi\nsörfçüler için beş para etmez."
+    },
+    {
+      "label": "Initial_RoyalShield",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}Oooh, a royal shield! {{5:0}}I have one hanging\nup in my cabin too.{{5:0}} It's hands down the\nbest design for surfing I've ever seen!",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Ooo, Kraliyet Kalkanı! {{5:0}}Benim kulübemde\nde duvarda bir tane asılı.{{5:0}} Bugüne dek\ngördüğüm açık ara en iyi sörf tasarımı!"
+    },
+    {
+      "label": "Initial_GoldenShield1",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}That's a Gerudo shield! The Gerudo\nare famous for it!{{5:0}} Wow, they put actual\nthought into making it surfable.",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Bu bir Gerudo kalkanı! Gerudolar bununla\nünlüdür!{{5:0}} Vay be, sörfe uygun olsun diye\ngerçekten kafa yormuşlar."
+    },
+    {
+      "label": "Initial_MoonlightShield1",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}That's a radiant shield! You wouldn't\nbelieve how elusive those things are!{{5:0}} You\npractically never see them anymore...",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Bu bir Parıldayan Kalkan! Bunların ne\nkadar zor bulunduğuna inanamazsın!{{5:0}} Artık\nneredeyse hiç rastlanmıyor..."
+    },
+    {
+      "label": "Initial_SunShield1",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}A Daybreaker!{{5:0}} Am I dreaming?!{{5:1}}\nI've wanted that shield so bad that I've\nseen it in my dreams...",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Şafak Söken!{{5:0}} Rüya mı görüyorum ben?!{{5:1}}\nBu kalkanı o kadar çok istedim ki\nrüyalarıma bile girdi..."
+    },
+    {
+      "label": "Initial_SpikeShield1",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}It's a steel Lizal shield! {{5:0}}That spike is\nworth major style points for when you\nwant to look hard-core on the slope!",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Çelik Lizal Kalkanı bu! {{5:0}}Yamaçta sert ve\nhavalı görünmek istediğinde şu sivri uç\ntek başına tarz puanı kazandırır!"
+    },
+    {
+      "label": "Initial_GlassShield1",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}A royal guard's shield... {{5:1}}*yawn*{{5:0}}\nThose flimsy pieces of garbage are\nworthless to serious surfers.",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Kraliyet Muhafızı Kalkanı... {{5:1}}*esner*{{5:0}}\nO dayanıksız çöp parçaları ciddi\nsörfçüler için beş para etmez."
+    },
+    {
+      "label": "Initial_RoyalShield1",
+      "en": "{{3:1:0413}}*sigh...*{{5:1}} Hey... {{1:0:32000000}}What's that on\nyour back?!{{0:4}}Oooh, a royal shield! {{5:0}}I have one hanging\nup in my cabin too.{{5:0}} It's hands down the\nbest design for surfing I've ever seen!",
+      "tr": "{{3:1:0413}}*iç çeker...*{{5:1}} Hey... {{1:0:32000000}}Sırtındaki de\nne öyle?!{{0:4}}Ooo, Kraliyet Kalkanı! {{5:0}}Benim kulübemde\nde duvarda bir tane asılı.{{5:0}} Bugüne dek\ngördüğüm açık ara en iyi sörf tasarımı!"
+    },
+    {
+      "label": "NotHadEnoughRupee",
+      "en": "{{3:1:0B13}}Looks like you're too broke to afford the\ninstructor's fee.{{5:0}} Come back when you\ncan scrape together {{0:3:0000}}20 rupees{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B13}}Görünüşe göre eğitmen ücretini\nkarşılayamayacak kadar meteliksizsin.{{5:0}}\n{{0:3:0000}}20 rupi{{0:3:FFFF}} denkleştirdiğinde tekrar gel."
+    },
+    {
+      "label": "LetsStart_01",
+      "en": "Then let's get straight to the slopes.{{5:0}}\nFollow me!",
+      "tr": "Öyleyse doğruca yamaçlara geçelim.{{5:0}}\nBeni takip et!"
+    },
+    {
+      "label": "LetsStart_02",
+      "en": "{{3:1:0006}}Do you need a rundown on how this\nworks?{{1:4:020005000001}}",
+      "tr": "{{3:1:0006}}Bu işin nasıl yürüdüğünü kısaca\nanlatmamı ister misin?{{1:4:020005000001}}"
+    },
+    {
+      "label": "AboutGame_00",
+      "en": "{{3:1:0013}}Wow, you seem serious about this.{{5:1}}\nNot very surfer-like, but OK.{{5:0}} I'll boil\nit down for you.\nShield surfing is all about how fast you\ncan make it to the bottom of the hill.{{0:4}}Quick check—you do know how to surf,\nright?{{5:0}} Just hold out your shield, and\nthen hop onto it in mid-jump.\nFor this course, I don't care if you stay\non your shield or not. {{5:0}}You can go so fast\nthat you start to fly for all I care.",
+      "tr": "{{3:1:0013}}Vay, bu işi epey ciddiye alıyorsun.{{5:1}}\nPek sörfçü tarzı değil ama peki.{{5:0}} Sana\nözet geçeyim.\nKalkan sörfü tamamen tepenin dibine ne\nkadar hızlı inebildiğinle ilgilidir.{{0:4}}Hızlı bir kontrol - sörf yapmayı biliyorsun,\ndeğil mi?{{5:0}} Kalkanını önüne tut, sonra\nhavaya zıpladığında üstüne atla.\nBu parkurda kalkanının üstünde kalıp\nkalmaman umurumda değil. {{5:0}}İstersen\nuçacak kadar hızlan, bana hava hoş."
+    },
+    {
+      "label": "LetsStart_03",
+      "en": "Oh, so you already know what you're in\nfor. {{5:1}}Suits me. I hate having to explain to\ncasuals anyway.",
+      "tr": "Ooo, neyle karşılaşacağını şimdiden\nbiliyorsun demek. {{5:1}}İşime gelir. Acemilere\nlafla anlatmaktan zaten nefret ederim."
+    },
+    {
+      "label": "LetsStart_04",
+      "en": "{{3:1:0004}}I wanna see you shred out there.{{5:1}}\nYou ready?{{5:1}} On your mark...",
+      "tr": "{{3:1:0004}}Orada tozu dumana katmanı istiyorum.{{5:1}}\nHazır mısın?{{5:1}} Yerini al..."
+    },
+    {
+      "label": "Stop_00",
+      "en": "What's up?{{1:4:060007000001}}",
+      "tr": "Ne oldu?{{1:4:060007000001}}"
+    },
+    {
+      "label": "Stop_01",
+      "en": "Uh... {{5:0}}You know I'm not giving your\nrupees back, right?{{1:4:080009000001}}",
+      "tr": "Şey... {{5:0}}Rupilerini geri vermeyeceğimi\nbiliyorsun, değil mi?{{1:4:080009000001}}"
+    },
+    {
+      "label": "Stop_02",
+      "en": "{{3:1:030C}}Feels like a waste to me, but all right.{{5:0}}\nJust promise me you'll come back\nsometime and show me what you've got!",
+      "tr": "{{3:1:030C}}Bana kalırsa yazık oldu ama peki.{{5:0}}\nYeter ki bir ara tekrar gelip bana\nhünerlerini göstereceğine söz ver!"
+    },
+    {
+      "label": "Stop_03",
+      "en": "Great! Now get back out there, and show\nme what you've got!",
+      "tr": "Harika! Şimdi sahaya dön ve bana\nhünerlerini göster!"
+    },
+    {
+      "label": "Goal_00",
+      "en": "{{4:1:01CD}}Aaaand time!{{5:0}} I'll wait right\nhere for you to come back!",
+      "tr": "{{4:1:01CD}}Veee süre bitti!{{5:0}} Dönmeni tam burada\nbekleyeceğim!"
+    },
+    {
+      "label": "Failed_00_00",
+      "en": "{{4:1:0ACD}}I've seen slowpokes before, but you're\nsomething else!{{5:0}} That's the end of the\nrun. Come on back!",
+      "tr": "{{4:1:0ACD}}Daha önce ağırkanlılar gördüm ama sen\nbambaşkasın!{{5:0}} Tur bitti. Hadi geri gel!"
+    },
+    {
+      "label": "Failed_00_01",
+      "en": "{{3:1:0004}}You still have some room to improve,\nbut who doesn't?{{5:0}} Stick with it, and I\nthink you can cut your time in half.",
+      "tr": "{{3:1:0004}}Hala gelişmeye açık yönlerin var ama\nkimin yok ki?{{5:0}} Üstüne düşersen süreni\nyarı yarıya indirebilirsin bence."
+    },
+    {
+      "label": "Failed_00_02",
+      "en": "One helpful thing is thinking about your\nmoves in advance. {{5:0}}Don't get so caught\nup in the run that you forget your goal.",
+      "tr": "Hamlelerini önceden düşünmek çok işine\nyarar. {{5:0}}Kaymanın heyecanına kapılıp da\nhedefini sakın unutma."
+    },
+    {
+      "label": "Failed_01_00",
+      "en": "{{4:1:04CD}}Huh? How'd I lose track of him?! {{5:0}}\nThat's not good... I better find him\nbefore it's too late!",
+      "tr": "{{4:1:04CD}}Hı? Gözden nasıl kaybettim ben onu?! {{5:0}}\nBu hiç iyi değil... Çok geç olmadan onu\nbulsam iyi olacak!"
+    },
+    {
+      "label": "Failed_01_01",
+      "en": "What in the world... Where did you think\nyou were going?{{5:0}} You coulda gotten\nstranded out there!{{1:4:120013000002}}",
+      "tr": "Ne yapıyorsun sen... Nereye gittiğini\nsandın?{{5:0}} Oralarda mahsur kalabilirdin!{{1:4:120013000002}}"
+    },
+    {
+      "label": "Failed_01_02_00",
+      "en": "{{3:1:0912}}Don't apologize, just...don't do it to\nbegin with. {{5:0}}Anyway, at least you're not\nhurt. You had me worried!",
+      "tr": "{{3:1:0912}}Özür dileme, en baştan... böyle bir şey\nyapma yeter. {{5:0}}Neyse, en azından bir\nyerin incinmemiş. Beni endişelendirdin!"
+    },
+    {
+      "label": "Failed_01_02_01",
+      "en": "{{3:1:0912}}{{5:0}}...Yes? {{5:0}}Obviously? {{5:1}}It's cold. There's\nsnow. Yeah, it happens. It's gonna\nhappen to US if we don't get moving.{{0:4}}Sheesh...",
+      "tr": "{{3:1:0912}}{{5:0}}...Evet? {{5:0}}Tabii ki kalırsın? {{5:1}}Hava buz gibi.\nHer yer kar. Olur öyle şeyler. Kıpırdamazsak\nBİZİM de başımıza gelecek.{{0:4}}Hay Allah'ım..."
+    },
+    {
+      "label": "Failed_02",
+      "en": "You seem off your game today...{{5:1}} Well,\neveryone needs a break sometimes.",
+      "tr": "Bugün pek formunda değilsin gibi...{{5:1}} Eh,\nherkesin arada sırada molaya ihtiyacı olur."
+    },
+    {
+      "label": "RefusePay_00",
+      "en": "{{3:1:0012}}Wow, OK.{{5:0}} If you want to pass up the\nchance to get tips from a former pro,\nhey, I won't stop you.",
+      "tr": "{{3:1:0012}}Vay be, peki.{{5:0}} Eski bir profesyonelden\ntüyo alma fırsatını tepmek istiyorsan\nseni tutacak değilim."
+    },
+    {
+      "label": "NoPlay_00",
+      "en": "{{3:1:0310}}Right... {{5:0}}I used to be a big deal back in\nmy day, but the world moves on fast.",
+      "tr": "{{3:1:0310}}Tabii ya... {{5:0}}Zamanında çok büyük bir\nisimdim ama dünya hızla değişiyor."
+    },
+    {
+      "label": "NG_00",
+      "en": "{{3:1:0306}}Really? Are...are you sure?{{5:0}} I-it's not\nlike I was expecting visitors today.",
+      "tr": "{{3:1:0306}}Gerçekten mi? E-emin misin?{{5:0}} Bugün\nmisafir beklediğimden falan değil hani."
+    },
+    {
+      "label": "Exit_01",
+      "en": "Sure, take a breather.{{5:0}} Your journey to\ndominating the slopes has just started!",
+      "tr": "Tabii, biraz soluklan.{{5:0}} Yamaçların hakimi\nolma yolculuğun daha yeni başladı!"
+    },
+    {
+      "label": "Exit_02",
+      "en": "You must be cold. I'll see you back to the\ncabin.{{5:0}} You can warm up a bit there\nbefore you go.",
+      "tr": "Üşümüş olmalısın. Seni kulübeye kadar\ngötüreyim.{{5:0}} Gitmeden önce orada biraz\nısınırsın."
+    },
+    {
+      "label": "Exit_03",
+      "en": "Thanks for stopping by.{{5:0}} I look forward\nto seeing you beat your record the next\ntime we meet.",
+      "tr": "Uğradığın için teşekkürler.{{5:0}} Bir dahaki\nkarşılaşmamızda kendi rekorunu kırmanı\ndört gözle bekliyorum."
+    },
+    {
+      "label": "0000",
+      "en": "Yes!",
+      "tr": "Evet!"
+    },
+    {
+      "label": "0001",
+      "en": "No!",
+      "tr": "Hayır!"
+    },
+    {
+      "label": "0002",
+      "en": "Yes!",
+      "tr": "Evet!"
+    },
+    {
+      "label": "0003",
+      "en": "I'm fine.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "0004",
+      "en": "Never mind!",
+      "tr": "Boş ver!"
+    },
+    {
+      "label": "0005",
+      "en": "That's OK.",
+      "tr": "Gerek yok."
+    },
+    {
+      "label": "0006",
+      "en": "I'm through for now.",
+      "tr": "Şimdilik benden bu kadar."
+    },
+    {
+      "label": "0007",
+      "en": "Nothing!",
+      "tr": "Hiçbir şey!"
+    },
+    {
+      "label": "0008",
+      "en": "I still want out!",
+      "tr": "Yine de çıkacağım!"
+    },
+    {
+      "label": "0009",
+      "en": "Well, in that case...",
+      "tr": "Eh, madem öyle..."
+    },
+    {
+      "label": "0010",
+      "en": "Do your worst!",
+      "tr": "Elinden geleni ardına koyma!"
+    },
+    {
+      "label": "0011",
+      "en": "I'll just take it easy...",
+      "tr": "Ağırdan alacağım..."
+    },
+    {
+      "label": "0012",
+      "en": "Shield surfing is life!",
+      "tr": "Kalkan sörfü hayattır!"
+    },
+    {
+      "label": "0013",
+      "en": "*shrug*",
+      "tr": "*omuz silker*"
+    },
+    {
+      "label": "0014",
+      "en": "The advanced course.",
+      "tr": "İleri seviye parkur."
+    },
+    {
+      "label": "0015",
+      "en": "The beginner course.",
+      "tr": "Başlangıç parkuru."
+    },
+    {
+      "label": "0016",
+      "en": "Neither of them!",
+      "tr": "Hiçbiri!"
+    },
+    {
+      "label": "0018",
+      "en": "Sorry...",
+      "tr": "Kusura bakma..."
+    },
+    {
+      "label": "0019",
+      "en": "Does that happen?",
+      "tr": "Öyle şey olur mu?"
+    },
+    {
+      "label": "suremi_fire_shield1",
+      "en": "{{3:1:0800}}Hey! {{5:0}}What's the big idea?! {{5:0}}Cut that out!",
+      "tr": "{{3:1:0800}}Hey! {{5:0}}Ne yaptığını sanıyorsun sen?! {{5:0}}Kes şunu!"
+    }
+  ]
+}

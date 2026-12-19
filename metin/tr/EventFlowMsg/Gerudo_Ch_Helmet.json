@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/Gerudo_Ch_Helmet.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Halt! That is the treasure of the\nGerudo, the {{0:3:0200}}Thunder Helm{{0:3:FFFF}}!{{0:2:6400}}{{5:2}}\n\nYou may be held in high esteem, but this\ndoes not give you the freedom to lay\nyour hands on the pride of our people.",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}Dur! O, Gerudoların hazinesi\n{{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}}!{{0:2:6400}}{{5:2}}\n\nBüyük saygı görüyor olabilirsin ama bu\nsana halkımızın gururuna el sürme hakkı\nvermez."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}Becalm yourself, Buliara.{{5:2}}",
+      "tr": "{{3:1:0000}}Sakin ol, Buliara.{{5:2}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0000}}You...desire this helm?{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Bu miğferi... istiyor musun?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "I want it!",
+      "tr": "İstiyorum!"
+    },
+    {
+      "label": "0003",
+      "en": "I don't need it.",
+      "tr": "İhtiyacım yok."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0800}}{{0:2:7D00}}Then come no closer!{{0:2:6400}}",
+      "tr": "{{3:1:0800}}{{0:2:7D00}}O halde bir adım daha yaklaşma!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}I see... And yet, despite the great debt\nwe owe you,{{5:0}} I cannot just give such a\nprecious thing to you.\n{{3:1:0B00}}...But you ARE up against the enemy of\nLady Urbosa...\n\n{{3:1:0000}}And if you truly desire it, then perhaps\nI can lend it to you...{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Anlıyorum... Yine de sana ne kadar\nminnettar olsak da {{5:0}}böyle değerli bir\nemaneti sana öylece veremem.\n{{3:1:0B00}}...Ama Leydi Urbosa'nın düşmanına karşı\nsavaşıyorsun...\n\n{{3:1:0000}}Eğer gerçekten istiyorsan, belki onu\nsana ödünç verebilirim...{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Yes! Lend it to me!",
+      "tr": "Evet! Ödünç ver!"
+    },
+    {
+      "label": "0001",
+      "en": "Never mind...",
+      "tr": "Boş ver..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0000}}Well then, let's see how serious you are.\nThis helm is a cultural treasure. To earn\nit, you must gain the trust of our people.\nI want you to address their concerns and\nbring a resolute peace to our town.",
+      "tr": "{{3:1:0000}}Öyleyse ne kadar ciddi olduğunu görelim.\nBu miğfer kültürel bir hazinedir. Onu hak\netmek için halkımızın güvenini kazanmalısın.\nDertlerine çare olmanı ve kasabamıza\nkalıcı bir huzur getirmeni istiyorum."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0000}}We already know that you are powerful.\nBut you can't solve all of my people's\nproblems with power alone.",
+      "tr": "{{3:1:0000}}Güçlü olduğunu zaten biliyoruz.\nAma halkımın her sorununu tek başına\ngüçle çözemezsin."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0000}}This {{0:3:0200}}Thunder Helm {{0:3:FFFF}}is our cultural\ntreasure...\n\nIf you want to lay hands on it, you must\nshow us you are serious and come back.",
+      "tr": "{{3:1:0000}}Bu {{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}} kültürel\nhazinemizdir...\n\nOna el sürmek istiyorsan ne kadar ciddi\nolduğunu kanıtlayıp geri gelmelisin."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0000}}You want this {{0:3:0200}}Thunder Helm {{0:3:FFFF}}that badly?\nI bet you do. This special helm still holds\nsome of Urbosa's power.\nBut no matter how much we may be\nindebted to you, I can't just give it away.\n\n{{3:1:0B00}}...{{5:0}}And yet,{{5:2}} you are setting off to carry\nthe fight to the enemy of Urbosa...\n\n{{3:1:0000}}So if you truly desire it, then perhaps I\ncan lend it to you...{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Bu {{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} bu kadar çok mu\nistiyorsun? Eminim öyledir. Bu özel miğfer\nhala Urbosa'nın gücünden izler taşır.\nAma sana ne kadar borçlu olsak da onu\nöylece veremem.\n\n{{3:1:0B00}}...{{5:0}}Yine de {{5:2}}Urbosa'nın düşmanıyla\nsavaşmaya gidiyorsun...\n\n{{3:1:0000}}Eğer gerçekten istiyorsan, belki onu\nsana ödünç verebilirim...{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0000}}This {{0:3:0200}}Thunder Helm{{0:3:FFFF}} still holds some of\nUrbosa's power.\n\nIf you want to wield that power, then you\nmust address the concerns of my people\nand bring a resolute peace to our town.\nThen you will be acknowledged as a\nfriend of the Gerudo, and only then will I\nlend the helm to you.",
+      "tr": "{{3:1:0000}}Bu {{0:3:0200}}Yıldırım Miğferi{{0:3:FFFF}} hala Urbosa'nın\ngücünden izler taşır.\n\nO gücü kuşanmak istiyorsan, halkımın\ndertlerine çare olup kasabamıza kalıcı\nbir huzur getirmelisin.\nO zaman Gerudoların dostu olarak kabul\nedilirsin ve miğferi sana ancak o zaman\nödünç veririm."
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0000}}Within those {{0:3:0200}}treasure chests {{0:3:FFFF}}are\nprecious armaments once used by\nLady Urbosa herself.",
+      "tr": "{{3:1:0000}}O {{0:3:0200}}hazine sandıklarında{{0:3:FFFF}}, bir zamanlar\nbizzat Leydi Urbosa'nın kullandığı\ndeğerli silahlar var."
+    },
+    {
+      "label": "Talk18",
+      "en": "{{3:1:0000}}They may pale in comparison to the\n{{0:3:0200}}Thunder Helm{{0:3:FFFF}}, but they are very\nvaluable and not easy to come by.\nSince you were a friend to Lady Urbosa,\nit would be best for you to have them.\n\nDo not hesitate—take them in\nyour hands.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yıldırım Miğferi'nin{{0:3:FFFF}} yanında sönük\nkalabilirler ama çok kıymetli ve nadir\neşyalardır.\nLeydi Urbosa'nın dostu olduğuna göre,\nbunların sende olması en doğrusu.\n\nÇekinme, al onları."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0000}}When I wore the {{0:3:0200}}Thunder Helm {{0:3:FFFF}}and\nfought along your side, I thought I heard\na name called out on the wind.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... I hadn't been called by that name\nin a while. {{3:1:0000}}That strong, warm voice...\nIt must have belonged to Urbosa...{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} takıp seninle yan\nyana savaştığımda, rüzgarda bir ismin\nseslenildiğini duyar gibi oldum.{{5:2}} Riju...{{5:2}}\n{{3:1:0700}}Heh... Uzun zamandır bana sadece adımla\nhitap eden olmamıştı. {{3:1:0000}}O güçlü, sıcak\nses... Urbosa'ya ait olmalı...{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Riju...",
+      "tr": "Riju..."
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0800}}Such insolence! Even deeds as\nvalorous as yours do not earn you the\nright to speak so to the chief!{{5:2}}",
+      "tr": "{{3:1:0800}}Ne cüret! Ne kadar yiğitçe işler yapmış\nolursan ol, bu sana şefle böyle konuşma\nhakkı vermez!{{5:2}}"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0700}}Hm hm hm...{{5:2}}\n\n\nLet it go, Buliara.\n\n\nBeing called by my name every once in a \nwhile isn't so bad.",
+      "tr": "{{3:1:0700}}Hım hım hım...{{5:2}}\n\n\nBırak, Buliara.\n\n\nArada bir sadece adımla çağrılmak\nfena değilmiş."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0000}}Lady Urbosa smiles upon us once more.\nI must protect our fragile peace.",
+      "tr": "{{3:1:0000}}Leydi Urbosa bize yeniden gülümsüyor.\nBu kırılgan barışı korumalıyım."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{3:1:0000}}Lady Urbosa smiles upon us once more.\nI must protect our fragile peace and the\n{{0:3:0200}}Thunder Helm{{0:3:FFFF}} that rests here.",
+      "tr": "{{3:1:0000}}Leydi Urbosa bize yeniden gülümsüyor.\nBu kırılgan barışı ve burada duran\n{{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} korumalıyım."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}I have heard of your recent actions.\nYou have returned smiles to the faces of\nmy people...\nOn behalf of all Gerudo, I must offer you\nmy heartfelt thanks.\n\nSarqso.{{5:2}}\n\n\nYou are, from this moment on, a true\nfriend of the Gerudo!\n\nAnd if it can help a true friend in need,\nwe will gladly lend you this sacred\ntreasure.",
+      "tr": "{{3:1:0000}}Son yaptıklarını duydum. Halkımın\nyüzünü yeniden güldürmüşsün...\n\nTüm Gerudolar adına sana yürekten\nteşekkür ediyorum.\n\nSarqso.{{5:2}}\n\n\nBu andan itibaren Gerudoların gerçek\nbir dostusun!\n\nDarda kalan gerçek bir dosta yardım\nedecekse, bu kutsal hazineyi sana\nmemnuniyetle ödünç veririz."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0000}}I know that you, more than any other,\nwill be able to use this {{0:3:0200}}Thunder Helm {{0:3:FFFF}}to\nits fullest potential...\nI believe you can unlock the power of\n{{5:0}}Urbosa{{5:2}} that lies within.",
+      "tr": "{{3:1:0000}}Bu {{0:3:0200}}Yıldırım Miğferi'ni{{0:3:FFFF}} herkesten daha\niyi kullanabileceğini biliyorum...\n\nİçinde yatan {{5:0}}Urbosa'nın{{5:2}} gücünü ortaya\nçıkaracağına inanıyorum."
+    },
+    {
+      "label": "Near01",
+      "en": "{{3:1:0109}}Hm hm hm...",
+      "tr": "{{3:1:0109}}Hım hım hım..."
+    }
+  ]
+}

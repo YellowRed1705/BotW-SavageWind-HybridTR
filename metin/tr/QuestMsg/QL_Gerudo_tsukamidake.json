@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Gerudo_tsukamidake.msbt",
+  "entries": [
+    {
+      "label": "QL_Gerudo_tsukamidake_Name",
+      "en": "Rushroom Rush!",
+      "tr": "Hız Mantarı Telaşı!"
+    },
+    {
+      "label": "QL_Gerudo_tsukamidake_Desc",
+      "en": "Pirou at the Gerudo Canyon Stable claims that\nhe can't live without rushrooms, but because\nthey grow on cliffs, he's unable to pick them\nhimself. He's offered to trade a diamond for\n{{0:3:0000}}55 rushrooms{{0:3:FFFF}}.",
+      "tr": "Gerudo Kanyonu Ahırı'ndaki Pirou, hız mantarı\nolmadan yaşayamayacağını söylüyor ama kayalık\nyamaçlarda yetiştikleri için kendisi toplayamıyor.\n{{0:3:0000}}55 hız mantarı{{0:3:FFFF}} karşılığında bir elmas vermeyi\nteklif etti."
+    },
+    {
+      "label": "QL_Gerudo_tsukamidake_Finish",
+      "en": "You traded 55 rushrooms to Pirou at the\nGerudo Canyon Stable for a diamond.\n\nBut it seems he could still use more.\n\nIf you bring them, he'll pay {{0:3:0000}}twice{{0:3:FFFF}} the market\nvalue for another {{0:3:0000}}55{{0:3:FFFF}} rushrooms.",
+      "tr": "Gerudo Kanyonu Ahırı'ndaki Pirou'ya bir elmas\nkarşılığında 55 hız mantarı verdin.\n\nAncak görünüşe göre daha fazlasına ihtiyacı var.\n\nBir {{0:3:0000}}55{{0:3:FFFF}} hız mantarı daha getirirsen piyasa\ndeğerinin {{0:3:0000}}iki katını{{0:3:FFFF}} ödeyecek."
+    }
+  ]
+}

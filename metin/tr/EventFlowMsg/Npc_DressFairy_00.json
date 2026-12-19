@@ -1,0 +1,290 @@
+{
+  "file": "EventFlowMsg/Npc_DressFairy_00.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Enhance away!",
+      "tr": "Güçlendir gitsin!"
+    },
+    {
+      "label": "0001",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0002",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0004",
+      "en": "Take a look.",
+      "tr": "Bir bak bakalım."
+    },
+    {
+      "label": "0005",
+      "en": "I'd rather you not...",
+      "tr": "Bakmasan daha iyi..."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{4:1:02CD}}Ah, welcome back, boy.{{5:2}} Do you want\nme to enhance your clothing?",
+      "tr": "{{4:1:02CD}}Ah, hoş geldin delikanlı.{{5:2}} Kıyafetlerini\ngüçlendirmemi ister misin?"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{4:1:0ACD}}Going already? {{5:2}}How unfortunate\nfor me...",
+      "tr": "{{4:1:0ACD}}Hemen gidiyor musun? {{5:2}}Benim için\nne büyük talihsizlik..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{4:1:02CD}}I have sisters out there in the world.{{5:0}}\nLike me, they've lost much of their\npower.\nIf you were able to restore power to\nthem as well,{{5:0}} we'd then be able to\n{{0:3:0000}}enhance your clothing even more{{0:3:FFFF}}...",
+      "tr": "{{4:1:02CD}}Dünyanın dört bir yanında kız kardeşlerim\nvar.{{5:0}} Tıpkı benim gibi onlar da güçlerinin\nçoğunu yitirdi.\nOnların da güçlerini geri kazanmalarına\nyardım edersen{{5:0}} {{0:3:0000}}kıyafetlerini çok daha\nfazla güçlendirebiliriz{{0:3:FFFF}}..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{4:1:09CD}}All finished!",
+      "tr": "{{4:1:09CD}}Tamamdır!"
+    },
+    {
+      "label": "Talk05",
+      "en": "Do you want me to enhance any of your\nother clothes?{{1:4:000001000001}}",
+      "tr": "Başka kıyafetlerini de güçlendirmemi\nister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk07",
+      "en": "I thought I would improve some other\nclothes for you,{{5:0}} but it looks like that's\nnot possible right now.",
+      "tr": "Senin için başka kıyafetlerini de\ngüçlendirmek isterdim{{5:0}} ama şu an\nmümkün görünmüyor."
+    },
+    {
+      "label": "Talk08",
+      "en": "Which clothing item would you like me\nto enhance?",
+      "tr": "Hangi kıyafetini güçlendirmemi istersin?"
+    },
+    {
+      "label": "Talk10",
+      "en": "Please, let me explain why I cannot\nenhance your clothes.",
+      "tr": "Kıyafetlerini neden güçlendiremediğimi\naçıklayayım."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{4:1:0ACD}}I'd love to enhance your clothing,{{5:0}} but\nyou don't seem to be carrying any.{{5:2}}\nOr wearing any for that matter...\nIf you get your hands on some clothes\nthat look like they could be enhanced,{{5:0}}\ncome back and visit me again.",
+      "tr": "{{4:1:0ACD}}Kıyafetlerini güçlendirmeyi çok isterdim{{5:0}}\nama yanında hiç kıyafet yok gibi.{{5:2}}\nÜstünde de yok gerçi...\nGüçlendirilebilecek birkaç kıyafet\nedinirsen{{5:0}} yine uğra bana."
+    },
+    {
+      "label": "Talk12",
+      "en": "{{4:1:02CD}}With the power available to me...{{5:0}}\nI should be able to enhance your\nclothing {{0:3:0000}}a little bit{{0:3:FFFF}}.{{1:4:000001000001}}",
+      "tr": "{{4:1:02CD}}Elimdeki güçle...{{5:0}} kıyafetlerini\n{{0:3:0000}}birazcık{{0:3:FFFF}} güçlendirebilirim.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{4:1:02CD}}With the power available to me...{{5:0}}\nI can enhance your clothing\n{{0:3:0000}}a fair amount{{0:3:FFFF}}.{{1:4:000001000001}}",
+      "tr": "{{4:1:02CD}}Elimdeki güçle...{{5:0}} kıyafetlerini\n{{0:3:0000}}epeyce{{0:3:FFFF}} güçlendirebilirim.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{4:1:02CD}}With the power available to me...{{5:0}}\nI can {{0:3:0000}}greatly {{0:3:FFFF}}enhance your clothing.{{1:4:000001000001}}",
+      "tr": "{{4:1:02CD}}Elimdeki güçle...{{5:0}} kıyafetlerini\n{{0:3:0000}}büyük ölçüde{{0:3:FFFF}} güçlendirebilirim.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{4:1:02CD}}With the power available to me...{{5:0}}\nI can enhance your clothing {{0:3:0000}}to the max{{0:3:FFFF}}!{{1:4:000001000001}}",
+      "tr": "{{4:1:02CD}}Elimdeki güçle...{{5:0}} kıyafetlerini\n{{0:3:0000}}son seviyeye kadar{{0:3:FFFF}} güçlendirebilirim!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{4:1:02CD}}You...{{5:2}} You gave rupees to my sisters,\nas well.{{5:0}}\n\nCome back anytime you're looking\nto enhance your clothing to the max!",
+      "tr": "{{4:1:02CD}}Sen...{{5:2}} Kız kardeşlerime de rupi\nvermişsin.{{5:0}}\n\nKıyafetlerini son seviyeye kadar\ngüçlendirmek istediğinde ne zaman\nolursa gel!"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{4:1:02CD}}All right, let me do my thing!",
+      "tr": "{{4:1:02CD}}Pekala, hünerimi göstereyim!"
+    },
+    {
+      "label": "Talk18",
+      "en": "See you later...",
+      "tr": "Sonra görüşürüz..."
+    },
+    {
+      "label": "Talk19",
+      "en": "{{4:1:00CD}}Ahhh woooo...",
+      "tr": "{{4:1:00CD}}Ahhh vuuuu..."
+    },
+    {
+      "label": "Talk20",
+      "en": "{{4:1:00CD}}Haaaaa...",
+      "tr": "{{4:1:00CD}}Haaaaa..."
+    },
+    {
+      "label": "Talk21",
+      "en": "{{4:1:00CD}}Phoooo...",
+      "tr": "{{4:1:00CD}}Fuuuuu..."
+    },
+    {
+      "label": "Talk22",
+      "en": "{{4:1:00CD}}Puh, haaaaa...",
+      "tr": "{{4:1:00CD}}Puh, haaaaa..."
+    },
+    {
+      "label": "Talk23",
+      "en": "{{0:2:7D00}}Haiyah!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}Hayya!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk24",
+      "en": "{{0:2:7D00}}Heeeee!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}Hiiiii!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk25",
+      "en": "{{0:2:7D00}}Awaaaay!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}Uçtuuuuum!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk26",
+      "en": "{{0:2:7D00}}Good-bye!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}Hoşça kaaal!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk27",
+      "en": "{{4:1:02CD}}I think I can enhance the\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}.{{1:4:020003000001}}",
+      "tr": "{{4:1:02CD}}Sanırım şu eşyayı güçlendirebilirim:\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}.{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk28",
+      "en": "{{4:1:02CD}}You want me to enhance the\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}?{{1:4:020003000001}}",
+      "tr": "{{4:1:02CD}}Şunu güçlendirmemi mi istiyorsun:\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}?{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk29",
+      "en": "{{4:1:02CD}}Are you sure you want me to enhance\nthe {{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{5:0}}?{{1:4:020003000001}}",
+      "tr": "{{4:1:02CD}}Emin misin, şunu mu güçlendireyim:\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}{{5:0}}?{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk30",
+      "en": "{{4:1:02CD}}All right.{{5:2}}\nYou want to enhance the\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}, right?{{1:4:020003000001}}",
+      "tr": "{{4:1:02CD}}Pekala.{{5:2}}\nGüçlendirmek istediğin eşya şu:\n{{2:11:2600530068006F0070005F00530065006C006500630074004900740065006D004E0061006D0065000000}}, değil mi?{{1:4:020003000001}}"
+    },
+    {
+      "label": "Talk31",
+      "en": "{{4:1:04CD}}There are some clothing items that\ncan't be enhanced,{{5:0}} even with my powers.",
+      "tr": "{{4:1:04CD}}Benim gücümle bile güçlendirilemeyen{{5:0}}\nbazı kıyafetler vardır."
+    },
+    {
+      "label": "Talk32",
+      "en": "{{4:1:04CD}}I can't do anything with that clothing\nitem...{{5:2}} How about a different one?",
+      "tr": "{{4:1:04CD}}Bu kıyafetle hiçbir şey yapamam...{{5:2}}\nBaşka birine ne dersin?"
+    },
+    {
+      "label": "Talk33",
+      "en": "{{4:1:04CD}}Sorry,{{5:2}} I can't enhance that clothing item.",
+      "tr": "{{4:1:04CD}}Üzgünüm,{{5:2}} bu kıyafeti güçlendiremem."
+    },
+    {
+      "label": "Talk34",
+      "en": "{{4:1:04CD}}Sorry, but that particular clothing item\nis out of my hands.",
+      "tr": "{{4:1:04CD}}Üzgünüm ama o kıyafet benim elimi\nkolumu bağlıyor."
+    },
+    {
+      "label": "Talk35",
+      "en": "{{4:1:0ACD}}I can't do anything with that clothing\nitem right now.{{5:2}} I would need the help of\nmy sisters' powers...",
+      "tr": "{{4:1:0ACD}}Bu kıyafetle şu an bir şey yapamam.{{5:2}}\nKız kardeşlerimin gücüne ihtiyacım var..."
+    },
+    {
+      "label": "Talk36",
+      "en": "{{4:1:0ACD}}Please don't ask the impossible of me.{{5:2}}\nIf my sisters were released, things might\nbe different, but...",
+      "tr": "{{4:1:0ACD}}Lütfen benden imkansızı isteme.{{5:2}}\nKız kardeşlerim özgür kalsaydı işler\ndeğişirdi ama..."
+    },
+    {
+      "label": "Talk37",
+      "en": "{{4:1:0ACD}}That item... {{5:2}}Right now I can't do anything\nwith it.{{5:2}} I could probably enhance it once\nmy sisters regain their powers.",
+      "tr": "{{4:1:0ACD}}O eşya... {{5:2}}Şu an onunla bir şey\nyapamam.{{5:2}} Kız kardeşlerim güçlerine\nkavuşunca güçlendirebilirim belki."
+    },
+    {
+      "label": "Talk38",
+      "en": "{{4:1:0ACD}}I'm sorry, but...{{5:1}}to enhance that clothing\nitem, I'd need the aid of my sisters'\npowers...",
+      "tr": "{{4:1:0ACD}}Üzgünüm ama...{{5:1}} bu kıyafeti\ngüçlendirmek için kız kardeşlerimin\ngücüne ihtiyacım var..."
+    },
+    {
+      "label": "Talk39",
+      "en": "{{4:1:11CD}}Hrm? It seems like you don't have\nenough materials...",
+      "tr": "{{4:1:11CD}}Hım? Yeterli malzemen yok gibi..."
+    },
+    {
+      "label": "Talk40",
+      "en": "{{4:1:11CD}}Oh... {{5:0}}If you don't have the materials,\nI can't enhance it.",
+      "tr": "{{4:1:11CD}}Ah... {{5:0}}Malzemen yoksa bunu\ngüçlendiremem."
+    },
+    {
+      "label": "Talk41",
+      "en": "{{4:1:11CD}}It's unfortunate, but you don't have \nenough materials.{{5:2}} How about trying\nsomething else?",
+      "tr": "{{4:1:11CD}}Ne yazık ki yeterli malzemen yok.{{5:2}}\nBaşka bir şey denemeye ne dersin?"
+    },
+    {
+      "label": "Talk42",
+      "en": "{{4:1:11CD}}Huh... You don't have enough materials!{{5:2}}\nWhy not try another clothing item?",
+      "tr": "{{4:1:11CD}}Ha... Yeterli malzemen yok!{{5:2}}\nNeden başka bir kıyafet seçmiyorsun?"
+    },
+    {
+      "label": "Talk43",
+      "en": "What now? {{5:0}}Are you being modest?{{5:2}}\nWe can try a different clothing item\nif you'd like.",
+      "tr": "Ne oldu? {{5:0}}Utandın mı yoksa?{{5:2}}\nİstersen başka bir kıyafet deneyebiliriz."
+    },
+    {
+      "label": "Talk44",
+      "en": "All right. {{5:0}}Take your time.",
+      "tr": "Pekala. {{5:0}}Acele etme."
+    },
+    {
+      "label": "Talk45",
+      "en": "You made a mistake?{{5:2}} I guess it happens\nfrom time to time...",
+      "tr": "Yanlış mı seçtin?{{5:2}} Olur böyle şeyler\narada..."
+    },
+    {
+      "label": "Talk46",
+      "en": "OK. {{5:0}}Go ahead and choose again.",
+      "tr": "Tamam. {{5:0}}Hadi tekrar seç."
+    },
+    {
+      "label": "Talk47",
+      "en": "{{3:1:0613}}Hmm? What's this...{{5:1}} You don't have any\nclothing that I can enhance?{{5:0}}\nReally?\nLet's take a look, just to be sure.{{1:4:040005000001}}",
+      "tr": "{{3:1:0613}}Hım? Bu da ne...{{5:1}} Güçlendirebileceğim\nhiç kıyafetin yok mu?{{5:0}} Sahi mi?\nEmin olmak için bir bakalım.{{1:4:040005000001}}"
+    },
+    {
+      "label": "Talk48",
+      "en": "Please come back here once you get\nsome clothes or materials...{{5:0}}or once\nyou've restored the power of my sisters.",
+      "tr": "Biraz kıyafet ya da malzeme bulunca...{{5:0}}\nveya kız kardeşlerimin gücünü geri\nkazandırınca yine gel lütfen."
+    },
+    {
+      "label": "Talk49",
+      "en": "Please return to me if you get some\nstrong new clothes or materials.",
+      "tr": "Yeni sağlam kıyafetler ya da malzemeler\nbulursan bana dön lütfen."
+    },
+    {
+      "label": "Talk50",
+      "en": "{{3:1:0700}}All finished!{{5:0}}\nJust a bit stronger now...{{5:1}} Oh...\n\nYou've heard about set bonuses, right?{{5:1}}\nHow a set of clothes that have all been\nenhanced twice could have a bonus?\nBut only if you wear the whole set!{{5:2}}\nWell, and not all sets have a bonus...",
+      "tr": "{{3:1:0700}}Tamamdır!{{5:0}}\nArtık biraz daha sağlam...{{5:1}} Ah...\n\nSet bonuslarını duymuşsundur, değil mi?{{5:1}}\nBir setin tüm parçalarını iki kez\ngüçlendirince özel bir bonus verebilir!\nTabii sadece tüm seti giyersen!{{5:2}}\nGerçi her setin de bonusu olmuyor..."
+    },
+    {
+      "label": "Revival01",
+      "en": "{{4:1:20CD}}{{0:2:7D00}}HAHHHHH...{{0:2:6400}}",
+      "tr": "{{4:1:20CD}}{{0:2:7D00}}HAHHHHH...{{0:2:6400}}"
+    },
+    {
+      "label": "Revival02",
+      "en": "{{4:1:02CD}}Oh, what a feeling!{{5:1}} That first breath of\nfresh air after an eternity of decay...{{5:1}}\nIt's just so intoxicating!",
+      "tr": "{{4:1:02CD}}Ah, ne harika bir his!{{5:1}} Çürüyüp geçen\nbir sonsuzluktan sonra o ilk taze nefes...{{5:1}}\nİnsanı başından alıyor!"
+    },
+    {
+      "label": "Revival03",
+      "en": "Thanks to you,{{5:0}} I've been returned to my\nformer glory.\n\nAnd as they say—{{5:1}}one good turn deserves\nanother.{{5:1}} I can help you,{{5:2}} boy.\n\nAllow me to {{0:3:0000}}enhance {{0:3:FFFF}}your {{0:3:0000}}clothing{{0:3:FFFF}}.{{5:0}}\nIt's the least I can do, but I will need\nthe necessary {{0:3:0000}}materials{{0:3:FFFF}}...",
+      "tr": "Sayende{{5:0}} eski ihtişamıma kavuştum.\n\n\nDerler ya,{{5:1}} iyiliğe iyilikle karşılık\nverilir.{{5:1}} Sana yardım edebilirim,{{5:2}}\ndelikanlı.\nİzin ver {{0:3:0000}}kıyafetlerini{{0:3:FFFF}} {{0:3:0000}}güçlendireyim{{0:3:FFFF}}.{{5:0}}\nYapabileceğim en az şey bu, ama gerekli\n{{0:3:0000}}malzemelere{{0:3:FFFF}} ihtiyacım olacak..."
+    }
+  ]
+}

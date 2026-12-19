@@ -1,0 +1,50 @@
+{
+  "file": "EventFlowMsg/NakedIsland.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "To you who has traveled to this island...\n\n\nI present you with a challenge. In your\ntravels, you've relied on the equipment\nyou've found along the way.\nHere, you must cast this equipment\naside and face this trial with only your\nwits and whatever you can scavenge.",
+      "tr": "Bu adaya dek yolculuk eden sana...\n\n\nBir imtihan sunuyorum. Yolculukların\nboyunca hep yol üstünde bulduğun\nteçhizatlara bel bağladın.\nBurada ise tüm teçhizatını bir kenara\nbırakmalı; bu sınavla yalnızca aklın ve\netraftan toplayabildiklerinle yüzleşmelisin."
+    },
+    {
+      "label": "talk05",
+      "en": "Offer up the orbs to the three altars on\nthis island. Only then will I acknowledge\nyour skill and return your items.",
+      "tr": "Küreleri bu adadaki üç sunağa sun.\nAncak o zaman hünerini kabul edip\neşyalarını sana geri vereceğim."
+    },
+    {
+      "label": "talk01",
+      "en": "You've done well to complete the trial.\nI will now return your things, as\nI promised.",
+      "tr": "İmtihanı başarıyla tamamladın.\nSöz verdiğim gibi eşyalarını şimdi\nsana geri veriyorum."
+    },
+    {
+      "label": "talk06",
+      "en": "Come, enter the shrine.",
+      "tr": "Gel, tapınağa gir."
+    },
+    {
+      "label": "talk02",
+      "en": "Give up on the challenge?{{1:4:000001000001}}",
+      "tr": "İmtihandan vazgeçiyor musun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk03",
+      "en": "That's it, then?\n\n\nVery well. I shall return your equipment\nto you. Visit the island again should you\nwish to prove yourself.",
+      "tr": "Bu kadar mı yani?\n\n\nPekala. Teçhizatını sana geri vereceğim.\nKendini kanıtlamak istersen adayı\nyeniden ziyaret et."
+    },
+    {
+      "label": "talk04",
+      "en": "Where are you going? If you intend to\novercome my challenge, you should\nreturn to the island.",
+      "tr": "Nereye gidiyorsun? İmtihanımın\nüstesinden gelmeye niyetliysen adaya\ngeri dönmelisin."
+    },
+    {
+      "label": "0000",
+      "en": "I give up.",
+      "tr": "Pes ediyorum."
+    },
+    {
+      "label": "0001",
+      "en": "Never!",
+      "tr": "Asla!"
+    }
+  ]
+}

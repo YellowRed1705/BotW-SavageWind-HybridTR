@@ -1,0 +1,85 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_001.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:030C}}Gosh... Thanks for the save. {{3:1:0101}}I{{5:0}} ought to\nreward you, huh? Will this do?",
+      "tr": "{{3:1:030C}}Vay canına... Kurtardığın için sağ ol.\n{{3:1:0101}}Sana{{5:0}} bir ödül vermeliyim, değil mi?\nBu işini görür mü?"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:030C}}Whew. I was nervous for a minute there!\n{{3:1:0101}}Thanks for the help!",
+      "tr": "{{3:1:030C}}Oh be. Bir an çok korktum!\n{{3:1:0101}}Yardımın için teşekkürler!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}Thanks for saving my hide! You deserve\nthis more than the guy I was taking it to.",
+      "tr": "{{3:1:010B}}Canımı kurtardığın için sağ ol! Bunu\ngötüreceğim adamdan çok sen hak\nediyorsun."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}Wow, thanks.{{5:0}} I might've been that thing's\nstew without you. {{5:1}}Hmm, what do I have\nto give you in return? {{5:0}}How's this?",
+      "tr": "{{3:1:010B}}Vay, teşekkürler.{{5:0}} Sen olmasan o şeye\nyem olacaktım. {{5:1}}Hmm, karşılığında ne\nverebilirim ki? {{5:0}}Buna ne dersin?"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}I don't know where you came from, but\nthank goodness you did! This seems like\nsuch a paltry gift, but it's what I've got.",
+      "tr": "{{3:1:0700}}Nereden çıktın bilmem ama iyi ki\ngeldin! Küçük bir hediye gibi duruyor\nama elimde bu var."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0700}}I don't even want to think about where\nI'd be if you hadn't shown up! This is\nthe least I can do in return.",
+      "tr": "{{3:1:0700}}Sen gelmesen halim ne olurdu düşünmek\nbile istemiyorum! Karşılığında en az\nbunu yapabilirim."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0B0C}}Ughhh, my aching head... Why did I think\nit was a good idea to take this road?",
+      "tr": "{{3:1:0B0C}}Ahh, başım çatlıyor... Bu yoldan\ngitmenin iyi fikir olduğunu nereden\nçıkardım ki?"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0800}}Oh, look who's here! {{5:0}}The guy who stood\naround and watched me get beat up!{{5:2}}\nA little help next time maybe?!",
+      "tr": "{{3:1:0800}}Aa, bakın kim buradaymış! {{5:0}}Dayak\nyememi kenardan izleyen adam!{{5:2}}\nBir dahaki sefere yardım etsen mi?!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Stupid monsters... Now what do I do?",
+      "tr": "{{3:1:032A}}Aptal canavarlar... Şimdi ne yapacağım?"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Figures there'd be monsters hanging\naround the exact day I come out to look\nat the river.",
+      "tr": "{{3:1:032A}}Tam da nehri izlemeye çıktığım gün\ncanavarların burada dolanacağı tuttu."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0916}}It's a Guardian!",
+      "tr": "{{3:1:0916}}Bu bir Muhafız!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0900}}Typical. {{5:0}}Just typical. {{5:1}}I try to have a day\nout, just watching the river go by, and\nnow... {{5:0}}Ugh. I'm going back to the stable.",
+      "tr": "{{3:1:0900}}Klasik. {{5:0}}Tam benim şansım. {{5:1}}Nehri\nizleyip biraz kafa dinleyeyim dedim,\nolana bak... {{5:0}}Of. Ahıra dönüyorum."
+    },
+    {
+      "label": "After01",
+      "en": "{{3:1:0900}}Saved again... {{5:0}}Am I so wrong for just\nwanting to sit by the river?{{5:0}} It's getting\nso I can't even take a walk anymore.\nThat's life these days, I guess.{{5:1}} Whatever.{{5:0}}\nI'm going back to the stable.",
+      "tr": "{{3:1:0900}}Yine kurtarıldım... {{5:0}}Nehir kenarında\noturmak istemek suç mu?{{5:0}} Artık\nyürüyüşe bile çıkamıyoruz.\nDevir böyle demek ki.{{5:1}} Neyse.{{5:0}}\nAhıra dönüyorum."
+    },
+    {
+      "label": "After02",
+      "en": "{{3:1:0112}}I feel less anxious with you around.{{5:0}}\nThanks.{{0:4}}I hear 100 years ago, there weren't so\nmany monsters.{{5:0}} A lady could actually go\nfor a walk alone if she wanted.\nI can't even picture it now.",
+      "tr": "{{3:1:0112}}Sen buradayken içim daha rahat.{{5:0}}\nTeşekkürler.{{0:4}}Duyduğuma göre 100 yıl önce bu kadar\ncanavar yokmuş.{{5:0}} Bir kadın isterse\ntek başına yürüyüşe çıkabilirmiş.\nŞimdi hayal bile edemiyorum."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0004}}I like watching the river flow by.{{5:0}}\nIs that such a crime?{{0:4}}Seeing the water stream so peacefully\nmakes it hard to believe the Great\nCalamity really happened.\n{{3:1:030C}}Then monsters attack out of nowhere,\nand I think—oh, right.{{5:1}} Time to head back\nto the stables!\nUgh... Whatever.",
+      "tr": "{{3:1:0004}}Nehrin akışını izlemeyi seviyorum.{{5:0}}\nBu kadar mı büyük suç?{{0:4}}Suyun o huzurlu akışını görünce Büyük\nFelaket'in gerçekten yaşandığına\ninanmak zor geliyor.\n{{3:1:030C}}Sonra birden canavarlar saldırıyor da\nayılıyorum.{{5:1}} Ahıra dönme vakti!\nOf... Neyse."
+    },
+    {
+      "label": "Near00",
+      "en": "I have the worst luck...",
+      "tr": "Bende ne şans var..."
+    }
+  ]
+}

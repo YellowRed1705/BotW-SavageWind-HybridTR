@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_goron001.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "A regular bed.",
+      "tr": "Normal yatak."
+    },
+    {
+      "label": "0001",
+      "en": "A bed and massage.",
+      "tr": "Yatak ve masaj."
+    },
+    {
+      "label": "0002",
+      "en": "No, thanks.",
+      "tr": "Hayır, sağ ol."
+    },
+    {
+      "label": "0003",
+      "en": "Until morning.",
+      "tr": "Sabaha kadar."
+    },
+    {
+      "label": "0004",
+      "en": "Until noon.",
+      "tr": "Öğlene kadar."
+    },
+    {
+      "label": "0005",
+      "en": "Until night.",
+      "tr": "Geceye kadar."
+    },
+    {
+      "label": "0006",
+      "en": "I changed my mind.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0007",
+      "en": "A massage?",
+      "tr": "Masaj mı?"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0100}}A regular bed will cost ya {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{5:1}}\nIf ya wanna throw in a Goron massage,\nthat'll run ya {{0:3:0000}}80 rupees{{0:3:FFFF}}.{{1:6:00000100070002000003}}",
+      "tr": "{{3:1:0100}}Normal bir yatak {{0:3:0000}}20 rupi{{0:3:FFFF}} tutar.{{5:1}}\nİşin içine Goron masajı da katmak\nistersen {{0:3:0000}}80 rupi{{0:3:FFFF}} olur.{{1:6:00000100070002000003}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{0:2:7D00}}{{3:1:0004}}Don't overwork yourself!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0004}}Kendini fazla yorma!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B0C}}Hey, buddy... {{5:0}}You're, uh, low on funds.{{5:1}}\nI can't let ya stay unless ya pay.",
+      "tr": "{{3:1:0B0C}}Hey ahbap... {{5:0}}Şey, paran biraz suyunu\nçekmiş.{{5:1}} Ödeme yapmazsan seni misafir\nedemem."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0104}}How long do ya wanna sleep\non the regular bed?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0104}}Normal yatakta ne zamana kadar uyumak\nistersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0104}}A room and a massage, got it.\nHow long do ya wanna rest for?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0104}}Oda ve masaj, anlaşıldı.\nNe zamana kadar dinlenmek istersin?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0709}}All right! Sleep well!",
+      "tr": "{{3:1:0709}}Pekala! İyi uykular!"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0700}}Go ahead and lay down on the rock bed.\nTime to loosen up those tiny muscles!",
+      "tr": "{{3:1:0700}}Geç bakalım kaya yatağa uzan.\nŞu minik kasları gevşetme vakti!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Good mornin'!{{0:2:6400}}",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}Günaydın!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0100}}Did ya sleep well? Of course ya did!{{5:2}}\nTake care, brother!",
+      "tr": "{{3:1:0100}}İyi uyudun mu? Uyudun tabii!{{5:2}}\nKendine iyi bak kardeşim!"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0100}}How was the massage? Amazing, right?{{5:1}}\nTake care, brother!",
+      "tr": "{{3:1:0100}}Masaj nasıldı? Harikaydı değil mi?{{5:1}}\nKendine iyi bak kardeşim!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0100}}{{0:2:7D00}}Well, well...{{0:2:6400}}",
+      "tr": "{{3:1:0100}}{{0:2:7D00}}Vay, vay...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{0:2:7D00}}{{3:1:0100}}You must be sooo tired, buddy!\nRunnin' around at this hour!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0100}}Çoook yorulmuş olmalısın ahbap!\nBu saatte koşturup duruyorsun!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0414}}New to the art of Goron massage,\nI take it? That's OK. First time for\neverything, as they say.\n{{3:1:0000}}A Goron-style massage is done on top of\na hard rock bed. {{5:0}}Pressure is applied to\nyour body to squeeeeze the tension out.\n{{3:1:0700}}But I'll tell ya, it doesn't hurt one bit.{{5:0}}\nMostly.{{5:0}} Honestly, I doze off sometimes!\n\nWhen it's all over, you'll sleep like a\nrock and feel great when ya wake up.{{5:2}}\nYou'll be all limber and full of energy!",
+      "tr": "{{3:1:0414}}Goron masajı sanatına yabancısın galiba?\nSorun değil. Her şeyin bir ilki vardır\nderler.\n{{3:1:0000}}Goron usulü masaj sert bir kaya yatağın\nüstünde yapılır. {{5:0}}Gerginliği söküüüp atmak\niçin vücuduna baskı uygulanır.\n{{3:1:0700}}Ama sana söyleyeyim, zerre kadar acıtmaz.{{5:0}}\nÇoğunlukla.{{5:0}} Doğrusu bazen içim geçiyor!\n\nHer şey bittiğinde kaya gibi uyursun ve\nuyandığında harika hissedersin.{{5:2}}\nPamuk gibi esnek ve enerji dolu olursun!"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0000}}Hey, buddy. Have ya heard?\n\n\n{{0:3:0200}}Rudania {{0:3:FFFF}}has stopped stirrin' up trouble,{{5:0}}\nand the {{0:3:0200}}magma bombs {{0:3:FFFF}}have stopped too!\n\nOf course, I don't go outside,\nso it makes no difference to me.\n\n{{3:1:0700}}Anyhoo... {{5:0}}Time to get back to business!",
+      "tr": "{{3:1:0000}}Hey ahbap. Duydun mu?\n\n\n{{0:3:0200}}Rudania {{0:3:FFFF}}ortalığı karıştırmayı bıraktı,{{5:0}}\n{{0:3:0200}}magma bombaları {{0:3:FFFF}}da kesildi!\n\nTabii ben dışarı çıkmadığım için benim\naçısından pek bir farkı yok.\n\n{{3:1:0700}}Her neyse... {{5:0}}İşe dönme vakti!"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0003}}{{0:2:7D00}}Hey!{{0:2:6400}}",
+      "tr": "{{3:1:0003}}{{0:2:7D00}}Hey!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0103}}{{0:2:7D00}}Hey, Volcon!{{5:2}} We got a customer!{{0:2:6400}}",
+      "tr": "{{3:1:0103}}{{0:2:7D00}}Hey, Volcon!{{5:2}} Müşterimiz var!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk17",
+      "en": "{{3:1:0700}}How was the massage? Amazing, right?{{5:0}}\nTake care, brother!",
+      "tr": "{{3:1:0700}}Masaj nasıldı? Harikaydı değil mi?{{5:0}}\nKendine iyi bak kardeşim!"
+    }
+  ]
+}

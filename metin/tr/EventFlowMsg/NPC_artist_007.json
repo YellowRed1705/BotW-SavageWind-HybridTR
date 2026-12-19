@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_007.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B00}}What a magnificent view...{{5:1}} Makes it easy\nto understand how someone could desire\nto live among the horses.",
+      "tr": "{{3:1:0B00}}Ne muhteşem bir manzara...{{5:1}} İnsanların\nneden atların arasında yaşamak\nistediğini anlamak hiç zor değil."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Hmm...{{5:0}} Ah, these {{0:3:0000}}two tiny stone statues{{0:3:FFFF}}\ndepicted here...{{5:1}}and that faint view of the\n{{0:3:0200}}Bridge of Hylia{{0:3:FFFF}} in the distance...\n{{3:1:0001}}From this angle, {{5:1}}I think perhaps this is\nthe northeast shore of {{0:3:0200}}Lake Hylia{{0:3:FFFF}}.\n\nPossibly {{0:3:0200}}Scout's Hill{{0:3:FFFF}} or perhaps a\nlittle further east of there.",
+      "tr": "{{3:1:0B04}}Hım...{{5:0}} Ah, buradaki şu {{0:3:0000}}iki küçük taş\nheykel{{0:3:FFFF}}...{{5:1}} ve uzakta hayal meyal seçilen\n{{0:3:0200}}Hylia Köprüsü{{0:3:FFFF}}...\n{{3:1:0001}}Bu açıdan bakınca {{5:1}}burası {{0:3:0200}}Hylia Gölü'nün{{0:3:FFFF}}\nkuzeydoğu kıyısı gibi duruyor.\n\nBelki {{0:3:0200}}Gözcü Tepesi{{0:3:FFFF}}, ya da onun\nbiraz daha doğusudur."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B00}}That's all I know, I'm afraid...{{5:1}}\nSorry, but you'll have to follow your\nown feet if you want to find it.\nBut these statues...{{5:1}} They look like a\nhusband and wife embracing. Such a\nsimple yet charming sight.",
+      "tr": "{{3:1:0B00}}Korkarım bildiğim bu kadar...{{5:1}}\nKusura bakma, orayı bulmak için kendi\nayaklarına güvenmen gerekecek.\nAma şu heykeller...{{5:1}} Birbirine sarılan\nbir karı kocaya benziyorlar. Ne sade\nama ne hoş bir görüntü."
+    }
+  ]
+}

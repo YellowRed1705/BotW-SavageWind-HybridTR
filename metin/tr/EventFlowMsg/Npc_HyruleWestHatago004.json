@@ -1,0 +1,45 @@
+{
+  "file": "EventFlowMsg/Npc_HyruleWestHatago004.msbt",
+  "entries": [
+    {
+      "label": "talk-Orak00",
+      "en": "{{3:1:0000}}Using your {{0:3:0000}}picture{{0:3:FFFF}}, I can test my theory\nthat {{0:3:0000}}leviathans{{0:3:FFFF}} went extinct due to a\ncataclysmic volcanic eruption!",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Resmini{{0:3:FFFF}} kullanarak, {{0:3:0000}}leviathanların{{0:3:FFFF}}\nyıkıcı bir yanardağ patlaması yüzünden\nyok olduğu teorimi sınayabilirim!"
+    },
+    {
+      "label": "talk-Orak01",
+      "en": "{{3:1:0021}}Zzz...{{5:1}}\nSo hot...{{5:1}}\nZzz...",
+      "tr": "{{3:1:0021}}Zzz...{{5:1}}\nÇok sıcak...{{5:1}}\nZzz..."
+    },
+    {
+      "label": "talk-Orak02",
+      "en": "{{3:1:0000}}On days like this, my brothers and I stay\ninside and talk about {{0:3:0000}}leviathans{{0:3:FFFF}}!{{0:2:5000}}\n\n{{3:1:0723}}{{0:3:0300}}It also gives me a chance to talk to Zumi.{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Böyle günlerde kardeşlerimle içeride\nkalıp {{0:3:0000}}leviathanlar{{0:3:FFFF}} hakkında\nkonuşuruz!{{0:2:5000}}\n{{3:1:0723}}{{0:3:0300}}Hem Zumi ile konuşmak için de fırsat\noluyor.{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk-Orak03",
+      "en": "{{3:1:030C}}What nasty weather...",
+      "tr": "{{3:1:030C}}Ne berbat bir hava..."
+    },
+    {
+      "label": "LookPicture",
+      "en": "{{3:1:010B}}This is...{{5:1}}wonderful! {{5:0}}You drew this?!\n\n\n{{3:1:0001}}With this, I'll finally be able to prove that\nthe {{0:3:0000}}leviathans{{0:3:FFFF}} went extinct as a result\nof a massive volcanic eruption!",
+      "tr": "{{3:1:010B}}Bu...{{5:1}} muhteşem!{{5:0}} Bunu sen mi çizdin?!\n\n\n{{3:1:0001}}Bununla nihayet {{0:3:0000}}leviathanların{{0:3:FFFF}}\ndevasa bir yanardağ patlaması sonucu\nyok olduğunu kanıtlayabileceğim!"
+    },
+    {
+      "label": "talk-Orak05",
+      "en": "{{3:1:0000}}We're in search of skeletons that will tell\nus why the {{0:3:0000}}leviathans {{0:3:FFFF}}went extinct.\n\n{{3:1:0301}}But we haven't found any yet.{{5:1}}\nWe're here at the stable to regroup.",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Leviathanların{{0:3:FFFF}} neden yok olduğunu\nbize anlatacak iskeletler arıyoruz.\n\n{{3:1:0301}}Ama henüz hiçbirini bulamadık.{{5:1}}\nToparlanmak için ahırdayız."
+    },
+    {
+      "label": "talk-Orak06",
+      "en": "{{3:1:0021}}Zzz...{{5:1}}zzz...",
+      "tr": "{{3:1:0021}}Zzz...{{5:1}} zzz..."
+    },
+    {
+      "label": "talk-Orak07",
+      "en": "{{3:1:0500}}Hmm... What kind of event could have\ncaused the {{0:3:0000}}leviathans{{0:3:FFFF}} to go extinct?{{5:1}}",
+      "tr": "{{3:1:0500}}Hmm... {{0:3:0000}}Leviathanların{{0:3:FFFF}} soyunun\ntükenmesine nasıl bir olay sebep olmuş\nolabilir?{{5:1}}"
+    }
+  ]
+}

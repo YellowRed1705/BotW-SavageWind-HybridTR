@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Kakariko_Ch_005.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0000}}When's food?! I'm BORED!{{1:4:040005000001}}",
+      "tr": "{{3:1:0000}}Yemek ne zamaaan?! Çok SIKILDIM!{{1:4:040005000001}}"
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0700}}{{0:2:7D00}}YAAAY!{{0:2:6400}}\nWhat'll it be?\nWhat'll it be?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}YAŞASIIIN!{{0:2:6400}}\nNe oynayacağız?\nNe oynayacağız?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Hide-and-seek!",
+      "tr": "Saklambaç!"
+    },
+    {
+      "label": "0001",
+      "en": "Tag!",
+      "tr": "Elim sende!"
+    },
+    {
+      "label": "0002",
+      "en": "I can't play right now.",
+      "tr": "Şimdi oynayamam."
+    },
+    {
+      "label": "0004",
+      "en": "Wanna play?",
+      "tr": "Oyun oynayalım mı?"
+    },
+    {
+      "label": "0005",
+      "en": "See ya later.",
+      "tr": "Sonra görüşürüz."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0700}}{{0:2:7D00}}YAAAAY!{{5:0}}{{0:2:6400}}\n\n\n{{3:1:0000}}I'll go hiiiide!\n\n\nBut I've gotta go home to Sis\nwhen it's dinnertime, OK?",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}YAŞASIIIIN!{{5:0}}{{0:2:6400}}\n\n\n{{3:1:0000}}Ben saklanmaya gidiyoruuum!\n\n\nAma yemek vakti gelince ablamın yanına\neve dönmem lazım, tamam mı?"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:0700}}{{0:2:7D00}}YAAAAY!{{0:2:6400}}\n\n\n{{3:1:0000}}I'll start running!\n\n\nBut I've gotta go home to Sis\nwhen it's dinnertime, OK?",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}YAŞASIIIIN!{{0:2:6400}}\n\n\n{{3:1:0000}}Kaçmaya başlıyorum!\n\n\nAma yemek vakti gelince ablamın yanına\neve dönmem lazım, tamam mı?"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Boo! You found me!\n\n\n{{3:1:0700}}{{0:2:7D00}}THAT WAS SO FUN, THOUGH!{{0:2:6400}}\n\n\nThis is my secret treasure...\nBut here, you can have it!",
+      "tr": "{{3:1:0000}}Üf ya! Beni buldun!\n\n\n{{3:1:0700}}{{0:2:7D00}}AMA ÇOK EĞLENCELİYDİ!{{0:2:6400}}\n\n\nBu benim gizli hazinem...\nAma al bakalım, senin olsun!"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0900}}But...I'm bored...",
+      "tr": "{{3:1:0900}}Ama... canım sıkılıyor..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0413}}Huh? {{5:2}}Your pockets are all filled up!\n\n\n{{3:1:0900}}Now I can't give you my\nsalty crunchers...",
+      "tr": "{{3:1:0413}}Hı? {{5:2}}Ceplerin ağzına kadar dolu!\n\n\n{{3:1:0900}}Şimdi sana tuzlu kıtırlarımı\nveremeyeceğim..."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}Did you make room?\n\n\n{{3:1:0700}}Yay! Now I can give you my\nsalty crunchers!",
+      "tr": "{{3:1:0000}}Yer açtın mı?\n\n\n{{3:1:0700}}Yaşasın! Artık sana tuzlu kıtırlarımı\nverebilirim!"
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0700}}Come play with me again sometime!",
+      "tr": "{{3:1:0700}}Yine gel, beraber oynayalım!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0900}}Boo! You caught me!\n\n\n{{3:1:0700}}{{0:2:7D00}}THAT WAS SO FUN THOUGH!{{0:2:6400}}\n\n\nThis is my secret treasure...\nBut here, you can have it!",
+      "tr": "{{3:1:0900}}Üf ya! Beni yakaladın!\n\n\n{{3:1:0700}}{{0:2:7D00}}AMA ÇOK EĞLENCELİYDİ!{{0:2:6400}}\n\n\nBu benim gizli hazinem...\nAma al bakalım, senin olsun!"
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0700}}Crunchy crunchables!",
+      "tr": "{{3:1:0700}}Kıtır kıtır kıtırlar!"
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0413}}Huh?{{5:2}} You're outta room?\n\n\n{{3:1:0900}}But that means...I can't give you\nmy salty crunchers...",
+      "tr": "{{3:1:0413}}Hı?{{5:2}} Hiç yerin kalmadı mı?\n\n\n{{3:1:0900}}Ama o zaman... sana tuzlu kıtırlarımı\nveremem ki..."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0700}}Here, you can have this shiny thing!",
+      "tr": "{{3:1:0700}}Al bakalım, bu parlak şey senin olsun!"
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0413}}Huh? {{5:2}}Your pouch is full?\n\n\n{{3:1:0900}}But now I can't give you my treasure!",
+      "tr": "{{3:1:0413}}Hı? {{5:2}}Çantan dolu mu?\n\n\n{{3:1:0900}}Ama şimdi sana hazinemi veremem ki!"
+    },
+    {
+      "label": "Near00",
+      "en": "Run, run!",
+      "tr": "Koş, koş!"
+    },
+    {
+      "label": "Near01_kakekko",
+      "en": "Run, run!",
+      "tr": "Koş, koş!"
+    },
+    {
+      "label": "Near01_kakurenbo",
+      "en": "I'ma hide!",
+      "tr": "Saklanıyoruuum!"
+    }
+  ]
+}

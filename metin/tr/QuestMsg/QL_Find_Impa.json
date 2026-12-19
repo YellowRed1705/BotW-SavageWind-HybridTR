@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Find_Impa.msbt",
+  "entries": [
+    {
+      "label": "QL_Find_Impa_Name",
+      "en": "Seek Out Impa",
+      "tr": "Impa'yı Bul"
+    },
+    {
+      "label": "QL_Find_Impa_Desc",
+      "en": "You were tasked with going to Kakariko Village\nto speak with {{0:3:0000}}Impa{{0:3:FFFF}}, who will give you more\ndetails on your quest.\n\nDescend from the Great Plateau and head\neast beyond the Dueling Peaks, then follow\nthe road to the north. The blinking dot on your\nSheikah Slate's map will guide the way.",
+      "tr": "Görevinle ilgili daha fazla ayrıntı almak için\nKakariko Köyü'ne gidip {{0:3:0000}}Impa{{0:3:FFFF}} ile konuşman\ngerekiyor.\n\nBüyük Plato'dan in, Düello Zirveleri'ni aşıp\ndoğuya doğru ilerle, ardından kuzeye giden yolu\ntakip et. Sheikah Tabletinin haritasındaki yanıp\nsönen nokta sana yol gösterecek."
+    },
+    {
+      "label": "QL_Find_Impa_Finish",
+      "en": "Impa, the chief of Kakariko Village, relayed the\ntale of what happened 100 years ago, as well\nas the mission entrusted to you by Princess\nZelda to {{0:3:0000}}free the four Divine Beasts{{0:3:FFFF}}.\n\nBut first, it seems that your Sheikah Slate\nis incomplete. Having it fixed at the\nHateno Ancient Tech Lab in {{0:3:0000}}Hateno Village{{0:3:FFFF}}\nmay provide more clues to your mission.",
+      "tr": "Kakariko Köyü'nün lideri Impa, 100 yıl önce\nyaşananları ve Prenses Zelda'nın sana emanet\nettiği {{0:3:0000}}dört İlahi Canavar'ı kurtarma{{0:3:FFFF}} görevini\nanlattı.\n\nAncak önce Sheikah Tabletinin eksik olduğu\nanlaşıldı. Onu {{0:3:0000}}Hateno Köyü'ndeki{{0:3:FFFF}} Hateno\nKadim Teknoloji Laboratuvarı'nda onartmak,\ngörevinle ilgili yeni ipuçları verebilir."
+    }
+  ]
+}

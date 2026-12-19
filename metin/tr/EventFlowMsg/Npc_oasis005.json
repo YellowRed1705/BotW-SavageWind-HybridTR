@@ -1,0 +1,200 @@
+{
+  "file": "EventFlowMsg/Npc_oasis005.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.\n\n\nElsewhere it might be sav'otta or\nsav'aaq, but here it's always sav'saaba.{{1:5:0600070008000002}}",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.\n\n\nDışarıda sav'otta ya da sav'aaq olabilir\nama burada saat hep sav'saaba'dır.{{1:5:0600070008000002}}"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0004}}The bright light of the sun doesn't agree\nwith me. I haven't paid my respects to\nit for many years...{{1:5:0600070008000002}}",
+      "tr": "{{3:1:0004}}Parlak güneş ışığı bana hiç yaramaz.\nYıllardır güneşe yüzümü dönmedim...{{1:5:0600070008000002}}"
+    },
+    {
+      "label": "0006",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0007",
+      "en": "Buy from me!",
+      "tr": "Benden bir şey al!"
+    },
+    {
+      "label": "0008",
+      "en": "I should be going.",
+      "tr": "Gitsem iyi olur."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0004}}This is the {{0:3:0200}}Gerudo Secret Club{{0:3:FFFF}},\nor {{0:3:0200}}GSC{{0:3:FFFF}} for short.\n\nThis is the only shop in Gerudo Town\nwhere someone could buy clothes meant\nfor a voe to wear.\nDespite it being illegal to sell voe\nclothing in this town, there is a high\ndemand for such things.\n{{3:1:0109}}I've never seen a voe disguise\nhimself as a vai like you have,\nthough...",
+      "tr": "{{3:1:0004}}Burası {{0:3:0200}}Gerudo Gizli Kulübü{{0:3:FFFF}},\nkısaca {{0:3:0200}}GSC{{0:3:FFFF}}.\n\nGerudo Kasabası'nda bir voe'nun giymesi\niçin kıyafet alabileceğin tek dükkan\nburasıdır.\nBu kasabada voe kıyafeti satmak yasak\nolsa da böyle şeylere talep çok yüksek.\n\n{{3:1:0109}}Yine de senin gibi vai kılığına giren\nbir voe daha önce hiç görmemiştim..."
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0109}}Haha, don't worry...{{5:0}} Your secret is safe\nwith me.",
+      "tr": "{{3:1:0109}}Haha, merak etme...{{5:0}} Sırrın bende\ngüvende."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0109}}We each have something to hide, I\nsuppose. Let's ignore that and move on\nto business.{{1:5:0600070008000002}}",
+      "tr": "{{3:1:0109}}İkimizin de saklayacak bir şeyi var\nsanırım. Bunu görmezden gelip işimize\nbakalım.{{1:5:0600070008000002}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0004}}Have you ever noticed how the darker it\nis, the more beautiful the light becomes?\nIsn't it great, young voe? Er, young vai?",
+      "tr": "{{3:1:0004}}Ortam ne kadar karanlıksa ışığın o kadar\ngüzelleştiğini hiç fark ettin mi?\nHarika değil mi, genç voe? Yani, genç vai?"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0004}}Time to go, is it?{{5:2}} I'm not surprised.{{5:0}}\nYou've bought everything I have.",
+      "tr": "{{3:1:0004}}Gitme vakti mi?{{5:2}} Şaşırmadım.{{5:0}}\nElimdeki her şeyi aldın."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0004}}I suppose I could. But I won't be paying\nmore than any other trader would.",
+      "tr": "{{3:1:0004}}Alabilirim elbette. Ama başka herhangi\nbir tüccardan fazlasını ödemem."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0109}}Sarqso.",
+      "tr": "{{3:1:0109}}Sarqso."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0109}}Hahaha...sarqso.\nI'll make sure to restock for you.",
+      "tr": "{{3:1:0109}}Hahaha... sarqso.\nSenin için rafları yenileyeceğim."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:010B}}Sarqso. It's a precious item, so be sure\nto take good care of it.",
+      "tr": "{{3:1:010B}}Sarqso. Değerli bir eşyadır, ona iyi bak."
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:010B}}Sarqso. I recommend pairing it with\nother clothing items from this series.",
+      "tr": "{{3:1:010B}}Sarqso. Bu serinin diğer parçalarıyla\nbirlikte giymeni tavsiye ederim."
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0004}}Oh ho. That's a special one,{{5:1}} made using \n{{0:3:0200}}luminous stone{{0:3:FFFF}}.\n\nIf you're interested, you'll need {{0:3:0000}}to trade\nme the materials{{0:3:FFFF}}. {{5:1}}Oh, and there's a\nhandling fee, too.",
+      "tr": "{{3:1:0004}}Oho. Bu özel bir parça,{{5:1}} {{0:3:0200}}ışıldayan taş{{0:3:FFFF}}\nkullanılarak yapıldı.\n\nİlgileniyorsan {{0:3:0000}}malzemeleri getirmen{{0:3:FFFF}}\ngerekir. {{5:1}}Ha, bir de işçilik ücreti var."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0000}}Though I'd love to pick up something\nrare, if you've got anything like that...",
+      "tr": "{{3:1:0000}}Gerçi elinde nadir bir şey varsa\nmemnuniyetle alırım..."
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{3:1:0000}}For that...{{5:0}}how about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}Onun için...{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0109}}Sarqso.",
+      "tr": "{{3:1:0109}}Sarqso."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0002}}Oh.",
+      "tr": "{{3:1:0002}}Öyle mi."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}I'd be happier if it were something\nmore uncommon...",
+      "tr": "{{3:1:0000}}Daha nadir bir şey olsaydı daha çok\nsevinirdim..."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Well? How many?{{1:5:7C1584157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Ee? Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{3:1:0000}}Right, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, huh...\nThat means it'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}Peki, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane ha...\nO zaman {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0004}}Sorry...{{5:0}} I can't buy that from you.",
+      "tr": "{{3:1:0004}}Üzgünüm...{{5:0}} Onu senden alamam."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0009}}You realize you're still wearing that,\nright? Credit for being creative, but\nyou'll have to take that off yourself.",
+      "tr": "{{3:1:0009}}Onu hala giydiğinin farkındasın,\ndeğil mi? Yaratıcılığına puan veririm\nama önce kendin çıkarman lazım."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "Just one, huh?{{5:0}}\nIn that case, it'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Sadece bir tane mi?{{5:0}}\nO halde {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "Every single one? Well then, that'll\nbe...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Hepsini birden mi? Pekala, o zaman...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_60",
+      "en": "{{3:1:0000}}That'll be {{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupees{{0:3:FFFF}}!{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}{{2:16:2800530068006F0070005F00530065006C006500630074004900740065006D00500072006900630065000000}} rupi{{0:3:FFFF}} eder!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_61",
+      "en": "{{3:1:0002}}...Right.",
+      "tr": "{{3:1:0002}}...Pekala."
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0109}}Heehee, first-class deal. Sarqso.",
+      "tr": "{{3:1:0109}}Hihi, birinci sınıf alışveriş. Sarqso."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:0119}}Pretty good deal, heehee. Sarqso.",
+      "tr": "{{3:1:0119}}Gayet iyi alışveriş, hihi. Sarqso."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:0119}}I was just thinking about how I wanted\none of these. Sarqso.",
+      "tr": "{{3:1:0119}}Ben de tam bundan bir tane istiyordum.\nSarqso."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "Are you finished already?",
+      "tr": "Şimdiden bitti mi?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "Heehee, if it's OK with you, I'd gladly\ntake something off your hands.",
+      "tr": "Hihi, senin için uygunsa memnuniyetle\nbir şeyler alırım."
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I haven't traveled very much, so you'd\nreally help me out by selling me a lot\nof stuff.",
+      "tr": "Pek seyahat etmem, o yüzden bana bol\nbol eşya satarsan çok işime yarar."
+    },
+    {
+      "label": "5500",
+      "en": "Sure!",
+      "tr": "Olur!"
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsi."
+    }
+  ]
+}

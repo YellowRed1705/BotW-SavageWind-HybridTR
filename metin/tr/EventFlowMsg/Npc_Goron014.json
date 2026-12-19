@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/Npc_Goron014.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmph... Hmph...",
+      "tr": "Hıh... Hıh..."
+    },
+    {
+      "label": "near01",
+      "en": "Grumph... Gruhhh...",
+      "tr": "Hrrr... Grrr..."
+    },
+    {
+      "label": "near02",
+      "en": "All right...",
+      "tr": "Pekala..."
+    },
+    {
+      "label": "0000",
+      "en": "I'm a traveler.",
+      "tr": "Gezginim."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Actually...",
+      "tr": "Aslında..."
+    },
+    {
+      "label": "0003",
+      "en": "I said I'm a traveler.",
+      "tr": "Gezginim dedim ya."
+    },
+    {
+      "label": "0004",
+      "en": "Where's Goron City?",
+      "tr": "Goron Şehri nerede?"
+    },
+    {
+      "label": "0005",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0006",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0612}}Hmph...\n\n\nWho the heck...{{5:0}} At this hour?{{1:10:000001CD}}",
+      "tr": "{{3:1:0612}}Hıh...\n\n\nKimsin be...{{5:0}} Bu saatte?{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Hmph...",
+      "tr": "{{3:1:0001}}Hıh..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0709}}Ha! {{5:0}}Gwahaha!!\n\n\n{{0:2:7D00}}{{3:1:0601}}I'll give it to ya straight!{{5:0}}{{0:2:6400}}\nWise eyes don't play tricks!{{1:4:020003000002}}",
+      "tr": "{{3:1:0709}}Ha! {{5:0}}Gwahaha!!\n\n\n{{0:2:7D00}}{{3:1:0601}}Açık konuşacağım!{{5:0}}{{0:2:6400}}\nBilge gözler yanılmaz!{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B00}}Hmph! {{5:2}}Fine then... Keep your secrets.\n\n\n{{3:1:0601}}Is there somethin' you wanna ask me?{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}",
+      "tr": "{{3:1:0B00}}Hıh! {{5:2}}İyi madem... Sırların sende kalsın.\n\n\n{{3:1:0601}}Bana sormak istediğin bir şey var mı?{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}I've gotta interrupt ya real quick!\n\n\nYou've got good eyes on ya, little guy.{{5:0}}\nHonest eyes.\n\nAt my age, I've seen a lotta things.{{5:2}}\nI can tell you're no run-of-the-mill\nHylian just by lookin' at ya.\nSo go ahead.{{5:0}} Ask me anything\nya want.{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}",
+      "tr": "{{3:1:0001}}Lafını balla keseceğim!\n\n\nGözlerin pek güzel bakıyor ufaklık.{{5:0}}\nDürüst gözler bunlar.\n\nBu yaşıma kadar çok şey gördüm.{{5:2}}\nSıradan bir Hylialı olmadığını sana\nbakar bakmaz anladım.\nÇekinme bakalım.{{5:0}} Ne istersen\nsor bana.{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}This place here... {{5:0}}Well, as you can see,\nit's a mine.\n\nWe make a profit from sellin' the {{0:3:0200}}ore{{0:3:FFFF}}\nwe dig up. {{5:0}}Our home, Goron City,\nbenefits from our hard work!\n{{3:1:0010}}We used to be able to mine closer to\n{{0:3:0200}}the summit{{0:3:FFFF}}...{{5:0}}but that {{0:3:0200}}lizard monster{{0:3:FFFF}}\npushed us all the way back here.",
+      "tr": "{{3:1:0000}}Burası mı... {{5:0}}Gördüğün gibi\nbir maden.\n\nÇıkardığımız {{0:3:0200}}cevherleri{{0:3:FFFF}} satarak kazanç\nsağlıyoruz. {{5:0}}Yuvamız Goron Şehri de\nbu alın terimizden fayda görüyor!\n{{3:1:0010}}Eskiden {{0:3:0200}}zirveye{{0:3:FFFF}} daha yakın yerleri\nkazabiliyorduk...{{5:0}} ama o {{0:3:0200}}kertenkele canavar{{0:3:FFFF}}\nbizi ta buralara kadar geri püskürttü."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0010}}Anything else you wanna ask me?{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}",
+      "tr": "{{3:1:0010}}Sormak istediğin başka bir şey var mı?{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0606}}Got somethin' you wanna ask me?{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}",
+      "tr": "{{3:1:0606}}Bana soracağın bir şey mi var?{{1:8:04002A004E00500043005F0047006F0072006F006E003000310034005F004800650072006F00540061006C006B000500000006000000010000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}I'm Bohrin of Goron City.{{5:2}}\nI was once young and strong...\nNow I'm old and wrinkled.\nBut worry not! {{5:0}}There's still a lot of fight\nleft in me.",
+      "tr": "{{3:1:0001}}Ben Goron Şehri'nden Bohrin.{{5:2}}\nBir zamanlar genç ve güçlüydüm...\nŞimdiyse yaşlanıp kırıştım.\nAma merak etme! {{5:0}}İçimde hala iş\nçıkaracak bolca güç var."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}Goron City is that way.\n\n\nThe trip can be dangerous, so keep\nyour eyes open on the way there!",
+      "tr": "{{3:1:0001}}Goron Şehri şu tarafta.\n\n\nYolculuk tehlikeli olabilir, o yüzden\ngiderken gözünü dört aç!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}*grumble*",
+      "tr": "{{3:1:0000}}*homurdanır*"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0610}}I'm goin' to sleep now.\n\n\nI work the night shift, so if I don't\nrest now, it'll be tough to get\nthrough the night.",
+      "tr": "{{3:1:0610}}Şimdi yatmaya gidiyorum.\n\n\nGece vardiyasında çalışıyorum; şimdi\ndinlenmezsem geceyi çıkarmam\nepey zor olur."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0600}}I'm about to start workin'...",
+      "tr": "{{3:1:0600}}Birazdan işe başlayacağım..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0600}}Alrighty. {{5:0}}Time to get to work.",
+      "tr": "{{3:1:0600}}Pekala. {{5:0}}İşe koyulma vakti."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Hrmph... *grumble*",
+      "tr": "{{3:1:0000}}Hımm... *homurdanır*"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0001}}As you can see, {{5:0}}this is a mine.\n\n\nWe sell the {{0:3:0200}}ore {{0:3:FFFF}}we pull from the ground.{{5:0}}\nOur home, Goron City, profits from that.\n\n{{3:1:0010}}We used to mine by {{0:3:0200}}the summit{{0:3:FFFF}},\nbut with that {{0:3:0200}}lizard monster {{0:3:FFFF}}launchin'\nthose {{0:3:0200}}magma bombs{{0:3:FFFF}} at everything...\nWe just decided to make the most\noutta diggin' here.",
+      "tr": "{{3:1:0001}}Gördüğün gibi {{5:0}}burası bir maden.\n\n\nTopraktan çıkardığımız {{0:3:0200}}cevherleri{{0:3:FFFF}} satarız.{{5:0}}\nYuvamız Goron Şehri de bundan kazanır.\n\n{{3:1:0010}}Eskiden {{0:3:0200}}zirvenin{{0:3:FFFF}} oralarda kazı yapardık\nama o {{0:3:0200}}kertenkele canavar{{0:3:FFFF}} her tarafa\n{{0:3:0200}}magma bombaları{{0:3:FFFF}} yağdırınca...\nBiz de burayı kazıp elimizden geleni\nyapmaya karar verdik."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0900}}I'm so sleepy I can't reply...",
+      "tr": "{{3:1:0900}}Öyle uykum var ki cevap veremiyorum..."
+    }
+  ]
+}

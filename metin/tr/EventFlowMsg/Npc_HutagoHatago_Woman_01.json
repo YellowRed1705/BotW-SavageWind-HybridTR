@@ -1,0 +1,160 @@
+{
+  "file": "EventFlowMsg/Npc_HutagoHatago_Woman_01.msbt",
+  "entries": [
+    {
+      "label": "First_Greeting00",
+      "en": "{{3:1:0013}}Hello there. Don't see a whole lot of\ntravelers passing through here. ",
+      "tr": "{{3:1:0013}}Merhaba. Buralardan geçen pek fazla\ngezgin görmüyorum."
+    },
+    {
+      "label": "First_Greeting01",
+      "en": "{{3:1:0013}}Good evening. Don't see a whole lot of\ntravelers passing through here. ",
+      "tr": "{{3:1:0013}}İyi akşamlar. Buralardan geçen pek\nfazla gezgin görmüyorum."
+    },
+    {
+      "label": "First_Greeting02",
+      "en": "{{3:1:0013}}Good morning. Don't see a whole lot of\ntravelers passing through here. ",
+      "tr": "{{3:1:0013}}Günaydın. Buralardan geçen pek fazla\ngezgin görmüyorum."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}You know, with how peaceful it is around\nhere, it's sometimes easy to forget that\nthe world almost ended years ago.\n{{3:1:0B11}}But there are still monsters wandering\naround, and the area near {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}\nis especially dangerous.\n{{3:1:0000}}If you're going to be traveling, you\nshould know a thing or two about\n{{0:3:0200}}elixirs{{0:3:FFFF}}.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Biliyor musun, buralar o kadar huzurlu\nki yıllar önce dünyanın neredeyse sona\nerdiğini unutuyor insan.\n{{3:1:0B11}}Ama etrafta hala canavarlar dolaşıyor,\nözellikle de {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} civarı\nçok tehlikeli.\n{{3:1:0000}}Yolculuk yapacaksan {{0:3:0200}}iksirler{{0:3:FFFF}} hakkında\nbir iki şey bilmelisin.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}This area is nice and quiet...\n\n\n{{3:1:0B11}}But there are still monsters wandering\naround, and the area near {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}\nis especially dangerous.\n{{3:1:0000}}If you're going to be traveling, you\nshould know a thing or two about\n{{0:3:0200}}elixirs{{0:3:FFFF}}.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Buralar gayet sakin ve huzurlu...\n\n\n{{3:1:0B11}}Ama etrafta hala canavarlar dolaşıyor,\nözellikle de {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} civarı\nçok tehlikeli.\n{{3:1:0000}}Yolculuk yapacaksan {{0:3:0200}}iksirler{{0:3:FFFF}} hakkında\nbir iki şey bilmelisin.{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Elixirs?",
+      "tr": "İksirler mi?"
+    },
+    {
+      "label": "0001",
+      "en": "I know all about them.",
+      "tr": "Hepsini biliyorum."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}You can make elixirs by mixing bugs and\nother small creatures with monster parts.\n\nMost of them are no good for refilling\nyour health, but they can have a lot of\nunique effects...\nSome elixirs can increase your speed.\nOthers raise your resistance to extreme\ntemperatures.\n{{3:1:0B11}}I'm actually impressed that you've made\nit this far without any knowledge of\nelixirs.\n{{3:1:0000}}I can't have it on my conscience if\nsomething happens to you from here,\nso I'll give you one of mine.",
+      "tr": "{{3:1:0004}}Böcekleri ve diğer küçük yaratıkları\ncanavar parçalarıyla karıştırarak iksir\nyapabilirsin.\nÇoğu canını doldurmaya yaramaz ama\nbirçok eşsiz etki sağlarlar...\n\nBazı iksirler hızını artırır.\nBazıları ise aşırı sıcak ve soğuğa\ndirencini yükseltir.\n{{3:1:0B11}}İksirler hakkında hiçbir şey bilmeden\nburaya kadar gelebilmene gerçekten\nşaşırdım.\n{{3:1:0000}}Buradan sonra başına bir şey gelirse\nvicdanım el vermez, o yüzden sana\nkendiminkilerden bir tane vereyim."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}You can make elixirs by mixing bugs and\nother small creatures with monster parts.\n\nMost of them are no good for refilling\nyour health, but they can have a lot of\nunique effects...\nSome elixirs can increase your speed.\nOthers raise your resistance to extreme\ntemperatures.\n{{3:1:0B11}}I'm actually impressed that you've made\nit this far without any knowledge of\nelixirs.\n{{0:2:5000}}{{0:3:0300}}There's no way I could have done that...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0004}}Böcekleri ve diğer küçük yaratıkları\ncanavar parçalarıyla karıştırarak iksir\nyapabilirsin.\nÇoğu canını doldurmaya yaramaz ama\nbirçok eşsiz etki sağlarlar...\n\nBazı iksirler hızını artırır.\nBazıları ise aşırı sıcak ve soğuğa\ndirencini yükseltir.\n{{3:1:0B11}}İksirler hakkında hiçbir şey bilmeden\nburaya kadar gelebilmene gerçekten\nşaşırdım.\n{{0:2:5000}}{{0:3:0300}}Ben hayatta başaramazdım bunu...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0001}}Using a {{0:3:0200}}hasty elixir {{0:3:FFFF}}increases your run\nspeed, so I use it to escape from\nenemies or any time I need to hurry.\n{{3:1:0709}}The recipe is just {{0:3:0200}}hightail lizard {{0:3:FFFF}}and\n{{0:3:0200}}monster parts{{0:3:FFFF}}, so I usually have a\nstock of ten or so on hand.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Hızlı İksir{{0:3:FFFF}} içmek koşu hızını artırır,\nben de düşmanlardan kaçarken ya da\nacelem varken kullanırım.\n{{3:1:0709}}Tarifi sadece {{0:3:0200}}hızlı kertenkele{{0:3:FFFF}} ve\n{{0:3:0200}}canavar parçaları{{0:3:FFFF}}, o yüzden elimde\nhep on tane kadar bulundururum."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}You can make elixirs by mixing bugs and\nother small creatures with monster parts.\n\nThey're no good for refilling your health,\nbut they can have a lot of unique\neffects...\nSome elixirs can increase the speed you\nmove... Others raise your resistance to\nextreme temperatures.\n{{3:1:0709}}I use {{0:3:0200}}hasty Elixirs {{0:3:FFFF}}a lot. They let you\nmove faster.\n\nYou can make them with {{0:3:0200}}hightail lizards{{0:3:FFFF}}\nand {{0:3:0200}}monster parts{{0:3:FFFF}}. I always make sure to\nhave ten or so on hand.",
+      "tr": "{{3:1:0004}}Böcekleri ve diğer küçük yaratıkları\ncanavar parçalarıyla karıştırarak iksir\nyapabilirsin.\nCanını doldurmaya yaramazlar ama\nbirçok eşsiz etki sağlarlar...\n\nBazı iksirler hareket hızını artırır...\nBazıları ise aşırı sıcak ve soğuğa\ndirencini yükseltir.\n{{3:1:0709}}Ben {{0:3:0200}}Hızlı İksirleri{{0:3:FFFF}} çok kullanırım.\nDaha hızlı hareket etmeni sağlarlar.\n\n{{0:3:0200}}Hızlı kertenkele{{0:3:FFFF}} ve {{0:3:0200}}canavar parçalarıyla{{0:3:FFFF}}\nyapabilirsin. Elimde hep on tane kadar\nbulundururum."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0001}}...{{5:0}}\n\n\n{{3:1:0606}}Just so you know, I'm not giving you\nany more elixirs.",
+      "tr": "{{3:1:0001}}...{{5:0}}\n\n\n{{3:1:0606}}Haberin olsun, sana başka iksir\nvermeyeceğim."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}...{{5:0}}\n\n\n{{3:1:0606}}Just so you know, I'm not giving you\nany elixirs.",
+      "tr": "{{3:1:0001}}...{{5:0}}\n\n\n{{3:1:0606}}Haberin olsun, sana başka iksir\nvermeyeceğim."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0709}}Oh...{{5:1}} Uh...{{5:1}} Have you noticed it's mostly\ntwins here at this stable?\n\nIt's kind of creeping me out.",
+      "tr": "{{3:1:0709}}Ah...{{5:1}} Şey...{{5:1}} Bu ahırdakilerin çoğunun\nikiz olduğunu fark ettin mi?\n\nBeni biraz ürkütüyor açıkçası."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0004}}That {{0:3:0200}}shrine {{0:3:FFFF}}has been there for\nsomething like 10,000 years.\n\n{{3:1:0B11}}It sometimes feels like there's a {{0:3:0200}}shrine{{0:3:FFFF}}\nsleeping behind every hill, there's so\nmany of them.\n{{3:1:0000}}Archaeologists get pretty fired up\nhunting down each one of them, but I\nhaven't got time for mysteries...\nI'll leave that kind of adventure to\nyounger folks.",
+      "tr": "{{3:1:0004}}Şu {{0:3:0200}}tapınak{{0:3:FFFF}} yaklaşık 10.000 yıldır\norada duruyor.\n\n{{3:1:0B11}}O kadar çoklar ki bazen her tepenin\nardında uyuyan bir {{0:3:0200}}tapınak{{0:3:FFFF}} varmış\ngibi geliyor.\n{{3:1:0000}}Arkeologlar hepsini tek tek bulmak\niçin pek hevesli ama benim gizemlerle\nuğraşacak vaktim yok...\nÖyle maceraları gençlere bırakıyorum."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:030C}}Ahh... I am powerfully hungry...{{5:2}} If I don't\neat soon, I may fall down right here.",
+      "tr": "{{3:1:030C}}Ahh... Karnım zil çalıyor...{{5:2}} Birazdan\nbir şeyler yemezsem şuracığa\nyığılıvereceğim."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0004}}That {{0:3:0200}}shrine {{0:3:FFFF}}only recently started\nglowing, but it's been there for\nsomething like 10,000 years.\n{{3:1:0B11}}It sometimes feels like there's a {{0:3:0200}}shrine{{0:3:FFFF}}\nsleeping behind every hill, there's so\nmany of them.\n{{3:1:0000}}Archaeologists get pretty fired up\nhunting down each one of them, but I\nhaven't got time for mysteries...\nStill, looking at that glowing light...{{5:2}}\nyou do start to see something romantic\nabout the whole endeavor.{{5:0}}",
+      "tr": "{{3:1:0004}}Şu {{0:3:0200}}tapınak{{0:3:FFFF}} daha yeni parlamaya\nbaşladı ama yaklaşık 10.000 yıldır\norada duruyor.\n{{3:1:0B11}}O kadar çoklar ki bazen her tepenin\nardında uyuyan bir {{0:3:0200}}tapınak{{0:3:FFFF}} varmış\ngibi geliyor.\n{{3:1:0000}}Arkeologlar hepsini tek tek bulmak\niçin pek hevesli ama benim gizemlerle\nuğraşacak vaktim yok...\nYine de o parlayan ışığa bakınca...{{5:2}}\ninsan bütün bu işin romantik bir yanı\nolduğunu düşünmeden edemiyor.{{5:0}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:090D}}Aww, dang, it started raining!\n\n\n{{3:1:0000}}The lightning in Hyrule tends to strike\nmetal objects...\n\nYou watch yourself if you go wandering\naround with a metal weapon.",
+      "tr": "{{3:1:090D}}Ah, hay aksi, yağmur başladı!\n\n\n{{3:1:0000}}Hyrule'da yıldırımlar metal eşyalara\ndüşmeye meyillidir...\n\nMetal silahla ortalıkta dolaşacaksan\nkendine dikkat et."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:030C}}I wish this rain would take a hint and\nlay off for a while...\n\n{{3:1:0000}}The folks in Kakariko Village have really\namazing clothes that let them work out in\nthe rain with no problem. Amazing!\n{{3:1:0511}}But only the Sheikah people can wear\n'em, so they won't sell us any...{{1:4:020003000001}}",
+      "tr": "{{3:1:030C}}Keşke şu yağmur biraz halden anlasa\nda dinse...\n\n{{3:1:0000}}Kakariko Köyü'ndekilerin yağmurda\nrahatça çalışmalarını sağlayan harika\nkıyafetleri var. İnanılmaz!\n{{3:1:0511}}Ama sadece Sheikahlar giyebiliyormuş,\no yüzden bize satmıyorlar...{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Kakariko Village?",
+      "tr": "Kakariko Köyü mü?"
+    },
+    {
+      "label": "0003",
+      "en": "Ahh, I see...",
+      "tr": "Ah, anladım..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0004}}Kakariko Village is a small village you can\nreach by following the road north\nfrom here. I came through there earlier.\nIt's surrounded by tall mountains, and\neveryone there wears the same clothing.\n\nIt's a strange little place, sort of like the\noriginal hidden village...",
+      "tr": "{{3:1:0004}}Kakariko Köyü, buradan kuzeye giden\nyolu takip ederek ulaşabileceğin küçük\nbir köy. Az önce oradan geçtim.\nYüksek dağlarla çevrili ve oradaki\nherkes aynı kıyafetleri giyiyor.\n\nTuhaf, küçük bir yer; adeta gizli\nköylerin ilki gibi..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}The lightnin' in Hyrule tends to strike\nmetal objects...\n\nSo mind the steel, sonny!",
+      "tr": "{{3:1:0004}}Hyrule'da yıldırımlar metal eşyalara\ndüşmeye meyillidir...\n\nÇeliğe dikkat et delikanlı!"
+    },
+    {
+      "label": "ByTheWay00",
+      "en": "{{3:1:0406}}Oh, you're going already?\n\n\n{{3:1:0000}}Then I think I'll kill some time admiring\nthis shrine.",
+      "tr": "{{3:1:0406}}Aa, hemen gidiyor musun?\n\n\n{{3:1:0000}}Ben de şu tapınağı seyrederek biraz\nvakit öldüreyim bari."
+    },
+    {
+      "label": "Talk100",
+      "en": "{{3:1:0413}}I was thinking about taking one of those\n{{0:3:0200}}apples{{0:3:FFFF}}. Apparently anything lying around\nhere is up for grabs.",
+      "tr": "{{3:1:0413}}Şu {{0:3:0200}}elmalardan{{0:3:FFFF}} bir tane almayı\ndüşünüyordum. Buralarda ortalıkta\nduran her şey serbestmiş."
+    },
+    {
+      "label": "Talk101",
+      "en": "{{3:1:0005}}The guy at the stable said we could\ntake those {{0:3:0200}}apples {{0:3:FFFF}}if we want them.",
+      "tr": "{{3:1:0005}}Ahırdaki adam istersek şu {{0:3:0200}}elmalardan{{0:3:FFFF}}\nalabileceğimizi söyledi."
+    },
+    {
+      "label": "Talk102",
+      "en": "{{3:1:0005}}I ate one of those {{0:3:0200}}apples{{0:3:FFFF}}. It was nice \nand crisp. Don't you hate it when you\nbite into a soft apple?",
+      "tr": "{{3:1:0005}}Şu {{0:3:0200}}elmalardan{{0:3:FFFF}} birini yedim. Ne güzel\nkıtır kıtırdı. Yumuşamış elmaya diş\ngeçirmekten sen de nefret etmez misin?"
+    },
+    {
+      "label": "Talk103",
+      "en": "{{3:1:0700}}If the {{0:3:0200}}apples {{0:3:FFFF}}run out, the children will go\npick some more. They told me to take as\nmany as I want.",
+      "tr": "{{3:1:0700}}{{0:3:0200}}Elmalar{{0:3:FFFF}} biterse çocuklar gidip yenisini\ntoplarmış. İstediğim kadar\nalabileceğimi söylediler."
+    },
+    {
+      "label": "near00",
+      "en": "Ahh. This is the life.",
+      "tr": "Ahh. Hayat budur işte."
+    },
+    {
+      "label": "near01",
+      "en": "It's so nice here...",
+      "tr": "Burası çok güzel..."
+    },
+    {
+      "label": "near02",
+      "en": "Oh, yeah...",
+      "tr": "Oh be..."
+    }
+  ]
+}

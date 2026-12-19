@@ -1,0 +1,300 @@
+{
+  "file": "EventFlowMsg/MiniGame_KitakkareBF.msbt",
+  "entries": [
+    {
+      "label": "Near_LanternOn",
+      "en": "Tum te dum...",
+      "tr": "Lay la la la..."
+    },
+    {
+      "label": "Near_LanternOff",
+      "en": "*sigh*",
+      "tr": "*iç çeker*"
+    },
+    {
+      "label": "Near_Game",
+      "en": "So excited!",
+      "tr": "Çok heyecanlı!"
+    },
+    {
+      "label": "0000",
+      "en": "Is something wrong?",
+      "tr": "Bir sorun mu var?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Hmm?",
+      "tr": "Hımm?"
+    },
+    {
+      "label": "0003",
+      "en": "I'll light it for you.",
+      "tr": "Ben yakarım."
+    },
+    {
+      "label": "0004",
+      "en": "Easily.",
+      "tr": "Çocuk oyuncağı."
+    },
+    {
+      "label": "0005",
+      "en": "I give up.",
+      "tr": "Pes ediyorum."
+    },
+    {
+      "label": "0006",
+      "en": "No way.",
+      "tr": "İmkansız."
+    },
+    {
+      "label": "0007",
+      "en": "The lab?",
+      "tr": "Laboratuvar mı?"
+    },
+    {
+      "label": "0008",
+      "en": "I'll do it!",
+      "tr": "Deneyeceğim!"
+    },
+    {
+      "label": "0009",
+      "en": "Horse-handling fee?!",
+      "tr": "At bakım ücreti mi?!"
+    },
+    {
+      "label": "0010",
+      "en": "If you say so.",
+      "tr": "Madem öyle diyorsun."
+    },
+    {
+      "label": "Greetings_Morning",
+      "en": "{{3:1:0000}}G'morning!",
+      "tr": "{{3:1:0000}}Günaydın!"
+    },
+    {
+      "label": "Greetings_AboutNoon",
+      "en": "{{3:1:0000}}Hello!",
+      "tr": "{{3:1:0000}}Merhaba!"
+    },
+    {
+      "label": "Greetings_Night",
+      "en": "{{3:1:0000}}Evening!",
+      "tr": "{{3:1:0000}}İyi akşamlar!"
+    },
+    {
+      "label": "Greetings_Again",
+      "en": "{{3:1:0000}}Hi, hi!",
+      "tr": "{{3:1:0000}}Selam, selam!"
+    },
+    {
+      "label": "FirstTalk_00",
+      "en": "{{3:1:0500}}*sigh...*{{1:10:000001CD}}",
+      "tr": "{{3:1:0500}}*iç çeker...*{{1:10:000001CD}}"
+    },
+    {
+      "label": "FirstTalk_01",
+      "en": "{{0:2:5000}}{{3:1:0001}}{{0:3:0300}}The {{0:3:FFFF}}{{0:3:0200}}blue flame{{0:3:FFFF}}{{0:3:0300}}...{{0:3:FFFF}}{{0:2:6400}}{{1:10:020001CD}}",
+      "tr": "{{0:2:5000}}{{3:1:0001}}{{0:3:0300}}Şu {{0:3:FFFF}}{{0:3:0200}}mavi alev{{0:3:FFFF}}{{0:3:0300}}...{{0:3:FFFF}}{{0:2:6400}}{{1:10:020001CD}}"
+    },
+    {
+      "label": "FirstTalk_02",
+      "en": "{{3:1:0413}}Oh, sorry! Guess I was daydreaming.{{0:4}}{{3:1:0601}}Life has been so dull since I married into\nthis family.{{5:1}} I used to pass the time by\nstaring at the {{0:3:0200}}lantern{{0:3:FFFF}}'s {{0:3:0200}}blue flame{{0:3:FFFF}}...\n{{3:1:0500}}But the {{0:3:0200}}director {{0:3:FFFF}}at the\n{{0:3:0200}}Akkala Ancient Tech Lab{{0:3:FFFF}} {{5:0}}hasn't\nlit the fire in so long.{{1:8:FFFF0000030032004D0069006E006900470061006D0065005F004B006900740061006B006B00610072006500420046005F0046006900720065000700340048006100740065006E006F004D0069006E0069005F0042006C007500650046006900720065005F00460069006E00690073006800010000000003}}",
+      "tr": "{{3:1:0413}}Aa, kusura bakma! Dalıp gitmişim sanırım.{{0:4}}{{3:1:0601}}Gelin olarak bu aileye girdiğimden beri\nhayat öyle tekdüze ki.{{5:1}} Eskiden {{0:3:0200}}fenerdeki{{0:3:FFFF}}\n{{0:3:0200}}mavi alevi{{0:3:FFFF}} seyrederek vakit geçirirdim...\n{{3:1:0500}}Fakat {{0:3:0200}}Akkala Kadim Teknoloji\nLaboratuvarı'ndaki{{0:3:FFFF}} {{0:3:0200}}müdür{{0:3:FFFF}} {{5:0}}uzun zamandır\nateşi yakmadı.{{1:8:FFFF0000030032004D0069006E006900470061006D0065005F004B006900740061006B006B00610072006500420046005F0046006900720065000700340048006100740065006E006F004D0069006E0069005F0042006C007500650046006900720065005F00460069006E00690073006800010000000003}}"
+    },
+    {
+      "label": "FirstTalk_03",
+      "en": "{{3:1:0001}}What's wrong with the {{0:3:0200}}director{{0:3:FFFF}}?{{0:4}}{{3:1:0B00}}Why won't he light the {{0:3:0200}}lanterns {{0:3:FFFF}}with\nthat beautiful {{0:3:0200}}blue flame {{0:3:FFFF}}again?{{1:8:FFFF0000030032004D0069006E006900470061006D0065005F004B006900740061006B006B00610072006500420046005F0046006900720065000700340048006100740065006E006F004D0069006E0069005F0042006C007500650046006900720065005F00460069006E00690073006800010000000003}}",
+      "tr": "{{3:1:0001}}Şu {{0:3:0200}}müdüre{{0:3:FFFF}} ne oldu acaba?{{0:4}}{{3:1:0B00}}Neden {{0:3:0200}}fenerleri{{0:3:FFFF}} o güzelim\n{{0:3:0200}}mavi alevle{{0:3:FFFF}} yeniden yakmıyor ki?{{1:8:FFFF0000030032004D0069006E006900470061006D0065005F004B006900740061006B006B00610072006500420046005F0046006900720065000700340048006100740065006E006F004D0069006E0069005F0042006C007500650046006900720065005F00460069006E00690073006800010000000003}}"
+    },
+    {
+      "label": "FirstTalk_04",
+      "en": "{{3:1:0001}}Yes... {{5:0}}Its {{0:3:0200}}director{{0:3:FFFF}} used to light the\n{{0:3:0200}}lanterns {{0:3:FFFF}}with a {{0:3:0200}}blue flame{{0:3:FFFF}} for his{{5:0}}\nexperiments.\nBut he's getting up there in age now,{{5:0}}\nso maybe he can't get out as often as\nhe used to.",
+      "tr": "{{3:1:0001}}Evet... {{5:0}}Oranın {{0:3:0200}}müdürü{{0:3:FFFF}} eskiden deneyleri{{5:0}}\niçin {{0:3:0200}}fenerleri{{0:3:FFFF}} {{0:3:0200}}mavi alevle{{0:3:FFFF}} yakardı.\n\nAma artık yaşı bir hayli ilerledi,{{5:0}} belki\no yüzden eskisi kadar sık dışarı\nçıkamıyordur."
+    },
+    {
+      "label": "FirstTalk_05",
+      "en": "{{3:1:0001}}I'm talking about the \n{{0:3:0200}}Akkala Ancient Tech Lab {{0:3:FFFF}}right{{5:0}}\nup this road, if you haven't been.",
+      "tr": "{{3:1:0001}}Daha önce gitmediysen bu yolun hemen{{5:0}}\nyukarısındaki {{0:3:0200}}Akkala Kadim Teknoloji\nLaboratuvarı'ndan{{0:3:FFFF}} bahsediyorum."
+    },
+    {
+      "label": "FirstTalk_06",
+      "en": "{{3:1:0001}}They remodeled it from an old\nlighthouse, so it's easy to spot.",
+      "tr": "{{3:1:0001}}Eski bir deniz fenerinden dönüştürdükleri\niçin fark etmesi çok kolaydır."
+    },
+    {
+      "label": "Talk_BeforeMiniGameClear",
+      "en": "{{3:1:0B00}}Will I ever get to see that wondrous\n{{0:3:0200}}blue flame {{0:3:FFFF}}in its {{0:3:0200}}lantern {{0:3:FFFF}}again?{{1:8:FFFF0000030032004D0069006E006900470061006D0065005F004B006900740061006B006B00610072006500420046005F0046006900720065000700340048006100740065006E006F004D0069006E0069005F0042006C007500650046006900720065005F00460069006E00690073006800010000000003}}",
+      "tr": "{{3:1:0B00}}Acaba o harika {{0:3:0200}}mavi alevi{{0:3:FFFF}} {{0:3:0200}}fenerin{{0:3:FFFF}} içinde\nbir daha görebilecek miyim?{{1:8:FFFF0000030032004D0069006E006900470061006D0065005F004B006900740061006B006B00610072006500420046005F0046006900720065000700340048006100740065006E006F004D0069006E0069005F0042006C007500650046006900720065005F00460069006E00690073006800010000000003}}"
+    },
+    {
+      "label": "Talk_AfterMiniGameClear",
+      "en": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}The {{0:3:0200}}blue flame {{0:3:FFFF}}went out...{{5:0}}\nCan you light it again?{{1:4:040001000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}{{0:3:0200}}Mavi alev{{0:3:FFFF}} sönmüş...{{5:0}}\nOnu yeniden yakabilir misin?{{1:4:040001000001}}"
+    },
+    {
+      "label": "NotAccept_00",
+      "en": "{{3:1:0001}}Good-bye.",
+      "tr": "{{3:1:0001}}Hoşça kal."
+    },
+    {
+      "label": "NotAccept_01",
+      "en": "{{3:1:0001}}I see...",
+      "tr": "{{3:1:0001}}Anlıyorum..."
+    },
+    {
+      "label": "Explanation_00",
+      "en": "{{3:1:0A15}}You? {{5:0}}Hmm...{{5:2}} That's one possibility,\nI guess.",
+      "tr": "{{3:1:0A15}}Sen mi? {{5:0}}Hımm...{{5:2}} Bu da bir ihtimal tabii."
+    },
+    {
+      "label": "Explanation_01",
+      "en": "{{3:1:0000}}How fast can you do it? Do you think\nyou can bring the {{0:3:0200}}blue flame {{0:3:FFFF}}to this\n{{0:3:0200}}lantern {{0:3:FFFF}}in under {{0:3:0000}}three minutes{{0:3:FFFF}}?{{1:4:040006000001}}",
+      "tr": "{{3:1:0000}}Ne kadar hızlı getirebilirsin? {{0:3:0200}}Mavi alevi{{0:3:FFFF}}\n{{0:3:0000}}üç dakikadan{{0:3:FFFF}} kısa sürede bu {{0:3:0200}}fenere{{0:3:FFFF}}\nulaştırabileceğine inanıyor musun?{{1:4:040006000001}}"
+    },
+    {
+      "label": "Explanation_02",
+      "en": "{{3:1:0000}}How fast can you do it? Do you think\nyou can bring the {{0:3:0200}}blue flame {{0:3:FFFF}}to this\n{{0:3:0200}}lantern {{0:3:FFFF}}in under {{0:3:0000}}one minute{{0:3:FFFF}}?{{1:4:040006000001}}",
+      "tr": "{{3:1:0000}}Ne kadar hızlı getirebilirsin? {{0:3:0200}}Mavi alevi{{0:3:FFFF}}\n{{0:3:0000}}bir dakikadan{{0:3:FFFF}} kısa sürede bu {{0:3:0200}}fenere{{0:3:FFFF}}\nulaştırabileceğine inanıyor musun?{{1:4:040006000001}}"
+    },
+    {
+      "label": "Explanation_03",
+      "en": "{{3:1:0000}}How fast can you do it? Do you think\nyou can bring the {{0:3:0200}}blue flame {{0:3:FFFF}}to this\n{{0:3:0200}}lantern {{0:3:FFFF}}in under {{0:3:0000}}20 seconds{{0:3:FFFF}}?{{1:4:040006000001}}",
+      "tr": "{{3:1:0000}}Ne kadar hızlı getirebilirsin? {{0:3:0200}}Mavi alevi{{0:3:FFFF}}\n{{0:3:0000}}20 saniyeden{{0:3:FFFF}} kısa sürede bu {{0:3:0200}}fenere{{0:3:FFFF}}\nulaştırabileceğine inanıyor musun?{{1:4:040006000001}}"
+    },
+    {
+      "label": "Explanation_04",
+      "en": "{{3:1:0701}}Great!{{5:0}} But I'll be taking {{0:3:0000}}20 rupees {{0:3:FFFF}}as a\nhorse-handling fee.{{1:10:090001CD}}{{0:4}}{{3:1:0001}}Well, you're going to use a horse, right?{{5:1}}\nI don't see any other way to do it that\nfast.{{5:0}} So yeah, {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{1:4:0A0005000001}}",
+      "tr": "{{3:1:0701}}Harika!{{5:0}} Ama at bakım ücreti olarak\n{{0:3:0000}}20 rupi{{0:3:FFFF}} alacağım.{{1:10:090001CD}}{{0:4}}{{3:1:0001}}Yani at kullanacaksın, değil mi?{{5:1}}\nBu kadar kısa sürede yetişmenin başka\nyolu yok bence.{{5:0}} O yüzden {{0:3:0000}}20 rupi{{0:3:FFFF}}.{{1:4:0A0005000001}}"
+    },
+    {
+      "label": "Explanation_05",
+      "en": "{{3:1:0701}}Great!{{5:0}} But I'll be taking {{0:3:0000}}20 rupees {{0:3:FFFF}}as a\nhorse-handling fee.{{1:4:0A0005000001}}",
+      "tr": "{{3:1:0701}}Harika!{{5:0}} Ama at bakım ücreti olarak\n{{0:3:0000}}20 rupi{{0:3:FFFF}} alacağım.{{1:4:0A0005000001}}"
+    },
+    {
+      "label": "Explanation_06",
+      "en": "{{3:1:0109}}You won't regret it!",
+      "tr": "{{3:1:0109}}Pişman olmayacaksın!"
+    },
+    {
+      "label": "Explanation_07",
+      "en": "{{3:1:0601}}Unless I'm counting wrong...{{5:2}}this isn't\nenough rupees. {{5:1}}Come back when you've\nsaved up at least {{0:3:0000}}20 rupees{{0:3:FFFF}}.",
+      "tr": "{{3:1:0601}}Yanlış saymadıysam...{{5:2}} rupin yetmiyor.{{5:1}}\nEn az {{0:3:0000}}20 rupi{{0:3:FFFF}} biriktirdiğinde tekrar gel."
+    },
+    {
+      "label": "Explanation_08",
+      "en": "{{3:1:060B}}Thank you!",
+      "tr": "{{3:1:060B}}Teşekkürler!"
+    },
+    {
+      "label": "Please_00",
+      "en": "{{3:1:0001}}Remember—{{0:3:0000}}three minutes {{0:3:FFFF}}or less!",
+      "tr": "{{3:1:0001}}Unutma, en fazla {{0:3:0000}}üç dakika{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Please_01",
+      "en": "{{3:1:0001}}Remember—{{0:3:0000}}one minute {{0:3:FFFF}}or less!",
+      "tr": "{{3:1:0001}}Unutma, en fazla {{0:3:0000}}bir dakika{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Please_02",
+      "en": "{{3:1:0001}}Remember—{{0:3:0000}}20 seconds {{0:3:FFFF}}or less!",
+      "tr": "{{3:1:0001}}Unutma, en fazla {{0:3:0000}}20 saniye{{0:3:FFFF}}!"
+    },
+    {
+      "label": "BeforeStart_00",
+      "en": "{{4:1:01CD}}{{3:1:0001}}Alrighty... {{5:0}}On your mark...{{5:0}}get set... ",
+      "tr": "{{4:1:01CD}}{{3:1:0001}}Pekala... {{5:0}}Yerine geç...{{5:0}} hazırlan..."
+    },
+    {
+      "label": "BeforeStart_01",
+      "en": "{{0:2:7D00}}{{3:1:0001}}Three...{{0:4}}Two...{{0:4}}One...{{0:4}}{{3:1:0701}}Go!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0001}}Üç...{{0:4}}İki...{{0:4}}Bir...{{0:4}}{{3:1:0701}}Başla!{{0:2:6400}}"
+    },
+    {
+      "label": "BeforeStart_02",
+      "en": "{{3:1:0000}}See, I'll say that, and then you'll start.",
+      "tr": "{{3:1:0000}}Bak, ben böyle diyeceğim, sen de\nfırlayacaksın."
+    },
+    {
+      "label": "CantPlay_LanternOn_BeforeTalk",
+      "en": "{{3:1:0612}}*sigh...* Good old {{0:3:0200}}blue flame{{0:3:FFFF}}.{{5:2}} It's so\nsoothing to stare at, don't you think?",
+      "tr": "{{3:1:0612}}*iç çeker...* Canım {{0:3:0200}}mavi alevim{{0:3:FFFF}}.{{5:2}} Seyretmesi\ninsanın içini nasıl da huzurla dolduruyor,\nsence de öyle değil mi?"
+    },
+    {
+      "label": "CantPlay_LanternOn_AfterTalk",
+      "en": "{{3:1:0009}}Is there anything in all the world\nas pretty as the {{0:3:0200}}blue flame{{0:3:FFFF}}?{{5:2}}\nI'm thinking...{{5:0}}no.",
+      "tr": "{{3:1:0009}}Bütün dünyada şu {{0:3:0200}}mavi alev{{0:3:FFFF}} kadar\ngüzel başka bir şey var mıdır acaba?{{5:2}}\nBence...{{5:0}} yoktur."
+    },
+    {
+      "label": "CantPlay_End",
+      "en": "{{3:1:0801}}Don't put it out!",
+      "tr": "{{3:1:0801}}Sakın söndürme!"
+    },
+    {
+      "label": "CantPlay_End_00",
+      "en": "{{0:2:5000}}{{0:3:0300}}{{3:1:0301}}I told you not to put it out...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{0:3:0300}}{{3:1:0301}}Sana söndürme demiştim...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "CantPlay_Weather",
+      "en": "{{3:1:0000}}The weather's pretty lousy, though,\nso maybe not.",
+      "tr": "{{3:1:0000}}Gerçi hava berbat durumda, belki de\nşimdi olmaz."
+    },
+    {
+      "label": "CantPlay_Weather_00",
+      "en": "{{3:1:0B00}}You can try anyway, but the reward is\nstill the same {{0:3:0000}}20 rupees{{0:3:FFFF}}.{{1:4:080005000001}}",
+      "tr": "{{3:1:0B00}}Yine de deneyebilirsin ama ücret aynı;\n{{0:3:0000}}20 rupi{{0:3:FFFF}}.{{1:4:080005000001}}"
+    },
+    {
+      "label": "Ask",
+      "en": "{{3:1:0406}}You're not thinking of quitting, are you?{{1:4:030005000002}}",
+      "tr": "{{3:1:0406}}Bırakmayı düşünmüyorsun, değil mi?{{1:4:030005000002}}"
+    },
+    {
+      "label": "Restart",
+      "en": "{{3:1:0709}}You can do it! I know you can!",
+      "tr": "{{3:1:0709}}Başarabilirsin! Yapacağını biliyorum!"
+    },
+    {
+      "label": "Succeed_First",
+      "en": "{{3:1:070A}}Unbelievable!{{5:2}} It's back! The {{0:3:0200}}blue flame{{0:3:FFFF}}\nis really back!",
+      "tr": "{{3:1:070A}}İnanılmaz!{{5:2}} Geri döndü! {{0:3:0200}}Mavi alev{{0:3:FFFF}}\ngerçekten geri döndü!"
+    },
+    {
+      "label": "Succeed_Rain",
+      "en": "{{3:1:0109}}You even managed to light it in the rain?!{{5:0}}\nThat deserves a little something extra!",
+      "tr": "{{3:1:0109}}Yağmur altında bile yakmayı başardın ha?!{{5:0}}\nBu fazladan küçük bir ödülü hak ediyor!"
+    },
+    {
+      "label": "Reward",
+      "en": "{{3:1:0001}}I really ought to do something to thank\nyou, huh?",
+      "tr": "{{3:1:0001}}Sana teşekkür etmek için bir şeyler\nyapmam şart oldu, değil mi?"
+    },
+    {
+      "label": "Fail",
+      "en": "{{3:1:0B0C}}You failed... {{5:0}}Why'd you go and get my\nhopes up?{{0:4}}{{3:1:0601}}I hope you'll try again sometime.{{5:0}} Come\ntalk to me when the {{0:3:0200}}blue flame {{0:3:FFFF}}isn't lit.",
+      "tr": "{{3:1:0B0C}}Başaramadın... {{5:0}}Neden boş yere beni\numutlandırdın ki?{{0:4}}{{3:1:0601}}Umarım başka zaman tekrar denersin.{{5:0}}\n{{0:3:0200}}Mavi alev{{0:3:FFFF}} yanmadığı bir vakit gelip\nbenimle konuş."
+    },
+    {
+      "label": "Fail02",
+      "en": "{{3:1:050C}}Of course, if the rain hits it, it's bye-bye\n{{0:3:0200}}blue flame{{0:3:FFFF}}.{{0:4}}{{3:1:0001}}You'll never get it here in this weather.{{5:0}}\nWait for it to clear up, and then give it\nanother try.",
+      "tr": "{{3:1:050C}}Tabii yağmur değdiği an {{0:3:0200}}mavi aleve{{0:3:FFFF}}\nelveda dersin.{{0:4}}{{3:1:0001}}Bu havada onu buraya hayatta\ngetiremezsin.{{5:0}} Havanın açmasını bekle,\nsonra bir daha dene."
+    },
+    {
+      "label": "Goodbye",
+      "en": "{{3:1:0001}}I'll see you later!{{5:2}} Bye!",
+      "tr": "{{3:1:0001}}Sonra görüşürüz!{{5:2}} Güle güle!"
+    },
+    {
+      "label": "Goodbye_01",
+      "en": "{{3:1:0301}}Well, thanks anyway.",
+      "tr": "{{3:1:0301}}Eh, yine de sağ ol."
+    }
+  ]
+}

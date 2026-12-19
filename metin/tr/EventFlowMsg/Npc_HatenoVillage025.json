@@ -1,0 +1,175 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage025.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "They'll pay! They'll all pay!",
+      "tr": "Ödeyecekler! Hepsi ödeyecek!"
+    },
+    {
+      "label": "near02",
+      "en": "Rrrgh...",
+      "tr": "Rrrgh..."
+    },
+    {
+      "label": "near03",
+      "en": "Let me at 'em...",
+      "tr": "Bir elime geçseler..."
+    },
+    {
+      "label": "0000",
+      "en": "Yes?",
+      "tr": "Efendim?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Which monsters?",
+      "tr": "Hangi canavarlar?"
+    },
+    {
+      "label": "0003",
+      "en": "Hateno Beach?",
+      "tr": "Hateno Sahili mi?"
+    },
+    {
+      "label": "0004",
+      "en": "That's right.",
+      "tr": "Doğru bildin."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Hmph. \"Good\" morning. {{5:0}}What's so good\nabout it, I ask?",
+      "tr": "{{3:1:0000}}Hıh. \"Hayırlı\" sabahlar ha. {{5:0}}Sorarım sana,\nneresi hayırlı bunun?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Hmph. \"Good\" day. {{5:0}}What's so good\nabout it, I ask?",
+      "tr": "{{3:1:0000}}Hıh. \"İyi\" günler ha. {{5:0}}Sorarım sana, neresi\niyi bunun?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Hmph. \"Good\" evening. {{5:0}}What's so good\nabout it, I ask?",
+      "tr": "{{3:1:0000}}Hıh. \"İyi\" akşamlar ha. {{5:0}}Sorarım sana,\nneresi iyi bunun?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0010}}Isn't that old Purah's {{0:3:0200}}blue flame{{0:3:FFFF}}?{{5:0}}\nWhat are you up to with it?",
+      "tr": "{{3:1:0010}}O yaşlı Purah'nın {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} değil mi?{{5:0}}\nNe iş çeviriyorsun onunla?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{0:3:0200}}{{3:1:0010}}{{0:3:FFFF}}Hey! That's Purah's {{0:3:0200}}flame{{0:3:FFFF}}! {{5:0}}How come\nyou're messing with it?",
+      "tr": "{{0:3:0200}}{{3:1:0010}}{{0:3:FFFF}}Hey! O Purah'nın {{0:3:0200}}alevi{{0:3:FFFF}}! {{5:0}}Ne diye kurcalayıp\nduruyorsun onu?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0800}}Hey, you.{{1:4:000001000001}}",
+      "tr": "{{3:1:0800}}Hey, sen.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0800}}What do YOU want?",
+      "tr": "{{3:1:0800}}SEN ne istiyorsun?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0800}}Cut it out, creep!",
+      "tr": "{{3:1:0800}}Kes şunu be ucube!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0200}}Oh, don't act so clueless.{{5:2}}{{0:4}}Although... {{5:1}}Fine.{{0:4}}{{3:1:0001}}You seem harmless enough.{{5:1}} Forgive me,\nI've just been on edge with all these\nmonsters running around.\n{{3:1:0900}}They come up from {{0:3:0200}}Hateno Beach {{0:3:FFFF}}to\nsteal my sheep. {{5:0}}If someone doesn't do\nsomething soon, I won't have any left!",
+      "tr": "{{3:1:0200}}Hiç dünyadan bihabermiş gibi davranma.{{5:2}}{{0:4}}Gerçi... {{5:1}}Neyse, peki.{{0:4}}{{3:1:0001}}Zararsız birine benziyorsun.{{5:1}} Kusura bakma,\netrafta cirit atan şu canavarlar yüzünden\nsinirlerim çok gergin.\n{{3:1:0900}}{{0:3:0200}}Hateno Sahili'nden{{0:3:FFFF}} çıkıp koyunlarımı\nçalmaya geliyorlar. {{5:0}}Yakında biri bir çaresine\nbakmazsa elimde tek koyun kalmayacak!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{0:3:0200}}{{3:1:050E}}{{0:3:FFFF}}I hate that gang of monsters on \n{{0:3:0200}}Hateno Beach{{0:3:FFFF}}...{{1:8:FFFF00000200000003000000010000000003}}",
+      "tr": "{{0:3:0200}}{{3:1:050E}}{{0:3:FFFF}}{{0:3:0200}}Hateno Sahili'ndeki{{0:3:FFFF}} o canavar sürüsünden\nnefret ediyorum...{{1:8:FFFF00000200000003000000010000000003}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:020E}}The stupid ones who attack anything\nthat moves.{{5:0}} Last time they showed up,\nI gave them a taste of my pitchfork.\n{{3:1:0900}}But I had second thoughts about\nfollowing them back to their camp\non {{0:3:0200}}Hateno Beach{{0:3:FFFF}}.{{5:0}}\nI was mad enough to spit but maybe\nnot mad enough to take on {{0:3:0000}}seven\nmonsters {{0:3:FFFF}}at once.",
+      "tr": "{{3:1:020E}}Hareket eden her şeye saldıran o aptal\nyaratıklar işte.{{5:0}} Geçen gelişlerinde onlara\ndirgenimin tadını bir güzel gösterdim.\n{{3:1:0900}}Ama peşlerine düşüp {{0:3:0200}}Hateno Sahili'ndeki{{0:3:FFFF}}\nkamplarına kadar gitmeye gözüm yemedi.{{5:0}}\n\nBurnumdan soluyacak kadar öfkeliydim\nama aynı anda {{0:3:0000}}yedi canavara{{0:3:FFFF}} kafa tutacak\nkadar da delirmedim."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}It's southeast of the village.{{5:0}} Follow the\nwinding road, and you'll be there before\nyou know it.{{5:1}}\nIt's well-known enough that you can\nprobably find it on a {{0:3:0200}}map{{0:3:FFFF}}, come to that.",
+      "tr": "{{3:1:0004}}Köyün güneydoğusunda kalır.{{5:0}} Kıvrımlı\nyolu takip edersen göz açıp kapayıncaya\nkadar varırsın.{{5:1}}\nOldukça bilinen bir yerdir zaten, {{0:3:0200}}haritaya{{0:3:FFFF}}\nbaksan da kolayca bulursun."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0601}}Good... *sigh* {{5:0}}Good-bye.{{5:2}}{{0:4}}I'm sorry if we got off on the wrong foot.{{5:2}}\nUh...{{5:0}}that's all...",
+      "tr": "{{3:1:0601}}Güle... *iç çeker* {{5:0}}Güle güle.{{5:2}}{{0:4}}Tanışmamız biraz ters başladıysa kusura\nbakma.{{5:2}} Şey... {{5:0}}hepsi bu kadar..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0012}}The sheep have calmed down. {{5:0}}I think\nthey get that they're not about to be\nsnatched at any moment.\n{{3:1:0001}}Hey... {{5:0}}Sorry if I'm off the mark in asking\nthis, {{3:1:0B06}}but are you the one who took care\nof those monsters?{{1:4:040001000001}}",
+      "tr": "{{3:1:0012}}Koyunlar nihayet sakinleşti. {{5:0}}Her an kapılıp\ngötürülmeyeceklerini anladılar sanırım.\n\n{{3:1:0001}}Hey... {{5:0}}Yanlış tahmin ediyorsam kusura\nbakma ama {{3:1:0B06}}o canavarların icabına bakan\nkişi sen misin yoksa?{{1:4:040001000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:010B}}I had a feeling.{{0:4}}{{3:1:0001}}When the sheep all calmed down,\nI thought, \"Maybe he did it...\"{{0:4}}So it seems I owe you some thanks.",
+      "tr": "{{3:1:010B}}İçime doğmuştu zaten.{{0:4}}{{3:1:0001}}Koyunların hepsi sakinleşince içimden,\n\"Belki de o çocuk halletmiştir...\" dedim.{{0:4}}Görünüşe göre sana bir teşekkür borçluyum."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:080E}}Oh, no you don't!",
+      "tr": "{{3:1:080E}}Hadi oradan, kül yutmam ben!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0601}}You can't hide the truth from me.{{5:1}}\nI might not feel it in my bones like the\nsheep do, but I'm no fool, either.\nWhich is to say...{{5:0}}{{5:0}}um...{{5:2}} Thanks.",
+      "tr": "{{3:1:0601}}Gerçeği benden saklayamazsın.{{5:1}} Koyunlar\ngibi iliklerimde hissetmesem de aptal\ndeğilim sonuçta.\nYani demem o ki... {{5:0}}{{5:0}}şey...{{5:2}} Teşekkür ederim."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0109}}It'll be nice to have a night's sleep\nwithout worrying about my flock.\n\n{{3:1:0001}}And, er...{{5:0}} If you want...{{5:0}}you can talk\nto me anytime. {{5:1}}O-or not!",
+      "tr": "{{3:1:0109}}Sürüm için endişelenmeden deliksiz bir\ngece uykusu çekmek çok iyi gelecek.\n\n{{3:1:0001}}Bir de şey...{{5:0}} İstersen...{{5:0}} ne zaman canın\nçekerse gelip benimle konuşabilirsin. {{5:1}}\nY-ya da konuşmazsın!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}This isn't much of a reward, but hey,\nit's light.{{5:0}} That counts for something.",
+      "tr": "{{3:1:0001}}Pek büyük bir ödül sayılmaz ama en\nazından yükte hafif.{{5:0}} Bu da bir şeydir."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0010}}I wanted to give you some {{0:3:0200}}fresh milk{{0:3:FFFF}},\nbut you don't have room for any.{{0:4}}Go drink some {{0:3:0200}}fresh milk{{0:3:FFFF}}{{5:0}}—or sell it,\nthat works too—and come back.",
+      "tr": "{{3:1:0010}}Sana biraz {{0:3:0200}}taze süt{{0:3:FFFF}} verecektim ama\nçantanda hiç yer kalmamış.{{0:4}}Git elindeki {{0:3:0200}}taze sütlerden{{0:3:FFFF}}{{5:0}} biraz iç -ya da\nsat, o da olur- sonra tekrar gel."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}Though, it could certainly be worse...",
+      "tr": "{{3:1:0001}}Gerçi çok daha beter de olabilirdi..."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}The scent of the soil is the smell of life\nitself. {{5:2}}If you ask me, anyway.",
+      "tr": "{{3:1:0001}}Toprağın kokusu yaşamın ta kendisidir.{{5:2}}\nBana sorarsan öyle tabii."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}The sheep have been eating and sleeping\nbetter.{{5:0}} They're yielding more milk too.{{5:1}}\nYou've single-handedly saved my flock!",
+      "tr": "{{3:1:0001}}Koyunların yemesi de uykusu da düzene\ngirdi.{{5:0}} Üstelik daha bol süt veriyorlar.{{5:1}}\nSürümü tek başına kurtardın resmen!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0010}}Say...{{5:0}}is that the {{0:3:0200}}blue flame{{0:3:FFFF}} from the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}?{{0:4}}What are you doing with it? {{5:0}}Some kind\nof scientific ritual?",
+      "tr": "{{3:1:0010}}Baksana...{{5:0}} o elindeki {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'ndan{{0:3:FFFF}} çıkan {{0:3:0200}}Mavi Alev{{0:3:FFFF}} mi?{{0:4}}Ne yapıyorsun onunla? {{5:0}}Bilimsel bir ayin\nfalan mı?"
+    },
+    {
+      "label": "talk27",
+      "en": "{{0:3:0200}}{{3:1:0010}}{{0:3:FFFF}}That's the {{0:3:0200}}flame {{0:3:FFFF}}they use up at the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}!{{5:0}} Where are\nyou taking it?",
+      "tr": "{{0:3:0200}}{{3:1:0010}}{{0:3:FFFF}}O yukarıda, {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'nda{{0:3:FFFF}} kullandıkları {{0:3:0200}}alev{{0:3:FFFF}}!{{5:0}}\nNereye götürüyorsun onu?"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}Anything else you wanna know?{{1:8:FFFF00000200000003000000010000000003}}",
+      "tr": "{{3:1:0000}}Merak ettiğin başka bir şey var mı?{{1:8:FFFF00000200000003000000010000000003}}"
+    }
+  ]
+}

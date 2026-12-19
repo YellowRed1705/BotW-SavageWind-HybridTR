@@ -1,0 +1,220 @@
+{
+  "file": "EventFlowMsg/Npc_Road_043.msbt",
+  "entries": [
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:010B}}Thanks for stepping in, kid.{{5:1}} I owe you!",
+      "tr": "{{3:1:010B}}Araya girdiğin için sağ ol evlat.{{5:1}}\nSana borçlandım!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:010B}}I didn't think you had it in you, kid,\nbut you surprised me. {{5:0}}Thanks!",
+      "tr": "{{3:1:010B}}Sende bu kadar iş olduğunu sanmazdım\nevlat, beni şaşırttın. {{5:0}}Sağ ol!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}Good going, kid! I mean that!",
+      "tr": "{{3:1:010B}}Aferin evlat! Ciddiyim!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:010B}}Hey, kid! I {{5:0}}like your style!",
+      "tr": "{{3:1:010B}}Hey evlat! {{5:0}}Tarzını beğendim!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:010B}}Whew. Kid, if I ever make it back to\nGerudo Town, the first glass of\nNoble Pursuit is on me.{{5:1}}",
+      "tr": "{{3:1:010B}}Oh. Evlat, bir gün Gerudo Kasabası'na\ndönersem ilk kadeh Asil Takip benden.{{5:1}}"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:010B}}Next to you, kid, I might as well be a\nsand-seal pup!",
+      "tr": "{{3:1:010B}}Senin yanında evlat, yavru kum foku\ngibi kaldım!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:010B}}Those monsters were out for blood, and\nif not for you, it would have been mine.{{5:1}}\nThanks for the rescue!",
+      "tr": "{{3:1:010B}}O canavarlar kana susamıştı, sen\nolmasan benim kanımı dökeceklerdi.{{5:1}}\nKurtardığın için sağ ol!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0320}}Owww...{{5:1}} A Gerudo ought to have known\nbetter than that. {{5:1}}But I've never been\nmy best around monsters.",
+      "tr": "{{3:1:0320}}Aah...{{5:1}} Bir Gerudo bundan iyisini\nbilmeliydi. {{5:1}}Ama canavarların yanında\nhiç iyi olamadım."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}OK, that was enough mortal peril for\none day.",
+      "tr": "{{3:1:032A}}Tamam, bir gün için bu kadar ölüm\ntehlikesi yeter."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Close calls like this get my stomach all\ntied up in knots.",
+      "tr": "{{3:1:032A}}Böyle kıl payı kurtulmalar mideme\nkramp sokuyor."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:0416}}Don't think—just run! {{5:1}}There's a {{0:3:0200}}Guardian{{0:3:FFFF}}\non its way!",
+      "tr": "{{3:1:0416}}Düşünme, koş! {{5:1}}Bir {{0:3:0200}}Muhafız{{0:3:FFFF}} geliyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}I owe you big-time, and I always repay\nmy debts!",
+      "tr": "{{3:1:010B}}Sana büyük borçlandım ve ben borcumu\nhep öderim!"
+    },
+    {
+      "label": "Near00",
+      "en": "Hylians are good folk...",
+      "tr": "Hylianlar iyi insanlardır..."
+    },
+    {
+      "label": "Near01",
+      "en": "Gorons are hardy folk...",
+      "tr": "Goronlar dayanıklı halktır..."
+    },
+    {
+      "label": "Near02",
+      "en": "Travelers are so curious.",
+      "tr": "Gezginler çok meraklı."
+    },
+    {
+      "label": "Near03",
+      "en": "Cooks are the best folk.",
+      "tr": "Aşçılar en iyi insanlardır."
+    },
+    {
+      "label": "Near04",
+      "en": "I'll never get used to rain.",
+      "tr": "Yağmura asla alışamayacağım."
+    },
+    {
+      "label": "MSG_Akka_00",
+      "en": "{{3:1:0002}}Hey, kid! {{5:0}}Are you trying to get\nsomeplace? {{5:1}}Do you have a map?{{0:4}}If you do, then it's good to set a goal to\nreach and then check your map every\nso often to get your bearings.\n{{3:1:0109}}Take me, for instance—{{5:0}}my goal is to find\na fine, strapping voe! {{5:1}}Best of luck with\nwhatever your goal is, kid!",
+      "tr": "{{3:1:0002}}Hey evlat! {{5:0}}Bir yere mi gitmeye\nçalışıyorsun? {{5:1}}Haritan var mı?{{0:4}}Varsa kendine bir hedef belirleyip\nyönünü bulmak için arada bir haritana\nbakmak iyidir.\n{{3:1:0109}}Mesela ben...{{5:0}} hedefim iri yarı, sağlam\nbir voe bulmak! {{5:1}}Senin hedefin neyse\nbol şans evlat!"
+    },
+    {
+      "label": "MSG_Akka_00_1",
+      "en": "{{3:1:0002}}It's good to set a goal to reach and then\ncheck your map every so often to get\nyour bearings.",
+      "tr": "{{3:1:0002}}Kendine bir hedef belirleyip yönünü\nbulmak için arada bir haritana bakmak\niyidir."
+    },
+    {
+      "label": "MSG_Akka_01",
+      "en": "{{3:1:0002}}I've traveled from the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}} in \nthe southwest all the way here to {{0:3:0200}}Akkala{{0:3:FFFF}}{{5:0}}\non my journey to find a partner.\nThe best parts of it have been getting to\nmeet all the peoples of the world and\nhearing their thoughts and perspectives.\n{{3:1:0109}}That's my advice to you:{{5:0}} don't be shy\nwith the people you meet, no matter\nwhat they look like!",
+      "tr": "{{3:1:0002}}Eş bulmak için güneybatıdaki {{0:3:0200}}Gerudo\nÇölü'nden{{0:3:FFFF}} kalkıp ta buraya, {{0:3:0200}}Akkala'ya{{0:3:FFFF}}{{5:0}}\ngeldim.\nEn güzel yanı dünyanın bütün halklarıyla\ntanışıp onların düşüncelerini ve bakış\naçılarını dinlemek oldu.\n{{3:1:0109}}Sana tavsiyem:{{5:0}} neye benzerlerse\nbenzesinler, tanıştığın insanlara karşı\nçekingen olma!"
+    },
+    {
+      "label": "MSG_Akka_01_1",
+      "en": "{{3:1:0002}}I've traveled from the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}} in \nthe southwest all the way here to {{0:3:0200}}Akkala{{0:3:FFFF}}{{5:0}}\non my journey to find a partner.\nThe best parts of it have been getting to\nmeet all the peoples of the world and\nhearing their thoughts and perspectives.",
+      "tr": "{{3:1:0002}}Eş bulmak için güneybatıdaki {{0:3:0200}}Gerudo\nÇölü'nden{{0:3:FFFF}} kalkıp ta buraya, {{0:3:0200}}Akkala'ya{{0:3:FFFF}}{{5:0}}\ngeldim.\nEn güzel yanı dünyanın bütün halklarıyla\ntanışıp onların düşüncelerini ve bakış\naçılarını dinlemek oldu."
+    },
+    {
+      "label": "MSG_Akka_02",
+      "en": "{{3:1:0010}}Someone I met a while ago told me\nabout a rare set of arrows deep inside\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.\nIt might be something to remember\nif you ever find yourself exploring\nthe place.",
+      "tr": "{{3:1:0010}}Bir süre önce tanıştığım biri, {{0:3:0200}}Hyrule\nKalesi'nin{{0:3:FFFF}} derinliklerindeki nadir bir\nok takımından bahsetti.\nBir gün orayı keşfedecek olursan aklında\nbulunsun."
+    },
+    {
+      "label": "MSG_Akka_02_1",
+      "en": "{{3:1:0002}}Remember to look for a rare set\nof arrows if you ever find yourself\nexploring the castle.",
+      "tr": "{{3:1:0002}}Bir gün kaleyi keşfedecek olursan nadir\nbir ok takımı aramayı unutma."
+    },
+    {
+      "label": "MSG_Akka_03",
+      "en": "{{3:1:0002}}You any good with a bow, kid?{{0:4}}If you can hit a mark, then try aiming for\nheads with monsters and eyes with\nGuardians.\n{{3:1:0109}}Keep practicing your aim, and someday\nyou might even pierce the heart of—{{5:2}}\n{{3:1:0001}}monsters. I obviously meant monsters.",
+      "tr": "{{3:1:0002}}Yay kullanmakta iyi misin evlat?{{0:4}}Hedefi vurabiliyorsan canavarların\nkafasına, Muhafızların da gözüne nişan\nal.\n{{3:1:0109}}Nişanını geliştirmeye devam et, bir gün\nkalbini bile delebilirsin...{{5:2}}\n{{3:1:0001}}canavarların. Tabii ki canavarları\nkastettim."
+    },
+    {
+      "label": "MSG_Akka_03_1",
+      "en": "{{3:1:0002}}When using a bow, you want to aim for\nthe head with monsters and the eyes\nwith Guardians.",
+      "tr": "{{3:1:0002}}Yay kullanırken canavarların kafasına,\nMuhafızların ise gözüne nişan al."
+    },
+    {
+      "label": "MSG_Akka_04",
+      "en": "{{3:1:0002}}Hey, kid! I'm sure you've fought your\nshare of the riffraff, but have you ever\nrun up against the really big ones?\nStand and fight? {{5:0}}Cut and run? {{5:0}}It all\ndepends on what condition your\nweapons are in, really.\n{{3:1:0510}}If your quiver runs dry and all your\nweapons break in the middle of a fight...{{5:1}}\nWell, I hope you have a backup plan.",
+      "tr": "{{3:1:0002}}Hey evlat! Ayak takımıyla epey\ndövüşmüşsündür ama hiç gerçekten iri\nolanlarla karşılaştın mı?\nDurup dövüşmek mi? {{5:0}}Kaçıp gitmek mi? {{5:0}}\nHepsi silahlarının ne durumda olduğuna\nbağlı aslında.\n{{3:1:0510}}Dövüşün ortasında okun biter ve bütün\nsilahların kırılırsa...{{5:1}} Umarım bir\nyedek planın vardır."
+    },
+    {
+      "label": "MSG_Akka_04_1",
+      "en": "{{3:1:0002}}Stand and fight? {{5:0}}Cut and run? {{5:0}}It all\ndepends on what condition your\nweapons are in, really.\nIf your quiver runs dry and all your\nweapons break in the middle of a fight...{{5:1}}\nWell, I hope you have a backup plan.",
+      "tr": "{{3:1:0002}}Durup dövüşmek mi? {{5:0}}Kaçıp gitmek mi? {{5:0}}\nHepsi silahlarının ne durumda olduğuna\nbağlı aslında.\nDövüşün ortasında okun biter ve bütün\nsilahların kırılırsa...{{5:1}} Umarım bir\nyedek planın vardır."
+    },
+    {
+      "label": "RetMSG_Akka_00",
+      "en": "{{3:1:0002}}Hey, kid! Ever hear of a thing called\n{{0:3:0000}}Fang and Bone{{0:3:FFFF}}?{{0:4}}Check your map for a pond in the north\nthat looks like a skull. {{5:1}}If it's not on there\nyet, you'll know it when you see it.\nThat pond at night is where you'll run\ninto {{0:3:0000}}Fang and Bone{{0:3:FFFF}}, if you've got the\nstomach for it.",
+      "tr": "{{3:1:0002}}Hey evlat! {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} diye bir şey\nduydun mu?{{0:4}}Haritanda kuzeyde kafatasına benzeyen\nbir gölete bak. {{5:1}}Henüz haritanda yoksa\nbile görünce tanırsın.\nGece o gölete gidersen, miden de\nkaldırırsa {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} ile orada\nkarşılaşırsın."
+    },
+    {
+      "label": "RetMSG_Akka_00_1",
+      "en": "{{3:1:0002}}Check your map for a pond in the north\nthat looks like a skull. {{5:1}}If it's not on there\nyet, you'll know it when you see it.\nThat pond at night is where you'll run\ninto {{0:3:0000}}Fang and Bone{{0:3:FFFF}}, if you've got the\nstomach for it.",
+      "tr": "{{3:1:0002}}Haritanda kuzeyde kafatasına benzeyen\nbir gölete bak. {{5:1}}Henüz haritanda yoksa\nbile görünce tanırsın.\nGece o gölete gidersen, miden de\nkaldırırsa {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}} ile orada\nkarşılaşırsın."
+    },
+    {
+      "label": "RetMSG_Akka_01",
+      "en": "{{3:1:0002}}You there! {{5:0}}Hylian kid! {{5:0}}It's nice to meet\nyou. {{5:1}}Out here in Akkala, we have all\nsorts: Zora, Goron, Rito, you name it.\nTime was, we didn't mix much, but\nthings change. {{5:0}}And I'm glad they have!{{0:4}}Some people travel the world for glory,\nfor money, for thrills... {{5:2}}But me, I do it\nfor love.{{0:4}}{{3:1:0109}}Easy there, though, kid.{{5:0}} You're way too\nyoung for me.",
+      "tr": "{{3:1:0002}}Hey sen! {{5:0}}Hylian çocuk! {{5:0}}Tanıştığımıza\nmemnun oldum. {{5:1}}Burada Akkala'da her\ntürden halk var: Zora, Goron, Rito...\nEskiden pek kaynaşmazdık ama devir\ndeğişti. {{5:0}}İyi ki de değişmiş!{{0:4}}Kimi şan için, kimi para için, kimi\nheyecan için dünyayı gezer... {{5:2}}Ama ben\naşk için geziyorum.{{0:4}}{{3:1:0109}}Sakin ol ama evlat.{{5:0}} Benim için çok\nküçüksün."
+    },
+    {
+      "label": "RetMSG_Akka_01_1",
+      "en": "{{3:1:0002}}Out here in Akkala, we have all sorts:\nZora, Goron, Rito, you name it.\n\nSome people travel the world for glory,\nfor money, for thrills... {{5:2}}But me, I do it\nfor love.",
+      "tr": "{{3:1:0002}}Burada Akkala'da her türden halk var:\nZora, Goron, Rito, ne ararsan.\n\nKimi şan için, kimi para için, kimi\nheyecan için dünyayı gezer... {{5:2}}Ama ben\naşk için geziyorum."
+    },
+    {
+      "label": "RetMSG_Akka_02",
+      "en": "{{3:1:0002}}Hey, kid! I'm sure you know by now that\nyour quiver runs dry quick, but do you\nremember to keep an eye on your bow?\nIt's best to keep a sturdy backup or two,\njust in case the one you're using snaps\nat the worst possible moment.\n{{3:1:0109}}I keep my most important weapon well-\noiled and tightly strung. {{5:0}}Otherwise, how\nwill I ever pierce anyone's heart?",
+      "tr": "{{3:1:0002}}Hey evlat! Okların çabuk bittiğini\nartık biliyorsundur ama yayına da göz\nkulak oluyor musun?\nKullandığın yay en kötü anda kırılırsa\ndiye yanında bir iki sağlam yedek\ntaşımak en iyisidir.\n{{3:1:0109}}Ben en önemli silahımı hep yağlı ve\ngergin tutarım. {{5:0}}Yoksa birinin kalbini\nnasıl deleceğim?"
+    },
+    {
+      "label": "RetMSG_Akka_02_1",
+      "en": "{{3:1:0002}}It's best to keep a sturdy backup bow or\ntwo, just in case the one you're using\nsnaps at the worst possible moment.",
+      "tr": "{{3:1:0002}}Kullandığın yay en kötü anda kırılırsa\ndiye yanında bir iki sağlam yedek yay\ntaşımak en iyisidir."
+    },
+    {
+      "label": "RetMSG_Akka_03",
+      "en": "{{3:1:0000}}Hey, kid! {{5:0}}Even the best bow is useless\nif your quiver runs dry, right? {{5:0}}I mean,\nwhat else are you going to do with it?\n{{3:1:0512}}Life has a funny way of throwing you\nfor a loop, and it's not always as nice\nas bumping into a cutie out of nowhere.\n{{3:1:0001}}Make sure you stock up on arrows before\nsomething bumps into you. {{5:0}}Get me?",
+      "tr": "{{3:1:0000}}Hey evlat! {{5:0}}Okun kalmadıysa en iyi\nyay bile işe yaramaz, değil mi? {{5:0}}Yani\nonunla başka ne yapabilirsin ki?\n{{3:1:0512}}Hayatın insanı şaşırtma huyu vardır,\nher zaman yoktan yere tatlı biriyle\nkarşılaşmak kadar hoş olmaz.\n{{3:1:0001}}Karşına bir şey çıkmadan önce ok\nstokla. {{5:0}}Anladın mı?"
+    },
+    {
+      "label": "RetMSG_Akka_03_1",
+      "en": "{{3:1:0512}}Life has a funny way of throwing you\nfor a loop, and it's not always as nice\nas bumping into a cutie out of nowhere.\n{{3:1:0001}}Make sure you stock up on arrows before\nsomething bumps into you. {{5:0}}Get me?",
+      "tr": "{{3:1:0512}}Hayatın insanı şaşırtma huyu vardır,\nher zaman yoktan yere tatlı biriyle\nkarşılaşmak kadar hoş olmaz.\n{{3:1:0001}}Karşına bir şey çıkmadan önce ok\nstokla. {{5:0}}Anladın mı?"
+    },
+    {
+      "label": "RetMSG_Akka_04",
+      "en": "{{3:1:0002}}Hey, kid. {{5:1}}{{0:2:5000}}Yeah, I know you're a voe, but you're\nstill a kid to me.{{0:2:6400}}{{0:4}}{{3:1:0109}}I size up every voe coming and going\ndown the road for eligibility.{{0:4}}{{3:1:0001}}They're different ages, sizes, sometimes\neven races, so it's hard to make a call.{{5:1}}\nI probably look like a creep to them...",
+      "tr": "{{3:1:0002}}Hey evlat. {{5:1}}{{0:2:5000}}Evet, voe olduğunu biliyorum ama\nbenim gözümde hala çocuksun.{{0:2:6400}}{{0:4}}{{3:1:0109}}Yoldan gelip geçen her voe'yu uygun mu\ndiye süzüyorum.{{0:4}}{{3:1:0001}}Farklı yaşlarda, boylarda, hatta bazen\nfarklı ırklardanlar, karar vermek zor.{{5:1}}\nOnlara sapık gibi görünüyorumdur kesin..."
+    },
+    {
+      "label": "RetMSG_Akka_04_1",
+      "en": "{{3:1:0109}}I size up every voe coming and going\ndown the road for eligibility.{{0:4}}{{3:1:0001}}They're different ages, sizes, sometimes\neven races, so it's hard to make a call.{{5:1}}\nI probably look like a creep to them...",
+      "tr": "{{3:1:0109}}Yoldan gelip geçen her voe'yu uygun mu\ndiye süzüyorum.{{0:4}}{{3:1:0001}}Farklı yaşlarda, boylarda, hatta bazen\nfarklı ırklardanlar, karar vermek zor.{{5:1}}\nOnlara sapık gibi görünüyorumdur kesin..."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}I came all the way out from the\n{{0:3:0200}}Gerudo Desert{{0:3:FFFF}}, far to the southwest,\non my voe hunt.\nI figured the other vai will tire out and\nstick close to home. {{5:0}}Out here in Akkala,\nthe field should be wide open.",
+      "tr": "{{3:1:0002}}Voe avım için ta güneybatıdaki {{0:3:0200}}Gerudo\nÇölü'nden{{0:3:FFFF}} buralara kadar geldim.\n\nDiğer vai'ler yorulup eve yakın kalır\ndiye düşündüm. {{5:0}}Burada, Akkala'da\nmeydan bana kalmış olmalı."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0002}}Everything is so different in the outside\nworld. {{5:0}}I hear your folk complain about\nthe rain often, but I never get tired of it.",
+      "tr": "{{3:1:0002}}Dış dünyada her şey çok farklı. {{5:0}}\nSizinkilerin yağmurdan sık sık yakındığını\nduyuyorum ama ben hiç bıkmıyorum."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0002}}The rain helps cool me off when I get\ntoo flushed from staring at voe.",
+      "tr": "{{3:1:0002}}Voe'lara bakmaktan yüzüm kızarınca\nyağmur beni serinletiyor."
+    }
+  ]
+}

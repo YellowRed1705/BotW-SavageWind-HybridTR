@@ -1,0 +1,250 @@
+{
+  "file": "EventFlowMsg/Npc_Road_032.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0510}}I shouldn't have had so much trouble\nwith a weakling.{{5:1}} I'm supposed to be\nbetter than that.",
+      "tr": "{{3:1:0510}}Böyle zayıf bir yaratıkla bu kadar\nuğraşmamalıydım.{{5:1}} Bundan daha iyi\nolmam gerek."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}That was a hot one, even for the desert.{{5:1}}\nI wouldn't have made it without your\nhelp.{{5:0}} Sarqso!",
+      "tr": "{{3:1:0012}}Çöl için bile fazlasıyla sıcaktı.{{5:1}}\nYardımın olmasa kurtulamazdım.{{5:0}}\nSarqso!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:010B}}I wouldn't have made it out of that\nwithout your help. {{5:0}}Sarqso!",
+      "tr": "{{3:1:010B}}Yardımın olmasa buradan sağ\nçıkamazdım.{{5:0}} Sarqso!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0006}}The way you fight... {{5:0}}I've never seen\nanyone that good. {{5:0}}Not even the\nYiga Clan.",
+      "tr": "{{3:1:0006}}Dövüş tarzın...{{5:0}} Bu kadar iyisini hiç\ngörmemiştim.{{5:0}} Yiga Klanı'nda bile."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0002}}I hate this... {{5:0}}That should have been no\nproblem, but here we are.\n\nIf I had my usual gear, no monster that\nsmall would dare approach me.",
+      "tr": "{{3:1:0002}}Bundan nefret ediyorum...{{5:0}} Hiç sorun\nolmamalıydı ama işte buradayız.\n\nHer zamanki teçhizatım yanımda olsaydı\no kadar ufak bir canavar yaklaşmaya\nbile cesaret edemezdi."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0006}}You seem at home in battle. {{5:1}}You're...{{5:0}}not\na member of the Yiga Clan, are you?{{0:4}}Hah, what am I saying? {{5:0}}As if any of\nthose jackals would go to the trouble\nof saving me.",
+      "tr": "{{3:1:0006}}Savaşta pek rahatsın.{{5:1}} Sen...{{5:0}} Yiga\nKlanı'ndan değilsin, değil mi?{{0:4}}Hah, ne diyorum ben?{{5:0}} O çakallardan\nbiri beni kurtarmaya zahmet eder mi hiç."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}Grr...{{5:2}} I hoped I wouldn't run into any\ntrouble here.",
+      "tr": "{{3:1:030C}}Hrrr...{{5:2}} Burada başıma iş açılmasın\ndiye ummuştum."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}Whew...{{5:1}} I'm on an important mission.\nThose things almost got in the way of it.",
+      "tr": "{{3:1:030C}}Oh...{{5:1}} Önemli bir görevdeyim.\nO yaratıklar neredeyse engel oluyordu."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:020E}}Grh... {{5:0}}I'll take any monster in a fair fight!{{5:1}}\nBut it's another story when they cheat\nand catch you by surprise.",
+      "tr": "{{3:1:020E}}Hrr...{{5:0}} Adil bir dövüşte her canavarı\nyenerim!{{5:1}} Ama hile yapıp gafil\navladıklarında iş değişiyor."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:020E}}Sa'oten! {{5:0}}If I had my usual trusty blade,\nthese sands you see before you would\nbe littered with their guts!",
+      "tr": "{{3:1:020E}}Sa'oten!{{5:0}} Her zamanki güvenilir kılıcım\nyanımda olsaydı şu kumlar onların\nleşleriyle dolardı!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0000}}I have to thank you somehow. {{5:0}}Is this\nenough?",
+      "tr": "{{3:1:0000}}Sana teşekkür etmem gerek.{{5:0}}\nBu yeterli olur mu?"
+    },
+    {
+      "label": "Near00",
+      "en": "It's getting warm.",
+      "tr": "Hava ısınıyor."
+    },
+    {
+      "label": "Near01",
+      "en": "Another broiling day...",
+      "tr": "Yine kavurucu bir gün..."
+    },
+    {
+      "label": "Near02",
+      "en": "It's finally cooling off...",
+      "tr": "Sonunda serinliyor..."
+    },
+    {
+      "label": "Near03",
+      "en": "Tonight's chilly again.",
+      "tr": "Bu gece yine ayaz var."
+    },
+    {
+      "label": "hello",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "hello01",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "hello02",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "first",
+      "en": "{{3:1:0010}}Hmmmm...{{5:1}} You look like your everyday\ntraveler, but how can I be sure?{{5:2}}{{0:4}}Don't tell anyone...{{5:1}}but I'm no merchant.{{5:0}}\n{{3:1:0002}}I'm a Gerudo Town soldier in disguise.{{0:4}}{{3:1:000C}}Ever heard of the Yiga Clan?{{5:0}} They're a\ngroup of thieving bandits who have\ncaused all sorts of trouble back in town.\nI got a tip that some of them go\nincognito as travelers to ambush\nthe unwary.\nThat's why I'm dressed as a simple\nmerchant. {{5:1}}My mission is to blend in\nand stay on guard in case they strike.\nThey were bold enough to strike at\nGerudo Town, so I wouldn't be shocked\nif they struck at travelers, too...",
+      "tr": "{{3:1:0010}}Hımmm...{{5:1}} Sıradan bir gezgine\nbenziyorsun ama nasıl emin olabilirim?{{5:2}}{{0:4}}Kimseye söyleme...{{5:1}} ama ben tüccar\ndeğilim.{{5:0}} {{3:1:0002}}Kılık değiştirmiş bir Gerudo\nKasabası askeriyim.{{0:4}}{{3:1:000C}}Yiga Klanı'nı duydun mu?{{5:0}} Kasabada her\ntürlü belaya sebep olan hırsız bir\nhaydut çetesi.\nBazılarının gezgin kılığına girip gafil\navlamak için pusu kurduğuna dair ihbar\naldım.\nO yüzden basit bir tüccar gibi giyindim.{{5:1}}\nGörevim aralarına karışıp saldırmaları\nhaline karşı tetikte beklemek.\nGerudo Kasabası'na saldıracak kadar\ncüretkarlar, gezginlere de saldırmalarına\nhiç şaşmam..."
+    },
+    {
+      "label": "first_00",
+      "en": "{{3:1:0010}}Hmmmm...{{5:1}} You look like your everyday\ntraveler...{{5:2}}{{0:4}}{{3:1:0002}}Don't tell anyone...{{5:1}}but I'm no merchant.{{5:0}}\nI'm a Gerudo Town soldier in disguise.{{0:4}}Ever heard of the Yiga Clan?{{5:0}} They're a\ngroup of thieving bandits who caused\ntrouble back in town a while back.\n{{3:1:0010}}We put them down, but we may not have\ngotten them all... I was tipped off that\nsome have been ambushing travelers.\nThat's why I'm dressed as a simple\nmerchant. {{5:1}}My mission is to blend in\nand stay on guard in case they strike.\nEven with their hideout sacked, any\nstragglers are still dangerous.{{5:1}}\nPerhaps more dangerous...",
+      "tr": "{{3:1:0010}}Hımmm...{{5:1}} Sıradan bir gezgine\nbenziyorsun...{{5:2}}{{0:4}}{{3:1:0002}}Kimseye söyleme...{{5:1}} ama ben tüccar\ndeğilim.{{5:0}} Kılık değiştirmiş bir Gerudo\nKasabası askeriyim.{{0:4}}Yiga Klanı'nı duydun mu?{{5:0}} Bir süre önce\nkasabada bela çıkaran hırsız bir haydut\nçetesi.\n{{3:1:0010}}Onları dağıttık ama hepsini yakalamamış\nolabiliriz... Bazılarının gezginlere pusu\nkurduğuna dair ihbar aldım.\nO yüzden basit bir tüccar gibi giyindim.{{5:1}}\nGörevim aralarına karışıp saldırmaları\nhaline karşı tetikte beklemek.\nSığınakları basılmış olsa da sağ kalanlar\nhala tehlikeli.{{5:1}} Belki daha bile\ntehlikeli..."
+    },
+    {
+      "label": "MSG_Gerud_00",
+      "en": "{{3:1:0010}}I've been watching, and I feel safe\nsaying there's no one suspicious around\nhere. {{5:1}}Still, I'll keep my eyes open.",
+      "tr": "{{3:1:0010}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.{{5:1}} Yine de\ngözümü dört açacağım."
+    },
+    {
+      "label": "MSG_Gerud_00_1",
+      "en": "{{3:1:0004}}Things seem fine around here. {{5:1}}Still, I'll\nkeep my eyes open.",
+      "tr": "{{3:1:0004}}Buralarda her şey yolunda gibi.{{5:1}}\nYine de gözümü dört açacağım."
+    },
+    {
+      "label": "MSG_Gerud_0100",
+      "en": "{{3:1:0010}}I've been watching, and I feel safe\nsaying there's no one suspicious\naround here.\n{{3:1:0004}}That doesn't mean I can relax, though.{{5:0}}\nThe surviving Yiga Clan could strike\nat any moment. {{5:1}}I'll keep my eyes open.",
+      "tr": "{{3:1:0010}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.\n\n{{3:1:0004}}Yine de rahatlayamam.{{5:0}} Sağ kalan\nYiga Klanı üyeleri her an saldırabilir.{{5:1}}\nGözümü dört açacağım."
+    },
+    {
+      "label": "MSG_Gerud_0100_1",
+      "en": "{{3:1:0004}}The surviving Yiga Clan could strike\nat any moment. {{5:1}}I'd better keep my\neyes open.",
+      "tr": "{{3:1:0004}}Sağ kalan Yiga Klanı üyeleri her an\nsaldırabilir.{{5:1}} Gözümü dört açsam\niyi olur."
+    },
+    {
+      "label": "MSG_Gerud_01",
+      "en": "{{3:1:0001}}Ever since {{0:3:0200}}Naboris {{0:3:FFFF}}showed up again,\nwe've had no end of problems here.{{5:2}}\n\nAnyone who knows anything about the\ndesert, like my people, takes pains to\navoid the thing.\n{{3:1:0004}}You should get to safety somewhere like\nKara Kara Bazaar before {{0:3:0200}}Naboris{{0:3:FFFF}}'s\nlightning strikes you down.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Naboris{{0:3:FFFF}} yeniden ortaya çıktığından\nberi burada dert bitmiyor.{{5:2}}\n\nBenim halkım gibi çölü bilen herkes\nondan uzak durmaya özen gösterir.\n\n{{3:1:0004}}{{0:3:0200}}Naboris'in{{0:3:FFFF}} yıldırımı seni çarpmadan\nKara Kara Çarşısı gibi güvenli bir yere\ngitmelisin."
+    },
+    {
+      "label": "MSG_Gerud_01_1",
+      "en": "{{3:1:0206}}You're still here? Don't you understand\nthe dangers?{{0:4}}{{3:1:0001}}Sa'oten!{{3:1:0500}} Don't blame me if {{0:3:0200}}Naboris{{0:3:FFFF}}'s\nlightning strikes you down.",
+      "tr": "{{3:1:0206}}Hala burada mısın? Tehlikenin farkında\ndeğil misin?{{0:4}}{{3:1:0001}}Sa'oten!{{3:1:0500}} {{0:3:0200}}Naboris'in{{0:3:FFFF}} yıldırımı seni\nçarparsa beni suçlama."
+    },
+    {
+      "label": "MSG_Gerud_01_2",
+      "en": "{{0:3:0200}}{{3:1:0001}}Naboris {{0:3:FFFF}}has stopped terrorizing the\ndesert, but that doesn't mean it's a safe\nplace now. Not even for us Gerudo.{{5:2}}\n{{3:1:0004}}If you intend to travel the desert,\nbe sure that you're equipped for\nthe journey.",
+      "tr": "{{0:3:0200}}{{3:1:0001}}Naboris{{0:3:FFFF}} çöle dehşet saçmayı bıraktı\nama bu artık güvenli olduğu anlamına\ngelmez. Biz Gerudolar için bile.{{5:2}}\n{{3:1:0004}}Çölde yolculuk yapacaksan yolculuğa\nuygun donanımın olsun."
+    },
+    {
+      "label": "MSG_Gerud_01_3",
+      "en": "{{3:1:0004}}If you intend to travel the desert,\nbe sure that you're equipped for\nthe journey.",
+      "tr": "{{3:1:0004}}Çölde yolculuk yapacaksan yolculuğa\nuygun donanımın olsun."
+    },
+    {
+      "label": "MSG_Gerud_02",
+      "en": "{{3:1:0001}}A lot of people gather around this little\noutpost, I've noticed.{{0:4}}I've been watching, and I feel safe\nsaying there's no one suspicious around\nhere. {{5:1}}Still, I'll keep my eyes open.",
+      "tr": "{{3:1:0001}}Bu küçük karakolun etrafında çok insan\ntoplanıyor, fark ettim.{{0:4}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.{{5:1}} Yine de\ngözümü dört açacağım."
+    },
+    {
+      "label": "MSG_Gerud_02_1",
+      "en": "{{3:1:0004}}I've been watching, and I feel safe\nsaying there's no one suspicious around\nhere. {{5:1}}Still, I'll keep my eyes open.",
+      "tr": "{{3:1:0004}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.{{5:1}} Yine de\ngözümü dört açacağım."
+    },
+    {
+      "label": "MSG_Gerud_03",
+      "en": "{{3:1:0001}}If you're going into the desert, traveler,\nlisten well.{{0:4}}There are sandstorms out there so thick\nyou can't tell vai from voe. {{5:1}}Don't get\ncaught up in one if you value your life!",
+      "tr": "{{3:1:0001}}Çöle gideceksen iyi dinle gezgin.{{0:4}}Orada vai'yi voe'dan ayırt edemeyeceğin\nkadar yoğun kum fırtınaları çıkar.{{5:1}}\nCanına değer veriyorsan birine yakalanma!"
+    },
+    {
+      "label": "MSG_Gerud_03_1",
+      "en": "{{3:1:0004}}There are sandstorms out there so thick\nyou can't tell vai from voe. {{5:1}}Don't get\ncaught up in one if you value your life!",
+      "tr": "{{3:1:0004}}Orada vai'yi voe'dan ayırt edemeyeceğin\nkadar yoğun kum fırtınaları çıkar.{{5:1}}\nCanına değer veriyorsan birine yakalanma!"
+    },
+    {
+      "label": "MSG_Gerud_04",
+      "en": "{{3:1:0001}}Relax around here for even one second,\nand you're begging for the Yiga Clan to\nmake you a target. {{5:1}}I have to stay alert.",
+      "tr": "{{3:1:0001}}Buralarda bir saniye bile gevşersen\nYiga Klanı'na hedef olmak için davetiye\nçıkarırsın.{{5:1}} Tetikte kalmalıyım."
+    },
+    {
+      "label": "MSG_Gerud_04_1",
+      "en": "{{3:1:0004}}This is a nice place to relax in the middle\nof a long journey, huh?{{5:2}} WRONG! {{5:0}}That's\nwhat the Yiga Clan WANTS you to think!",
+      "tr": "{{3:1:0004}}Uzun bir yolculuğun ortasında dinlenmek\niçin güzel bir yer, ha?{{5:2}} YANLIŞ!{{5:0}}\nYiga Klanı'nın da tam İSTEDİĞİ bu!"
+    },
+    {
+      "label": "RetMSG_Gerud_00",
+      "en": "{{3:1:0001}}I've been watching, and I feel safe\nsaying there's no one suspicious\naround here.\nBut the other soldiers are working day\nand night to root out the surviving Yiga\nClan jackals. {{5:0}}{{3:1:0004}}I've got to do my part too.",
+      "tr": "{{3:1:0001}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.\n\nAma diğer askerler sağ kalan Yiga Klanı\nçakallarını temizlemek için gece gündüz\nçalışıyor.{{5:0}} {{3:1:0004}}Ben de üstüme düşeni\nyapmalıyım."
+    },
+    {
+      "label": "RetMSG_Gerud_00_1",
+      "en": "{{3:1:0004}}The other soldiers are working day and\nnight to root out the surviving Yiga Clan\njackals. {{5:0}}I've got to do my part too.",
+      "tr": "{{3:1:0004}}Diğer askerler sağ kalan Yiga Klanı\nçakallarını temizlemek için gece gündüz\nçalışıyor.{{5:0}} Ben de üstüme düşeni\nyapmalıyım."
+    },
+    {
+      "label": "RetMSG_Gerud_0100",
+      "en": "{{3:1:0010}}I've been watching, and I feel safe\nsaying there's no one suspicious\naround here.\nBut the survivors of the Yiga Clan could\nshow their faces here at any moment.{{5:0}}\n{{3:1:0004}}We have to be ready when they do.",
+      "tr": "{{3:1:0010}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.\n\nAma Yiga Klanı'ndan sağ kalanlar her an\nburada boy gösterebilir.{{5:0}}\n{{3:1:0004}}Geldiklerinde hazır olmalıyız."
+    },
+    {
+      "label": "RetMSG_Gerud_0100_1",
+      "en": "{{3:1:0004}}The survivors of the Yiga Clan could\nshow their faces here at any moment.{{5:0}}\nWe have to be ready when they do.",
+      "tr": "{{3:1:0004}}Yiga Klanı'ndan sağ kalanlar her an\nburada boy gösterebilir.{{5:0}}\nGeldiklerinde hazır olmalıyız."
+    },
+    {
+      "label": "RetMSG_Gerud_01",
+      "en": "{{3:1:0206}}Don't blame me if you go wandering the\ndeserts and {{0:3:0200}}Naboris{{0:3:FFFF}}'s lightning strikes\nyou down.\n{{3:1:0001}}We Gerudo know better than to go\nanywhere near that thing.{{0:4}}{{3:1:0004}}I heard our chief might be doing\nsomething about {{0:3:0200}}Naboris{{0:3:FFFF}}, but...{{5:0}}until\nshe does, be smart and stay away.",
+      "tr": "{{3:1:0206}}Çölde dolanırken {{0:3:0200}}Naboris'in{{0:3:FFFF}} yıldırımı\nseni çarparsa beni suçlama.\n\n{{3:1:0001}}Biz Gerudolar o şeyin yanına bile\nyaklaşmamamız gerektiğini biliriz.{{0:4}}{{3:1:0004}}Şefimizin {{0:3:0200}}Naboris{{0:3:FFFF}} için bir şeyler\nyapacağını duydum ama...{{5:0}} o halledene\nkadar akıllı ol ve uzak dur."
+    },
+    {
+      "label": "RetMSG_Gerud_01_1",
+      "en": "{{3:1:0206}}You're still hanging around here?{{5:0}} Don't\nblame me when {{0:3:0200}}Naboris{{0:3:FFFF}}'s lightning fries\nyou to a crisp.",
+      "tr": "{{3:1:0206}}Hala buralarda mı dolanıyorsun?{{5:0}}\n{{0:3:0200}}Naboris'in{{0:3:FFFF}} yıldırımı seni kızartınca\nbeni suçlama."
+    },
+    {
+      "label": "RetMSG_Gerud_02",
+      "en": "{{3:1:0001}}The people here never seem to get\ntired, no matter what time of day it is.{{0:4}}I've been watching, and I feel safe\nsaying there's no one suspicious around\nhere. {{5:1}}Still, I'll keep my eyes open.",
+      "tr": "{{3:1:0001}}Buradaki insanlar günün hangi saati\nolursa olsun hiç yorulmuyor gibi.{{0:4}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.{{5:1}} Yine de\ngözümü dört açacağım."
+    },
+    {
+      "label": "RetMSG_Gerud_02_1",
+      "en": "{{3:1:0004}}I've been watching, and I feel safe\nsaying there's no one suspicious around\nhere. {{5:1}}Still, I'll keep my eyes open.",
+      "tr": "{{3:1:0004}}Etrafı gözlüyorum, şimdilik şüpheli\nkimse yok diyebilirim.{{5:1}} Yine de\ngözümü dört açacağım."
+    },
+    {
+      "label": "RetMSG_Gerud_03",
+      "en": "{{3:1:0001}}One warning if you're planning to go\ninto the desert: {{5:0}}there are sandstorms out\nthere so thick you can't tell vai from voe.\n{{3:1:0004}}Don't get caught up in one if you value\nyour life!",
+      "tr": "{{3:1:0001}}Çöle gitmeyi planlıyorsan bir uyarı:{{5:0}}\norada vai'yi voe'dan ayırt edemeyeceğin\nkadar yoğun kum fırtınaları çıkar.\n{{3:1:0004}}Canına değer veriyorsan birine yakalanma!"
+    },
+    {
+      "label": "RetMSG_Gerud_03_1",
+      "en": "{{3:1:0004}}There are sandstorms out there so thick\nyou can't tell vai from voe. {{5:1}}Don't get\ncaught up in one if you value your life!",
+      "tr": "{{3:1:0004}}Orada vai'yi voe'dan ayırt edemeyeceğin\nkadar yoğun kum fırtınaları çıkar.{{5:1}}\nCanına değer veriyorsan birine yakalanma!"
+    },
+    {
+      "label": "RetMSG_Gerud_04",
+      "en": "{{3:1:0001}}If anyone at this stable lets their guard\ndown, those Yiga Clan jackals are bound\nto show their true colors.\nI have to keep a careful eye out for any\nsuspicious characters.",
+      "tr": "{{3:1:0001}}Bu ahırda biri gardını indirirse o Yiga\nKlanı çakalları mutlaka gerçek yüzlerini\ngösterir.\nŞüpheli tiplere karşı gözümü dört\naçmalıyım."
+    },
+    {
+      "label": "RetMSG_Gerud_04_1",
+      "en": "{{3:1:0004}}Those Yiga Clan jackals will pounce on\nanyone who lets their guard down.{{5:1}}\nI can't afford to relax for even a moment.",
+      "tr": "{{3:1:0004}}O Yiga Klanı çakalları gardını indiren\nherkesin üstüne atlar.{{5:1}}\nBir an bile gevşeyemem."
+    },
+    {
+      "label": "RetMSG_Gerud_0400",
+      "en": "{{3:1:0010}}If the tip I heard is true about the Yiga\nClan being masters of disguise, they\ncould be anyone here at this stable.\n{{3:1:0004}}I can't afford to let my guard slip for\neven a moment.{{0:4}}Sooner or later, they'll mistake me for\na simple traveler, and that's when I'll\nhave them dead to rights.",
+      "tr": "{{3:1:0010}}Yiga Klanı'nın kılık değiştirme ustası\nolduğu doğruysa bu ahırdaki herhangi\nbiri olabilirler.\n{{3:1:0004}}Gardımı bir an bile indiremem.{{0:4}}Er ya da geç beni sıradan bir gezgin\nsanacaklar, işte o zaman onları suçüstü\nyakalayacağım."
+    },
+    {
+      "label": "RetMSG_Gerud_0400_1",
+      "en": "{{3:1:0004}}The Yiga Clan are supposedly masters of\ndisguise, but I bet they won't count on\ntheir prey being in disguise too. {{5:0}}Heheh.",
+      "tr": "{{3:1:0004}}Yiga Klanı kılık değiştirme ustasıymış\nama avlarının da kılık değiştirdiğini\nhesaba katmamışlardır.{{5:0}} Heheh."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0510}}*sigh* Most guards don't stray too far\nfrom town.{{0:4}}They claim it's to keep a close eye on\nthings there, but I suspect it's so they\ndon't wear themselves out walking.",
+      "tr": "{{3:1:0510}}*iç çeker* Çoğu muhafız kasabadan\nfazla uzaklaşmaz.{{0:4}}Oradaki işlere göz kulak olmak için\nderler ama bence yürümekten yorulmamak\niçin."
+    }
+  ]
+}

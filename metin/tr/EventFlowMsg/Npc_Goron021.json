@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/Npc_Goron021.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "I'm lost...",
+      "tr": "Kayboldum..."
+    },
+    {
+      "label": "0001",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Bye.",
+      "tr": "Güle güle."
+    },
+    {
+      "label": "0003",
+      "en": "Do you know Yunobo?",
+      "tr": "Yunobo'yu tanıyor musun?"
+    },
+    {
+      "label": "0004",
+      "en": "The Boss asked.",
+      "tr": "Patron istedi."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0A00}}Oh! It's a Hylian!{{5:1}} Hello there!",
+      "tr": "{{3:1:0A00}}Aa! Bir Hylialı!{{5:1}} Merhaba!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B00}}I guess if you're not used to this area,\nit's easy to lose your way...\n\n{{3:1:0000}}When that happens, try findin' a spot\nthat's high up to scope things out.",
+      "tr": "{{3:1:0B00}}Buralara alışık değilsen yolunu\nkaybetmen çok normal tabii...\n\n{{3:1:0000}}Öyle olduğunda etrafı kolaçan etmek\niçin yüksek bir yer bulmayı dene."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}No matter how ya slice it,\nI'm Bargoh of the Gorons!",
+      "tr": "{{3:1:0004}}Nereden bakarsan bak,\nben Goronlardan Bargoh!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}G'bye!",
+      "tr": "{{3:1:0004}}Güle güle!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Good timing, little guy!\n\n\n{{3:1:0101}}{{0:3:0200}}Rudania {{0:3:FFFF}}stopped makin' a ruckus,{{5:0}}\nso we can all finally relax.",
+      "tr": "{{3:1:0000}}Tam üstüne geldin ufaklık!\n\n\n{{3:1:0101}}{{0:3:0200}}Rudania{{0:3:FFFF}} ortalığı birbirine katmayı bıraktı,{{5:0}}\nsonunda hepimiz rahatlayabiliriz."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Ever since that {{0:3:0200}}big lizard {{0:3:FFFF}}appeared on\n{{0:3:0200}}Death Mountain{{0:3:FFFF}}, there've been lots of\nmonsters in this area.\nI'm here to make sure they don't come\nanywhere near us!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} o {{0:3:0200}}koca kertenkele{{0:3:FFFF}} ortaya\nçıktığından beri buralarda bir sürü\ncanavar türedi.\nBize yaklaşmamalarını sağlamak için\nburada nöbet tutuyorum!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0002}}Mornin'!{{5:0}} What a beautiful day!",
+      "tr": "{{3:1:0002}}Günaydın!{{5:0}} Ne güzel bir gün!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0002}}Hello! {{5:0}}Nice weather, eh?",
+      "tr": "{{3:1:0002}}Merhaba! {{5:0}}Hava güzel, değil mi?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0002}}Evenin'! {{5:0}}The moon is nice and\nclear tonight.",
+      "tr": "{{3:1:0002}}İyi akşamlar! {{5:0}}Bu gece ay pırıl pırıl\nparlıyor."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0006}}What's up, little guy?{{1:8:030022004E00500043005F0047006F0072006F006E00320031005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0006}}Ne haber ufaklık?{{1:8:030022004E00500043005F0047006F0072006F006E00320031005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}By the way... What are ya doin' here?{{1:8:030022004E00500043005F0047006F0072006F006E00320031005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0000}}Bu arada... Burada ne arıyorsun?{{1:8:030022004E00500043005F0047006F0072006F006E00320031005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0006}}What's a Hylian like you doin'\ntryin' to sniff out Yunobo?{{1:10:040001CD}}\n\n{{0:2:7D00}}{{3:1:0A00}}HUH? {{5:2}}The Boss asked you to?!{{0:2:6400}}\n\n\n{{3:1:0000}}Well, if the Boss sent ya,{{5:0}} I have no\nchoice but to cooperate!",
+      "tr": "{{3:1:0006}}Senin gibi bir Hylialı neden Yunobo'nun\nizini sürüyor bakayım?{{1:10:040001CD}}\n\n{{0:2:7D00}}{{3:1:0A00}}HA? {{5:2}}Patron mu senden istedi?!{{0:2:6400}}\n\n\n{{3:1:0000}}Eh, seni Patron gönderdiyse{{5:0}} yardımcı\nolmaktan başka çarem yok!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Anything else?{{1:8:030022004E00500043005F0047006F0072006F006E00320031005F00590075006E0062006F000000000001000000020000000003}}",
+      "tr": "{{3:1:0000}}Başka bir şey var mı?{{1:8:030022004E00500043005F0047006F0072006F006E00320031005F00590075006E0062006F000000000001000000020000000003}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0004}}Yunobo went back to {{0:3:0200}}Goron City{{0:3:FFFF}}.\n\n\nBy the way... Did somethin' happen\nat {{0:3:0200}}Death Mountain{{0:3:FFFF}}?\n\n{{3:1:0B00}}By the look on Yunobo's face...{{5:0}}\nI dunno, it just seems like he's\nbeen through somethin'!",
+      "tr": "{{3:1:0004}}Yunobo {{0:3:0200}}Goron Şehri'ne{{0:3:FFFF}} döndü.\n\n\nBu arada... {{0:3:0200}}Ölüm Dağı'nda{{0:3:FFFF}} bir şey mi\noldu?\n\n{{3:1:0B00}}Yunobo'nun yüzündeki ifadeye bakılırsa...{{5:0}}\nBilmem, sanki başından büyük bir iş\ngeçmiş gibi duruyor!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0A00}}Whoa! It's a Hylian! That's unexpected.{{5:2}}\nWhat are ya doin' here, little guy?\n\n{{3:1:0000}}There's only an abandoned mine past\nthis point. That and lots of monsters.{{5:2}}\nIn other words, it's dangerous!",
+      "tr": "{{3:1:0A00}}Vay! Bir Hylialı! Hiç beklemiyordum.{{5:2}}\nBurada ne işin var ufaklık?\n\n{{3:1:0000}}Buradan ötede sadece terk edilmiş bir\nmaden var. Bir de sürüyle canavar.{{5:2}}\nYani anlayacağın çok tehlikeli!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0004}}If you're lookin' for Yunobo, he went to\nthe {{0:3:0000}}Abandoned North Mine{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}Yunobo'yu arıyorsan {{0:3:0000}}Terk Edilmiş Kuzey\nMadeni'ne{{0:3:FFFF}} gitti."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0004}}If you're lookin' for Yunobo, he's at the\n{{0:3:0000}}Boss{{0:3:FFFF}}'s house.",
+      "tr": "{{3:1:0004}}Yunobo'yu arıyorsan {{0:3:0000}}Patron'un{{0:3:FFFF}} evindedir."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}It's 'cause {{0:3:0200}}Rudania {{0:3:FFFF}}is back again...\n\n\nI bet he's tryin' to help fix up the\n{{0:3:0200}}Boss{{0:3:FFFF}}'s back {{5:0}}so they can drive back\nthat awful beast, just like always.",
+      "tr": "{{3:1:0000}}Çünkü {{0:3:0200}}Rudania{{0:3:FFFF}} yine ortaya çıktı...\n\n\nEminim her zamanki gibi o korkunç\ncanavarı püskürtebilmeleri için{{5:0}} {{0:3:0200}}Patron'un{{0:3:FFFF}}\nbelini iyileştirmeye yardım ediyordur."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0004}}If you're lookin' for Yunobo, he went to\nthe {{0:3:0000}}Bridge of Eldin{{0:3:FFFF}}.\n\nYou'll find it waaay down this road,{{5:2}}\nover the hill and past the bridge.\n\nIt's past the area that's past the area\nthat's past the Goron Hot Springs.{{5:0}}\nThat's where it is.",
+      "tr": "{{3:1:0004}}Yunobo'yu arıyorsan {{0:3:0000}}Eldin Köprüsü'ne{{0:3:FFFF}}\ngitti.\n\nBu yoldan taaa aşağı inip{{5:2}} tepeyi aşacak\nve köprüyü geçeceksin.\n\nGoron Kaplıcaları'nı geçince gelen yerin\nötesindeki bölgenin de ilerisinde.{{5:0}}\nİşte tam orada."
+    }
+  ]
+}

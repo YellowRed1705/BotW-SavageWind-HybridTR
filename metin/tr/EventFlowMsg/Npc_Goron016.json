@@ -1,0 +1,210 @@
+{
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmph! Hmph!",
+      "tr": "Hıh! Hıh!"
+    },
+    {
+      "label": "near01",
+      "en": "Well then...",
+      "tr": "Pekala..."
+    },
+    {
+      "label": "near02",
+      "en": "Phew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "near03",
+      "en": "*snort*",
+      "tr": "*burnundan solur*"
+    },
+    {
+      "label": "0000",
+      "en": "Sorry!",
+      "tr": "Kusura bakma!"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Please?",
+      "tr": "Lütfen?"
+    },
+    {
+      "label": "0003",
+      "en": "No, thanks.",
+      "tr": "Yok, sağ ol."
+    },
+    {
+      "label": "0004",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0005",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0006",
+      "en": "I'm sorry?",
+      "tr": "Efendim?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0206}}...What are you starin' at?{{1:4:000001000001}}",
+      "tr": "{{3:1:0206}}...Ne dikip duruyorsun gözlerini?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0206}}...I'm workin' here. Buzz off.",
+      "tr": "{{3:1:0206}}...Çalışıyoruz şurada. İkile."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:020E}}Hmph...",
+      "tr": "{{3:1:020E}}Hıh..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0204}}...What now?{{1:4:000001000001}}",
+      "tr": "{{3:1:0204}}...Yine ne var?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0600}}Time for some shut-eye...",
+      "tr": "{{3:1:0600}}Biraz kestirme vakti..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Hmph...",
+      "tr": "{{3:1:0000}}Hıh..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:020E}}You're distractin' me!",
+      "tr": "{{3:1:020E}}Dikkatimi dağıtıyorsun!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:020E}}If ya don't need anything, get outta here.",
+      "tr": "{{3:1:020E}}Bir işin yoksa toz ol buradan."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:020E}}Again and again...{{5:0}} I can't stand it.",
+      "tr": "{{3:1:020E}}Tekrar tekrar...{{5:0}} Katlanamıyorum artık."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:020E}}I don't have time to deal with\nyour nonsense!",
+      "tr": "{{3:1:020E}}Senin saçmalıklarınla uğraşacak\nvaktim yok!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:020E}}Pull yourself together!",
+      "tr": "{{3:1:020E}}Kendine gel!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}If ya lose or break the {{0:3:0200}}Boulder Breaker{{0:3:FFFF}}{{5:0}}\nand ya want me to make another one...\n\njust bring me a {{0:3:0200}}cobble crusher{{0:3:FFFF}},\n{{0:3:0000}}five pieces {{0:3:FFFF}}of {{0:3:0200}}flint{{0:3:FFFF}}, and a {{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Kaya Kırıcı'yı{{0:3:FFFF}} kaybeder ya da kırarsan{{5:0}}\nve yenisini dövmemi istersen...\n\nbana bir {{0:3:0200}}Taş Ezen{{0:3:FFFF}}, {{0:3:0000}}beş parça{{0:3:FFFF}}\n{{0:3:0200}}çakmak taşı{{0:3:FFFF}} ve bir {{0:3:0200}}elmas{{0:3:FFFF}} getirmen yeter."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0004}}Oh... Looks like ya don't have the\n{{0:3:0200}}Boulder Breaker{{0:3:FFFF}}. You'd better look and\nsee if ya dropped it somewhere.",
+      "tr": "{{3:1:0004}}Aa... Görünüşe göre {{0:3:0200}}Kaya Kırıcı{{0:3:FFFF}} yanında\ndeğil. Bir yerde düşürmüş müsün diye\ngidip baksan iyi olur."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0010}}Looks like ya don't have the\n{{0:3:0200}}Boulder Breaker{{0:3:FFFF}}...\n\nIf ya want a new one, I'm gonna need\na {{0:3:0200}}cobble crusher{{0:3:FFFF}}, {{0:3:0000}}five pieces {{0:3:FFFF}}of {{0:3:0200}}flint{{0:3:FFFF}},\nand a {{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0010}}Görünüşe göre {{0:3:0200}}Kaya Kırıcı{{0:3:FFFF}} yanında\ndeğil...\n\nYenisini istiyorsan bana bir {{0:3:0200}}Taş Ezen{{0:3:FFFF}},\n{{0:3:0000}}beş parça{{0:3:FFFF}} {{0:3:0200}}çakmak taşı{{0:3:FFFF}} ve bir {{0:3:0200}}elmas{{0:3:FFFF}}\nlazım olacak."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}You don't have a {{0:3:0200}}cobble crusher{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Yanında {{0:3:0200}}Taş Ezen{{0:3:FFFF}} yok..."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}You don't have a {{0:3:0200}}diamond{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Yanında {{0:3:0200}}elmas{{0:3:FFFF}} yok..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}You don't have a {{0:3:0200}}cobble crusher{{0:3:FFFF}}\nor a {{0:3:0200}}diamond{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Yanında ne {{0:3:0200}}Taş Ezen{{0:3:FFFF}} var\nne de {{0:3:0200}}elmas{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}You need more pieces of {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Daha fazla {{0:3:0200}}çakmak taşı{{0:3:FFFF}} lazım..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Look, ya don't have a {{0:3:0200}}cobble crusher{{0:3:FFFF}},\nand ya don't have enough {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Bak, yanında {{0:3:0200}}Taş Ezen{{0:3:FFFF}} yok,\nyeterince {{0:3:0200}}çakmak taşı{{0:3:FFFF}} da yok..."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}You don't have a {{0:3:0200}}diamond{{0:3:FFFF}}, and you don't\nhave enough pieces of {{0:3:0200}}flint{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Yanında {{0:3:0200}}elmas{{0:3:FFFF}} yok, yeterince\n{{0:3:0200}}çakmak taşı{{0:3:FFFF}} da yok..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0800}}If ya don't have everything I need,\nthen I can't do anything for ya.\n\n{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If ya want another {{0:3:0200}}Boulder Breaker{{0:3:FFFF}},\nbring me a{{0:3:0200}} cobble crusher{{0:3:FFFF}}, {{0:3:0000}}five pieces{{0:3:FFFF}}\nof {{0:3:0200}}flint{{0:3:FFFF}}, and a {{0:3:0200}}diamond{{0:3:FFFF}}.",
+      "tr": "{{3:1:0800}}Gereken her şeyi getirmezsen\nsenin için hiçbir şey yapamam.\n\n{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Yeni bir {{0:3:0200}}Kaya Kırıcı{{0:3:FFFF}} istiyorsan\nbana bir {{0:3:0200}}Taş Ezen{{0:3:FFFF}}, {{0:3:0000}}beş parça{{0:3:FFFF}}\n{{0:3:0200}}çakmak taşı{{0:3:FFFF}} ve bir {{0:3:0200}}elmas{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "talk23",
+      "en": "{{0:3:0200}}{{3:1:0006}}Diamonds {{0:3:FFFF}}are a precious ore you can't\neasily find, even around these parts.\n{{5:2}}You sure ya want me to do this?{{1:4:040005000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0006}}Elmas{{0:3:FFFF}}, buralarda bile kolay kolay\nbulamayacağın değerli bir cevherdir.\n{{5:2}}Bunu yapmamı istediğine emin misin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0800}}Hmph. {{5:1}}Come back when ya want me\nto forge it again.",
+      "tr": "{{3:1:0800}}Hıh. {{5:1}}Yeniden dövmemi istediğinde\ngelirsin."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0600}}Right. I'll get started, then.{{5:2}}\nWait over there.",
+      "tr": "{{3:1:0600}}Pekala. Başlıyorum o halde.{{5:2}}\nŞurada bekle."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0600}}Hmph.{{5:0}} I must say... I did a great job!{{5:2}}\nGo on, take it.",
+      "tr": "{{3:1:0600}}Hıh.{{5:0}} Doğrusu... harika iş çıkardım!{{5:2}}\nHadi, al bakalım."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:020E}}Hey...{{1:10:060001CD}}",
+      "tr": "{{3:1:020E}}Hey...{{1:10:060001CD}}"
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0004}}I've got work to do. {{5:0}}Outta my way!",
+      "tr": "{{3:1:0004}}Yapacak işim var. {{5:0}}Çekil yolumdan!"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}You want this?{{1:10:000001CD}}",
+      "tr": "{{3:1:0000}}Bunu mu istiyorsun?{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0004}}Here's one I screwed up... {{5:0}}\nYou can have it.",
+      "tr": "{{3:1:0004}}Şu elimde berbat ettiğim bir tane var... {{5:0}}\nSenin olsun."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0002}}So...you're the one to inherit the\n{{0:3:0200}}Boulder Breaker{{0:3:FFFF}}, eh?\n\nI wonder if a pip-squeak like you can\nhandle Daruk's sword...\n\nWell, whatever. It is what it is.",
+      "tr": "{{3:1:0002}}Demek... {{0:3:0200}}Kaya Kırıcı'nın{{0:3:FFFF}} varisi\nsensin ha?\n\nSenin gibi bir bücürük Daruk'un kılıcını\ntaşıyabilecek mi bakalım...\n\nAman, neyse ne. Olan olmuş."
+    }
+  ]
+}

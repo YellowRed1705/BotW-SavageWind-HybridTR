@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis006.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0900}}I waited for a really long time, but...\nI couldn't find the man who was able to\nsneak into Gerudo Town.\n{{3:1:0000}}The desert can be so unpleasant, and\nwaiting around in it is hard work.",
+      "tr": "{{3:1:0900}}Çok uzun süre bekledim ama... Gerudo\nKasabası'na sızmayı başaran adamı\nbulamadım.\n{{3:1:0000}}Çöl o kadar bunaltıcı ki burada beklemek\ngerçekten yorucu."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0A15}}{{0:2:7D00}}Oh, w-w-w-wow!{{5:1}}{{0:2:6400}}\n{{0:3:0300}}{{0:2:5000}}This beautiful lady is totally my type! Don't mess\nthis up, don't mess this up...{{0:2:6400}}{{0:3:FFFF}}\n{{3:1:0600}}H-h-h-hey there! Date you want a go\ndo on to?!{{5:2}}\n{{0:2:5000}}...*sigh*...{{0:2:6400}}",
+      "tr": "{{3:1:0A15}}{{0:2:7D00}}Ay, v-v-vay canına!{{5:1}}{{0:2:6400}}\n{{0:3:0300}}{{0:2:5000}}Bu güzel hanımefendi tam benim tipim!\nBatırma, sakın batırma...{{0:2:6400}}{{0:3:FFFF}}\n{{3:1:0600}}M-m-merhaba! Çıkmak benimle ister misin\nbir buluşmaya?!{{5:2}}\n{{0:2:5000}}...*of*...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{0:2:5000}}{{3:1:0021}}Gerudo Town...{{5:1}} So many girls...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Gerudo Kasabası...{{5:1}} Ne kadar çok kız...{{0:2:6400}}"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "file": "EventFlowMsg/HutagoHatago_Ch_001.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}They're wild, so 'til you calm 'em, it's\ngonna be one crazy ride. But there's no\nfeeling quite like taming a wild stallion!\nTrust me—I took second place in the\nHyrule Horse-Taming Competition!",
+      "tr": "{{3:1:0000}}Yabani oldukları için sakinleştirene\nkadar çılgın bir yolculuk olur. Ama\nyaban atı evcilleştirmek gibisi yoktur!\nBana güven; Hyrule At Evcilleştirme\nYarışması'nda ikinci oldum ben!"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0B00}}HEY!\nI saw that look you gave me!{{5:0}}\n...{{5:2}}\n{{3:1:0700}}{{0:2:7D00}}Fine!{{0:2:6400}}\n\n\n{{3:1:0000}}You don't believe me? Let's go, pal!\nYou and me. Right here. Right now.\n\nYou want to challenge the second-place\nHyrule Horse-Taming Competition winner\nto a tame-off?! YOU GOT IT, MISTER!{{1:4:030004000001}}",
+      "tr": "{{3:1:0B00}}HEY!\nBana attığın o bakışı gördüm!{{5:0}}\n...{{5:2}}\n{{3:1:0700}}{{0:2:7D00}}Pekala!{{0:2:6400}}\n\n\n{{3:1:0000}}Bana inanmıyor musun? Gel bakalım!\nSen ve ben. Burada. Şimdi.\n\nHyrule At Evcilleştirme Yarışması\nikincisine meydan mı okuyorsun?!\nKABUL EDİYORUM, DELİKANLI!{{1:4:030004000001}}"
+    },
+    {
+      "label": "0003",
+      "en": "Uhh... OK.",
+      "tr": "Ee... Tamam."
+    },
+    {
+      "label": "0004",
+      "en": "Sorry. I have to go.",
+      "tr": "Kusura bakma, gitmem gerek."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{5:1}}{{3:1:0400}}Wh—\n\n\n{{3:1:0A00}}WHAT?!\n\n\nYou would dare turn down a challenge\nfrom me, the {{0:2:5000}}second{{0:2:6400}} greatest horse \ntamer in the world, Rensa?\n{{3:1:0B00}}WELL!{{5:2}} Uh... I guess there's not much I\ncan do about that.\n\n{{3:1:0100}}It's only natural that the title of \"Hyrule\nHorse-Taming Competition Runner-Up\"\nwould strike fear in your heart.\nBut I, Rensa, would never run or hide!\nCome back when you have the \nconfidence to challenge my taming skills!",
+      "tr": "{{5:1}}{{3:1:0400}}Ne...\n\n\n{{3:1:0A00}}NE?!\n\n\nDünyanın en iyi {{0:2:5000}}ikinci{{0:2:6400}} at terbiyecisi\nRensa'nın meydan okumasını reddetmeye\nmi cüret ediyorsun?\n{{3:1:0B00}}PEKALA!{{5:2}} Şey... Sanırım bu konuda\nyapabileceğim pek bir şey yok.\n\n{{3:1:0100}}\"Hyrule At Evcilleştirme Yarışması\nİkincisi\" unvanının yüreğine korku\nsalması çok normal elbette.\nAma ben, Rensa, asla kaçıp saklanmam!\nBecerilerime meydan okuyacak cesareti\nbulduğunda yine gel!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0700}}That's the spirit!\n\n\n{{3:1:0000}}The only rule is that you must bring a\nwild horse back to this spot within the\ntime limit!",
+      "tr": "{{3:1:0700}}İşte ruh budur!\n\n\n{{3:1:0000}}Tek kural şu: Süre dolmadan bu\nnoktaya bir yaban atı getireceksin!"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0100}}So then. Are you ready to start?\nOr did you...need something else\nentirely?{{1:6:05000600070008000003}}",
+      "tr": "{{3:1:0100}}Ee, o zaman... Başlamaya hazır mısın?\nYoksa bambaşka bir şey mi\nistiyordun?{{1:6:05000600070008000003}}"
+    },
+    {
+      "label": "0005",
+      "en": "It's on!",
+      "tr": "Başlayalım!"
+    },
+    {
+      "label": "0006",
+      "en": "Wild horses?",
+      "tr": "Yaban atları mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Nearby villages?",
+      "tr": "Yakındaki köyler?"
+    },
+    {
+      "label": "0008",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0600}}The great Rensa will never run nor hide!\nWhen you have the confidence to face\nme, we'll see who is the best!",
+      "tr": "{{3:1:0600}}Büyük Rensa asla kaçıp saklanmaz!\nKarşıma çıkacak cesareti topladığında,\nkimin en iyi olduğunu göreceğiz!"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0000}}The closest villages are {{0:3:0200}}Kakariko Village{{0:3:FFFF}}\nand {{0:3:0200}}Hateno Village{{0:3:FFFF}}.{{1:4:09000A000002}}",
+      "tr": "{{3:1:0000}}En yakın köyler {{0:3:0200}}Kakariko Köyü{{0:3:FFFF}}\nve {{0:3:0200}}Hateno Köyü'dür{{0:3:FFFF}}.{{1:4:09000A000002}}"
+    },
+    {
+      "label": "0009",
+      "en": "Kakariko Village?",
+      "tr": "Kakariko Köyü mü?"
+    },
+    {
+      "label": "0010",
+      "en": "Hateno Village?",
+      "tr": "Hateno Köyü mü?"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0000}}Hateno Village is on the east end of\nHyrule.\n\nIt hasn't been affected much by the\nCalamity, so it's a relatively quiet little\nplace.\n{{3:1:0B00}}...Give or take the occasional uppity\nscholar...\n\n{{3:1:0000}}Just follow the road north until it forks,\nthen take the road east the rest of\nthe way.\nIt's pretty far on foot, but it takes only a\nday or so on horseback.",
+      "tr": "{{3:1:0000}}Hateno Köyü, Hyrule'un en doğusunda\nyer alır.\n\nFelaket'ten pek etkilenmediği için\nnispeten sakin bir yerdir.\n\n{{3:1:0B00}}...Arada bir ukala bilginler çıksa da...\n\n\n{{3:1:0000}}Yoldan kuzeye doğru yol ayrımına kadar\ngit, sonra doğu yolunu sonuna kadar\ntakip et.\nYürüyerek hayli uzak ama at sırtında\nyaklaşık bir günde varırsın."
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0000}}So how about it? You ready for that\ncompetition now?{{1:6:05000600070008000003}}",
+      "tr": "{{3:1:0000}}Ee, ne diyorsun? Yarışmaya hazır\nmısın şimdi?{{1:6:05000600070008000003}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0000}}This area is chock full of wild horses.\nAny one of them will do!",
+      "tr": "{{3:1:0000}}Burası yaban atlarıyla dolu.\nHerhangi biri işini görür!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}My record is two minutes flat, so you\nneed to bring back a wild horse within\nthat time.\n{{3:1:0700}}PREPARE FOR EXTREME TAMING!",
+      "tr": "{{3:1:0000}}Benim rekorum tam iki dakika, yani\no süre içinde bir yaban atı getirmen\ngerekiyor.\n{{3:1:0700}}ÇILGIN TERBİYE BAŞLASIN!"
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0000}}Wild horses are a bit skittish, so you\nneed to sidle up to them nice and\nquiet-like.",
+      "tr": "{{3:1:0000}}Yaban atları biraz ürkektir, o yüzden\nyanlarına sessizce sokulman gerek."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0700}}{{0:2:7D00}}Amazing!\n\n\n{{3:1:0B00}}{{0:2:6400}}But...I can't believe you beat my\ntwo-minute record so easily...\n\n{{3:1:0000}}I mean, I won second place in the Hyrule\nHorse-Taming Competition! To be fair, it\nwas just my brother and I competing...\nAnyway, here's the purse for winning the\nsecond official Hyrule Horse-Taming\nCompetition! You earned it.",
+      "tr": "{{3:1:0700}}{{0:2:7D00}}İnanılmaz!\n\n\n{{3:1:0B00}}{{0:2:6400}}İki dakikalık rekorumu bu kadar\nkolay kıracağına inanamıyorum...\n\n{{3:1:0000}}Yani, Hyrule At Evcilleştirme\nYarışması'nda ikinci oldum ben!\nGerçi sadece kardeşimle ben yarıştık...\nNeyse, işte ikinci resmi Hyrule At\nEvcilleştirme Yarışması'nın ödülü!\nBunu hak ettin."
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:010B}}I guess there's more competition out\nthere than I knew about.{{5:1}} Maybe Hyrule\nisn't all bad after all!",
+      "tr": "{{3:1:010B}}Demek buralarda sandığımdan daha\nçetin rakipler varmış.{{5:1}} Belki de\nHyrule o kadar da fena değildir!"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0602}}Aaaaaand time's up!{{5:2}}\nAww, better luck next time...{{5:2}}",
+      "tr": "{{3:1:0602}}Veeee süre doldu!{{5:2}}\nAh, bir dahaki sefere artık...{{5:2}}"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:010A}}Hahaha! Breaking the two-minute mark is\npretty tough, right?\n\n{{3:1:0000}}But don't be discouraged. I mean, it took\nme years of practice to place second in\nthe Hyrule Horse-Taming Competition.",
+      "tr": "{{3:1:010A}}Hahaha! İki dakikanın altına inmek\nbayağı zormuş, değil mi?\n\n{{3:1:0000}}Ama moralini bozma. Hyrule At\nEvcilleştirme Yarışması'nda ikinci\nolmak için yıllarca çalıştım ben."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0000}}You want to try again to beat two\nminutes? Or did you need something\nelse?{{1:6:05000600070008000003}}",
+      "tr": "{{3:1:0000}}İki dakikayı geçmek için tekrar\ndenemek ister misin? Yoksa başka bir\nşey mi lazımdı?{{1:6:05000600070008000003}}"
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0700}}That's the spirit!\n\n\n{{3:1:0000}}The only rule is that you have to bring a\nwild horse back to this spot within the\ntime limit!\n{{3:1:0101}}LET'S GET IT ON!",
+      "tr": "{{3:1:0700}}İşte ruh budur!\n\n\n{{3:1:0000}}Tek kural, süre dolmadan bu noktaya\nbir yaban atı getirmen!\n\n{{3:1:0101}}BAŞLAYALIM!"
+    },
+    {
+      "label": "Talk_TimerCK_001",
+      "en": "{{3:1:0A15}}{{0:2:7D00}}Wh-what?!\n\n\n{{3:1:0B00}}{{0:2:6400}}To think that my second-place record\nin the official Hyrule Horse-Taming\nCompetition was broken so easily...{{5:2}}\n{{3:1:0000}}Although to be fair, the only participating\nathletes were me and my brother...{{5:2}}\n\n{{3:1:0700}}But by the Goddess, I admire your drive!\nI really need to get serious about taming\nhorses.\nAnyway, here's the purse for winning the\nsecond official Hyrule Horse-Taming\nCompetition! You earned it.",
+      "tr": "{{3:1:0A15}}{{0:2:7D00}}Ne-ne?!\n\n\n{{3:1:0B00}}{{0:2:6400}}Resmi Hyrule At Evcilleştirme\nYarışması'ndaki ikincilik rekorumun\nbu kadar kolay kırılacağı kimin aklına gelirdi...{{5:2}}\n{{3:1:0000}}Gerçi katılan tek yarışmacılar\nkardeşimle bendim ama...{{5:2}}\n\n{{3:1:0700}}Tanrıça aşkına, azmine hayran kaldım!\nAt evcilleştirme işini ciddiye almam\ngerekecek.\nNeyse, işte ikinci resmi Hyrule At\nEvcilleştirme Yarışması'nın ödülü!\nBunu hak ettin."
+    },
+    {
+      "label": "Npc_SouthHateru006_H_Near000",
+      "en": "I'll be waiting till whenever.",
+      "tr": "Ne zaman istersen buradayım."
+    },
+    {
+      "label": "Npc_SouthHateru006_AreaOut_01",
+      "en": "{{4:2:16004700720065006500740069006E0067005F0030003000}}Hey, where are you going?",
+      "tr": "{{4:2:16004700720065006500740069006E0067005F0030003000}}Hey, nereye gidiyorsun?"
+    },
+    {
+      "label": "Npc_SouthHateru006_AreaOut_02",
+      "en": "{{3:1:0000}}If you go too far, then I can't record\nan accurate time.\n\nCould you try to stay at least somewhat\nnear the stable?",
+      "tr": "{{3:1:0000}}Çok uzağa gidersen süreyi doğru\nölçemem.\n\nEn azından ahırın biraz yakınlarında\nkalabilir misin?"
+    }
+  ]
+}

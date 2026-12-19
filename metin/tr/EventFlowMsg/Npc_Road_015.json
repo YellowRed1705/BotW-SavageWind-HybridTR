@@ -1,0 +1,435 @@
+{
+  "file": "EventFlowMsg/Npc_Road_015.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}My donkey's back is packed with\ntop-choice merchandise,{{5:1}} so take\nyour time browsing the goods!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Eşeğimin sırtı birinci sınıf mallarla\ndolu,{{5:1}} acele etme, rahatça bak!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Something else you need?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Başka bir şeye ihtiyacın var mı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'm buying.",
+      "tr": "Alacağım."
+    },
+    {
+      "label": "0001",
+      "en": "I'm selling.",
+      "tr": "Satacağım."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:010B}}See you around.",
+      "tr": "{{3:1:010B}}Görüşürüz."
+    },
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0112}}You really saved my donkey there!",
+      "tr": "{{3:1:0112}}Eşeğimi gerçekten kurtardın!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0501}}{{4:1:11CD}}...How about you? Are you all right?",
+      "tr": "{{3:1:0501}}{{4:1:11CD}}...Ya sen? İyi misin?"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0112}}Phew!{{5:0}} I barely made it out!",
+      "tr": "{{3:1:0112}}Oh be!{{5:0}} Zor kurtuldum!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0112}}Saved at the last minute!",
+      "tr": "{{3:1:0112}}Son anda kurtulduk!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0513}}You all right?{{5:1}} You're not hurt, are you?",
+      "tr": "{{3:1:0513}}İyi misin?{{5:1}} Yaralanmadın, değil mi?"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:010B}}You really are amazing!",
+      "tr": "{{3:1:010B}}Gerçekten harikasın!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0312}}Phew... {{5:1}}I really thought that was the\nend right there.",
+      "tr": "{{3:1:0312}}Oh...{{5:1}} Orada işim bitti sandım."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:032C}}Aaaaagh... {{5:1}}That hurt!",
+      "tr": "{{3:1:032C}}Aaaaah...{{5:1}} Çok acıdı!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0520}}My donkey... {{5:1}}Is it OK?",
+      "tr": "{{3:1:0520}}Eşeğim...{{5:1}} İyi mi?"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}It's best to stay still in times like this...",
+      "tr": "{{3:1:032A}}Böyle zamanlarda kıpırdamadan durmak\nen iyisi..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:032A}}We don't stand a chance against a\n{{0:3:0200}}Guardian{{0:3:FFFF}}!{{5:1}} All we can do is RUN!",
+      "tr": "{{3:1:032A}}Bir {{0:3:0200}}Muhafız'a{{0:3:FFFF}} karşı hiç şansımız yok!{{5:1}}\nTek yapabileceğimiz KAÇMAK!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:0100}}Here's a little thank-you.",
+      "tr": "{{3:1:0100}}Küçük bir teşekkür hediyesi."
+    },
+    {
+      "label": "Near00",
+      "en": "Think fish. Think Lurelin!",
+      "tr": "Balık mı? Lurelin'den!"
+    },
+    {
+      "label": "Near01",
+      "en": "Come on over!",
+      "tr": "Buyur, gel!"
+    },
+    {
+      "label": "Near02",
+      "en": "Have a look-see!",
+      "tr": "Şöyle bir göz at!"
+    },
+    {
+      "label": "Near03",
+      "en": "Fruits from Lurelin!",
+      "tr": "Lurelin'den meyveler!"
+    },
+    {
+      "label": "Near04",
+      "en": "What's a little rain?",
+      "tr": "Azıcık yağmurdan ne olur?"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:1:02CD}}What will you sell me?",
+      "tr": "{{4:1:02CD}}Bana ne satacaksın?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:02CD}}Thanks.{{5:0}} Anything else?",
+      "tr": "{{4:1:02CD}}Sağ ol.{{5:0}} Başka bir şey?"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:07CD}}Thanks!",
+      "tr": "{{4:1:07CD}}Sağ ol!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:09CD}}Well, thank ya very much!",
+      "tr": "{{4:1:09CD}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}Well now. Thank ya!",
+      "tr": "{{4:1:09CD}}Eyvallah, sağ olasın!"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:0ACD}}That's really too bad.",
+      "tr": "{{4:1:0ACD}}Çok yazık oldu."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'm always lookin' for a deal.",
+      "tr": "İyi fırsatlara her zaman açığım."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "I'll buy pretty much anything.",
+      "tr": "Neredeyse her şeyi alırım."
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "How 'bout selling me something?",
+      "tr": "Bana bir şey satmaya ne dersin?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "I'll buy wares for a good price.",
+      "tr": "Mallarını iyi fiyattan alırım."
+    },
+    {
+      "label": "Com_Talk_06",
+      "en": "What're you buying?",
+      "tr": "Ne alıyorsun?"
+    },
+    {
+      "label": "Com_Talk_07",
+      "en": "{{4:1:0ACD}}Sorry... {{5:0}}We're fresh out of that one.",
+      "tr": "{{4:1:0ACD}}Kusura bakma...{{5:0}} Ondan hiç kalmadı."
+    },
+    {
+      "label": "Com_Talk_08",
+      "en": "{{4:1:0ECD}}You don't have enough {{0:3:0000}}rupees{{0:3:FFFF}}.{{5:0}}\nGet that sorted and come back.",
+      "tr": "{{4:1:0ECD}}Yeterli {{0:3:0000}}rupin{{0:3:FFFF}} yok.{{5:0}}\nOnu halledip tekrar gel."
+    },
+    {
+      "label": "Com_Talk_09",
+      "en": "{{4:1:0ECD}}Looks like your inventory is full.{{5:0}}\nYou should sell or toss some things.",
+      "tr": "{{4:1:0ECD}}Çantan dolu görünüyor.{{5:0}}\nBir şeyler satman ya da atman lazım."
+    },
+    {
+      "label": "Com_Talk_10",
+      "en": "We have a deal, then?{{1:4:7E157F150001}}",
+      "tr": "Anlaştık mı o zaman?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{4:1:07CD}}Thank ya!",
+      "tr": "{{4:1:07CD}}Sağ olasın!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{4:1:02CD}}Thanks so much!",
+      "tr": "{{4:1:02CD}}Çok teşekkürler!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{4:1:09CD}}Why thank you!",
+      "tr": "{{4:1:09CD}}Çok sağ ol!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{4:1:09CD}}Many thanks!",
+      "tr": "{{4:1:09CD}}Bin teşekkür!"
+    },
+    {
+      "label": "Com_Talk_12",
+      "en": "{{4:1:02CD}}These fish and fruits come from\n{{0:3:0200}}Lurelin Village{{0:3:FFFF}}.{{5:1}} Take your time looking.",
+      "tr": "{{4:1:02CD}}Bu balıklar ve meyveler {{0:3:0200}}Lurelin\nKöyü'nden{{0:3:FFFF}} geliyor.{{5:1}} Rahatça bak."
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "How many are you selling?{{1:5:7C1584157F150002}}",
+      "tr": "Kaç tane satıyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "I'll buy {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them for {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesini {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}\nkarşılığında alırım.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:0ECD}}Sorry. I can't buy that sort of thing...",
+      "tr": "{{4:1:0ECD}}Üzgünüm. Öyle şeyleri alamam..."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:0ECD}}I'll need you to remove that gear before\nI can buy it from you.",
+      "tr": "{{4:1:0ECD}}Senden alabilmem için önce o eşyayı\nçıkarman gerek."
+    },
+    {
+      "label": "Com_Talk_20",
+      "en": "{{4:1:02CD}}With weather like this, it's time to break\nout the special goods! How about a\n{{0:3:0000}}hearty blueshell snail{{0:3:FFFF}}?!",
+      "tr": "{{4:1:02CD}}Böyle havada özel malları çıkarma vakti!\nBir {{0:3:0000}}doyurucu mavi kabuklu salyangoza{{0:3:FFFF}}\nne dersin?!"
+    },
+    {
+      "label": "Com_Talk_30",
+      "en": "You want {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}?\nThat'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7E157F150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi istiyorsun?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "Com_Talk_31",
+      "en": "How many do you want?{{1:5:7E1583157F150002}}",
+      "tr": "Kaç tane istiyorsun?{{1:5:7E1583157F150002}}"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_34",
+      "en": "All of 'em?{{5:0}}\nThat'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} for {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}.{{1:4:7C157D150001}}",
+      "tr": "Hepsini mi?{{5:0}}\n{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} tutar.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "You're selling {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}?{{5:1}}\nI'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi satıyorsun?{{5:1}}\nSana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_36",
+      "en": "{{4:1:09CD}}That's the last of 'em!{{5:1}}\nPleasure doin' business.",
+      "tr": "{{4:1:09CD}}Sonuncusuydu!{{5:1}}\nSeninle iş yapmak zevkti."
+    },
+    {
+      "label": "Com_Talk_37",
+      "en": "{{4:1:0ECD}}I don't have anything else to sell ya,{{5:1}}\nbut you can browse my empty bag if you\nwant.{{1:4:7C157D150001}}",
+      "tr": "{{4:1:0ECD}}Sana satacak başka bir şeyim kalmadı,{{5:1}}\nama istersen boş çantama bakabilirsin.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_56",
+      "en": "That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{5:0}} We got a deal?{{1:4:7E157F150001}}",
+      "tr": "{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{5:0}} Anlaştık mı?{{1:4:7E157F150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5502",
+      "en": "Deal.",
+      "tr": "Anlaştık."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    },
+    {
+      "label": "MSG_Firo_00",
+      "en": "{{3:1:0000}}C'mon over, folks!{{5:0}} I've got quality goods\nstraight from {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\n\nSwing on by and take a look!{{5:0}}\nUnless you're a monster, that is!",
+      "tr": "{{3:1:0000}}Buyurun, buyurun!{{5:0}} Doğrudan {{0:3:0200}}Lurelin\nKöyü'nden{{0:3:FFFF}} kaliteli mallarım var.\n\nUğrayıp bir göz atın!{{5:0}}\nTabii canavar değilseniz!"
+    },
+    {
+      "label": "MSG_Firo_00_1",
+      "en": "{{3:1:0000}}C'mon over, folks!{{5:0}} I've got quality goods\nstraight from {{0:3:0200}}Lurelin Village{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Buyurun, buyurun!{{5:0}} Doğrudan {{0:3:0200}}Lurelin\nKöyü'nden{{0:3:FFFF}} kaliteli mallarım var."
+    },
+    {
+      "label": "MSG_Firo_01",
+      "en": "{{3:1:0000}}I know these roads like the back of my\neyelids. I've been walking the\n{{0:3:0200}}Lurelin Village {{0:3:FFFF}}trade route for years!\nYup, just head west from here and you'll\nfind {{0:3:0200}}Lake Hylia{{0:3:FFFF}}.{{5:0}} And a nice little spot\ncalled {{0:3:0200}}Finra Woods{{0:3:FFFF}} too.\nThat's your free geography lesson for\nthe day.",
+      "tr": "{{3:1:0000}}Bu yolları avucumun içi gibi bilirim.\nYıllardır {{0:3:0200}}Lurelin Köyü{{0:3:FFFF}} ticaret yolunu\narşınlıyorum!\nBuradan batıya gidersen {{0:3:0200}}Hylia Gölü'nü{{0:3:FFFF}}\nbulursun.{{5:0}} Bir de {{0:3:0200}}Finra Ormanı{{0:3:FFFF}} diye\ngüzel bir yer var.\nBugünlük bedava coğrafya dersin\nbenden olsun."
+    },
+    {
+      "label": "MSG_Firo_01_1",
+      "en": "{{3:1:0000}}Just head west from here and you'll\nfind {{0:3:0200}}Lake Hylia{{0:3:FFFF}}.{{5:0}} And a nice little spot\ncalled {{0:3:0200}}Finra Woods{{0:3:FFFF}} too.\nThat's your free geography lesson for\nthe day. Now let's get on to business.",
+      "tr": "{{3:1:0000}}Buradan batıya gidersen {{0:3:0200}}Hylia Gölü'nü{{0:3:FFFF}}\nbulursun.{{5:0}} Bir de {{0:3:0200}}Finra Ormanı{{0:3:FFFF}} diye\ngüzel bir yer var.\nBugünlük bedava coğrafya dersin\nbenden olsun. Şimdi işimize bakalım."
+    },
+    {
+      "label": "MSG_Firo_02",
+      "en": "{{3:1:0109}}I get my goods from {{0:3:0200}}Lurelin Village{{0:3:FFFF}}. It's\na very simple, sleepy town.\n\n{{3:1:0000}}They play this traditional treasure-chest\ngame of chance there. Takes me back to\nmy childhood for some reason. \nAnyhow, that's enough small talk.{{5:1}}\nLet's get down to business.",
+      "tr": "{{3:1:0109}}Mallarımı {{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} alıyorum.\nÇok sade, sakin bir kasabadır.\n\n{{3:1:0000}}Orada geleneksel bir hazine sandığı\nşans oyunu oynuyorlar. Nedense beni\nçocukluğuma götürüyor.\nNeyse, bu kadar sohbet yeter.{{5:1}}\nİşimize bakalım."
+    },
+    {
+      "label": "MSG_Firo_02_1",
+      "en": "{{3:1:0109}}{{0:3:0200}}Lurelin Village{{0:3:FFFF}} is a very simple, sleepy\ntown.\n\n{{3:1:0000}}They play this traditional treasure-chest\ngame of chance there. Takes me back to\nmy childhood for some reason. \nAnyhow, that's enough small talk.{{5:1}}\nLet's get down to business.",
+      "tr": "{{3:1:0109}}{{0:3:0200}}Lurelin Köyü{{0:3:FFFF}} çok sade, sakin bir\nkasabadır.\n\n{{3:1:0000}}Orada geleneksel bir hazine sandığı\nşans oyunu oynuyorlar. Nedense beni\nçocukluğuma götürüyor.\nNeyse, bu kadar sohbet yeter.{{5:1}}\nİşimize bakalım."
+    },
+    {
+      "label": "MSG_Firo_03",
+      "en": "{{3:1:0000}}Come take a look at my goods! They\ncome directly from the famous\n{{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\nWho can resist fresh fish and fruit from\nsouthern Hyrule?!",
+      "tr": "{{3:1:0000}}Gel de mallarıma bak! Doğrudan meşhur\n{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} geliyorlar.\n\nGüney Hyrule'un taze balığına ve\nmeyvesine kim karşı koyabilir?!"
+    },
+    {
+      "label": "MSG_Firo_03_1",
+      "en": "{{3:1:0000}}No one can resist fresh fish and fruits\nfrom southern Hyrule!",
+      "tr": "{{3:1:0000}}Güney Hyrule'un taze balığına ve\nmeyvelerine kimse karşı koyamaz!"
+    },
+    {
+      "label": "MSG_Firo_04",
+      "en": "{{3:1:0104}}Not only do I buy my goods from\n{{5:0}}{{0:3:0200}}Lurelin Village{{0:3:FFFF}}{{5:0}}, I also train my\nluck there.\n{{3:1:0000}}They have a game of chance involving\ntreasure chests.{{5:1}} It's a good way to strike\nit rich if you're feelin' lucky...",
+      "tr": "{{3:1:0104}}Mallarımı {{5:0}}{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}}{{5:0}} almakla\nkalmıyor, orada şansımı da deniyorum.\n\n{{3:1:0000}}Hazine sandıklarıyla oynanan bir şans\noyunu var.{{5:1}} Şanslı hissediyorsan köşeyi\ndönmek için güzel bir yol..."
+    },
+    {
+      "label": "MSG_Firo_04_1",
+      "en": "{{3:1:0104}}You could try your luck on the treasure-\nchest game in this village,{{5:1}} but buying my\nwares is a better bet.",
+      "tr": "{{3:1:0104}}Bu köydeki hazine sandığı oyununda\nşansını deneyebilirsin{{5:1}} ama benim\nmallarımdan almak daha sağlam bahis."
+    },
+    {
+      "label": "RetMSG_Firo_00",
+      "en": "{{3:1:0510}}I spend so much time traveling around\nHyrule selling goods from {{0:3:0200}}Lurelin Village{{0:3:FFFF}},\nI could be a tour guide!\nA lot of nosy monsters hang around\n{{0:3:0200}}Highland Stable{{0:3:FFFF}}. Best to avoid the area\nif you can.{{5:0}}\n{{3:1:0000}}Anyway, let's get down to business.",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Lurelin Köyü'nün{{0:3:FFFF}} mallarını satmak için\nHyrule'u o kadar çok gezdim ki rehber\nolabilirim!\n{{0:3:0200}}Yayla Ahırı{{0:3:FFFF}} civarında çok meraklı\ncanavarlar dolanıyor. Mümkünse o\nbölgeden uzak dur.{{5:0}}\n{{3:1:0000}}Neyse, işimize bakalım."
+    },
+    {
+      "label": "RetMSG_Firo_00_1",
+      "en": "{{3:1:0510}}The area around {{0:3:0200}}Highland Stable {{0:3:FFFF}}is full\nof nosy monsters.{{5:0}} It's best to avoid\nthe area when you can.\n{{3:1:0000}}Anyway,{{5:0}} let's get down to business.",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Yayla Ahırı{{0:3:FFFF}} civarı meraklı canavarlarla\ndolu.{{5:0}} Mümkünse o bölgeden uzak\ndurmak en iyisi.\n{{3:1:0000}}Neyse,{{5:0}} işimize bakalım."
+    },
+    {
+      "label": "RetMSG_Firo_01",
+      "en": "{{3:1:0000}}I spend a lot of time walking the trade\nroutes,{{5:0}} peddling wares from\n{{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\n{{3:1:0300}}But when I wandered into {{0:3:0200}}Faron Woods{{0:3:FFFF}}\nwithout a map and got lost...{{5:0}}\nI tell ya—{{5:0}}I just about lost my mind.{{5:1}}\n{{3:1:0000}}But enough about me...",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} aldığım malları\nsatmak için{{5:0}} ticaret yollarında çok\nyürüdüm.\n{{3:1:0300}}Ama haritasız {{0:3:0200}}Faron Ormanı'na{{0:3:FFFF}} dalıp\nkaybolduğumda...{{5:0}} Sana söyleyeyim—{{5:0}}\naz kalsın aklımı kaçırıyordum.{{5:1}}\n{{3:1:0000}}Neyse, benden bu kadar yeter..."
+    },
+    {
+      "label": "RetMSG_Firo_01_1",
+      "en": "{{3:1:030C}}When I wandered into {{0:3:0200}}Faron Woods{{0:3:FFFF}}\nwithout a map and got lost...{{5:0}}\nI tell ya—{{5:0}}I just about lost my mind.{{5:1}}\n{{3:1:0000}}But enough about me...",
+      "tr": "{{3:1:030C}}Haritasız {{0:3:0200}}Faron Ormanı'na{{0:3:FFFF}} dalıp\nkaybolduğumda...{{5:0}} Sana söyleyeyim—{{5:0}}\naz kalsın aklımı kaçırıyordum.{{5:1}}\n{{3:1:0000}}Neyse, benden bu kadar yeter..."
+    },
+    {
+      "label": "RetMSG_Firo_02",
+      "en": "{{3:1:0000}}Attention, {{0:3:0200}}Lakeside Stable {{0:3:FFFF}}folks!\n{{5:1}}Yes, I'm talking to you!\n\nCome get an incredible deal on fresh fish\nand tropical fruit from {{0:3:0200}}Lurelin Village{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Dikkat, {{0:3:0200}}Göl Kenarı Ahırı{{0:3:FFFF}} sakinleri!{{5:1}}\nEvet, sana diyorum!\n\n{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} taze balık ve tropik\nmeyvelerde harika fırsatlar var!"
+    },
+    {
+      "label": "RetMSG_Firo_02_1",
+      "en": "{{3:1:0000}}Come get an incredible deal on fresh fish\nand tropical fruit from {{0:3:0200}}Lurelin Village{{0:3:FFFF}}!\nTake a good look, now!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} taze balık ve tropik\nmeyvelerde harika fırsatlar var!\nİyice bir göz at!"
+    },
+    {
+      "label": "RetMSG_Firo_03",
+      "en": "{{3:1:0000}}The rear end of this here donkey is home\nto the freshest fish and fruit this side of\n{{0:3:0200}}Lurelin Village{{0:3:FFFF}}.\n{{3:1:0100}}You'll also find a fat pile of rupees from\nmy satisfied customers!",
+      "tr": "{{3:1:0000}}Bu eşeğin sırtında {{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}}\nberi en taze balık ve meyveler var.\n\n{{3:1:0100}}Memnun müşterilerimden biriken kocaman\nbir rupi yığını da cabası!"
+    },
+    {
+      "label": "RetMSG_Firo_03_1",
+      "en": "{{3:1:0510}}If I lost my donkey, I don't know if I\ncould go on...",
+      "tr": "{{3:1:0510}}Eşeğimi kaybetsem ne yapardım\nbilmiyorum..."
+    },
+    {
+      "label": "RetMSG_Firo_04",
+      "en": "{{3:1:0104}}I got the fish and fruits I needed from\n{{0:3:0200}}Lurelin Village{{0:3:FFFF}},{{5:0}} and I won big at that\ntreasure-chest game.\nTime for me to mosey on to\n{{0:3:0200}}Highland Stable{{0:3:FFFF}} to peddle my wares.{{5:0}}\n{{3:1:0000}}But before that...",
+      "tr": "{{3:1:0104}}{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} ihtiyacım olan balık\nve meyveleri aldım,{{5:0}} o hazine sandığı\noyununda da iyi kazandım.\nMallarımı satmak için {{0:3:0200}}Yayla Ahırı'na{{0:3:FFFF}}\nyollanma vakti.{{5:0}}\n{{3:1:0000}}Ama ondan önce..."
+    },
+    {
+      "label": "RetMSG_Firo_04_1",
+      "en": "{{3:1:0104}}I got what I needed,{{5:0}} and I had a lot of \nfun with that treasure-chest game.\n\nTime for me to head out and peddle my\nwares.{{5:1}} But before that...",
+      "tr": "{{3:1:0104}}İhtiyacım olanı aldım,{{5:0}} hazine sandığı\noyununda da çok eğlendim.\n\nYola çıkıp mallarımı satma vakti.{{5:1}}\nAma ondan önce..."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:010B}}The fish and fruits I get from\n{{0:3:0200}}Lurelin Village {{0:3:FFFF}}are so fresh that I\nsometimes can't help eating them myself.",
+      "tr": "{{3:1:010B}}{{0:3:0200}}Lurelin Köyü'nden{{0:3:FFFF}} aldığım balık ve\nmeyveler o kadar taze ki bazen kendim\nyemeden duramıyorum."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0000}}I thought it was going to be clear skies\ntoday. Must be a sign. I think I'll rest\nthese weary bones.",
+      "tr": "{{3:1:0000}}Bugün hava açık olacak sanmıştım.\nBir işaret olmalı. Yorgun kemiklerimi\nbiraz dinlendireyim."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0310}}I don't mind the rain at all,{{5:0}} but my poor\ndonkey really hates all them droplets.",
+      "tr": "{{3:1:0310}}Ben yağmura hiç aldırmam{{5:0}} ama zavallı\neşeğim şu damlalardan nefret ediyor."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku02.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku02_Name",
+      "en": "EX Treasure: Twilight Relic",
+      "tr": "EX Hazine: Alacakaranlık Yadigarı"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku02_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. One of the items stolen\nwas a helmet of twilight...\n\nThere's a journal that places the location of this\ntreasure somewhere in the {{0:3:0000}}Outpost Ruins{{0:3:FFFF}}...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında bir alacakaranlık miğferi de vardı...\n\nBu hazinenin yerini gösteren bir günlük,\n{{0:3:0000}}Karakol Harabeleri'nde{{0:3:FFFF}} bir yerlerdeymiş..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku02_Step01",
+      "en": "\"The princess of twilight, whose stories\nare handed down alongside those of\nthe Hero of Twilight...\nHer helmet can be found {{0:3:0000}}at the\ntemple ruins soaked in the waters\nof Regencia River{{0:3:FFFF}}.\"\n\nMisko's EX Journal gives the location of the\nhelmet of twilight...but where could these\n{{0:3:0000}}water-soaked ruins{{0:3:FFFF}} be?",
+      "tr": "\"Hikayeleri Alacakaranlık Kahramanı'yla yan\nyana anlatılan alacakaranlık prensesi...\nMiğferi, {{0:3:0000}}Regencia Nehri'nin sularına\ngömülmüş tapınak harabelerinde{{0:3:FFFF}} bulunabilir.\"\n\nMisko'nun EX Günlüğü alacakaranlık miğferinin\nyerini veriyor... ama bu {{0:3:0000}}sulara gömülmüş\nharabeler{{0:3:FFFF}} nerede olabilir?"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku02_Finish",
+      "en": "\"The princess of twilight, whose stories\nare handed down alongside those of\nthe Hero of Twilight...\nHer helmet can be found at the\ntemple ruins soaked in the waters\nof Regencia River.\"\n\nYou found the treasure that was hidden\nat Sage Temple Ruins and obtained\n{{0:3:0000}}Midna's Helmet{{0:3:FFFF}}!",
+      "tr": "\"Hikayeleri Alacakaranlık Kahramanı'yla yan\nyana anlatılan alacakaranlık prensesi...\nMiğferi, Regencia Nehri'nin sularına\ngömülmüş tapınak harabelerinde bulunabilir.\"\n\nBilge Tapınağı Harabeleri'nde saklı hazineyi\nbuldun ve {{0:3:0000}}Midna'nın Miğferi'ni{{0:3:FFFF}} elde ettin!"
+    }
+  ]
+}

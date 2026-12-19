@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/UotoriMini_SinkTreasure.msbt",
+  "entries": [
+    {
+      "label": "talk02",
+      "en": "{{3:1:0414}}You really found it?!{{5:1}} Ho ho! Incredible!\nAfter all these years, people still manage\nto surprise me.\nYou know, there might be some {{0:3:0000}}treasure{{0:3:FFFF}}\nthat yet sleeps in this ocean. {{5:0}}A diligent\nboy like you could get rich finding it...\nMay all your delving end in gold!",
+      "tr": "{{3:1:0414}}Gerçekten buldun mu?!{{5:1}} Ho ho! İnanılmaz!\nBunca yıldan sonra bile insanlar beni\nşaşırtmayı başarıyor.\nBiliyor musun, bu okyanusun derinliklerinde\nhala uyuyan {{0:3:0000}}hazineler{{0:3:FFFF}} olabilir. {{5:0}}Senin gibi\nçalışkan bir delikanlı onları bularak zengin olabilir...\nAradığın her şey altına dönüşsün!"
+    },
+    {
+      "label": "talk04",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0022}}I'm going to bed now. If you need\nsomething, please come back tomorrow.",
+      "tr": "{{3:1:0022}}Şimdi yatmaya gidiyorum. Bir şeye ihtiyacın\nvarsa lütfen yarın tekrar gel."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B10}}There are tales passed down of sunken\n{{0:3:0000}}treasure {{0:3:FFFF}}in the ocean around here...\n\nI would look for it myself if I were a bit\nyounger, but I've grown old...\n\n{{3:1:0601}}But you look like you have a young pair\nof legs and a strong back. Do you want\nto go look in my stead?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B10}}Buralardaki okyanusta yatan batık {{0:3:0000}}hazine{{0:3:FFFF}}\nhakkında nesilden nesile anlatılan hikayeler\nvardır...\nBiraz daha genç olsam kendim arardım\nama artık yaşlandım...\n\n{{3:1:0601}}Fakat senin bacakların genç, sırtın da pek\nsağlam görünüyor. Benim yerime gidip\naramak ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0006}}So? Will you look for the sunken {{0:3:0000}}treasure{{0:3:FFFF}}\nin my place?{{1:4:000001000001}}",
+      "tr": "{{3:1:0006}}Ne diyorsun? Batık {{0:3:0000}}hazineyi{{0:3:FFFF}} benim yerime\narayacak mısın?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0004}}I see. Come on back when you change\nyour mind.",
+      "tr": "{{3:1:0004}}Anlıyorum. Fikrini değiştirirsen yine uğra."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:070B}}I couldn't be happier to hear it.{{5:0}}\nNow, according to the old tales...\n\n\"{{0:3:0000}}The treasure sleeps in the center of the\ngolden triangle{{0:3:FFFF}}.\"{{5:1}}\n\nOh, by the by, {{5:0}}do you happen to have a\nboat?\n\nIf not, I can lend you my raft.{{5:0}}\nIt's tied up at the wharf. Help yourself.",
+      "tr": "{{3:1:070B}}Bunu duyduğuma ne kadar sevindim bilemezsin.{{5:0}}\nŞimdi, eski hikayelere göre...\n\n\"{{0:3:0000}}Hazine, altın üçgenin tam ortasında\nuyur{{0:3:FFFF}}.\"{{5:1}}\n\nHa, bu arada, {{5:0}}acaba bir teknen var mı?\n\n\nYoksa salımı sana ödünç verebilirim.{{5:0}}\nİskeleye bağlı duruyor. Çekinmeden kullan."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0606}}How's the treasure hunt going?\nDid you find it yet?{{5:0}}\n\nDon't forget, \"{{0:3:0000}}The treasure sleeps in the\ncenter of the golden triangle{{0:3:FFFF}}.\"\n",
+      "tr": "{{3:1:0606}}Hazine avı nasıl gidiyor?\nBulabildin mi?{{5:0}}\n\nUnutma: \"{{0:3:0000}}Hazine, altın üçgenin tam ortasında\nuyur{{0:3:FFFF}}.\"\n"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}On rainy days like today, it's best to stay\naway from large bodies of water.\n\nIt can be lonely out there.{{5:1}}\nDon't do anything reckless.",
+      "tr": "{{3:1:0000}}Bugünkü gibi yağmurlu günlerde büyük\nsulardan uzak durmak en iyisidir.\n\nAçıklarda insan yapayalnız kalabilir.{{5:1}}\nSakın gözü kara bir işe kalkışma."
+    },
+    {
+      "label": "Near01",
+      "en": "*yawn...*",
+      "tr": "*esner...*"
+    },
+    {
+      "label": "Near02",
+      "en": "Nice winds today.",
+      "tr": "Bugün rüzgar ne hoş."
+    },
+    {
+      "label": "Near03",
+      "en": "Rain, rain, go away...",
+      "tr": "Din artık yağmur, din..."
+    },
+    {
+      "label": "Near04",
+      "en": "Maybe I'll go to bed.",
+      "tr": "Belki de yatmalıyım."
+    },
+    {
+      "label": "0000",
+      "en": "I'm on it!",
+      "tr": "Bende bu iş!"
+    },
+    {
+      "label": "0001",
+      "en": "I'm busy.",
+      "tr": "Meşgulüm."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "file": "EventFlowMsg/Npc_oasis012.msbt",
+  "entries": [
+    {
+      "label": "Npc_oasis012_010",
+      "en": "{{3:1:0000}}{{4:1:1CCD}}Vasaaq.{{5:2}}",
+      "tr": "{{3:1:0000}}{{4:1:1CCD}}Vasaaq.{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis012_001",
+      "en": "{{3:1:0000}}I'm sorry, but the {{0:3:0200}}Gerudo Jewelers{{0:3:FFFF}} isn't\nopen right now...\n\n{{0:3:0200}}{{3:1:0300}}{{0:3:FFFF}}With that beast causing a ruckus and\nthe guards in an uproar over some kind\nof theft, things have been pretty crazy.\nAnd on top of it all, my shop...\n\n\n{{3:1:0000}}{{4:1:0ACD}}The village is facing quite a few\nproblems lately.{{5:1}} *sigh*",
+      "tr": "{{3:1:0000}}Üzgünüm ama {{0:3:0200}}Gerudo Kuyumcusu{{0:3:FFFF}} şu an\naçık değil...\n\n{{0:3:0200}}{{3:1:0300}}{{0:3:FFFF}}Şu canavarın ortalığı birbirine katması,\nmuhafızların bir hırsızlık yüzünden\nalarmda olması derken ortalık karıştı.\nÜstüne bir de benim dükkan...\n\n\n{{3:1:0000}}{{4:1:0ACD}}Kasaba son zamanlarda epey sorunla\nuğraşıyor.{{5:1}} *of*"
+    },
+    {
+      "label": "Npc_oasis012_009",
+      "en": "{{3:1:0000}}I'm sorry, but the {{0:3:0200}}Gerudo Jewelers{{0:3:FFFF}} isn't\nopen right now...\n\nThe big theft seems to have been solved,\nbut {{0:3:0200}}Naboris{{0:3:FFFF}} is out there causing a\nruckus, so it's dangerous to travel.\nAnd on top of it all, my shop...\n\n\n{{3:1:0000}}{{4:1:0ACD}}The village is facing quite a few\nproblems lately.{{5:1}} *sigh*",
+      "tr": "{{3:1:0000}}Üzgünüm ama {{0:3:0200}}Gerudo Kuyumcusu{{0:3:FFFF}} şu an\naçık değil...\n\nO büyük hırsızlık çözülmüş gibi ama\n{{0:3:0200}}Naboris{{0:3:FFFF}} hala ortalığı karıştırıyor,\nyolculuk etmek tehlikeli.\nÜstüne bir de benim dükkan...\n\n\n{{3:1:0000}}{{4:1:0ACD}}Kasaba son zamanlarda epey sorunla\nuğraşıyor.{{5:1}} *of*"
+    },
+    {
+      "label": "Npc_oasis012_011",
+      "en": "{{3:1:0000}}I'm sorry, but the {{0:3:0200}}Gerudo Jewelers{{0:3:FFFF}} isn't\nopen right now...\n\n{{0:3:0200}}Naboris{{0:3:FFFF}} has calmed down, and the whole\nthing with the thieves has resolved...\n\n{{3:1:0300}}{{4:1:0ACD}}But my shop...{{5:2}}\nWhat to do, what to do.{{5:0}} *sigh*",
+      "tr": "{{3:1:0000}}Üzgünüm ama {{0:3:0200}}Gerudo Kuyumcusu{{0:3:FFFF}} şu an\naçık değil...\n\n{{0:3:0200}}Naboris{{0:3:FFFF}} sakinleşti, hırsız meselesi de\nçözüldü...\n\n{{3:1:0300}}{{4:1:0ACD}}Ama benim dükkan...{{5:2}}\nNe yapsak, ne etsek.{{5:0}} *of*"
+    },
+    {
+      "label": "Npc_oasis012_Near01",
+      "en": "*sigh*",
+      "tr": "*of*"
+    },
+    {
+      "label": "Npc_oasis012_002",
+      "en": "{{3:1:010B}}I heard you brought some flint for us,\nlittle vai.\n\nYou're a lifesaver!\n\n\n{{0:2:5000}}How about...I tell you one of the owner's secrets\nas my way of saying sarqso?{{1:4:000001000001}}{{0:2:6400}}",
+      "tr": "{{3:1:010B}}Bize çakmaktaşı getirdiğini duydum,\nküçük vai.\n\nHayatımızı kurtardın!\n\n\n{{0:2:5000}}Sarqso demenin bir yolu olarak sana patronun\nsırlarından birini anlatayım mı?{{1:4:000001000001}}{{0:2:6400}}"
+    },
+    {
+      "label": "0000",
+      "en": "Tell me!",
+      "tr": "Anlat!"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_oasis012_004",
+      "en": "{{3:1:0B00}}{{0:2:5000}}I heard the owner...{{5:1}}\nsleeps wearing nothing...{{5:1}}\nbut accessories...\n{{3:1:0000}}I wonder if she gets cold...{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Duyduğuma göre patron...{{5:1}}\nuyurken üzerinde sadece...{{5:1}}\ntakılar oluyormuş...\n{{3:1:0000}}Üşümüyor mudur acaba...{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis012_005",
+      "en": "{{3:1:0B00}}{{0:2:5000}}The owner's name is actually an alias. Her real\nname is Jewel.\n\nIt's a little too coincidental for a jeweler to be\nnamed Jewel, so she was embarrassed.\n\n{{3:1:0000}}I think it's a fine name, personally...{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Patronun adı aslında takma admış. Gerçek adı\nCevher.\n\nBir kuyumcunun adının Cevher olması biraz\nfazla tesadüf geldiği için utanmış.\n\n{{3:1:0000}}Bence gayet güzel bir isim aslında...{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis012_006",
+      "en": "{{3:1:0B00}}{{0:2:5000}}The owner claims that she's not doing anything\nspecial with her looks, but she actually visits\nHotel Oasis once a week.\n{{3:1:0000}}It's always good to remember...{{5:1}} If someone says\nthey don't do anything at all to maintain their\nlooks, it's probably not quite true.{{0:2:6400}}",
+      "tr": "{{3:1:0B00}}{{0:2:5000}}Patron dış görünüşü için özel hiçbir şey\nyapmadığını iddia ediyor ama aslında haftada\nbir Vaha Oteli'ne gidiyor.\n{{3:1:0000}}Aklında bulunsun...{{5:1}} Biri güzelliği için\nhiçbir şey yapmadığını söylüyorsa, pek de\ndoğruyu söylemiyordur.{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis012_007",
+      "en": "{{0:2:5000}}{{3:1:0B00}}Apparently she and the teacher of the relationship\nclass, Ashai, were embroiled in a tragic love\ntriangle...\n{{3:1:0000}}They're both still single, so I guess we know how\nthat went...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0B00}}Duyduğuma göre ilişki dersi öğretmeni Ashai\nile trajik bir aşk üçgenine düşmüşler...\n\n{{3:1:0000}}İkisi de hala bekar olduğuna göre sonunun\nnasıl bittiğini tahmin edebiliriz...{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_oasis012_008",
+      "en": "{{3:1:010B}}This shop owes you everything, young\nvai. Your requests fill us with a greater\nsense of purpose than normal!\nIf you see an accessory you like, please\nfeel free to pick it up and look at it.",
+      "tr": "{{3:1:010B}}Bu dükkan sana çok şey borçlu, genç vai.\nSiparişlerin bize her zamankinden daha\nbüyük bir amaç veriyor!\nBeğendiğin bir takı görürsen çekinme,\neline alıp yakından bak."
+    }
+  ]
+}

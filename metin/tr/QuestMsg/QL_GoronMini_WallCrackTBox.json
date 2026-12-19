@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_GoronMini_WallCrackTBox.msbt",
+  "entries": [
+    {
+      "label": "QL_GoronMini_WallCrackTBox_Name",
+      "en": "Death Mountain's Secret",
+      "tr": "Ölüm Dağı'nın Sırrı"
+    },
+    {
+      "label": "QL_GoronMini_WallCrackTBox_Desc",
+      "en": "Dugby, the young Goron soaking in the\nGoron Hot Springs, said: \n\n\"I bid a {{0:3:0000}}tweshure{{0:3:FFFF}} binteen gear an ba\n{{0:3:0200}}Bridge of Eldin{{0:3:FFFF}}! Iz an abazing {{0:3:0000}}schtick{{0:3:FFFF}}!\nBeely bool! If boo bind it...iz boars!\"\n  \nIt sounds like gibberish, but maybe there's\nsomething to it after all?",
+      "tr": "Goron Kaplıcaları'nda keyif yapan küçük Goron\nDugby şöyle dedi:\n\n\"Bir {{0:3:0000}}bajine{{0:3:FFFF}} bakladım, bulayla\n{{0:3:0200}}Eldin Köprüsü{{0:3:FFFF}} alasında! Büthiş bir {{0:3:0000}}şubuk{{0:3:FFFF}}!\nÇob havalı! Bulursan... şenin olul!\"\n\nKulağa anlamsız bir geveleme gibi geliyor ama\nbelki de işin içinde gerçekten bir şey vardır?"
+    },
+    {
+      "label": "QL_GoronMini_WallCrackTBox_Get",
+      "en": "You found a {{0:3:0000}}drillshaft {{0:3:FFFF}}buried in a crag\nbetween the Bridge of Eldin and\nGoron Hot Springs.\n\nCould this be the {{0:3:0000}}treasure {{0:3:FFFF}}that Dugby\nmentioned? Try showing Dugby the\n{{0:3:0000}}drillshaft {{0:3:FFFF}}you've acquired.",
+      "tr": "Eldin Köprüsü ile Goron Kaplıcaları arasındaki\nbir kaya yarığında gömülü bir {{0:3:0000}}matkap mızrağı{{0:3:FFFF}}\nbuldun.\n\nDugby'nin sözünü ettiği {{0:3:0000}}hazine{{0:3:FFFF}} bu olabilir\nmi? Elde ettiğin {{0:3:0000}}matkap mızrağını{{0:3:FFFF}} Dugby'ye\ngöstermeyi dene."
+    },
+    {
+      "label": "QL_GoronMini_WallCrackTBox_Finish",
+      "en": "The treasure that young Goron Dugby hid and\nalluded to turned out to be...a drillshaft!\n\nSince you found it, he's going to let you\nkeep it.",
+      "tr": "Küçük Goron Dugby'nin saklayıp ima ettiği\nhazine meğer... bir matkap mızrağıymış!\n\nOnu bulduğun için sende kalmasına izin veriyor."
+    }
+  ]
+}

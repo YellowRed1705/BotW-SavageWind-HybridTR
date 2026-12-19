@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage003.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{4:1:01CD}}Young man! Over here!",
+      "tr": "{{4:1:01CD}}Delikanlı! Buraya bak!"
+    },
+    {
+      "label": "0000",
+      "en": "What's this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0001",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Mornin'!",
+      "tr": "{{3:1:0102}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Hullo!",
+      "tr": "{{3:1:0102}}Selam!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Evenin'!",
+      "tr": "{{3:1:0102}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0002}}I'm off to bed, but the shop's still open\nif you wanna take a look around.",
+      "tr": "{{3:1:0002}}Ben yatmaya gidiyorum ama göz atmak\nistersen dükkan hala açık."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0413}}That's the {{0:3:0200}}blue flame{{0:3:FFFF}}!{{5:2}} Grandma Purah\nused to carry that around all the time!",
+      "tr": "{{3:1:0413}}Bu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}!{{5:2}} Purah Nine eskiden bunu\nhep yanında taşırdı!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0301}}Kinda dreary weather today...",
+      "tr": "{{3:1:0301}}Bugün hava biraz kasvetli..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0009}}The {{0:3:0200}}East Wind {{0:3:FFFF}}general store is open...\nand it's just as lively inside there as it is\nout here!",
+      "tr": "{{3:1:0009}}{{0:3:0200}}Doğu Rüzgarı{{0:3:FFFF}} bakkaliyesi açık...\nÜstelik içerisi de tıpkı dışarısı gibi\ncıvıl cıvıl!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0009}}But{{5:0}} general-store extraordinaire \n{{0:3:0200}}East Wind {{0:3:FFFF}}is open and extra lively!",
+      "tr": "{{3:1:0009}}Ama{{5:0}} eşsiz bakkaliyemiz {{0:3:0200}}Doğu Rüzgarı{{0:3:FFFF}} açık\nve her zamankinden de neşeli!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}Go take a look!",
+      "tr": "{{3:1:0001}}Girip bir göz at!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}What great weather!",
+      "tr": "{{3:1:0001}}Ne şahane bir hava!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0002}}Yes! {{5:0}}Hullo!{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0002}}Evet! {{5:0}}Selam!{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0609}}This is the general store, {{0:3:0200}}East Wind{{0:3:FFFF}}!{{5:0}}\nWe're open and we are PEPPY!\n\nWe carry all sorts of goods—{{5:0}}from the\nfreshest produce to my father's\nhandmade arrows!\nWe have lots of things in stock,{{5:0}} so pop\nyour head in there and take a look!",
+      "tr": "{{3:1:0609}}Burası {{0:3:0200}}Doğu Rüzgarı{{0:3:FFFF}} bakkaliyesi!{{5:0}}\nKapımız açık, enerjimiz TAVAN!\n\nEn taze mahsullerden babamın el yapımı\noklarına kadar{{5:0}} her türlü ürünü satıyoruz!\n\nRaflarımız ağzına kadar dolu,{{5:0}} içeri başını\nuzatıp bir göz atıver!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Stop by again sometime!",
+      "tr": "{{3:1:0000}}Başka zaman yine uğra!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0001}}I'm...{{5:0}}Ivee.{{5:2}} My name is Ivee!",
+      "tr": "{{3:1:0001}}Ben... {{5:0}}Ivee.{{5:2}} Adım Ivee!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{0:2:5000}}{{3:1:0021}}The store... {{5:0}}Open... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Dükkan... {{5:0}}Açık... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{0:2:5000}}{{3:1:0021}}Welcommmrgh... {{5:0}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0021}}Hoş geldiniiimh... {{5:0}}Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0414}}That {{0:3:0200}}blue flame{{0:3:FFFF}}! I remember the\n{{0:3:0200}}director{{0:3:FFFF}} of the {{0:3:0200}}research lab {{0:3:FFFF}}used to\ncarry that around all the time.",
+      "tr": "{{3:1:0414}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}! {{0:3:0200}}Araştırma laboratuvarının{{0:3:FFFF}}\n{{0:3:0200}}müdürü{{0:3:FFFF}} eskiden bunu hep yanında taşırdı,\nhatırlıyorum."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0019}}I know that {{0:3:0200}}flame{{0:3:FFFF}}!{{5:0}} {{0:3:0200}}Grandma Purah{{0:3:FFFF}} used\nto carry it around everywhere!",
+      "tr": "{{3:1:0019}}Bu {{0:3:0200}}alevi{{0:3:FFFF}} biliyorum!{{5:0}} {{0:3:0200}}Purah Nine{{0:3:FFFF}} eskiden\nonu gittiği her yere yanında götürürdü!"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0019}}I know that {{0:3:0200}}flame{{0:3:FFFF}}!{{5:0}} The {{0:3:0200}}director of the\nresearch lab {{0:3:FFFF}}used to carry it around!",
+      "tr": "{{3:1:0019}}Bu {{0:3:0200}}alevi{{0:3:FFFF}} biliyorum!{{5:0}} {{0:3:0200}}Araştırma laboratuvarının\nmüdürü{{0:3:FFFF}} eskiden bunu yanında taşırdı!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0002}}I gotta grab some sleep! {{5:0}}We can talk\nlater if we need to.",
+      "tr": "{{3:1:0002}}Biraz kestirmem lazım! {{5:0}}Gerekirse sonra\nkonuşuruz."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Didja need something?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Bir şey mi lazımdı?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0A00}}M-{{5:0}}me?",
+      "tr": "{{3:1:0A00}}B-{{5:0}}ben mi?"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0600}}Oh, OK, sure! {{5:0}}I'll introduce myself as\nmany times as it takes!",
+      "tr": "{{3:1:0600}}Ha, tamam, tabii! {{5:0}}Gerekirse kendimi kırk\nkere de tanıtırım!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0B01}}Pleased to meet your... No, wait.{{5:0}}\nPleased to MAKE your...acquaintance?{{5:2}}\n\n{{3:1:0101}}Anyway, nice to meet you!",
+      "tr": "{{3:1:0B01}}Tanıştığımıza... Hayır, dur.{{5:0}}\nTanışma şerefine... nail oldum mu deniyordu?{{5:2}}\n\n{{3:1:0101}}Aman neyse, tanıştığımıza memnun oldum!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0601}}Pleased... {{5:0}}Uh, I am very pleased to make\nyour acquaintance!\n\n{{3:1:010A}}Yesss! I said it right!",
+      "tr": "{{3:1:0601}}Tanıştığımıza... {{5:0}}Şey, sizinle tanışma şerefine\neriştiğime çok memnun oldum!\n\n{{3:1:010A}}İşte buuu! Doğru söyledim!"
+    }
+  ]
+}

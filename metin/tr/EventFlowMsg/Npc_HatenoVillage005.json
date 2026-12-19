@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage005.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Zzzmph... Zzzrrk...",
+      "tr": "Zzzmh... Zzzrrk..."
+    },
+    {
+      "label": "near01",
+      "en": "I should sleep...",
+      "tr": "Uyusam iyi olacak..."
+    },
+    {
+      "label": "near02",
+      "en": "So...",
+      "tr": "Yani..."
+    },
+    {
+      "label": "near03",
+      "en": "♪♪♪",
+      "tr": "♪♪♪"
+    },
+    {
+      "label": "0002",
+      "en": "A strange place.",
+      "tr": "Tuhaf bir yer."
+    },
+    {
+      "label": "0003",
+      "en": "A very strange place.",
+      "tr": "Çok tuhaf bir yer."
+    },
+    {
+      "label": "0004",
+      "en": "A place to rest.",
+      "tr": "Dinlenecek bir yer."
+    },
+    {
+      "label": "0005",
+      "en": "Never mind...",
+      "tr": "Boş ver..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0613}}Hey, {{5:0}}that {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:1}} Isn't that from the\n{{0:3:0200}}research lab{{0:3:FFFF}}?",
+      "tr": "{{3:1:0613}}Hey, {{5:0}}şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:1}} {{0:3:0200}}Araştırma\nlaboratuvarından{{0:3:FFFF}} değil mi o?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0006}}Oh, hey, traveler... {{5:0}}What's going on?{{5:1}}\nAre you lost?",
+      "tr": "{{3:1:0006}}Aa, selam gezgin... {{5:0}}Ne var ne yok?{{5:1}}\nKayboldun mu yoksa?"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:042D}}You're good, then? {{5:0}}All right, whatever.",
+      "tr": "{{3:1:042D}}İyisin yani? {{5:0}}Pekala, sen bilirsin."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0601}}Where are you looking to go?{{1:6:02000300040005000003}}",
+      "tr": "{{3:1:0601}}Nereye gitmeye çalışıyorsun?{{1:6:02000300040005000003}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}Hrm? {{5:2}}You look troubled.",
+      "tr": "{{3:1:0006}}Hım? {{5:2}}Kafan karışmış gibi duruyor."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Well, {{5:0}}I'm going to go crash.{{5:1}}\nSee you tomorrow.",
+      "tr": "{{3:1:0004}}Neyse, {{5:0}}ben gidip kafayı vurup yatacağım.{{5:1}}\nYarın görüşürüz."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0009}}I worked myself to the bone today, but...{{5:0}}\nI'm sure the effort will all add up to a \ngreat harvest.",
+      "tr": "{{3:1:0009}}Bugün canım çıkana kadar çalıştım ama...{{5:0}}\nbu emeğin bereketli bir hasat getireceğine\neminim."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0021}}Zzzrph...",
+      "tr": "{{3:1:0021}}Zzzrf..."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0021}}Zzzrrrmmmzzz...",
+      "tr": "{{3:1:0021}}Zzzrrrmmmzzz..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B06}}A strange place, huh... {{5:0}}That could mean\na lot of... Oh, wait! Are you talking about\nour resident Mr. Toothy?{{5:0}}\nI mean, {{5:0}}his shop's not called that.{{5:0}}\nI think only I call him that. {{3:1:0601}}He runs the \n{{0:3:0200}}dye shop {{0:3:FFFF}}near the bridge. He is WEIRD.{{5:0}}\nYeah, his real name is Sayge, and he's\ndefinitely a master of dyeing clothes, but{{5:0}}\nhe's also a master of weirding me out.",
+      "tr": "{{3:1:0B06}}Tuhaf bir yer ha... {{5:0}}Pek çok yer olabilir...\nHa, dur! Bizim şu Bay Dişlek'ten mi\nbahsediyorsun yoksa?{{5:0}}\nYani, {{5:0}}dükkanının adı o değil tabii.{{5:0}}\nSanırım ona bir tek ben öyle diyorum. {{3:1:0601}}Köprünün\nyanındaki {{0:3:0200}}boya dükkanını{{0:3:FFFF}} işletiyor. ACAİP tuhaf.{{5:0}}\nEvet, asıl adı Sayge ve kıyafet boyamada\ntam bir usta ama{{5:0}} insanı huylandırmakta da\nüstüne yok."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0006}}Oh, a very strange place, huh? {{5:0}}\nOnly one place you could mean.\n\nThe easternmost structure in this village,{{5:0}}\nat the top of the hill...{{5:0}} Yup, you mean the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}, right?\nIts {{0:3:0200}}director {{0:3:FFFF}}does \"research\" there every\nday, supposedly to help keep us all safe,\nbut who knows what THAT means!{{5:0}}\nThat {{0:3:0200}}director {{0:3:FFFF}}doesn't like kids all that\nmuch,{{5:0}} so I hear the village tykes get\ncurious and snoop around a lot...",
+      "tr": "{{3:1:0006}}Ha, çok tuhaf bir yer demek? {{5:0}}\nKastettiğin tek bir yer olabilir.\n\nKöyün en doğusunda,{{5:0}} tepenin zirvesindeki\nyapı...{{5:0}} Evet, {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'nı{{0:3:FFFF}} diyorsun, değil mi?\nOranın {{0:3:0200}}müdürü{{0:3:FFFF}} güya hepimizi güvende\ntutmak için her gün \"araştırma\" yapıyormuş,\nama ne demekse artık kim bilir!{{5:0}}\nO {{0:3:0200}}müdür{{0:3:FFFF}} çocuklardan pek hazzetmez;{{5:0}}\nduyduğuma göre köyün afacanları da merak\nedip orayı sık sık gözetliyormuş..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0610}}If you want somewhere to rest, the {{0:3:0200}}inn{{0:3:FFFF}}\nis the usual choice for travelers...{{5:0}}\n\n{{3:1:0001}}But maybe you mean...{{5:1}}the model houses\n{{0:3:0200}}behind the general store{{0:3:FFFF}}?{{5:0}}\n\nBolson Construction—yeah, they put \nthose up. Nice beds, OK furniture...{{5:0}}\n\n{{3:1:0009}}They've got that brand-new house smell.{{5:0}}\nWouldn't mind sleeping in that smell\njust once.",
+      "tr": "{{3:1:0610}}Dinlenecek bir yer arıyorsan gezginlerin\nilk tercihi genelde {{0:3:0200}}han{{0:3:FFFF}} olur...{{5:0}}\n\n{{3:1:0001}}Ama belki de kastettiğin...{{5:1}} {{0:3:0200}}bakkaliyenin\narkasındaki{{0:3:FFFF}} örnek evlerdir?{{5:0}}\n\nBolson İnşaat var ya, evet, onları onlar\ndikti. Yatakları güzel, eşyaları fena değil...{{5:0}}\n\n{{3:1:0009}}İçlerinde o yepyeni ev kokusu var.{{5:0}}\nBir kerecik de olsa o kokunun içinde\nuyumaya hayır demezdim."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}You looking for anything else?{{1:6:02000300040005000003}}",
+      "tr": "{{3:1:0000}}Başka bir yer arıyor musun?{{1:6:02000300040005000003}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0009}}I don't mind {{5:0}}that old woman, Purah.",
+      "tr": "{{3:1:0009}}O yaşlı kadın Purah'yla {{5:0}}bir alıp veremediğim yok."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0009}}I don't mind {{5:0}}the {{0:3:0200}}director {{0:3:FFFF}}there.",
+      "tr": "{{3:1:0009}}Oradaki {{0:3:0200}}müdürle{{0:3:FFFF}} {{5:0}}bir derdim yok."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}Whatever that \"research\" is that they're\ndoing,{{5:0}} I'm sure its ultimate goal is to\nhelp the people of the world.",
+      "tr": "{{3:1:0001}}Yaptıkları o \"araştırma\" her neyse{{5:0}} asıl\namacının dünyadaki insanlara yardım etmek\nolduğuna eminim."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Hurry and go deliver that {{0:3:0200}}blue flame{{0:3:FFFF}}.{{5:0}}\nIt's gonna be used for whatever that\n\"research\" is, I'm sure.",
+      "tr": "{{3:1:0000}}Acele et de şu {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} yerine ulaştır.{{5:0}}\nO \"araştırma\" dedikleri şey için\nkullanılacaktır eminim."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage018.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "*snore*... *snore*...",
+      "tr": "*horrr*... *horrr*..."
+    },
+    {
+      "label": "near01",
+      "en": "Mmmm...",
+      "tr": "Mmmm..."
+    },
+    {
+      "label": "0000",
+      "en": "What is it?",
+      "tr": "Nedir o?"
+    },
+    {
+      "label": "0001",
+      "en": "See you later.",
+      "tr": "Sonra görüşürüz."
+    },
+    {
+      "label": "0002",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "0003",
+      "en": "Not a chance.",
+      "tr": "Hayatta olmaz."
+    },
+    {
+      "label": "0004",
+      "en": "Actually...",
+      "tr": "Aslına bakarsan..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0413}}...",
+      "tr": "{{3:1:0413}}..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0700}}You're a traveler, aren't you?\n\n\n{{3:1:0101}}Then listen up!{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}Gezginsin, değil mi?\n\n\n{{3:1:0101}}Öyleyse kulaklarını dört aç!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}You see those three trees up on top of\nthat snowy mountain there?",
+      "tr": "{{3:1:0001}}Şu karlı dağın zirvesindeki üç ağacı\ngörüyor musun?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0001}}I found a small letter stuck between the\npages of this old book at my house...\n\n{{3:1:0010}}It said, \"When the three summit trees\nbecome one, turn your back to them and\nhead toward the sea.\nA trial encased in stone awaits you\nthere.\" I don't know what that means!",
+      "tr": "{{3:1:0001}}Evdeki eski bir kitabın sayfaları arasına\nsıkışmış küçük bir mektup buldum...\n\n{{3:1:0010}}Şöyle yazıyordu: \"Zirvedeki üç ağaç tek\nolduğunda, sırtını onlara dön ve denize\ndoğru ilerle.\nTaşa hapsolmuş bir imtihan orada seni\nbekliyor.\" Ne anlama geldiğini bilmiyorum!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}But maybe it means we have to head to\n{{0:3:0200}}Afromsia Coast{{0:3:FFFF}}, {{5:0}}which is just east of\nthose three trees on the mountain! \n{{3:1:0700}}For the \"trial {{0:3:0000}}encased in stone{{0:3:FFFF}}...\" bit,\nI wonder if you get some kind of treasure\nfor doing that...",
+      "tr": "{{3:1:0001}}Ama belki de dağdaki o üç ağacın hemen\ndoğusunda yer alan {{0:3:0200}}Afromsia Kıyısı'na{{0:3:FFFF}}{{5:0}}\ngitmemiz gerekiyordur!\n{{3:1:0700}}Şu \"{{0:3:0000}}taşa hapsolmuş{{0:3:FFFF}} imtihan...\" kısmına\ngelince; acaba onu tamamlayınca ödül\nolarak bir hazine mi veriliyor..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Mornin'.",
+      "tr": "{{3:1:0000}}Günaydın."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}Good day.",
+      "tr": "{{3:1:0000}}İyi günler."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Evenin'.",
+      "tr": "{{3:1:0000}}İyi akşamlar."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Ahhh, Hateno...",
+      "tr": "{{3:1:0000}}Ahhh, Hateno..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0322}}I need some time to relax...{{5:0}} We can talk\nlater on.",
+      "tr": "{{3:1:0322}}Biraz dinlenmeye ihtiyacım var...{{5:0}} Daha sonra\nkonuşuruz."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Are you a traveler?",
+      "tr": "{{3:1:0000}}Gezgin misin?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0B00}}Oh? {{5:0}}That {{0:3:0200}}blue flame{{0:3:FFFF}}... Is that the same\nas the one Purah has?",
+      "tr": "{{3:1:0B00}}Aa? {{5:0}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}... Purah'dakinin aynısı\ndeğil mi o?"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0001}}You'd better hurry and take that\n{{0:3:0200}}blue flame {{0:3:FFFF}}over to Purah's.",
+      "tr": "{{3:1:0001}}Elini çabuk tutup şu {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} Purah'nın\nyerine götürsen iyi edersin."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0301}}Oh, dear...{{5:0}} What a shame.",
+      "tr": "{{3:1:0301}}Vah vah...{{5:0}} Yazık oldu."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0101}}Oh, you're back? {{5:0}}Got a second to chat?{{1:4:000001000001}}",
+      "tr": "{{3:1:0101}}Aa, döndün mü? {{5:0}}Sohbete bir dakikan var mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Zzz...zzz...",
+      "tr": "{{3:1:0000}}Zzz... zzz..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}Did you happen to find the treasure...{{5:0}}\nby any chance?\n\n{{3:1:0900}}I guess it probably wasn't fair of me to\nexpect you to do all of the exploring\nand adventuring...\nBut maybe we could split the treasure\nseventy-thirty or something like that?{{1:4:020003000002}}",
+      "tr": "{{3:1:0001}}Şans eseri... hazineyi bulabildin mi{{5:0}}\nbakalım?\n\n{{3:1:0900}}Gerçi bütün keşif ve macera yükünü senin\nsırtına yıkmam pek adil olmadı sanırım...\n\nAma hazineyi yetmişe otuz gibi bölüşebiliriz\nbelki, ne dersin?{{1:4:020003000002}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Beyond the three summit trees...{{5:0}} Did you\never make it over {{0:3:0200}}Afromsia Coast{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Zirvedeki üç ağacın ötesinde...{{5:0}} Hiç\n{{0:3:0200}}Afromsia Kıyısı'na{{0:3:FFFF}} kadar gidebildin mi?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0B00}}Hmm... {{5:0}}You look like a traveler type \nto me.",
+      "tr": "{{3:1:0B00}}Hım... {{5:0}}Bana sorarsan tam gezgin tipisin."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}There's something I've been waiting to\nshow to an adventurous soul...{{5:0}}but I \ncan't do it when it's raining like this.",
+      "tr": "{{3:1:0000}}Maceracı bir ruha göstermek için beklediğim\nbir şey var...{{5:0}} ama böyle yağmur yağarken\ngösteremem."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:070A}}Ah, I'm just kidding!\n\n\n{{3:1:0101}}I'm plenty satisfied with what I have in\nmy life as it is.{{5:0}} The key is to always live\nwithin your means, you know?",
+      "tr": "{{3:1:070A}}Haha, şaka yapıyorum canım!\n\n\n{{3:1:0101}}Ben şu anki hayatımdan ve elimdekilerden\nfazlasıyla memnunum.{{5:0}} İşin sırrı her zaman\nyorganına göre ayak uzatmakta, değil mi?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0900}}But I have a child! I can't just go off\non a journey across the mountains...\n\n{{3:1:0000}}But you can do that, right?! {{5:1}}You'd be\ngreat at that! {{5:0}}Go on! Head out there and\nbring us back that treasure!",
+      "tr": "{{3:1:0900}}Ama benim çocuğum var! Öyle dağları\naşıp maceraya atılamam ki...\n\n{{3:1:0000}}Ama sen gidebilirsin, değil mi?! {{5:1}}Tam bu\nişin adamısın! {{5:0}}Hadi durma! Yola koyul da\no hazineyi bize getir!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Eh?\n\n\n{{3:1:0B00}}What's wrong? Why the long face?{{1:10:040001CD}}",
+      "tr": "{{3:1:0000}}Ha?\n\n\n{{3:1:0B00}}Ne oldu? Suratın niye beş karış?{{1:10:040001CD}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0A00}}A shrine?\n\n\n{{3:1:0901}}That's it?{{5:1}} No treasure?\n\n\n{{3:1:0000}}Well...thanks for looking into it. {{5:0}}I guess\nI'm kinda relieved.{{5:0}} But I was really\nhoping there'd be some treasure...",
+      "tr": "{{3:1:0A00}}Tapınak mı?\n\n\n{{3:1:0901}}Hepsi o kadar mı?{{5:1}} Hazine yok muymuş?\n\n\n{{3:1:0000}}Şey... araştırdığın için sağ ol. {{5:0}}Sanırım\nbiraz içim rahatladı.{{5:0}} Gerçi bir hazine\nçıkmasını gerçekten çok ummuştum..."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Beyond the three summit trees...{{5:0}}\nthere was only a {{0:3:0200}}shrine{{0:3:FFFF}}, huh?\n\nWe have our very own shrine here\nin the village, so I'm not so impressed...",
+      "tr": "{{3:1:0000}}Demek zirvedeki üç ağacın ötesinde...{{5:0}}\nsadece bir {{0:3:0200}}tapınak{{0:3:FFFF}} varmış, ha?\n\nKöyümüzde zaten kendimize ait bir tapınak\nvar, o yüzden pek etkilenmedim doğrusu..."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}In that case, follow me for a minute.",
+      "tr": "{{3:1:0000}}Öyleyse bir dakika peşimden gel."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0B00}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} Wait, isn't that the\n{{0:3:0200}}lab director{{0:3:FFFF}}'s...",
+      "tr": "{{3:1:0B00}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}} Dur bir saniye,\n{{0:3:0200}}laboratuvar müdürününki{{0:3:FFFF}} değil mi o..."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0001}}You should hurry up and take that\n{{0:3:0200}}blue flame {{0:3:FFFF}}up to the {{0:3:0200}}lab director{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Elini çabuk tutup şu {{0:3:0200}}Mavi Alev'i{{0:3:FFFF}} yukarı,\n{{0:3:0200}}laboratuvar müdürüne{{0:3:FFFF}} götürsen iyi edersin."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0000}}Then there's something I want to show\nyou. {{5:0}}No questions, just follow me.",
+      "tr": "{{3:1:0000}}Öyleyse sana göstermek istediğim bir şey\nvar. {{5:0}}Soru sorma, peşimden gel yeter."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}You're a traveler if e'er I saw one!",
+      "tr": "{{3:1:0001}}Hayatımda bir gezgin gördüysem o da\nkesinlikle sensin!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0001}}Thanks for waitin', {{5:0}}traveler!\n\n\n{{3:1:0101}}Why don't you take a moment and lemme\ntug on your tunic for a second...speakin'\nfiguratively, of course.{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Beklediğin için sağ ol {{5:0}}gezgin!\n\n\n{{3:1:0101}}Bir dakikanı ayır da şu tuniğinin eteğinden\nbir çekiştireyim... lafın gelişi tabii.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}All right, see ya later! ",
+      "tr": "{{3:1:0001}}Pekala, sonra görüşürüz!"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0322}}I'm flattered that a young man like\nyourself wants to chew the fat,{{5:0}}\nbut these bones need their sleep...",
+      "tr": "{{3:1:0322}}Senin gibi bir delikanlının benimle laflamak\nistemesi koltuklarımı kabarttı,{{5:0}} ama bu\nyorgun kemiklerin uykuya ihtiyacı var..."
+    }
+  ]
+}

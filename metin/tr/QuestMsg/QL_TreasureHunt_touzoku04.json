@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku04.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku04_Name",
+      "en": "EX Treasure: Phantasma",
+      "tr": "EX Hazine: Hayalet Zırhı"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku04_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. Among the items stolen\nwas some phantasmal armor.\n\nThere's a journal that places the locations of\nthe treasure somewhere in the {{0:3:0000}}Outpost Ruins{{0:3:FFFF}}...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında hayaletlere ait bir zırh da vardı.\n\nBu hazinelerin yerlerini gösteren bir günlük,\n{{0:3:0000}}Karakol Harabeleri'nde{{0:3:FFFF}} bir yerlerdeymiş..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku04_Step01",
+      "en": "\"Armor worn by fierce phantoms, feared even by\nheroes, is hidden {{0:3:0000}}in the ruins of Hyrule Field{{0:3:FFFF}}.\nFind these pieces {{0:3:0000}}at a battleground where brave\nsouls tested their skill{{0:3:FFFF}}...{{0:3:0000}}at ceremonial grounds\nwhere royal guards are honored{{0:3:FFFF}}...and {{0:3:0000}}at the\nruins where the soldiers of Hyrule gathers{{0:3:FFFF}}.\"\n\nMisko's EX Journal gives the location\nof the phantasmal armor.\nEquipment still hidden: {{0:3:0000}}{{2:2:460054007200650061007300750072006500480075006E0074005F0074006F0075007A006F006B007500300034005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}",
+      "tr": "\"Kahramanların bile korktuğu azılı hayaletlerin\ngiydiği zırh {{0:3:0000}}Hyrule Ovası'ndaki harabelerde{{0:3:FFFF}}\ngizli. Bu parçaları {{0:3:0000}}cesur ruhların hünerlerini\nsınadığı savaş meydanında{{0:3:FFFF}}... {{0:3:0000}}kraliyet\nmuhafızlarının onurlandırıldığı tören\nalanında{{0:3:FFFF}}... ve {{0:3:0000}}Hyrule askerlerinin toplandığı\nharabelerde{{0:3:FFFF}} bul.\"\n\nMisko'nun EX Günlüğü hayalet zırhının yerini\nveriyor.\nHala gizli ekipman: {{0:3:0000}}{{2:2:460054007200650061007300750072006500480075006E0074005F0074006F0075007A006F006B007500300034005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku04_Finish",
+      "en": "\"Armor worn by fierce phantoms, feared even by\nheroes, is hidden in the ruins of Hyrule Field.\nFind these pieces at a battleground where brave\nsouls tested their skill...at ceremonial grounds\nwhere royal guards are honored...and at the\nruins where the soldiers of Hyrule gathered.\"\n\nYou found the treasure that was hidden at\nColiseum Ruins, Sacred Ground Ruins,\nand Hyrule Garrison Ruins. You obtained\nthe {{0:3:0000}}Phantom Equipment{{0:3:FFFF}}!",
+      "tr": "\"Kahramanların bile korktuğu azılı hayaletlerin\ngiydiği zırh Hyrule Ovası'ndaki harabelerde\ngizli. Bu parçaları cesur ruhların hünerlerini\nsınadığı savaş meydanında... kraliyet\nmuhafızlarının onurlandırıldığı tören\nalanında... ve Hyrule askerlerinin toplandığı\nharabelerde bul.\"\n\nKolezyum Harabeleri, Kutsal Alan Harabeleri\nve Hyrule Garnizonu Harabeleri'nde saklı\nhazineleri buldun. {{0:3:0000}}Hayalet Ekipmanı'nı{{0:3:FFFF}}\nelde ettin!"
+    }
+  ]
+}

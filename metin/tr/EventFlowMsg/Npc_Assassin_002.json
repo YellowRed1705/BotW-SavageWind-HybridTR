@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_002.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0103}}Hey, buuuuuddy!{{1:4:000001000001}}",
+      "tr": "{{3:1:0103}}Hey, dooostum!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Me?",
+      "tr": "Ben mi?"
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0709}}Awwww! {{5:1}}You're so cuuute!",
+      "tr": "{{3:1:0709}}Ayyyy! {{5:1}}Ne kadar da tatlııısın!"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0002}}Heeeey! {{5:1}}Are you even liiiiistening?",
+      "tr": "{{3:1:0002}}Heeeey! {{5:1}}Beni dinliyor musuuun?"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B01}}Want{{5:0}} to{{5:0}} spend{{5:0}} some...{{5:1}}\n{{0:2:7D00}}tiiiiime {{5:0}}with {{5:0}}meee?{{0:2:6400}}{{1:4:020003000001}}",
+      "tr": "{{3:1:0B01}}Benimle{{5:0}} biraz...{{5:0}}{{5:0}}{{5:1}}\n{{0:2:7D00}}vakiiit {{5:0}}geçirmek {{5:0}}ister misiiin?{{0:2:6400}}{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "OK...",
+      "tr": "Olur..."
+    },
+    {
+      "label": "0003",
+      "en": "I refuse!",
+      "tr": "Hayır, istemem!"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0101}}Well, theeeen...{{5:1}} Can you just clooose\nyour eeeeyes?{{1:4:040005000001}}",
+      "tr": "{{3:1:0101}}Pekalaaa...{{5:1}} O zaman gözleriniii\nkapatabilir misiiin?{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "Um...sure.",
+      "tr": "Şey... peki."
+    },
+    {
+      "label": "0005",
+      "en": "Not happening.",
+      "tr": "Asla olmaz."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:030C}}Whaaaaa—?! But whyyyyy?\n\n\n{{3:1:0B01}}Don't {{5:0}}you {{5:0}}like {{5:0}}meeee?{{5:2}} If you doooo,\nplease cloooose those eyes!{{1:4:060007000001}}",
+      "tr": "{{3:1:030C}}Neeeee?! Ama nedeeen?\n\n\n{{3:1:0B01}}Beni {{5:0}}sevmiyor {{5:0}}musuuun?{{5:0}}{{5:2}} Seviyorsaaan,\nlütfen kapat şu gözleriniii!{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Well...OK, then.",
+      "tr": "Peki... tamam."
+    },
+    {
+      "label": "0007",
+      "en": "No, I don't like you.",
+      "tr": "Hayır, seni sevmiyorum."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0709}}Yaaaay! Are your eyes clooosed now?{{5:2}}\nWell, theeeen...{{5:1}}Hylian Champion...",
+      "tr": "{{3:1:0709}}Yaşasııın! Gözlerin kapalı mı şimdiii?{{5:2}}\nPekalaaa...{{5:1}} Hylian Şampiyonu..."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:030D}}You're so meeeean.{{5:2}} Well, theeeen...{{5:1}}\nHylian Champion...",
+      "tr": "{{3:1:030D}}Çok kötüsüüün.{{5:2}} Pekalaaa...{{5:1}}\nHylian Şampiyonu..."
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0102}}Do {{5:0}}you {{5:0}}remember {{5:0}}meeee?{{1:4:080009000001}}",
+      "tr": "{{3:1:0102}}Beni {{5:0}}hatırlıyor {{5:0}}musuuun?{{5:0}}{{1:4:080009000001}}"
+    },
+    {
+      "label": "0008",
+      "en": "Could it be?!",
+      "tr": "Yoksa sen...?!"
+    },
+    {
+      "label": "0009",
+      "en": "Nope.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0700}}That's juuuust what I'd expeeeect...{{5:1}}\nfrom the Hylian Champion.",
+      "tr": "{{3:1:0700}}Hylian Şampiyonu'ndan da taaam\nbunu beklerdiiim...{{5:1}}"
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Now...time for you to DIIIIE!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Şimdi... ÖLMEEE vaktin geldi!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Begone, enemy of my maaaaster!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Yok ol, ustamııın düşmanı!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:01CD}}Helloooo!",
+      "tr": "{{4:1:01CD}}Merhabaaa!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Oh, nooo!",
+      "tr": "Olamazzz!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Oh, nooo!",
+      "tr": "Olamazzz!"
+    }
+  ]
+}

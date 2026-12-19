@@ -1,0 +1,65 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaHatago001.msbt",
+  "entries": [
+    {
+      "label": "talk_00",
+      "en": "{{3:1:0000}}A traveler, eh?{{5:0}} Can you spare a minute\nto listen to a bored, old retiree tell\na story?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Bir gezgin, ha?{{5:0}} Sıkılmış yaşlı bir\nemeklinin hikayesini dinlemeye bir\ndakikan var mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What kind of story?",
+      "tr": "Ne tür bir hikaye?"
+    },
+    {
+      "label": "0001",
+      "en": "Sorry, I'm too busy.",
+      "tr": "Kusura bakma, çok meşgulüm."
+    },
+    {
+      "label": "talk_06",
+      "en": "{{3:1:0004}}When you get to be my age, you start\nreminiscing about all the memories\nfrom your childhood.\nHeh, to be honest, growing up out in the\nmiddle of nowhere... Well, there weren't\nreally other kids around.\n{{3:1:0B19}}My only friends were {{0:3:0200}}Harry {{0:3:FFFF}}and {{0:3:0200}}Mary{{0:3:FFFF}}.{{5:0}}\nI remember playing with {{0:3:0200}}Harry {{0:3:FFFF}}out in\nthe maze {{5:1}}and {{0:3:0200}}Mary {{0:3:FFFF}}out by the ruins...{{1:5:0200030004000002}}",
+      "tr": "{{3:1:0004}}Benim yaşıma gelince insan çocukluk\nanılarını yad etmeye başlıyor.\n\nHeh, doğrusu böyle ıssız bir yerde\nbüyüyünce... etrafta başka çocuk pek\nolmuyordu.\n{{3:1:0B19}}Tek arkadaşlarım {{0:3:0200}}Harry{{0:3:FFFF}} ve {{0:3:0200}}Mary'ydi{{0:3:FFFF}}.{{5:0}}\n{{0:3:0200}}Harry{{0:3:FFFF}} ile labirentte,{{5:1}} {{0:3:0200}}Mary{{0:3:FFFF}} ile de\nharabelerin orada oynadığımızı\nhatırlıyorum...{{1:5:0200030004000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Tell me about Harry.",
+      "tr": "Harry'yi anlat."
+    },
+    {
+      "label": "0003",
+      "en": "Tell me about Mary.",
+      "tr": "Mary'yi anlat."
+    },
+    {
+      "label": "0004",
+      "en": "I've gotta run.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "talk_03",
+      "en": "{{3:1:0009}}There's an {{0:3:0000}}enormous maze{{0:3:FFFF}} beyond the\n{{0:3:0200}}Tabantha Tundra{{0:3:FFFF}} just north of here.\nI don't know who built it or when.\nThe adults always said not to go near it.\nThey said it was too dangerous there.\n\n{{3:1:0B00}}One day, I urged {{0:3:0200}}Harry{{0:3:FFFF}} to go into\nthe maze as a test of courage.\n\n{{3:1:0B00}}I...{{5:0}}I never saw him again.\n\n\nI learned the hard way that it really is\ndangerous there. Children have no\nreal sense of danger, I suppose...\n{{3:1:0900}}To this day, the mere memory breaks\nmy heart.",
+      "tr": "{{3:1:0009}}Buranın hemen kuzeyinde, {{0:3:0200}}Tabantha\nTundrası'nın{{0:3:FFFF}} ötesinde {{0:3:0000}}devasa bir\nlabirent{{0:3:FFFF}} var. Kim ne zaman yaptı bilmem.\nBüyükler hep oraya yaklaşmayın derdi.\nÇok tehlikeliymiş.\n\n{{3:1:0B00}}Bir gün cesaret testi olsun diye\n{{0:3:0200}}Harry'yi{{0:3:FFFF}} labirente girmeye zorladım.\n\n{{3:1:0B00}}Onu...{{5:0}} bir daha hiç görmedim.\n\n\nOranın gerçekten tehlikeli olduğunu\nacı yoldan öğrendim. Çocuklar tehlike\nnedir pek bilmiyor işte...\n{{3:1:0900}}Bugün bile hatırlayınca yüreğim sızlar."
+    },
+    {
+      "label": "talk_07",
+      "en": "{{3:1:0012}}Maybe you've seen the big canyon to\nthe southeast.{{5:0}} There are some secret\nruins down at the base of that valley.\nI don't know who built them or when.\nThe adults always said not to go near.\nThey said it was too dangerous there.\nOne day {{0:3:0200}}Mary {{0:3:FFFF}}and I went out there to\nexplore and search for the ruins.\n\n{{3:1:0B00}}In the blink of an eye, {{0:3:0200}}Mary{{0:3:FFFF}} lost her\nfooting. She slipped and tumbled down\nthe cliff. {{5:1}}I...{{5:0}}I never saw her again.\nSometimes a child's innocent curiosity\ncan cause tragedies that can never be\ntaken back.\n{{3:1:0900}}That memory {{5:1}}will haunt me until my\ndying day...",
+      "tr": "{{3:1:0012}}Güneydoğudaki o büyük kanyonu\ngörmüşsündür belki.{{5:0}} O vadinin dibinde\ngizli harabeler vardır.\nKim ne zaman yaptı bilmem. Büyükler\nhep yaklaşmayın derdi. Çok tehlikeliymiş.\n\nBir gün {{0:3:0200}}Mary{{0:3:FFFF}} ile harabeleri arayıp\nkeşfetmek için oraya gittik.\n\n{{3:1:0B00}}Göz açıp kapayıncaya kadar {{0:3:0200}}Mary'nin{{0:3:FFFF}}\nayağı kaydı. Uçurumdan aşağı yuvarlandı.{{5:1}}\nOnu...{{5:0}} bir daha hiç görmedim.\nBazen bir çocuğun masum merakı, geri\ndönüşü olmayan felaketlere yol açıyor.\n\n{{3:1:0900}}O anı{{5:1}} ölene dek peşimi bırakmayacak..."
+    },
+    {
+      "label": "talk_09",
+      "en": "{{3:1:0001}}As I grew older, I learned to overcome\nmy grief over losing them.{{5:0}} You can't\nchange the past, only the future.\n{{4:1:02CD}}{{0:3:0200}}Harry {{0:3:FFFF}}and {{0:3:0200}}Mary{{0:3:FFFF}} never made it back,\nbut two of their descendants are in\nthat stall over there.\nMy only friends out in these parts were\nhorses, you see. I suppose that's still\ntrue to this day.",
+      "tr": "{{3:1:0001}}Yaşım ilerledikçe onları kaybetmenin\nacısıyla yaşamayı öğrendim.{{5:0}} Geçmişi\ndeğiştiremezsin, sadece geleceği.\n{{4:1:02CD}}{{0:3:0200}}Harry{{0:3:FFFF}} ve {{0:3:0200}}Mary{{0:3:FFFF}} hiç geri dönmedi ama\ntorunlarından ikisi şu ahır bölmesinde\nduruyor.\nBuralardaki tek arkadaşlarım atlardı,\nanlayacağın. Sanırım bugün hala öyle."
+    },
+    {
+      "label": "talk_08",
+      "en": "{{3:1:0300}}I just can't relax...",
+      "tr": "{{3:1:0300}}Bir türlü rahatlayamıyorum..."
+    },
+    {
+      "label": "talk_02",
+      "en": "{{0:2:5000}}{{4:1:1FCD}}Harry... Mary...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:1FCD}}Harry... Mary...{{0:2:6400}}"
+    }
+  ]
+}

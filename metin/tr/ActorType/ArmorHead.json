@@ -1,0 +1,1675 @@
+{
+  "file": "ActorType/ArmorHead.msbt",
+  "entries": [
+    {
+      "label": "Armor_015_Head_Name",
+      "en": "Hylian Hood",
+      "tr": "Hylian Başlığı"
+    },
+    {
+      "label": "Armor_015_Head_Desc",
+      "en": "A hood woven using traditional Hyrulean\nmethods, made from sturdy material.\nA Great Fairy has increased its defense\nto the maximum level.",
+      "tr": "Geleneksel Hyrule yöntemleriyle sağlam\nmalzemeden dokunmuş bir başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_004_Head_Name",
+      "en": "Hylian Hood",
+      "tr": "Hylian Başlığı"
+    },
+    {
+      "label": "Armor_004_Head_Desc",
+      "en": "A hood woven using traditional Hyrulean\nmethods, made from sturdy material.\nA Great Fairy has increased its defense\nby three levels.",
+      "tr": "Geleneksel Hyrule yöntemleriyle sağlam\nmalzemeden dokunmuş bir başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_003_Head_Name",
+      "en": "Hylian Hood",
+      "tr": "Hylian Başlığı"
+    },
+    {
+      "label": "Armor_003_Head_Desc",
+      "en": "A hood woven using traditional Hyrulean\nmethods, made from sturdy material.\nA Great Fairy has increased its defense\nby two levels.",
+      "tr": "Geleneksel Hyrule yöntemleriyle sağlam\nmalzemeden dokunmuş bir başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_002_Head_Name",
+      "en": "Hylian Hood",
+      "tr": "Hylian Başlığı"
+    },
+    {
+      "label": "Armor_002_Head_Desc",
+      "en": "A hood woven using traditional Hyrulean\nmethods, made from sturdy material.\nA Great Fairy has increased its defense\nby one level.",
+      "tr": "Geleneksel Hyrule yöntemleriyle sağlam\nmalzemeden dokunmuş bir başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_001_Head_Name",
+      "en": "Hylian Hood",
+      "tr": "Hylian Başlığı"
+    },
+    {
+      "label": "Armor_001_Head_Desc",
+      "en": "A hood woven using traditional Hyrulean \nmethods. It's made from a sturdy material\nto protect travelers from the harsh\nsun and weather.",
+      "tr": "Geleneksel Hyrule yöntemleriyle dokunmuş bir\nbaşlık. Gezginleri kavurucu güneşten ve sert\nhava koşullarından korumak için sağlam\nmalzemeden yapılmıştır."
+    },
+    {
+      "label": "Armor_098_Head_Name",
+      "en": "Soldier's Helm",
+      "tr": "Asker Miğferi"
+    },
+    {
+      "label": "Armor_098_Head_Desc",
+      "en": "Sturdy headgear for protecting frontline\nsoldiers from vicious monsters. Praised for its\nsuperior defense. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "Ön cephe askerlerini vahşi canavarlardan\nkoruyan sağlam miğfer. Üstün savunmasıyla\növülür. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_097_Head_Name",
+      "en": "Soldier's Helm",
+      "tr": "Asker Miğferi"
+    },
+    {
+      "label": "Armor_097_Head_Desc",
+      "en": "Sturdy headgear for protecting frontline\nsoldiers from vicious monsters. Praised for its\nsuperior defense. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "Ön cephe askerlerini vahşi canavarlardan\nkoruyan sağlam miğfer. Üstün savunmasıyla\növülür. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_096_Head_Name",
+      "en": "Soldier's Helm",
+      "tr": "Asker Miğferi"
+    },
+    {
+      "label": "Armor_096_Head_Desc",
+      "en": "Sturdy headgear for protecting frontline\nsoldiers from vicious monsters. Praised for its\nsuperior defense. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "Ön cephe askerlerini vahşi canavarlardan\nkoruyan sağlam miğfer. Üstün savunmasıyla\növülür. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_095_Head_Name",
+      "en": "Soldier's Helm",
+      "tr": "Asker Miğferi"
+    },
+    {
+      "label": "Armor_095_Head_Desc",
+      "en": "Sturdy headgear for protecting frontline\nsoldiers from vicious monsters. Praised for its\nsuperior defense. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "Ön cephe askerlerini vahşi canavarlardan\nkoruyan sağlam miğfer. Üstün savunmasıyla\növülür. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_020_Head_Name",
+      "en": "Soldier's Helm",
+      "tr": "Asker Miğferi"
+    },
+    {
+      "label": "Armor_020_Head_Desc",
+      "en": "Headgear made from sturdy metals for\nfrontline soldiers. Praised for their defensive\ncapabilities, the only helms that remain are\nthose that survived the Calamity.",
+      "tr": "Ön cephe askerleri için sağlam metallerden\nyapılmış miğfer. Savunma gücüyle övülen bu\nmiğferlerden geriye yalnızca Felaket'ten\nsağ çıkanlar kalmıştır."
+    },
+    {
+      "label": "Armor_140_Head_Name",
+      "en": "Amber Earrings",
+      "tr": "Kehribar Küpeler"
+    },
+    {
+      "label": "Armor_140_Head_Desc",
+      "en": "Earrings made with amber, a gem that\nharnesses the power of the land to increase\nyour defense. A Great Fairy has increased\ntheir defense to its maximum level.",
+      "tr": "Toprağın gücüyle savunmanı artıran kehribar\ntaşından yapılma küpeler.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_139_Head_Name",
+      "en": "Amber Earrings",
+      "tr": "Kehribar Küpeler"
+    },
+    {
+      "label": "Armor_139_Head_Desc",
+      "en": "Earrings made with amber, a gem that\nharnesses the power of the land to increase\nyour defense. A Great Fairy has increased\ntheir defense by three levels.",
+      "tr": "Toprağın gücüyle savunmanı artıran kehribar\ntaşından yapılma küpeler.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_138_Head_Name",
+      "en": "Amber Earrings",
+      "tr": "Kehribar Küpeler"
+    },
+    {
+      "label": "Armor_138_Head_Desc",
+      "en": "Earrings made with amber, a gem that\nharnesses the power of the land to increase\nyour defense. A Great Fairy has increased\ntheir defense by two levels.",
+      "tr": "Toprağın gücüyle savunmanı artıran kehribar\ntaşından yapılma küpeler.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_137_Head_Name",
+      "en": "Amber Earrings",
+      "tr": "Kehribar Küpeler"
+    },
+    {
+      "label": "Armor_137_Head_Desc",
+      "en": "Earrings made with amber, a gem that\nharnesses the power of the land to increase\nyour defense. A Great Fairy has increased\ntheir defense by one level.",
+      "tr": "Toprağın gücüyle savunmanı artıran kehribar\ntaşından yapılma küpeler.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_029_Head_Name",
+      "en": "Amber Earrings",
+      "tr": "Kehribar Küpeler"
+    },
+    {
+      "label": "Armor_029_Head_Desc",
+      "en": "One of the items sold by the Gerudo jeweler.\nThese earrings are made with amber, a gem\nthat harnesses the power of the land to\nincrease defense when equipped.",
+      "tr": "Gerudo kuyumcusunda satılan parçalardan biri.\nToprağın gücünü kullanan kehribar taşından\nyapılan bu küpeler, takıldığında savunmanı\nartırır."
+    },
+    {
+      "label": "Armor_124_Head_Name",
+      "en": "Ruby Circlet",
+      "tr": "Yakut Taç"
+    },
+    {
+      "label": "Armor_124_Head_Desc",
+      "en": "A traditional Gerudo headpiece. It's set with\na ruby, which uses the power of fire to make\nthe cold more bearable. A Great Fairy\nincreased its defense to its maximum level.",
+      "tr": "Geleneksel bir Gerudo başlığı. Üzerindeki\nyakut, ateşin gücüyle soğuğu daha katlanılır\nkılar. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_123_Head_Name",
+      "en": "Ruby Circlet",
+      "tr": "Yakut Taç"
+    },
+    {
+      "label": "Armor_123_Head_Desc",
+      "en": "A traditional Gerudo headpiece. It's set with\na ruby, which harnesses the power of fire to\nmake the cold more bearable. A Great\nFairy increased its defense by three levels.",
+      "tr": "Geleneksel bir Gerudo başlığı. Üzerindeki\nyakut, ateşin gücüyle soğuğu daha katlanılır\nkılar. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_122_Head_Name",
+      "en": "Ruby Circlet",
+      "tr": "Yakut Taç"
+    },
+    {
+      "label": "Armor_122_Head_Desc",
+      "en": "A traditional Gerudo headpiece. It's set with\na ruby, which harnesses the power of fire to\nmake the cold more bearable. A Great\nFairy has increased its defense by two levels.",
+      "tr": "Geleneksel bir Gerudo başlığı. Üzerindeki\nyakut, ateşin gücüyle soğuğu daha katlanılır\nkılar. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_121_Head_Name",
+      "en": "Ruby Circlet",
+      "tr": "Yakut Taç"
+    },
+    {
+      "label": "Armor_121_Head_Desc",
+      "en": "A traditional Gerudo headpiece. It's set with\na ruby, which harnesses the power of fire to\nmake the cold more bearable. A Great\nFairy has increased its defense by one level.",
+      "tr": "Geleneksel bir Gerudo başlığı. Üzerindeki\nyakut, ateşin gücüyle soğuğu daha katlanılır\nkılar. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_025_Head_Name",
+      "en": "Ruby Circlet",
+      "tr": "Yakut Taç"
+    },
+    {
+      "label": "Armor_025_Head_Desc",
+      "en": "A headpiece made by Gerudo craft workers.\nIt's set with a ruby, a gem that harnesses\nthe power of fire to make cold climates\nmore bearable.",
+      "tr": "Gerudo zanaatkarlarının yaptığı bir başlık.\nÜzerinde, ateşin gücünü kullanarak soğuk\niklimleri daha katlanılır kılan bir yakut\nbulunur."
+    },
+    {
+      "label": "Armor_073_Head_Name",
+      "en": "Snowquill Headdress",
+      "tr": "Kar Tüyü Başlığı"
+    },
+    {
+      "label": "Armor_073_Head_Desc",
+      "en": "A Rito accessory made from snow-bird\nfeathers. Adorned with a ruby, a gem that\nharnesses the power of fire. A Great Fairy\nincreased its defense to its maximum level.",
+      "tr": "Kar kuşu tüylerinden yapılma Rito aksesuarı.\nAteşin gücünü barındıran bir yakutla süslüdür.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_072_Head_Name",
+      "en": "Snowquill Headdress",
+      "tr": "Kar Tüyü Başlığı"
+    },
+    {
+      "label": "Armor_072_Head_Desc",
+      "en": "A Rito accessory made from snow-bird\nfeathers. Adorned with a ruby, a gem that\nharnesses the power of fire. A Great Fairy\nhas increased its defense by three levels.",
+      "tr": "Kar kuşu tüylerinden yapılma Rito aksesuarı.\nAteşin gücünü barındıran bir yakutla süslüdür.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_071_Head_Name",
+      "en": "Snowquill Headdress",
+      "tr": "Kar Tüyü Başlığı"
+    },
+    {
+      "label": "Armor_071_Head_Desc",
+      "en": "A Rito accessory made from snow-bird\nfeathers. Adorned with a ruby, a gem that\nharnesses the power of fire. A Great Fairy\nhas increased its defense by two levels.",
+      "tr": "Kar kuşu tüylerinden yapılma Rito aksesuarı.\nAteşin gücünü barındıran bir yakutla süslüdür.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_036_Head_Name",
+      "en": "Snowquill Headdress",
+      "tr": "Kar Tüyü Başlığı"
+    },
+    {
+      "label": "Armor_036_Head_Desc",
+      "en": "A Rito accessory made from snow-bird\nfeathers. Adorned with a ruby, a gem that\nharnesses the power of fire. A Great Fairy\nhas increased its defense by one level.",
+      "tr": "Kar kuşu tüylerinden yapılma Rito aksesuarı.\nAteşin gücünü barındıran bir yakutla süslüdür.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_009_Head_Name",
+      "en": "Snowquill Headdress",
+      "tr": "Kar Tüyü Başlığı"
+    },
+    {
+      "label": "Armor_009_Head_Desc",
+      "en": "A Rito accessory made from snow-bird\nfeathers. It's adorned with a ruby, a gem\nthat harnesses the power of fire to make\ncold climates more tolerable.",
+      "tr": "Kar kuşu tüylerinden yapılma bir Rito\naksesuarı. Ateşin gücüyle soğuk iklimleri\ndaha katlanılır kılan bir yakutla süslenmiştir."
+    },
+    {
+      "label": "Armor_128_Head_Name",
+      "en": "Sapphire Circlet",
+      "tr": "Safir Taç"
+    },
+    {
+      "label": "Armor_128_Head_Desc",
+      "en": "A Gerudo headpiece set with a sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nincreased its defense to its maximum level.",
+      "tr": "Safirle süslenmiş bir Gerudo başlığı. Safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_127_Head_Name",
+      "en": "Sapphire Circlet",
+      "tr": "Safir Taç"
+    },
+    {
+      "label": "Armor_127_Head_Desc",
+      "en": "A Gerudo headpiece set with a sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nhas increased its defense by three levels.",
+      "tr": "Safirle süslenmiş bir Gerudo başlığı. Safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_126_Head_Name",
+      "en": "Sapphire Circlet",
+      "tr": "Safir Taç"
+    },
+    {
+      "label": "Armor_126_Head_Desc",
+      "en": "A Gerudo headpiece set with a sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nhas increased its defense by two levels.",
+      "tr": "Safirle süslenmiş bir Gerudo başlığı. Safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_125_Head_Name",
+      "en": "Sapphire Circlet",
+      "tr": "Safir Taç"
+    },
+    {
+      "label": "Armor_125_Head_Desc",
+      "en": "A Gerudo headpiece set with a sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nhas increased its defense by one level.",
+      "tr": "Safirle süslenmiş bir Gerudo başlığı. Safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_026_Head_Name",
+      "en": "Sapphire Circlet",
+      "tr": "Safir Taç"
+    },
+    {
+      "label": "Armor_026_Head_Desc",
+      "en": "An intricate headpiece crafted with Gerudo\ngoldsmith techniques. It's set with a\nsapphire, a gem that harnesses the power\nof ice to make hot climates more tolerable.",
+      "tr": "Gerudo kuyumculuk teknikleriyle ince ince\nişlenmiş bir başlık. Buzun gücüyle sıcak\niklimleri daha katlanılır kılan bir safirle\nsüslenmiştir."
+    },
+    {
+      "label": "Armor_067_Head_Name",
+      "en": "Desert Voe Headband",
+      "tr": "Çöl Savaşçısı Saç Bandı"
+    },
+    {
+      "label": "Armor_067_Head_Desc",
+      "en": "Gerudo armor for males. Contains sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nincreased its defense to its maximum level.",
+      "tr": "Erkekler için Gerudo zırhı. İçerdiği safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_066_Head_Name",
+      "en": "Desert Voe Headband",
+      "tr": "Çöl Savaşçısı Saç Bandı"
+    },
+    {
+      "label": "Armor_066_Head_Desc",
+      "en": "Gerudo armor for males. Contains sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nhas increased its defense by three levels.",
+      "tr": "Erkekler için Gerudo zırhı. İçerdiği safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_065_Head_Name",
+      "en": "Desert Voe Headband",
+      "tr": "Çöl Savaşçısı Saç Bandı"
+    },
+    {
+      "label": "Armor_065_Head_Desc",
+      "en": "Gerudo armor for males. Contains sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nhas increased its defense by two levels.",
+      "tr": "Erkekler için Gerudo zırhı. İçerdiği safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_040_Head_Name",
+      "en": "Desert Voe Headband",
+      "tr": "Çöl Savaşçısı Saç Bandı"
+    },
+    {
+      "label": "Armor_040_Head_Desc",
+      "en": "Gerudo armor for males. Contains sapphire,\nwhich harnesses the power of ice to make\nthe heat more bearable. A Great Fairy\nhas increased its defense by one level.",
+      "tr": "Erkekler için Gerudo zırhı. İçerdiği safir,\nbuzun gücüyle sıcağı daha katlanılır kılar.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_008_Head_Name",
+      "en": "Desert Voe Headband",
+      "tr": "Çöl Savaşçısı Saç Bandı"
+    },
+    {
+      "label": "Armor_008_Head_Desc",
+      "en": "Gerudo-made armor for males sold rarely by\nGerudo retailers. It contains sapphire, a gem\nthat harnesses the power of ice to make the\nheat more bearable.",
+      "tr": "Gerudo tüccarlarının nadiren sattığı, erkekler\niçin Gerudo yapımı zırh. İçerdiği safir, buzun\ngücüyle sıcağı daha katlanılır kılar."
+    },
+    {
+      "label": "Armor_053_Head_Name",
+      "en": "Gerudo Veil",
+      "tr": "Gerudo Peçesi"
+    },
+    {
+      "label": "Armor_053_Head_Desc",
+      "en": "A mask worn by Gerudo women. It protects\nthe skin from the harsh sun, but don't expect\nit to protect much in combat...",
+      "tr": "Gerudo kadınlarının taktığı bir peçe. Cildi\nkavurucu güneşten korur ama savaşta pek bir\nkoruma sağlamasını bekleme..."
+    },
+    {
+      "label": "Armor_132_Head_Name",
+      "en": "Topaz Earrings",
+      "tr": "Topaz Küpeler"
+    },
+    {
+      "label": "Armor_132_Head_Desc",
+      "en": "Earrings made with topaz, which harnesses\nthe power of lightning to increase electricity\nresistance. A Great Fairy has increased\ntheir defense to its maximum level.",
+      "tr": "Yıldırımın gücüyle elektrik direncini artıran\ntopaz taşından yapılma küpeler.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_131_Head_Name",
+      "en": "Topaz Earrings",
+      "tr": "Topaz Küpeler"
+    },
+    {
+      "label": "Armor_131_Head_Desc",
+      "en": "Earrings made with topaz, which harnesses\nthe power of lightning to increase electricity\nresistance. A Great Fairy has increased\ntheir defense by three levels.",
+      "tr": "Yıldırımın gücüyle elektrik direncini artıran\ntopaz taşından yapılma küpeler.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_130_Head_Name",
+      "en": "Topaz Earrings",
+      "tr": "Topaz Küpeler"
+    },
+    {
+      "label": "Armor_130_Head_Desc",
+      "en": "Earrings made with topaz, which harnesses\nthe power of lightning to increase electricity\nresistance. A Great Fairy has increased\ntheir defense by two levels.",
+      "tr": "Yıldırımın gücüyle elektrik direncini artıran\ntopaz taşından yapılma küpeler.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_129_Head_Name",
+      "en": "Topaz Earrings",
+      "tr": "Topaz Küpeler"
+    },
+    {
+      "label": "Armor_129_Head_Desc",
+      "en": "Earrings made with topaz, which harnesses\nthe power of lightning to increase electricity\nresistance. A Great Fairy has increased\ntheir defense by one level.",
+      "tr": "Yıldırımın gücüyle elektrik direncini artıran\ntopaz taşından yapılma küpeler.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_027_Head_Name",
+      "en": "Topaz Earrings",
+      "tr": "Topaz Küpeler"
+    },
+    {
+      "label": "Armor_027_Head_Desc",
+      "en": "Earrings made by Gerudo craft workers.\nThey're made with topaz, a gem that\nharnesses the power of lightning to increase\nelectricity resistance.",
+      "tr": "Gerudo zanaatkarlarının yaptığı küpeler.\nYıldırımın gücünü kullanarak elektrik direncini\nartıran topaz taşından üretilmiştir."
+    },
+    {
+      "label": "Armor_106_Head_Name",
+      "en": "Rubber Helm",
+      "tr": "Kauçuk Miğferi"
+    },
+    {
+      "label": "Armor_106_Head_Desc",
+      "en": "An electricity-resistant helmet made from\nan ancient material called \"rubber.\"\nA Great Fairy has increased its defense\nto its maximum level.",
+      "tr": "\"Kauçuk\" adlı kadim bir malzemeden yapılmış,\nelektriğe dayanıklı bir miğfer.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_105_Head_Name",
+      "en": "Rubber Helm",
+      "tr": "Kauçuk Miğferi"
+    },
+    {
+      "label": "Armor_105_Head_Desc",
+      "en": "An electricity-resistant helmet made from\nan ancient material called \"rubber.\"\nA Great Fairy has increased its defense\nby three levels.",
+      "tr": "\"Kauçuk\" adlı kadim bir malzemeden yapılmış,\nelektriğe dayanıklı bir miğfer.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_104_Head_Name",
+      "en": "Rubber Helm",
+      "tr": "Kauçuk Miğferi"
+    },
+    {
+      "label": "Armor_104_Head_Desc",
+      "en": "An electricity-resistant helmet made from\nan ancient material called \"rubber.\"\nA Great Fairy has increased its defense\nby two levels.",
+      "tr": "\"Kauçuk\" adlı kadim bir malzemeden yapılmış,\nelektriğe dayanıklı bir miğfer.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_103_Head_Name",
+      "en": "Rubber Helm",
+      "tr": "Kauçuk Miğferi"
+    },
+    {
+      "label": "Armor_103_Head_Desc",
+      "en": "An electricity-resistant helmet made from\nan ancient material called \"rubber.\"\nA Great Fairy has increased its defense\nby one level.",
+      "tr": "\"Kauçuk\" adlı kadim bir malzemeden yapılmış,\nelektriğe dayanıklı bir miğfer.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_046_Head_Name",
+      "en": "Rubber Helm",
+      "tr": "Kauçuk Miğferi"
+    },
+    {
+      "label": "Armor_046_Head_Desc",
+      "en": "A helmet made from ancient techniques and\nelectricity-resistant material. It's made from\nsomething called \"rubber,\" a material that\ncan no longer be found.",
+      "tr": "Kadim teknikler ve elektriğe dayanıklı bir\nmalzemeyle yapılmış miğfer. Artık bulunmayan\n\"kauçuk\" adlı bir maddeden üretilmiştir."
+    },
+    {
+      "label": "Armor_076_Head_Name",
+      "en": "Flamebreaker Helm",
+      "tr": "Alevkıran Miğferi"
+    },
+    {
+      "label": "Armor_076_Head_Desc",
+      "en": "Stone headgear made for tourists by Goron\ncrafters. Not only is it flame resistant, but\nit also covers your entire head. A Great\nFairy has increased its level to maximum.",
+      "tr": "Goron ustalarının turistler için yaptığı taş\nmiğfer. Sadece aleve dayanıklı olmakla kalmaz,\ntüm başını da kaplar. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_075_Head_Name",
+      "en": "Flamebreaker Helm",
+      "tr": "Alevkıran Miğferi"
+    },
+    {
+      "label": "Armor_075_Head_Desc",
+      "en": "Stone headgear made for tourists by Goron\ncrafters. Not only is it flame resistant, but\nit also covers your entire head. A Great\nFairy has increased its level by three.",
+      "tr": "Goron ustalarının turistler için yaptığı taş\nmiğfer. Sadece aleve dayanıklı olmakla kalmaz,\ntüm başını da kaplar. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_074_Head_Name",
+      "en": "Flamebreaker Helm",
+      "tr": "Alevkıran Miğferi"
+    },
+    {
+      "label": "Armor_074_Head_Desc",
+      "en": "Stone headgear made for tourists by Goron\ncrafters. Not only is it flame resistant, but\nit also covers your entire head. A Great\nFairy has increased its level by two.",
+      "tr": "Goron ustalarının turistler için yaptığı taş\nmiğfer. Sadece aleve dayanıklı olmakla kalmaz,\ntüm başını da kaplar. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_037_Head_Name",
+      "en": "Flamebreaker Helm",
+      "tr": "Alevkıran Miğferi"
+    },
+    {
+      "label": "Armor_037_Head_Desc",
+      "en": "Stone headgear made for tourists by Goron\ncrafters. Not only is it flame resistant, but\nit also covers your entire head. A Great\nFairy has increased its level by one.",
+      "tr": "Goron ustalarının turistler için yaptığı taş\nmiğfer. Sadece aleve dayanıklı olmakla kalmaz,\ntüm başını da kaplar. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_011_Head_Name",
+      "en": "Flamebreaker Helm",
+      "tr": "Alevkıran Miğferi"
+    },
+    {
+      "label": "Armor_011_Head_Desc",
+      "en": "Stone headgear made by Goron craftsmen\nto protect tourists visiting Goron City. As if its\nflame resistance isn't enough of a selling\npoint, it also covers your entire head!",
+      "tr": "Goron ustalarının, Goron Şehri'ni ziyaret eden\nturistleri korumak için yaptığı taş miğfer.\nAleve dayanıklılığı yetmezmiş gibi bir de\ntüm başını tamamen kaplar!"
+    },
+    {
+      "label": "Armor_136_Head_Name",
+      "en": "Opal Earrings",
+      "tr": "Opal Küpeler"
+    },
+    {
+      "label": "Armor_136_Head_Desc",
+      "en": "Earrings containing opal, a gem that\nharnesses the power of water to increase\nyour swimming speed. A Great Fairy has\nincreased their defense to its maximum level.",
+      "tr": "Suyun gücüyle yüzme hızını artıran opal taşı\niçeren küpeler.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_135_Head_Name",
+      "en": "Opal Earrings",
+      "tr": "Opal Küpeler"
+    },
+    {
+      "label": "Armor_135_Head_Desc",
+      "en": "Earrings containing opal, a gem that\nharnesses the power of water to increase\nyour swimming speed. A Great Fairy has\nincreased their defense by three levels.",
+      "tr": "Suyun gücüyle yüzme hızını artıran opal taşı\niçeren küpeler.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_134_Head_Name",
+      "en": "Opal Earrings",
+      "tr": "Opal Küpeler"
+    },
+    {
+      "label": "Armor_134_Head_Desc",
+      "en": "Earrings containing opal, a gem that\nharnesses the power of water to increase\nyour swimming speed. A Great Fairy has\nincreased their defense by two levels.",
+      "tr": "Suyun gücüyle yüzme hızını artıran opal taşı\niçeren küpeler.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_133_Head_Name",
+      "en": "Opal Earrings",
+      "tr": "Opal Küpeler"
+    },
+    {
+      "label": "Armor_133_Head_Desc",
+      "en": "Earrings containing opal, a gem that\nharnesses the power of water to increase\nyour swimming speed. A Great Fairy has\nincreased their defense by one level.",
+      "tr": "Suyun gücüyle yüzme hızını artıran opal taşı\niçeren küpeler.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_028_Head_Name",
+      "en": "Opal Earrings",
+      "tr": "Opal Küpeler"
+    },
+    {
+      "label": "Armor_028_Head_Desc",
+      "en": "Earrings sold at Gerudo jewelry shops.\nThey contain opal, a gem that harnesses\nthe power of water to increase your\nswimming speed.",
+      "tr": "Gerudo kuyumcularında satılan küpeler.\nİçerdikleri opal taşı, suyun gücünü kullanarak\nyüzme hızını artırır."
+    },
+    {
+      "label": "Armor_064_Head_Name",
+      "en": "Zora Helm",
+      "tr": "Zora Miğferi"
+    },
+    {
+      "label": "Armor_064_Head_Desc",
+      "en": "Zora headgear made from dragon scales.\nIncreases swimming speed and allows you to\n{{0:3:0200}}spin{{0:3:FFFF}} to attack underwater. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "Ejderha pullarından yapılma Zora miğferi.\nYüzme hızını artırır ve su altında {{0:3:0200}}dönerek{{0:3:FFFF}}\nsaldırmanı sağlar. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_063_Head_Name",
+      "en": "Zora Helm",
+      "tr": "Zora Miğferi"
+    },
+    {
+      "label": "Armor_063_Head_Desc",
+      "en": "Zora headgear made from dragon scales.\nIncreases swimming speed and allows you to\n{{0:3:0200}}spin{{0:3:FFFF}} to attack underwater. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "Ejderha pullarından yapılma Zora miğferi.\nYüzme hızını artırır ve su altında {{0:3:0200}}dönerek{{0:3:FFFF}}\nsaldırmanı sağlar. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_062_Head_Name",
+      "en": "Zora Helm",
+      "tr": "Zora Miğferi"
+    },
+    {
+      "label": "Armor_062_Head_Desc",
+      "en": "Zora headgear made from dragon scales.\nIncreases swimming speed and allows you to\n{{0:3:0200}}spin{{0:3:FFFF}} to attack underwater. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "Ejderha pullarından yapılma Zora miğferi.\nYüzme hızını artırır ve su altında {{0:3:0200}}dönerek{{0:3:FFFF}}\nsaldırmanı sağlar. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_007_Head_Name",
+      "en": "Zora Helm",
+      "tr": "Zora Miğferi"
+    },
+    {
+      "label": "Armor_007_Head_Desc",
+      "en": "Zora headgear made from dragon scales.\nIncreases swimming speed and allows you to\n{{0:3:0200}}spin{{0:3:FFFF}} to attack underwater. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "Ejderha pullarından yapılma Zora miğferi.\nYüzme hızını artırır ve su altında {{0:3:0200}}dönerek{{0:3:FFFF}}\nsaldırmanı sağlar. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_006_Head_Name",
+      "en": "Zora Helm",
+      "tr": "Zora Miğferi"
+    },
+    {
+      "label": "Armor_006_Head_Desc",
+      "en": "Zora headgear made from dragon scales.\nIncreases swimming speed and allows you\nto {{0:3:0200}}spin{{0:3:FFFF}} to attack underwater.",
+      "tr": "Ejderha pullarından yapılma Zora miğferi.\nYüzme hızını artırır ve su altında {{0:3:0200}}dönerek{{0:3:FFFF}}\nsaldırmanı sağlar."
+    },
+    {
+      "label": "Armor_079_Head_Name",
+      "en": "Stealth Mask",
+      "tr": "Gizlilik Maskesi"
+    },
+    {
+      "label": "Armor_079_Head_Desc",
+      "en": "A Sheikah-made mask that suppresses the\nnoisy rustling of clothes. Perfect for sneaking\nabout. A Great Fairy has increased\nits defense to its maximum level.",
+      "tr": "Giysilerin hışırtısını bastıran Sheikah yapımı\nmaske. Gizlice sızmak için birebirdir.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_078_Head_Name",
+      "en": "Stealth Mask",
+      "tr": "Gizlilik Maskesi"
+    },
+    {
+      "label": "Armor_078_Head_Desc",
+      "en": "A Sheikah-made mask that suppresses the\nnoisy rustling of clothes. Perfect for sneaking\nabout. A Great Fairy has increased\nits defense by three levels.",
+      "tr": "Giysilerin hışırtısını bastıran Sheikah yapımı\nmaske. Gizlice sızmak için birebirdir.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_077_Head_Name",
+      "en": "Stealth Mask",
+      "tr": "Gizlilik Maskesi"
+    },
+    {
+      "label": "Armor_077_Head_Desc",
+      "en": "A Sheikah-made mask that suppresses the\nnoisy rustling of clothes. Perfect for sneaking\nabout. A Great Fairy has increased\nits defense by two levels.",
+      "tr": "Giysilerin hışırtısını bastıran Sheikah yapımı\nmaske. Gizlice sızmak için birebirdir.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_042_Head_Name",
+      "en": "Stealth Mask",
+      "tr": "Gizlilik Maskesi"
+    },
+    {
+      "label": "Armor_042_Head_Desc",
+      "en": "A Sheikah-made mask that suppresses the\nnoisy rustling of clothes. Perfect for sneaking\nabout. A Great Fairy has increased\nits defense by one level.",
+      "tr": "Giysilerin hışırtısını bastıran Sheikah yapımı\nmaske. Gizlice sızmak için birebirdir.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_012_Head_Name",
+      "en": "Stealth Mask",
+      "tr": "Gizlilik Maskesi"
+    },
+    {
+      "label": "Armor_012_Head_Desc",
+      "en": "It may look like a regular cloth mask, but it\nwas made using Sheikah crafting techniques\nto suppress the noisy rustling of clothes.\nPerfect for sneaking about.",
+      "tr": "Sıradan bir bez maske gibi görünse de\ngiysilerin hışırtısını bastırmak için Sheikah\nyöntemleriyle yapılmıştır. Gizlice sızmak\niçin birebirdir."
+    },
+    {
+      "label": "Armor_224_Head_Name",
+      "en": "Sheik's Mask",
+      "tr": "Sheik'in Maskesi"
+    },
+    {
+      "label": "Armor_224_Head_Desc",
+      "en": "A mask said to have been worn by a Sheikah\nwho saved a time-traveling hero. Ideal for\nundercover work. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "Zamanda yolculuk eden bir kahramanı kurtaran\nSheikah'nın taktığı söylenen maske. Gizli\ngörevler için idealdir. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_223_Head_Name",
+      "en": "Sheik's Mask",
+      "tr": "Sheik'in Maskesi"
+    },
+    {
+      "label": "Armor_223_Head_Desc",
+      "en": "A mask said to have been worn by a Sheikah\nwho saved a time-traveling hero. Ideal for\nundercover work. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "Zamanda yolculuk eden bir kahramanı kurtaran\nSheikah'nın taktığı söylenen maske. Gizli\ngörevler için idealdir. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_222_Head_Name",
+      "en": "Sheik's Mask",
+      "tr": "Sheik'in Maskesi"
+    },
+    {
+      "label": "Armor_222_Head_Desc",
+      "en": "A mask said to have been worn by a Sheikah\nwho saved a time-traveling hero. Ideal for\nundercover work. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "Zamanda yolculuk eden bir kahramanı kurtaran\nSheikah'nın taktığı söylenen maske. Gizli\ngörevler için idealdir. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_221_Head_Name",
+      "en": "Sheik's Mask",
+      "tr": "Sheik'in Maskesi"
+    },
+    {
+      "label": "Armor_221_Head_Desc",
+      "en": "A mask said to have been worn by a Sheikah\nwho saved a time-traveling hero. Ideal for\nundercover work. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "Zamanda yolculuk eden bir kahramanı kurtaran\nSheikah'nın taktığı söylenen maske. Gizli\ngörevler için idealdir. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_220_Head_Name",
+      "en": "Sheik's Mask",
+      "tr": "Sheik'in Maskesi"
+    },
+    {
+      "label": "Armor_220_Head_Desc",
+      "en": "A mask said to have been worn by a Sheikah\nwho saved a time-traveling hero. Made from\nthe finest of Sheikah stealth fabrics, it is\nthe final word in undercover gear.",
+      "tr": "Zamanda yolculuk eden bir kahramanı kurtaran\nSheikah'nın taktığı söylenen maske. En kaliteli\nSheikah gizlilik kumaşlarından üretilmiştir,\ngizli görevler için en üst düzey ekipmandır."
+    },
+    {
+      "label": "Armor_115_Head_Name",
+      "en": "Thunder Helm",
+      "tr": "Yıldırım Miğferi"
+    },
+    {
+      "label": "Armor_115_Head_Desc",
+      "en": "A precious heirloom passed down among the\nGerudo. It deflects lightning strikes and is\ntraditionally worn only by the Gerudo chief.",
+      "tr": "Gerudolar arasında kuşaktan kuşağa aktarılan\ndeğerli bir yadigar. Yıldırımları savuşturur\nve geleneksel olarak yalnızca Gerudo şefi\ntarafından takılır."
+    },
+    {
+      "label": "Armor_086_Head_Name",
+      "en": "Climber's Bandanna",
+      "tr": "Tırmanış Bandanası"
+    },
+    {
+      "label": "Armor_086_Head_Desc",
+      "en": "This bandanna uses ancient technology\nthat enhances core strength to improve\nyour climbing ability. A Great Fairy\nincreased its defense to its maximum level.",
+      "tr": "Gövde gücünü artırarak tırmanma yeteneğini\ngeliştiren kadim teknolojiye sahip bandana.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_085_Head_Name",
+      "en": "Climber's Bandanna",
+      "tr": "Tırmanış Bandanası"
+    },
+    {
+      "label": "Armor_085_Head_Desc",
+      "en": "This bandanna uses ancient technology\nthat enhances core strength to improve\nyour climbing ability. A Great Fairy\nhas increased its defense by three levels.",
+      "tr": "Gövde gücünü artırarak tırmanma yeteneğini\ngeliştiren kadim teknolojiye sahip bandana.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_084_Head_Name",
+      "en": "Climber's Bandanna",
+      "tr": "Tırmanış Bandanası"
+    },
+    {
+      "label": "Armor_084_Head_Desc",
+      "en": "This bandanna uses ancient technology\nthat enhances core strength to improve\nyour climbing ability. A Great Fairy\nhas increased its defense by two levels.",
+      "tr": "Gövde gücünü artırarak tırmanma yeteneğini\ngeliştiren kadim teknolojiye sahip bandana.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_083_Head_Name",
+      "en": "Climber's Bandanna",
+      "tr": "Tırmanış Bandanası"
+    },
+    {
+      "label": "Armor_083_Head_Desc",
+      "en": "This bandanna uses ancient technology\nthat enhances core strength to improve\nyour climbing ability. A Great Fairy\nhas increased its defense by one level.",
+      "tr": "Gövde gücünü artırarak tırmanma yeteneğini\ngeliştiren kadim teknolojiye sahip bandana.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_014_Head_Name",
+      "en": "Climber's Bandanna",
+      "tr": "Tırmanış Bandanası"
+    },
+    {
+      "label": "Armor_014_Head_Desc",
+      "en": "It may look like a regular bandanna, but it's\nactually infused with ancient technology that\nenhances core strength to improve your\nclimbing ability.",
+      "tr": "Sıradan bir bandana gibi görünse de tırmanma\nyeteneğini geliştirmek için gövde gücünü\nartıran kadim teknolojiyle donatılmıştır."
+    },
+    {
+      "label": "Armor_114_Head_Name",
+      "en": "Barbarian Helm",
+      "tr": "Barbar Miğferi"
+    },
+    {
+      "label": "Armor_114_Head_Desc",
+      "en": "A helmet once worn by the warriors of an\nancient warlike tribe from the Faron region.\nA Great Fairy has increased its defense to its\nmaximum level.",
+      "tr": "Faron bölgesindeki kadim savaşçı bir kabilenin\nsavaşçılarının bir zamanlar taktığı miğfer.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_113_Head_Name",
+      "en": "Barbarian Helm",
+      "tr": "Barbar Miğferi"
+    },
+    {
+      "label": "Armor_113_Head_Desc",
+      "en": "A helmet once worn by the warriors of an\nancient warlike tribe from the Faron region.\nA Great Fairy has increased its defense by\nthree levels.",
+      "tr": "Faron bölgesindeki kadim savaşçı bir kabilenin\nsavaşçılarının bir zamanlar taktığı miğfer.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_112_Head_Name",
+      "en": "Barbarian Helm",
+      "tr": "Barbar Miğferi"
+    },
+    {
+      "label": "Armor_112_Head_Desc",
+      "en": "A helmet once worn by the warriors of an\nancient warlike tribe from the Faron region.\nA Great Fairy has increased its defense by\ntwo levels.",
+      "tr": "Faron bölgesindeki kadim savaşçı bir kabilenin\nsavaşçılarının bir zamanlar taktığı miğfer.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_111_Head_Name",
+      "en": "Barbarian Helm",
+      "tr": "Barbar Miğferi"
+    },
+    {
+      "label": "Armor_111_Head_Desc",
+      "en": "A helmet once worn by the warriors of an\nancient warlike tribe from the Faron region.\nA Great Fairy has increased its defense by\none level.",
+      "tr": "Faron bölgesindeki kadim savaşçı bir kabilenin\nsavaşçılarının bir zamanlar taktığı miğfer.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_048_Head_Name",
+      "en": "Barbarian Helm",
+      "tr": "Barbar Miğferi"
+    },
+    {
+      "label": "Armor_048_Head_Desc",
+      "en": "A helmet once worn by the warriors of an\nancient warlike tribe from the Faron region.\nWearing it draws out your inner animal,\nincreasing your strength and battle prowess.",
+      "tr": "Faron bölgesindeki kadim savaşçı bir kabilenin\nsavaşçılarının taktığı miğfer. Takınca içindeki\nvahşi gücü uyandırarak kuvvetini ve dövüş\nhünerini artırır."
+    },
+    {
+      "label": "Armor_229_Head_Name",
+      "en": "Fierce Deity Mask",
+      "tr": "Hiddetli Tanrı Maskesi"
+    },
+    {
+      "label": "Armor_229_Head_Desc",
+      "en": "A mask worn by a hero from a world in which\nthe moon was falling, legends say. Wearing it\nprovides godlike power. A Great Fairy\nincreased its defense to its maximum level.",
+      "tr": "Efsanelere göre ayın düştüğü bir dünyanın\nkahramanının taktığı maske. Takana tanrısal\ngüç verir. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_228_Head_Name",
+      "en": "Fierce Deity Mask",
+      "tr": "Hiddetli Tanrı Maskesi"
+    },
+    {
+      "label": "Armor_228_Head_Desc",
+      "en": "A mask worn by a hero from a world in which\nthe moon was falling, legends say. Wearing it\nprovides godlike power. A Great Fairy\nhas increased its defense by three levels.",
+      "tr": "Efsanelere göre ayın düştüğü bir dünyanın\nkahramanının taktığı maske. Takana tanrısal\ngüç verir. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_227_Head_Name",
+      "en": "Fierce Deity Mask",
+      "tr": "Hiddetli Tanrı Maskesi"
+    },
+    {
+      "label": "Armor_227_Head_Desc",
+      "en": "A mask worn by a hero from a world in which\nthe moon was falling, legends say. Wearing it\nprovides godlike power. A Great Fairy\nhas increased its defense by two levels.",
+      "tr": "Efsanelere göre ayın düştüğü bir dünyanın\nkahramanının taktığı maske. Takana tanrısal\ngüç verir. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_226_Head_Name",
+      "en": "Fierce Deity Mask",
+      "tr": "Hiddetli Tanrı Maskesi"
+    },
+    {
+      "label": "Armor_226_Head_Desc",
+      "en": "A mask worn by a hero from a world in which\nthe moon was falling, legends say. Wearing it\nprovides godlike power. A Great Fairy\nhas increased its defense by one level.",
+      "tr": "Efsanelere göre ayın düştüğü bir dünyanın\nkahramanının taktığı maske. Takana tanrısal\ngüç verir. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_225_Head_Name",
+      "en": "Fierce Deity Mask",
+      "tr": "Hiddetli Tanrı Maskesi"
+    },
+    {
+      "label": "Armor_225_Head_Desc",
+      "en": "Legends say this mask was once worn by a\nhero from a world in which the moon\nthreatened to fall. It looks scary, but wearing\nit offers fierce, godlike power.",
+      "tr": "Efsanelere göre bu maskeyi, ayın düşmek üzere\nolduğu bir dünyanın kahramanı takardı. Ürkütücü\ngörünse de takana hiddetli, tanrısal bir güç\nbahşeder."
+    },
+    {
+      "label": "Armor_090_Head_Name",
+      "en": "Radiant Mask",
+      "tr": "Parıldayan Maske"
+    },
+    {
+      "label": "Armor_090_Head_Desc",
+      "en": "A special mask for members of the Gerudo\nSecret Club that gives off a lurid, mysterious\nglow in the dark. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "Gerudo Gizli Kulübü üyelerine özel, karanlıkta\nürkütücü ve gizemli bir parıltı saçan maske.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_089_Head_Name",
+      "en": "Radiant Mask",
+      "tr": "Parıldayan Maske"
+    },
+    {
+      "label": "Armor_089_Head_Desc",
+      "en": "A special mask for members of the Gerudo\nSecret Club that gives off a lurid, mysterious\nglow in the dark. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "Gerudo Gizli Kulübü üyelerine özel, karanlıkta\nürkütücü ve gizemli bir parıltı saçan maske.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_088_Head_Name",
+      "en": "Radiant Mask",
+      "tr": "Parıldayan Maske"
+    },
+    {
+      "label": "Armor_088_Head_Desc",
+      "en": "A special mask for members of the Gerudo\nSecret Club that gives off a lurid, mysterious\nglow in the dark. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "Gerudo Gizli Kulübü üyelerine özel, karanlıkta\nürkütücü ve gizemli bir parıltı saçan maske.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_087_Head_Name",
+      "en": "Radiant Mask",
+      "tr": "Parıldayan Maske"
+    },
+    {
+      "label": "Armor_087_Head_Desc",
+      "en": "A special mask for members of the Gerudo\nSecret Club that gives off a lurid, mysterious\nglow in the dark. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "Gerudo Gizli Kulübü üyelerine özel, karanlıkta\nürkütücü ve gizemli bir parıltı saçan maske.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_017_Head_Name",
+      "en": "Radiant Mask",
+      "tr": "Parıldayan Maske"
+    },
+    {
+      "label": "Armor_017_Head_Desc",
+      "en": "A special mask for members of the Gerudo\nSecret Club. Painted with dye made from\ncrushed luminous stones, it gives off a lurid,\nmysterious glow in the dark.",
+      "tr": "Gerudo Gizli Kulübü üyelerine özel bir maske.\nEzilmiş ışıldayan taşlardan yapılan boyayla\nboyanmıştır; karanlıkta ürkütücü ve gizemli\nbir parıltı saçar."
+    },
+    {
+      "label": "Armor_120_Head_Name",
+      "en": "Diamond Circlet",
+      "tr": "Elmas Taç"
+    },
+    {
+      "label": "Armor_120_Head_Desc",
+      "en": "A headpiece set with a diamond, which uses\nthe power of light to reduce damage from\nancient enemies. A Great Fairy increased\nits defense to its maximum level.",
+      "tr": "Işığın gücüyle kadim düşmanlardan alınan\nhasarı azaltan elmaslı bir başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_119_Head_Name",
+      "en": "Diamond Circlet",
+      "tr": "Elmas Taç"
+    },
+    {
+      "label": "Armor_119_Head_Desc",
+      "en": "A headpiece set with a diamond, which uses\nthe power of light to reduce damage from\nancient enemies. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "Işığın gücüyle kadim düşmanlardan alınan\nhasarı azaltan elmaslı bir başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_118_Head_Name",
+      "en": "Diamond Circlet",
+      "tr": "Elmas Taç"
+    },
+    {
+      "label": "Armor_118_Head_Desc",
+      "en": "A headpiece set with a diamond, which uses\nthe power of light to reduce damage from\nancient enemies. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "Işığın gücüyle kadim düşmanlardan alınan\nhasarı azaltan elmaslı bir başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_117_Head_Name",
+      "en": "Diamond Circlet",
+      "tr": "Elmas Taç"
+    },
+    {
+      "label": "Armor_117_Head_Desc",
+      "en": "A headpiece set with a diamond, which uses\nthe power of light to reduce damage from\nancient enemies. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "Işığın gücüyle kadim düşmanlardan alınan\nhasarı azaltan elmaslı bir başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_024_Head_Name",
+      "en": "Diamond Circlet",
+      "tr": "Elmas Taç"
+    },
+    {
+      "label": "Armor_024_Head_Desc",
+      "en": "A luxurious headpiece sold at Gerudo\njewelry shops. It's decorated with a diamond,\nwhich harnesses the power of light to reduce\ndamage received from ancient enemies.",
+      "tr": "Gerudo kuyumcularında satılan gösterişli bir\nbaşlık. Işığın gücünü kullanarak kadim\ndüşmanlardan alınan hasarı azaltan bir elmasla\nsüslenmiştir."
+    },
+    {
+      "label": "Armor_102_Head_Name",
+      "en": "Ancient Helm",
+      "tr": "Kadim Miğfer"
+    },
+    {
+      "label": "Armor_102_Head_Desc",
+      "en": "Headgear that uses Guardian parts to\ndecrease the damage from ancient energy\nattacks. A Great Fairy has increased its\ndefense to its maximum level.",
+      "tr": "Kadim enerji saldırılarından alınan hasarı\nazaltmak için Muhafız parçaları içeren miğfer.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_101_Head_Name",
+      "en": "Ancient Helm",
+      "tr": "Kadim Miğfer"
+    },
+    {
+      "label": "Armor_101_Head_Desc",
+      "en": "Headgear that uses Guardian parts to\ndecrease the damage from ancient energy\nattacks. A Great Fairy has increased its\ndefense by three levels.",
+      "tr": "Kadim enerji saldırılarından alınan hasarı\nazaltmak için Muhafız parçaları içeren miğfer.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_100_Head_Name",
+      "en": "Ancient Helm",
+      "tr": "Kadim Miğfer"
+    },
+    {
+      "label": "Armor_100_Head_Desc",
+      "en": "Headgear that uses Guardian parts to\ndecrease the damage from ancient energy\nattacks. A Great Fairy has increased its\ndefense by two levels.",
+      "tr": "Kadim enerji saldırılarından alınan hasarı\nazaltmak için Muhafız parçaları içeren miğfer.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_099_Head_Name",
+      "en": "Ancient Helm",
+      "tr": "Kadim Miğfer"
+    },
+    {
+      "label": "Armor_099_Head_Desc",
+      "en": "Headgear that uses Guardian parts to\ndecrease the damage from ancient energy\nattacks. A Great Fairy has increased its\ndefense by one level.",
+      "tr": "Kadim enerji saldırılarından alınan hasarı\nazaltmak için Muhafız parçaları içeren miğfer.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_021_Head_Name",
+      "en": "Ancient Helm",
+      "tr": "Kadim Miğfer"
+    },
+    {
+      "label": "Armor_021_Head_Desc",
+      "en": "This headgear is the result of Robbie's\nresearch. It uses Guardian parts to decrease\ndamage from ancient energy attacks.",
+      "tr": "Robbie'nin araştırmalarının meyvesi olan bir\nmiğfer. Kadim enerji saldırılarından alınan\nhasarı azaltmak için Muhafız parçaları içerir."
+    },
+    {
+      "label": "Armor_022_Head_Name",
+      "en": "Bokoblin Mask",
+      "tr": "Bokoblin Maskesi"
+    },
+    {
+      "label": "Armor_022_Head_Desc",
+      "en": "Kilton's handmade Bokoblin headgear. It's\nalmost charming in a cute, monstrous kind of\nway... Equip it to blend in with Bokoblins.",
+      "tr": "Kilton'ın el yapımı Bokoblin başlığı. Tuhaf,\ncanavarca bir sevimliliği bile var sayılır...\nBokoblinlerin arasına karışmak için kuşan."
+    },
+    {
+      "label": "Armor_045_Head_Name",
+      "en": "Moblin Mask",
+      "tr": "Moblin Maskesi"
+    },
+    {
+      "label": "Armor_045_Head_Desc",
+      "en": "Kilton's handmade Moblin headgear. It's\ndesigned to replicate the Moblin's distinct\nlong nose and large horn. Equip it to\nblend in with Moblins.",
+      "tr": "Kilton'ın el yapımı Moblin başlığı. Moblinlerin\nbelirgin uzun burnunu ve büyük boynuzunu taklit\neder. Moblinlerin arasına karışmak için kuşan."
+    },
+    {
+      "label": "Armor_055_Head_Name",
+      "en": "Lizalfos Mask",
+      "tr": "Lizalfos Maskesi"
+    },
+    {
+      "label": "Armor_055_Head_Desc",
+      "en": "Kilton's handmade Lizalfos headgear. It's\ndesigned to replicate the unique tongue and\nhorn of the Lizalfos. Equip it to blend in\nwith Lizalfos.",
+      "tr": "Kilton'ın el yapımı Lizalfos başlığı.\nLizalfosların kendine özgü dilini ve boynuzunu\ntaklit eder. Lizalfosların arasına karışmak\niçin kuşan."
+    },
+    {
+      "label": "Armor_056_Head_Name",
+      "en": "Lynel Mask",
+      "tr": "Lynel Maskesi"
+    },
+    {
+      "label": "Armor_056_Head_Desc",
+      "en": "Kilton's handmade Lynel headgear. It's so\nwell crafted, it can deceive a real Lynel.\nEquip it to blend in with Lynels, but don't\nlinger too long. Those beasts are smart.",
+      "tr": "Kilton'ın el yapımı Lynel başlığı. O kadar iyi\nyapılmış ki gerçek bir Lynel'ı bile kandırır.\nLynellerin arasına karışmak için kuşan ama\nçok oyalanma. Bu canavarlar kurnazdır."
+    },
+    {
+      "label": "Armor_160_Head_Name",
+      "en": "Dark Hood",
+      "tr": "Karanlık Başlık"
+    },
+    {
+      "label": "Armor_160_Head_Desc",
+      "en": "This headgear is the product of Kilton's\nmonster research. He crafted it with a\nmonster born from the shadows in mind. The\neyes glow an eerie red in the dark.",
+      "tr": "Kilton'ın canavar araştırmalarının ürünü olan\nbir başlık. Gölgelerden doğan bir canavarı\ndüşünerek yapmıştır. Gözleri karanlıkta\nürkütücü bir kızıllıkla parlar."
+    },
+    {
+      "label": "Armor_204_Head_Name",
+      "en": "Cap of Time",
+      "tr": "Zaman Başlığı"
+    },
+    {
+      "label": "Armor_204_Head_Desc",
+      "en": "According to legend, this cap was once\nworn by a hero who traveled through time.\nA Great Fairy has increased its defense\nto its maximum level.",
+      "tr": "Efsaneye göre bu başlığı bir zamanlar zamanda\nyolculuk yapan bir kahraman takardı.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_203_Head_Name",
+      "en": "Cap of Time",
+      "tr": "Zaman Başlığı"
+    },
+    {
+      "label": "Armor_203_Head_Desc",
+      "en": "According to legend, this cap was once\nworn by a hero who traveled through time.\nA Great Fairy has increased its defense\nby three levels.",
+      "tr": "Efsaneye göre bu başlığı bir zamanlar zamanda\nyolculuk yapan bir kahraman takardı.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_202_Head_Name",
+      "en": "Cap of Time",
+      "tr": "Zaman Başlığı"
+    },
+    {
+      "label": "Armor_202_Head_Desc",
+      "en": "According to legend, this cap was once\nworn by a hero who traveled through time.\nA Great Fairy has increased its defense\nby two levels.",
+      "tr": "Efsaneye göre bu başlığı bir zamanlar zamanda\nyolculuk yapan bir kahraman takardı.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_201_Head_Name",
+      "en": "Cap of Time",
+      "tr": "Zaman Başlığı"
+    },
+    {
+      "label": "Armor_201_Head_Desc",
+      "en": "According to legend, this cap was once\nworn by a hero who traveled through time.\nA Great Fairy has increased its defense\nby one level.",
+      "tr": "Efsaneye göre bu başlığı bir zamanlar zamanda\nyolculuk yapan bir kahraman takardı.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_200_Head_Name",
+      "en": "Cap of Time",
+      "tr": "Zaman Başlığı"
+    },
+    {
+      "label": "Armor_200_Head_Desc",
+      "en": "According to legend, this cap was once\nworn by a hero who traveled through time.\nA truly timeless item perfect for kids and\nadults alike!",
+      "tr": "Efsaneye göre bu başlığı bir zamanlar zamanda\nyolculuk yapan bir kahraman takardı. Hem\nçocuklara hem de yetişkinlere uyan, gerçekten\nzamansız bir parça!"
+    },
+    {
+      "label": "Armor_209_Head_Name",
+      "en": "Cap of the Wind",
+      "tr": "Rüzgar Başlığı"
+    },
+    {
+      "label": "Armor_209_Head_Desc",
+      "en": "According to legend, this cap was treasured\nby a hero who traveled the Great Sea.\nA Great Fairy has increased its\ndefense to its maximum level.",
+      "tr": "Efsaneye göre Büyük Deniz'de yolculuk eden bir\nkahramanın gözü gibi sakındığı başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_208_Head_Name",
+      "en": "Cap of the Wind",
+      "tr": "Rüzgar Başlığı"
+    },
+    {
+      "label": "Armor_208_Head_Desc",
+      "en": "According to legend, this cap was treasured\nby a hero who traveled the Great Sea.\nA Great Fairy has increased its\ndefense by three levels.",
+      "tr": "Efsaneye göre Büyük Deniz'de yolculuk eden bir\nkahramanın gözü gibi sakındığı başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_207_Head_Name",
+      "en": "Cap of the Wind",
+      "tr": "Rüzgar Başlığı"
+    },
+    {
+      "label": "Armor_207_Head_Desc",
+      "en": "According to legend, this cap was treasured\nby a hero who traveled the Great Sea.\nA Great Fairy has increased its\ndefense by two levels.",
+      "tr": "Efsaneye göre Büyük Deniz'de yolculuk eden bir\nkahramanın gözü gibi sakındığı başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_206_Head_Name",
+      "en": "Cap of the Wind",
+      "tr": "Rüzgar Başlığı"
+    },
+    {
+      "label": "Armor_206_Head_Desc",
+      "en": "According to legend, this cap was treasured\nby a hero who traveled the Great Sea.\nA Great Fairy has increased its\ndefense by one level.",
+      "tr": "Efsaneye göre Büyük Deniz'de yolculuk eden bir\nkahramanın gözü gibi sakındığı başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_205_Head_Name",
+      "en": "Cap of the Wind",
+      "tr": "Rüzgar Başlığı"
+    },
+    {
+      "label": "Armor_205_Head_Desc",
+      "en": "According to legend, this cap was treasured\nby a hero who traveled the Great Sea. It\nflaps quite serenely in a soft sea breeze.",
+      "tr": "Efsaneye göre Büyük Deniz'de yolculuk eden bir\nkahramanın gözü gibi sakındığı başlık. Hafif\nbir deniz melteminde huzurla dalgalanır."
+    },
+    {
+      "label": "Armor_214_Head_Name",
+      "en": "Cap of Twilight",
+      "tr": "Alacakaranlık Başlığı"
+    },
+    {
+      "label": "Armor_214_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who battled the monsters of\ntwilight. A Great Fairy has increased\nits defense to its maximum level.",
+      "tr": "Efsaneye göre alacakaranlık canavarlarıyla\nsavaşan bir kahramanın taktığı başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_213_Head_Name",
+      "en": "Cap of Twilight",
+      "tr": "Alacakaranlık Başlığı"
+    },
+    {
+      "label": "Armor_213_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who battled the monsters of\ntwilight. A Great Fairy has increased\nits defense by three levels.",
+      "tr": "Efsaneye göre alacakaranlık canavarlarıyla\nsavaşan bir kahramanın taktığı başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_212_Head_Name",
+      "en": "Cap of Twilight",
+      "tr": "Alacakaranlık Başlığı"
+    },
+    {
+      "label": "Armor_212_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who battled the monsters of\ntwilight. A Great Fairy has increased\nits defense by two levels.",
+      "tr": "Efsaneye göre alacakaranlık canavarlarıyla\nsavaşan bir kahramanın taktığı başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_211_Head_Name",
+      "en": "Cap of Twilight",
+      "tr": "Alacakaranlık Başlığı"
+    },
+    {
+      "label": "Armor_211_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who battled the monsters of\ntwilight. A Great Fairy has increased\nits defense by one level.",
+      "tr": "Efsaneye göre alacakaranlık canavarlarıyla\nsavaşan bir kahramanın taktığı başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_210_Head_Name",
+      "en": "Cap of Twilight",
+      "tr": "Alacakaranlık Başlığı"
+    },
+    {
+      "label": "Armor_210_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who battled the monsters of\ntwilight. For one reason or another, it\nseems to smell of some beast...",
+      "tr": "Efsaneye göre alacakaranlık canavarlarıyla\nsavaşan bir kahramanın taktığı başlık. Nedense\nüzerinde tuhaf bir hayvan kokusu var gibi..."
+    },
+    {
+      "label": "Armor_219_Head_Name",
+      "en": "Cap of the Sky",
+      "tr": "Gök Başlığı"
+    },
+    {
+      "label": "Armor_219_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who appeared from the sky riding\na mighty bird. A Great Fairy has increased\nits defense to its maximum level.",
+      "tr": "Efsaneye göre güçlü bir kuşun sırtında gökten\ninen bir kahramanın taktığı başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_218_Head_Name",
+      "en": "Cap of the Sky",
+      "tr": "Gök Başlığı"
+    },
+    {
+      "label": "Armor_218_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who appeared from the sky riding\na mighty bird. A Great Fairy has increased\nits defense by three levels.",
+      "tr": "Efsaneye göre güçlü bir kuşun sırtında gökten\ninen bir kahramanın taktığı başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_217_Head_Name",
+      "en": "Cap of the Sky",
+      "tr": "Gök Başlığı"
+    },
+    {
+      "label": "Armor_217_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who appeared from the sky riding\na mighty bird. A Great Fairy has increased\nits defense by two levels.",
+      "tr": "Efsaneye göre güçlü bir kuşun sırtında gökten\ninen bir kahramanın taktığı başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_216_Head_Name",
+      "en": "Cap of the Sky",
+      "tr": "Gök Başlığı"
+    },
+    {
+      "label": "Armor_216_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who appeared from the sky riding\na mighty bird. A Great Fairy has increased\nits defense by one level.",
+      "tr": "Efsaneye göre güçlü bir kuşun sırtında gökten\ninen bir kahramanın taktığı başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_215_Head_Name",
+      "en": "Cap of the Sky",
+      "tr": "Gök Başlığı"
+    },
+    {
+      "label": "Armor_215_Head_Desc",
+      "en": "According to legend, this cap was once worn\nby a hero who appeared from the sky riding\na mighty bird. Perfect for those who long\nto take to the skies.",
+      "tr": "Efsaneye göre güçlü bir kuşun sırtında gökten\ninen bir kahramanın taktığı başlık. Göklere\nyükselmeyi arzulayanlar için birebirdir."
+    },
+    {
+      "label": "Armor_234_Head_Name",
+      "en": "Cap of the Hero",
+      "tr": "Kahraman Başlığı"
+    },
+    {
+      "label": "Armor_234_Head_Desc",
+      "en": "According to legend, this cap was\nonce treasured by an ancient hero.\nA Great Fairy has increased its\ndefense to its maximum level.",
+      "tr": "Efsaneye göre kadim bir kahramanın gözü gibi\nsakındığı başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_233_Head_Name",
+      "en": "Cap of the Hero",
+      "tr": "Kahraman Başlığı"
+    },
+    {
+      "label": "Armor_233_Head_Desc",
+      "en": "According to legend, this cap was\nonce treasured by an ancient hero.\nA Great Fairy has increased its\ndefense by three levels.",
+      "tr": "Efsaneye göre kadim bir kahramanın gözü gibi\nsakındığı başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_232_Head_Name",
+      "en": "Cap of the Hero",
+      "tr": "Kahraman Başlığı"
+    },
+    {
+      "label": "Armor_232_Head_Desc",
+      "en": "According to legend, this cap was once\ntreasured by an ancient hero. A Great\nFairy has increased its defense by two levels.",
+      "tr": "Efsaneye göre kadim bir kahramanın gözü gibi\nsakındığı başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_231_Head_Name",
+      "en": "Cap of the Hero",
+      "tr": "Kahraman Başlığı"
+    },
+    {
+      "label": "Armor_231_Head_Desc",
+      "en": "According to legend, this cap was once\ntreasured by an ancient hero. A Great\nFairy has increased its defense by one level.",
+      "tr": "Efsaneye göre kadim bir kahramanın gözü gibi\nsakındığı başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_230_Head_Name",
+      "en": "Cap of the Hero",
+      "tr": "Kahraman Başlığı"
+    },
+    {
+      "label": "Armor_230_Head_Desc",
+      "en": "According to legend, this cap was once\ntreasured by an ancient hero. It's quite the\nsimple cap, yet there's something about it\nthat's just so appealing...",
+      "tr": "Efsaneye göre kadim bir kahramanın gözü gibi\nsakındığı başlık. Oldukça sade görünse de\ninsanı kendine çeken bir yanı var..."
+    },
+    {
+      "label": "Armor_061_Head_Name",
+      "en": "Cap of the Wild",
+      "tr": "Vahşi Doğa Başlığı"
+    },
+    {
+      "label": "Armor_061_Head_Desc",
+      "en": "According to legend, this cap was crafted\nfor a hero who travels the wild lands.\nA Great Fairy has increased its defense\nto its maximum level.",
+      "tr": "Efsaneye göre vahşi topraklarda dolaşan bir\nkahraman için yapılmış başlık.\nBüyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_060_Head_Name",
+      "en": "Cap of the Wild",
+      "tr": "Vahşi Doğa Başlığı"
+    },
+    {
+      "label": "Armor_060_Head_Desc",
+      "en": "According to legend, this cap was crafted\nfor a hero who travels the wild lands.\nA Great Fairy has increased its defense\nby three levels.",
+      "tr": "Efsaneye göre vahşi topraklarda dolaşan bir\nkahraman için yapılmış başlık.\nBüyük Peri savunmasını üç seviye artırdı."
+    },
+    {
+      "label": "Armor_039_Head_Name",
+      "en": "Cap of the Wild",
+      "tr": "Vahşi Doğa Başlığı"
+    },
+    {
+      "label": "Armor_039_Head_Desc",
+      "en": "According to legend, this cap was crafted for\na hero who travels the wild lands. A Great\nFairy has increased its defense by two levels.",
+      "tr": "Efsaneye göre vahşi topraklarda dolaşan bir\nkahraman için yapılmış başlık.\nBüyük Peri savunmasını iki seviye artırdı."
+    },
+    {
+      "label": "Armor_035_Head_Name",
+      "en": "Cap of the Wild",
+      "tr": "Vahşi Doğa Başlığı"
+    },
+    {
+      "label": "Armor_035_Head_Desc",
+      "en": "According to legend, this cap was crafted for\na hero who travels the wild lands. A Great\nFairy has increased its defense by one level.",
+      "tr": "Efsaneye göre vahşi topraklarda dolaşan bir\nkahraman için yapılmış başlık.\nBüyük Peri savunmasını bir seviye artırdı."
+    },
+    {
+      "label": "Armor_005_Head_Name",
+      "en": "Cap of the Wild",
+      "tr": "Vahşi Doğa Başlığı"
+    },
+    {
+      "label": "Armor_005_Head_Desc",
+      "en": "According to legend, this cap was crafted for\na hero who travels the wild lands. Wearing it\njust feels so right.",
+      "tr": "Efsaneye göre vahşi topraklarda dolaşan bir\nkahraman için yapılmış başlık. Takınca insanın\niçine tam oturan bir his veriyor."
+    },
+    {
+      "label": "Armor_176_Head_Name",
+      "en": "Korok Mask",
+      "tr": "Korok Maskesi"
+    },
+    {
+      "label": "Armor_176_Head_Desc",
+      "en": "A mask inspired by those fun-loving Koroks.\nIt shakes when one is hiding nearby.\nIt's a rather rare find.",
+      "tr": "Eğlenceyi seven Koroklardan esinlenilmiş bir\nmaske. Yakınlarda saklanan bir Korok varsa\nsallanır. Oldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_172_Head_Name",
+      "en": "Majora's Mask",
+      "tr": "Majora'nın Maskesi"
+    },
+    {
+      "label": "Armor_172_Head_Desc",
+      "en": "An eerie mask passed down from ancient\ntimes. Wearing it makes it harder for certain\nenemies to spot you. It's a rather rare find.",
+      "tr": "Kadim çağlardan kalma ürkütücü bir maske.\nTaktığında bazı düşmanların seni fark etmesi\nzorlaşır. Oldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_174_Head_Name",
+      "en": "Tingle's Hood",
+      "tr": "Tingle'ın Başlığı"
+    },
+    {
+      "label": "Armor_174_Head_Desc",
+      "en": "There was once a man who claimed to be\nthe very reincarnation of a fairy. He treasured\nthis hood, and so will you. After all, it's a\nrather rare find. Kooloo-Limpah!",
+      "tr": "Bir zamanlar bir perinin yeniden doğuşu\nolduğunu iddia eden bir adam vardı. Bu başlığı\nçok severdi, sen de seveceksin. Ne de olsa\noldukça nadir bir parça. Kooloo-Limpah!"
+    },
+    {
+      "label": "Armor_173_Head_Name",
+      "en": "Midna's Helmet",
+      "tr": "Midna'nın Miğferi"
+    },
+    {
+      "label": "Armor_173_Head_Desc",
+      "en": "A helmet much like the one Midna wore when\nshe fought alongside the Hero of Twilight.\nIt's a rather rare find.",
+      "tr": "Midna'nın, Alacakaranlık Kahramanı'yla omuz\nomuza savaşırken taktığı miğfere çok benzeyen\nbir miğfer. Oldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_171_Head_Name",
+      "en": "Phantom Helmet",
+      "tr": "Hayalet Miğferi"
+    },
+    {
+      "label": "Armor_171_Head_Desc",
+      "en": "Myths abound about armored phantoms that\nterrorized brave heroes. This helmet looks\njust like the ones they supposedly wore.\nIt's a rather rare find.",
+      "tr": "Cesur kahramanlara dehşet saçan zırhlı\nhayaletler hakkında pek çok efsane vardır.\nBu miğfer, onların taktığı söylenenlere\ntıpatıp benziyor. Oldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_177_Head_Name",
+      "en": "Ravio's Hood",
+      "tr": "Ravio'nun Başlığı"
+    },
+    {
+      "label": "Armor_177_Head_Desc",
+      "en": "The hood of a traveling merchant who had a\nbracelet that could turn the wearer into a\npainting. Wearing it increases your sideways\nclimbing speed. It's a rather rare find.",
+      "tr": "Takanı tabloya dönüştürebilen bir bilekliğe\nsahip gezgin tüccarın başlığı. Takınca yana\ndoğru tırmanma hızını artırır.\nOldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_178_Head_Name",
+      "en": "Zant's Helmet",
+      "tr": "Zant'ın Miğferi"
+    },
+    {
+      "label": "Armor_178_Head_Desc",
+      "en": "The ruthless Usurper King of the Twilight\nRealm wore a helmet much like this one...\nIt's a rather rare find.",
+      "tr": "Alacakaranlık Diyarı'nın acımasız Gaspçı\nKralı'nın taktığına çok benzeyen bir miğfer...\nOldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_179_Head_Name",
+      "en": "Royal Guard Cap",
+      "tr": "Kraliyet Muhafızı Şapkası"
+    },
+    {
+      "label": "Armor_179_Head_Desc",
+      "en": "This spiffy cap is part of the uniform for\nHyrule's Royal Guard. It's lighter than\nit looks and easy to move around in.\nIt's a rather rare find.",
+      "tr": "Hyrule Kraliyet Muhafızları'nın üniformasına\nait şık bir şapka. Göründüğünden hafiftir ve\nrahat hareket etmeni sağlar.\nOldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_180_Head_Name",
+      "en": "Phantom Ganon Skull",
+      "tr": "Hayalet Ganon Kafatası"
+    },
+    {
+      "label": "Armor_180_Head_Desc",
+      "en": "Some believe this eerie headgear is inspirited\nby a dark entity resembling the Great King\nof Evil himself. It's a rather rare find.",
+      "tr": "Kimileri bu ürkütücü başlığa, bizzat Büyük\nKötülük Kralı'nı andıran karanlık bir varlığın\nruhunun sindiğine inanır.\nOldukça nadir bir parça."
+    },
+    {
+      "label": "Armor_189_Head_Name",
+      "en": "Vah Ruta Divine Helm",
+      "tr": "Vah Ruta İlahi Miğferi"
+    },
+    {
+      "label": "Armor_189_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Ruta. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "İlahi Canavar Vah Ruta'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_188_Head_Name",
+      "en": "Vah Ruta Divine Helm",
+      "tr": "Vah Ruta İlahi Miğferi"
+    },
+    {
+      "label": "Armor_188_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Ruta. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "İlahi Canavar Vah Ruta'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_187_Head_Name",
+      "en": "Vah Ruta Divine Helm",
+      "tr": "Vah Ruta İlahi Miğferi"
+    },
+    {
+      "label": "Armor_187_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Ruta. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "İlahi Canavar Vah Ruta'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_186_Head_Name",
+      "en": "Vah Ruta Divine Helm",
+      "tr": "Vah Ruta İlahi Miğferi"
+    },
+    {
+      "label": "Armor_186_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Ruta. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "İlahi Canavar Vah Ruta'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_181_Head_Name",
+      "en": "Vah Ruta Divine Helm",
+      "tr": "Vah Ruta İlahi Miğferi"
+    },
+    {
+      "label": "Armor_181_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Ruta. It endows its user\nwith enhanced abilities.",
+      "tr": "İlahi Canavar Vah Ruta'yı kontrol edene\narmağan edilen bir hazine. Kullanıcısına\ngelişmiş yetenekler bahşeder."
+    },
+    {
+      "label": "Armor_193_Head_Name",
+      "en": "Vah Medoh Divine Helm",
+      "tr": "Vah Medoh İlahi Miğferi"
+    },
+    {
+      "label": "Armor_193_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Medoh. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "İlahi Canavar Vah Medoh'u kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_192_Head_Name",
+      "en": "Vah Medoh Divine Helm",
+      "tr": "Vah Medoh İlahi Miğferi"
+    },
+    {
+      "label": "Armor_192_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Medoh. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "İlahi Canavar Vah Medoh'u kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_191_Head_Name",
+      "en": "Vah Medoh Divine Helm",
+      "tr": "Vah Medoh İlahi Miğferi"
+    },
+    {
+      "label": "Armor_191_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Medoh. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "İlahi Canavar Vah Medoh'u kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_190_Head_Name",
+      "en": "Vah Medoh Divine Helm",
+      "tr": "Vah Medoh İlahi Miğferi"
+    },
+    {
+      "label": "Armor_190_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Medoh. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "İlahi Canavar Vah Medoh'u kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_182_Head_Name",
+      "en": "Vah Medoh Divine Helm",
+      "tr": "Vah Medoh İlahi Miğferi"
+    },
+    {
+      "label": "Armor_182_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Medoh. It endows its user\nwith enhanced abilities.",
+      "tr": "İlahi Canavar Vah Medoh'u kontrol edene\narmağan edilen bir hazine. Kullanıcısına\ngelişmiş yetenekler bahşeder."
+    },
+    {
+      "label": "Armor_197_Head_Name",
+      "en": "Vah Rudania Divine Helm",
+      "tr": "Vah Rudania İlahi Miğferi"
+    },
+    {
+      "label": "Armor_197_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Rudania. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "İlahi Canavar Vah Rudania'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_196_Head_Name",
+      "en": "Vah Rudania Divine Helm",
+      "tr": "Vah Rudania İlahi Miğferi"
+    },
+    {
+      "label": "Armor_196_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Rudania. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "İlahi Canavar Vah Rudania'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_195_Head_Name",
+      "en": "Vah Rudania Divine Helm",
+      "tr": "Vah Rudania İlahi Miğferi"
+    },
+    {
+      "label": "Armor_195_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Rudania. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "İlahi Canavar Vah Rudania'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_194_Head_Name",
+      "en": "Vah Rudania Divine Helm",
+      "tr": "Vah Rudania İlahi Miğferi"
+    },
+    {
+      "label": "Armor_194_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Rudania. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "İlahi Canavar Vah Rudania'yı kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_183_Head_Name",
+      "en": "Vah Rudania Divine Helm",
+      "tr": "Vah Rudania İlahi Miğferi"
+    },
+    {
+      "label": "Armor_183_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Rudania. It endows its\nuser with enhanced abilities.",
+      "tr": "İlahi Canavar Vah Rudania'yı kontrol edene\narmağan edilen bir hazine. Kullanıcısına\ngelişmiş yetenekler bahşeder."
+    },
+    {
+      "label": "Armor_169_Head_Name",
+      "en": "Vah Naboris Divine Helm",
+      "tr": "Vah Naboris İlahi Miğferi"
+    },
+    {
+      "label": "Armor_169_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Naboris. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense to its maximum level.",
+      "tr": "İlahi Canavar Vah Naboris'i kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nen üst seviyeye çıkardı."
+    },
+    {
+      "label": "Armor_168_Head_Name",
+      "en": "Vah Naboris Divine Helm",
+      "tr": "Vah Naboris İlahi Miğferi"
+    },
+    {
+      "label": "Armor_168_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Naboris. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by three levels.",
+      "tr": "İlahi Canavar Vah Naboris'i kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nüç seviye artırdı."
+    },
+    {
+      "label": "Armor_199_Head_Name",
+      "en": "Vah Naboris Divine Helm",
+      "tr": "Vah Naboris İlahi Miğferi"
+    },
+    {
+      "label": "Armor_199_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Naboris. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by two levels.",
+      "tr": "İlahi Canavar Vah Naboris'i kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\niki seviye artırdı."
+    },
+    {
+      "label": "Armor_198_Head_Name",
+      "en": "Vah Naboris Divine Helm",
+      "tr": "Vah Naboris İlahi Miğferi"
+    },
+    {
+      "label": "Armor_198_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Naboris. It endows its user\nwith enhanced abilities. A Great Fairy has\nincreased its defense by one level.",
+      "tr": "İlahi Canavar Vah Naboris'i kontrol edene\narmağan edilen hazine. Kullanıcısına gelişmiş\nyetenekler bahşeder. Büyük Peri savunmasını\nbir seviye artırdı."
+    },
+    {
+      "label": "Armor_184_Head_Name",
+      "en": "Vah Naboris Divine Helm",
+      "tr": "Vah Naboris İlahi Miğferi"
+    },
+    {
+      "label": "Armor_184_Head_Desc",
+      "en": "A treasure gifted to the one who controls\nDivine Beast Vah Naboris. It endows its user\nwith enhanced abilities.",
+      "tr": "İlahi Canavar Vah Naboris'i kontrol edene\narmağan edilen bir hazine. Kullanıcısına\ngelişmiş yetenekler bahşeder."
+    },
+    {
+      "label": "Armor_185_Head_Name",
+      "en": "Salvager Headwear",
+      "tr": "Dalgıç Başlığı"
+    },
+    {
+      "label": "Armor_185_Head_Desc",
+      "en": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea.\nIt's a rather rare find.",
+      "tr": "[Xenoblade Chronicles 2 İş Birliği]\nBulut Denizi'nde batık hazineler arayan bir\nçocuğun vazgeçilmez teçhizatı.\nOldukça nadir bir parça."
+    }
+  ]
+}

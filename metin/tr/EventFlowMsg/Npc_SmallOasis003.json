@@ -1,0 +1,210 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis003.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Oh...{{5:2}}\n{{4:1:1CCD}}Oops, sorry... Vasaaq.{{1:5:0100000006000002}}",
+      "tr": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Ah...{{5:2}}\n{{4:1:1CCD}}Kusura bakma... Vasaaq.{{1:5:0100000006000002}}"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Oh...{{5:2}}\n\n\nSorry.{{5:2}} Did you need something?{{1:5:0100000006000002}}",
+      "tr": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Ah...{{5:2}}\n\n\nPardon.{{5:2}} Bir şeye mi ihtiyacın var?{{1:5:0100000006000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "I want to buy.",
+      "tr": "Almak istiyorum."
+    },
+    {
+      "label": "0001",
+      "en": "I want to sell.",
+      "tr": "Satmak istiyorum."
+    },
+    {
+      "label": "0006",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Oh...{{5:2}}\nVasaaq. Those clothes...{{5:2}}\n\nThey look quite good on you...{{1:5:0100000006000002}}",
+      "tr": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Ah...{{5:2}}\nVasaaq. O kıyafetler...{{5:2}}\n\nSana epey yakışmış...{{1:5:0100000006000002}}"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}Those clothes...{{5:2}}\nThey look really good on you...\n\nAnyway, can I help?{{1:5:0100000006000002}}",
+      "tr": "{{3:1:0001}}...{{5:2}}{{4:1:00CD}}O kıyafetler...{{5:2}}\nSana gerçekten çok yakışmış...\n\nNeyse, yardımcı olabilir miyim?{{1:5:0100000006000002}}"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0002}}Did you need something else?{{1:5:0100000006000002}}",
+      "tr": "{{3:1:0002}}Başka bir şeye ihtiyacın var mı?{{1:5:0100000006000002}}"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0002}}I'm busy right now. Please only speak to\nme if you need something.",
+      "tr": "{{3:1:0002}}Şu an meşgulüm. Lütfen sadece bir işin\nvarsa konuş."
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0018}}...Come back soon.",
+      "tr": "{{3:1:0018}}...Yakında yine gel."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0018}}I only sell arrows. They're on the counter\nto your left. If you're looking for\nsomething else, try {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0018}}Sadece ok satıyorum. Solundaki tezgahta.\nBaşka bir şey arıyorsan {{0:3:0200}}Gerudo\nKasabası'na{{0:3:FFFF}} bak."
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0000}}Oh, right...{{5:1}} Voe aren't allowed in\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Ah, doğru...{{5:1}} Voe'lar {{0:3:0200}}Gerudo\nKasabası'na{{0:3:FFFF}} giremiyor."
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0018}}I only have what's out on the counter.\nIf the counter's empty, I'm sold out.\n\nIf you want to buy more than one arrow\nat a time, you should go to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.",
+      "tr": "{{3:1:0018}}Elimde sadece tezgahtakiler var.\nTezgah boşsa hepsi tükenmiş demektir.\n\nTek seferde birden fazla ok almak\nistiyorsan {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} gitmelisin."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0018}}Sarqso. I look forward to your\nfuture patronage.",
+      "tr": "{{3:1:0018}}Sarqso. Yine beklerim."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0018}}Sarqso. I really appreciate your\nbusiness.",
+      "tr": "{{3:1:0018}}Sarqso. Alışverişin için teşekkürler."
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0018}}Sarqso.",
+      "tr": "{{3:1:0018}}Sarqso."
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0018}}I look forward to our future dealings.",
+      "tr": "{{3:1:0018}}Gelecekteki alışverişlerimizi bekliyorum."
+    },
+    {
+      "label": "Near001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0002}}So... What do you want to sell?",
+      "tr": "{{3:1:0002}}Ee... Ne satmak istiyorsun?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Let's say...{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}. \nIs that OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} diyelim.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:16CD}}Sarqso...",
+      "tr": "{{4:1:16CD}}Sarqso..."
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0001}}Please, let's do this quickly...",
+      "tr": "{{3:1:0001}}Lütfen çabuk halledelim..."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0000}}Well?",
+      "tr": "{{3:1:0000}}Ee?"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}How many of that? {{1:5:7C1584157F150002}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Ondan kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}That's {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them, then?\nThat'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}, OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder, tamam mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:000C}}We don't stock that item.",
+      "tr": "{{3:1:000C}}O eşyayı satmıyoruz."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:000C}}Please take it off.",
+      "tr": "{{3:1:000C}}Lütfen önce çıkar."
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}One will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Bir tanesi {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.\nWill that be OK?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.\nUygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{3:1:0000}}...Well then.",
+      "tr": "{{3:1:0000}}...Pekala."
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:16CD}}Sarqso.",
+      "tr": "{{4:1:16CD}}Sarqso."
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:16CD}}Sarqso.",
+      "tr": "{{4:1:16CD}}Sarqso."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:16CD}}Sarqso.",
+      "tr": "{{4:1:16CD}}Sarqso."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0000}}Still deciding?",
+      "tr": "{{3:1:0000}}Hala karar veremedin mi?"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0000}}Are you almost done now?",
+      "tr": "{{3:1:0000}}Bitirmek üzere misin?"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0000}}Maybe we could start to wrap this up...",
+      "tr": "{{3:1:0000}}Artık toparlasak mı..."
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "So...{{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}}, then? \nHow about {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}for them?{{1:4:7C157D150001}}",
+      "tr": "Yani... {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi?\nHepsine {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} nasıl?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "5501",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsi."
+    }
+  ]
+}

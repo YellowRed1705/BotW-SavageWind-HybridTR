@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_Assassin_004.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:032A}}*sniffle*{{1:4:000001000001}}",
+      "tr": "{{3:1:032A}}*hıçkırır*{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "What's wrong?",
+      "tr": "Sorun ne?"
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:032A}}*sniffle*{{5:1}} I want... I need...{{1:4:020003000001}}",
+      "tr": "{{3:1:032A}}*hıçkırır*{{5:1}} İstiyorum... İhtiyacım var...{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "What do you need?",
+      "tr": "Neye ihtiyacın var?"
+    },
+    {
+      "label": "0003",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0001}}I need...{{5:2}}grilled{{5:1}} salmon.{{1:4:040005000001}}",
+      "tr": "{{3:1:0001}}İhtiyacım olan...{{5:2}} ızgara{{5:1}} somon.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "You...what?",
+      "tr": "Ne... dedin?"
+    },
+    {
+      "label": "0005",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0001}}And also...",
+      "tr": "{{3:1:0001}}Ve bir de..."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:032A}}*sniffle*{{5:1}} What I really want...\nWhat I really need is...",
+      "tr": "{{3:1:032A}}*hıçkırır*{{5:1}} Asıl istediğim...\nAsıl ihtiyacım olan şey..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:032A}}*sniffle* {{5:1}}I'll never see him again...",
+      "tr": "{{3:1:032A}}*hıçkırır* {{5:1}}Onu bir daha asla göremeyeceğim..."
+    },
+    {
+      "label": "Henshin00",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}the hero's life!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}kahramanın canı!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Henshin01",
+      "en": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Begone, enemy of my master!{{0:2:6400}}{{1:3:3C000000}}",
+      "tr": "{{3:1:0823}}{{1:1:00004040}}{{0:2:7D00}}Yok ol, ustamın düşmanı!{{0:2:6400}}{{1:3:3C000000}}"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:28CD}}*sniffle*",
+      "tr": "{{4:1:28CD}}*hıçkırır*"
+    }
+  ]
+}

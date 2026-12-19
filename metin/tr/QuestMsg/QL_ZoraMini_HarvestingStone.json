@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_ZoraMini_HarvestingStone.msbt",
+  "entries": [
+    {
+      "label": "QL_ZoraMini_HarvestingStone_Name",
+      "en": "Luminous Stone Gathering",
+      "tr": "Işıldayan Taş Toplama"
+    },
+    {
+      "label": "QL_ZoraMini_HarvestingStone_Desc",
+      "en": "Ledo asked you to bring him {{0:3:0000}}ten luminous\nstones{{0:3:FFFF}} to help rebuild Zora's Domain.\n\nApparently there's a place in {{0:3:0000}}Upland Zorana{{0:3:FFFF}}\nwhere they're pretty common.",
+      "tr": "Ledo, Zora Diyarı'nın yeniden inşasına yardım\netmek için ona {{0:3:0000}}on ışıldayan taş{{0:3:FFFF}} getirmeni\nistedi.\n\nGörünüşe göre {{0:3:0000}}Zorana Yaylası'nda{{0:3:FFFF}} bu taşların\nepey bol bulunduğu bir yer varmış."
+    },
+    {
+      "label": "QL_ZoraMini_HarvestingStone_Finish",
+      "en": "You gave Ledo 10 luminous stones to aid in\nthe repairs to Zora's Domain.",
+      "tr": "Zora Diyarı'ndaki onarımlara yardımcı olmak\niçin Ledo'ya 10 ışıldayan taş verdin."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage029.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Wow...",
+      "tr": "Vay canına..."
+    },
+    {
+      "label": "near01",
+      "en": "Pretty...",
+      "tr": "Çok güzel..."
+    },
+    {
+      "label": "near02",
+      "en": "♪La la la!♪",
+      "tr": "♪La la la!♪"
+    },
+    {
+      "label": "near03",
+      "en": "*sigh*",
+      "tr": "*iç çeker*"
+    },
+    {
+      "label": "near04",
+      "en": "Zzz... Zzz...",
+      "tr": "Zzz... Zzz..."
+    },
+    {
+      "label": "near05",
+      "en": "Hyah!",
+      "tr": "Hiyah!"
+    },
+    {
+      "label": "0000",
+      "en": "Who did you see?",
+      "tr": "Kimi gördün?"
+    },
+    {
+      "label": "0001",
+      "en": "You talking to me?",
+      "tr": "Bana mı diyorsun?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0500}}I've heard so much about that {{0:3:0000}}girl{{0:3:FFFF}} up at\nthe {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}.\n\n{{3:1:0001}}The boys playing spies are looking out\nfor her, but I don't think she has shown\nup here yet...",
+      "tr": "{{3:1:0500}}Yukarıdaki {{0:3:0200}}Hateno Kadim Teknoloji Laboratuvarı'nda{{0:3:FFFF}}\nkalan o {{0:3:0000}}kız{{0:3:FFFF}} hakkında bir sürü şey duydum.\n\n{{3:1:0001}}Casusçuluk oynayan oğlanlar onu gözetliyor\nama bence henüz buralara uğramadı..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0506}}Hey, hey! {{5:0}}Where can I get that blue\nthing you got there?",
+      "tr": "{{3:1:0506}}Hey, baksana! {{5:0}}Elindeki o mavi şeyi\nnereden bulabilirim?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0700}}Wow... {{5:0}}Seeing it up close...it almost\nlooks like you're holding a star...",
+      "tr": "{{3:1:0700}}Vay be... {{5:0}}Yakından bakınca... sanki elinde\nbir yıldız tutuyormuşsun gibi duruyor..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0800}}It's true! I really saw her!\n\n\nOh...oops.\n\n\n{{3:1:0A00}}Heheh...sorry!{{1:4:000001000001}}",
+      "tr": "{{3:1:0800}}Doğru söylüyorum! Onu gerçekten gördüm!\n\n\nAa... Eyvah.\n\n\n{{3:1:0A00}}Heheh... Kusura bakma!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}I thought you were one of the boys\nplaying spies...\n\nBut you've got to listen to this anyway!",
+      "tr": "{{3:1:0001}}Seni casusçuluk oynayan oğlanlardan biri\nsandım...\n\nAma yine de bunu mutlaka dinlemelisin!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}There's a {{0:3:0000}}girl{{0:3:FFFF}} staying up at the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}!\n\nI saw her come outside! She was right\nover there! It's true!\n\n{{3:1:0900}}But when I tried to tell a grown-up about\nit,{{5:0}} they said the only people who've lived\nthere are an old man and old woman...\nShe was a {{0:3:0000}}Sheikah girl{{0:3:FFFF}}, I swear!\n\n\nNo one ever listens to kids...",
+      "tr": "{{3:1:0000}}Yukarıdaki {{0:3:0200}}Hateno Kadim Teknoloji Laboratuvarı'nda{{0:3:FFFF}}\nkalan bir {{0:3:0000}}kız{{0:3:FFFF}} var!\n\nDışarı çıktığını gördüm! Tam şuradaydı!\nGerçekten doğru söylüyorum!\n\n{{3:1:0900}}Ama bunu büyüklere anlatmaya çalıştığımda,{{5:0}}\norada sadece yaşlı bir adamla yaşlı bir kadının\nyaşadığını söylediler...\nYemin ederim bir {{0:3:0000}}Sheikah kızı{{0:3:FFFF}}ydı!\n\n\nKimse çocukları dinlemiyor zaten..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0322}}I'm getting sleepy...",
+      "tr": "{{3:1:0322}}Uykum gelmeye başladı..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0322}}See you tomorrow...",
+      "tr": "{{3:1:0322}}Yarın görüşürüz..."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}{{0:2:5000}}There's a {{0:3:0000}}girl{{0:3:FFFF}} in the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}...{{0:2:6400}}",
+      "tr": "{{3:1:0000}}{{0:2:5000}}{{0:3:0200}}Hateno Kadim Teknoloji Laboratuvarı'nda{{0:3:FFFF}}\nbir {{0:3:0000}}kız{{0:3:FFFF}} var...{{0:2:6400}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:2:5000}}{{3:1:0000}}Zzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}Zzz...{{0:2:6400}}"
+    }
+  ]
+}

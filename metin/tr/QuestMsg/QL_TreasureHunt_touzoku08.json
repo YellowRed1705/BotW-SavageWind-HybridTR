@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt_touzoku08.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt_touzoku08_Name",
+      "en": "EX Treasure: Dark Armor",
+      "tr": "EX Hazine: Karanlık Zırh"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku08_Desc",
+      "en": "The royal family of Hyrule collected historically\nsignificant outfits, but they were stolen by a\nbandit named Misko. One of the items stolen\nwas armor belonging to a dark entity.\n\nSomewhere in the {{0:3:0000}}Deya Village Ruins{{0:3:FFFF}}\nis a journal that places the location\nof this treasure...",
+      "tr": "Hyrule kraliyet ailesi tarihi öneme sahip\nkıyafetler biriktirmişti ama hepsi Misko adlı\nbir haydut tarafından çalındı. Çalınan eşyalar\narasında karanlık bir varlığa ait bir zırh da\nvardı.\n\n{{0:3:0000}}Deya Köyü Harabeleri'nde{{0:3:FFFF}} bir yerlerde\nbu hazinenin yerini gösteren bir günlük\nvar..."
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku08_Step01",
+      "en": "\"The evil spirit's armor set is hidden within\n{{0:3:0000}}Faron's sea of trees{{0:3:FFFF}}. Find these pieces {{0:3:0000}}at\nthe highest of three waterfalls north of\nLake Floria{{0:3:FFFF}}...{{0:3:0000}}at the bridge between small\nwaterfalls over Floria River{{0:3:FFFF}}...and {{0:3:0000}}at the\nbroken stone bird of Ebara Forest{{0:3:FFFF}}.\"\n\nMisko's EX Journal 2 gives the locations\nof the evil spirit's armor.\n\nArmor still hidden: {{0:3:0000}}{{2:2:460054007200650061007300750072006500480075006E0074005F0074006F0075007A006F006B007500300038005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}",
+      "tr": "\"Kötü ruhun zırh seti {{0:3:0000}}Faron'un ağaç denizinde{{0:3:FFFF}}\ngizli. Bu parçaları {{0:3:0000}}Floria Gölü'nün kuzeyindeki\nüç şelalenin en yükseğinde{{0:3:FFFF}}... {{0:3:0000}}Floria Nehri\nüzerindeki küçük şelaleler arasındaki köprüde{{0:3:FFFF}}...\nve {{0:3:0000}}Ebara Ormanı'ndaki kırık taş kuşta{{0:3:FFFF}} bul.\"\n\nMisko'nun EX Günlüğü 2, kötü ruhun zırhının\nyerlerini veriyor.\n\nHala gizli zırh: {{0:3:0000}}{{2:2:460054007200650061007300750072006500480075006E0074005F0074006F0075007A006F006B007500300038005F00520065006D00610069006E0069006E00670042006F0078000000}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "QL_TreasureHunt_touzoku08_Finish",
+      "en": "\"The evil spirit's armor set is hidden within\nFaron's sea of trees. Find these pieces at\nthe highest of three waterfalls north of\nLake Floria...at the bridge between small\nwaterfalls over Floria River...and at the\nbroken stone bird of Ebara Forest.\"\n\nYou found the treasure hidden at Corta Lake,\nSarjon Bridge, and Ebara Forest.\nYou obtained the {{0:3:0000}}Phantom Ganon set{{0:3:FFFF}}!",
+      "tr": "\"Kötü ruhun zırh seti Faron'un ağaç denizinde\ngizli. Bu parçaları Floria Gölü'nün kuzeyindeki\nüç şelalenin en yükseğinde... Floria Nehri\nüzerindeki küçük şelaleler arasındaki köprüde...\nve Ebara Ormanı'ndaki kırık taş kuşta bul.\"\n\nCorta Gölü, Sarjon Köprüsü ve Ebara\nOrmanı'nda saklı hazineleri buldun.\n{{0:3:0000}}Hayalet Ganon setini{{0:3:FFFF}} elde ettin!"
+    }
+  ]
+}

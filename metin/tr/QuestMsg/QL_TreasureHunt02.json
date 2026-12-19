@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TreasureHunt02.msbt",
+  "entries": [
+    {
+      "label": "QL_TreasureHunt02_Name",
+      "en": "EX Teleportation Rumors!",
+      "tr": "EX Işınlanma Söylentileri!"
+    },
+    {
+      "label": "QL_TreasureHunt02_Desc",
+      "en": "Rumor has it there's a tool that allows you to\ninstantly travel to wherever you've placed it.\n\nApparently {{0:3:0000}}South Akkala Stable{{0:3:FFFF}} has a copy \nof Super Rumor Mill EX, which details some\nrumors about this rare item...",
+      "tr": "Söylentilere göre koyduğun yere anında\nyolculuk etmeni sağlayan bir alet varmış.\n\nGörünüşe göre {{0:3:0000}}Güney Akkala Ahırı'nda{{0:3:FFFF}}, bu\nnadir eşyayla ilgili söylentileri anlatan Süper\nSöylenti Dergisi EX'in bir kopyası var..."
+    },
+    {
+      "label": "QL_TreasureHunt02_Step01",
+      "en": "You read Super Rumor Mill EX: Volume 2!\nAccording to this special issue, there are\nrumors of an item that lets you instantly\ntravel to a location of your choosing.\n\nThe treasure chest containing this item is\nsupposedly located {{0:3:0000}}in northeast Akkala,\nhidden beneath a labyrinth{{0:3:FFFF}}.\n\nIf you believe the rumors, try to find the\nlabyrinth and locate the treasure chest!",
+      "tr": "Süper Söylenti Dergisi EX: 2. Sayı'yı okudun!\nBu özel sayıya göre, seçtiğin bir yere anında\nyolculuk etmeni sağlayan bir eşya hakkında\nsöylentiler dolaşıyor.\n\nBu eşyayı barındıran hazine sandığı güya\n{{0:3:0000}}kuzeydoğu Akkala'da, bir labirentin altında\ngizliymiş{{0:3:FFFF}}.\n\nSöylentilere inanıyorsan labirenti bulup\nhazine sandığını aramaya çalış!"
+    },
+    {
+      "label": "QL_TreasureHunt02_Finish",
+      "en": "You managed to reach Lomei Labyrinth Island\nand found the {{0:3:0000}}Travel Medallion{{0:3:FFFF}} in a secret\nunderground room!\n\nJust as the rumors said, the Travel Medallion\nlets you travel instantly to whatever location\nyou've placed it at.\n\nIt seems believing those rumors paid off!",
+      "tr": "Lomei Labirent Adası'na ulaşmayı başardın ve\ngizli bir yer altı odasında {{0:3:0000}}Yolculuk\nMadalyonu'nu{{0:3:FFFF}} buldun!\n\nTıpkı söylentilerde denildiği gibi, Yolculuk\nMadalyonu onu koyduğun yere anında yolculuk\netmeni sağlıyor.\n\nGörünüşe göre bu söylentilere inanmak işe\nyaradı!"
+    }
+  ]
+}

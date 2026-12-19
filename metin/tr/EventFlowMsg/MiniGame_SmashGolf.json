@@ -1,0 +1,255 @@
+{
+  "file": "EventFlowMsg/MiniGame_SmashGolf.msbt",
+  "entries": [
+    {
+      "label": "TalkFirst",
+      "en": "{{3:1:0102}}Holy moly!{{5:1}} A Hylian? Here?!{{5:1}} Ya must\nbe tough as iron ta survive the trip out\nthis way!",
+      "tr": "{{3:1:0102}}Vay anasını!{{5:1}} Bir Hylian mı? Burada ha?!{{5:1}}\nBuralara kadar sağ salim gelebildiğine\ngöre demir gibi sağlam olmalısın!"
+    },
+    {
+      "label": "AskPlay",
+      "en": "{{3:1:0000}}Getting here must mean ya have the\nstones ta strut yer stuff in a round of...\n{{0:2:7D00}}{{0:3:0200}}Boom Bam Golf{{0:3:FFFF}}!{{0:2:6400}}{{5:1}} Well? Are ya in? {{1:5:0100020003000002}}",
+      "tr": "{{3:1:0000}}Buraya kadar geldiğine göre bir el...\n{{0:2:7D00}}{{0:3:0200}}Bum Bam Golf{{0:3:FFFF}}{{0:2:6400}} oynayıp boyunun ölçüsünü\ngösterecek yürek var sende!{{5:1}} Ee? Var mısın? {{1:5:0100020003000002}}"
+    },
+    {
+      "label": "0001",
+      "en": "I'm in!",
+      "tr": "Varım!"
+    },
+    {
+      "label": "0002",
+      "en": "What is that?",
+      "tr": "O da ne?"
+    },
+    {
+      "label": "0003",
+      "en": "I'm out.",
+      "tr": "Yokum."
+    },
+    {
+      "label": "NotPlay",
+      "en": "{{3:1:090C}}Aww, that ain't no fun. {{5:1}}{{3:1:0601}}The course is\nalways open, though. Yer welcome\nanytime!",
+      "tr": "{{3:1:090C}}Hadi be, hiç tadı çıkmadı. {{5:1}}{{3:1:0601}}Yine de saha\nher zaman açık. İstediğin zaman beklerim!"
+    },
+    {
+      "label": "AskGolf1",
+      "en": "{{3:1:0406}}Ya don't know {{0:2:7D00}}{{0:3:0200}}Boom Bam Golf{{0:3:FFFF}}{{0:2:6400}}?!{{5:2}}\nIt's famous!{{5:0}} No one who's played it\neven once can get enough!",
+      "tr": "{{3:1:0406}}Sen {{0:2:7D00}}{{0:3:0200}}Bum Bam Golf{{0:3:FFFF}}{{0:2:6400}} nedir bilmiyor musun?!{{5:2}}\nÇok meşhurdur!{{5:0}} Bir kerecik bile oynayan\nbir daha tadına doyamaz!"
+    },
+    {
+      "label": "AskGolf2",
+      "en": "{{3:1:0000}}I invented it the other day rolling down\nthe hill, so I'm the only one who's played\nit.{{5:0}} And I love it ta smithereens!\nI guess it makes sense that ya haven't\nheard about it, come ta that.",
+      "tr": "{{3:1:0000}}Geçen gün tepeden aşağı yuvarlanırken\nicat ettim, o yüzden şu ana dek oynayan\ntek kişi benim.{{5:0}} Ama hastası oldum!\nDüşününce adını duymamış olman gayet\nnormal tabii."
+    },
+    {
+      "label": "AskGolf3",
+      "en": "{{3:1:0000}}It couldn't be simpler ta play!{{5:0}} Whack the\n{{0:3:0000}}ball{{0:3:FFFF}} and try to knock it inta the hole at\nthat flag.\nThe fewer tries it takes, the higher\nyer score! {{5:1}}The best part? It only costs\n{{0:3:0000}}20 rupees{{0:3:FFFF}} ta play!",
+      "tr": "{{3:1:0000}}Oynaması bundan kolay olamazdı!{{5:0}} {{0:3:0000}}Topa{{0:3:FFFF}}\nbir tane patlatıp karşıdaki bayrağın\ndibindeki deliğe sokmaya çalışıyorsun.\nNe kadar az vuruşta sokarsan puanın o\nkadar yüksek olur! {{5:1}}En güzel yanı mı?\nOynaması sadece {{0:3:0000}}20 rupi{{0:3:FFFF}}!"
+    },
+    {
+      "label": "AskGolf4",
+      "en": "{{3:1:0000}}Two-handed weapons like hammers can\nreally send the ball flyin', but ya gotta\ntake care not ta overdo it.\nSwords and one-handed weapons are\nbetter for short distances, but be careful\nya don't break 'em playin' the game!",
+      "tr": "{{3:1:0000}}Balyoz gibi çift elli silahlar topu fena\nuçurur ama ipin ucunu kaçırmamaya\ndikkat etmen lazım.\nKılıçlar ve tek elli silahlar kısa mesafe\niçin daha iyidir ama oyun oynayacağım\ndiye silahlarını kırmamaya dikkat et!"
+    },
+    {
+      "label": "AskGolf5",
+      "en": "{{3:1:070B}}Or ya can just go hog wild on the {{0:3:0000}}ball{{0:3:FFFF}}!{{5:1}}\nThe more power ya put inta yer swing,\nthe further it goes flying!{{5:1}} FOOOOORE!",
+      "tr": "{{3:1:070B}}Ya da {{0:3:0000}}topa{{0:3:FFFF}} var gücünle girişebilirsin!{{5:1}}\nSavuruşuna ne kadar güç katarsan o\nkadar uzağa uçar!{{5:1}} AÇILIIIN!"
+    },
+    {
+      "label": "AskGolf6",
+      "en": "{{3:1:0000}}If the ball rolls off the course, ya take\na {{0:3:0000}}one-stroke penalty{{0:3:FFFF}} and have ta keep\ngoing from where ya hit it.",
+      "tr": "{{3:1:0000}}Top sahanın dışına yuvarlanırsa {{0:3:0000}}bir vuruş\nceza{{0:3:FFFF}} alırsın ve vurduğun yerden devam\netmen gerekir."
+    },
+    {
+      "label": "AskGolf7",
+      "en": "{{3:1:0000}}I'll keep track of how many {{0:3:0000}}strokes {{0:3:FFFF}}it\ntakes. {{5:0}}Yer job is to get the {{0:3:0000}}ball{{0:3:FFFF}} in the\nhole in {{0:3:0000}}20 strokes{{0:3:FFFF}} or less!",
+      "tr": "{{3:1:0000}}Toplam kaç {{0:3:0000}}vuruş{{0:3:FFFF}} yaptığını ben\nsayacağım. {{5:0}}Senin işin {{0:3:0000}}topu{{0:3:FFFF}} en fazla\n{{0:3:0000}}20 vuruşta{{0:3:FFFF}} deliğe sokmak!"
+    },
+    {
+      "label": "AskGolf8",
+      "en": "{{3:1:0000}}How ya hit the {{0:3:0000}}ball {{0:3:FFFF}}is yer call.{{5:1}} But the\nfurther ya can smash it with every smack,\nthe better!",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Topa{{0:3:FFFF}} nasıl vuracağın sana kalmış.{{5:1}} Ama her\ndarbede ne kadar uzağa uçurabilirsen o\nkadar iyi!"
+    },
+    {
+      "label": "AskGolf9",
+      "en": "{{3:1:0000}}If the {{0:3:0000}}ball {{0:3:FFFF}}moves even an inch, that\ncounts as {{0:3:0000}}a stroke{{0:3:FFFF}}. {{5:1}}Huh, I guess those\nrules ain't so simple after all. {{5:0}}Whoops!\nSo are ya in or are ya in?{{1:4:140015000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Top{{0:3:FFFF}} bir santim bile kıpırdasa {{0:3:0000}}bir vuruş{{0:3:FFFF}}\nsayılır. {{5:1}}Hımm, sanırım kurallar o kadar\nda basit değilmiş. {{5:0}}Tüh!\nEe, var mısın, var mısın?{{1:4:140015000001}}"
+    },
+    {
+      "label": "AskGolf10",
+      "en": "{{3:1:070B}}Say no more!{{5:0}} It's time ta tee off!{{5:1}}\n{{0:2:7D00}}{{0:3:0200}}Boom Bam Golf{{0:3:FFFF}} is go!{{0:2:6400}}",
+      "tr": "{{3:1:070B}}Başka söze gerek yok!{{5:0}} Başlama vuruşu\nzamanı!{{5:1}} {{0:2:7D00}}{{0:3:0200}}Bum Bam Golf{{0:3:FFFF}} başlıyor!{{0:2:6400}}"
+    },
+    {
+      "label": "AskPay",
+      "en": "{{3:1:0000}}At least, once I get that {{0:3:0000}}20 rupees{{0:3:FFFF}} for\nthe greens fee.{{5:1}} Browns fee?{{5:1}} Ehh.{{1:4:050006000001}}",
+      "tr": "{{3:1:0000}}Tabii önce saha ücreti olan şu {{0:3:0000}}20 rupiyi{{0:3:FFFF}}\nbir alayım.{{5:1}} Kaya ücreti mi desek?{{5:1}} Neyse.{{1:4:050006000001}}"
+    },
+    {
+      "label": "0005",
+      "en": "Pony up.",
+      "tr": "Parayı öde."
+    },
+    {
+      "label": "0006",
+      "en": "Back down.",
+      "tr": "Vazgeç."
+    },
+    {
+      "label": "NoRupee",
+      "en": "{{3:1:0510}}Looks like ya don't have the stones\nafter all...{{5:0}}by which I mean rupees.{{5:1}}{{3:1:0000}} Well,\nkeep savin' up!{{5:0}} We never close!",
+      "tr": "{{3:1:0510}}Görünüşe göre sende yeterince taş\nyokmuş...{{5:0}} yani rupi demek istedim.{{5:1}}{{3:1:0000}}\nNeyse, biriktirmeye devam!{{5:0}} Hep açığız!"
+    },
+    {
+      "label": "PlayOK",
+      "en": "{{3:1:0004}}Rock on! {{5:1}}I'll start setting up!",
+      "tr": "{{3:1:0004}}Kaya gibi! {{5:1}}Hemen hazırlıklara başlıyorum!"
+    },
+    {
+      "label": "GameTalk",
+      "en": "{{3:1:0513}}Huh?{{5:1}} Yer throwin' in the towel already?\nSay it ain't so!{{1:4:0D000E000001}}",
+      "tr": "{{3:1:0513}}Hı?{{5:1}} Şimdiden havlu mu atıyorsun?\nYapma yahu!{{1:4:0D000E000001}}"
+    },
+    {
+      "label": "0013",
+      "en": "I give up.",
+      "tr": "Pes ediyorum."
+    },
+    {
+      "label": "0014",
+      "en": "Me? Never!",
+      "tr": "Ben mi? Asla!"
+    },
+    {
+      "label": "RetrunGame",
+      "en": "{{3:1:070B}}Attaboy!{{5:1}} True {{0:2:7D00}}Boom Bam Golfers{{0:2:6400}}\nnever say die!",
+      "tr": "{{3:1:070B}}Koçum benim!{{5:1}} Gerçek {{0:2:7D00}}Bum Bam Golfçüleri{{0:2:6400}}\nasla pes etmez!"
+    },
+    {
+      "label": "Clear_00",
+      "en": "{{3:1:0001}}NICE shot!",
+      "tr": "{{3:1:0001}}ŞAHANE atış!"
+    },
+    {
+      "label": "Clear_1",
+      "en": "{{3:1:0001}}Way to take a whack at it! Give me a\nsecond to figger out yer {{0:3:0000}}score{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}İyi iş çıkardın! Bir saniye ver de\n{{0:3:0000}}skorunu{{0:3:FFFF}} hesaplayayım."
+    },
+    {
+      "label": "Clear_Excellent_1",
+      "en": "Ya got {{0:3:0000}}{{3:1:0A14}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}}?! Well, don't that beat all!\nYa could be a pro {{0:2:7D00}}Boom Bam Golfer!{{0:2:6400}}{{0:2:5000}}\nIf there was a league...or other players...{{0:2:6400}}",
+      "tr": "Skorun {{0:3:0000}}{{3:1:0A14}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}} mu?! Yok artık daha neler!\nProfesyonel {{0:2:7D00}}Bum Bam Golfçüsü{{0:2:6400}} olursun!{{0:2:5000}}\nTabii bir ligi... ya da başka oyuncuları olsaydı...{{0:2:6400}}"
+    },
+    {
+      "label": "Clear_Excellent_2",
+      "en": "{{3:1:0001}}Whoa{{0:2:5000}}...{{0:2:6400}}{{5:1}}I lost track of my {{0:3:0000}}stroke count{{0:3:FFFF}}{{0:2:5000}}.{{5:1}}{{0:2:6400}}\nIf I remember right, though, it was\nabout the same as yers, give or take!",
+      "tr": "{{3:1:0001}}Vay be{{0:2:5000}}...{{0:2:6400}}{{5:1}} Kendi {{0:3:0000}}vuruş sayımı{{0:3:FFFF}} unuttum{{0:2:5000}}.{{5:1}}{{0:2:6400}}\nAma doğru hatırlıyorsam üç aşağı beş\nyukarı seninkiyle aynıydı!"
+    },
+    {
+      "label": "Clear_Excellent_3",
+      "en": "{{3:1:0100}}Yer the kinda player who's gonna make\n{{0:3:0200}}{{0:2:7D00}}Boom Bam Golf{{0:2:6400}} {{0:3:FFFF}}hit the big time! Keep\nit up, and smash those high scores!",
+      "tr": "{{3:1:0100}}Sen tam da {{0:3:0200}}{{0:2:7D00}}Bum Bam Golf'ü{{0:2:6400}}{{0:3:FFFF}} zirveye\ntaşıyacak türden bir oyuncusun! Aynen\ndevam et, kır geç o rekorları!"
+    },
+    {
+      "label": "Clear_High_1",
+      "en": "{{3:1:010B}}Yer {{0:3:0000}}score{{0:3:FFFF}} was...{{0:2:5000}}{{5:1}}{{0:2:6400}}{{0:3:0000}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}}! {{5:1}}Yer gettin' ta be\na real heavyweight, kid.",
+      "tr": "{{3:1:010B}}{{0:3:0000}}Skorun{{0:3:FFFF}}... {{0:2:5000}}{{5:1}}{{0:2:6400}}{{0:3:0000}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}}! {{5:1}}Gerçek bir ağır sıklet\nolma yolundasın evlat."
+    },
+    {
+      "label": "Clear_High_2",
+      "en": "{{3:1:0000}}Don't go thinkin' ya got it all figgered\nout, now! {{5:1}}Keep at it, and set the highest\nrecord ever in {{0:2:7D00}}{{0:3:0200}}Boom Bam Golf{{0:3:FFFF}}{{0:2:6400}}!",
+      "tr": "{{3:1:0000}}Ama hemen her şeyi çözdüm sanma sakın!{{5:1}}\nÇalışmaya devam et de {{0:2:7D00}}{{0:3:0200}}Bum Bam Golf{{0:3:FFFF}}{{0:2:6400}}\ntarihinin en büyük rekorunu kır!"
+    },
+    {
+      "label": "Clear_Middle_1",
+      "en": "{{3:1:0510}}Hrm... Ya got a{{0:2:5000}}{{5:1}}{{0:2:6400}} {{0:3:0000}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}} this time out.{{5:1}}\nThat ain't bad, but ya strike me as a\nguy who could do better.",
+      "tr": "{{3:1:0510}}Hımm... Bu seferlik{{0:2:5000}}{{5:1}}{{0:2:6400}} {{0:3:0000}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}} vuruş yaptın.{{5:1}}\nFena değil ama gözüme daha iyisini\nyapabilecek biri gibi görünüyorsun."
+    },
+    {
+      "label": "Clear_Middle_2",
+      "en": "{{3:1:0000}}Don't worry. {{5:0}}The game takes some\npractice ta figger out. {{5:1}}They say {{0:3:0000}}every\njourney starts with a single stroke{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}Dert etme. {{5:0}}Bu oyunu çözmek biraz\nantrenman ister. {{5:1}}Ne derler bilirsin, {{0:3:0000}}her\nyolculuk tek bir vuruşla başlar{{0:3:FFFF}}!"
+    },
+    {
+      "label": "Clear_Low_1",
+      "en": "{{3:1:090C}}Yer score was...{{5:1}}{{0:3:0000}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}}?! Sheesh, kid.{{5:1}}\n{{0:3:0200}}{{0:2:7D00}}Boom Bam Golf{{0:2:6400}} {{0:3:FFFF}}ain't easy, but it\nain't THAT hard!",
+      "tr": "{{3:1:090C}}Skorun... {{5:1}}{{0:3:0000}}{{2:17:38004D0069006E006900470061006D0065005F0053006D0061007300680047006F006C0066005F00530068006F00740043006F0075006E0074000000}}{{0:3:FFFF}} mu?! Yapma be evlat.{{5:1}}\n{{0:3:0200}}{{0:2:7D00}}Bum Bam Golf{{0:2:6400}}{{0:3:FFFF}} kolay değildir ama O\nKADAR da zor değil!"
+    },
+    {
+      "label": "Clear_Low_2",
+      "en": "{{3:1:0001}}Aw, buddy.{{5:0}} Well...don't give up, OK?{{5:1}}\nYa just need ta practice, practice, and\nthen practice some more.",
+      "tr": "{{3:1:0001}}Ah be dostum.{{5:0}} Neyse... pes etmek yok,\ntamam mı?{{5:1}} Sadece pratik, pratik ve daha\nçok pratik yapman lazım."
+    },
+    {
+      "label": "AskOneMore",
+      "en": "{{3:1:070B}}Oh! {{5:1}}Ya look like ya wanna go again! {{5:1}}\nHeck, who am I ta stop ya?{{1:4:140015000001}}",
+      "tr": "{{3:1:070B}}Ooo! {{5:1}}Bir el daha atmak ister gibi bir\nhalin var! {{5:1}}Eh, seni tutmak bana mı düşer?{{1:4:140015000001}}"
+    },
+    {
+      "label": "0020",
+      "en": "It's time!",
+      "tr": "Başlayalım!"
+    },
+    {
+      "label": "0021",
+      "en": "I'm tapped out.",
+      "tr": "Benden bu kadar."
+    },
+    {
+      "label": "NoOneMore1",
+      "en": "{{3:1:030C}}Whatta shame.{{5:1}} {{3:1:0000}}But at least now ya've\nseen the majesty of {{0:2:7D00}}{{0:3:0200}}Boom Bam Golf{{0:3:FFFF}}{{0:2:6400}}\nfor yerself, right?",
+      "tr": "{{3:1:030C}}Yazık oldu.{{5:1}} {{3:1:0000}}Ama en azından {{0:2:7D00}}{{0:3:0200}}Bum Bam\nGolf'ün{{0:3:FFFF}}{{0:2:6400}} ihtişamını kendi gözlerinle\ngördün, değil mi?"
+    },
+    {
+      "label": "NoOneMore2",
+      "en": "{{3:1:0000}}I'll be here fiddlin' with the course.{{5:0}}\nWe never close, in case yer ever itchin'\nta play.",
+      "tr": "{{3:1:0000}}Ben burada sahayla uğraşıyor olurum.{{5:0}}\nCanın ne zaman oynamak isterse gel,\nbizde kapanış yok."
+    },
+    {
+      "label": "OB_Warning1",
+      "en": "{{3:1:0503}}Where ya goin'?{{5:1}} It ain't quittin' time\nalready, is it?",
+      "tr": "{{3:1:0503}}Nereye gidiyorsun?{{5:1}} Daha şimdiden\nbırakma vakti gelmedi ya?"
+    },
+    {
+      "label": "OB_Warning2",
+      "en": "{{3:1:0000}}Go too far off course and I'll hafta call\nthe game there. {{5:0}}Ya won't get back yer\nentry fee, neither.{{5:0}} So watch it!",
+      "tr": "{{3:1:0000}}Sahadan çok uzaklaşırsan oyunu orada\nbitirmek zorunda kalırım. {{5:0}}Giriş ücretini\nde geri alamazsın.{{5:0}} Ona göre dikkat et!"
+    },
+    {
+      "label": "Judge_OB",
+      "en": "{{3:1:000C}}Holy moly...{{5:1}} Ya went off course, kid!{{5:0}}\nThat's {{0:3:0000}}one penalty stroke{{0:3:FFFF}}. {{5:0}}And ya gotta\npick up where ya left off before.",
+      "tr": "{{3:1:000C}}Vay anasını...{{5:1}} Saha dışına çıktın evlat!{{5:0}}\nBu {{0:3:0000}}bir ceza vuruşu{{0:3:FFFF}} demek. {{5:0}}Ve az önce\nvurduğun yerden devam etmen gerekiyor."
+    },
+    {
+      "label": "OB_Cancell1",
+      "en": "{{3:1:0303}}Sorry, kid, but I hafta {{0:3:0000}}disqualify{{0:3:FFFF}} ya.{{5:0}}\nThem's the rules!",
+      "tr": "{{3:1:0303}}Kusura bakma evlat ama seni {{0:3:0000}}diskalifiye{{0:3:FFFF}}\netmek zorundayım.{{5:0}} Kurallar böyle!"
+    },
+    {
+      "label": "OB_Cancell2",
+      "en": "{{3:1:0300}}If ya wanted ta quit, ya shoulda said so!{{5:1}}\nCome back when yer feelin' serious.",
+      "tr": "{{3:1:0300}}Bırakmak istiyorsan baştan söyleseydin\nya!{{5:1}} Ciddi oynayacağın zaman gel."
+    },
+    {
+      "label": "Cancel_End",
+      "en": "{{3:1:0000}}The {{0:2:7D00}}{{0:3:0200}}Boom Bam Golf {{0:3:FFFF}}{{0:2:6400}}course is\nalways open! See ya around!",
+      "tr": "{{3:1:0000}}{{0:2:7D00}}{{0:3:0200}}Bum Bam Golf{{0:3:FFFF}}{{0:2:6400}} sahası her zaman açık!\nGörüşürüz!"
+    },
+    {
+      "label": "StrokeOver",
+      "en": "{{3:1:090C}}Whatta sorry showing... {{5:0}}That's 20\nstrokes, pal. {{5:1}}I'm cuttin' ya off there.{{5:0}}\nTry again sometime, all right?",
+      "tr": "{{3:1:090C}}Amma acıklı bir tablo... {{5:0}}20 vuruş doldu\nahbap. {{5:1}}Burada kesmek zorundayım.{{5:0}}\nBir ara tekrar dene, olur mu?"
+    },
+    {
+      "label": "StrokeOver_Result",
+      "en": "{{3:1:0900}}Hate to see a guy go to 20 strokes.{{5:0}}\nJust so's ya know, I was rootin' for ya.",
+      "tr": "{{3:1:0900}}Birinin 20 vuruşa çıkmasını görmekten\nhiç hoşlanmam.{{5:0}} Bil istedim, seni\ndestekliyordum."
+    },
+    {
+      "label": "Near00",
+      "en": "BOOM-BAM!",
+      "tr": "BUM-BAM!"
+    }
+  ]
+}

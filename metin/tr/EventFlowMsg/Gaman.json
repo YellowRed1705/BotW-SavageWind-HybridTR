@@ -1,0 +1,420 @@
+{
+  "file": "EventFlowMsg/Gaman.msbt",
+  "entries": [
+    {
+      "label": "Npc_Gaman01_R_001",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}This is our ancestral training ground!\nUs three Goron Blood Brothers are in the\nmidst of a {{0:3:0000}}contest of endurance{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Burası atalarımızdan kalma antrenman\nsahamız! Biz üç Goron Kan Kardeşi şu an\nbir {{0:3:0000}}dayanıklılık yarışmasının{{0:3:FFFF}} ortasındayız!"
+    },
+    {
+      "label": "Npc_Gaman02_R_001",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}We're trainin' to become strong and\npowerful Gorons! Right now we're\ncompetin' to {{0:3:0000}}beat the heat{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Güçlü ve kudretli Goronlar olmak için\nantrenman yapıyoruz! Şu anda {{0:3:0000}}sıcağa\nmeydan okumak{{0:3:FFFF}} için yarışıyoruz!"
+    },
+    {
+      "label": "Npc_Gaman03_R_001",
+      "en": "{{3:1:062B}}{{0:2:5000}}So sweaty... {{5:0}}Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}We're Gorons...but the heat is too much\nfor us these days...{{0:4}}It's too hot to handle in Goron City...\nso we came here to train ourselves...",
+      "tr": "{{3:1:062B}}{{0:2:5000}}Çok terledim... {{5:0}}Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Goron'uz ama... bugünlerde bu sıcak bize\nbile fazla geliyor...{{0:4}}Goron Şehri'ndeki sıcağa dayanılmaz oldu...\nbiz de kendimizi eğitmek için buraya geldik..."
+    },
+    {
+      "label": "Npc_Gaman01_R_002",
+      "en": "Hey, I have an idea!",
+      "tr": "Hey, aklıma bir fikir geldi!"
+    },
+    {
+      "label": "Npc_Gaman02_R_002",
+      "en": "Come join us!",
+      "tr": "Gel bize katıl!"
+    },
+    {
+      "label": "Npc_Gaman03_R_002",
+      "en": "Yeah! Come try the{{0:3:0000}} contest of endurance{{0:3:FFFF}}\nyourself...brother!{{1:4:000001000001}}",
+      "tr": "Evet! Gel sen de{{0:3:0000}} dayanıklılık yarışmasını{{0:3:FFFF}}\ndene... kardeşim!{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Gaman01_R_003",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oh, you're the one who was here before!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Aa, sen daha önce buraya gelen kişisin!"
+    },
+    {
+      "label": "Npc_Gaman02_R_003",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}If you've come back here, then that\ncan only mean one thing...",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Buraya geri döndüysen bunun tek bir\nanlamı olabilir..."
+    },
+    {
+      "label": "Npc_Gaman03_R_003",
+      "en": "{{3:1:062B}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Are you in the mood...to test your\nendurance with us...brother?{{1:4:000001000001}}",
+      "tr": "{{3:1:062B}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Bizimle birlikte dayanıklılığını... sınamaya\nvar mısın... kardeşim?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Gaman01_R_004",
+      "en": "Good answer!",
+      "tr": "Güzel cevap!"
+    },
+    {
+      "label": "Npc_Gaman02_R_004",
+      "en": "A guy like you has a burning passion\nin his belly!",
+      "tr": "Senin gibi bir yiğidin karnında kor gibi\ntutku yanıyordur!"
+    },
+    {
+      "label": "Npc_Gaman03_R_004",
+      "en": "It's inspiring...brother!",
+      "tr": "İlham verici... kardeşim!"
+    },
+    {
+      "label": "Npc_Gaman01_R_005",
+      "en": "{{4:1:02CD}}When you're ready, step up onto this\nplatform! Then the {{0:3:0000}}contest of endurance{{0:3:FFFF}}\nwill commence!",
+      "tr": "{{4:1:02CD}}Hazır olduğunda bu platforma çık!\nİşte o zaman {{0:3:0000}}dayanıklılık yarışması{{0:3:FFFF}}\nbaşlayacak!"
+    },
+    {
+      "label": "Npc_Gaman01_R_006",
+      "en": "{{3:1:0A00}}What a wobbly-kneed way of thinkin'!",
+      "tr": "{{3:1:0A00}}Amma da titrek dizli bir düşünce tarzı!"
+    },
+    {
+      "label": "Npc_Gaman02_R_005",
+      "en": "{{3:1:0A00}}And we thought you were a man who\nhad his priorities straight!",
+      "tr": "{{3:1:0A00}}Biz de seni önceliklerini bilen sıkı bir\nyiğit sanmıştık!"
+    },
+    {
+      "label": "Npc_Gaman03_R_005",
+      "en": "{{3:1:060C}}How could we have...been so wrong?",
+      "tr": "{{3:1:060C}}Nasıl bu kadar... yanılmış olabiliriz?"
+    },
+    {
+      "label": "Npc_Gaman01_R_007",
+      "en": "{{3:1:0801}}If ya change your mind, come right\nback here!",
+      "tr": "{{3:1:0801}}Fikrini değiştirirsen hemen buraya dön!"
+    },
+    {
+      "label": "Npc_Gaman02_R_006",
+      "en": "{{3:1:0801}}We'll be here, waitin' on ya to grow\nsome grit.",
+      "tr": "{{3:1:0801}}Biraz yüreklenmeni burada bekleyeceğiz."
+    },
+    {
+      "label": "Npc_Gaman03_R_006",
+      "en": "When ya do...come show us what...\nyou're made of!",
+      "tr": "Yüreklendiğinde... gel de bize neyin...\nnesi olduğunu göster!"
+    },
+    {
+      "label": "Npc_Gaman02_R_007",
+      "en": "{{3:1:020E}}{{0:2:7D00}}BEYOND MACHO!{{0:2:6400}}",
+      "tr": "{{3:1:020E}}{{0:2:7D00}}MAÇOLUĞUN ÖTESİ!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_Gaman03_R_007",
+      "en": "{{3:1:0610}}{{0:2:5000}}I'm a manly Goron man... {{5:0}}Brother...{{0:2:6400}}",
+      "tr": "{{3:1:0610}}{{0:2:5000}}Ben mert bir Goron erkeğiyim... {{5:0}}Kardeşim...{{0:2:6400}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sure, I'll give it a try.",
+      "tr": "Olur, deneyeyim."
+    },
+    {
+      "label": "0001",
+      "en": "Anything but that.",
+      "tr": "Kalsın, almayayım."
+    },
+    {
+      "label": "Npc_Gaman01_R_Near",
+      "en": "{{4:1:09CD}}Uuurrrrggggh!!",
+      "tr": "{{4:1:09CD}}Uuuurrrrggggh!!"
+    },
+    {
+      "label": "Npc_Gaman02_R_Near",
+      "en": "Not yet! Not yet!",
+      "tr": "Henüz değil! Henüz değil!"
+    },
+    {
+      "label": "Npc_Gaman03_R_Near",
+      "en": "I'll do...my best...",
+      "tr": "Elimden geleni... yapacağım..."
+    },
+    {
+      "label": "Event_S1_001",
+      "en": "{{4:1:0CCD}}If ya leave the ring or pass out,\nit's all over! You lose! Got it?\n\nOK... Now prepare yourself for the...{{0:4}}{{4:1:01CD}}{{0:3:0000}}CONTEST OF ENDURANCE{{0:3:FFFF}}!!{{5:2}}\nGOOOOOO!",
+      "tr": "{{4:1:0CCD}}Ringden çıkarsan ya da bayılırsan her\nşey biter! Kaybedersin! Anlaşıldı mı?\n\nPekala... Şimdi şuna hazırlan...{{0:4}}{{4:1:01CD}}{{0:3:0000}}DAYANIKLILIK YARIŞMASI{{0:3:FFFF}}!!{{5:2}}\nBAŞLAAAAA!"
+    },
+    {
+      "label": "Event_S1_001_01_01",
+      "en": "{{4:1:22CD}}Not yeett!!",
+      "tr": "{{4:1:22CD}}Daha değiiil!!"
+    },
+    {
+      "label": "Event_S1_001_01_02",
+      "en": "{{4:1:29CD}}Piece of...cake!",
+      "tr": "{{4:1:29CD}}Çocuk... oyuncağı!"
+    },
+    {
+      "label": "Event_S1_001_02_01",
+      "en": "{{4:1:22CD}}Someone's wavin'...",
+      "tr": "{{4:1:22CD}}Biri el sallıyor..."
+    },
+    {
+      "label": "Event_S1_001_02_02",
+      "en": "{{4:1:10CD}}Is that...Grandpa?",
+      "tr": "{{4:1:10CD}}O gelen... Dedem mi?"
+    },
+    {
+      "label": "Event_S1_001_03_01",
+      "en": "{{4:1:29CD}}Phew! Phew!",
+      "tr": "{{4:1:29CD}}Uf! Puf!"
+    },
+    {
+      "label": "Event_S1_001_03_02",
+      "en": "{{4:1:20CD}}I can't...go on...",
+      "tr": "{{4:1:20CD}}Devam... edemeyeceğim..."
+    },
+    {
+      "label": "Event_S1_002_01_01",
+      "en": "{{3:1:020E}}You're amazing! I never woulda thought\nthe three Goron Blood Brothers could\nlose to you, brother!",
+      "tr": "{{3:1:020E}}İnanılmazsın! Üç Goron Kan Kardeşinin\nsana yenileceği kırk yıl düşünsem aklıma\ngelmezdi kardeşim!"
+    },
+    {
+      "label": "Event_S1_002_02_01",
+      "en": "{{3:1:020E}}In fact, I'm grantin' you the highest\nhonor—the chance to participate in\nthe {{0:3:0000}}contest of ULTIMATE endurance{{0:3:FFFF}}!",
+      "tr": "{{3:1:020E}}Hatta sana en büyük onuru bahşediyorum:\n{{0:3:0000}}NİHAİ dayanıklılık yarışmasına{{0:3:FFFF}}\nkatılma şansını!"
+    },
+    {
+      "label": "Event_S1_002_03_01",
+      "en": "{{3:1:0610}}It's where our ancestors trained...\nIt's considered the toughest test known\nto Goron kind!",
+      "tr": "{{3:1:0610}}Burası atalarımızın antrenman yaptığı yer...\nGoron soyunun bildiği en zorlu sınav\nkabul edilir!"
+    },
+    {
+      "label": "Event_S1_002_01_02",
+      "en": "You see the ring behind me? The one\nsurrounded in fire? Do ya feel it in your\ngut—{{5:1}}what a bad idea it is to go there?",
+      "tr": "Arkamdaki ringi görüyor musun? Hani şu\nateşlerle çevrili olanı? Oraya gitmenin{{5:1}}\nne kötü bir fikir olduğunu hissediyor musun?"
+    },
+    {
+      "label": "Event_S1_002_02_02",
+      "en": "Your gut is dead on, brother!",
+      "tr": "İçgüdülerin tam isabet kardeşim!"
+    },
+    {
+      "label": "Event_S1_002_03_02",
+      "en": "That special training area is even harder\nthan the last ring...",
+      "tr": "O özel antrenman alanı bir önceki ringden\nbile daha çetindir..."
+    },
+    {
+      "label": "Event_S1_002_01_03",
+      "en": "{{3:1:0800}}It's said that passin' this test will\nreveal a {{0:3:0000}}shrine{{0:3:FFFF}}...{{5:0}}or some such!\n\n{{3:1:0201}}If ya think you're ready, climb into the\nring. Do that, and our special {{0:3:0000}}contest\nof ultimate endurance {{0:3:FFFF}}will begin!",
+      "tr": "{{3:1:0800}}Bu sınavı geçmenin bir {{0:3:0000}}tapınağı{{0:3:FFFF}}...{{5:0}} ya da\nöyle bir şeyi ortaya çıkaracağı söylenir!\n\n{{3:1:0201}}Hazır olduğunu düşünüyorsan ringe tırman.\nBunu yaptığında özel {{0:3:0000}}nihai dayanıklılık\nyarışmamız {{0:3:FFFF}}başlayacak!"
+    },
+    {
+      "label": "Event_S1_003_01_01",
+      "en": "{{3:1:0900}}What's that about, brother?\nWhy'd ya leave the ring?!",
+      "tr": "{{3:1:0900}}Ne iş kardeşim?\nNeden ringden çıktın?!"
+    },
+    {
+      "label": "Event_S1_003_01_02",
+      "en": "{{3:1:0900}}What's that about, brother? Ya tried to\nget away from the ring!",
+      "tr": "{{3:1:0900}}Ne iş kardeşim? Ringden kaçmaya\nçalıştın!"
+    },
+    {
+      "label": "Event_S1_003_02_01",
+      "en": "{{3:1:090C}}The rules say ya have to complete the\n{{0:3:0000}}contest {{0:3:FFFF}}in the ring! Leavin' is the\nexact opposite of that!",
+      "tr": "{{3:1:090C}}Kurallara göre {{0:3:0000}}yarışmayı {{0:3:FFFF}}ringin içinde\ntamamlaman gerekiyor! Çıkmak bunun\ntam tersi!"
+    },
+    {
+      "label": "Event_S1_003_02_02",
+      "en": "{{3:1:090C}}The rules say ya have to complete the\n{{0:3:0000}}contest {{0:3:FFFF}}in the ring! Leavin' isn't part\nof it!",
+      "tr": "{{3:1:090C}}Kurallara göre {{0:3:0000}}yarışmayı {{0:3:FFFF}}ringin içinde\ntamamlaman gerekiyor! Çıkmak kurallara\ndahil değil!"
+    },
+    {
+      "label": "Event_S1_003_03_01",
+      "en": "{{3:1:0910}}It's way too bad things turned out this\nway, brother. But I'm afraid the {{0:3:0000}}contest\nof endurance{{0:3:FFFF}} ends here.",
+      "tr": "{{3:1:0910}}İşlerin böyle sonuçlanması çok yazık oldu\nkardeşim. Ama korkarım {{0:3:0000}}dayanıklılık\nyarışması{{0:3:FFFF}} burada sona eriyor."
+    },
+    {
+      "label": "Npc_Gaman01_S1_001",
+      "en": "The{{0:3:0000}} contest{{0:3:FFFF}} will begin when ya climb\ninto the ring, brother!",
+      "tr": "Ringe tırmandığında{{0:3:0000}} yarışma{{0:3:FFFF}} başlayacak\nkardeşim!"
+    },
+    {
+      "label": "Npc_Gaman02_S1_001",
+      "en": "That fire in your eyes! I can almost see\nthe passion in your tiny belly!",
+      "tr": "Gözlerindeki şu ateşe bak! Minicik\nkarnındaki tutkuyu neredeyse görebiliyorum!"
+    },
+    {
+      "label": "Npc_Gaman03_S1_001",
+      "en": "Are you...any good?",
+      "tr": "Becerikli misin... bari?"
+    },
+    {
+      "label": "Npc_Gaman01_S2_001",
+      "en": "This {{0:3:0000}}contest {{0:3:FFFF}}is really tough!\nNo one's passed it yet!",
+      "tr": "Bu {{0:3:0000}}yarışma {{0:3:FFFF}}gerçekten çok çetin!\nHenüz kimse geçemedi!"
+    },
+    {
+      "label": "Npc_Gaman01_S2_002",
+      "en": "Welcome back! Do ya wanna try the\n{{0:3:0000}}contest of ultimate endurance{{0:3:FFFF}}?!{{1:4:020003000001}}",
+      "tr": "Tekrar hoş geldin! {{0:3:0000}}Nihai dayanıklılık\nyarışmasını{{0:3:FFFF}} denemek ister misin?!{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "Bring it.",
+      "tr": "Gönder gelsin."
+    },
+    {
+      "label": "0003",
+      "en": "Actually, no.",
+      "tr": "Aslında, kalsın."
+    },
+    {
+      "label": "Npc_Gaman01_S2_003",
+      "en": "{{3:1:0204}}That's the spirit! Now then, go climb\ninto the ring.",
+      "tr": "{{3:1:0204}}İşte bu ruh! Hadi bakalım, çık ringe."
+    },
+    {
+      "label": "Npc_Gaman01_S2_004",
+      "en": "{{3:1:0201}}The {{0:3:0000}}contest of ultimate endurance{{0:3:FFFF}}\nbegins as soon as ya climb into\nthe ring, brother!",
+      "tr": "{{3:1:0201}}Ringe tırmandığın anda {{0:3:0000}}nihai dayanıklılık\nyarışması{{0:3:FFFF}} başlar kardeşim!"
+    },
+    {
+      "label": "Npc_Gaman01_S2_006",
+      "en": "{{3:1:0800}}This contest won't just challenge you\nwith heat...but also with fire!\n\n{{3:1:0201}}If ya lose your focus, {{0:3:0000}}your body will\ncatch fire{{0:3:FFFF}}! Make sure you're prepared\nfor this, brother!",
+      "tr": "{{3:1:0800}}Bu yarışma seni sadece sıcakla değil...\nayrıca ateşle de sınayacak!\n\n{{3:1:0201}}Odağını kaybedersen {{0:3:0000}}vücudun alev alır{{0:3:FFFF}}!\nTedariksiz yakalanma,\nkardeşim!"
+    },
+    {
+      "label": "Npc_Gaman01_S2_005",
+      "en": "{{3:1:0A08}}What?! Ya don't wanna challenge\nyourself? Disappointing, brother...\nI was gettin' all fired up too!",
+      "tr": "{{3:1:0A08}}Ne?! Kendini sınamak istemiyor musun?\nHayal kırıklığına uğradım kardeşim...\nBen de tam gaza gelmiştim!"
+    },
+    {
+      "label": "Npc_Gaman02_S2_001",
+      "en": "That place is hotter than a freshly grilled\nrock roast! You really think you can\nhandle it, brother?",
+      "tr": "Orası taze kızarmış kaya rostosundan bile\ndaha sıcaktır! Gerçekten dayanabileceğini\nsaniyor musun kardeşim?"
+    },
+    {
+      "label": "Npc_Gaman03_S2_001",
+      "en": "A Goron's heart burns with passion...\nCompared to that, fire is nothin'...",
+      "tr": "Bir Goron'un yüreği tutkuyla yanar...\nOnun yanında ateş hiç kalır..."
+    },
+    {
+      "label": "Event_S2_001",
+      "en": "{{3:1:0800}}You're standing up there, which can only\nmean one thing... {{5:1}}You ready to push\nyourself to your limits, brother?!\nThe rules for this {{0:3:0000}}contest of ultimate\nendurance{{0:3:FFFF}} are the same as ever.\nLeave the ring or faint, and it's over!\n{{3:1:0803}}OK! Time for the world famous...{{5:1}}\n{{0:3:0000}}CONTEST OF ULTIMATE ENDURANCE{{0:3:FFFF}}!!{{5:2}}\nGOOOOOO!",
+      "tr": "{{3:1:0800}}Orada dikildiğine göre bunun tek bir anlamı\nolabilir... {{5:1}}Sınırlarını zorlamaya hazır\nmısın kardeşim?!\nBu {{0:3:0000}}nihai dayanıklılık yarışmasının{{0:3:FFFF}}\nkuralları her zamankiyle aynı.\nRingden çıkarsan ya da bayılırsan biter!\n{{3:1:0803}}Pekala! Dünyaca ünlü yarışma vakti...{{5:1}}\n{{0:3:0000}}NİHAİ DAYANIKLILIK YARIŞMASI{{0:3:FFFF}}!!{{5:2}}\nBAŞLAAAAA!"
+    },
+    {
+      "label": "Event_S2_001_01_01",
+      "en": "{{4:1:09CD}}More heat, brother!",
+      "tr": "{{4:1:09CD}}Daha fazla sıcak kardeşim!"
+    },
+    {
+      "label": "Event_S2_001_01_02",
+      "en": "FIRE, brother!",
+      "tr": "ATEŞ kardeşim!"
+    },
+    {
+      "label": "Event_S2_001_01_03",
+      "en": "{{4:1:01CD}}Hot like lava, brother!",
+      "tr": "{{4:1:01CD}}Lav gibi yakıyor kardeşim!"
+    },
+    {
+      "label": "Event_S2_001_02_01",
+      "en": "{{4:1:09CD}}No fear!",
+      "tr": "{{4:1:09CD}}Korku yok!"
+    },
+    {
+      "label": "Event_S2_001_02_02",
+      "en": "Seize the heat, brother!",
+      "tr": "Sıcağa hükmet kardeşim!"
+    },
+    {
+      "label": "Event_S2_001_02_03",
+      "en": "{{4:1:01CD}}A real trial by fire, brother!",
+      "tr": "{{4:1:01CD}}Gerçek bir ateşle imtihan kardeşim!"
+    },
+    {
+      "label": "Event_S2_001_03_01",
+      "en": "{{4:1:09CD}}My soul is on FIRE...",
+      "tr": "{{4:1:09CD}}Ruhum ALEV ALDI..."
+    },
+    {
+      "label": "Event_S2_001_03_02",
+      "en": "Burning...soul...",
+      "tr": "Ruhum... yanıyor..."
+    },
+    {
+      "label": "Event_S2_001_03_03",
+      "en": "{{4:1:00CD}}Gonna get...burned out...",
+      "tr": "{{4:1:00CD}}Kül... olacağım..."
+    },
+    {
+      "label": "Event_S2_002_01_01",
+      "en": "{{3:1:0815}}{{0:2:7D00}}RAAAAARRRGGGGHHH!!{{0:4}}{{3:1:010A}}SO EPIC, BROTHER!!{{0:2:6400}}",
+      "tr": "{{3:1:0815}}{{0:2:7D00}}RAAAAARRRGGGGHHH!!{{0:4}}{{3:1:010A}}EFSANEVİYDİ KARDEŞİM!!{{0:2:6400}}"
+    },
+    {
+      "label": "Event_S2_002_02_01",
+      "en": "{{3:1:010A}}What a powerful display! What fire!\nThat was somethin' else, brother!",
+      "tr": "{{3:1:010A}}Ne güçlü bir gösteriydi! Ne ateşti ama!\nBambaşkaydın kardeşim!"
+    },
+    {
+      "label": "Event_S2_002_03_01",
+      "en": "{{3:1:0A2A}}Whoa! That's a {{0:3:0000}}shrine{{0:3:FFFF}}...or some such!\nIt really appeared, just like that!\n\n{{3:1:0101}}So the legend is true, brother!!",
+      "tr": "{{3:1:0A2A}}Vay canına! Bu bir {{0:3:0000}}tapınak{{0:3:FFFF}}... ya da öyle\nbir şey! Durup dururken ortaya çıktı!\n\n{{3:1:0101}}Demek efsane gerçekmiş kardeşim!!"
+    },
+    {
+      "label": "Event_S2_002_01_02",
+      "en": "{{3:1:080B}}{{0:2:7D00}}You won the {{0:3:0000}}contest of ultimate\nendurance{{0:3:FFFF}}, little man!{{0:4}}{{3:1:070A}}You're amazing!{{0:2:6400}}",
+      "tr": "{{3:1:080B}}{{0:2:7D00}}{{0:3:0000}}Nihai dayanıklılık yarışmasını{{0:3:FFFF}}\nkazandın ufaklık!{{0:4}}{{3:1:070A}}Muhteşemsin!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oh! It's the fourth Goron Blood Brother!\nThe one who somehow beat our famous\nGut Check Challenge!\nThis is our ancestral training ground,\nlittle man! We're smack in the middle\nof a {{0:3:0000}}contest of endurance{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oo! Dördüncü Goron Kan Kardeşi gelmiş!\nMeşhur Yürek Sınamamızdan alnının\nakıyla çıkan yiğit!\nBurası atalarımızdan kalma antrenman\nsahamız ufaklık! Şu an tam bir\n{{0:3:0000}}dayanıklılık yarışmasının{{0:3:FFFF}} ortasındayız!"
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}We're trainin' to become even manlier\nGoron men, brother! Right now we're\ncompetin' to see who can {{0:3:0000}}beat the heat{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Daha da mert Goron erkekleri olmak için\nçalışıyoruz kardeşim! Şu anda kimin\n{{0:3:0000}}sıcağa dayanacağını{{0:3:FFFF}} görmek için yarışıyoruz!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0610}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Of course, since ya beat the Gut Check\nChallenge, you'll wanna try this too.\n\nWe're Gorons, but we can't really stand\nthis extreme heat either...{{0:4}}That's why we came here to train!\nAfter this, we'll be able to handle the\nextra heat in Goron City, no problem.",
+      "tr": "{{3:1:0610}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Tabii Yürek Sınamasını geçtiğine göre\nbunu da denemek istersin.\n\nGoron'uz ama bu aşırı sıcağa biz de pek\ndayanamıyoruz...{{0:4}}O yüzden antrenman için buraya geldik!\nBundan sonra Goron Şehri'ndeki o fazladan\nsıcağa sorunsuz dayanabileceğiz."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oh! It's the fourth Goron Blood Brother!\nThe one who beat our famous Gut Check\nChallenge!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Oo! Dördüncü Goron Kan Kardeşi!\nMeşhur Yürek Sınamamızı geçen yiğit!"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hm? Ah! You're the little man who\nattempted the Gut Check Challenge!\n\nThis here is our ancestral training\nground, brother! We're havin' a\n{{0:3:0000}}contest of endurance{{0:3:FFFF}}!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hım? Ha! Sen Yürek Sınamasına girişen\no ufaklıksın!\n\nBurası atalarımızın antrenman sahası\nkardeşim! Bir {{0:3:0000}}dayanıklılık yarışması{{0:3:FFFF}}\ndüzenliyoruz!"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:080E}}{{0:2:7D00}}FEEL THE BURN, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}But does someone who abandoned the\nGut Check Challenge really stand a\nchance of {{0:3:0000}}beatin' the heat{{0:3:FFFF}}?!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}YANMAYI HİSSET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Ama Yürek Sınamasını yarıda bırakan\nbirinin {{0:3:0000}}sıcağı alt etme{{0:3:FFFF}} şansı var mı\ndersin?!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0612}}{{0:2:5000}}So sweaty...{{5:0}} Brother...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}You should train here before ya try to\ntake on the Gut Check Challenge.\n\nWe're Gorons, but we can't really stand\nthis extreme heat either...{{0:4}}That's why we came here to train!\nAfter this, we'll be able to handle the\nextreme heat in Goron City, no problem.",
+      "tr": "{{3:1:0612}}{{0:2:5000}}Çok terledim...{{5:0}} Kardeşim...{{0:2:6400}}{{0:2:7D00}}{{0:4}}{{0:2:6400}}Yürek Sınamasına girişmeden önce burada\nantrenman yapmalısın.\n\nGoron'uz ama bu aşırı sıcağa biz de pek\ndayanamıyoruz...{{0:4}}O yüzden antrenman için buraya geldik!\nBundan sonra Goron Şehri'ndeki aşırı\nsıcağa hiç zorlanmadan dayanabileceğiz."
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:080E}}{{0:2:7D00}}PUMP IT UP, BROTHER!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey! You're the little man who's tryin' to\nbeat the Gut Check Challenge and the\ncontest of endurance!",
+      "tr": "{{3:1:080E}}{{0:2:7D00}}KASLARA KUVVET, KARDEŞİM!{{0:4}}{{3:1:0201}}{{0:2:6400}}Hey! Sen hem Yürek Sınamasını hem de\ndayanıklılık yarışmasını geçmeye çalışan\no ufaklıksın!"
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:0806}}HUH?!{{5:1}} Is that heat-resistant gear ya\nhave there, brother?\n\nA real Goron man shouldn't have to rely\non wussy stuff like that!{{5:0}} Goron up and\ntake the challenge without any help!",
+      "tr": "{{3:1:0806}}NE?!{{5:1}} Üstündeki sıcağa dayanıklı teçhizat mı\nyoksa kardeşim?\n\nGerçek bir Goron erkeği böyle çıtkırıldım\nşeylere bel bağlamaz!{{5:0}} Goron gibi dik dur\nve yardımsız gir sınava!"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0900}}Wait...{{5:1}} How did this happen?!{{5:0}} When did\nya pull the ol' switcheroo and put on\nheat-resistant gear, brother?",
+      "tr": "{{3:1:0900}}Dur bir dakika...{{5:1}} Nasıl oldu bu?!{{5:0}} Ne ara\nel çabukluğuyla sıcağa dayanıklı teçhizat\ngiydin kardeşim?"
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:080C}}Our sacred {{0:3:0000}}contest of endurance{{0:3:FFFF}} is a test\nof grit, brother! {{5:0}}Use that heat-resistant\nnonsense, and you'll be disqualified!",
+      "tr": "{{3:1:080C}}Kutsal {{0:3:0000}}dayanıklılık yarışmamız{{0:3:FFFF}} bir yürek\nsınavıdır kardeşim! {{5:0}}Öyle sıcağa dayanıklı\nsaçmalıklar kullanırsan diskalifiye olursun!"
+    }
+  ]
+}

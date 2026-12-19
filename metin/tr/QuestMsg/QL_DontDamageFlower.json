@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_DontDamageFlower.msbt",
+  "entries": [
+    {
+      "label": "QL_DontDamageFlower_Name",
+      "en": "Watch Out for the Flowers",
+      "tr": "Çiçeklere Dikkat Et"
+    },
+    {
+      "label": "QL_DontDamageFlower_Desc",
+      "en": "Magda planted flowers all around the\nancient shrine.\n\nProceed with care so you {{0:3:0000}}don't damage the\nflowers{{0:3:FFFF}}.",
+      "tr": "Magda kadim tapınağın dört bir yanına\nçiçekler ekmiş.\n\n{{0:3:0000}}Çiçeklere zarar vermemek{{0:3:FFFF}} için dikkatle\nilerle."
+    },
+    {
+      "label": "QL_DontDamageFlower_Finish",
+      "en": "You reached the shrine amidst the flowers\nthat Magda had planted.\n\nTry not to step on any flowers from here on out!",
+      "tr": "Magda'nın ektiği çiçeklerin arasından geçip\ntapınağa ulaştın.\n\nBundan sonra da sakın hiçbir çiçeğe basma!"
+    }
+  ]
+}

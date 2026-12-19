@@ -1,0 +1,130 @@
+{
+  "file": "EventFlowMsg/Npc_King_Vagrant003.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Ahhh...{{5:1}} I enjoy gazing out at the world\nfrom here.{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ahh...{{5:1}} Buradan dünyayı seyretmeyi\npek severim.{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!{{1:4:EA03EB030001}}",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!{{1:4:EA03EB030001}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0002}}There are few things in life filled with\nas much mystery and wonder as the\nmoments before a sunrise...",
+      "tr": "{{3:1:0002}}Hayatta gün doğumundan önceki anlar\nkadar gizem ve hayranlık dolu pek az\nşey vardır..."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0002}}The fierce cold atop these mountains can\ntake quite a toll as the night sets in.",
+      "tr": "{{3:1:0002}}Gece çöktüğünde bu dağların tepesindeki\nsert ayaz insanı epey zorlayabilir."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0000}}Have you procured the treasure from\nthe shrine yet?{{5:1}} I'm old, you know.\nWho knows how much longer I can wait...",
+      "tr": "{{3:1:0000}}Tapınaktaki hazineyi henüz aldın mı?{{5:1}}\nYaşlıyım, bilirsin. Daha ne kadar\nbekleyebilirim kim bilir..."
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}Have you found the remaining shrines?",
+      "tr": "{{3:1:0000}}Kalan tapınakları buldun mu?"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{3:1:0701}}{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "1002",
+      "en": "B-b-breathtaking view...",
+      "tr": "N-n-nefes kesici manzara..."
+    },
+    {
+      "label": "1003",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Nagameru00",
+      "en": "{{3:1:0004}}This may be the best place to get a full\nview of the entire plateau.",
+      "tr": "{{3:1:0004}}Tüm platoyu baştan sona görmek için\nen iyi yer burası olabilir."
+    },
+    {
+      "label": "Nagameru01",
+      "en": "Use your {{0:3:0200}}scope{{0:3:FFFF}} to look for shrines.{{5:1}}\nWhen you locate one, place a pin\non your map as a marker.",
+      "tr": "Tapınakları aramak için {{0:3:0200}}dürbününü{{0:3:FFFF}}\nkullan.{{5:1}} Bir tane bulduğunda haritana\nişaret olarak bir iğne koy."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0001}}I look forward to seeing what type of\ntreasure you secure out there.",
+      "tr": "{{3:1:0001}}Orada nasıl bir hazine bulacağını\nmerakla bekliyorum."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0701}}{{4:1:08CD}}Oho ho!{{5:1}} If you still wish to acquire the\n{{0:3:0200}}paraglider{{0:3:FFFF}}, you must put in the effort.\nI will not simply give it away, you see.",
+      "tr": "{{3:1:0701}}{{4:1:08CD}}Ho ho ho!{{5:1}} Hala {{0:3:0200}}planörü{{0:3:FFFF}} istiyorsan\nbiraz çaba göstermelisin. Onu öylece\nveremem, anlarsın ya."
+    },
+    {
+      "label": "GoodBye04",
+      "en": "{{3:1:0517}}You did well to make it this far without\nthe proper clothing.\n\n{{4:1:07CD}}Please take this warm doublet as a\nreward for your tenacity.",
+      "tr": "{{3:1:0517}}Uygun kıyafetin olmadan buraya kadar\nçıkman büyük başarı.\n\n{{4:1:07CD}}Azminin ödülü olarak şu sıcak yeleği\nal lütfen."
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}Oho ho!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Ho ho ho!"
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:2:160043007500730074006F006D004C006100750067006800}}What a sight!",
+      "tr": "{{4:2:160043007500730074006F006D004C006100750067006800}}Ne manzara ama!"
+    },
+    {
+      "label": "NakedPlayer",
+      "en": "Aren't you...a bit chilly?",
+      "tr": "Biraz... üşümüyor musun?"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Easy there!",
+      "tr": "Sakin ol!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "What is this?!",
+      "tr": "Bu da ne?!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What is it?!",
+      "tr": "Nedir bu?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Huh?!",
+      "tr": "Ha?!"
+    },
+    {
+      "label": "TerrorEnemy",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorImpulse",
+      "en": "Whoa!",
+      "tr": "Vay!"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "Toasty...",
+      "tr": "Sıcakmış..."
+    },
+    {
+      "label": "ClearTerrorEnemy",
+      "en": "Hmm...",
+      "tr": "Hmm..."
+    }
+  ]
+}

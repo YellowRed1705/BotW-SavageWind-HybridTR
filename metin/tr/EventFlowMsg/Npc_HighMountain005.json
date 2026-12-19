@@ -1,0 +1,220 @@
+{
+  "file": "EventFlowMsg/Npc_HighMountain005.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near01",
+      "en": "The traveler...",
+      "tr": "Gezgin..."
+    },
+    {
+      "label": "0000",
+      "en": "What's wrong?",
+      "tr": "Bir sorun mu var?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0004",
+      "en": "Where did Teba go?",
+      "tr": "Teba nereye gitti?"
+    },
+    {
+      "label": "0005",
+      "en": "About Teba.",
+      "tr": "Teba hakkında."
+    },
+    {
+      "label": "0006",
+      "en": "About Revali.",
+      "tr": "Revali hakkında."
+    },
+    {
+      "label": "0007",
+      "en": "Where did he go?",
+      "tr": "Nereye gitti?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0606}}...Can I help you?{{1:4:000001000001}}",
+      "tr": "{{3:1:0606}}...Yardımcı olabilir miyim?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:060C}}Never mind.{{5:0}} Forget it.",
+      "tr": "{{3:1:060C}}Boş verin.{{5:0}} Unutun gitsin."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:060C}}Good-bye.",
+      "tr": "{{3:1:060C}}Hoşça kalın."
+    },
+    {
+      "label": "talk03",
+      "en": "{{4:1:02CD}}{{3:1:0601}}Forgive my intrusion,{{5:0}} but I overheard\nyou speaking with the {{0:3:0200}}elder{{0:3:FFFF}}.\n\nIt sounds like you intend to help my\nhusband, Teba, in the fight against\n{{0:3:0200}}Medoh{{0:3:FFFF}}.",
+      "tr": "{{4:1:02CD}}{{3:1:0601}}Araya girdiğim için bağışlayın{{5:0}} ama {{0:3:0200}}bilgeyle{{0:3:FFFF}}\nkonuştuğunuza kulak misafiri oldum.\n\nGörünüşe göre {{0:3:0200}}Medoh'ya{{0:3:FFFF}} karşı savaşta\nkocam Teba'ya yardım etmek niyetindesiniz."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Is there something else you wanted\nto ask?{{1:6:04000500060001000003}}",
+      "tr": "{{3:1:0000}}Sormak istediğiniz başka bir şey\nvar mı?{{1:6:04000500060001000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Please. Now is not a good time.",
+      "tr": "{{3:1:0000}}Lütfen. Şimdi hiç sırası değil."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:010B}}Teba told me everything...{{5:2}}\nAbout the {{0:3:0200}}Flight Range{{0:3:FFFF}}...\nThe fight with {{0:3:0200}}Medoh{{0:3:FFFF}}...\n{{3:1:0001}}And that {{0:3:0200}}Medoh{{0:3:FFFF}} being perched above\nthe village means that everything\nis back to normal.\nTo have my husband home safe and\nsound...{{5:2}} I cannot begin to express my\ngratitude.",
+      "tr": "{{3:1:010B}}Teba bana her şeyi anlattı...{{5:2}}\n{{0:3:0200}}Uçuş Alanı'nı{{0:3:FFFF}}...\n{{0:3:0200}}Medoh{{0:3:FFFF}} ile olan savaşı...\n{{3:1:0001}}{{0:3:0200}}Medoh'nun{{0:3:FFFF}} köyün tepesine tünemiş olması\nher şeyin normale döndüğü anlamına geliyor.\n\nKocamın sağ salim eve dönmesi...{{5:2}}\nMinnettarlığımı kelimelerle anlatamam."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}If the {{0:3:0200}}elder{{0:3:FFFF}} trusts you,{{5:0}} I will tell you\nwhat I can.{{1:6:04000500060001000003}}",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Bilge{{0:3:FFFF}} size güveniyorsa{{5:0}} bildiklerimi\nanlatırım.{{1:6:04000500060001000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Traveler...{{5:0}} Please help my husband,\nTeba...and our village.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Gezgin...{{5:0}} Lütfen kocam Teba'ya...\nve köyümüze yardım edin."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0006}}My husband is very...{{5:1}}impulsive.{{5:1}}\nOnce he gets an idea in his head,\nthere's no reasoning with him.\nWe tried to stop him from going off to\nfight {{0:3:0200}}Medoh{{0:3:FFFF}} on his own, but he refused\nto listen.\nThough I cannot feign surprise.{{5:2}} I did\nmarry a Rito warrior, after all.",
+      "tr": "{{3:1:0006}}Kocam çok...{{5:1}} fevridir.{{5:1}}\nKafasına bir şey koydu mu ona laf\nanlatmanın imkanı yoktur.\n{{0:3:0200}}Medoh{{0:3:FFFF}} ile tek başına savaşmaya gitmesine\nengel olmaya çalıştık ama dinlemedi.\n\nYine de şaşırmış gibi yapamam.{{5:2}}\nNe de olsa bir Rito savaşçısıyla evlendim."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Revali is the legendary Rito warrior.{{5:2}}\nAll the warriors here idolize him.\n\nMy husband is no exception—{{5:1}}he is\nalways talking about turning our son,{{5:0}}\nTulin,{{5:0}} into a warrior just like Revali.\nWhen they go and \"play\" together,{{5:1}} he is\nreally training him at the {{0:3:0000}}Flight Range{{0:3:FFFF}}.\n\n{{3:1:0900}}I have never wanted my sweet Tulin to \nbecome a warrior, myself...",
+      "tr": "{{3:1:0000}}Revali efsanevi bir Rito savaşçısıdır.{{5:2}}\nBuradaki tüm savaşçılar onu örnek alır.\n\nKocam da farklı değil;{{5:1}} oğlumuz Tulin'i{{5:0}}\nRevali gibi bir savaşçı yapmaktan{{5:0}} söz edip\nduruyor.\nBirlikte \"oynamaya\" gittiklerinde{{5:1}} aslında\nonu {{0:3:0000}}Uçuş Alanı'nda{{0:3:FFFF}} eğitiyor.\n\n{{3:1:0900}}Ben şahsen canım Tulin'imin savaşçı olmasını\nhiç istemedim..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:060C}}Sorry, I am on my way to bed.",
+      "tr": "{{3:1:060C}}Kusura bakmayın, yatmaya gidiyorum."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}Hello, {{0:3:0200}}Champion{{0:3:FFFF}} descendant.",
+      "tr": "{{3:1:0000}}Merhaba, {{0:3:0200}}Şampiyon'un{{0:3:FFFF}} torunu."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Good evening, {{0:3:0200}}Champion {{0:3:FFFF}}descendant.",
+      "tr": "{{3:1:0000}}İyi akşamlar, {{0:3:0200}}Şampiyon'un{{0:3:FFFF}} torunu."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0001}}Please...{{0:3:0200}}{{5:0}}{{0:3:FFFF}}help my husband, Teba.",
+      "tr": "{{3:1:0001}}Lütfen...{{0:3:0200}}{{5:0}}{{0:3:FFFF}}kocam Teba'ya yardım edin."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:010B}}You met my husband?{{5:2}}\nAhhh... That is a relief.",
+      "tr": "{{3:1:010B}}Kocamla görüştünüz mü?{{5:2}}\nAhhh... İçime su serpildi."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0012}}I'm happy just to hear that my husband\nis still alive. It isn't much, but please\ntake these as thanks.",
+      "tr": "{{3:1:0012}}Kocamın hayatta olduğunu duymak bile beni\nmutlu etti. Çok bir şey değil ama lütfen\nteşekkür olarak bunları kabul edin."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}My husband left them for me to use, but\nI do not want those in the house where\nTulin might play with them.",
+      "tr": "{{3:1:0000}}Kocam bunları kullanmam için bana bırakmıştı\nama Tulin'in oyun oynarken bulabileceği bir\nyerde tutmak istemiyorum."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Well...",
+      "tr": "{{3:1:0001}}Şey..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}If you take off from {{0:3:0200}}Revali's Landing{{0:3:FFFF}}, it's\na straight shot down to the {{0:3:0000}}Flight Range{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Revali'nin İniş Alanı'ndan{{0:3:FFFF}} havalanırsanız\ndosdoğru aşağıda {{0:3:0000}}Uçuş Alanı'na{{0:3:FFFF}} inersiniz."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}But to tell the truth, there is not much I\ncan do for you right now beyond telling\nyou where my husband went.{{1:10:070001CD}}",
+      "tr": "{{3:1:0001}}Doğrusunu isterseniz şu an kocamın nereye\ngittiğini söylemekten başka elimden gelen\nbir şey yok.{{1:10:070001CD}}"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0604}}Hello.",
+      "tr": "{{3:1:0604}}Merhaba."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0021}}{{0:2:5000}}Ahhhhh...{{5:0}} Hmm...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}Ahhhh...{{5:0}} Hımm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0021}}{{0:2:5000}}Zzz... Zzz...{{0:2:6400}}",
+      "tr": "{{3:1:0021}}{{0:2:5000}}Zzz... Zzz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0A16}}{{0:2:7D00}}Descendant!{{0:2:6400}}\n\n\nDescendant!{{5:0}} Are you all right?\n\n\n{{3:1:0900}}My apologies...{{5:2}}\nI fear I have said far too much...\n\n{{3:1:0000}}If there is anything you do not\nunderstand, please do not hesitate to\nask.",
+      "tr": "{{3:1:0A16}}{{0:2:7D00}}Varis!{{0:2:6400}}\n\n\nVaris!{{5:0}} İyi misiniz?\n\n\n{{3:1:0900}}Bağışlayın...{{5:2}}\nKorkarım gereğinden fazla konuştum...\n\n{{3:1:0000}}Anlamadığınız bir şey varsa lütfen\nsormaktan çekinmeyin."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0000}}Revali's Landing is a memorial\nfor the Rito Champion, Revali...\n\nSo named in the hope that none might\nforget the events of that horrible day...",
+      "tr": "{{3:1:0000}}Revali'nin İniş Alanı, Rito Şampiyonu\nRevali için yapılan bir anıttır...\n\nO korkunç günün olayları hiç unutulmasın\ndiye bu ad verilmiştir..."
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:060C}}I am on my way to bed.{{5:2}}\nWe can talk later...",
+      "tr": "{{3:1:060C}}Yatmaya gidiyorum.{{5:2}}\nSonra konuşabiliriz..."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0001}}If you need my husband, he took Tulin{{5:0}}\nto the {{0:3:0200}}Flight Range{{0:3:FFFF}}.\n\n{{3:1:0301}}Now that we are at peace again,{{5:0}} I would\nrather they stopped doing such\ndangerous training, but Teba insists.",
+      "tr": "{{3:1:0001}}Kocamı arıyorsanız Tulin'i{{5:0}} {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürdü.\n\n{{3:1:0301}}Huzura yeniden kavuşmuşken{{5:0}} bu kadar tehlikeli\neğitimleri bırakmalarını isterdim ama Teba\nısrar ediyor."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0001}}My husband took Tulin to the\n{{0:3:0200}}Flight Range{{0:3:FFFF}} again...",
+      "tr": "{{3:1:0001}}Kocam, Tulin'i yine {{0:3:0200}}Uçuş Alanı'na{{0:3:FFFF}}\ngötürdü..."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0001}}My husband headed to a place called\nthe {{0:3:0000}}Flight Range{{0:3:FFFF}}.\n\n{{3:1:0019}}It's in {{0:3:0200}}Dronoc's Pass {{0:3:FFFF}}at the base of \nthe {{0:3:0200}}Hebra Mountains{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Kocam, {{0:3:0000}}Uçuş Alanı{{0:3:FFFF}} denen bir yere\ngitti.\n\n{{3:1:0019}}{{0:3:0200}}Hebra Dağları'nın{{0:3:FFFF}} eteklerindeki\n{{0:3:0200}}Dronoc Geçidi'nde{{0:3:FFFF}} bulunuyor."
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0001}}It's a place where Rito warriors\nprepare for aerial combat...",
+      "tr": "{{3:1:0001}}Rito savaşçılarının hava muharebesine\nhazırlandıkları bir yerdir..."
+    },
+    {
+      "label": "talk42",
+      "en": "{{4:1:04CD}}{{3:1:0001}}I imagine he's gone there to gather\nweapons for another run at {{0:3:0200}}Medoh{{0:3:FFFF}}.\n\n{{3:1:0001}}As it happens, he made his way to the\n{{0:3:0000}}Flight Range {{0:3:FFFF}}on foot this time.",
+      "tr": "{{4:1:04CD}}{{3:1:0001}}Tahminimce {{0:3:0200}}Medoh'ya{{0:3:FFFF}} bir kez daha saldırmak\niçin silah toplamaya gitti.\n\n{{3:1:0001}}Bu sefer {{0:3:0000}}Uçuş Alanı'na{{0:3:FFFF}} yürüyerek\ngitmiş."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0301}}He keeps saying it's to help Tulin come\nof age as a warrior or something.{{5:2}}\nBut Tulin's still a fledgling...",
+      "tr": "{{3:1:0301}}Tulin'in bir savaşçı olarak rüştünü ispat\netmesi için olduğunu söyleyip duruyor.{{5:2}}\nOysa Tulin daha küçücük bir yavru..."
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0301}}I just...{{5:0}}do not want Tulin to lose his\ninnocence too early. He is such a sweet\nboy.",
+      "tr": "{{3:1:0301}}Ben sadece...{{5:0}} Tulin'in masumiyetini bu kadar\nerken yitirmesini istemiyorum. Öylesine tatlı\nbir çocuk ki."
+    }
+  ]
+}

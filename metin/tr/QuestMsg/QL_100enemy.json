@@ -1,0 +1,48 @@
+{
+  "file": "QuestMsg/QL_100enemy.msbt",
+  "entries": [
+    {
+      "label": "QL_100enemy_Name",
+      "en": "EX Trial of the Sword",
+      "tr": "EX Kılıç Sınavı"
+    },
+    {
+      "label": "QL_100enemy_Desc",
+      "en": "You heard a mysterious voice that mentioned\nsomething about a glorious trial...\n\nWhat could this trial be? The voice instructed\nyou to speak with the Great Deku Tree at\n{{0:3:0000}}Korok Forest{{0:3:FFFF}} to take on the challenge...",
+      "tr": "Görkemli bir sınavdan söz eden gizemli bir ses\nduydun...\n\nBu sınav ne olabilir? Ses, bu meydan okumaya\nkatılmak için {{0:3:0000}}Korok Ormanı'na{{0:3:FFFF}} gidip\nBüyük Deku Ağacı ile konuşmanı söyledi..."
+    },
+    {
+      "label": "QL_100enemy_ToDeku",
+      "en": "According to the Great Deku Tree,\nthe Master Sword's true splendor has yet\nto be awakened. To do so, you must\nconquer the Trial of the Sword. \n\nChallenge the Trial of the Sword by placing\nthe Master Sword in its pedestal.",
+      "tr": "Büyük Deku Ağacı'nın söylediğine göre,\nUsta Kılıcın gerçek ihtişamı henüz uyanmamış.\nBunu başarmak için Kılıç Sınavı'nı\naşmalısın.\n\nUsta Kılıcı kaidesine yerleştirerek\nKılıç Sınavı'na meydan oku."
+    },
+    {
+      "label": "QL_100enemy_Active",
+      "en": "You have overcome part of the Trial,\nallowing you to wield more of the\nMaster Sword's power.\n\nBut the Trial of the Sword has yet to be\ncompletely conquered... Continue the Trial\nto unlock the true splendor of the Master Sword!",
+      "tr": "Sınavın bir kısmını aşarak Usta Kılıcın\ngücünün daha fazlasına eriştin.\n\nAncak Kılıç Sınavı henüz tamamen\ntamamlanmadı... Usta Kılıcın gerçek ihtişamını\naçığa çıkarmak için sınava devam et!"
+    },
+    {
+      "label": "QL_100enemy_Active2",
+      "en": "You have overcome parts of the Trial,\nallowing you to wield even more of\nthe Master Sword's power.\n\nBut the Trial of the Sword continues...\nPersevere until you have unlocked the\ntrue splendor of the Master Sword!",
+      "tr": "Sınavın aşamalarını geçerek Usta Kılıcın\ngücünün çok daha fazlasına eriştin.\n\nAncak Kılıç Sınavı sürüyor... Usta Kılıcın\ngerçek ihtişamını tamamen uyandırana dek\nazimle devam et!"
+    },
+    {
+      "label": "QL_100enemy_Active3",
+      "en": "When you returned the Master Sword to its\npedestal, you were transported to a shrine\nin a strange place, and a mysterious voice\nspoke to you.\n\nThe voice said to overcome all obstacles using\nnone of the weapons or armor you have\ngathered so far. Succeed, and you will unlock\nthe true splendor of the Master Sword.",
+      "tr": "Usta Kılıcı kaidesine yerleştirdiğinde tuhaf\nbir diyardaki tapınağa ışınlandın ve gizemli\nbir ses sana seslendi.\n\nSes, şimdiye dek topladığın hiçbir silahı veya\nzırhı kullanmadan tüm engelleri aşmanı söyledi.\nBaşarırsan Usta Kılıcın gerçek ihtişamı\nortaya çıkacak."
+    },
+    {
+      "label": "QL_100enemy_Battle",
+      "en": ""
+    },
+    {
+      "label": "QL_100enemy_Retire",
+      "en": ""
+    },
+    {
+      "label": "QL_100enemy_Finish",
+      "en": "You conquered the merciless Trial of the Sword!\n\nYou now have the physical and mental strength\nnecessary to use the Master Sword to its\nfull potential.\n\nPrincess Zelda is no doubt quite happy\nwith your achievement.",
+      "tr": "Acımasız Kılıç Sınavı'nı fethettin!\n\nArtık Usta Kılıcı tüm potansiyeliyle\nkullanabilecek bedensel ve zihinsel güce\nsahipsin.\n\nPrenses Zelda bu başarından hiç kuşkusuz\nbüyük mutluluk duyacaktır."
+    }
+  ]
+}

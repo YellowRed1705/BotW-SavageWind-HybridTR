@@ -1,0 +1,145 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_008.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0B13}}Hmm?{{5:0}} Oh, did you want to hear my\nsong?{{1:4:000001000001}}",
+      "tr": "{{3:1:0B13}}Hım?{{5:0}} Ah, şarkımı mı dinlemek\nistiyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0000}}I happen to know a song about the\nancient hero. It was passed down to me\nby my teacher.{{5:0}} Do you care to hear it?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Kadim kahraman hakkında bir şarkı\nbiliyorum. Bana ustamdan miras kaldı.{{5:0}}\nDinlemek ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Let's hear it.",
+      "tr": "Dinleyelim."
+    },
+    {
+      "label": "0001",
+      "en": "Not right now.",
+      "tr": "Şimdi değil."
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0700}}Excellent!{{5:0}} Without further ado...",
+      "tr": "{{3:1:0700}}Harika!{{5:0}} Öyleyse lafı uzatmadan..."
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Thank you for listening.{{5:0}}\nPlease come back and hear it again\nsometime.",
+      "tr": "{{3:1:0000}}Dinlediğin için teşekkür ederim.{{5:0}}\nBaşka bir zaman yine gelip dinle lütfen."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0900}}I see...{{5:1}} Well, do let me know if you\nchange your mind.",
+      "tr": "{{3:1:0900}}Anlıyorum...{{5:1}} Fikrini değiştirirsen\nhaber ver lütfen."
+    },
+    {
+      "label": "Talk12",
+      "en": "{{3:1:0700}}We meet again!{{5:0}}\nIt's good to see you well.",
+      "tr": "{{3:1:0700}}Yine karşılaştık!{{5:0}}\nSeni iyi görmek ne güzel."
+    },
+    {
+      "label": "Talk13",
+      "en": "{{3:1:0702}}Greetings, traveler. {{5:0}}How about a song?",
+      "tr": "{{3:1:0702}}Selamlar, gezgin. {{5:0}}Bir şarkıya ne dersin?"
+    },
+    {
+      "label": "Talk15",
+      "en": "{{3:1:0A08}}Th-{{5:1}}that there...{{5:1}}on your hip!{{5:1}}{{0:4}}{{3:1:0300}}...{{5:1}}No, I'm sorry—{{5:1}}it's nothing.{{5:0}}\nI didn't mean to pry.{{1:4:050006000002}}",
+      "tr": "{{3:1:0A08}}Ş-{{5:1}}şu oradaki...{{5:1}} belindeki şey!{{5:1}}{{0:4}}{{3:1:0300}}...{{5:1}}Yok, özür dilerim,{{5:1}} bir şey değil.{{5:0}}\nMeraklılık etmek istemedim.{{1:4:050006000002}}"
+    },
+    {
+      "label": "0005",
+      "en": "Are you a...bird?",
+      "tr": "Sen bir... kuş musun?"
+    },
+    {
+      "label": "0006",
+      "en": "No worries.",
+      "tr": "Önemli değil."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0B06}}Have you...{{5:0}}never met a Rito before?{{5:2}} Odd.{{0:4}}{{3:1:0001}}My name is Kass.{{5:0}} As a bard, I spend my\ndays traveling this land in search of\nancient songs.",
+      "tr": "{{3:1:0B06}}Daha önce...{{5:0}} hiç Rito görmedin mi?{{5:2}}\nTuhaf.{{0:4}}{{3:1:0001}}Benim adım Kass.{{5:0}} Bir ozan olarak\ngünlerimi bu diyarı dolaşıp kadim\nşarkıların izini sürerek geçiriyorum."
+    },
+    {
+      "label": "Talk16",
+      "en": "{{3:1:0001}}Allow me to introduce myself.{{5:1}}\nMy name is Kass.{{5:0}} I'm a bard traveling\nthis land in search of ancient songs.",
+      "tr": "{{3:1:0001}}Kendimi tanıtayım.{{5:1}} Adım Kass.{{5:0}}\nKadim şarkıların peşinde bu diyarı\ndolaşan bir ozanım."
+    },
+    {
+      "label": "Talk14",
+      "en": "{{3:1:0501}}Have you heard of the {{0:3:0000}}ancient songs{{0:3:FFFF}}\nof Hyrule?{{1:4:020003000002}}",
+      "tr": "{{3:1:0501}}Hyrule'un {{0:3:0000}}kadim şarkılarını{{0:3:FFFF}}\nduymuş muydun?{{1:4:020003000002}}"
+    },
+    {
+      "label": "0002",
+      "en": "Ancient songs?",
+      "tr": "Kadim şarkılar mı?"
+    },
+    {
+      "label": "0003",
+      "en": "No...",
+      "tr": "Hayır..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0018}}Ancient songs—{{5:1}}songs that sing the \npraises of a hero who beat back the\nCalamity in an age past.",
+      "tr": "{{3:1:0018}}Kadim şarkılar...{{5:1}} Geçmiş bir çağda\nFelaket'i geri püskürten bir kahramanı\növen şarkılar."
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:0B01}}One of the more famous among them\nrecounts the events of 10,000 years ago.",
+      "tr": "{{3:1:0B01}}Aralarından en ünlülerinden biri,\non bin yıl önceki olayları anlatır."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0101}}I know a song about this place.",
+      "tr": "{{3:1:0101}}Burası hakkında bir şarkı biliyorum."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0001}}Would you like to hear the ancient verse\npassed down in this region?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Bu bölgede nesilden nesile aktarılan\nkadim kıtayı dinlemek ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:070B}}Ah, we meet again!{{5:0}}\nI'm glad to see you in one piece.\n\n{{3:1:0401}}We're actually very close to my\nhometown of Rito Village, and I must\nadmit I'm feeling incredibly homesick.{{5:1}}\n{{3:1:090D}}I had to leave my wife and children back\nin the village. I'm sure they're doing\njust fine...{{5:1}}\n{{3:1:0001}}But you see, I cannot go home until\nI fulfill my promise to my teacher.{{1:10:040001CD}}\n\n{{3:1:0B0D}}My promise to...{{5:2}}\nOn second thought, now is not the time.\n\nBut if I'm able to learn all of the ancient\nsongs...{{5:1}}I will tell you of my promise,\nback in my hometown.\n{{3:1:0013}}But listen to me blathering on.{{5:0}}\nI need to focus on my craft.",
+      "tr": "{{3:1:070B}}Ah, yine karşılaştık!{{5:0}}\nSeni sapasağlam gördüğüme sevindim.\n\n{{3:1:0401}}Aslında memleketim Rito Köyü'ne çok\nyakınız; itiraf etmeliyim ki içimi\nfena halde sıla özlemi sardı.{{5:1}}\n{{3:1:090D}}Eşimi ve çocuklarımı köyde bırakmak\nzorunda kaldım. Eminim iyilerdir...{{5:1}}\n\n{{3:1:0001}}Ama görüyorsun ya, ustama verdiğim\nsözü tutmadan eve dönemem.{{1:10:040001CD}}\n\n{{3:1:0B0D}}Verdiğim söz...{{5:2}}\nDüşündüm de şimdi sırası değil.\n\nAma bütün kadim şarkıları öğrenebilirsem...{{5:1}}\nmemleketimde sana bu sözümü anlatırım.\n\n{{3:1:0013}}Bana bak, yine çenem düştü.{{5:0}}\nSanatıma odaklanmam gerek."
+    },
+    {
+      "label": "0004",
+      "en": "Promise?",
+      "tr": "Ne sözü?"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa!",
+      "tr": "Hop!"
+    }
+  ]
+}

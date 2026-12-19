@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_021.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:070B}}I'm saved! Somehow, I've been saved!",
+      "tr": "{{3:1:070B}}Kurtuldum! Şükürler olsun kurtuldum!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:070B}}They say the journey is more important\nthan the destination...{{5:0}}but not if I get\nkilled along the way... Thank you.",
+      "tr": "{{3:1:070B}}Varış yerinden çok yolculuk önemlidir\nderler...{{5:0}} ama yolda ölürsem olmaz ki...\nTeşekkürler."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:070B}}Thanks to my faithful horsey, I was able\nto ride to safety!{{5:1}} I mean, I guess you\nhelped too. So...thank you?",
+      "tr": "{{3:1:070B}}Sadık atçığım sayesinde güvenliğe\nulaştım!{{5:1}} Yani senin de yardımın oldu\ntabii. Şey... teşekkürler?"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:070B}}You've saved me and my horse and/or\nhorses!{{5:2}} I won't forget what you did.",
+      "tr": "{{3:1:070B}}Beni ve atımı ya da atlarımı kurtardın!{{5:2}}\nYaptığını unutmayacağım."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:070B}}Thank you.{{5:0}} I thought today might be my\nlast, but thanks to you, it won't be.",
+      "tr": "{{3:1:070B}}Teşekkürler.{{5:0}} Bugün son günüm sanmıştım\nama sayende değilmiş."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0712}}When you're a kid, you hear tales about\nhow scary monsters are, but when you're\nan adult, you get to find out firsthand...",
+      "tr": "{{3:1:0712}}Çocukken canavarların ne kadar korkunç\nolduğunu masallarda dinlersin, büyüyünce\nde bizzat görürsün..."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:090C}}Ugh...{{5:0}} My everything hurts...{{5:1}} Monsters\nare a real pain in my everywhere.",
+      "tr": "{{3:1:090C}}Öf...{{5:0}} Her yerim ağrıyor...{{5:1}} Canavarlar\ntam baş belası."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:090C}}I'm too old for this nonsense.{{5:1}} Blasted\nmonsters,{{5:0}} and me rushing in without\na thought!",
+      "tr": "{{3:1:090C}}Bu saçmalık için fazla yaşlıyım.{{5:1}} Lanet\nolası canavarlar,{{5:0}} bir de benim\ndüşünmeden dalmam!"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:0320}}Hoo...{{5:0}} Phew!{{5:0}} *gasp*{{5:1}} I thought I was\ndone for!",
+      "tr": "{{3:1:0320}}Huu...{{5:0}} Oh!{{5:0}} *nefes nefese*{{5:1}} İşim bitti\nsandım!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}It looks like I'm stuck here...",
+      "tr": "{{3:1:032A}}Burada sıkıştım galiba..."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}This isn't worth risking my horsey's life...\nor mine!{{5:0}} I think I'd better run away now.",
+      "tr": "{{3:1:041F}}Atçığımın hayatını da kendi hayatımı da\nriske atmaya değmez!{{5:0}} En iyisi hemen\nkaçayım."
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}I know it's not much, but I'd like to\ngive you some kind of thanks.",
+      "tr": "{{3:1:010B}}Çok bir şey değil biliyorum ama sana\nteşekkür etmek istiyorum."
+    },
+    {
+      "label": "Near00",
+      "en": "My best horsey at my side.",
+      "tr": "Canım atçığım yanımda."
+    },
+    {
+      "label": "Near01",
+      "en": "My horse's belly is full...",
+      "tr": "Atımın karnı tok..."
+    },
+    {
+      "label": "Near02",
+      "en": "Need to buff my saddle...",
+      "tr": "Eyerimi parlatmam gerek..."
+    },
+    {
+      "label": "Near03",
+      "en": "Stargazin' with horsey...",
+      "tr": "Atçığımla yıldızları izliyoruz..."
+    },
+    {
+      "label": "Near04",
+      "en": "Rain's got horsey damp...",
+      "tr": "Yağmur atçığımı ıslattı..."
+    },
+    {
+      "label": "MSG_Futa_00",
+      "en": "{{3:1:0000}}I don't know much about much, but I\nknow a bunch about horsies.{{5:0}} So if you\nwanna hear about horsies, listen up.\nLike, when you catch a wild horsey, you\nshould take it to a stable.{{5:1}} Once you\nregister it, you'll get a saddle and bridle.",
+      "tr": "{{3:1:0000}}Çoğu şeyden pek anlamam ama atçıklardan\nçok iyi anlarım.{{5:0}} Atçıklar hakkında bir\nşeyler duymak istiyorsan dinle.\nMesela yabani bir atçık yakalayınca onu\nahıra götürmelisin.{{5:1}} Kaydettirdin mi\neyer ve dizgin de verirler."
+    },
+    {
+      "label": "MSG_Futa_00_1",
+      "en": "{{3:1:0000}}When you catch a wild horsey, you\nshould take it to a stable.{{5:1}} Once you\nregister it, you'll get a saddle and bridle.",
+      "tr": "{{3:1:0000}}Yabani bir atçık yakalayınca onu ahıra\ngötürmelisin.{{5:1}} Kaydettirdin mi eyer ve\ndizgin de verirler."
+    },
+    {
+      "label": "MSG_Futa_01",
+      "en": "{{3:1:0000}}We all know horsies are special...{{5:0}}but\nthey're not the only animals that'll let\npeople ride them.\nI wouldn't waste my time on anything\nbut a horse, but...{{5:0}}you look like the type\nof person who doesn't discriminate.",
+      "tr": "{{3:1:0000}}Atçıkların özel olduğunu hepimiz biliriz...{{5:0}}\nama insanların binmesine izin veren tek\nhayvan onlar değildir.\nBen attan başkasına vaktimi harcamam\nama...{{5:0}} sen pek ayrım yapmayan birine\nbenziyorsun."
+    },
+    {
+      "label": "MSG_Futa_01_1",
+      "en": "{{3:1:0000}}Horsies aren't the only animals you can\nride.{{5:2}} If you see an animal you think you\ncan ride, why not give it a shot?",
+      "tr": "{{3:1:0000}}Binebileceğin tek hayvan atçıklar değil.{{5:2}}\nBinebileceğini düşündüğün bir hayvan\ngörürsen şansını dene!"
+    },
+    {
+      "label": "MSG_Futa_02",
+      "en": "{{3:1:0000}}Are you ready for some top-secret\nhorse-based intel?{{5:1}} There's a food that\nhorses just love. It's...{{5:1}}carrots.{{5:1}}\nYeah, I suppose that does seem pretty\nobvious in retrospect.{{5:1}} By the way, you\ncan buy carrots in {{0:3:0200}}Kakariko Village{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Çok gizli bir at bilgisine hazır mısın?{{5:1}}\nAtların bayıldığı bir yiyecek var.\nO da...{{5:1}} havuç.{{5:1}}\nEvet, söyleyince bayağı bariz geldi\nkulağa.{{5:1}} Bu arada {{0:3:0200}}Kakariko Köyü'nde{{0:3:FFFF}}\nhavuç alabilirsin."
+    },
+    {
+      "label": "MSG_Futa_02_1",
+      "en": "{{3:1:0000}}Horses like carrots.\n\n\nSo maybe go buy some over in\n{{0:3:0200}}Kakariko Village{{0:3:FFFF}}{{5:0}} and try feeding\nthem to a horse.",
+      "tr": "{{3:1:0000}}Atlar havuç sever.\n\n\nO yüzden {{0:3:0200}}Kakariko Köyü'nden{{0:3:FFFF}}{{5:0}} biraz\nalıp bir ata vermeyi dene."
+    },
+    {
+      "label": "MSG_Futa_03",
+      "en": "{{3:1:0000}}Here's the truth, straight from the\nhorse's mouth:{{5:1}} the only thing I'm good\nfor is horses and horse facts.\nTake this, for instance: did you know that\nyou can shoot arrows from horseback?\n\nIt's a good option if you want to pop a\nfew shots off without any monsters\ngetting any swings in at you.",
+      "tr": "{{3:1:0000}}Bak, doğrudan kaynağından söylüyorum:{{5:1}}\ntek anladığım şey atlar ve at bilgileri.\n\nMesela at sırtında ok atabileceğini\nbiliyor muydun?\n\nCanavarlar sana vuramadan birkaç ok\nsallamak için harika bir yöntemdir."
+    },
+    {
+      "label": "MSG_Futa_03_1",
+      "en": "{{3:1:0000}}Try shooting your bow from horseback.{{5:2}}\nRun your horse around the monsters to\navoid their attacks while striking at them.",
+      "tr": "{{3:1:0000}}At sırtında ok atmayı dene.{{5:2}} Canavarların\netrafında at sürüp saldırılarından\nkaçınırken onları vurabilirsin."
+    },
+    {
+      "label": "MSG_Futa_04",
+      "en": "{{3:1:0000}}I don't mind talking, as long as you don't\nmind me talking about horses.{{5:0}} That's\nnot a problem, is it?\nBecause riding horses is so much fun.{{5:0}}\nDon't you just want to ride at a full\ngallop through every village you see?\nYou probably shouldn't do that, though.{{5:1}}\nIt's a bother to both the villagers and\nthe horse.",
+      "tr": "{{3:1:0000}}Atlardan konuşmama aldırmıyorsan\nsohbet etmekten çekinmem.{{5:0}} Sorun\ndeğil, değil mi?\nÇünkü ata binmek çok eğlenceli.{{5:0}}\nGördüğün her köyün içinden dörtnala\ngeçmek istemiyor musun?\nAma yapmasan iyi olur.{{5:1}} Hem köylüleri\nhem de atı rahatsız eder."
+    },
+    {
+      "label": "MSG_Futa_04_1",
+      "en": "{{3:1:0000}}Promise you won't ride your horse full\ntilt through villages.{{5:2}} Nothing worse than\nbeing a nuisance to people.",
+      "tr": "{{3:1:0000}}Köylerin içinden dörtnala geçmeyeceğine\nsöz ver.{{5:2}} İnsanları rahatsız etmekten\nkötü bir şey yoktur."
+    },
+    {
+      "label": "RetMSG_Futa_00",
+      "en": "{{3:1:0000}}I'm warning you, I only talk horse talk.\nNot, like, talking the way horses talk.\nI mean talking about horses.\nThere are several types of horses, for\ninstance. Fast ones.{{5:0}} Powerful ones.{{5:0}} Get\nto know what your horse is good at.",
+      "tr": "{{3:1:0000}}Uyarıyorum, ben sadece at muhabbeti\nyaparım. Yani at gibi kişnemem, atlar\nhakkında konuşurum.\nMesela farklı at türleri vardır. Hızlı\nolanlar.{{5:0}} Güçlü olanlar.{{5:0}} Atının neyde\niyi olduğunu öğren."
+    },
+    {
+      "label": "RetMSG_Futa_00_1",
+      "en": "{{3:1:0000}}There are all kinds of horses,{{5:2}} so get to\nknow yours, and find one that's suited\nto what you need.",
+      "tr": "{{3:1:0000}}Her türden at vardır,{{5:2}} o yüzden atını\ntanı ve ihtiyacına uygun olanı bul."
+    },
+    {
+      "label": "RetMSG_Futa_01",
+      "en": "{{3:1:001A}}♪White horsies, giants, and bony ones\ntoo.{{5:1}} They're out there for catchin', and\nthat's what you should do...♪\nYou like my song about the legendary\nhorses?{{5:1}} There's only one of each,{{5:0}} but I\ntook some liberties to make it musical...",
+      "tr": "{{3:1:001A}}♪Beyaz atlar, devler, bir de kemikliler.{{5:1}}\nDışarıda yakalanmayı beklerler...♪\n\nEfsanevi atlar hakkındaki şarkımı\nbeğendin mi?{{5:1}} Her birinden bir tane\nvar ama{{5:0}} kafiye olsun diye öyle dedim..."
+    },
+    {
+      "label": "RetMSG_Futa_01_1",
+      "en": "{{3:1:001A}}♪White horsies, giants, and bony ones\ntoo.{{5:1}} They're out there for catchin', and\nthat's what you should do...♪{{5:2}}\nThat's my slightly inaccurate but highly\nlyrical song about the legendary horses.{{5:2}}\nIt'll get stuck in your ear real good!",
+      "tr": "{{3:1:001A}}♪Beyaz atlar, devler, bir de kemikliler.{{5:1}}\nDışarıda yakalanmayı beklerler...♪{{5:2}}\nEfsanevi atlar hakkındaki biraz uydurma\nama pek ahenkli şarkım bu.{{5:2}} Dilinden\ndüşmeyecek!"
+    },
+    {
+      "label": "RetMSG_Futa_02",
+      "en": "{{3:1:0000}}So you want some information, do you?{{5:0}}\nWell, if you don't mind it bein' about\nhorses,{{5:0}} I'm your man!\nHorses get awful tired of runnin'.{{5:0}} You\ncan't just dig in your spurs all the time.\nUse your eyes to see how they're doing.",
+      "tr": "{{3:1:0000}}Bilgi mi istiyorsun?{{5:0}} Atlarla ilgili\nolmasına aldırmıyorsan{{5:0}} doğru\nadrestesin!\nAtlar koşmaktan çok yorulur.{{5:0}} Hep\nmahmuzlayıp duramazsın. Gözün üstünde\nolsun, durumuna bak."
+    },
+    {
+      "label": "RetMSG_Futa_02_1",
+      "en": "{{3:1:0000}}Horses can get tired after galloping for\na long time.{{5:2}} Take a moment to check in\nand see how your horsey's doing!",
+      "tr": "{{3:1:0000}}Atlar uzun süre dörtnala koşunca\nyorulur.{{5:2}} Arada bir atçığının durumunu\nkontrol et!"
+    },
+    {
+      "label": "RetMSG_Futa_03",
+      "en": "{{3:1:0000}}You want me to point out some local\nareas of interest? Sorry, but I only talk\nabout horses. All day, every day.\nAlthough...if you head east from here,\nyou'll find the ruins of the old horse\ntraining ground.\nIt's pretty important.{{5:0}} Shows up on maps\nand everything. Sounds like it's got a bit\nof a monster infestation goin' on now...",
+      "tr": "{{3:1:0000}}Buralarda gezilecek yerleri mi soruyorsun?\nKusura bakma ama ben sadece atlardan\nkonuşurum. Her gün, her saat.\nGerçi... buradan doğuya gidersen eski\nat eğitim alanının harabelerini\nbulursun.\nEpey önemli bir yerdir.{{5:0}} Haritalarda\nfalan çıkar. Ama şimdi canavarlar\nbasmış diyorlar..."
+    },
+    {
+      "label": "RetMSG_Futa_03_1",
+      "en": "{{3:1:0000}}If you head east from here, you'll find\nthe ruins of the old horse training\nground.\nSounds like it's got a bit of a monster\ninfestation goin' on now, though...",
+      "tr": "{{3:1:0000}}Buradan doğuya gidersen eski at eğitim\nalanının harabelerini bulursun.\n\nAma şimdi canavarlar basmış diyorlar..."
+    },
+    {
+      "label": "RetMSG_Futa_04",
+      "en": "{{3:1:0000}}You probably don't care for horsey facts,\nbut that's all I've got to offer, so hold\non to your...well, you know.\nThe secret to holding on to your horses,\nby the way, is to approach them quietly\nfrom behind and then hop on quick!\nOnce you're on, give 'em a little pet to\nlet them know you care.",
+      "tr": "{{3:1:0000}}Atçık bilgileri pek ilgini çekmiyordur\nama verebileceğim tek şey bu, o yüzden\nsıkı tutun.\nAt yakalamanın sırrı, arkalarından\nsessizce yaklaşıp hemen sırtlarına\natlamaktır!\nÜstüne çıktın mı biraz okşa da onu\nönemsediğini anlasın."
+    },
+    {
+      "label": "RetMSG_Futa_04_1",
+      "en": "{{3:1:0000}}The secret to catching horses is to\napproach them quietly from behind\nand then hop on quick!\nOnce you're on, give 'em a little pet to\nlet them know you care.",
+      "tr": "{{3:1:0000}}At yakalamanın sırrı, arkalarından\nsessizce yaklaşıp hemen sırtlarına\natlamaktır!\nÜstüne çıktın mı biraz okşa da onu\nönemsediğini anlasın."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0000}}I love horsies.{{5:0}}\n\n\nLove 'em more than people. People\nsmell funny and talk all the time,\nbut not horsies. Horsies just ride.",
+      "tr": "{{3:1:0000}}Atçıklara bayılırım.{{5:0}}\n\n\nİnsanlardan bile çok severim. İnsanlar\ntuhaf kokar, durmadan konuşur ama\natçıklar öyle değil. Sadece koşarlar."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0500}}I don't care much to go out on rainy\ndays.{{5:1}} Me and my horsey don't like\ngetting wet.",
+      "tr": "{{3:1:0500}}Yağmurlu günlerde pek dışarı çıkmam.{{5:1}}\nBen de atçığım da ıslanmayı sevmeyiz."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0500}}My horsey's feeling blue...{{5:1}} He gets a\nlittle sensitive on rainy days.",
+      "tr": "{{3:1:0500}}Atçığımın keyfi kaçık...{{5:1}} Yağmurlu\ngünlerde biraz hassaslaşır."
+    }
+  ]
+}

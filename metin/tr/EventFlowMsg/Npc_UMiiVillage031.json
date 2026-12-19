@@ -1,0 +1,560 @@
+{
+  "file": "EventFlowMsg/Npc_UMiiVillage031.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Yo!",
+      "tr": "Hop!"
+    },
+    {
+      "label": "near01",
+      "en": "Hoh!",
+      "tr": "Hah!"
+    },
+    {
+      "label": "near02",
+      "en": "Hmph!",
+      "tr": "Hıh!"
+    },
+    {
+      "label": "near03",
+      "en": "Yah!",
+      "tr": "Ya!"
+    },
+    {
+      "label": "near04",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0000",
+      "en": "Who are you again?",
+      "tr": "Sen kimdin?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "I remember!",
+      "tr": "Hatırladım!"
+    },
+    {
+      "label": "0003",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0004",
+      "en": "Good idea!",
+      "tr": "İyi fikir!"
+    },
+    {
+      "label": "0005",
+      "en": "What's wrong?",
+      "tr": "Sorun ne?"
+    },
+    {
+      "label": "0006",
+      "en": "Enough what?",
+      "tr": "Ne yetmiyor?"
+    },
+    {
+      "label": "0007",
+      "en": "I'll help out!",
+      "tr": "Yardım ederim!"
+    },
+    {
+      "label": "0008",
+      "en": "I don't mind!",
+      "tr": "Sorun değil!"
+    },
+    {
+      "label": "0009",
+      "en": "Uh-huh.",
+      "tr": "Hı-hı."
+    },
+    {
+      "label": "0012",
+      "en": "I brought them!",
+      "tr": "Getirdim!"
+    },
+    {
+      "label": "0013",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "0014",
+      "en": "Sure!",
+      "tr": "Tabii!"
+    },
+    {
+      "label": "0015",
+      "en": "Nope! Bye!",
+      "tr": "Yok! Güle güle!"
+    },
+    {
+      "label": "0016",
+      "en": "No way!!",
+      "tr": "Yok artık!!"
+    },
+    {
+      "label": "0017",
+      "en": "To who?",
+      "tr": "Kiminle?"
+    },
+    {
+      "label": "0018",
+      "en": "Congratulations!",
+      "tr": "Tebrikler!"
+    },
+    {
+      "label": "0019",
+      "en": "What a surprise!",
+      "tr": "Ne büyük sürpriz!"
+    },
+    {
+      "label": "0020",
+      "en": "Guests?",
+      "tr": "Davetliler mi?"
+    },
+    {
+      "label": "0021",
+      "en": "I see.",
+      "tr": "Anladım."
+    },
+    {
+      "label": "0022",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "label": "0023",
+      "en": "You're a cute couple!",
+      "tr": "Çok yakışıyorsunuz!"
+    },
+    {
+      "label": "0024",
+      "en": "Wait a second.",
+      "tr": "Bir saniye bekle."
+    },
+    {
+      "label": "0025",
+      "en": "Are you crying?",
+      "tr": "Ağlıyor musun?"
+    },
+    {
+      "label": "0026",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0027",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0091",
+      "en": "Where are they?",
+      "tr": "Neredeler?"
+    },
+    {
+      "label": "0092",
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    {
+      "label": "0094",
+      "en": "Physical strength?",
+      "tr": "Kaba kuvvet mi?"
+    },
+    {
+      "label": "0095",
+      "en": "Tailoring?",
+      "tr": "Terzilik mi?"
+    },
+    {
+      "label": "0096",
+      "en": "So a traveling trader?",
+      "tr": "Seyyar tüccar mı yani?"
+    },
+    {
+      "label": "0097",
+      "en": "Priest-like, huh...",
+      "tr": "Rahip gibi biri, ha..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0010}}Well, next is...{{1:10:090001CD}}",
+      "tr": "{{3:1:0010}}Pekala, sırada...{{1:10:090001CD}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}We meet again.{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Yine karşılaştık.{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}I'm one of the Bolson Construction\ncontractors.{{5:0}} The name's Hudson.{{1:4:020001000001}}",
+      "tr": "{{3:1:0000}}Bolson İnşaat ustalarından biriyim.{{5:0}}\nAdım Hudson.{{1:4:020001000001}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0009}}Me too.{{1:4:030001000001}}",
+      "tr": "{{3:1:0009}}Ben de memnun oldum.{{1:4:030001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Since I've been transferred here, I've\ndecided to build a village from scratch.\n\nEvery village needs a name, though.\nI think I'll call it...{{5:0}}{{0:3:0200}}Tarrey Town{{0:3:FFFF}}.{{1:4:040001000001}}",
+      "tr": "{{3:1:0000}}Buraya tayin edildiğimden beri sıfırdan bir\nköy inşa etmeye karar verdim.\n\nTabii her köyün bir isme ihtiyacı vardır.\nSanırım adını... {{5:0}}{{0:3:0200}}Tarrey Kasabası{{0:3:FFFF}} koyacağım.{{1:4:040001000001}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}However...{{1:4:050001000001}}",
+      "tr": "{{3:1:0001}}Ancak...{{1:4:050001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0010}}I built a house to store the village\nsupplies in,{{5:0}} but there just isn't enough...{{1:4:060001000001}}",
+      "tr": "{{3:1:0010}}Köy malzemelerini depolamak için bir ev\ninşa ettim{{5:0}} ama hiçbir şey yetmiyor...{{1:4:060001000001}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Enough anything...{{5:0}} People...\n{{5:0}}Money... {{5:0}}Stuff...{{1:4:070001000001}}",
+      "tr": "{{3:1:0000}}Hiçbir şey yetmiyor...{{5:0}} İnsan...\n{{5:0}}Para... {{5:0}}Malzeme...{{1:4:070001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}But why?{{5:0}} There's nothing in it\nfor you.{{1:4:080001000001}}",
+      "tr": "{{3:1:0000}}Ama neden?{{5:0}} Bundan senin hiçbir\nçıkarın yok ki.{{1:4:080001000001}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0012}}You're a lifesaver...",
+      "tr": "{{3:1:0012}}Hızır gibi yetiştin..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Well...{{5:0}}I suppose to get started, we'll\nneed houses for people to live in. We\ncan't invite them until we have homes.\nDo you think you can bring me\n{{0:3:0000}}10 bundles of wood{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Pekala... {{5:0}}Başlangıç olarak insanların\nyaşayacağı evlere ihtiyacımız olacak.\nEv olmadan kimseyi davet edemeyiz.\nBana {{0:3:0000}}10 demet odun{{0:3:FFFF}} getirebilir misin?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}If you bring me that, I can combine\nit with what I've already got and get\nstarted on new houses.",
+      "tr": "{{3:1:0000}}Onları getirirsen elimdekilerle birleştirip\nyeni evlerin inşasına başlayabilirim."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}Did you bring the {{0:3:0000}}10 bundles of wood{{0:3:FFFF}}?{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}10 demet odunu{{0:3:FFFF}} getirdin mi?{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}Excellent! Can I have them?{{1:4:0E000F000001}}",
+      "tr": "{{3:1:0000}}Harika! Alabilir miyim?{{1:4:0E000F000001}}"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Hurry up and bring me {{0:3:0000}}10 bundles of\nwood{{0:3:FFFF}}, will you? I want to get to building.",
+      "tr": "{{3:1:0000}}Elini çabuk tutup bana {{0:3:0000}}10 demet odun{{0:3:FFFF}}\ngetirir misin? İnşaata başlamak istiyorum."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}I haven't got enough supplies in the\nstorehouse to build houses yet.",
+      "tr": "{{3:1:0000}}Depoda henüz ev inşa etmeye yetecek\nkadar malzemem yok."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B00}}Yeah, if we're talking about {{0:3:0000}}brute\nphysical strength{{0:3:FFFF}}, and we are, a {{0:3:0000}}Goron{{0:3:FFFF}}\nwould be my first choice...",
+      "tr": "{{3:1:0B00}}Evet, {{0:3:0000}}saf kaba kuvvet{{0:3:FFFF}}ten bahsediyorsak\n-ki tam olarak ondan bahsediyoruz- ilk\ntercihim bir {{0:3:0000}}Goron{{0:3:FFFF}} olurdu..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}These boulders are driving me nuts.\nI want to move them out of the way so\nwe can develop the land underneath.\nIt'd really help me out if you could find\nsomeone with enough {{0:3:0000}}brute physical\nstrength {{0:3:FFFF}}to bust them apart.{{1:10:5E0001CD}}",
+      "tr": "{{3:1:0000}}Şu kaya parçaları beni çileden çıkarıyor.\nAltlarındaki araziyi değerlendirebilmek için\nonları yoldan kaldırmak istiyorum.\nOnları parçalayacak kadar {{0:3:0000}}saf kaba kuvvete{{0:3:FFFF}}\nsahip birini bulabilirsen bana büyük iyiliğin\ndokunur.{{1:10:5E0001CD}}"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Oh, and one last wrinkle...",
+      "tr": "{{3:1:0000}}Ha, bir de son bir pürüz var..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Yeah, in accordance with the official\n{{0:3:0200}}Bolson Construction{{0:3:FFFF}} policy, that\nsomeone's name must end in \"son.\"\nIf you run into anyone that fits with what\nI've said, send them here to\n{{0:3:0200}}Tarrey Town {{0:3:FFFF}}for me.",
+      "tr": "{{3:1:0000}}Evet, resmi {{0:3:0200}}Bolson İnşaat{{0:3:FFFF}} yönetmeliği\ngereğince o kişinin adının sonu \"son\" ile\nbitmeli.\nTarifime uyan birine rastlarsan benim için\nburaya, {{0:3:0200}}Tarrey Kasabası'na{{0:3:FFFF}} gönderiver."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}You sent some Gorons back here.{{5:0}}\nThat's perfect. The brute strength of a\nGoron is undeniable.\nThose boulders don't stand a chance\nagainst them... And with names like\nGreyson and Pelison, they'll fit right in.\nAlso, Pelison started selling the {{0:3:0200}}ore{{0:3:FFFF}}\nfound within the boulders.{{5:2}}\nYou should go say hello again.",
+      "tr": "{{3:1:0000}}Buraya iki Goron göndermişsin.{{5:0}}\nTam isabet oldu. Bir Goron'un kaba\nkuvveti tartışılmaz.\nO kayaların karşılarında hiç şansı yok...\nÜstelik Greyson ve Pelison gibi isimlerle\naramıza hemen uyum sağlayacaklar.\nAyrıca Pelison kayaların içinden çıkan\n{{0:3:0200}}cevherleri{{0:3:FFFF}} satmaya başladı.{{5:2}}\nGidip bir selam vermelisin."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}So before more people can move here,\nwe need homes for them to live in.{{5:2}}\nCan you bring me {{0:3:0000}}20 bundles of wood{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Buraya daha fazla insan taşınmadan önce\nyaşayacakları evler yapmamız lazım.{{5:2}}\nBana {{0:3:0000}}20 demet odun{{0:3:FFFF}} getirebilir misin?"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0000}}Did you bring the {{0:3:0000}}20 bundles of wood{{0:3:FFFF}}?{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}20 demet odunu{{0:3:FFFF}} getirdin mi?{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}Hurry up and bring me {{0:3:0000}}20 bundles of\nwood{{0:3:FFFF}}, will you? I want to get to building.",
+      "tr": "{{3:1:0000}}Elini çabuk tutup bana {{0:3:0000}}20 demet odun{{0:3:FFFF}}\ngetirir misin? İnşaata başlamak istiyorum."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B00}}If we're talking about {{0:3:0000}}tailoring{{0:3:FFFF}}...{{5:2}}\nthere could be someone among the\n{{0:3:0000}}Gerudo{{0:3:FFFF}} who's good at that.",
+      "tr": "{{3:1:0B00}}{{0:3:0000}}Terzilik{{0:3:FFFF}}ten bahsediyorsak...{{5:2}}\n{{0:3:0000}}Gerudo{{0:3:FFFF}} halkı arasında bu işte usta biri\nolabilir."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Working such long hours every day really\nwears on my clothes.\n\nCould you look for {{0:3:0000}}someone who's got a\ngift for tailoring{{0:3:FFFF}} for me?{{1:10:5F0001CD}}",
+      "tr": "{{3:1:0000}}Her gün uzun saatler boyunca çalışmak\nkıyafetlerimi fena yıpratıyor.\n\nBenim için {{0:3:0000}}terzilik yeteneği olan birini{{0:3:FFFF}}\narayabilir misin?{{1:10:5F0001CD}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Karson and President Bolson \njust arrived. I can only imagine how tired\nthey are from their long journey.\nWe should hold the ceremony on\nanother day.",
+      "tr": "{{3:1:0000}}Karson ve Başkan Bolson daha yeni\nvardılar. Uzun yolculuktan ne kadar\nyorulduklarını tahmin edebiliyorum.\nTöreni başka bir gün yapmalıyız."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0000}}You should take today to rest, too.\n\n\nIf you need a place to stay, talk to\nKapson.{{5:0}} He'll probably let you stay for\nfree.",
+      "tr": "{{3:1:0000}}Sen de bugünü dinlenerek geçirmelisin.\n\n\nKalacak bir yere ihtiyacın olursa Kapson ile\nkonuş.{{5:0}} Muhtemelen ücretsiz kalmana izin\nverir."
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0000}}Think of how tired the {{0:3:0200}}big boss {{0:3:FFFF}}and\nKarson must be.{{5:0}} Let's have the\nceremony on another day.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Büyük patron{{0:3:FFFF}} ve Karson kim bilir ne kadar\nyorgundur.{{5:0}} Töreni başka bir gün yapalım."
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0B00}}If we're looking for a people\ndevout enough to have a {{0:3:0000}}priest-like\nperson{{0:3:FFFF}}...{{5:0}}I'd suggest the {{0:3:0000}}Zora{{0:3:FFFF}}.",
+      "tr": "{{3:1:0B00}}Aralarından {{0:3:0000}}rahip gibi biri{{0:3:FFFF}} çıkacak kadar\ninançlı bir halk arıyorsak... {{5:0}}{{0:3:0000}}Zora{{0:3:FFFF}} halkını\nöneririm."
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0000}}You found someone from the Gerudo.\n{{5:0}}Thank you.\n\nShe was able to patch every last hole in\nmy work clothes before I could blink.\nShe's pretty...er, amazing!\nAnd since her name is Rhondson, I have\nno objections.\n\nI hear she's decided to continue putting\nher skills to use by opening a {{0:3:0200}}clothing\nshop{{0:3:FFFF}}.{{5:0}} You should stop by and say hello.",
+      "tr": "{{3:1:0000}}Gerudo halkından birini bulmuşsun.\n{{5:0}}Teşekkür ederim.\n\nGöz açıp kapayıncaya dek iş kıyafetlerimdeki\ntüm sökükleri yamadı.\nKendisi bayağı... şey, harika biri!\nAdı da Rhondson olduğu için hiçbir\nitirazım yok.\n\nDuyduğuma göre yeteneklerini değerlendirmeye\ndevam etmek için bir {{0:3:0200}}giyim dükkanı{{0:3:FFFF}} açmaya\nkarar vermiş.{{5:0}} Uğrayıp bir selam vermelisin."
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0000}}So before more people can move here,\nwe need more homes for them to live in.{{5:2}}\nCan you bring me {{0:3:0000}}30 bundles of wood{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Buraya daha fazla insan taşınmadan önce\nyaşayacakları yeni evler yapmamız lazım.{{5:2}}\nBana {{0:3:0000}}30 demet odun{{0:3:FFFF}} getirebilir misin?"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0000}}{{3:1:0000}}Did you bring the {{0:3:0000}}30 bundles of wood{{0:3:FFFF}}?{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0000}}{{3:1:0000}}{{0:3:0000}}30 demet odunu{{0:3:FFFF}} getirdin mi?{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0000}}Hurry up and bring me {{0:3:0000}}30 bundles of\nwood{{0:3:FFFF}}, will you? I want to get to building.",
+      "tr": "{{3:1:0000}}Elini çabuk tutup bana {{0:3:0000}}30 demet odun{{0:3:FFFF}}\ngetirir misin? İnşaata başlamak istiyorum."
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0B00}}Oh, that's a good thought...{{5:0}}\n{{0:3:0000}}Rito{{0:3:FFFF}} can fly around{{5:0}}, so they should be\nable to retrieve and deliver supplies.",
+      "tr": "{{3:1:0B00}}Aa, bak bu iyi fikir...{{5:0}}\n{{0:3:0000}}Rito{{0:3:FFFF}} halkı uçabildiği için{{5:0}} malzeme toplayıp\nteslimat yapabilirler."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0000}}It's finally starting to look like a town\naround here.{{5:0}} Which is exactly why we\nneed to set up some distribution.\nI'd like to get a general store up and\nrunning, but there's no one with the\nconnections and qualifications to run it.\nDo you think you could keep an eye out\nfor someone who knows about\n{{0:3:0000}}distribution{{0:3:FFFF}} and {{0:3:0000}}can run a general store{{0:3:FFFF}}?{{1:10:600001CD}}",
+      "tr": "{{3:1:0000}}Burası nihayet gerçek bir kasabaya\nbenzemeye başladı.{{5:0}} Tam da bu yüzden bir\ntedarik ağı kurmamız gerekiyor.\nBir bakkal açmak istiyorum ama onu\nişletecek bağlantılara ve niteliklere sahip\nkimse yok.\n{{0:3:0000}}Tedarik işlerinden{{0:3:FFFF}} anlayan ve {{0:3:0000}}bakkal\nişletebilecek{{0:3:FFFF}} birine göz kulak olabilir misin?{{1:10:600001CD}}"
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0000}}Good luck! You'll need it... This seems\nlike a real long shot.",
+      "tr": "{{3:1:0000}}Bol şans! İhtiyacın olacak... Bu seferki\nepey düşük bir ihtimal gibi görünüyor."
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0000}}Thank you.",
+      "tr": "{{3:1:0000}}Teşekkür ederim."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0000}}You managed to find a Rito and bring him\nback here. Thank you.\n\nHe wasted no time getting a general\nstore up and running—apparently his\nfamily runs one too.\nAnd with a name like Fyson,\nhe'll fit right in!\n\nHe's selling things that he's picked up\nwhile flying around. {{5:2}}You should really go\ncheck out the store.",
+      "tr": "{{3:1:0000}}Bir Rito bulup buraya getirmeyi başarmışsın.\nTeşekkür ederim.\n\nHiç vakit kaybetmeden bakkalı açıp işleri\nyoluna koydu; meğer ailesi de dükkan işletiyormuş.\n\nÜstelik Fyson gibi bir isimle aramıza tam\nuyacak!\n\nUçarken topladığı eşyaları satıyor.{{5:2}} Gidip\ndükkana mutlaka bir göz atmalısın."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0000}}So before we can call more people here,\nwe need even more homes for them.{{5:2}}\nCan you bring me {{0:3:0000}}50 bundles of wood{{0:3:FFFF}}?",
+      "tr": "{{3:1:0000}}Buraya daha fazla insan çağırmadan önce\nonlar için daha çok eve ihtiyacımız var.{{5:2}}\nBana {{0:3:0000}}50 demet odun{{0:3:FFFF}} getirebilir misin?"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0000}}Did you bring the {{0:3:0000}}50 bundles of wood{{0:3:FFFF}}?{{1:4:0C000D000001}}",
+      "tr": "{{3:1:0000}}{{0:3:0000}}50 demet odunu{{0:3:FFFF}} getirdin mi?{{1:4:0C000D000001}}"
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0000}}Hurry up and bring me {{0:3:0000}}50 bundles of\nwood{{0:3:FFFF}}, will you? I want to get to building.",
+      "tr": "{{3:1:0000}}Elini çabuk tutup bana {{0:3:0000}}50 demet odun{{0:3:FFFF}}\ngetirir misin? İnşaata başlamak istiyorum."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0000}}I actually wanted to talk about something\na little personal...{{1:10:050001CD}}",
+      "tr": "{{3:1:0000}}Aslında biraz kişisel bir konu hakkında\nkonuşmak istiyordum...{{1:10:050001CD}}"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0000}}Oh, not that kind of personal.\nActually, I got engaged.{{1:4:100012000002}}",
+      "tr": "{{3:1:0000}}Yok, öyle bir mesele değil.\nAslında ben nişanlandım.{{1:4:100012000002}}"
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0000}}It's true.{{1:10:110001CD}}",
+      "tr": "{{3:1:0000}}Gerçekten doğru.{{1:10:110001CD}}"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0000}}To Rhondson.{{1:4:170013000002}}",
+      "tr": "{{3:1:0000}}Rhondson ile.{{1:4:170013000002}}"
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0000}}Thank you.{{1:10:110001CD}}",
+      "tr": "{{3:1:0000}}Teşekkür ederim.{{1:10:110001CD}}"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0000}}You say that, but for some reason, I\nthink you mean the opposite...",
+      "tr": "{{3:1:0000}}Öyle diyorsun ama nedense içimden bir ses\ntam tersini kastettiğini söylüyor..."
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0000}}Anyway, we want to have a little\nceremony to celebrate, but we need\nsomeone priest-like to officiate.\nCould you look for someone {{0:3:0000}}priest-like{{0:3:FFFF}}\nfor us?{{1:10:610001CD}}",
+      "tr": "{{3:1:0000}}Her neyse, bunu kutlamak için küçük bir\ntören yapmak istiyoruz ama nikahı kıyacak\nrahip gibi birine ihtiyacımız var.\nBizim için {{0:3:0000}}rahip gibi{{0:3:FFFF}} birini arayabilir\nmisin?{{1:10:610001CD}}"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0000}}Now Rhondson and I can be married!",
+      "tr": "{{3:1:0000}}Artık Rhondson ile evlenebiliriz!"
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0000}}You found a Zora?{{5:0}} Thank you...really.\n\n\nHe and I talked earlier, {{5:0}}and he said that\nhe literally was a priest before he retired.\nYou can't get more priest-like than that.\nAnd his name is Kapson, so I have no\nobjections there.\n\nIt really is amazing that you were able to\nfind someone priest-like who also had\nan acceptable name...",
+      "tr": "{{3:1:0000}}Bir Zora mı buldun?{{5:0}} Teşekkür ederim... gerçekten.\n\n\nAz önce kendisiyle konuştuk,{{5:0}} emekli olmadan\nönce kelimenin tam anlamıyla bir rahip olduğunu\nsöyledi. Bundan daha uygunu olamazdı.\nAdı da Kapson, o açıdan da hiçbir itirazım\nyok.\n\nHem rahip olan hem de kurallara uygun bir\nisim taşıyan birini bulabilmen gerçekten\ninanılmaz..."
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0000}}Of course, we'll have to invite guests in\norder to hold a ceremony...{{1:4:140001000001}}",
+      "tr": "{{3:1:0000}}Tabii tören düzenlemek için misafirleri de\ndavet etmemiz gerekecek...{{1:4:140001000001}}"
+    },
+    {
+      "label": "talk53",
+      "en": "{{3:1:0000}}Well, I'm talking about my boss, Bolson,\nand my subordinate, Karson.{{1:4:150001000001}}",
+      "tr": "{{3:1:0000}}Şey, patronum Bolson ve çırağım\nKarson'dan bahsediyorum.{{1:4:150001000001}}"
+    },
+    {
+      "label": "talk54",
+      "en": "{{3:1:0000}}However, I've got to prepare for the\nceremony, so my hands are full...{{5:0}}\nCould you invite them for me?{{1:4:5B0016000001}}",
+      "tr": "{{3:1:0000}}Gelgelelim tören hazırlıkları yüzünden\nbaşımı kaşıyacak vaktim yok...{{5:0}}\nOnları benim yerime davet edebilir misin?{{1:4:5B0016000001}}"
+    },
+    {
+      "label": "talk55",
+      "en": "{{3:1:0000}}Excellent. I'm counting on you.",
+      "tr": "{{3:1:0000}}Harika. Sana güveniyorum."
+    },
+    {
+      "label": "talk56",
+      "en": "{{3:1:0000}}Once Karson and the boss Bolson get\nhere,{{5:0}} we can start the ceremony.\n\nThey're probably still in Hateno Village.{{5:2}}\nCan you invite them for me?",
+      "tr": "{{3:1:0000}}Karson ve patron Bolson buraya vardığında{{5:0}}\ntörene başlayabiliriz.\n\nMuhtemelen hala Hateno Köyü'ndelerdir.{{5:2}}\nOnları benim yerime davet edebilir misin?"
+    },
+    {
+      "label": "talk57",
+      "en": "{{3:1:0000}}You extended my invitation for me.{{5:0}}\nThank you.",
+      "tr": "{{3:1:0000}}Davetimi kendilerine iletmişsin.{{5:0}}\nTeşekkür ederim."
+    },
+    {
+      "label": "talk58",
+      "en": "{{3:1:0000}}Now then, Karson and the boss Bolson\nare waiting for things to begin...\n\nShall we start the ceremony?{{1:4:160018000001}}",
+      "tr": "{{3:1:0000}}Pekala, Karson ve patron Bolson törenin\nbaşlamasını bekliyor...\n\nTöreni başlatalım mı?{{1:4:160018000001}}"
+    },
+    {
+      "label": "talk59",
+      "en": "{{3:1:0000}}I understand...{{5:0}} This is an exciting event\nfor me too. When you've collected\nyourself, come talk to me.",
+      "tr": "{{3:1:0000}}Anlıyorum...{{5:0}} Benim için de çok heyecan\nverici bir an. Kendini hazır hissettiğinde\ngelip benimle konuş."
+    },
+    {
+      "label": "talk60",
+      "en": "{{3:1:0000}}Understood.\n\n\nThen let's join the gathering.",
+      "tr": "{{3:1:0000}}Anlaşıldı.\n\n\nÖyleyse kalabalığa katılalım."
+    },
+    {
+      "label": "talk79",
+      "en": "{{3:1:0000}}All right. {{5:2}}This is for you.",
+      "tr": "{{3:1:0000}}Pekala. {{5:2}}Bu senin için."
+    },
+    {
+      "label": "talk80",
+      "en": "{{3:1:0000}}Thank you for attending the ceremony.{{5:2}}\n...{{0:2:5000}}*sniff*{{0:2:6400}}{{1:4:190012000002}}",
+      "tr": "{{3:1:0000}}Törene katıldığın için teşekkür ederim.{{5:2}}\n...{{0:2:5000}}*burnunu çeker*{{0:2:6400}}{{1:4:190012000002}}"
+    },
+    {
+      "label": "talk81",
+      "en": "{{3:1:0000}}What? No. Just something in my eye...",
+      "tr": "{{3:1:0000}}Ne? Hayır. Gözüme bir şey kaçtı sadece..."
+    },
+    {
+      "label": "talk82",
+      "en": "{{3:1:0000}}And now {{0:3:0200}}Tarrey Town{{0:3:FFFF}}{{5:0}} looks like a real\ntown at long last.\n\nThis was all possible because of you. {{5:0}}\nI can't thank you enough for all the hard\nwork you did.",
+      "tr": "{{3:1:0000}}İşte sonunda {{0:3:0200}}Tarrey Kasabası{{0:3:FFFF}}{{5:0}} gerçek\nbir kasabaya benzedi.\n\nBunların hepsi senin sayende mümkün oldu.{{5:0}}\nVerdiğin bunca emek için sana ne kadar\nteşekkür etsem az."
+    },
+    {
+      "label": "talk83",
+      "en": "{{3:1:0000}}These were found inside the boulders we\nsmashed when we were clearing land.\n\nRhondson and I have no use for them.{{5:2}}\nYou can take them.",
+      "tr": "{{3:1:0000}}Bunlar araziyi açarken parçaladığımız\nkayaların içinden çıktı.\n\nRhondson ile benim işimize yaramaz.{{5:2}}\nSen alabilirsin."
+    },
+    {
+      "label": "talk84",
+      "en": "{{3:1:0000}}Well, I want to give them to you,{{5:0}} but it\nlooks like you haven't got room\nfor {{0:3:0000}}three{{0:3:FFFF}} {{0:3:0200}}diamonds{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Şey, bunları sana vermek istiyorum{{5:0}} ama\ngörünüşe göre çantanda {{0:3:0000}}üç{{0:3:FFFF}} {{0:3:0200}}elmas{{0:3:FFFF}} için\nyer yok."
+    },
+    {
+      "label": "talk85",
+      "en": "{{3:1:0000}}It's you.",
+      "tr": "{{3:1:0000}}Demek sensin."
+    },
+    {
+      "label": "talk86",
+      "en": "{{3:1:0004}}Hey.",
+      "tr": "{{3:1:0004}}Selam."
+    },
+    {
+      "label": "talk87",
+      "en": "{{3:1:0000}}Rhondson and I are very happy to live\nhere now.\n\n{{3:1:0B00}}So... Isn't there something important\nyou should be doing?{{1:4:1A001B000001}}",
+      "tr": "{{3:1:0000}}Rhondson ile burada yaşadığımız için\nçok mutluyuz.\n\n{{3:1:0B00}}Peki ya sen... Yapman gereken önemli bir\niş yok mu?{{1:4:1A001B000001}}"
+    },
+    {
+      "label": "talk88",
+      "en": "{{3:1:0000}}Then get to it.\n\n\nYou've traveled the world helping folks,\nbut there's more that need helping.{{5:2}} You\ndon't have the luxury of tarrying here.",
+      "tr": "{{3:1:0000}}Öyleyse koyul işe.\n\n\nDünyayı dolaşıp insanlara yardım ettin,\nama hala yardıma muhtaç başkaları var.{{5:2}}\nBurada oyalanma lüksün yok."
+    },
+    {
+      "label": "talk89",
+      "en": "{{3:1:0000}}I see...{{5:2}} In that case, stay as long as you\nlike, OK?",
+      "tr": "{{3:1:0000}}Anlıyorum...{{5:2}} O halde dilediğin kadar\nkalabilirsin, tamam mı?"
+    },
+    {
+      "label": "talk90",
+      "en": "{{3:1:0013}}Oh.",
+      "tr": "{{3:1:0013}}Ha."
+    },
+    {
+      "label": "talk91",
+      "en": "{{3:1:0004}}Hello.",
+      "tr": "{{3:1:0004}}Merhaba."
+    },
+    {
+      "label": "talk95",
+      "en": "{{3:1:0013}}You know where they are. The {{0:3:0200}}boss{{0:3:FFFF}} and\nKarson{{5:0}} are in Hateno Village, right?{{1:10:150001CD}}",
+      "tr": "{{3:1:0013}}Nerede olduklarını biliyorsun. {{0:3:0200}}Patron{{0:3:FFFF}} ve\nKarson{{5:0}} Hateno Köyü'ndeler, değil mi?{{1:10:150001CD}}"
+    }
+  ]
+}

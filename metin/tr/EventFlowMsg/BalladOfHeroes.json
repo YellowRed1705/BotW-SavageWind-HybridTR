@@ -1,0 +1,235 @@
+{
+  "file": "EventFlowMsg/BalladOfHeroes.msbt",
+  "entries": [
+    {
+      "label": "Obj_BlowSword_010",
+      "en": "Your weapon stash is full...",
+      "tr": "Silah çantan dolu..."
+    },
+    {
+      "label": "0000",
+      "en": "Yes, please!",
+      "tr": "Evet, lütfen!"
+    },
+    {
+      "label": "0001",
+      "en": "Not now.",
+      "tr": "Şimdi değil."
+    },
+    {
+      "label": "Npc_Musician_AoC_One_Near_01",
+      "en": "Rumble, rumble...",
+      "tr": "Gürül, gürül..."
+    },
+    {
+      "label": "Npc_Musician_AoC_One_Near_02",
+      "en": "What a doleful sky...",
+      "tr": "Ne kasvetli bir gökyüzü..."
+    },
+    {
+      "label": "Npc_Musician_AoC_One_000",
+      "en": "{{3:1:0B06}}Hm?{{5:1}} How unexpected to see a traveler\non this solitary plateau.",
+      "tr": "{{3:1:0B06}}Hım?{{5:1}} Bu ıssız platoda bir gezgine\nrastlamak ne beklenmedik."
+    },
+    {
+      "label": "Npc_Musician_AoC_One_012",
+      "en": "{{3:1:060B}}Ah, we meet again!{{5:1}} Hm?{{5:1}} Not to be rude,\nbut you don't look so well.",
+      "tr": "{{3:1:060B}}Ah, yine karşılaştık!{{5:1}} Hım?{{5:1}} Kusura\nbakma ama pek iyi görünmüyorsun."
+    },
+    {
+      "label": "Npc_Musician_AoC_One_011",
+      "en": "{{3:1:0B01}}Much like this plateau,{{5:1}} you're looking\na mite dreary.{{5:1}}\n\n{{3:1:030C}}Oh... I apologize. Perhaps it was not my\nplace to say as much.{{5:0}} I understand\nmore than most the burden of travel.\n{{3:1:0001}}As for me, I came to this spot to pursue\nan {{0:3:0200}}ancient song{{0:3:FFFF}} about a hero at this\nvery plateau.",
+      "tr": "{{3:1:0B01}}Tıpkı bu plato gibi{{5:1}} sen de biraz\nkasvetli görünüyorsun.{{5:1}}\n\n{{3:1:030C}}Ah... Özür dilerim. Bunu söylemek bana\ndüşmezdi.{{5:0}} Yolculuğun ağırlığını\nherkesten iyi bilirim.\n{{3:1:0001}}Bana gelince, tam da bu platodaki bir\nkahramanı anlatan {{0:3:0200}}kadim bir şarkının{{0:3:FFFF}}\nizini sürmek için buraya geldim."
+    },
+    {
+      "label": "Npc_Musician_AoC_One_010",
+      "en": "{{3:1:0101}}Oddly enough, I happen to know of an\n{{0:3:0200}}ancient song{{0:3:FFFF}} about a brave hero...{{5:1}}\non this very plateau.",
+      "tr": "{{3:1:0101}}Ne garip tesadüf, tam da bu platodaki\ncesur bir kahramanı anlatan {{0:3:0200}}kadim bir\nşarkı{{0:3:FFFF}} biliyorum...{{5:1}}"
+    },
+    {
+      "label": "Npc_Musician_AoC_One_020",
+      "en": "{{3:1:0002}}I can't shake the feeling that we were\ndestined to meet here.\n\nIn any case, would you like to\nhear my song?{{1:4:000001000001}}",
+      "tr": "{{3:1:0002}}Burada karşılaşmamızın kaderimizde\nyazılı olduğu hissinden kurtulamıyorum.\n\nNeyse, şarkımı dinlemek ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Musician_AoC_Individual_020",
+      "en": "{{3:1:0001}}Would you like to hear {{0:3:0200}}a verse about\nthe Champion{{0:3:FFFF}} challenging the trial?{{1:4:000001000001}}",
+      "tr": "{{3:1:0001}}Sınava meydan okuyan {{0:3:0200}}Şampiyon hakkında\nbir kıta{{0:3:FFFF}} dinlemek ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_Musician_AoC_Individual_021",
+      "en": "{{3:1:0001}}How did you like it? Did it help you\nvisualize the Champion's bravery?",
+      "tr": "{{3:1:0001}}Nasıl buldun? Şampiyon'un cesaretini\ngözünde canlandırmana yardımcı oldu mu?"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_010",
+      "en": "{{3:1:0601}}{{4:2:22005100750065007300740069006F006E004E006F0072006D0061006C005F0030003100}}Oh? {{5:1}}My, my.\n\n\nFor some, the best part of traveling alone\nis the freedom to get lost in thought\nwith only the wind to distract you.",
+      "tr": "{{3:1:0601}}{{4:2:22005100750065007300740069006F006E004E006F0072006D0061006C005F0030003100}}Ah? {{5:1}}Vay canına.\n\n\nBazıları için yalnız yolculuk etmenin\nen güzel yanı, yalnızca rüzgarın eşliğinde\ndüşüncelere dalma özgürlüğüdür."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_020",
+      "en": "{{3:1:0600}}Perhaps meeting you here was\nno coincidence.\n\nThis is a perfect spot for you to get lost\nin your thoughts, as well as a perfect\nspot for me to write a song.",
+      "tr": "{{3:1:0600}}Burada karşılaşmamız belki de\ntesadüf değildir.\n\nSenin düşüncelere dalman için ne kadar\ngüzelse, benim de şarkı yazmam için\no kadar kusursuz bir yer."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_030",
+      "en": "{{3:1:0600}}Well, well. {{5:1}}Though our aims are different,\nour feet took us to the same destination.\n\nI speak figuratively, of course. I travel\nby wing rather than by foot.",
+      "tr": "{{3:1:0600}}Bak hele. {{5:1}}Amaçlarımız farklı olsa da\nayaklarımız bizi aynı yere getirmiş.\n\nMecazi konuşuyorum elbette. Ben ayaktan\nziyade kanatlarımla yolculuk ederim."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_040",
+      "en": "{{3:1:0618}}Are you still adrift in thought?\n\n\nYou seem lost to the whims of your mind.\nOh... {{5:1}}Pardon me. I suppose it's none\nof my business.",
+      "tr": "{{3:1:0618}}Hala düşüncelere dalıp gitmiş gibisin.\n\n\nZihninin akıntısına kapılmışsın sanki.\nAh... {{5:1}}Bağışla. Bu beni ilgilendirmez\nelbette."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_010",
+      "en": "{{3:1:0B06}}What was that...flash of light?{{5:1}}\nPerhaps it was my imagination\nplaying tricks on me.",
+      "tr": "{{3:1:0B06}}O parlayan ışık da... neydi?{{5:1}}\nBelki de zihnim bana oyun oynuyordur."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_020",
+      "en": "{{3:1:0B06}}Did that {{0:3:0200}}stone monument{{0:3:FFFF}} just start\nglowing?{{5:1}} I suppose that proves\nI didn't imagine it the first time.",
+      "tr": "{{3:1:0B06}}Şu {{0:3:0200}}taş anıt{{0:3:FFFF}} az önce parlamaya mı\nbaşladı?{{5:1}} Demek ki ilk seferinde de\nhayal görmemişim."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_030",
+      "en": "{{3:1:0B06}}This {{0:3:0200}}stone monument{{0:3:FFFF}} has survived\nfor 10,000 years.{{5:1}} What secrets does\nit hold...{{5:1}}",
+      "tr": "{{3:1:0B06}}Bu {{0:3:0200}}taş anıt{{0:3:FFFF}} on bin yıldır ayakta\nkalmış.{{5:1}} Kim bilir içinde ne sırlar\nsaklıyor...{{5:1}}"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_040",
+      "en": "{{3:1:0B06}}That light...{{5:1}}\n\n\nIs it a reaction to someone nearby?{{5:1}}\nIs it me...or is it...",
+      "tr": "{{3:1:0B06}}O ışık...{{5:1}}\n\n\nYakındaki birine mi tepki veriyor?{{5:1}}\nBana mı... yoksa..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_First_010",
+      "en": "{{3:1:0A08}}Hm?{{5:2}} That thing on your waist...{{5:1}}\n\n\n{{3:1:0300}}Oh, never mind. I suppose it's none of\nmy business, especially as this is our\nfirst meeting.",
+      "tr": "{{3:1:0A08}}Hım?{{5:2}} Belindeki şu şey...{{5:1}}\n\n\n{{3:1:0300}}Ah, boş ver. Daha ilk karşılaşmamızda\nböyle meraklı olmam yersiz kaçar."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_First_020",
+      "en": "{{3:1:0000}}One thing is clear...we are both travelers.\nSo, fellow traveler, would you care to\nchat a bit?{{1:4:030004000002}}",
+      "tr": "{{3:1:0000}}Bir şey kesin... İkimiz de gezginiz.\nO halde yoldaş, biraz sohbet etmeye\nne dersin?{{1:4:030004000002}}"
+    },
+    {
+      "label": "0003",
+      "en": "You're a traveler?",
+      "tr": "Sen de mi gezginsin?"
+    },
+    {
+      "label": "0004",
+      "en": "Let's!",
+      "tr": "Olur!"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_First_030",
+      "en": "{{3:1:0900}}Should we ever meet at a location\nmentioned in an {{0:3:0200}}ancient song{{0:3:FFFF}},\nI would love to sing for you.\nOh... I almost forgot.",
+      "tr": "{{3:1:0900}}{{0:3:0200}}Kadim bir şarkıda{{0:3:FFFF}} adı geçen bir yerde\nkarşılaşırsak senin için şarkı söylemeyi\nçok isterim.\nAh... Az kalsın unutuyordum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_First_050",
+      "en": "{{3:1:0004}}Yes. The song is mostly complete.\nHowever...",
+      "tr": "{{3:1:0004}}Evet. Şarkı büyük ölçüde tamamlandı.\nGelgelelim..."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_First_060",
+      "en": "{{3:1:0301}}My teacher left this world without\nfinishing the {{0:3:0200}}key verses{{0:3:FFFF}}.\n\n{{3:1:0601}}I wish to weave the missing pieces\ntogether and finish the song.\n\n{{3:1:0004}}That's why I'm roaming the areas\nmentioned in the lyrics.",
+      "tr": "{{3:1:0301}}Ustam {{0:3:0200}}kilit kıtaları{{0:3:FFFF}} bitiremeden\nbu dünyadan göçüp gitti.\n\n{{3:1:0601}}Eksik parçaları bir araya getirip\nşarkıyı tamamlamak istiyorum.\n\n{{3:1:0004}}Bu yüzden sözlerde adı geçen\nbölgeleri dolaşıp duruyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Relief_001",
+      "en": "{{3:1:010B}}This {{0:3:0200}}monument{{0:3:FFFF}}...{{5:1}} I must admit\nit has taken me by surprise!\n\nMy teacher's {{0:3:0200}}unfinished song {{0:3:FFFF}}mentions\nsuch {{0:3:0200}}monuments{{0:3:FFFF}}, and now one has\nappeared before my eyes...{{1:10:070001CD}}",
+      "tr": "{{3:1:010B}}Bu {{0:3:0200}}anıt{{0:3:FFFF}}...{{5:1}} İtiraf etmeliyim ki\nbu beni epey şaşırttı!\n\nUstamın {{0:3:0200}}yarım kalan şarkısında{{0:3:FFFF}} böyle\n{{0:3:0200}}anıtlardan{{0:3:FFFF}} söz edilir; şimdi biri\ngözlerimin önünde belirdi...{{1:10:070001CD}}"
+    },
+    {
+      "label": "0007",
+      "en": "Unfinished song?",
+      "tr": "Yarım kalan şarkı mı?"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Relief_010",
+      "en": "{{3:1:010B}}This {{0:3:0200}}monument{{0:3:FFFF}}...{{5:1}} I must admit\nit has taken me by surprise!\n\nMy teacher's {{0:3:0200}}unfinished song {{0:3:FFFF}}mentions\nsuch {{0:3:0200}}monuments{{0:3:FFFF}}, and now one has\nappeared before my eyes...{{1:10:070001CD}}",
+      "tr": "{{3:1:010B}}Bu {{0:3:0200}}anıt{{0:3:FFFF}}...{{5:1}} İtiraf etmeliyim ki\nbu beni epey şaşırttı!\n\nUstamın {{0:3:0200}}yarım kalan şarkısında{{0:3:FFFF}} böyle\n{{0:3:0200}}anıtlardan{{0:3:FFFF}} söz edilir; şimdi biri\ngözlerimin önünde belirdi...{{1:10:070001CD}}"
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Relief_011",
+      "en": "{{3:1:010B}}Look at that! There's one here too!\nOne of the {{0:3:0200}}monuments{{0:3:FFFF}} mentioned\nin my teacher's {{0:3:0200}}unfinished song{{0:3:FFFF}}.",
+      "tr": "{{3:1:010B}}Şuna bak! Burada da bir tane var!\nUstamın {{0:3:0200}}yarım kalan şarkısında{{0:3:FFFF}} adı\ngeçen {{0:3:0200}}anıtlardan{{0:3:FFFF}} biri."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Relief_012",
+      "en": "{{3:1:0117}}Look! As expected, there's one here too!\nOne of the {{0:3:0200}}monuments{{0:3:FFFF}} mentioned in\nmy teacher's {{0:3:0200}}unfinished song{{0:3:FFFF}}.",
+      "tr": "{{3:1:0117}}Bak! Tahmin ettiğim gibi burada da var!\nUstamın {{0:3:0200}}yarım kalan şarkısında{{0:3:FFFF}} adı\ngeçen {{0:3:0200}}anıtlardan{{0:3:FFFF}} biri."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Relief_013",
+      "en": "{{3:1:0101}}Look! I'm sure you already know, but it's\none of the {{0:3:0200}}monuments{{0:3:FFFF}} mentioned in\nmy teacher's {{0:3:0200}}unfinished song{{0:3:FFFF}}.",
+      "tr": "{{3:1:0101}}Bak! Bunu zaten biliyorsundur ama\nbu da ustamın {{0:3:0200}}yarım kalan şarkısında{{0:3:FFFF}}\nadı geçen {{0:3:0200}}anıtlardan{{0:3:FFFF}} biri."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_HeroFirst_011",
+      "en": "{{3:1:0300}}Well, never mind my musings.",
+      "tr": "{{3:1:0300}}Neyse, benim dalgınlığıma bakma."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_HeroBallad_001",
+      "en": "{{3:1:0000}}...So? Did the {{0:3:0200}}verse{{0:3:FFFF}} move you?\nIt was written in honor of the\n{{0:3:0200}}Champion {{0:3:FFFF}}challenging the trial.",
+      "tr": "{{3:1:0000}}...Eee? Bu {{0:3:0200}}kıta{{0:3:FFFF}} seni etkiledi mi?\nSınava meydan okuyan {{0:3:0200}}Şampiyon'un{{0:3:FFFF}}\nonuruna yazılmıştır."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_HeroBallad_002",
+      "en": "{{3:1:0000}}...So? Did it move you?\n\n\n{{3:1:0000}}By asking around about the {{0:3:0200}}Champions{{0:3:FFFF}}\nof each region, I'm starting to piece\ntogether the {{0:3:0200}}key verses{{0:3:FFFF}} of the song.",
+      "tr": "{{3:1:0000}}...Eee? Seni etkiledi mi?\n\n\n{{3:1:0000}}Her bölgedeki {{0:3:0200}}Şampiyonlar{{0:3:FFFF}} hakkında\nbilgi topladıkça şarkının {{0:3:0200}}kilit kıtalarını{{0:3:FFFF}}\nparça parça birleştirmeye başlıyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_HeroBallad_003",
+      "en": "{{3:1:0000}}...So? Did it move you?\n\n\n{{3:1:0000}}By steeping myself in legends of the\n{{0:3:0200}}Champions{{0:3:FFFF}}, I'm beginning to form a\ndeeper understanding of them.\nThis will prove invaluable in writing\nthe {{0:3:0200}}key verses{{0:3:FFFF}} of the song.",
+      "tr": "{{3:1:0000}}...Eee? Seni etkiledi mi?\n\n\n{{3:1:0000}}{{0:3:0200}}Şampiyonların{{0:3:FFFF}} efsanelerine daldıkça\nonları çok daha derinden anlamaya\nbaşlıyorum.\nBu, şarkının {{0:3:0200}}kilit kıtalarını{{0:3:FFFF}} yazarken\nbenim için paha biçilmez olacak."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_HeroBallad_004",
+      "en": "{{3:1:0000}}...So? Did it move you?\n\n\n{{3:1:0000}}By understanding the true natures of\nthe {{0:3:0200}}Champions{{0:3:FFFF}}, I'm closer than ever\nto completing those {{0:3:0200}}key verses{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}...Eee? Seni etkiledi mi?\n\n\n{{3:1:0000}}{{0:3:0200}}Şampiyonların{{0:3:FFFF}} gerçek doğasını kavradıkça\no {{0:3:0200}}kilit kıtaları{{0:3:FFFF}} tamamlamaya her zamankinden\ndaha yakın hissediyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Town_001",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Gerudo{{0:3:FFFF}} are so accommodating.\n\n\nTheir {{0:3:0200}}chief {{0:3:FFFF}}and {{0:3:0200}}guard{{0:3:FFFF}} knew much about\nthe Gerudo Champion. They shared some\nwonderful stories with me.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Gerudolar{{0:3:FFFF}} gerçekten çok misafirperver.\n\n\n{{0:3:0200}}Şefleri{{0:3:FFFF}} ve {{0:3:0200}}muhafızı{{0:3:FFFF}} Gerudo Şampiyonu\nhakkında pek çok şey biliyordu. Benimle\nharika hikayeler paylaştılar."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Town_002",
+      "en": "{{3:1:0000}}The {{0:3:0200}}Gorons{{0:3:FFFF}} are unexpectedly chatty.\n\n\n{{0:3:0200}}Yunobo{{0:3:FFFF}} and {{0:3:0200}}Bludo{{0:3:FFFF}} told me some\nfascinating stories about the\nGoron Champion.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Goronlar{{0:3:FFFF}} umduğumdan çok daha konuşkan\nçıktı.\n\n{{0:3:0200}}Yunobo{{0:3:FFFF}} ile {{0:3:0200}}Bludo{{0:3:FFFF}}, Goron Şampiyonu\nhakkında bana büyüleyici hikayeler\nanlattılar."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Town_003",
+      "en": "{{3:1:0000}}The {{0:3:0200}}king{{0:3:FFFF}} and {{0:3:0200}}prince{{0:3:FFFF}} of {{0:3:0200}}Zora's Domain{{0:3:FFFF}}\nare so friendly.\n\nThey were kind enough to share some\nof their cherished memories of the\nZora Champion.",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Zora Diyarı'nın{{0:3:FFFF}} {{0:3:0200}}kralı{{0:3:FFFF}} ve {{0:3:0200}}prensi{{0:3:FFFF}}\nçok cana yakın insanlar.\n\nZora Şampiyonu'na dair en kıymetli\nanılarından bazılarını benimle paylaşma\nnezaketini gösterdiler."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo610_Town_004",
+      "en": "{{3:1:0000}}I returned to {{0:3:0200}}Rito Village{{0:3:FFFF}} to visit\nmy hometown. While I was there...\n\nI was lucky enough to have {{0:3:0200}}Teba{{0:3:FFFF}} and\nthe elder, {{0:3:0200}}Kaneli{{0:3:FFFF}}, regale me with stories\nof the Rito {{0:3:0200}}Champion{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Memleketimi ziyaret etmek için\n{{0:3:0200}}Rito Köyü'ne{{0:3:FFFF}} döndüm. Oradayken...\n\n{{0:3:0200}}Teba{{0:3:FFFF}} ve köy büyüğümüz {{0:3:0200}}Kaneli{{0:3:FFFF}},\nRito {{0:3:0200}}Şampiyonu{{0:3:FFFF}} hakkında harika\nhikayeler anlattılar."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_Grow_001",
+      "en": "{{3:1:0000}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003100}}I was struck by a realization...that the\nmissing parts of the song can only be\nfinished by my teacher's pupil. By me.",
+      "tr": "{{3:1:0000}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003100}}Bir gerçeği idrak ettim... Şarkının eksik\nkısımlarını yalnızca ustamın çırağı\ntamamlayabilir. Yani ben."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_Grow_002",
+      "en": "{{3:1:0000}}{{3:1:0001}}I feel much more confident that I can\ndo those missing lyrics justice.",
+      "tr": "{{3:1:0000}}{{3:1:0001}}O eksik sözlerin hakkını verebileceğime\nartık çok daha fazla inanıyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_Grow_003",
+      "en": "{{3:1:0001}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}The end result is not quite clear yet...\nbut I'm beginning to feel a stirring\nof inspiration about those verses.",
+      "tr": "{{3:1:0001}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}Son hali henüz tam netleşmedi ama...\no kıtalar için içimde bir ilhamın\nkıpırdandığını hissediyorum."
+    },
+    {
+      "label": "Npc_Musician_AoC_HeroXxxx_Demo612_Grow_004",
+      "en": "{{3:1:0001}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}The missing{{0:3:0200}} verses{{0:3:FFFF}} of an ancient song...\nI think the perfect setting would be\n{{0:3:0200}}Hyrule Castle{{0:3:FFFF}} in the distant past.",
+      "tr": "{{3:1:0001}}{{4:2:1A0055006E006400650072007300740061006E0064005F0030003000}}Kadim bir şarkının eksik {{0:3:0200}}kıtaları{{0:3:FFFF}}...\nBunun için en kusursuz mekan, uzak\ngeçmişteki {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} olurdu."
+    }
+  ]
+}

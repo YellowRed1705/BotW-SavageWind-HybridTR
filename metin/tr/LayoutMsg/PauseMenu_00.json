@@ -1,0 +1,585 @@
+{
+  "file": "LayoutMsg/PauseMenu_00.msbt",
+  "entries": [
+    {
+      "label": "Pa_Save_00-Pa_Btn_00-T_Btn_00",
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    {
+      "label": "Pa_Save_00-Pa_Btn_01-T_Btn_00",
+      "en": "Load",
+      "tr": "Yükle"
+    },
+    {
+      "label": "Pa_Save_00-Pa_Btn_02-T_Btn_00",
+      "en": "Options",
+      "tr": "Seçenekler"
+    },
+    {
+      "label": "Pa_Save_00-Pa_Btn_03-T_Btn_00",
+      "en": "Ability Controls",
+      "tr": "Yetenek Kontrolleri"
+    },
+    {
+      "label": "0041",
+      "en": "Revali's Flap",
+      "tr": "Revali'nin Kanat Çırpışı"
+    },
+    {
+      "label": "0042",
+      "en": "Daruk's Mettle",
+      "tr": "Daruk'un Metaneti"
+    },
+    {
+      "label": "0043",
+      "en": "Subdued Ceremony",
+      "tr": "Sönük Tören"
+    },
+    {
+      "label": "0044",
+      "en": "Resolve and Grief",
+      "tr": "Azim ve Keder"
+    },
+    {
+      "label": "0045",
+      "en": "Zelda's Resentment",
+      "tr": "Zelda'nın Kırgınlığı"
+    },
+    {
+      "label": "0046",
+      "en": "Urbosa's Hand",
+      "tr": "Urbosa'nın Eli"
+    },
+    {
+      "label": "0047",
+      "en": "Blades of the Yiga",
+      "tr": "Yiga'nın Kılıçları"
+    },
+    {
+      "label": "0048",
+      "en": "A Premonition",
+      "tr": "Bir Önsezi"
+    },
+    {
+      "label": "0049",
+      "en": "Silent Princess",
+      "tr": "Sessiz Prenses"
+    },
+    {
+      "label": "0050",
+      "en": "Mipha's Touch",
+      "tr": "Mipha'nın Dokunuşu"
+    },
+    {
+      "label": "0051",
+      "en": "To Mount Lanayru",
+      "tr": "Lanayru Dağı'na Doğru"
+    },
+    {
+      "label": "0052",
+      "en": "Shelter from the Storm",
+      "tr": "Fırtınadan Sığınak"
+    },
+    {
+      "label": "0053",
+      "en": "Father and Daughter",
+      "tr": "Baba ve Kız"
+    },
+    {
+      "label": "0054",
+      "en": "Slumbering Power",
+      "tr": "Uyuyan Güç"
+    },
+    {
+      "label": "0055",
+      "en": "Return of Calamity Ganon",
+      "tr": "Felaket Ganon'un Dönüşü"
+    },
+    {
+      "label": "0056",
+      "en": "Despair",
+      "tr": "Umutsuzluk"
+    },
+    {
+      "label": "0057",
+      "en": "Zelda's Awakening",
+      "tr": "Zelda'nın Uyanışı"
+    },
+    {
+      "label": "0058",
+      "en": "The Master Sword",
+      "tr": "Usta Kılıç"
+    },
+    {
+      "label": "0059",
+      "en": "Champion Revali's Song",
+      "tr": "Şampiyon Revali'nin Şarkısı"
+    },
+    {
+      "label": "0060",
+      "en": "Champion Daruk's Song",
+      "tr": "Şampiyon Daruk'un Şarkısı"
+    },
+    {
+      "label": "0061",
+      "en": "Champion Mipha's Song",
+      "tr": "Şampiyon Mipha'nın Şarkısı"
+    },
+    {
+      "label": "0062",
+      "en": "Champion Urbosa's Song",
+      "tr": "Şampiyon Urbosa'nın Şarkısı"
+    },
+    {
+      "label": "0063",
+      "en": "The Champions' Ballad",
+      "tr": "Şampiyonların Baladı"
+    },
+    {
+      "label": "0100",
+      "en": "Revali, Champion of the Rito, openly\nexpresses his opposition to supporting\nLink. He confronts Link in Rito Village,\nbut to what end?",
+      "tr": "Rito Şampiyonu Revali, Link'e destek\nolmaya açıkça karşı çıkar. Rito Köyü'nde\nLink'in karşısına dikilir; peki ama\nbunun arkasındaki amacı nedir?"
+    },
+    {
+      "label": "0101",
+      "en": "Goron Champion Daruk is training with his\nDivine Beast on Death Mountain. But when he\nfeels the ground rumble, he protects himself and\nLink from a landslide of boulders—and wonders\nwhether the strange event was natural.",
+      "tr": "Goron Şampiyonu Daruk, Ölüm Dağı'nda kendi\nİlahi Canavar'ıyla eğitim yapmaktadır. Ancak\nyerin sarsıldığını hissedince hem kendini hem\nLink'i yuvarlanan kayalardan korur ve bu tuhaf\nolayın doğal olup olmadığını sorgular."
+    },
+    {
+      "label": "0102",
+      "en": "Link is chosen to be the appointed knight to\nZelda, princess of the royal family of Hyrule.\nZelda does her best to facilitate the fabled\n\"ceremony of legend,\" as suggested by Daruk,\nbut her own insecurities are laid bare... ",
+      "tr": "Link, Hyrule kraliyet ailesinin prensesi\nZelda'nın muhafız şövalyesi seçilir. Zelda,\nDaruk'un önerisi üzerine dillerden düşmeyen\n\"efsanevi töreni\" yerine getirmeye çalışır;\nfakat kendi güvensizliği gün yüzüne çıkar..."
+    },
+    {
+      "label": "0103",
+      "en": "Zelda and Link head to Goron City to make\nadjustments to the Divine Beast there. \nZelda expresses her commitment to researching\nthe ancient technology and still struggles with\nher own quiet anguish.",
+      "tr": "Zelda ve Link, oradaki İlahi Canavar'ın\nayarlarını yapmak üzere Goron Şehri'ne gider.\nZelda, kadim teknolojiyi araştırma kararlılığını\ndile getirirken içindeki sessiz ızdırapla\nboğuşmaya devam eder."
+    },
+    {
+      "label": "0104",
+      "en": "Zelda continues her research on the shrines,\nbut her repressed frustration builds as she is\ndenied entry. \nWhen Link appears, Zelda loses control and is\novercome by her anger.",
+      "tr": "Zelda tapınaklar üzerindeki araştırmasını\nsürdürür; ancak içeri alınmadıkça bastırdığı\nhayal kırıklığı büyür.\nLink ortaya çıktığında ise kontrolünü kaybeder\nve öfkesine yenik düşer."
+    },
+    {
+      "label": "0105",
+      "en": "Link is called to the Gerudo Desert by Urbosa.\nThere, he sees Zelda, exhausted and asleep.\nUrbosa opens up about her concern for Zelda\nand reminds Link that it is a warrior's honor\nto protect a member of the royal family.",
+      "tr": "Link, Urbosa tarafından Gerudo Çölü'ne çağrılır.\nOrada bitkin düşüp uyuyakalmış Zelda'yı görür.\nUrbosa, Zelda için duyduğu endişeyi paylaşır ve\nLink'e kraliyet ailesinden birini korumanın bir\nsavaşçı için onur olduğunu hatırlatır."
+    },
+    {
+      "label": "0106",
+      "en": "Zelda is attacked by members of the Yiga Clan.\nShe attempts to escape, but to no avail. At\nthe last moment, Link appears and saves her.",
+      "tr": "Zelda, Yiga Klanı üyelerinin saldırısına uğrar.\nKaçmaya çalışsa da çabaları boşa çıkar. Tam son\nanda Link ortaya çıkıp onu kurtarır."
+    },
+    {
+      "label": "0107",
+      "en": "Zelda explains to Link that in order to properly\nfulfill his role, he needs to exercise caution.\nShe then expresses her unease about the\ngrowing numbers and types of monsters that\nhave been seen recently in Hyrule.",
+      "tr": "Zelda, Link'e görevini layıkıyla yerine\ngetirebilmesi için dikkatli olması gerektiğini\nanlatır. Ardından son zamanlarda Hyrule'da\ngörülen canavarların artan sayısı ve çeşitliliği\nkonusundaki tedirginliğini dile getirir."
+    },
+    {
+      "label": "0108",
+      "en": "Zelda shows Link some of the rare types of\nwildlife in Hyrule.\nShe explains her admiration for a flower called\nthe silent princess. She also catches something\nunexpected and inspiring!",
+      "tr": "Zelda, Link'e Hyrule'daki nadir yabani türlerden\nbazılarını gösterir.\nSessiz prenses adlı çiçeğe duyduğu hayranlığı\nanlatır. Ayrıca beklenmedik ve ilham verici\nbir şey de yakalar!"
+    },
+    {
+      "label": "0109",
+      "en": "Mipha quietly expresses her concern for Link\nwhile tending to his wounds atop the\nDivine Beast.\nShe reassures Link that he can count on her\nin the upcoming trials ahead.",
+      "tr": "Mipha, İlahi Canavar'ın üzerinde Link'in\nyaralarını sararken ona duyduğu endişeyi\nsessizce dile getirir.\nÖnlerindeki zorlu sınavlarda kendisine\ngüvenebileceğini söyleyerek Link'i rahatlatır."
+    },
+    {
+      "label": "0110",
+      "en": "Upon returning from a field survey, Zelda shows\nLink Mount Lanayru towering in the distance...\nZelda commits to going to the mountain to\ninitiate the sacred rites that may awaken her\nhidden power there.",
+      "tr": "Bir arazi incelemesinden dönerken Zelda, Link'e\nuzakta yükselen Lanayru Dağı'nı gösterir...\nİçindeki gizli gücü uyandırabilecek kutsal\nayinleri başlatmak üzere bu dağa çıkmaya\nkarar verir."
+    },
+    {
+      "label": "0111",
+      "en": "While Zelda and Link seek refuge from the rain\nbeneath a tree, she opens up to Link about\nher own doubts and the choices she has made.",
+      "tr": "Zelda ve Link yağmurdan korunmak için bir ağacın\naltına sığındıklarında, Zelda kendi kuşkularını\nve yaptığı seçimleri Link'e açar."
+    },
+    {
+      "label": "0112",
+      "en": "Zelda gleefully watches the experiments with\nthe Guardians at Hyrule Castle, but her\ndemeanor changes quickly with the entrance\nof her father, King Rhoam...",
+      "tr": "Zelda, Hyrule Kalesi'nde Muhafızlarla yapılan\ndeneyleri neşeyle izler; ancak babası Kral\nRhoam içeri girince tavrı bir anda\ndeğişiverir..."
+    },
+    {
+      "label": "0113",
+      "en": "Zelda engages in a sacred ritual at the\nSpring of Power in hopes of awakening her\nsealing power, but she is overcome with the\nfrustration and seeming futility of her dedication.",
+      "tr": "Zelda, mühürleme gücünü uyandırma umuduyla\nGüç Pınarı'nda kutsal bir ayin gerçekleştirir;\nfakat tüm adanmışlığının boşa gittiği hissine\nve hayal kırıklığına kapılır."
+    },
+    {
+      "label": "0114",
+      "en": "Zelda's efforts at the Spring of Wisdom on\nMount Lanayru bear no fruit. Upon completing\nher descent down the mountain, she and the\nChampions witness the awakening of Ganon.",
+      "tr": "Zelda'nın Lanayru Dağı'ndaki Bilgelik Pınarı'nda\nverdiği çabalar sonuçsuz kalır. Dağdan indiğinde\nŞampiyonlarla birlikte Ganon'un uyanışına\ntanık olur."
+    },
+    {
+      "label": "0115",
+      "en": "Four of the Champions, King Rhoam, and\neveryone inside the castle lose their lives when\nGanon takes control of the Divine Beasts and\nthe Guardians. Link suffers an unfortunate fate\nfighting Calamity Ganon alongside Zelda.",
+      "tr": "Ganon, İlahi Canavarların ve Muhafızların\nkontrolünü ele geçirince dört Şampiyon, Kral\nRhoam ve kaledeki herkes can verir. Zelda'nın\nyanında Felaket Ganon'la savaşan Link ise\nacı bir akıbete uğrar."
+    },
+    {
+      "label": "0116",
+      "en": "Link continues to fight, protecting Zelda from \na pack of pursuing Guardians, but collapses\nin exhaustion, terribly wounded.\nAs the Guardians close in, Zelda stands against\nthem and finally unleashes her sealing power.",
+      "tr": "Link, peşlerindeki Muhafız sürüsüne karşı\nZelda'yı koruyarak savaşmayı sürdürür; fakat\nağır yaralanıp bitkin düşerek yere yığılır.\nMuhafızlar yaklaşınca Zelda karşılarına dikilir\nve sonunda mühürleme gücünü açığa çıkarır."
+    },
+    {
+      "label": "0117",
+      "en": "Zelda entrusts the Master Sword to the\nDeku Tree. When she attempts to relay a\nmessage to Link, the Deku Tree suggests\nthat she simply tell him herself upon his return.",
+      "tr": "Zelda, Usta Kılıç'ı Deku Ağacı'na emanet eder.\nLink'e bir mesaj bırakmak istediğinde ise\nDeku Ağacı, Link döndüğünde bunu ona bizzat\nkendisinin söylemesini önerir."
+    },
+    {
+      "label": "0118",
+      "en": "Zelda tracks down Rito warrior Revali and enlists\nhim to pilot the Divine Beast Vah Medoh.\nDuring their encounter, she witnesses an\nimpressive display of his archery skills,\nas well as the hidden side of his personality\nthat makes it all possible.",
+      "tr": "Zelda, Rito savaşçısı Revali'nin izini sürer ve\nİlahi Canavar Vah Medoh'u kullanması için onu\ngöreve çağırır. Bu karşılaşmada onun etkileyici\nokçuluk hünerine ve tüm bunları mümkün kılan\nkişiliğinin gizli yönüne tanık olur."
+    },
+    {
+      "label": "0119",
+      "en": "Zelda enlists Daruk, the mightiest Goron,\nto pilot the Divine Beast Vah Rudania.\nAlthough he fearlessly fights off hordes\nof monsters with great courage, he has\nan unexpected weakness.",
+      "tr": "Zelda, en güçlü Goron olan Daruk'u İlahi Canavar\nVah Rudania'yı kullanması için göreve çağırır.\nDaruk büyük bir cesaretle canavar sürülerini\nkorkusuzca püskürtse de beklenmedik bir\nzaafı vardır."
+    },
+    {
+      "label": "0120",
+      "en": "Zelda visits the Zora princess, Mipha,\nand enlists her to pilot the Divine Beast\nVah Ruta. While teaching her brother Sidon\nto swim up waterfalls, Mipha entrusts him with\nthe duty of the Zora royal family, displaying\nher dedication as both princess and sister.",
+      "tr": "Zelda, Zora prensesi Mipha'yı ziyaret eder ve\nİlahi Canavar Vah Ruta'yı kullanması için onu\ngöreve çağırır. Kardeşi Sidon'a şelalelerden\nyukarı yüzmeyi öğretirken ona Zora kraliyet\nailesinin sorumluluğunu emanet eden Mipha, hem\nprenses hem abla olarak bağlılığını gösterir."
+    },
+    {
+      "label": "0121",
+      "en": "Zelda entreats Urbosa, the Gerudo chief, to pilot\nthe Divine Beast Vah Naboris. After Urbosa\nformally accepts, the two companions take a\nnighttime stroll in the desert, and Urbosa\nshares cherished memories from their\nshared past.",
+      "tr": "Zelda, Gerudo şefi Urbosa'dan İlahi Canavar\nVah Naboris'i kullanmasını rica eder. Urbosa\nbunu resmen kabul ettikten sonra iki dost çölde\nbir gece yürüyüşüne çıkar ve Urbosa ortak\ngeçmişlerinden değerli anılar paylaşır."
+    },
+    {
+      "label": "0122",
+      "en": "Link, Mipha, Daruk, Revali, and Urbosa are\ncalled to Hyrule Castle and formally appointed\nas Champions by the king. After the ceremony,\nthey congregate at the castle's garden where\nMipha asks Zelda for a favor...to use the\nSheikah Slate's Camera for a special picture.",
+      "tr": "Link, Mipha, Daruk, Revali ve Urbosa, Hyrule\nKalesi'ne çağrılır ve kral tarafından resmen\nŞampiyon ilan edilir. Törenin ardından kalenin\nbahçesinde toplanırlar ve Mipha, Zelda'dan özel\nbir fotoğraf için Sheikah Tableti'nin Kamerasını\nkullanmasını rica eder."
+    },
+    {
+      "label": "0200",
+      "en": "Recovered Memory #",
+      "tr": "Geri Kazanılan Anı #"
+    },
+    {
+      "label": "0201",
+      "en": "Main Quests Cleared:",
+      "tr": "Tamamlanan Ana Görevler:"
+    },
+    {
+      "label": "0202",
+      "en": "Shrine Quests Cleared:",
+      "tr": "Tamamlanan Tapınak Görevleri:"
+    },
+    {
+      "label": "0203",
+      "en": "Side Quests Cleared:",
+      "tr": "Tamamlanan Yan Görevler:"
+    },
+    {
+      "label": "0204",
+      "en": "EX Recovered Memory #",
+      "tr": "EX Geri Kazanılan Anı #"
+    },
+    {
+      "label": "Pa_CategoryS_02-T_CatName_00",
+      "en": "Shields",
+      "tr": "Kalkanlar"
+    },
+    {
+      "label": "Pa_CategoryS_03-T_CatName_00",
+      "en": "Armor",
+      "tr": "Zırhlar"
+    },
+    {
+      "label": "Pa_CategoryS_01-T_CatName_00",
+      "en": "Bows and Arrows",
+      "tr": "Yaylar ve Oklar"
+    },
+    {
+      "label": "Pa_CategoryS_04-T_CatName_00",
+      "en": "Materials",
+      "tr": "Malzemeler"
+    },
+    {
+      "label": "Pa_CategoryS_00-T_CatName_00",
+      "en": "Weapons",
+      "tr": "Silahlar"
+    },
+    {
+      "label": "Pa_CategoryS_05-T_CatName_00",
+      "en": "Food",
+      "tr": "Yemekler"
+    },
+    {
+      "label": "Pa_CategoryS_06-T_CatName_00",
+      "en": "Key Items",
+      "tr": "Önemli Eşyalar"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_ControlTitle_00",
+      "en": "Basic Controls",
+      "tr": "Temel Kontroller"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_ControlTitle_02",
+      "en": "Sand-Seal Controls",
+      "tr": "Kum Foku Kontrolleri"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_ChallengeCategory_03-T_CatName_00",
+      "en": "Memories",
+      "tr": "Anılar"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_ChallengeCategory_02-T_CatName_00",
+      "en": "Side Quests",
+      "tr": "Yan Görevler"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_ChallengeCategory_01-T_CatName_00",
+      "en": "Shrine Quests",
+      "tr": "Tapınak Görevleri"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_ChallengeCategory_00-T_CatName_00",
+      "en": "Main Quest",
+      "tr": "Ana Görev"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_ZR_00",
+      "en": "Use Bow & Arrows",
+      "tr": "Yay ve Ok Kullan"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Rstick_00",
+      "en": "Camera Controls",
+      "tr": "Kamera Kontrolleri"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Rstick_01",
+      "en": "[Press] Scope",
+      "tr": "[Bas] Dürbün"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_R_00",
+      "en": "Throw Weapon",
+      "tr": "Silah Fırlat"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_X_00",
+      "en": "Jump",
+      "tr": "Zıpla"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_A_00",
+      "en": "Action",
+      "tr": "Eylem"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_B_00",
+      "en": "Put Away",
+      "tr": "Kaldır"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Lstick_00",
+      "en": "Move",
+      "tr": "Hareket Et"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Lstick_01",
+      "en": "[Press] Crouch",
+      "tr": "[Bas] Çömel"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_ZL_00",
+      "en": "Focus",
+      "tr": "Odaklan"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_R_02",
+      "en": "Use Rune",
+      "tr": "Rün Kullan"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_ZL_01",
+      "en": "Reset Camera",
+      "tr": "Kamerayı Sıfırla"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_A_02",
+      "en": "Dash",
+      "tr": "Hızlan"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_B_02",
+      "en": "Dismount",
+      "tr": "İn"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Lstick_04",
+      "en": "Change Direction",
+      "tr": "Yön Değiştir"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_ZL_02",
+      "en": "Reset Camera",
+      "tr": "Kamerayı Sıfırla"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Lstick_05",
+      "en": "Slow Down",
+      "tr": "Yavaşla"
+    },
+    {
+      "label": "0019",
+      "en": "Pause Menu",
+      "tr": "Duraklatma Menüsü"
+    },
+    {
+      "label": "0021",
+      "en": "Change Weapon",
+      "tr": "Silah Değiştir"
+    },
+    {
+      "label": "0022",
+      "en": "Change Rune",
+      "tr": "Rün Değiştir"
+    },
+    {
+      "label": "0020",
+      "en": "Sheikah Slate",
+      "tr": "Sheikah Tableti"
+    },
+    {
+      "label": "0023",
+      "en": "Whistle",
+      "tr": "Islık Çal"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_Category_00-Pa_Page_00-Pa_Btn_00-T_Hatena_00",
+      "en": "???",
+      "tr": "???"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_Category_00-Pa_Page_00-Pa_Btn_01-T_Hatena_00",
+      "en": "???",
+      "tr": "???"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_Category_00-Pa_Page_00-Pa_Btn_02-T_Hatena_00",
+      "en": "???",
+      "tr": "???"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_Category_00-Pa_Page_00-Pa_Btn_03-T_Hatena_00",
+      "en": "???",
+      "tr": "???"
+    },
+    {
+      "label": "Pa_Quest_00-Pa_Category_00-Pa_Page_00-Pa_Btn_04-T_Hatena_00",
+      "en": "???",
+      "tr": "???"
+    },
+    {
+      "label": "Pa_Quest_00-T_Clear_00",
+      "en": "Complete",
+      "tr": "Tamamlandı"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_X_01",
+      "en": "Jump",
+      "tr": "Zıpla"
+    },
+    {
+      "label": "Pa_Save_00-Pa_Btn_03-T_New_00",
+      "en": "New",
+      "tr": "Yeni"
+    },
+    {
+      "label": "Pa_Save_00-Pa_AllTips_00-T_Y_00",
+      "en": "Attack",
+      "tr": "Saldır"
+    },
+    {
+      "label": "Pa_Save_00-Pa_Btn_04-T_Btn_00",
+      "en": "DLC",
+      "tr": "DLC"
+    },
+    {
+      "label": "Pa_Save_00-Pa_Btn_05-T_Btn_00",
+      "en": "Return to Title Screen",
+      "tr": "Başlık Ekranına Dön"
+    },
+    {
+      "label": "0205",
+      "en": "Zero Jump",
+      "tr": "Zero Zıplaması"
+    },
+    {
+      "label": "0206",
+      "en": "Lean Forward",
+      "tr": "Öne Eğil"
+    },
+    {
+      "label": "0207",
+      "en": "Turn",
+      "tr": "Dön"
+    },
+    {
+      "label": "0208",
+      "en": "Wheelie",
+      "tr": "Tek Teker"
+    },
+    {
+      "label": "0209",
+      "en": "Accelerate",
+      "tr": "Gaz Ver"
+    },
+    {
+      "label": "0210",
+      "en": "Brake / Dismount",
+      "tr": "Fren / İn"
+    },
+    {
+      "label": "0211",
+      "en": "Master Cycle Zero Controls",
+      "tr": "Master Cycle Zero Kontrolleri"
+    },
+    {
+      "label": "0212",
+      "en": "Soothe",
+      "tr": "Sakinleştir"
+    },
+    {
+      "label": "0213",
+      "en": "Move Forward",
+      "tr": "İleri Git"
+    },
+    {
+      "label": "0214",
+      "en": "Change Direction",
+      "tr": "Yön Değiştir"
+    },
+    {
+      "label": "0215",
+      "en": "Whoa...",
+      "tr": "Yavaş..."
+    },
+    {
+      "label": "0216",
+      "en": "Dash",
+      "tr": "Hızlan"
+    },
+    {
+      "label": "0217",
+      "en": "Dismount",
+      "tr": "İn"
+    },
+    {
+      "label": "0218",
+      "en": "Riding Controls",
+      "tr": "Binicilik Kontrolleri"
+    },
+    {
+      "label": "ItemBoxProhibited",
+      "en": "You can't use Item Sharing in other save data until\nsome time has passed.\n\nTime left until you can use it again: {{2:1:1C00500072006F006800690062006900740065006400540069006D0065000000}}",
+      "tr": "Bir süre geçmeden diğer kayıt verilerinde\nEşya Paylaşımı özelliğini kullanamazsın.\n\nTekrar kullanabilmen için kalan süre: {{2:1:1C00500072006F006800690062006900740065006400540069006D0065000000}}"
+    }
+  ]
+}

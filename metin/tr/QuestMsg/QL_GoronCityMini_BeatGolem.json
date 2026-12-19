@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_GoronCityMini_BeatGolem.msbt",
+  "entries": [
+    {
+      "label": "QL_GoronCityMini_BeatGolem_Name",
+      "en": "The Road to Respect",
+      "tr": "Saygı Kazanma Yolu"
+    },
+    {
+      "label": "QL_GoronCityMini_BeatGolem_Desc",
+      "en": "Fugo needs to defeat the {{0:3:0000}}Igneo Talus {{0:3:FFFF}}at\n{{0:3:0000}}Darunia Lake {{0:3:FFFF}}to win his master Rohan's\nrespect.\n\nBut he's not sure about his ability to reach\nthe place to begin with, so he's looking for\nsomeone to fight the {{0:3:0000}}Igneo Talus {{0:3:FFFF}}in his stead.",
+      "tr": "Fugo, ustası Rohan'ın saygısını kazanmak için\n{{0:3:0000}}Darunia Gölü'ndeki{{0:3:FFFF}} {{0:3:0000}}Ateş Talusunu{{0:3:FFFF}} alt etmek\nzorunda.\n\nAncak daha oraya bile ulaşabileceğinden emin\nolmadığı için kendi yerine {{0:3:0000}}Ateş Talusu{{0:3:FFFF}} ile\ndövüşecek birini arıyor."
+    },
+    {
+      "label": "QL_GoronCityMini_BeatGolem_Beated",
+      "en": "You defeated the {{0:3:0000}}Igneo Talus {{0:3:FFFF}}at {{0:3:0000}}Darunia Lake{{0:3:FFFF}}!\nGo and tell Fugo!",
+      "tr": "{{0:3:0000}}Darunia Gölü'ndeki{{0:3:FFFF}} {{0:3:0000}}Ateş Talusunu{{0:3:FFFF}} alt ettin!\nGit ve Fugo'ya haber ver!"
+    },
+    {
+      "label": "QL_GoronCityMini_BeatGolem_Finish",
+      "en": "You defeated the Igneo Talus at Darunia Lake\nand reported back to Fugo. In return, he gave\nyou {{0:3:0000}}100 rupees{{0:3:FFFF}}.",
+      "tr": "Darunia Gölü'ndeki Ateş Talusunu alt ettin ve\nFugo'ya haber verdin. Karşılığında sana\n{{0:3:0000}}100 rupi{{0:3:FFFF}} verdi."
+    }
+  ]
+}

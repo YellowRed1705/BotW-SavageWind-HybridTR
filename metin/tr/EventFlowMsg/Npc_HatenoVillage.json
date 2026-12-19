@@ -1,0 +1,180 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "near01",
+      "en": "Ho, ho...",
+      "tr": "Ho ho..."
+    },
+    {
+      "label": "near02",
+      "en": "♪～～♪",
+      "tr": "♪~~♪"
+    },
+    {
+      "label": "near03",
+      "en": "Whew!",
+      "tr": "Oh be!"
+    },
+    {
+      "label": "near04",
+      "en": "Whoa...",
+      "tr": "Vay..."
+    },
+    {
+      "label": "0000",
+      "en": "Indeed.",
+      "tr": "Kesinlikle."
+    },
+    {
+      "label": "0001",
+      "en": "Not really...",
+      "tr": "Pek sayılmaz..."
+    },
+    {
+      "label": "0002",
+      "en": "...Ancient Tech Lab?",
+      "tr": "...Teknoloji Lab. mı?"
+    },
+    {
+      "label": "0003",
+      "en": "The Great Calamity?",
+      "tr": "Büyük Felaket mi?"
+    },
+    {
+      "label": "0004",
+      "en": "Hateno Village?",
+      "tr": "Hateno Köyü mü?"
+    },
+    {
+      "label": "0005",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0A13}}The {{0:3:0200}}blue flame{{0:3:FFFF}}!{{5:0}} I haven't seen that\nin quite a while! {{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}How is Purah?{{5:0}}\n\nWe haven't seen her lately, so we've all\nbeen a little worried about her.",
+      "tr": "{{3:1:0A13}}{{0:3:0200}}Mavi Alev{{0:3:FFFF}}!{{5:0}} Onu görmeyeli epey zaman\nolmuştu! {{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Purah nasıl?{{5:0}}\n\nSon zamanlarda onu pek göremedik, hepimiz\nbiraz endişelenmiştik."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0510}}It's been a while since I saw Purah{{5:0}}\ncarrying around that {{0:3:0200}}blue flame{{0:3:FFFF}}...",
+      "tr": "{{3:1:0510}}Purah'yı elinde o {{0:3:0200}}Mavi Alev'le{{0:3:FFFF}} dolaşırken{{5:0}}\ngörmeyeli epey vakit oldu..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Oh, are you an adventurer? I am the\nhead of Hateno Village. Call me Reede.\n\n{{3:1:0001}}Isn't this a peaceful place we have here,\ndon't you think?{{1:4:000001000002}}",
+      "tr": "{{3:1:0004}}Aa, maceracı mısın? Ben Hateno Köyü'nün\nmuhtarıyım. Bana Reede diyebilirsin.\n\n{{3:1:0001}}Burası ne kadar huzurlu bir yer, sence de\nöyle değil mi?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0009}}Yes...{{5:0}} We're finally feeling a bit of \nrecovery from the {{0:3:0200}}Great Calamity{{0:3:FFFF}}.",
+      "tr": "{{3:1:0009}}Evet...{{5:0}} {{0:3:0200}}Büyük Felaket'in{{0:3:FFFF}} ardından nihayet\nbiraz olsun toparlandığımızı hissediyoruz."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:010A}}Haha! This village looks like an urban\ncenter to you, eh?\n\n{{3:1:0001}}Well, Hateno Village has definitely grown\nin size recently now that we're\nrecovering from the {{0:3:0200}}Great Calamity{{0:3:FFFF}}.",
+      "tr": "{{3:1:010A}}Haha! Demek köyümüz gözüne koca bir\nşehir merkezi gibi göründü, ha?\n\n{{3:1:0001}}Eh, {{0:3:0200}}Büyük Felaket'in{{0:3:FFFF}} yaralarını sardığımız\nşu dönemlerde Hateno Köyü gerçekten de\nepey büyüdü."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}Our village is pleasant, peaceful, and has\nplenty of food to go around!{{5:0}} Please stay\nas long as you'd like.",
+      "tr": "{{3:1:0001}}Köyümüz keyifli ve huzurludur, herkese\nyetecek kadar aşımız da vardır!{{5:0}} Lütfen\ndilediğin kadar kal."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0004}}Yes, yes...",
+      "tr": "{{3:1:0004}}Evet, evet..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}Mornin'!",
+      "tr": "{{3:1:0004}}Günaydın!"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}Hullo!",
+      "tr": "{{3:1:0004}}Selam!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0004}}Evenin'!",
+      "tr": "{{3:1:0004}}İyi akşamlar!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Zzz... Zzz...",
+      "tr": "{{3:1:0000}}Zzz... Zzz..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0601}}Can I help you with anything?{{1:8:0200220048006100740065006E006F004E00500043003000300030005F004C00610062006F000300000004000000050000000003}}",
+      "tr": "{{3:1:0601}}Yardımcı olabileceğim bir konu var mı?{{1:8:0200220048006100740065006E006F004E00500043003000300030005F004C00610062006F000300000004000000050000000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0601}}Yes, yes. Good-bye.",
+      "tr": "{{3:1:0601}}Evet, evet. Güle güle."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}It's hard to even talk about the\n{{0:3:0200}}Great Calamity{{0:3:FFFF}}. It was a disastrous event\nthat took place 100 years ago.\nVillages everywhere were burned. {{5:0}}Many\nlives were lost...\n\nThat was all before I was born, of course.{{5:0}}\nThe elders here would know more.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Büyük Felaket{{0:3:FFFF}} hakkında konuşmak bile zor.\n100 yıl önce yaşanmış korkunç bir yıkımdı.\n\nDört bir yanda köyler kül oldu. {{5:0}}Nice canlar\nyitip gitti...\n\nTabii bunların hepsi ben doğmadan önceydi.{{5:0}}\nBuradaki yaşlılar daha fazlasını bilir."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0001}}Hateno Village barely survived the\n{{0:3:0200}}Great Calamity{{0:3:FFFF}}. The village was later\nrebuilt by {{0:3:0200}}Hylian {{0:3:FFFF}}hands.\n{{3:1:010B}}Now many people live here in peace\namongst the shops.{{5:0}} It's nice to see\ntravelers stop by now and then as well.",
+      "tr": "{{3:1:0001}}Hateno Köyü, {{0:3:0200}}Büyük Felaket'ten{{0:3:FFFF}} güçbela\nsağ çıktı. Köy daha sonra {{0:3:0200}}Hylian{{0:3:FFFF}} elleriyle\nyeniden inşa edildi.\n{{3:1:010B}}Şimdi pek çok insan dükkanların arasında\nhuzur içinde yaşıyor.{{5:0}} Arada bir gezginlerin\nuğradığını görmek de hoş oluyor."
+    },
+    {
+      "label": "talk16",
+      "en": "{{0:3:0200}}{{3:1:0600}}Hateno Ancient Tech Lab{{0:3:FFFF}}? Oh, sure!\nThat's the {{0:3:0200}}building up on the top\nof that hill{{0:3:FFFF}}.\n{{3:1:0001}}A person from the Sheikah tribe lives up\nthere. You never know what they're\ndiving into.\nThey rarely come out lately, now that I\nthink about it. They must be really\nbusy lately...",
+      "tr": "{{0:3:0200}}{{3:1:0600}}Hateno Kadim Teknoloji Laboratuvarı{{0:3:FFFF}} mı? Ha,\ntabii! Şu {{0:3:0200}}tepenin zirvesindeki bina{{0:3:FFFF}}.\n\n{{3:1:0001}}Yukarıda Sheikah kabilesinden biri yaşıyor.\nNelerle uğraştıklarını kestirmek imkansız.\n\nŞimdi düşündüm de son zamanlarda dışarı\nnadiren çıkıyorlar. Şu sıralar epey meşgul\nolmalılar..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0A00}}Oh, the {{0:3:0200}}blue flame{{0:3:FFFF}}!{{5:0}} I haven't seen that\nin quite a while.\n\n{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}How was the {{0:3:0200}}director{{0:3:FFFF}}?{{5:0}} We haven't\nseen the lab folks in a bit, so some\nof us were getting a little worried...",
+      "tr": "{{3:1:0A00}}Aa, {{0:3:0200}}Mavi Alev{{0:3:FFFF}}!{{5:0}} Bunu görmeyeli epey\nzaman olmuştu.\n\n{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}{{0:3:0200}}Müdür{{0:3:FFFF}} nasıldı?{{5:0}} Laboratuvardakileri bir\nsüredir göremediğimiz için bazılarımız\nbiraz meraklanmaya başlamıştı..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0510}}It's been a while since I saw the\n{{0:3:0200}}director{{0:3:FFFF}} carrying around that\n{{0:3:0200}}blue flame{{0:3:FFFF}}...",
+      "tr": "{{3:1:0510}}{{0:3:0200}}Müdür'ü{{0:3:FFFF}} elinde o {{0:3:0200}}Mavi Alev'le{{0:3:FFFF}} dolaşırken\ngörmeyeli epey zaman oldu..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0010}}Yup. {{5:0}}Rainin'.",
+      "tr": "{{3:1:0010}}Evet. {{5:0}}Yağıyor işte."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0010}}Don't think the rain's gonna let up\nanytime soon.",
+      "tr": "{{3:1:0010}}Yağmurun yakın zamanda dineceğini pek\nsanamıyorum."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Why don't we chat somewhere nicer?",
+      "tr": "{{3:1:0001}}Neden daha hoş bir yerde sohbet etmiyoruz?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0601}}Anything else you wanna ask?{{1:8:0200220048006100740065006E006F004E00500043003000300030005F004C00610062006F000300000004000000050000000003}}",
+      "tr": "{{3:1:0601}}Sormak istediğin başka bir şey var mı?{{1:8:0200220048006100740065006E006F004E00500043003000300030005F004C00610062006F000300000004000000050000000003}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0001}}Seems at least one member of the\nSheikah tribe has lived up there since\nthe time of the {{0:3:0200}}Great Calamity{{0:3:FFFF}}.\nThey call what goes on up there\nresearch,{{5:0}} but I don't know what kind.\n\n{{3:1:0B00}}Those folks up there should get out\nmore, y'know? It's not healthy to stay\ncooped up all day!",
+      "tr": "{{3:1:0001}}Görünüşe göre {{0:3:0200}}Büyük Felaket{{0:3:FFFF}} döneminden\nberi yukarıda Sheikah kabilesinden en az\nbir kişi yaşıyor.\nYukarıda yaptıkları işe araştırma diyorlar,{{5:0}}\nama ne tür bir araştırma bilmiyorum.\n\n{{3:1:0B00}}Yukarıdakiler biraz daha dışarı çıkmalı, değil\nmi? Bütün gün içeri tıkılıp kalmak hiç\nsağlıklı değil!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0600}}If you're looking for the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}},{{5:0}}\nit's atop the {{0:3:0200}}small hill{{0:3:FFFF}} to the east.",
+      "tr": "{{3:1:0600}}Eğer {{0:3:0200}}Hateno Kadim Teknoloji Laboratuvarı'nı{{0:3:FFFF}}\narıyorsan,{{5:0}} doğudaki {{0:3:0200}}küçük tepenin{{0:3:FFFF}}\nüzerindedir."
+    }
+  ]
+}

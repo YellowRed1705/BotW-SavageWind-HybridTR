@@ -1,0 +1,30 @@
+{
+  "file": "EventFlowMsg/Npc_Remains_Fancier001.msbt",
+  "entries": [
+    {
+      "label": "Near",
+      "en": "And this... Is that...?",
+      "tr": "Peki bu... O mu...?"
+    },
+    {
+      "label": "Talk000",
+      "en": "{{3:1:0109}}This must be fate. It must!{{0:4}}As someone who adores ancient things, \nI'm so lucky that you decided to roll\ninto my life!\nOh, I know! I'm going to call you...{{5:1}}\nRoscoe!",
+      "tr": "{{3:1:0109}}Bu kader olmalı. Kesinlikle!{{0:4}}Kadim şeylere bayılan biri olarak,\nhayatıma yuvarlanıp girdiğin için\nçok şanslıyım!\nHa, buldum! Sana...{{5:1}}\nRoscoe diyeceğim!"
+    },
+    {
+      "label": "Talk003",
+      "en": "{{3:1:010A}}My dear Roscoe...\nI'll never forget you.",
+      "tr": "{{3:1:010A}}Sevgili Roscoe'm...\nSeni asla unutmayacağım."
+    },
+    {
+      "label": "Talk001",
+      "en": "{{3:1:070A}}You are the inspiration of my\nimagination! You really are!{{0:4}}Yes, I've been daydreaming while\nrecalling those wonderful Guardians\nyou showed me!",
+      "tr": "{{3:1:070A}}Hayal gücümün ilham kaynağısın!\nGerçekten öylesin!{{0:4}}Evet, bana gösterdiğin o harika\nMuhafızları hatırlayıp hayallere\ndalıyorum!"
+    },
+    {
+      "label": "Talk002",
+      "en": "{{3:1:0709}}Roscoe? Who in the world is that?{{5:1}}\nI can't remember!",
+      "tr": "{{3:1:0709}}Roscoe mu? O da kimmiş?{{5:1}}\nHatırlamıyorum!"
+    }
+  ]
+}

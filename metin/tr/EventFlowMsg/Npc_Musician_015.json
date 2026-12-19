@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_015.msbt",
+  "entries": [
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:070B}}Oh ho! It's you!{{5:0}} Although I guess\nI shouldn't be surprised to see you here.",
+      "tr": "{{3:1:070B}}Oh ho! Sensin!{{5:0}} Gerçi seni burada\ngördüğüme şaşırmamam gerekirdi."
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Ack!",
+      "tr": "{{4:1:14CD}}Eyvah!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Knock it off!",
+      "tr": "Kes şunu!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Stop it!",
+      "tr": "Dur artık!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAAAA!",
+      "tr": "VAAAAAA!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Watch it!",
+      "tr": "Dikkat et!"
+    }
+  ]
+}

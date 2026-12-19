@@ -1,0 +1,100 @@
+{
+  "file": "EventFlowMsg/Kakariko_Ch_006.msbt",
+  "entries": [
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0700}}That's right, my good man! I knew it the\nmoment I saw ya...\n\n{{3:1:0109}}I had you figured for one heck of an\narcher. And I'm head over heels for a\nfine slice of man that can use a bow!\nSo how about it? Why not take out that\nbow and show me something special?{{1:4:000001000001}}",
+      "tr": "{{3:1:0700}}İşte böyle yakışıklı! Seni gördüğüm ilk\nanda anlamıştım zaten...\n\n{{3:1:0109}}Gözümden kaçmaz, yaman bir okçusun\nsen. Yay kullanmayı bilen şöyle dalyan\ngibi erkeklere de bayılırım!\nEe, ne dersin? Çıkarsana şu yayını da\nbana özel bir hünerini göster!{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "You got it!",
+      "tr": "Sen iste yeter!"
+    },
+    {
+      "label": "0001",
+      "en": "Um... No, thanks.",
+      "tr": "Şey... Sağ ol, kalsın."
+    },
+    {
+      "label": "0002",
+      "en": "Goddess Statue?",
+      "tr": "Tanrıça Heykeli mi?"
+    },
+    {
+      "label": "0003",
+      "en": "I don't want to...",
+      "tr": "Canım istemiyor..."
+    },
+    {
+      "label": "0004",
+      "en": "I'll take that quest!",
+      "tr": "Görevi kabul ediyorum!"
+    },
+    {
+      "label": "0005",
+      "en": "Buy from me!",
+      "tr": "Bir şeyler satacağım!"
+    },
+    {
+      "label": "0006",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:0700}}I like your attitude! All you gotta do is\n{{0:3:0000}}light{{0:3:FFFF}} the {{0:3:0000}}torches by the Goddess Statue{{0:3:FFFF}}.\n\nThink you're up for the challenge?{{1:5:0000020003000002}}",
+      "tr": "{{3:1:0700}}Bu tavrın hoşuma gitti! Tek yapman gereken\n{{0:3:0000}}Tanrıça Heykeli'nin yanındaki meşaleleri{{0:3:FFFF}}\n{{0:3:0000}}yakmak{{0:3:FFFF}}. Var mısın bu işe?{{1:5:0000020003000002}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0006}}You really don't know about the\n{{0:3:0000}}Goddess Statue{{0:3:FFFF}}?\n\nIt's by the {{0:3:0000}}spring{{0:3:FFFF}} in front of Lady Impa's\nhome. I don't know who put it there,\nbut it's been there forever.",
+      "tr": "{{3:1:0006}}{{0:3:0000}}Tanrıça Heykeli'ni{{0:3:FFFF}} gerçekten bilmiyor\nmusun?\n\nLeydi Impa'nın evinin önündeki {{0:3:0000}}pınarın{{0:3:FFFF}}\nbaşında durur. Oraya kim koymuş bilmem\nama kendimi bildim bileli oradadır."
+    },
+    {
+      "label": "Talk11",
+      "en": "{{3:1:0000}}So...are you gonna do it or not?{{1:5:0000020003000002}}",
+      "tr": "{{3:1:0000}}Ee... yapacak mısın, yapmayacak mısın?{{1:5:0000020003000002}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:0900}}Oh. That's a shame.\n\n\nIf you had entertained me, I was going to\nreward you with something more than\nworth your time.",
+      "tr": "{{3:1:0900}}Ah, yazık oldu.\n\n\nGözümü gönlümü açsaydın sana zahmetine\nfazlasıyla değecek güzel bir ödül\nverecektim oysa."
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:070B}}The thought of a young hunk drawing a\nbow just makes my day!",
+      "tr": "{{3:1:070B}}Genç ve yakışıklı bir yiğidin yay gerdiğini\ndüşünmek bile neşemi yerine getiriyor!"
+    },
+    {
+      "label": "Talk08",
+      "en": "{{3:1:0B00}}Mmm...{{5:1}} An archer with a strong build...{{5:1}}\nI could look at you all day!\n\n{{3:1:0000}}...Oh! Sorry—my imagination ran away\nwith me. Did you need something?{{1:5:0400050006000002}}",
+      "tr": "{{3:1:0B00}}Mmm...{{5:1}} Yapılı, güçlü kuvvetli bir okçu...{{5:1}}\nSana bütün gün bakabilirim!\n\n{{3:1:0000}}...Aa! Kusura bakma, hayallere dalıp\ngitmişim. Bir şey mi lazımdı?{{1:5:0400050006000002}}"
+    },
+    {
+      "label": "Talk09",
+      "en": "{{3:1:030C}}Where can I find the perfect man to show\nme a feat of skill...",
+      "tr": "{{3:1:030C}}Bana maharetini gösterecek o kusursuz\nerkeği nerede bulacağım acaba..."
+    },
+    {
+      "label": "Talk10",
+      "en": "{{3:1:0000}}Do you need something else?{{1:5:0400050006000002}}",
+      "tr": "{{3:1:0000}}Başka bir isteğin var mı?{{1:5:0400050006000002}}"
+    },
+    {
+      "label": "Near00",
+      "en": "This is gonna be great!",
+      "tr": "Harika olacak bu!"
+    },
+    {
+      "label": "Near01",
+      "en": "Done already?",
+      "tr": "Bu kadar çabuk mu?"
+    },
+    {
+      "label": "Near02",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    }
+  ]
+}

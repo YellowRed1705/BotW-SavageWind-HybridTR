@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/KnightDoll.msbt",
+  "entries": [
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0001}}{{4:1:19CD}}Sav'otta.",
+      "tr": "{{3:1:0001}}{{4:1:19CD}}Sav'otta."
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq.",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq."
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba.",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba."
+    },
+    {
+      "label": "Talk_00",
+      "en": "{{3:1:0B00}}It was over there the whole time?{{0:2:5000}}\nI thought it strange that the sandstorm over there\nnever lifted...{{0:2:6400}}{{5:2}}",
+      "tr": "{{3:1:0B00}}Baştan beri orada mıymış?{{0:2:5000}}\nOradaki kum fırtınasının hiç dinmemesi\ntuhafıma gitmişti zaten...{{0:2:6400}}{{5:2}}"
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0008}}Mmm... Huh?\n\n\nAnd what is a Hylian vai like yourself\ndoing here?{{1:4:020003000001}}",
+      "tr": "{{3:1:0008}}Mımm... Ha?\n\n\nSenin gibi bir Hylian vai'nin burada\nne işi var?{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "What are you doing?",
+      "tr": "Sen ne yapıyorsun?"
+    },
+    {
+      "label": "0003",
+      "en": "Gotta go.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0004}}I'm an archaeologist...of sorts. I was just\nporing over some ancient text that I\ndiscovered the other day...\n{{3:1:070A}}{{0:2:7D00}}And I've finally decoded it!{{0:2:6400}}\n\n\n{{3:1:0100}}Well...part of it, at least.\n...But the rest is not far off.\n\nWith this discovery, I'll finally be able to\nmake a name for myself as an\narchaeologist!\n{{3:1:0700}}{{0:2:7D00}}OF COURSE!{{5:2}}{{0:2:6400}}\n\n\nYou and I meeting here is no\ncoincidence. I've never been one to\nquestion fate.\nI can't explain why...but I trust you for\nsome reason. I'll tell you the details of\nmy research if you can keep a secret.{{1:4:040005000001}}",
+      "tr": "{{3:1:0004}}Ben bir nevi... arkeoloğum. Geçen gün\nkeşfettiğim kadim bir metni dikkatle\ninceliyordum da...\n{{3:1:070A}}{{0:2:7D00}}Sonunda şifresini çözdüm!{{0:2:6400}}\n\n\n{{3:1:0100}}Yani... en azından bir kısmını.\n...Ama gerisi de yakındır.\n\nBu keşifle birlikte sonunda bir arkeolog\nolarak adımı duyurabileceğim!\n{{3:1:0700}}{{0:2:7D00}}TABİİ YA!{{5:2}}{{0:2:6400}}\n\n\nSeninle burada karşılaşmamız tesadüf\ndeğil. Kaderi sorgulayan biri hiç olmadım.\nNedenini açıklayamam ama... nedense\nsana güveniyorum. Sır tutabilirsen\naraştırmamın ayrıntılarını anlatırım.{{1:4:040005000001}}"
+    },
+    {
+      "label": "0004",
+      "en": "My lips are sealed.",
+      "tr": "Ağzım sıkıdır."
+    },
+    {
+      "label": "0005",
+      "en": "I need to go.",
+      "tr": "Gitmem lazım."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0004}}There's a temple east of here near\nthe entrance to the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}.\n\nIt's dedicated to the {{0:3:0200}}seven giant statues\nof the heroines{{0:3:FFFF}}, said to be the divine\nprotectors of the Gerudo.\nIt was at this temple that I originally\ndiscovered the ancient scripture.\nIt reads:\n\"When the symbols of the seven find\ntheir place, the blessed path will be\nrevealed.\"\n...That's all I've been able to decipher\nso far.\n\nIt's believed that people once came from\naround the world in search of the\nheroines' blessing.\n{{3:1:0B00}}But as far as I can tell, it doesn't appear\nthat anyone has found it yet...{{1:4:060007000001}}",
+      "tr": "{{3:1:0004}}Buradan doğuda, {{0:3:0200}}Gerudo Çölü{{0:3:FFFF}} girişinin\nyakınlarında bir tapınak var.\n\nGerudoların ilahi koruyucuları olduğu\nsöylenen {{0:3:0200}}yedi dev kadın kahraman\nheykeline{{0:3:FFFF}} adanmıştır.\nKadim yazıtı ilk olarak işte bu tapınakta\nkeşfettim. Şöyle yazıyor:\n\"Yedilerin simgeleri yerini bulduğunda,\nkutsanmış yol açığa çıkacaktır.\"\n...Şimdiye dek çözebildiğim kısmı\nbu kadar.\n\nEskiden dünyanın dört bir yanından\ninsanların kadın kahramanların kutsamasını\nbulmak için buraya geldiğine inanılır.\n{{3:1:0B00}}Ancak görebildiğim kadarıyla henüz\nkimse onu bulabilmiş değil...{{1:4:060007000001}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0900}}What? You're joking, right?{{5:0}}\n\n\nLook, whenever I talk to my sister about\nthis, she spaces out. I need someone to\ntalk to, so YOU'RE GOING TO LISTEN!{{5:0}}\n{{3:1:0000}}Hoo...{{5:0}} Sorry about that.{{5:2}}\nThere's a temple east of here near\nthe entrance to the {{0:3:0200}}Gerudo Desert{{0:3:FFFF}}.{{5:0}}\nIt's dedicated to the {{0:3:0200}}seven giant statues\nof the heroines{{0:3:FFFF}}, said to be the divine\nprotectors of the Gerudo.\nIt was at this temple that I originally\ndiscovered the ancient scripture.\nIt reads:\n\"When the symbols of the seven find\ntheir place, the blessed path will be\nrevealed.\"{{5:0}}\n...That's all I've been able to decipher\nso far.\n\nIt's believed that people once came from\naround the world in search of the\nheroines' blessing.\n{{3:1:0B00}}But as far as I can tell, no one has found\nit yet.{{1:4:060007000001}}",
+      "tr": "{{3:1:0900}}Ne? Şaka yapıyorsun, değil mi?{{5:0}}\n\n\nBak, ablama ne zaman bu konudan\nbahsetsem dalıp gidiyor. Konuşacak biri\nlazım, o yüzden BENİ DİNLEYECEKSİN!{{5:0}}\n{{3:1:0000}}Huu...{{5:0}} Kusura bakma.{{5:2}}\nBuradan doğuda, {{0:3:0200}}Gerudo Çölü{{0:3:FFFF}} girişinin\nyakınlarında bir tapınak var.{{5:0}}\nGerudoların ilahi koruyucuları olduğu\nsöylenen {{0:3:0200}}yedi dev kadın kahraman\nheykeline{{0:3:FFFF}} adanmıştır.\nKadim yazıtı ilk olarak işte bu tapınakta\nkeşfettim. Şöyle yazıyor:\n\"Yedilerin simgeleri yerini bulduğunda,\nkutsanmış yol açığa çıkacaktır.\"{{5:0}}\n...Şimdiye dek çözebildiğim kısmı\nbu kadar.\n\nEskiden dünyanın dört bir yanından\ninsanların kadın kahramanların kutsamasını\nbulmak için buraya geldiğine inanılır.\n{{3:1:0B00}}Ancak görebildiğim kadarıyla henüz\nhiç kimse onu bulamamış.{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Blessing?",
+      "tr": "Kutsama mı?"
+    },
+    {
+      "label": "0007",
+      "en": "I see.",
+      "tr": "Anladım."
+    },
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0B00}}I'm not sure what exactly it means, but\nmaybe I'll find out once I've deciphered\nmore of the text.\n{{3:1:0000}}I'm not sure if this is related, but it's said\nthe heroines held powers that were part\nof a bigger whole.\nEach heroine had a different power:\nskill, spirit, endurance, knowledge, flight,\nmotion, and gentleness.\nBut they all look the same to me.",
+      "tr": "{{3:1:0B00}}Tam olarak ne anlama geldiğinden emin\ndeğilim ama metnin kalanını çözdüğümde\nöğrenebilirim sanırım.\n{{3:1:0000}}Bununla ilgisi var mı bilmiyorum ama\nkadın kahramanların daha büyük bir\nbütünün parçası olan güçler taşıdığı söylenir.\nHer birinin farklı bir gücü varmış:\nmaharet, ruh, dayanıklılık, bilgelik,\nuçuş, hareket ve şefkat.\nAma bana hepsi aynı görünüyor."
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0709}}I should understand the entire script\nbefore long, but that's only the\nbeginning of my problems.{{5:2}}\n{{3:1:0900}}That {{0:3:0200}}Divine Beast {{0:3:FFFF}}has been moving\naround the area, making it harder for me\nto conduct my research.\nThat thing has no respect for academia!",
+      "tr": "{{3:1:0709}}Çok geçmeden yazıtın tamamını çözerim,\nama dertlerim bununla bitmiyor ki.{{5:2}}\n{{3:1:0900}}Şu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} bölgede dolanıp\nduruyor, bu da araştırmamı yürütmemi\nzorlaştırıyor.\nŞu şeyin bilim dünyasına zerre kadar\nsaygısı yok!"
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0709}}Before long, I'll understand the entire\ntext!{{5:2}}\n\nFortunately that {{0:3:0200}}Divine Beast {{0:3:FFFF}}has\nquieted down, so I can conduct my\nresearch in peace.",
+      "tr": "{{3:1:0709}}Çok geçmeden metnin tamamını\nanlayacağım!{{5:2}}\n\nNeyse ki şu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşti de\naraştırmamı huzur içinde yapabiliyorum."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0400}}Wait, you're leaving already?\n\n\n{{3:1:0900}}Oh. I thought that you came to hear\nthe Legend of the Seven Heroines...{{5:2}}\n\n{{0:2:5000}}My sister won't listen to me, so I was hoping\nsomeone else would...{{0:2:6400}}",
+      "tr": "{{3:1:0400}}Dur, şimdiden gidiyor musun?\n\n\n{{3:1:0900}}Aa. Ben de Yedi Kadın Kahraman\nEfsanesi'ni dinlemeye geldin sanmıştım...{{5:2}}\n\n{{0:2:5000}}Ablam beni hiç dinlemiyor, belki başkası\ndinler diye ummuştum...{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0B00}}\"When the symbols of the seven find\ntheir place, the blessed path will be\nrevealed.\"\nWell, we know the place it's referring to.\nI just need to finish deciphering the full\ntext now.{{1:5:0000010008000002}}",
+      "tr": "{{3:1:0B00}}\"Yedilerin simgeleri yerini bulduğunda,\nkutsanmış yol açığa çıkacaktır.\"\nEh, bahsettiği yeri biliyoruz artık.\nTek yapmam gereken metnin tamamını\nçözmeyi bitirmek.{{1:5:0000010008000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Where is it?",
+      "tr": "Neredeymiş?"
+    },
+    {
+      "label": "0001",
+      "en": "Blessing?",
+      "tr": "Kutsama mı?"
+    },
+    {
+      "label": "0008",
+      "en": "Bye!",
+      "tr": "Görüşürüz!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0604}}The temple with the giant statues is {{0:3:0000}}near\nthe entrance to Gerudo Desert{{0:3:FFFF}}, but the\nsandstorm presents a problem.\nAnd that {{0:3:0200}}Divine Beast{{0:3:FFFF}} isn't in the most\nwelcoming mood. Approaching the\ntemple will be difficult.",
+      "tr": "{{3:1:0604}}Dev heykellerin olduğu tapınak {{0:3:0000}}Gerudo\nÇölü girişinin yakınlarında{{0:3:FFFF}}, fakat kum\nfırtınası sorun çıkarıyor.\nÜstelik şu {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} da pek misafirperver\nhalde değil. Tapınağa yaklaşmak güç\nolacaktır."
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0604}}The temple with the giant statues is {{0:3:0000}}near\nthe entrance to Gerudo Desert{{0:3:FFFF}}.\n\nNow that the {{0:3:0200}}Divine Beast {{0:3:FFFF}}has calmed\ndown, I should be able to explore the\narea.\nAlthough I still have the sandstorm to\ncontend with...",
+      "tr": "{{3:1:0604}}Dev heykellerin olduğu tapınak {{0:3:0000}}Gerudo\nÇölü girişinin yakınlarında{{0:3:FFFF}}.\n\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} artık sakinleştiğine göre\nbölgeyi keşfe çıkabilirim.\nGerçi hala baş etmem gereken bir kum\nfırtınası var..."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0900}}I wish my sister was more like you. If\nshe'd take more interest in my research,\nshe might learn something useful.\n{{3:1:0000}}Instead she spends her time obsessing\nover Lady Urbosa. She won't even give\nme the time of day.",
+      "tr": "{{3:1:0900}}Keşke ablam da biraz senin gibi olsaydı.\nAraştırmama birazcık ilgi gösterseydi\nişe yarar bir şeyler öğrenebilirdi.\n{{3:1:0000}}Bunun yerine bütün vaktini Leydi Urbosa\ntakıntısıyla geçiriyor. Yüzüme bile\nbaktığı yok."
+    },
+    {
+      "label": "Near_002",
+      "en": "I see...",
+      "tr": "Anlıyorum..."
+    }
+  ]
+}

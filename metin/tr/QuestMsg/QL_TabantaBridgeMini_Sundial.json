@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_TabantaBridgeMini_Sundial.msbt",
+  "entries": [
+    {
+      "label": "QL_TabantaBridgeMini_Sundial_Name",
+      "en": "A Gift for the Great Fairy",
+      "tr": "Büyük Peri'ye Bir Hediye"
+    },
+    {
+      "label": "QL_TabantaBridgeMini_Sundial_Desc",
+      "en": "At the Tabantha Bridge Stable, Toren gave you\n{{0:3:0000}}500 rupees {{0:3:FFFF}}and asked you to make an offering\nto the Great Fairy.\n\nClimb the tower beyond Tabantha Great Bridge\nin the afternoon and {{0:3:0000}}follow its shadow{{0:3:FFFF}} to locate\nthe Great Fairy Fountain.",
+      "tr": "Tabantha Köprüsü Ahırı'nda Toren sana\n{{0:3:0000}}500 rupi{{0:3:FFFF}} verdi ve Büyük Peri'ye bir sunu\nyapmanı istedi.\n\nÖğleden sonra Tabantha Büyük Köprüsü'nün\nötesindeki kuleye tırman ve Büyük Peri\nPınarı'nı bulmak için {{0:3:0000}}gölgesini takip et{{0:3:FFFF}}."
+    },
+    {
+      "label": "QL_TabantaBridgeMini_Sundial_Play",
+      "en": "You made an offering{{0:3:0000}} {{0:3:FFFF}}to the Great Fairy,\nfulfilling your promise to Toren.\n\nReport back to the Tabantha Bridge Stable \nwhere Toren is waiting.",
+      "tr": "Toren'e verdiğin sözü tutup Büyük Peri'ye\nsununu{{0:3:0000}} {{0:3:FFFF}}yaptın.\n\nToren'in beklediği Tabantha Köprüsü Ahırı'na\ndönüp haber ver."
+    },
+    {
+      "label": "QL_TabantaBridgeMini_Sundial_Finish",
+      "en": "You told Toren that you made an offering to the\nGreat Fairy.\n\nWill Toren's lifelong dream of meeting the\nGreat Fairy come true for him at last?",
+      "tr": "Toren'e Büyük Peri'ye sunu yaptığını bildirdin.\n\nAcaba Toren'in ömür boyu kurduğu Büyük Peri\nile tanışma hayali sonunda gerçek olacak mı?"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "QuestMsg/QL_CarryingBlueFireEXMini.msbt",
+  "entries": [
+    {
+      "label": "QL_CarryingBlueFireEXMini_Name",
+      "en": "Locked Mementos",
+      "tr": "Kilitli Hatıralar"
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Desc",
+      "en": "According to Impa, the Sheikah Slate that\nZelda left to guide you is incomplete.\n\nThe {{0:3:0000}}director{{0:3:FFFF}} at the Hateno Ancient Tech Lab\nin Hateno Village may know a way to restore\nthe Sheikah Slate's missing components.\n\nUse the map to find the location of the\nHateno Ancient Tech Lab and its {{0:3:0000}}director{{0:3:FFFF}}.",
+      "tr": "Impa'nın anlattığına göre Zelda'nın sana yol\ngöstermesi için bıraktığı Sheikah Tableti\neksik.\n\nHateno Köyü'ndeki Hateno Kadim Teknoloji\nLaboratuvarı'nın {{0:3:0000}}müdürü{{0:3:FFFF}}, Sheikah Tabletinin\neksik parçalarını onarmanın yolunu biliyor\nolabilir.\n\nHaritanı kullanarak Hateno Kadim Teknoloji\nLaboratuvarı'nı ve {{0:3:0000}}müdürünü{{0:3:FFFF}} bul."
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Permit",
+      "en": "The Hateno Ancient Tech Lab's director can't\nfix the Sheikah Slate until the Guidance Stone\nis operational again. The only way to power\nthe Guidance Stone is to light the furnace on\nthe outer wall of the tech lab with a blue flame.\n\nCarry the {{0:3:0000}}blue flame{{0:3:FFFF}} from the ancient furnace\nin Hateno Village to the tech lab, and use it to\nlight the lab's {{0:3:0000}}furnace{{0:3:FFFF}}.",
+      "tr": "Hateno Kadim Teknoloji Laboratuvarı'nın\nmüdürü, Rehber Taş yeniden çalışmadan\nSheikah Tabletini onaramıyor. Rehber Taş'a\ngüç vermenin tek yolu ise laboratuvarın dış\nduvarındaki ocağı mavi alevle yakmak.\n\nHateno Köyü'ndeki kadim ocaktan {{0:3:0000}}mavi alevi{{0:3:FFFF}}\nlaboratuvara taşı ve laboratuvarın {{0:3:0000}}ocağını{{0:3:FFFF}}\ntutuştur."
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Carry",
+      "en": "The blue flame in the furnace is now\npowering the Hateno Ancient Tech Lab's\nGuidance Stone.\n\n{{0:3:0000}}Report {{0:3:FFFF}}to the director so that she can repair\nyour Sheikah Slate.",
+      "tr": "Ocaktaki mavi alev artık Hateno Kadim\nTeknoloji Laboratuvarı'nın Rehber Taş'ına\ngüç veriyor.\n\nSheikah Tabletini onarması için müdüre\n{{0:3:0000}}haber ver{{0:3:FFFF}}."
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Fired",
+      "en": "Purah has fixed the Sheikah Slate, restoring\nthe last of its {{0:3:0000}}basic runes {{0:3:FFFF}}from 100 years ago.\n\nSnap an image of Purah using the {{0:3:0000}}Camera {{0:3:FFFF}}rune!",
+      "tr": "Purah, Sheikah Tabletini onararak 100 yıl\nöncesinden kalan son {{0:3:0000}}temel rünleri{{0:3:FFFF}} de\ngeri getirdi.\n\n{{0:3:0000}}Kamera{{0:3:FFFF}} rününü kullanarak Purah'nın bir\nfotoğrafını çek!"
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Camera",
+      "en": ""
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Repaired",
+      "en": "You proved the Camera works again by\ncapturing an image of Purah!\n\nAccording to Purah, the album already has\npictures from the past in it.\n\nWhere could these have come from? {{0:3:0000}}Impa{{0:3:FFFF}} in\nKakariko Village may have the answer.",
+      "tr": "Purah'nın fotoğrafını çekerek Kameranın\nyeniden çalıştığını kanıtladın!\n\nPurah'nın söylediğine göre Albümde geçmişten\nkalma fotoğraflar zaten varmış.\n\nBunlar nereden gelmiş olabilir?\nKakariko Köyü'ndeki {{0:3:0000}}Impa{{0:3:FFFF}} cevabı biliyor\nolabilir."
+    },
+    {
+      "label": "QL_CarryingBlueFireEXMini_Finish",
+      "en": "You let Impa know that the basic runes of the\nSheikah Slate have been restored.\n\nShe told you that the pictures in the album are\nZelda's memories from 100 years ago.\n\nVisit the various spots shown in the images\nZelda left behind to recall your own memories\nfrom that era!",
+      "tr": "Sheikah Tabletinin temel rünlerinin onarıldığını\nImpa'ya bildirdin.\n\nImpa, Albümdeki fotoğrafların Zelda'nın 100\nyıl öncesine ait anıları olduğunu söyledi.\n\nO döneme dair kendi anılarını yeniden\nhatırlamak için Zelda'nın geride bıraktığı\nfotoğraflardaki yerleri ziyaret et!"
+    }
+  ]
+}

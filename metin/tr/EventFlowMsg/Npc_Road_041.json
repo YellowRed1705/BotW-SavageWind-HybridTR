@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_041.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0012}}Phew...{{5:0}} You really saved my skin!",
+      "tr": "{{3:1:0012}}Oh...{{5:0}} Postumu gerçekten kurtardın!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}Oh, I'm saved!{{5:1}}\nThank you!",
+      "tr": "{{3:1:0012}}Oh, kurtuldum!{{5:1}}\nTeşekkürler!"
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0012}}Oh, man, I barely held on to my life...{{5:0}}\nThanks for your help!",
+      "tr": "{{3:1:0012}}Vay canına, canımı zor kurtardım...{{5:0}}\nYardımın için sağ ol!"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0012}}I...{{5:0}} I survived?!{{5:1}}\nThank you!",
+      "tr": "{{3:1:0012}}Ben...{{5:0}} Hayatta mıyım?!{{5:1}}\nTeşekkürler!"
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0012}}Phew, I was no match for those\nmonsters.{{5:1}} Thanks for helping out!",
+      "tr": "{{3:1:0012}}Oh, o canavarlarla baş edemezdim.{{5:1}}\nYardım ettiğin için sağ ol!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0012}}I barely made it out with my life!",
+      "tr": "{{3:1:0012}}Canımı kıl payı kurtardım!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}If that had been any closer, I would have\nbeen done in for sure.",
+      "tr": "{{3:1:030C}}Biraz daha yaklaşsa kesin işim bitmişti."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}Yee-owch!{{5:1}}\nI guess danger and traveling go hand\nin hand, huh?",
+      "tr": "{{3:1:030C}}Ay-ah!{{5:1}}\nTehlike ve yolculuk hep el ele gidiyor\ngaliba, ha?"
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}*huff...*{{5:0}} *puff...*{{5:1}} *gasp...* {{5:0}}\nPhew...",
+      "tr": "{{3:1:032A}}*hoh...*{{5:0}} *pof...*{{5:1}} *nefes nefese...* {{5:0}}\nOh..."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}That sucker's got his sights set on me...{{5:2}}\nAnd my dance card is wide open!",
+      "tr": "{{3:1:032A}}O herif gözünü bana dikti...{{5:2}}\nBenim de dans listem bomboş!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}Egads, it's a {{0:3:0200}}{{5:2}}Guardian{{0:3:FFFF}}! {{5:0}}Run for your life!",
+      "tr": "{{3:1:041F}}Vay anasını, bir {{0:3:0200}}{{5:2}}Muhafız{{0:3:FFFF}}! {{5:0}}Canını\nkurtaran kaçsın!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}This is all I can offer you.",
+      "tr": "{{3:1:010B}}Sana verebileceğim tek şey bu."
+    },
+    {
+      "label": "Near00",
+      "en": "Skull Lake... Where is it?",
+      "tr": "Kafatası Gölü... Nerede bu?"
+    },
+    {
+      "label": "Near01",
+      "en": "The Spring of Power...",
+      "tr": "Güç Pınarı..."
+    },
+    {
+      "label": "Near02",
+      "en": "Ancient arrows... Hmm...",
+      "tr": "Kadim oklar... Hım..."
+    },
+    {
+      "label": "Near03",
+      "en": "The Fang and Bone...",
+      "tr": "Diş ve Kemik..."
+    },
+    {
+      "label": "Near04",
+      "en": "What horrible weather.",
+      "tr": "Ne berbat hava."
+    },
+    {
+      "label": "MSG_Akka_00",
+      "en": "{{3:1:0004}}You ever heard of the {{0:3:0000}}Spring of Power{{0:3:FFFF}}\nin the Akkala region? I've only heard\nrumors about it myself.\nI wonder if what they say is true...{{5:0}} {{3:1:0510}}That a\nmystical force repels anyone who tries to\ntake a dip.{{5:1}} Or maybe it strengthens you?",
+      "tr": "{{3:1:0004}}Akkala bölgesindeki {{0:3:0000}}Güç Pınarı'nı{{0:3:FFFF}}\nhiç duydun mu? Ben de sadece\nsöylentilerini duydum.\nDedikleri doğru mu acaba...{{5:0}} {{3:1:0510}}Girmeye\nçalışan herkesi gizemli bir güç geri\nitiyormuş.{{5:1}} Ya da belki güçlendiriyordur?"
+    },
+    {
+      "label": "MSG_Akka_00_1",
+      "en": "{{3:1:0510}}What would happen if I took a dip in\nthe {{0:3:0000}}Spring of Power{{0:3:FFFF}} in the Akkala\nregion?{{5:2}} Only one way to find out!",
+      "tr": "{{3:1:0510}}Akkala bölgesindeki {{0:3:0000}}Güç Pınarı'na{{0:3:FFFF}}\ngirsem ne olur acaba?{{5:2}} Öğrenmenin tek\nyolu var!"
+    },
+    {
+      "label": "MSG_Akka_01",
+      "en": "{{3:1:0002}}Have you heard about {{0:3:0000}}ancient arrows{{0:3:FFFF}}\nfrom the Akkala region?{{5:0}} I happen to\nhave the latest gossip on them.\n{{3:1:0004}}It's said they're so powerful they can\ntake down a {{0:3:0200}}Guardian {{0:3:FFFF}}with a single shot.",
+      "tr": "{{3:1:0002}}Akkala bölgesindeki {{0:3:0000}}kadim okları{{0:3:FFFF}}\nduydun mu?{{5:0}} Onlarla ilgili en taze\ndedikodu bende.\n{{3:1:0004}}O kadar güçlüymüş ki tek atışta bir\n{{0:3:0200}}Muhafız'ı{{0:3:FFFF}} indirebiliyormuş."
+    },
+    {
+      "label": "MSG_Akka_01_1",
+      "en": "{{3:1:0004}}They say {{0:3:0000}}ancient arrows{{0:3:FFFF}} from the Akkala\nregion are so powerful they can take\ndown a {{0:3:0200}}Guardian {{0:3:FFFF}}with a single shot.",
+      "tr": "{{3:1:0004}}Akkala bölgesindeki {{0:3:0000}}kadim oklar{{0:3:FFFF}} o\nkadar güçlüymüş ki tek atışta bir\n{{0:3:0200}}Muhafız'ı{{0:3:FFFF}} indirebiliyormuş."
+    },
+    {
+      "label": "MSG_Akka_02",
+      "en": "{{3:1:0002}}Have you heard the stories of those\nlabyrinthine ruins in the Akkala region?\nI just recently learned about them myself.\n{{3:1:0510}}You won't catch me wandering into them.{{5:1}}\nI have trouble enough finding my way\nout of bed in the morning.",
+      "tr": "{{3:1:0002}}Akkala bölgesindeki o labirent gibi\nharabelerin hikayelerini duydun mu?\nBen de daha yeni öğrendim.\n{{3:1:0510}}Beni oraların içinde dolaşırken asla\ngöremezsin.{{5:1}} Sabahları yataktan çıkacak\nyolu bile zor buluyorum."
+    },
+    {
+      "label": "MSG_Akka_02_1",
+      "en": "{{3:1:0010}}You won't find me wandering into the\nAkkala region's labyrinthine ruins. Lousy\nsense of direction...{{5:1}} I'd be lost for days.",
+      "tr": "{{3:1:0010}}Beni Akkala'nın labirent harabelerinde\ndolaşırken göremezsin. Yön duygum\nberbat...{{5:1}} Günlerce kaybolurum."
+    },
+    {
+      "label": "MSG_Akka_03",
+      "en": "{{3:1:0510}}I heard there's a girl named {{0:3:0200}}Cherry{{0:3:FFFF}} in\nthe Akkala region. They say she's a\ngreat chef!\n{{3:1:0512}}That's all I know about her, though, so\nI can't give you any more info.",
+      "tr": "{{3:1:0510}}Akkala bölgesinde {{0:3:0200}}Cherry{{0:3:FFFF}} adında bir\nkız varmış. Harika bir aşçıymış!\n\n{{3:1:0512}}Hakkında bildiğim tek şey bu ama,\ndaha fazla bilgi veremem."
+    },
+    {
+      "label": "MSG_Akka_03_1",
+      "en": "{{3:1:0012}}I don't know much about this girl named\n{{0:3:0200}}Cherry {{0:3:FFFF}}in the Akkala region except that\nshe's supposed to be a great chef.",
+      "tr": "{{3:1:0012}}Akkala bölgesindeki {{0:3:0200}}Cherry{{0:3:FFFF}} adlı bu\nkız hakkında harika bir aşçı olması\ndışında pek bir şey bilmiyorum."
+    },
+    {
+      "label": "MSG_Akka_04",
+      "en": "{{3:1:0002}}Have you heard about the\nAkkala Ancient Tech Lab? I\nonly know one thing about it...\n{{3:1:0004}}The {{0:3:0200}}Akkala Ancient Tech Lab{{0:3:FFFF}}'s\ndirector reports to the director\nof the {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}.\nThat said, I've never actually been\nto {{0:3:0200}}Hateno Village{{0:3:FFFF}} myself.",
+      "tr": "{{3:1:0002}}Akkala Kadim Teknoloji Laboratuvarı'nı\nduydun mu? Hakkında tek bir şey\nbiliyorum...\n{{3:1:0004}}{{0:3:0200}}Akkala Kadim Teknoloji Laboratuvarı'nın{{0:3:FFFF}}\nmüdürü, {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'nın{{0:3:FFFF}} müdürüne bağlıymış.\nGerçi ben {{0:3:0200}}Hateno Köyü'ne{{0:3:FFFF}} hiç\ngitmedim."
+    },
+    {
+      "label": "MSG_Akka_04_1",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Akkala Ancient Tech Lab{{0:3:FFFF}}'s\ndirector reports to the director\nof the {{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Akkala Kadim Teknoloji Laboratuvarı'nın{{0:3:FFFF}}\nmüdürü, {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'nın{{0:3:FFFF}} müdürüne bağlıymış."
+    },
+    {
+      "label": "RetMSG_Akka_00",
+      "en": "{{3:1:0002}}Have you heard about the {{0:3:0200}}Fang and Bone{{0:3:FFFF}}\nin the Akkala region? I got the scoop if\nyou wanna hear it.\n{{3:1:0010}}They say it only opens at nighttime. It's\nsupposed to be located at {{0:3:0200}}Skull Lake{{0:3:FFFF}},\nbut I have no idea where that is.\nLong story short...{{5:2}}\nWell, I've misplaced my map.",
+      "tr": "{{3:1:0002}}Akkala bölgesindeki {{0:3:0200}}Diş ve Kemik'i{{0:3:FFFF}}\nduydun mu? Duymak istersen tüyosu\nbende.\n{{3:1:0010}}Sadece geceleri açılıyormuş. {{0:3:0200}}Kafatası\nGölü'ndeymiş{{0:3:FFFF}} ama orası nerede hiçbir\nfikrim yok.\nUzun lafın kısası...{{5:2}} Haritamı\nkaybettim."
+    },
+    {
+      "label": "RetMSG_Akka_00_1",
+      "en": "{{3:1:0004}}The {{0:3:0200}}Fang and Bone{{0:3:FFFF}} only opens up at\nnighttime.{{5:0}} Apparently it's at {{0:3:0200}}Skull Lake{{0:3:FFFF}},\nbut I don't know where that is.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Diş ve Kemik{{0:3:FFFF}} sadece geceleri açılıyormuş.{{5:0}}\n{{0:3:0200}}Kafatası Gölü'ndeymiş{{0:3:FFFF}} ama orası nerede\nbilmiyorum."
+    },
+    {
+      "label": "RetMSG_Akka_01",
+      "en": "{{3:1:0002}}Have you met a woman in the Akkala\nregion by the name of Nobo?{{5:1}} I happen\nto know her, so I can give you the skinny.\n{{3:1:0004}}She's the one who told me the rumors\nabout the {{0:3:0000}}Spring of Power{{0:3:FFFF}}.",
+      "tr": "{{3:1:0002}}Akkala bölgesinde Nobo adında bir\nkadınla tanıştın mı?{{5:1}} Onu tanıyorum,\no yüzden sana biraz bilgi verebilirim.\n{{3:1:0004}}{{0:3:0000}}Güç Pınarı{{0:3:FFFF}} söylentilerini bana anlatan\noydu."
+    },
+    {
+      "label": "RetMSG_Akka_01_1",
+      "en": "{{3:1:0510}}I must admit, this woman I met in the\nAkkala region has me curious. Her name\nis Nobo, and she had some good info.",
+      "tr": "{{3:1:0510}}İtiraf etmeliyim, Akkala bölgesinde\ntanıştığım bu kadın beni meraklandırdı.\nAdı Nobo, elinde iyi bilgiler vardı."
+    },
+    {
+      "label": "RetMSG_Akka_02",
+      "en": "{{3:1:0002}}Say, I bet you can't guess the total\npopulation of the Akkala region.{{5:1}}\n\n{{3:1:0004}}I have no idea myself.{{5:1}} I couldn't even\nbegin to fathom a guess.",
+      "tr": "{{3:1:0002}}Sahi, Akkala bölgesinin toplam nüfusunu\ntahmin edemezsin, bahse girerim.{{5:1}}\n\n{{3:1:0004}}Benim de hiçbir fikrim yok.{{5:1}} Tahmin\nbile yürütemem."
+    },
+    {
+      "label": "RetMSG_Akka_02_1",
+      "en": "{{3:1:0004}}Do you know the total population of the\nAkkala region?{{5:2}} Because I sure don't.",
+      "tr": "{{3:1:0004}}Akkala bölgesinin toplam nüfusunu\nbiliyor musun?{{5:2}} Çünkü ben hiç\nbilmiyorum."
+    },
+    {
+      "label": "RetMSG_Akka_03",
+      "en": "{{3:1:0002}}Hey, do you know anything about this\nwandering chef in the Akkala region?\n\n{{3:1:0004}}I don't know a single thing about him, so\nif you have any info on the guy, I'd love\nto hear it.",
+      "tr": "{{3:1:0002}}Hey, Akkala bölgesindeki şu gezgin aşçı\nhakkında bir şey biliyor musun?\n\n{{3:1:0004}}Ben tek bir şey bile bilmiyorum, o\nyüzden adam hakkında bilgin varsa\nduymayı çok isterim."
+    },
+    {
+      "label": "RetMSG_Akka_03_1",
+      "en": "{{3:1:0510}}I know a lot of things about a lot of\nthings, but this wandering chef from the\nAkkala region is a total mystery to me.",
+      "tr": "{{3:1:0510}}Bir sürü şey hakkında çok şey bilirim\nama Akkala bölgesinden bu gezgin aşçı\nbenim için tam bir muamma."
+    },
+    {
+      "label": "RetMSG_Akka_04",
+      "en": "{{3:1:0002}}Have you heard about the special version\nof rock, paper, scissors that's played in\nthe Akkala region?\n{{3:1:0004}}I don't know how to play it, but I don't\nreally care.{{5:1}} The information is probably\nbogus, anyway!\nI mean, the original version is just\nso perfect...",
+      "tr": "{{3:1:0002}}Akkala bölgesinde oynanan özel taş,\nkağıt, makas oyununu duydun mu?\n\n{{3:1:0004}}Nasıl oynanır bilmiyorum, umurumda da\ndeğil.{{5:1}} Zaten uydurma bir bilgidir!\n\nYani orijinal hali zaten o kadar\nmükemmel ki..."
+    },
+    {
+      "label": "RetMSG_Akka_04_1",
+      "en": "{{3:1:0510}}I heard there's a special version of rock,\npaper, scissors played in the Akkala\nregion, but it's probably just a rumor.",
+      "tr": "{{3:1:0510}}Akkala bölgesinde özel bir taş, kağıt,\nmakas oynanıyormuş ama sadece\nsöylentidir herhalde."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}You don't know where I can find\n{{0:3:0200}}{{5:0}}Skull Lake{{0:3:FFFF}}, do you? It's shaped like a\nskull, so it should be easy to find, but...\n{{3:1:0004}}Well, I lost my map, so I have no idea\nwhere to look.{{5:1}} Otherwise I could spot\nit, no problem.",
+      "tr": "{{3:1:0002}}{{0:3:0200}}{{5:0}}Kafatası Gölü'nü{{0:3:FFFF}} nerede bulacağımı\nbiliyor musun? Kafatası şeklinde olduğu\niçin bulması kolay olmalı ama...\n{{3:1:0004}}Haritamı kaybettiğim için nereye\nbakacağımı bilmiyorum.{{5:1}} Yoksa hemen\nbulurdum."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:050C}}Ugh, this stubborn horse just shuts down\nin this weather.{{5:1}} He won't move an inch\non a day like today!",
+      "tr": "{{3:1:050C}}Of, bu inatçı at böyle havalarda\nkilitlenip kalıyor.{{5:1}} Bugün bir adım bile\natmaz!"
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:050C}}My horse is in a bad mood because the\nweather took a turn for the worse.{{5:1}} I hope\nit clears up soon.",
+      "tr": "{{3:1:050C}}Hava bozduğu için atımın keyfi kaçık.{{5:1}}\nUmarım yakında açılır."
+    }
+  ]
+}

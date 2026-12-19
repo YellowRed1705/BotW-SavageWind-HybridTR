@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis011.msbt",
+  "entries": [
+    {
+      "label": "Talk_012",
+      "en": "{{3:1:0000}}{{4:1:19CD}}Sav'otta!",
+      "tr": "{{3:1:0000}}{{4:1:19CD}}Sav'otta!"
+    },
+    {
+      "label": "Talk_013",
+      "en": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!",
+      "tr": "{{3:1:0001}}{{4:1:1ACD}}Sav'aaq!"
+    },
+    {
+      "label": "Talk_014",
+      "en": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!",
+      "tr": "{{3:1:0001}}{{4:1:1BCD}}Sav'saaba!"
+    },
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0000}}This is {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}.\n\n\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}} is still a fair distance\nsouthwest of here. If you're headed\nthere, you should consider resting a bit.\nThough, you ARE a voe... Even if you\nmake it to town, you won't be able to\nget in...\nAll the same, the {{0:3:0200}}Divine Beast{{0:3:FFFF}} is kicking\nup a storm right now, so I don't\nrecommend going to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Burası {{0:3:0200}}Kara Kara Pazarı{{0:3:FFFF}}.\n\n\n{{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}} buranın epey\ngüneybatısında kalır. Oraya gidiyorsan\nbiraz dinlenmeni öneririm.\nGerçi sen bir voe'sun... Kasabaya\nulaşsan bile içeri giremezsin...\n\nHer halükarda {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} şu an\nfırtına koparıyor, {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}}\ngitmeni hiç tavsiye etmem.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk_023",
+      "en": "{{3:1:0000}}This is {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}.\n\n\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}} is still a fair distance\nfrom here. If you're headed there, you\nshould consider resting a bit.\nThough, you ARE a voe... Even if you\nmake it to town, you won't be able to\nget in...\nAll the same, the {{0:3:0200}}Divine Beast{{0:3:FFFF}} is kicking\nup a storm right now, so I don't\nrecommend going to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.{{1:6:04000000010002000003}}",
+      "tr": "{{3:1:0000}}Burası {{0:3:0200}}Kara Kara Pazarı{{0:3:FFFF}}.\n\n\n{{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}} buradan hala epey\nuzakta. Oraya gidiyorsan biraz\ndinlenmeni öneririm.\nGerçi sen bir voe'sun... Kasabaya\nulaşsan bile içeri giremezsin...\n\nHer halükarda {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} şu an\nfırtına koparıyor, {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}}\ngitmeni hiç tavsiye etmem.{{1:6:04000000010002000003}}"
+    },
+    {
+      "label": "Talk_005",
+      "en": "{{3:1:0000}}This is {{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}.\n\n\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}} is still a fair distance\nfrom here. If you're headed there, you\nshould consider resting a bit.\nAlthough... The {{0:3:0200}}Divine Beast{{0:3:FFFF}} is kicking\nup a storm right now, so it would be very\ndangerous to head that way.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Burası {{0:3:0200}}Kara Kara Pazarı{{0:3:FFFF}}.\n\n\n{{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}} buradan hala epey\nuzakta. Oraya gidiyorsan biraz\ndinlenmeni öneririm.\nGerçi... {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} şu an fırtına\nkoparıyor, o tarafa gitmek çok\ntehlikeli olur.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Gerudo Town?",
+      "tr": "Gerudo Kasabası mı?"
+    },
+    {
+      "label": "0001",
+      "en": "Divine Beast?",
+      "tr": "İlahi Canavar mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "Thank you.",
+      "tr": "Teşekkürler."
+    },
+    {
+      "label": "0004",
+      "en": "There's this merchant...",
+      "tr": "Bir tüccar varmış..."
+    },
+    {
+      "label": "Talk_024",
+      "en": "{{3:1:0006}}Oh, yes. And many, many more than just\none, to be sure.\n\nThat's because all the voe merchants are\ngathered here, hoping to get access to\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}.\nThey refuse to give up, even though voe\nare strictly forbidden from entering\nthe town.\nAlthough...{{5:0}} Now that you mention it, one\nmerchant in particular did stand out\nto me.\nI saw a {{0:3:0200}}Hylian vai{{0:3:FFFF}} merchant at the inn\nbefore. She was wearing traditional\nGerudo clothes, which caught my eye.\nShe's probably still around town;\nthat {{0:3:0200}}Divine Beast{{0:3:FFFF}} is scaring a lot of\npeople out of traveling.",
+      "tr": "{{3:1:0006}}Ah, evet. Hem de bir değil, pek çok.\n\n\nBütün voe tüccarlar {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}}\ngirebilme umuduyla buraya toplanıyor.\n\nVoe'ların kasabaya girmesi kesinlikle\nyasak olsa da pes etmiyorlar.\n\nGerçi...{{5:0}} Sen söyleyince aklıma geldi,\ntüccarlardan biri özellikle dikkatimi\nçekmişti.\nDaha önce handa bir {{0:3:0200}}Hylian vai{{0:3:FFFF}} tüccar\ngörmüştüm. Geleneksel Gerudo kıyafeti\ngiymişti, gözüme çarptı.\nMuhtemelen hala buralardadır; şu\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} yüzünden kimse yola\nçıkmaya cesaret edemiyor."
+    },
+    {
+      "label": "Talk_025",
+      "en": "{{3:1:0004}}If there's anything else you'd like to ask,\nfeel free.\n\nI'm on watch by myself every day,\nso it's nice to have someone to talk to.{{1:6:04000000010002000003}}",
+      "tr": "{{3:1:0004}}Sormak istediğin başka bir şey varsa\nçekinme.\n\nHer gün tek başıma nöbet tutuyorum,\nsohbet edecek birinin olması güzel.{{1:6:04000000010002000003}}"
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0006}}You don't know about {{0:3:0200}}Divine Beast Vah\nNaboris{{0:3:FFFF}}?\n\nSupposedly, it is the guardian deity for\nthe Gerudo people, but it suddenly\nstarted acting up a while back.\nThere's nothing we can do to stop it,\neither... It's protected by a fierce\nsandstorm and intense lightning.\nThough it hasn't yet, it could easily head\ntoward Gerudo Town or this oasis. I do\nmy best to keep an eye on it from here.{{1:4:000002000001}}",
+      "tr": "{{3:1:0006}}{{0:3:0200}}İlahi Canavar Vah Naboris'i{{0:3:FFFF}} bilmiyor\nmusun?\n\nSözde Gerudo halkının koruyucu ruhu,\nama bir süre önce aniden azıtmaya\nbaşladı.\nOnu durdurmak için elimizden bir şey de\ngelmiyor... Şiddetli bir kum fırtınası\nve yıldırımlarla korunuyor.\nHenüz yapmadı ama kolayca Gerudo\nKasabası'na ya da bu vahaya yönelebilir.\nBuradan elimden geldiğince gözlüyorum.{{1:4:000002000001}}"
+    },
+    {
+      "label": "Talk_018",
+      "en": "{{3:1:0006}}You don't know about {{0:3:0200}}Divine Beast Vah\nNaboris{{0:3:FFFF}}?\n\nSupposedly, it is the guardian deity for\nthe Gerudo people, but it suddenly\nstarted acting up a while back.\nThere's nothing we can do to stop it,\neither... It's protected by a fierce\nsandstorm and intense lightning.\nThough it hasn't yet, it could easily head\ntoward Gerudo Town or this oasis. I do\nmy best to keep an eye on it from here.{{1:10:030001CD}}",
+      "tr": "{{3:1:0006}}{{0:3:0200}}İlahi Canavar Vah Naboris'i{{0:3:FFFF}} bilmiyor\nmusun?\n\nSözde Gerudo halkının koruyucu ruhu,\nama bir süre önce aniden azıtmaya\nbaşladı.\nOnu durdurmak için elimizden bir şey de\ngelmiyor... Şiddetli bir kum fırtınası\nve yıldırımlarla korunuyor.\nHenüz yapmadı ama kolayca Gerudo\nKasabası'na ya da bu vahaya yönelebilir.\nBuradan elimden geldiğince gözlüyorum.{{1:10:030001CD}}"
+    },
+    {
+      "label": "Talk_026",
+      "en": "{{3:1:0006}}You don't know about {{0:3:0200}}Divine Beast Vah\nNaboris{{0:3:FFFF}}?\n\nSupposedly, it is the guardian deity for\nthe Gerudo people, but it suddenly\nstarted acting up a while back.\nThere's nothing we can do to stop it,\neither... It's protected by a fierce\nsandstorm and intense lightning.\nThough it hasn't yet, it could easily head\ntoward Gerudo Town or this oasis. I do\nmy best to keep an eye on it from here.",
+      "tr": "{{3:1:0006}}{{0:3:0200}}İlahi Canavar Vah Naboris'i{{0:3:FFFF}} bilmiyor\nmusun?\n\nSözde Gerudo halkının koruyucu ruhu,\nama bir süre önce aniden azıtmaya\nbaşladı.\nOnu durdurmak için elimizden bir şey de\ngelmiyor... Şiddetli bir kum fırtınası\nve yıldırımlarla korunuyor.\nHenüz yapmadı ama kolayca Gerudo\nKasabası'na ya da bu vahaya yönelebilir.\nBuradan elimden geldiğince gözlüyorum."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0002}}If you want to speak with the Gerudo,\nyou should learn some of our language.\nFor example, \"sav'orq\" is \"good-bye\"!",
+      "tr": "{{3:1:0002}}Gerudolarla konuşmak istiyorsan\ndilimizden biraz öğrenmelisin.\nMesela \"sav'orq\", \"hoşça kal\" demektir!"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0004}}Well, the {{0:3:0200}}Divine Beast{{0:3:FFFF}} probably won't\nhead in this direction... But we should\nbe on alert, just in case.\nIf you're going to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}, you\nshould definitely be careful... The harsh\ndesert could tear up your nice outfit.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0004}}Eh, {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} muhtemelen bu tarafa\ngelmez... Ama yine de her ihtimale karşı\ntetikte olmalıyız.\n{{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} gideceksen mutlaka\ndikkatli ol... Sert çöl rüzgarı o güzel\nkıyafetini mahvedebilir.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk_017",
+      "en": "{{3:1:0000}}Well, the {{0:3:0200}}Divine Beast{{0:3:FFFF}} probably won't\nhead in this direction... But we should\nbe on alert, just in case.\nIf you're thinking of going anywhere near\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}, you should definitely be\ncareful, too.{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Eh, {{0:3:0200}}İlahi Canavar{{0:3:FFFF}} muhtemelen bu tarafa\ngelmez... Ama yine de her ihtimale karşı\ntetikte olmalıyız.\n{{0:3:0200}}Gerudo Kasabası{{0:3:FFFF}} yakınlarına gitmeyi\ndüşünüyorsan sen de çok dikkatli\nolmalısın.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "Talk_022",
+      "en": "{{3:1:0004}}The Divine Beast probably won't wander\nthis far, but we need to keep an eye on it\njust in case.\nIf you're planning to head out of town,\nyou'd better be sure you're prepared.{{1:6:04000000010002000003}}",
+      "tr": "{{3:1:0004}}İlahi Canavar muhtemelen bu kadar uzağa\ngelmez ama yine de gözümüzü üstünden\nayırmamalıyız.\nBuradan ayrılmayı planlıyorsan iyi\nhazırlansan iyi edersin.{{1:6:04000000010002000003}}"
+    },
+    {
+      "label": "Talk_006",
+      "en": "{{3:1:0002}}Did you know that desert nights get\nincredibly cold?\n\nYou'll be fine as long as you're in\n{{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}, but it can get really\nchilly the farther away you wander.",
+      "tr": "{{3:1:0002}}Çöl gecelerinin inanılmaz soğuk\nolduğunu biliyor muydun?\n\n{{0:3:0200}}Kara Kara Pazarı'nda{{0:3:FFFF}} kaldığın sürece\nsorun yok ama uzaklaştıkça hava fena\nhalde ayaza keser."
+    },
+    {
+      "label": "Talk_007",
+      "en": "{{3:1:0002}}The sun is really starting to beat down\non us now...\n\nThe desert is incredibly hot so long as\nthe sun is blazing down on it. Be sure to\nkeep yourself cool as you travel.",
+      "tr": "{{3:1:0002}}Güneş tepemizden iyice kavurmaya\nbaşladı...\n\nGüneş böyle yaktığı sürece çöl fırın\ngibi olur. Yolda serin kalmaya dikkat et."
+    },
+    {
+      "label": "Talk_008",
+      "en": "{{0:3:0200}}{{3:1:0004}}Gerudo Town{{0:3:FFFF}} is to the southwest. It's the\nbiggest town in the area!\n\nIt's famous for trade and also for staying\nactive and vibrant all night long.\n\nHowever, there is a law forbidding\nvoe—males—from entering the city.{{1:4:010002000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Gerudo Kasabası{{0:3:FFFF}} güneybatıdadır.\nBölgedeki en büyük kasabadır!\n\nTicaretiyle olduğu kadar bütün gece\nboyunca canlı ve hareketli kalmasıyla\nda ünlüdür.\nAncak voe'ların, yani erkeklerin şehre\ngirmesini yasaklayan bir kanun vardır.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_020",
+      "en": "{{0:3:0200}}{{3:1:0004}}Gerudo Town{{0:3:FFFF}} is to the southwest. It's the\nbiggest village in the area!\n\nIt's famous for trade and also for staying\nactive and vibrant all night long.\n\nHowever, there is a law forbidding\nvoe—males—from entering the city.{{1:10:030001CD}}",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Gerudo Kasabası{{0:3:FFFF}} güneybatıdadır.\nBölgedeki en büyük yerleşimdir!\n\nTicaretiyle olduğu kadar bütün gece\nboyunca canlı ve hareketli kalmasıyla\nda ünlüdür.\nAncak voe'ların, yani erkeklerin şehre\ngirmesini yasaklayan bir kanun vardır.{{1:10:030001CD}}"
+    },
+    {
+      "label": "Talk_027",
+      "en": "{{0:3:0200}}{{3:1:0004}}Gerudo Town{{0:3:FFFF}} is to the southwest. It's the\nbiggest village in the area!\n\nIt's famous for trade and also for staying\nactive and vibrant all night long.\n\nHowever, there is a law forbidding\nvoe—males—from entering the city.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Gerudo Kasabası{{0:3:FFFF}} güneybatıdadır.\nBölgedeki en büyük yerleşimdir!\n\nTicaretiyle olduğu kadar bütün gece\nboyunca canlı ve hareketli kalmasıyla\nda ünlüdür.\nAncak voe'ların, yani erkeklerin şehre\ngirmesini yasaklayan bir kanun vardır."
+    },
+    {
+      "label": "Talk_015",
+      "en": "{{0:3:0200}}{{3:1:0004}}Gerudo Town{{0:3:FFFF}} is to the southwest. It's the\nbiggest town in the area!\n\nIt's famous for trade and also for staying\nactive and vibrant all night long.\n\nHowever, there is a law forbidding voe—\nmales—from entering the city... But a\ncute vai like you would be most welcome!\nOr...this would normally be true, but that\n{{0:3:0200}}Divine Beast{{0:3:FFFF}} is on a rampage, so I\ncan't recommend heading to town now.{{1:4:010002000001}}",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Gerudo Kasabası{{0:3:FFFF}} güneybatıdadır.\nBölgedeki en büyük kasabadır!\n\nTicaretiyle olduğu kadar bütün gece\nboyunca canlı ve hareketli kalmasıyla\nda ünlüdür.\nAncak voe'ların, yani erkeklerin girmesi\nyasaktır... Ama senin gibi tatlı bir vai\nmemnuniyetle karşılanır!\nGerçi normalde öyle ama şu {{0:3:0200}}İlahi\nCanavar{{0:3:FFFF}} azıttığı için şimdi kasabaya\ngitmeni öneremem.{{1:4:010002000001}}"
+    },
+    {
+      "label": "Talk_019",
+      "en": "{{0:3:0200}}{{3:1:0004}}Gerudo Town{{0:3:FFFF}} is to the southwest. It's the\nbiggest town in the area!\n\nIt's famous for trade and also for staying\nactive and vibrant all night long.\n\nHowever, there is a law forbidding voe—\nmales—from entering the city... But a\ncute vai like you would be most welcome!\nOr...this would normally be true, but that\n{{0:3:0200}}Divine Beast{{0:3:FFFF}} is on a rampage, so I\ncan't recommend heading to town now.{{1:10:030001CD}}",
+      "tr": "{{0:3:0200}}{{3:1:0004}}Gerudo Kasabası{{0:3:FFFF}} güneybatıdadır.\nBölgedeki en büyük kasabadır!\n\nTicaretiyle olduğu kadar bütün gece\nboyunca canlı ve hareketli kalmasıyla\nda ünlüdür.\nAncak voe'ların, yani erkeklerin girmesi\nyasaktır... Ama senin gibi tatlı bir vai\nmemnuniyetle karşılanır!\nGerçi normalde öyle ama şu {{0:3:0200}}İlahi\nCanavar{{0:3:FFFF}} azıttığı için şimdi kasabaya\ngitmeni öneremem.{{1:10:030001CD}}"
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0004}}And while the {{0:3:0200}}Divine Beast {{0:3:FFFF}}has settled\ndown, the desert is still full of monsters.\nYou should stay on your guard.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşmiş olsa da çöl\nhala canavarlarla dolu. Tedbiri elden\nbırakma."
+    },
+    {
+      "label": "Talk_016",
+      "en": "{{3:1:0002}}Those clothes look good on you.\n\n\nAnd while the {{0:3:0200}}Divine Beast {{0:3:FFFF}}has settled\ndown, the desert is still full of monsters.\nYou should stay on your guard.\nOnce my shift ends, I'm thinking of\nputting on a nice outfit and going out.",
+      "tr": "{{3:1:0002}}O kıyafetler sana çok yakışmış.\n\n\n{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşmiş olsa da çöl\nhala canavarlarla dolu. Tedbiri elden\nbırakma.\nNöbetim bitince ben de güzel bir şeyler\ngiyip dışarı çıkmayı düşünüyorum."
+    },
+    {
+      "label": "Talk_009",
+      "en": "{{3:1:0006}}Well, well...{{5:2}}\n\n\nYou're the second Hylian I've seen\nwearing Gerudo-style clothing.\n\nThe other one looked much more Gerudo\nthough, if I'm being honest.{{5:1}} Not that it\ndoesn't look good on you, too.\nI didn't realize that Gerudo clothing\nwas so popular among Hylians...",
+      "tr": "{{3:1:0006}}Vay, vay...{{5:2}}\n\n\nGerudo tarzı giyinen gördüğüm ikinci\nHylian sensin.\n\nGerçi dürüst olmak gerekirse diğeri\nGerudo'ya çok daha fazla benziyordu.{{5:1}}\nSana da yakışmamış değil tabii.\nGerudo kıyafetlerinin Hylianlar arasında\nbu kadar popüler olduğunu bilmiyordum..."
+    },
+    {
+      "label": "Talk_011",
+      "en": "{{3:1:0004}}Even though the {{0:3:0200}}Divine Beast {{0:3:FFFF}}has settled\ndown, the desert is still full of monsters.\nWe can't afford to be complacent!\n{{3:1:0B00}}I think it's just about time for someone to\ncome relieve me...\n\n{{0:2:5000}}{{0:3:0300}}I really want to get back in time to grab a drink and\nrelax at the canteen...{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{3:1:0004}}{{0:3:0200}}İlahi Canavar{{0:3:FFFF}} sakinleşmiş olsa da çöl\nhala canavarlarla dolu.\nRehavete kapılamayız!\n{{3:1:0B00}}Nöbeti devralacak birinin gelme vakti\nyaklaştı galiba...\n\n{{0:2:5000}}{{0:3:0300}}Kantinde bir şeyler içip rahatlamaya yetişmeyi\nçok istiyorum...{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_021",
+      "en": "{{3:1:0106}}Hah. I don't need any thanks.\nThis is my job after all.\n\nYou know, the desert is hot during the\nday and cold at night. It'll take the\nenergy out of you in no time.\nIf you plan to head out into the\ndesert, make sure you're prepared.",
+      "tr": "{{3:1:0106}}Hah. Teşekküre gerek yok.\nSonuçta bu benim işim.\n\nBilirsin, çöl gündüzleri sıcak, geceleri\nsoğuk olur. İnsanın enerjisini anında\ntüketir.\nÇöle açılmayı planlıyorsan iyi\nhazırlan."
+    },
+    {
+      "label": "near00",
+      "en": "Nothing unusual here...",
+      "tr": "Olağandışı bir şey yok..."
+    }
+  ]
+}

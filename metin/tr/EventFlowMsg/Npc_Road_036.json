@@ -1,0 +1,205 @@
+{
+  "file": "EventFlowMsg/Npc_Road_036.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0012}}Phew.{{5:0}} Thanks for the assist there, buddy.\nI'll spread rumors of your helpfulness.",
+      "tr": "{{3:1:0012}}Oh.{{5:0}} Yardım için sağ ol dostum.\nNe kadar yardımsever olduğuna dair\nsöylentiler yayacağım."
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0012}}Guess I'm OK now. Not that I've verified\nthat info for myself...",
+      "tr": "{{3:1:0012}}İyiyim herhalde. Gerçi bu bilgiyi\nkendim doğrulamadım..."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0312}}Thanks, pal.{{5:0}} For a moment there I was\nsure I was done for.{{5:0}} Maybe this will\nstart rumors that I've died.",
+      "tr": "{{3:1:0312}}Sağ ol dostum.{{5:0}} Bir an işim bitti\nsandım.{{5:0}} Belki öldüğüme dair\nsöylentiler çıkar."
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0312}}Giving me the cold sweats...",
+      "tr": "{{3:1:0312}}Soğuk terler döktüm..."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0012}}I'm not so great on a horse, so I was\nhaving trouble getting away. Thanks for\ncoming to help.",
+      "tr": "{{3:1:0012}}At üstünde pek iyi değilim, kaçmakta\nzorlanıyordum. Yardıma geldiğin için\nsağ ol."
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0012}}Some of these monsters are pretty scary,\nbut I guess you're a bit scarier to be able\nto take 'em out like you did.",
+      "tr": "{{3:1:0012}}Bu canavarların bazıları bayağı korkutucu\nama onları böyle alt ettiğine göre sen\nbiraz daha korkutucusun galiba."
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:030C}}I've never been strong enough to take on\nmonsters on my own, but maybe I'll start\ntraining to protect myself.",
+      "tr": "{{3:1:030C}}Canavarlarla tek başıma baş edecek\nkadar güçlü olmadım hiç, ama belki\nkendimi korumak için antrenman yaparım."
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:030C}}Just as the rumors say, the number of\nmonsters around here is on the rise.{{5:1}}\nFinally, I was able to verify some info.",
+      "tr": "{{3:1:030C}}Söylentilerin dediği gibi buralarda\ncanavar sayısı artıyormuş.{{5:1}}\nSonunda bir bilgiyi doğrulayabildim."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}I'm not much good in a fight, so if I run\ninto a monster, my only options are to\nrun away or to hide.",
+      "tr": "{{3:1:032A}}Dövüşte pek iyi değilim, o yüzden\ncanavar görünce tek seçeneğim kaçmak\nya da saklanmak."
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}Sources say there are still monsters\naround.{{5:0}} These sources are my own\neyes, so they're fairly reliable.",
+      "tr": "{{3:1:032A}}Kaynaklar etrafta hala canavar olduğunu\nsöylüyor.{{5:0}} Bu kaynaklar kendi gözlerim,\nyani epey güvenilirler."
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:041F}}I've heard all about {{0:3:0200}}Guardians{{0:3:FFFF}}.{{5:1}} And\neverything I've heard indicates we\nshould run for our lives!",
+      "tr": "{{3:1:041F}}{{0:3:0200}}Muhafızlar{{0:3:FFFF}} hakkında her şeyi duydum.{{5:1}}\nDuyduğum her şey de canımızı kurtarmak\niçin kaçmamız gerektiğini gösteriyor!"
+    },
+    {
+      "label": "Thanks00",
+      "en": "{{3:1:010B}}Hey, buddy.{{5:0}} Psst.{{5:0}}\nTake this. With my thanks.",
+      "tr": "{{3:1:010B}}Hey, dostum.{{5:0}} Pişşt.{{5:0}}\nAl şunu. Teşekkürlerimle."
+    },
+    {
+      "label": "Near00",
+      "en": "The rumor mill churns.",
+      "tr": "Dedikodu çarkı dönüyor."
+    },
+    {
+      "label": "Near01",
+      "en": "Now that's a nice morsel.",
+      "tr": "İşte bu güzel bir lokma."
+    },
+    {
+      "label": "Near02",
+      "en": "A little bird told me...",
+      "tr": "Kulağıma çalındı ki..."
+    },
+    {
+      "label": "Near03",
+      "en": "Ahhh, I just love rumors.",
+      "tr": "Ahhh, söylentilere bayılırım."
+    },
+    {
+      "label": "Near04",
+      "en": "I'll start my own rumor.",
+      "tr": "Kendi söylentimi çıkaracağım."
+    },
+    {
+      "label": "MSG_Kyu_00",
+      "en": "{{3:1:0510}}Now this is a juicy tidbit of info...{{5:1}} What's\nthat? You wanna know the info too?\n{{3:1:0001}}Well, OK, but you didn't hear it from me.\n{{3:1:0004}}I heard that if you're trying to take down\na monster, a head shot with a bow from\na distance is pretty effective.\nYou already knew that?{{5:0}} Well, I never said\nit was a little-known rumor, now did I?",
+      "tr": "{{3:1:0510}}Bak bu çok tatlı bir bilgi...{{5:1}} Ne?\nSen de mi öğrenmek istiyorsun?\n{{3:1:0001}}Peki tamam, ama benden duymadın.\n{{3:1:0004}}Bir canavarı indirmeye çalışıyorsan\nuzaktan yayla kafasından vurmak bayağı\netkiliymiş diye duydum.\nBunu zaten biliyor muydun?{{5:0}} Az bilinen\nbir söylenti olduğunu söylemedim ki!"
+    },
+    {
+      "label": "MSG_Kyu_00_1",
+      "en": "{{3:1:0004}}You didn't hear it from me, but they say\nthat one of the best ways to take down a\nmonster is with a head shot from afar.",
+      "tr": "{{3:1:0004}}Benden duymuş olma ama bir canavarı\nindirmenin en iyi yollarından biri\nuzaktan kafasından vurmakmış."
+    },
+    {
+      "label": "MSG_Kyu_01",
+      "en": "{{3:1:0510}}If you're only speaking with me because\nyou wanna stockpile information for\nyour own personal hoarding...\n{{3:1:0001}}You're speaking to the right guy, but I'll\ndeny I ever told you that.{{5:0}} Now let me\ngive you a few juicy tidbits about Gorons.\nThose guys eat rock like it's going out of\nstyle. They just gulp 'em down in one\nswallow! Craziest thing I've ever seen.\nThey warm themselves up by taking dips\nin bubbling lava. But where do they get\nthe lava? That's the real mystery.\nAnd most unbelievable of all...{{5:1}}\nGorons don't see any value in gems!\nI had to fan myself awake at hearing that.\n{{3:1:0004}}Maybe a well-traveled adventurer such\nas yourself knew these things already,\nbut I guess now you know them twice.",
+      "tr": "{{3:1:0510}}Benimle sırf bilgi depolamak için\nkonuşuyorsan...\n\n{{3:1:0001}}Doğru adamla konuşuyorsun ama bunu\nsana söylediğimi inkar ederim.{{5:0}} Şimdi\nsana Goronlar hakkında birkaç ilginç\nbilgi vereyim.\nBu adamlar taşı leblebi gibi yiyor.\nTek lokmada yutuyorlar! Gördüğüm en\nçılgın şey.\nIsınmak için kaynayan lavlara giriyorlar.\nAma lavı nereden buluyorlar? Asıl\ngizem bu.\nVe en inanılmazı...{{5:1}} Goronlar\nmücevherlere hiç değer vermiyormuş!\nBunu duyunca bayılacak gibi oldum.\n{{3:1:0004}}Senin gibi çok gezmiş bir maceracı\nbunları zaten biliyordur belki, ama\nşimdi iki kez bilmiş oldun."
+    },
+    {
+      "label": "MSG_Kyu_01_1",
+      "en": "{{3:1:0004}}Gorons gulp down rock by the mouthful,\nrelax in bubbling lava, and don't see any\nvalue in gems.\nYou didn't hear this from me, but...{{5:1}}\nthat's just plain crazy.",
+      "tr": "{{3:1:0004}}Goronlar ağız dolusu taş yutar,\nkaynayan lavda keyif yapar ve\nmücevherlere hiç değer vermezmiş.\nBenden duymuş olma ama...{{5:1}}\nbu düpedüz delilik."
+    },
+    {
+      "label": "MSG_Kyu_02",
+      "en": "{{3:1:0002}}I don't have much of a temperament for\nfighting, but I keep my ears open for all\nsorts of rumors about monsters.\nNot to brag, but I've gotten pretty good\nat eavesdropping.\n\nI hear {{0:3:0000}}Lynels{{0:3:FFFF}} are very violent, but under\nthe right circumstances you can mount\nthem like regular horses.\n{{0:2:5000}}Disclaimer: attempting to ride a Lynel\nis extremely dangerous and is not\nadvised under any circumstances.{{0:2:6400}}\nAnd about those {{0:3:0000}}Lizalfos {{0:3:FFFF}}things, if you\nthrow one of their bones, apparently it'll\ncome back like a boomerang.\n{{3:1:0004}}But like I said, I just picked this info up\nthrough some top-notch eavesdropping.\nI haven't verified any of it myself.",
+      "tr": "{{3:1:0002}}Dövüşe pek yatkın değilim ama canavarlar\nhakkındaki her türlü söylentiye kulağım\naçıktır.\nÖvünmek gibi olmasın ama kulak\nmisafirliğinde epey ustalaştım.\n\n{{0:3:0000}}Lyneller{{0:3:FFFF}} çok vahşiymiş ama doğru\nkoşullarda normal at gibi sırtlarına\nbinebiliyormuşsun.\n{{0:2:5000}}Uyarı: Bir Lynel'a binmeye çalışmak\naşırı tehlikelidir ve hiçbir koşulda\ntavsiye edilmez.{{0:2:6400}}\nBir de şu {{0:3:0000}}Lizalfos{{0:3:FFFF}} denen yaratıkların\nkemiğini fırlatırsan bumerang gibi\ngeri dönüyormuş.\n{{3:1:0004}}Ama dediğim gibi, bunları üst düzey\nkulak misafirliğiyle öğrendim.\nHiçbirini kendim doğrulamadım."
+    },
+    {
+      "label": "MSG_Kyu_02_1",
+      "en": "{{3:1:0004}}{{0:3:0000}}Lynels {{0:3:FFFF}}are extremely violent, but I heard\nyou can mount them like horses. But I\nwouldn't recommend trying, pal.\nAnd if you throw a {{0:3:0000}}Lizalfos{{0:3:FFFF}} bone, it'll\ncome back just like a boomerang.\n\nI'm something of a rumor monger, ya\nsee. I've got rumors for days. \n{{0:2:5000}}And they're probably credible.{{0:2:6400}}",
+      "tr": "{{3:1:0004}}{{0:3:0000}}Lyneller{{0:3:FFFF}} aşırı vahşiymiş ama at gibi\nsırtlarına binilebiliyormuş. Yine de\ndenemeni önermem dostum.\nBir de {{0:3:0000}}Lizalfos{{0:3:FFFF}} kemiğini fırlatırsan\nbumerang gibi geri dönüyormuş.\n\nBen bir nevi söylenti tüccarıyım.\nElimde günlerce anlatacak söylenti var.\n{{0:2:5000}}Muhtemelen de doğrudurlar.{{0:2:6400}}"
+    },
+    {
+      "label": "MSG_Kyu_03",
+      "en": "{{3:1:0002}}Psst.{{5:1}} Psssst!{{5:1}}\nHey, buddy. You look like you wanna\nknow stuff. How about this?\nThere's this weapon called the ice rod,\nya see? And they say you can use it to\nput out fires.\nWhaddaya mean that's obvious?!\nOK, how about this?\n\nIf you take a swing at the boss of the\nGorons, you'll be knocked flat on your\nback!{{5:1}} Whaddaya mean \"of course\"?!\n*harrumph* Well, if you can make friends\nwith a dog, it'll lead you to treasure!{{5:0}}\nWas that one obvious?!{{5:1}} Huh?!\n{{3:1:0004}}Anyway, it's not like I've verified any of\nthese rumors firsthand... I just keep my\nears open, is all.",
+      "tr": "{{3:1:0002}}Pişşt.{{5:1}} Pişşşt!{{5:1}}\nHey dostum. Bir şeyler öğrenmek\nistiyorsun gibi. Buna ne dersin?\nBuz asası diye bir silah varmış.\nOnunla yangın söndürebiliyormuşsun.\n\nNe demek bu çok bariz?!\nPeki, buna ne dersin?\n\nGoronların patronuna vurmaya kalkarsan\nsırtüstü yere serilirmişsin!{{5:1}}\nNe demek \"elbette\"?!\n*hıh* Peki, bir köpekle dost olursan\nseni hazineye götürürmüş!{{5:0}}\nBu da mı barizdi?!{{5:1}} Ha?!\n{{3:1:0004}}Neyse, bunların hiçbirini bizzat\ndoğrulamış değilim... Sadece kulağım\naçık, o kadar."
+    },
+    {
+      "label": "MSG_Kyu_03_1",
+      "en": "{{3:1:0004}}Don't worry about how I heard about\nthese things, but...\n\nYou can use an ice rod to put out fires,\nand taking a swing at the Goron boss will\nend with you on the floor.\nI also heard that if you befriend a dog,\nit'll lead you to treasure. But you'll need\nto verify these things for yourself.",
+      "tr": "{{3:1:0004}}Bunları nereden duyduğumu boş ver\nama...\n\nBuz asasıyla yangın söndürebilirmişsin,\nGoron patronuna vurmaya kalkmak da\nyeri boylamanla sonuçlanırmış.\nBir de bir köpekle dost olursan seni\nhazineye götürürmüş. Ama bunları\nkendin doğrulaman gerek."
+    },
+    {
+      "label": "MSG_Kyu_04",
+      "en": "{{3:1:0510}}Hey, pal.{{5:1}} You're lookin' for info, right?\n{{3:1:0001}}I got the hottest info around. Rumors,\nfresh off the mill!\nYou didn't hear it from me, but they say\nyou can float certain ingredients down\nrivers and the fish will come right to you.\nTry a {{0:2:5000}}{{5:1}}stamella shroom{{0:2:6400}}, and {{0:2:5000}}{{5:1}}staminoka bass{{0:2:6400}} will\ncome chompin'. And if you float a \n{{0:2:5000}}{{5:1}}hearty truffle{{0:2:6400}}, a {{0:2:5000}}{{5:1}}hearty bass{{0:2:6400}} will show up.\nHuh? Why am I whispering some things\nand then saying the pertinent information\nat a normal speaking volume?\n{{3:1:0004}}Listen, pal, just pay attention to the\nname of the ingredient. That seems to be\nan indication of the fish that'll show up.",
+      "tr": "{{3:1:0510}}Hey dostum.{{5:1}} Bilgi arıyorsun, değil mi?\n{{3:1:0001}}En taze bilgiler bende. Fırından yeni\nçıkmış söylentiler!\nBenden duymuş olma ama nehre belli\nmalzemeler bırakırsan balıklar ayağına\nkadar gelirmiş.\n{{0:2:5000}}{{5:1}}Zindelik mantarı{{0:2:6400}} atarsan {{0:2:5000}}{{5:1}}zindelik levreği{{0:2:6400}}\ngelip kaparmış. {{0:2:5000}}{{5:1}}Doyurucu trüf{{0:2:6400}} atarsan\nda {{0:2:5000}}{{5:1}}doyurucu levrek{{0:2:6400}} çıkarmış.\nHa? Neden bazı şeyleri fısıldayıp asıl\nbilgiyi normal sesle söylüyorum?\n\n{{3:1:0004}}Dinle dostum, malzemenin adına dikkat\net. Hangi balığın geleceğine dair ipucu\nveriyor gibi."
+    },
+    {
+      "label": "MSG_Kyu_04_1",
+      "en": "{{3:1:0004}}Floating certain ingredients down rivers\nwill get fish to come right to you.\n\nSend along a stamella shroom to lure a\nstaminoka bass or a hearty truffle for a\nhearty bass.\nApparently the name of the ingredient\nis a hint as to what sort of fish will show\nup. But you didn't hear it from me.",
+      "tr": "{{3:1:0004}}Nehre belli malzemeler bırakırsan\nbalıklar ayağına kadar gelirmiş.\n\nZindelik levreği için zindelik mantarı,\ndoyurucu levrek için doyurucu trüf\nbırak.\nGörünüşe göre malzemenin adı hangi\nbalığın geleceğine dair ipucu veriyor.\nAma benden duymadın."
+    },
+    {
+      "label": "RetMSG_Kyu_00",
+      "en": "{{3:1:0002}}Rumormonger?{{5:0}}\nNever heard of him, buddy.\n\n...{{5:0}}\n{{3:1:0101}}OK, you're cool.{{5:0}}\n{{3:1:0001}}Yeah, I'm him.\nI have a shop where I sell specialized\nrumors for {{0:3:0000}}10 rupees {{0:3:FFFF}}a pop.\nAnd according to rumors...\nThat was a joke.\nMy rumors are free of charge.\nI'll give you a taste of what I've got.\nThey say that while you're crossing the\n{{0:3:0200}}Tabantha Great Bridge{{0:3:FFFF}}, the one that\nspans {{0:3:0200}}Tanagar Canyon{{0:3:FFFF}}...\n{{3:1:0004}}You can hear a strange banging sound\nfrom below. No rumors on what it could\npossibly be, though.",
+      "tr": "{{3:1:0002}}Söylenti tüccarı mı?{{5:0}}\nHiç duymadım dostum.\n\n...{{5:0}}\n{{3:1:0101}}Tamam, kafa adamsın.{{5:0}}\n{{3:1:0001}}Evet, o benim.\nÖzel söylentileri tanesi {{0:3:0000}}10 rupiye{{0:3:FFFF}}\nsattığım bir dükkanım var.\nSöylentilere göre...\nŞaka yaptım.\nSöylentilerim bedava.\nSana elimdekilerden bir tadımlık vereyim.\n{{0:3:0200}}Tanagar Kanyonu'ndan{{0:3:FFFF}} geçen {{0:3:0200}}Tabantha\nBüyük Köprüsü'nü{{0:3:FFFF}} aşarken...\n\n{{3:1:0004}}Aşağıdan tuhaf bir gümbürtü sesi\nduyuluyormuş. Ne olabileceğine dair\nsöylenti yok ama."
+    },
+    {
+      "label": "RetMSG_Kyu_00_1",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}They say that while you're crossing the\n{{0:3:0200}}Tabantha Great Bridge{{0:3:FFFF}}, the one that\nspans {{0:3:0200}}Tanagar Canyon{{0:3:FFFF}}...\nYou can hear a strange banging sound\nfrom below. No rumors on what it could\npossibly be, though.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}{{0:3:0200}}Tanagar Kanyonu'ndan{{0:3:FFFF}} geçen {{0:3:0200}}Tabantha\nBüyük Köprüsü'nü{{0:3:FFFF}} aşarken...\nAşağıdan tuhaf bir gümbürtü sesi\nduyuluyormuş. Ne olabileceğine dair\nsöylenti yok ama."
+    },
+    {
+      "label": "RetMSG_Kyu_01",
+      "en": "{{3:1:0002}}Hey, pal. Buddy. {{5:1}}Psst...{{5:0}} Over here.\nI'm in a talkin' mood, ya see. I've got\nrumors burnin' a hole in my pocket.\nThese enemies called \"whales of the\ndesert\"—you heard'a them? They're\nblind, but they react to sound.\nIf anyone asks, I'll deny giving you this\ninfo, but if you cut the grass in {{0:3:0200}}Hateno\nVillage{{0:3:FFFF}}, you'll get Hylian rice.\nI've got rumors for days, buddy. They\nsay that a {{0:3:0200}}Hinox{{0:3:FFFF}}'s weak point is its eye.\n\n{{3:1:0004}}I haven't verified any of this, mind you.\nI'm just a humble rumormonger. I hear a\nthing, say a thing—that's how this works.",
+      "tr": "{{3:1:0002}}Hey dostum. Ahbap.{{5:1}} Pişşt...{{5:0}} Buraya bak.\nKonuşasım var, anlarsın ya. Cebimde\nsöylentiler yanıp tutuşuyor.\n\"Çöl balinaları\" denen düşmanları\nduydun mu? Körlermiş ama sese tepki\nverirlermiş.\nBiri sorarsa söylediğimi inkar ederim\nama {{0:3:0200}}Hateno Köyü'ndeki{{0:3:FFFF}} otları biçersen\nHylian pirinci çıkarmış.\nBende söylenti bitmez dostum. Bir\n{{0:3:0200}}Hinox'un{{0:3:FFFF}} zayıf noktası gözüymüş.\n\n{{3:1:0004}}Bunların hiçbirini doğrulamadım tabii.\nMütevazı bir söylenti tüccarıyım. Duyar,\nsöylerim—işler böyle yürür."
+    },
+    {
+      "label": "RetMSG_Kyu_01_1",
+      "en": "{{3:1:0004}}According to the latest rumors, these\n\"whales of the desert\" are blind, but\nthey'll react to sound.\nI also heard that if you cut the grass in\n{{0:3:0200}}Hateno Village{{0:3:FFFF}}, you'll get Hylian rice.\nBut you didn't hear that one from me.\nAnd then there's the one about the\n{{0:3:0200}}Hinox{{0:3:FFFF}}'s weak point. You know, how it's\nthat big ol' eye it loves looking through.\n{{3:1:0004}}Anyway, whether or not you trust this\ninfo is up to you. Like I said, I haven't\nverified any of it, so it's your call.",
+      "tr": "{{3:1:0004}}Son söylentilere göre şu \"çöl balinaları\"\nkörmüş ama sese tepki verirlermiş.\n\nBir de {{0:3:0200}}Hateno Köyü'ndeki{{0:3:FFFF}} otları biçersen\nHylian pirinci çıkarmış. Ama bunu benden\nduymadın.\nBir de {{0:3:0200}}Hinox'un{{0:3:FFFF}} zayıf noktası meselesi\nvar. Hani şu etrafa bakıp durduğu koca\ngözü.\n{{3:1:0004}}Neyse, bu bilgilere güvenip güvenmemek\nsana kalmış. Dediğim gibi, hiçbirini\ndoğrulamadım, karar senin."
+    },
+    {
+      "label": "RetMSG_Kyu_02",
+      "en": "{{3:1:0510}}You want the latest scoop, don't ya?\n{{3:1:0001}}I can tell just by lookin' at you, it's all\nover your face. It's in the way you walk!\nWell, the latest talk on the wire is that\nthere's a lot of ore to be found in\n{{0:3:0200}}Ludfo's Bog{{0:3:FFFF}}, over in {{0:3:0200}}Thundra Plateau{{0:3:FFFF}}.\nBut just from the name {{0:3:0200}}Thundra Plateau{{0:3:FFFF}},\nyou can tell that's a dangerous place.\nDon't need a rumor to know that much.",
+      "tr": "{{3:1:0510}}En taze haberi istiyorsun, değil mi?\n{{3:1:0001}}Sana bakınca anlıyorum, yüzünden\nokunuyor. Yürüyüşünden belli!\nSon duyumlara göre {{0:3:0200}}Yıldırım Platosu'ndaki{{0:3:FFFF}}\n{{0:3:0200}}Ludfo Bataklığı'nda{{0:3:FFFF}} bir sürü cevher\nbulunuyormuş.\nAma sadece {{0:3:0200}}Yıldırım Platosu{{0:3:FFFF}} adından bile\noranın tehlikeli olduğu anlaşılıyor.\nBunu bilmek için söylentiye gerek yok."
+    },
+    {
+      "label": "RetMSG_Kyu_02_1",
+      "en": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}The latest talk is that there's a lot of ore\nto be found in {{0:3:0200}}Ludfo's Bog{{0:3:FFFF}}, over in\n{{0:3:0200}}Thundra Plateau{{0:3:FFFF}}.",
+      "tr": "{{0:3:0200}}{{3:1:0004}}{{0:3:FFFF}}Son duyumlara göre {{0:3:0200}}Yıldırım Platosu'ndaki{{0:3:FFFF}}\n{{0:3:0200}}Ludfo Bataklığı'nda{{0:3:FFFF}} bir sürü cevher\nbulunuyormuş."
+    },
+    {
+      "label": "RetMSG_Kyu_03",
+      "en": "{{3:1:0002}}You have the look of a discerning\nindividual who loves some juicy info.\nWhat do you think of this little morsel?\nI heard that giant rock monsters often\nhave some good ore just sitting in their\nstomachs. I haven't verified this myself.\n{{3:1:0004}}But if you try to verify it and wind up\nswallowed whole by one of those things,\ndon't come crying to me.",
+      "tr": "{{3:1:0002}}Tatlı bilgilere bayılan seçici birine\nbenziyorsun. Şu küçük lokmaya ne dersin?\n\nDev taş canavarların midelerinde sık sık\nkaliteli cevherler olurmuş diye duydum.\nKendim doğrulamadım.\n{{3:1:0004}}Ama doğrulamaya çalışıp da o şeylerden\nbirine yem olursan bana ağlamaya gelme."
+    },
+    {
+      "label": "RetMSG_Kyu_03_1",
+      "en": "{{3:1:0004}}I heard that giant rock monsters often\nhave some good ore just sitting in their\nstomachs. I haven't verified this myself.",
+      "tr": "{{3:1:0004}}Dev taş canavarların midelerinde sık sık\nkaliteli cevherler olurmuş diye duydum.\nKendim doğrulamadım."
+    },
+    {
+      "label": "RetMSG_Kyu_04",
+      "en": "{{3:1:0002}}Hey, pal. I've got some hot info—a scoop\nthat'll really spark up that spirit of\nadventure in you.\nApparently there's some temple-like\nstructure at the bottom of {{0:3:0200}}Tanagar\nCanyon{{0:3:FFFF}}. Could just be a rumor...\nOr it could be something more.{{5:2}}\nSo how's your spirit of adventure?\nAppropriately sparked?",
+      "tr": "{{3:1:0002}}Hey dostum. Sende o macera ruhunu\ntutuşturacak sıcak bir haberim var.\n\nGörünüşe göre {{0:3:0200}}Tanagar Kanyonu'nun{{0:3:FFFF}}\ndibinde tapınak benzeri bir yapı varmış.\nSadece söylenti de olabilir...\nYa da daha fazlası.{{5:2}} Eee, macera ruhun\nnasıl? Yeterince tutuştu mu?"
+    },
+    {
+      "label": "RetMSG_Kyu_04_1",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Apparently there's some temple-like\nstructure at the bottom of {{0:3:0200}}Tanagar\nCanyon{{0:3:FFFF}}. Might just be a rumor...{{5:1}} Or not.",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Görünüşe göre {{0:3:0200}}Tanagar Kanyonu'nun{{0:3:FFFF}}\ndibinde tapınak benzeri bir yapı varmış.\nSadece söylenti olabilir...{{5:1}} Ya da değil."
+    },
+    {
+      "label": "Rest_00",
+      "en": "{{3:1:0002}}When I was a child, I heard a rumor that\nshooting stars sometimes fall to Hyrule.{{5:2}}\nI like to believe that one's true...",
+      "tr": "{{3:1:0002}}Çocukken Hyrule'a bazen kayan yıldızlar\ndüştüğüne dair bir söylenti duymuştum.{{5:2}}\nBunun doğru olduğuna inanmak hoşuma\ngidiyor..."
+    },
+    {
+      "label": "Rest_01",
+      "en": "{{3:1:0510}}I don't get many new scoops when it's\nraining like this.{{5:0}} People stay indoors, so\nthe rumor mill stops churning.",
+      "tr": "{{3:1:0510}}Böyle yağmur yağarken pek yeni haber\nalamıyorum.{{5:0}} İnsanlar içeride kalınca\ndedikodu çarkı da duruyor."
+    },
+    {
+      "label": "Rest_02",
+      "en": "{{3:1:0002}}There's that rumor that lightning will\nstrike metal objects.{{5:0}} Don't ask how I\nknow, but that one is verified as true!",
+      "tr": "{{3:1:0002}}Yıldırımın metal nesnelere düştüğüne\ndair bir söylenti var.{{5:0}} Nasıl bildiğimi\nsorma ama o bilgi kesinlikle doğrulandı!"
+    }
+  ]
+}

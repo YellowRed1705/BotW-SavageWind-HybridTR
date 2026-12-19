@@ -1,0 +1,405 @@
+{
+  "file": "EventFlowMsg/Fire_Relic.msbt",
+  "entries": [
+    {
+      "label": "near01",
+      "en": "Oh, no...goro...",
+      "tr": "Eyvah... goro..."
+    },
+    {
+      "label": "near04",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "near05",
+      "en": "Hey!",
+      "tr": "Hey!"
+    },
+    {
+      "label": "near06",
+      "en": "Over here!",
+      "tr": "Buraya!"
+    },
+    {
+      "label": "near08",
+      "en": "Phew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "0003",
+      "en": "Lookin' for Yunobo!",
+      "tr": "Yunobo'yu arıyorum!"
+    },
+    {
+      "label": "0012",
+      "en": "I won't give up.",
+      "tr": "Pes etmeyeceğim."
+    },
+    {
+      "label": "0019",
+      "en": "I wanna board Rudania.",
+      "tr": "Rudania'ya bineceğim."
+    },
+    {
+      "label": "0033",
+      "en": "With a cannon.",
+      "tr": "Topla."
+    },
+    {
+      "label": "0034",
+      "en": "Wait a minute!",
+      "tr": "Dur bir dakika!"
+    },
+    {
+      "label": "0035",
+      "en": "A wink!",
+      "tr": "Göz kırparak!"
+    },
+    {
+      "label": "0036",
+      "en": "A whistle!",
+      "tr": "Islık çalarak!"
+    },
+    {
+      "label": "0037",
+      "en": "Mind powers!",
+      "tr": "Zihin gücüyle!"
+    },
+    {
+      "label": "0038",
+      "en": "I give up.",
+      "tr": "Vazgeçtim."
+    },
+    {
+      "label": "0039",
+      "en": "Are you sure?!",
+      "tr": "Emin misin?!"
+    },
+    {
+      "label": "0040",
+      "en": "He's not coming.",
+      "tr": "O gelmiyor."
+    },
+    {
+      "label": "0041",
+      "en": "His back hurts.",
+      "tr": "Beli ağrıyor."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0001}}But what brought you all the way\nout here to begin with?{{1:10:030001CD}}",
+      "tr": "{{3:1:0001}}Peki ama seni ta buralara kadar getiren\nşey neydi?{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0404}}Oh!{{5:0}} So that's it!{{5:2}} {{0:3:0200}}Boss {{0:3:FFFF}}told you to come\nfind me!\n\n{{3:1:0012}}Phew, thank goodness. {{5:2}}In any case,\nI sure am glad you saved me, goro!",
+      "tr": "{{3:1:0404}}Aa!{{5:0}} Demek mesele bu!{{5:2}} Beni bulmanı\nsana {{0:3:0200}}Patron {{0:3:FFFF}}söyledi ha!\n\n{{3:1:0012}}Oh, çok şükür. {{5:2}}Her halükarda beni\nkurtardığına çok sevindim, goro!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B10}}Hmm...\n\n\nHMMM...\n\n\n{{0:2:5000}}{{0:3:0300}}Now that I've gotten a good look...\nWhoa! It's a Hylian!{{0:3:FFFF}}{{0:2:6400}}\n\n{{3:1:010B}}Were you the one who broke through\nthat crag to rescue me, goro?\nThanks, brother!",
+      "tr": "{{3:1:0B10}}Hımm...\n\n\nHIMMM...\n\n\n{{0:2:5000}}{{0:3:0300}}Şöyle dikkatli bakınca fark ettim...\nVay canına! Bir Hylialı!{{0:3:FFFF}}{{0:2:6400}}\n\n{{3:1:010B}}Beni kurtarmak için o kayaları parçalayan\nsen miydin, goro?\nSağ ol kardeşim!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}OK! Here we go!{{5:0}}\n{{0:2:5000}}Gosh, I'm nervous...goro.{{0:2:6400}}",
+      "tr": "{{3:1:0000}}Tamam! Başlıyoruz!{{5:0}}\n{{0:2:5000}}Vay be, çok gerginim... goro.{{0:2:6400}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0600}}The {{0:3:0200}}Divine Beast Vah Rudania{{0:3:FFFF}}...{{5:2}}\nis out causing trouble again.",
+      "tr": "{{3:1:0600}}{{0:3:0200}}İlahi Canavar Vah Rudania{{0:3:FFFF}}...{{5:2}}\nyine ortalığı birbirine katıyor."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0600}}The {{0:3:0000}}Bridge of Eldin {{0:3:FFFF}}is down...{{5:2}}\nOK! {{5:0}}Let's get across quickly, goro!",
+      "tr": "{{3:1:0600}}{{0:3:0000}}Eldin Köprüsü {{0:3:FFFF}}indi...{{5:2}}\nTamamdır! {{5:0}}Hemen karşıya geçelim, goro!"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0600}}My ancestor's power, {{0:3:0000}}Daruk's Protection{{0:3:FFFF}},\nis amazing! {{5:0}}OK then. {{5:0}}Let's get across\nthat bridge quickly, goro!",
+      "tr": "{{3:1:0600}}Atamın gücü, yani {{0:3:0000}}Daruk'un Koruması{{0:3:FFFF}}\ninanılmaz! {{5:0}}Pekala o zaman. {{5:0}}Hemen şu\nköprüden karşıya geçelim, goro!"
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0600}}OK, I'll leave the rest to you.{{5:0}}\nI'll be watching from here, goro.\n\nIf you feel like you need to prepare a bit\nmore,{{5:0}} you can always return to town.",
+      "tr": "{{3:1:0600}}Tamam, gerisini sana bırakıyorum.{{5:0}}\nBen buradan izleyeceğim, goro.\n\nBiraz daha hazırlık yapman gerektiğini\ndüşünürsen{{5:0}} her zaman şehre dönebilirsin."
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0A00}}Hey, it's you!{{5:0}} But... Wait... Didn't you\njump down? I coulda sworn you did...\n\n{{3:1:0000}}Anyway, {{5:0}}it looks like {{0:3:0200}}Rudania {{0:3:FFFF}}is still\nactive down there.\n\nI really don't want him gettin' back up,\ngoro. We've gotta do somethin'!\n\nBut there's no way I'd survive if I jumped\ndown from this high up, goro...",
+      "tr": "{{3:1:0A00}}Hey, sensin!{{5:0}} Ama... Dur... Sen aşağı\natlamamış mıydın? Atladığına yemin\nedebilirdim...\n{{3:1:0000}}Her neyse, {{5:0}}görünüşe göre {{0:3:0200}}Rudania {{0:3:FFFF}}aşağıda\nhala hareket halinde.\n\nTekrar yukarı tırmanmasını hiç istemiyorum,\ngoro. Bir şeyler yapmalıyız!\n\nAma bu kadar yüksekten atlarsam hayatta\nsağ çıkamam, goro..."
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0102}}Hey! {{5:0}}Brother!{{5:2}} Thanks so much for\nappeasing {{0:3:0200}}Rudania{{0:3:FFFF}}, goro!",
+      "tr": "{{3:1:0102}}Hey! {{5:0}}Kardeşim!{{5:2}} {{0:3:0200}}Rudania'yı{{0:3:FFFF}} yatıştırdığın\niçin çok teşekkürler, goro!"
+    },
+    {
+      "label": "talk53",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}Oh! {{5:0}}That's right!{{0:2:6400}}\n\n\n{{3:1:0000}}I talked to {{0:3:0200}}Boss {{0:3:FFFF}}about you,{{5:0}} and he said\nto bring you to him!\n\nAn order from {{0:3:0200}}Boss{{0:3:FFFF}} can't be refused.{{5:2}}\nMove it, goro!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Aa! {{5:0}}Doğru ya!{{0:2:6400}}\n\n\n{{3:1:0000}}{{0:3:0200}}Patron'a{{0:3:FFFF}} senden bahsettim,{{5:0}} seni yanına\ngetirmemi söyledi!\n\n{{0:3:0200}}Patron'un{{0:3:FFFF}} emri reddedilmez.{{5:2}}\nKıpırda bakalım, goro!"
+    },
+    {
+      "label": "talk58",
+      "en": "{{3:1:0000}}I don't exactly know what you were doin'\nin {{0:3:0200}}Rudania{{0:3:FFFF}}, but...\n\nWell...{{5:0}}it seems to have calmed down,\ngoro!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Rudania'nın{{0:3:FFFF}} içinde tam olarak ne yaptığını\nbilmiyorum ama...\n\nŞey...{{5:0}} sakinleşmiş gibi görünüyor,\ngoro!"
+    },
+    {
+      "label": "talk66",
+      "en": "{{3:1:0700}}Let's hurry and cross the bridge, goro!",
+      "tr": "{{3:1:0700}}Acele edip köprüyü geçelim, goro!"
+    },
+    {
+      "label": "talk94",
+      "en": "{{3:1:0301}}{{4:2:160043007500730074006F006D00500061006E0069006300}}Oh...{{5:0}} Yikes...{{5:2}} A {{0:3:0200}}sentry {{0:3:FFFF}}is always a\nnuisance, no matter where it is or\nhow many of them there are.\nIf one finds you, {{0:3:0200}}Rudania {{0:3:FFFF}}will go nuts,{{5:0}}\nwhich will cause {{0:3:0200}}Death Mountain{{0:3:FFFF}}\nto erupt, goro.\n{{3:1:0911}}I...{{5:0}}always get spotted,{{5:0}} and then\n{{0:3:0200}}magma bombs{{0:3:FFFF}} come raining down\none after another.\nIf {{0:3:0200}}Boss{{0:3:FFFF}} were here, he'd swat those\n{{0:3:0200}}magma bombs {{0:3:FFFF}}away like they were\nnothin' and force his way up!\nI don't think you'd be able to do that,\ngoro. And I don't wanna cause you\nany trouble. {{5:0}}Hmmm...\nMaybe the best idea is for you to give me\na {{0:3:0000}}signal {{0:3:FFFF}}to let me know when I should\nstop and when I can move forward.",
+      "tr": "{{3:1:0301}}{{4:2:160043007500730074006F006D00500061006E0069006300}}Ah...{{5:0}} Eyvah...{{5:2}} Nerede olursa olsun ya da\nsayıları kaç olursa olsun bir {{0:3:0200}}gözcü {{0:3:FFFF}}her\nzaman baş belasıdır.\nBiri seni fark ederse {{0:3:0200}}Rudania {{0:3:FFFF}}çılgına döner,{{5:0}}\nbu da {{0:3:0200}}Ölüm Dağı'nın{{0:3:FFFF}} patlamasına yol\naçar, goro.\n{{3:1:0911}}Ben...{{5:0}} her seferinde yakalanıyorum{{5:0}} ve\nardından {{0:3:0200}}magma bombaları{{0:3:FFFF}} ardı ardına\nyağmaya başlıyor.\n{{0:3:0200}}Patron{{0:3:FFFF}} burada olsaydı o {{0:3:0200}}magma bombalarını{{0:3:FFFF}}\nhiçbir şeymiş gibi savuşturur ve vura\nkıra yukarı çıkardı!\nSenin bunu yapabileceğini pek sanmıyorum,\ngoro. Başına iş açmak da istemem.{{5:0}}\nHımmm...\nBelki de en iyisi ne zaman durup ne zaman\nilerleyeceğimi bilmem için bana bir\n{{0:3:0000}}işaret {{0:3:FFFF}}vermendir."
+    },
+    {
+      "label": "talk95",
+      "en": "{{3:1:0B00}}Let's hurry and decide what the {{0:3:0000}}signal{{0:3:FFFF}}\nwill be, goro!{{5:2}} Um, got any ideas?{{1:5:2300240025000003}}",
+      "tr": "{{3:1:0B00}}Acele edip {{0:3:0000}}işaretin{{0:3:FFFF}} ne olacağına karar\nverelim, goro!{{5:2}} Şey, bir fikrin var mı?{{1:5:2300240025000003}}"
+    },
+    {
+      "label": "talk96",
+      "en": "{{3:1:0A00}}A wink? {{5:0}}Ummm...\n\n\n{{3:1:0800}}Yeaaaah, I don't think I'd be able to see\nthat from way off in the distance, goro.{{5:2}}\nTry to think of somethin' better!",
+      "tr": "{{3:1:0A00}}Göz kırpmak mı? {{5:0}}Şeeey...\n\n\n{{3:1:0800}}Yaaani, o kadar uzaktan göz kırptığını\ngörebileceğimi pek sanmıyorum, goro.{{5:2}}\nDaha iyi bir şey düşünmeye çalış!"
+    },
+    {
+      "label": "talk98",
+      "en": "{{3:1:0A00}}Mind powers?! Wow!{{5:0}} You mean, like,\nreal-life telepathy?\n\n{{3:1:0700}}I didn't know you {{0:3:0200}}Hylians {{0:3:FFFF}}could do that\nsort of thing these days!\n\n{{0:2:5000}}{{3:1:0B01}}{{0:2:6400}}...{{5:1}}\n{{0:2:5000}}{{0:3:0300}}Are you transmitting yet, goro?{{0:3:FFFF}}{{5:1}}{{0:2:6400}}\n...\n{{3:1:0800}}What the? {{5:2}}I'm not receiving anything\nover here!",
+      "tr": "{{3:1:0A00}}Zihin gücü mü?! Vay be!{{5:0}} Yani bildiğimiz\ngerçek telepati mi?\n\n{{3:1:0700}}Siz {{0:3:0200}}Hylialıların {{0:3:FFFF}}bugünlerde böyle şeyler\nyapabildiğini hiç bilmiyordum!\n\n{{0:2:5000}}{{3:1:0B01}}{{0:2:6400}}...{{5:1}}\n{{0:2:5000}}{{0:3:0300}}Mesaj göndermeye başladın mı, goro?{{0:3:FFFF}}{{5:1}}{{0:2:6400}}\n...\n{{3:1:0800}}Ne oluyor ya? {{5:2}}Buraya hiçbir sinyal\ngelmiyor!"
+    },
+    {
+      "label": "talk99",
+      "en": "{{3:1:0A00}}A whistle? {{5:0}}Ah, that's a great idea, goro!\n\n\n{{3:1:0000}}When I hear your whistle,{{5:0}} I'll either stop\nin my tracks or start moving forward!\nI like it!\n{{0:2:5000}}{{3:1:0B00}}Even though it's kinda like calling a horse, goro...{{0:2:6400}}{{0:3:0300}}{{0:3:FFFF}}\n\n\n{{3:1:0700}}OK then. {{5:0}}I'm counting on you and your\nwhistles{{5:0}} to make sure I'm not spotted\nby those awful {{0:3:0200}}sentries{{0:3:FFFF}}!",
+      "tr": "{{3:1:0A00}}Islık mı? {{5:0}}Ha, bak bu harika fikir, goro!\n\n\n{{3:1:0000}}Islığını duyduğumda{{5:0}} ya olduğum yerde\ndururum ya da ilerlemeye başlarım!\nHoşuma gitti!\n{{0:2:5000}}{{3:1:0B00}}Gerçi biraz at çağırır gibi oldu ama, goro...{{0:2:6400}}{{0:3:0300}}{{0:3:FFFF}}\n\n\n{{3:1:0700}}Pekala o zaman. {{5:0}}Şu korkunç {{0:3:0200}}gözcülere{{0:3:FFFF}}\nyakalanmamam için sana ve ıslıklarına{{5:0}}\ngüveniyorum!"
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0000}}I think your telepathic signals may be\ncrossed or malfunctioning, goro.{{5:0}}\nI don't seem to be reading you.",
+      "tr": "{{3:1:0000}}Sanırım telepatik sinyallerin karıştı ya da\narızalandı, goro.{{5:0}} Seni pek duyamıyorum\ngibi."
+    },
+    {
+      "label": "talk102",
+      "en": "{{3:1:0000}}I'm tellin' you, I won't be able to see\na wink from that far away, goro!",
+      "tr": "{{3:1:0000}}Söylüyorum ya, o kadar uzaktan göz\nkırptığını göremem, goro!"
+    },
+    {
+      "label": "talk103",
+      "en": "{{3:1:0306}}Hey! {{5:2}}Where you going, goro?!",
+      "tr": "{{3:1:0306}}Hey! {{5:2}}Nereye gidiyorsun, goro?!"
+    },
+    {
+      "label": "talk104",
+      "en": "{{3:1:0B06}}You really wanna give up tryin' to\nboard {{0:3:0200}}Rudania{{0:3:FFFF}}, goro?{{1:4:26000C000101}}",
+      "tr": "{{3:1:0B06}}{{0:3:0200}}Rudania'ya{{0:3:FFFF}} binmeye çalışmaktan gerçekten\nvaz mı geçeceksin, goro?{{1:4:26000C000101}}"
+    },
+    {
+      "label": "talk105",
+      "en": "{{3:1:0700}}OK then, goro. {{5:0}}Let's get goin' again!",
+      "tr": "{{3:1:0700}}Pekala o zaman, goro. {{5:0}}Hadi tekrar yola\nkoyulalım!"
+    },
+    {
+      "label": "talk106",
+      "en": "{{3:1:0600}}Oh, OK. I get it. {{5:2}}When you're ready,\nplease just come back here, goro.",
+      "tr": "{{3:1:0600}}Ha, tamam. Anladım. {{5:2}}Hazır olduğunda\nlütfen buraya geri gel, goro."
+    },
+    {
+      "label": "talk108",
+      "en": "{{0:3:0200}}{{3:1:0104}}Boss {{0:3:FFFF}}is over here, goro!{{5:2}}\nCome with me!",
+      "tr": "{{0:3:0200}}{{3:1:0104}}Patron {{0:3:FFFF}}bu tarafta, goro!{{5:2}}\nBenimle gel!"
+    },
+    {
+      "label": "talk109",
+      "en": "{{0:3:0200}}{{3:1:0000}}Boss {{0:3:FFFF}}has somethin' he wants to talk to\nyou about. {{5:2}}I wonder what it is, goro...",
+      "tr": "{{0:3:0200}}{{3:1:0000}}Patron'un{{0:3:FFFF}} seninle konuşmak istediği bir\nşey var. {{5:2}}Acaba nedir, goro..."
+    },
+    {
+      "label": "talk110",
+      "en": "{{3:1:0104}}OK! {{5:0}}Let's hear what {{0:3:0200}}Boss{{0:3:FFFF}} has\nto say, goro!",
+      "tr": "{{3:1:0104}}Tamam! {{5:0}}Bakalım {{0:3:0200}}Patron{{0:3:FFFF}} ne diyecek, goro!"
+    },
+    {
+      "label": "talk111",
+      "en": "{{3:1:0B00}}What did {{0:3:0200}}Boss {{0:3:FFFF}}want, goro?{{5:0}}\nYou should ask him directly!",
+      "tr": "{{3:1:0B00}}{{0:3:0200}}Patron {{0:3:FFFF}}ne istiyormuş, goro?{{5:0}}\nDoğrudan kendisine sormalısın!"
+    },
+    {
+      "label": "talk114",
+      "en": "{{3:1:0600}}OK. Let's hurry up and prepare\nthe {{0:3:0200}}cannon{{0:3:FFFF}}, goro!",
+      "tr": "{{3:1:0600}}Tamam. Acele edip {{0:3:0200}}topu{{0:3:FFFF}} hazırlayalım,\ngoro!"
+    },
+    {
+      "label": "talk115",
+      "en": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}Yeesh... {{5:0}}My knees are shaking, goro...",
+      "tr": "{{0:3:0200}}{{3:1:0B00}}{{0:3:FFFF}}Uf ya... {{5:0}}Dizlerim titriyor, goro..."
+    },
+    {
+      "label": "talk116",
+      "en": "{{3:1:0000}}We need to tread lightly, goro...",
+      "tr": "{{3:1:0000}}Adımlarımızı dikkatli atmalıyız, goro..."
+    },
+    {
+      "label": "talk117",
+      "en": "{{3:1:0600}}Next {{0:3:0200}}cannon{{0:3:FFFF}}... {{5:0}}Next {{0:3:0200}}cannon{{0:3:FFFF}}...",
+      "tr": "{{3:1:0600}}Sıradaki {{0:3:0200}}top{{0:3:FFFF}}... {{5:0}}Sıradaki {{0:3:0200}}top{{0:3:FFFF}}..."
+    },
+    {
+      "label": "talk118",
+      "en": "{{3:1:0600}}OK. It's not too terribly different from\nusual so far, goro.",
+      "tr": "{{3:1:0600}}Tamam. Şimdilik her zamankinden pek de\nfarklı sayılmaz, goro."
+    },
+    {
+      "label": "talk119",
+      "en": "{{3:1:0700}}OK. {{5:0}}We just need to keep going, goro.",
+      "tr": "{{3:1:0700}}Tamam. {{5:0}}İlerlemeye devam etmemiz yeter,\ngoro."
+    },
+    {
+      "label": "talk120",
+      "en": "{{3:1:0600}}Just a little more {{5:0}}and we can drive\nit off, goro...",
+      "tr": "{{3:1:0600}}Azıcık daha sıkarsak dişinizi{{5:0}} onu\npüskürtebiliriz, goro..."
+    },
+    {
+      "label": "talk121",
+      "en": "{{0:2:7D00}}{{3:1:0301}}{{4:2:2A0043007500730074006F006D00480065006C00700047006F00440065006100740068004D00540030003200}}Yaah! {{5:2}}Someone, please help me!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0301}}{{4:2:2A0043007500730074006F006D00480065006C00700047006F00440065006100740068004D00540030003200}}Aaaah! {{5:2}}Biri bana yardım etsin lütfen!{{0:2:6400}}"
+    },
+    {
+      "label": "talk122",
+      "en": "{{3:1:0700}}WOW! {{5:2}}You're crazy strong, goro!{{5:0}}\nYou saved me again!",
+      "tr": "{{3:1:0700}}VAY CANINA! {{5:2}}İnanılmaz güçlüsün, goro!{{5:0}}\nBeni yine kurtardın!"
+    },
+    {
+      "label": "talk123",
+      "en": "{{3:1:0600}}The problem is...good ol' Boss raised the\n{{0:3:0000}}Bridge of Eldin{{0:3:FFFF}}{{5:1}} to make sure that mean\nDivine Beast couldn't get over here.\nIn order to get to where {{0:3:0200}}Rudania{{0:3:FFFF}} is,{{5:0}}\nwe'll have to find a way to get the\n{{0:3:0000}}Bridge of Eldin {{0:3:FFFF}}back down, goro.\n{{0:3:0200}}Boss {{0:3:FFFF}}would normally use the {{0:3:0000}}cannon{{0:3:FFFF}}\nto lower it... {{5:0}}Ugh, we can't get across\nunless we figure somethin' out!",
+      "tr": "{{3:1:0600}}Sorun şu ki... bizim emektar Patron, o\nkötü İlahi Canavar bu tarafa geçemesin\ndiye {{0:3:0000}}Eldin Köprüsü'nü{{0:3:FFFF}}{{5:1}} kaldırdı.\n{{0:3:0200}}Rudania'nın{{0:3:FFFF}} olduğu yere ulaşmak için{{5:0}}\n{{0:3:0000}}Eldin Köprüsü'nü{{0:3:FFFF}} tekrar indirmenin bir\nyolunu bulmalıyız, goro.\nNormalde {{0:3:0200}}Patron{{0:3:FFFF}} köprüyü indirmek için\n{{0:3:0000}}topu{{0:3:FFFF}} kullanırdı... {{5:0}}Of, bir çaresini\nbulmazsak karşıya geçemeyiz!"
+    },
+    {
+      "label": "talk143",
+      "en": "{{3:1:092A}}Eek! Help meeee!\nI'm scared, goro!",
+      "tr": "{{3:1:092A}}İmdaaat! Yardım ediiin!\nKorkuyorum, goro!"
+    },
+    {
+      "label": "talk144",
+      "en": "{{3:1:0B01}}{{4:2:160043007500730074006F006D00500061006E0069006300}}Uh-oh. {{5:0}}Yikes, goro. {{5:2}}We can't keep goin'\nwith those {{0:3:0200}}sentries {{0:3:FFFF}}in the way...\n\n{{3:1:0911}}What should we do?{{5:2}} How can we\npossibly move forward?\n\n{{3:1:0B00}}There must be a way, goro...",
+      "tr": "{{3:1:0B01}}{{4:2:160043007500730074006F006D00500061006E0069006300}}Eyvah. {{5:0}}Yandık, goro. {{5:2}}Yolumuzda bu\n{{0:3:0200}}gözcüler {{0:3:FFFF}}varken ilerleyemeyiz...\n\n{{3:1:0911}}Ne yapacağız?{{5:2}} Nasıl ilerleyebiliriz ki?\n\n\n{{3:1:0B00}}Bir yolu olmalı, goro..."
+    },
+    {
+      "label": "talk148",
+      "en": "{{3:1:0100}}The name's {{0:3:0200}}Yunobo{{0:3:FFFF}}. Everyone calls me...\n{{5:2}}{{0:3:0200}}Yunobo{{0:3:FFFF}}. {{5:0}}Makes sense, goro.",
+      "tr": "{{3:1:0100}}Adım {{0:3:0200}}Yunobo{{0:3:FFFF}}. Herkes bana... {{5:2}}{{0:3:0200}}Yunobo{{0:3:FFFF}}\nder. {{5:0}}Mantıklı tabii, goro."
+    },
+    {
+      "label": "talk149",
+      "en": "{{3:1:0000}}I came to get some painkillers for Boss,{{5:0}}\nbut a magma bomb caused a rock slide,\nsealing the entrance, goro.",
+      "tr": "{{3:1:0000}}Patron için ağrı kesici almaya gelmiştim{{5:0}}\nama bir magma bombası heyelana yol açıp\ngirişi kapattı, goro."
+    },
+    {
+      "label": "talk151",
+      "en": "{{3:1:0000}}By the way... {{5:2}}How did you break those\nrocks at the entrance, goro?{{1:10:210001CD}}",
+      "tr": "{{3:1:0000}}Bu arada... {{5:2}}Girişteki o kayaları nasıl\nparçaladın, goro?{{1:10:210001CD}}"
+    },
+    {
+      "label": "talk152",
+      "en": "{{0:2:7D00}}{{3:1:0A00}}Huh?{{5:2}} You used {{0:3:0200}}Boss{{0:3:FFFF}}'s cannon?!{{0:2:6400}}\n\n\n{{3:1:0000}}That thing is so difficult to use.{{5:0}} I thought\nonly {{0:3:0200}}Boss {{0:3:FFFF}}could handle it!",
+      "tr": "{{0:2:7D00}}{{3:1:0A00}}Ha?{{5:2}} {{0:3:0200}}Patron'un{{0:3:FFFF}} topunu mu kullandın?!{{0:2:6400}}\n\n\n{{3:1:0000}}O aleti kullanmak çok zordur.{{5:0}} Onu sadece\n{{0:3:0200}}Patron {{0:3:FFFF}}kullanabilir sanıyordum!"
+    },
+    {
+      "label": "talk153",
+      "en": "{{3:1:0000}}{{0:3:0300}}{{0:2:5000}}Oops, I nearly forgot! {{5:0}}This isn't the time to chat...{{5:2}}\nI need to deliver these painkillers as soon\nas possible!{{0:2:6400}}{{0:3:FFFF}}\n{{3:1:0600}}Sorry, I've gotta run! {{5:2}}But do come by and\nsee the {{0:3:0200}}Boss {{0:3:FFFF}}later, OK? {{5:0}}He may be gruff,\nbut he always repays a favor.\nI'm sure there's a {{0:3:0000}}reward {{0:3:FFFF}}in it for you.\nOK then! Good-bye for now, goro!",
+      "tr": "{{3:1:0000}}{{0:3:0300}}{{0:2:5000}}Eyvah, az kalsın unutuyordum! {{5:0}}Çene çalma vakti değil...{{5:2}}\nBu ağrı kesicileri bir an önce ulaştırmam\nlazım!{{0:2:6400}}{{0:3:FFFF}}\n{{3:1:0600}}Kusura bakma, koşmam gerek! {{5:2}}Ama daha\nsonra mutlaka {{0:3:0200}}Patron'a{{0:3:FFFF}} uğra, tamam mı?{{5:0}}\nSert görünür ama iyiliği karşılıksız bırakmaz.\nEminim sana bir {{0:3:0000}}ödül {{0:3:FFFF}}verecektir.\nPekala! Şimdilik hoşça kal, goro!"
+    },
+    {
+      "label": "talk154",
+      "en": "{{3:1:0911}}After we went through all that trouble to\nget them...{{5:2}}the painkillers didn't even\nend up working, goro.\nWell, if {{0:3:0200}}Boss {{0:3:FFFF}}can't help, there's nothin'\nelse we can do.{{5:1}} I suppose I'll just head\nback now...{{1:10:220001CD}}",
+      "tr": "{{3:1:0911}}Almak için çektiğimiz onca zahmetten\nsonra...{{5:2}} ağrı kesiciler işe bile yaramadı,\ngoro.\nEh, {{0:3:0200}}Patron {{0:3:FFFF}}yardım edemiyorsa elimizden\nbaşka bir şey gelmez.{{5:1}} Sanırım artık geri\ndöneceğim...{{1:10:220001CD}}"
+    },
+    {
+      "label": "talk155",
+      "en": "{{3:1:0406}}Huh? You're not goin' back?!\nBut why, goro?{{1:10:130001CD}}",
+      "tr": "{{3:1:0406}}Ha? Geri dönmüyor musun?!\nAma neden, goro?{{1:10:130001CD}}"
+    },
+    {
+      "label": "talk156",
+      "en": "{{3:1:0A00}}WHAT?! {{5:2}}You're gonna try to board\nthe Divine Beast?\n\nWho do you think you are...{{0:3:0200}}Lord Daruk{{0:3:FFFF}}?\nIt's dangerous in there, goro!\n\n{{0:2:5000}}{{3:1:0B00}}Though I guess if you weakened it first,\nit might be possible...{{0:2:6400}}\n\nBut...{{5:0}}why risk it?!",
+      "tr": "{{3:1:0A00}}NE?! {{5:2}}İlahi Canavar'a binmeyi mi\ndeneyeceksin?\n\nSen kendini kim sanıyorsun... {{0:3:0200}}Efendi Daruk{{0:3:FFFF}}\nfalan mı? İçerisi çok tehlikeli, goro!\n\n{{0:2:5000}}{{3:1:0B00}}Gerçi önce onu zayıflatırsan mümkün\nolabilir belki...{{0:2:6400}}\n\nAma...{{5:0}} neden bu riske giresin ki?!"
+    },
+    {
+      "label": "talk158",
+      "en": "{{3:1:000C}}Hmm. {{5:1}}Well, I don't really get it, {{5:0}}but I'm\nsure you have your reasons, goro...",
+      "tr": "{{3:1:000C}}Hımm. {{5:1}}Yani pek anlamadım {{5:0}}ama eminim\nkendince sebeplerin vardır, goro..."
+    },
+    {
+      "label": "talk159",
+      "en": "{{3:1:0000}}If {{0:3:0200}}Boss {{0:3:FFFF}}can't come down here, then he\ncan't use the cannon to lower the bridge.{{5:0}}\nThat means we're out of luck, goro!",
+      "tr": "{{3:1:0000}}{{0:3:0200}}Patron {{0:3:FFFF}}buraya gelemezse köprüyü indirmek\niçin topu da kullanamaz.{{5:0}} Yani şansımız\nyaver gitmedi, goro!"
+    },
+    {
+      "label": "talk160",
+      "en": "{{3:1:0104}}Oh! {{5:2}}It occurs to me that YOU know how\nto use the cannons! Don't you, goro?\n\n{{3:1:0B01}}{{0:2:5000}}Maybe we CAN get across after all...{{0:2:6400}}",
+      "tr": "{{3:1:0104}}Aa! {{5:2}}Şimdi aklıma geldi, SEN topları nasıl\nkullanacağını biliyorsun! Değil mi, goro?\n\n{{3:1:0B01}}{{0:2:5000}}Belki de karşıya geçebiliriz...{{0:2:6400}}"
+    },
+    {
+      "label": "talk162",
+      "en": "{{3:1:0000}}So let's just do what I do to help {{0:3:0200}}Boss{{0:3:FFFF}}\nsometimes. That means I'm gonna be the\ncannonball! {{5:0}}And you'll launch me, goro!{{1:10:270001CD}}",
+      "tr": "{{3:1:0000}}O zaman bazen {{0:3:0200}}Patron'a{{0:3:FFFF}} yardım etmek için\nyaptığım şeyi yapalım. Yani top güllesi ben\nolacağım! {{5:0}}Sen de beni fırlatacaksın, goro!{{1:10:270001CD}}"
+    },
+    {
+      "label": "talk163",
+      "en": "{{3:1:0700}}Thanks for savin' me, brother!{{5:2}} I would've\nbeen in real trouble if you hadn't shown\nup when you did, goro.\n{{3:1:0612}}*sigh*{{5:1}} Still no sign of Boss, eh?{{1:10:280001CD}}",
+      "tr": "{{3:1:0700}}Beni kurtardığın için sağ ol kardeşim!{{5:2}}\nTam zamanında yetişmeseydin başım\nbüyük belaya girecekti, goro.\n{{3:1:0612}}*iç çeker*{{5:1}} Patron'dan hala iz yok ha?{{1:10:280001CD}}"
+    },
+    {
+      "label": "talk164",
+      "en": "{{3:1:0A00}}Huh? {{5:0}}Not coming?{{5:0}} But why, goro?!{{1:10:290001CD}}",
+      "tr": "{{3:1:0A00}}Ha? {{5:0}}Gelmiyor mu?{{5:0}} Ama neden, goro?!{{1:10:290001CD}}"
+    },
+    {
+      "label": "talk165",
+      "en": "{{3:1:0104}}I've got {{0:3:0200}}Daruk's Protection{{0:3:FFFF}}, goro!\nMy ancestor's help can't possibly\nfail me!\nThat means I can smash into anything\nand it won't hurt one bit, goro!",
+      "tr": "{{3:1:0104}}Bende {{0:3:0200}}Daruk'un Koruması{{0:3:FFFF}} var, goro!\nAtamın yardımı beni asla yarı yolda\nbırakmaz!\nYani neye çarparsam çarpayım canım\nzerre kadar yanmaz, goro!"
+    },
+    {
+      "label": "talk166",
+      "en": "{{3:1:0000}}My ancestor, {{0:3:0200}}Daruk{{0:3:FFFF}}, was a big deal, goro.\nThat's what {{0:3:0200}}Boss {{0:3:FFFF}}says, so it's just gotta\nbe true!\nAnd I can use {{0:3:0000}}Daruk's Protection{{0:3:FFFF}} just like\n{{0:3:0200}}Daruk{{0:3:FFFF}} could! {{5:0}}That means there's no need\nto worry, goro!",
+      "tr": "{{3:1:0000}}Atam {{0:3:0200}}Daruk{{0:3:FFFF}} çok büyük biriymiş, goro.\n{{0:3:0200}}Patron {{0:3:FFFF}}öyle diyorsa kesin öyledir!\n\nÜstelik tıpkı {{0:3:0200}}Daruk{{0:3:FFFF}} gibi ben de {{0:3:0000}}Daruk'un\nKoruması'nı{{0:3:FFFF}} kullanabiliyorum! {{5:0}}Yani\nendişelenmeye hiç gerek yok, goro!"
+    },
+    {
+      "label": "talk167",
+      "en": "{{3:1:0000}}So rest easy, got it?{{5:0}} Well, go on then!\nTake aim at the {{0:3:0200}}Bridge of Eldin {{0:3:FFFF}}and\nfire away, goro!\n{{0:2:5000}}Just, y'know...be kinda gentle about it...{{0:2:6400}}",
+      "tr": "{{3:1:0000}}O yüzden için rahat olsun, anlaştık mı?{{5:0}}\nHadi bakalım o zaman! {{0:3:0200}}Eldin Köprüsü'ne{{0:3:FFFF}}\nnişan al ve ateşle, goro!\n{{0:2:5000}}Sadece şey... biraz nazik olursan sevinirim...{{0:2:6400}}"
+    },
+    {
+      "label": "talk168",
+      "en": "{{0:2:5000}}{{3:1:0900}}{{4:2:160043007500730074006F006D00500061006E0069006300}}Owww... {{5:2}}OUCH...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0900}}{{4:2:160043007500730074006F006D00500061006E0069006300}}Ayyy... {{5:2}}AHHH...{{0:2:6400}}"
+    },
+    {
+      "label": "talk169",
+      "en": "{{0:2:7D00}}{{3:1:092A}}Take 'em out!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:092A}}Hakkanlarından gel!{{0:2:6400}}"
+    },
+    {
+      "label": "talk170",
+      "en": "{{0:2:7D00}}{{3:1:092A}}Eeeeek!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:092A}}İmdaaat!{{0:2:6400}}"
+    },
+    {
+      "label": "talk171",
+      "en": "{{3:1:0100}}Ya know...{{5:0}} While I was up there,{{5:0}} I coulda\nsworn I saw {{0:3:0200}}Lord Daruk {{0:3:FFFF}}standin' on top\nof {{0:3:0200}}Rudania{{0:3:FFFF}}!\n{{3:1:0500}}I wonder...{{5:0}} Was that his ghost?!\n\n\n{{3:1:0700}}I dunno how to explain it, but somehow\nI feel a lot braver now, goro!",
+      "tr": "{{3:1:0100}}Biliyor musun...{{5:0}} Yukarıdayken,{{5:0}} {{0:3:0200}}Efendi\nDaruk'u{{0:3:FFFF}} {{0:3:0200}}Rudania'nın{{0:3:FFFF}} tepesinde dikilirken\ngördüğüme yemin edebilirim!\n{{3:1:0500}}Acaba...{{5:0}} gördüğüm hayaleti miydi?!\n\n\n{{3:1:0700}}Nasıl açıklayacağımı bilmiyorum ama\nartık kendimi çok daha cesur hissediyorum,\ngoro!"
+    },
+    {
+      "label": "talk172",
+      "en": "{{3:1:0600}}I'll follow your instructions—promise!{{5:2}}\nJust {{0:3:0000}}whistle {{0:3:FFFF}}to let me know what\nI need to do, goro.",
+      "tr": "{{3:1:0600}}Talimatlarına harfiyen uyacağım, söz!{{5:2}}\nNe yapmam gerektiğini bildirmek için\n{{0:3:0000}}ıslık çalman {{0:3:FFFF}}yeter, goro."
+    },
+    {
+      "label": "talk173",
+      "en": "{{3:1:0600}}Each time you {{0:3:0000}}whistle{{0:3:FFFF}},{{5:0}} I'll either stop or\nstart moving accordingly. OK?",
+      "tr": "{{3:1:0600}}Sen her {{0:3:0000}}ıslık çaldığında{{0:3:FFFF}},{{5:0}} duruma göre ya\nduracağım ya da ilerlemeye başlayacağım.\nTamam mı?"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis001.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}I'm watching the sandstorm.\nWant to join me?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Kum fırtınasını izliyorum.\nBana katılmak ister misin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Sandstorm?",
+      "tr": "Kum fırtınası mı?"
+    },
+    {
+      "label": "0001",
+      "en": "Gotta go.",
+      "tr": "Gitmem gerek."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0310}}I heard the sandstorm sometimes dies\ndown, but it's been going strong the\nentire time I've been watching it.\nI'm going to sleep...",
+      "tr": "{{3:1:0310}}Kum fırtınasının bazen dindiğini duydum\nama izlediğim bunca zamandır hiç\nhız kesmedi.\nBen uyumaya gidiyorum..."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0000}}I heard the sandstorm dies down from\ntime to time, and I really want to figure\nout why...{{5:1}}and when!",
+      "tr": "{{3:1:0000}}Kum fırtınasının zaman zaman dindiğini\nduydum, neden...{{5:1}} ve ne zaman dindiğini\nçözmek istiyorum!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0004}}Sandstorms are pretty common out in the\ndesert. If you get caught in one, you'll\nget lost for sure...",
+      "tr": "{{3:1:0004}}Çölde kum fırtınaları sık görülür.\nBirine yakalanırsan kesin kaybolursun..."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0000}}But I hear that sandstorm over there will\ndie down for a few hours each day,\nclearing a path.\nI want to visit that huge tower, but the\nsandstorm is in the way, so...I'll just sit\nhere and wait for it to die down.",
+      "tr": "{{3:1:0000}}Ama duyduğuma göre şu ilerideki kum\nfırtınası her gün birkaç saatliğine dinip\nyolu açıyormuş.\nO devasa kuleye gitmek istiyorum ama\nkum fırtınası yolu kapatıyor, o yüzden...\nburada oturup dinmesini bekliyorum."
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0004}}I...want to get to {{0:3:0200}}Gerudo Town{{0:3:FFFF}}. But they\ntold me it'd be too difficult to get there\nright now.{{5:1}}\n{{3:1:0910}}So...I'm just kind of stuck here...",
+      "tr": "{{3:1:0004}}Ben... {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}} gitmek\nistiyorum. Ama şu an oraya ulaşmanın\nçok zor olduğunu söylediler.{{5:1}}\n{{3:1:0910}}Ben de... burada takılıp kaldım..."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0000}}I watch that sandstorm around the clock!\nEvery minute of the day! Except when\nI'm sleeping, of course.",
+      "tr": "{{3:1:0000}}O kum fırtınasını gece gündüz izliyorum!\nGünün her dakikası! Tabii uyuduğum\nzamanlar hariç."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0910}}They said it dies down occasionally,\nbut I've never seen it happen.{{5:1}}\nDid they lie to me?{{1:4:000001000001}}",
+      "tr": "{{3:1:0910}}Ara sıra dindiğini söylediler ama hiç\ndindiğini görmedim.{{5:1}}\nBana yalan mı söylediler?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0910}}Urgh, what's the deal with this cold...\nHow does it get this cold in the desert?\nI hate the nighttime here.",
+      "tr": "{{3:1:0910}}Of, bu soğuk da neyin nesi...\nÇölde hava nasıl bu kadar soğuyabiliyor?\nBurada gecelerden nefret ediyorum."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0700}}I made it all the way to Gerudo Town!\n\n\n{{3:1:0000}}But I'm not sure why they let me in...",
+      "tr": "{{3:1:0700}}Ta Gerudo Kasabası'na kadar geldim!\n\n\n{{3:1:0000}}Ama beni içeri niye aldıklarından\npek emin değilim..."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0004}}Hrm?{{5:2}} Wait a minute...{{5:1}} Didn't I meet you\nat the Kara Kara Bazaar?{{5:2}} Or was it\nsomeone else?",
+      "tr": "{{3:1:0004}}Hım?{{5:2}} Bir dakika...{{5:1}} Seninle Kara Kara\nPazarı'nda tanışmamış mıydık?{{5:2}}\nYoksa başka biri miydi?"
+    },
+    {
+      "label": "near00",
+      "en": "Does it...not go away?",
+      "tr": "Bu hiç... dinmiyor mu?"
+    },
+    {
+      "label": "Talk_56",
+      "en": "{{3:1:0000}}Good morning!",
+      "tr": "{{3:1:0000}}Günaydın!"
+    },
+    {
+      "label": "Talk_50",
+      "en": "{{3:1:0000}}The sandstorm is gone, but I'm sure it\nwill come back today. {{5:1}}Yup, it definitely\nwill.",
+      "tr": "{{3:1:0000}}Kum fırtınası gitti ama bugün mutlaka\ngeri gelecektir. {{5:1}}Evet, kesinlikle gelir."
+    },
+    {
+      "label": "Talk_51",
+      "en": "{{3:1:0000}}I was filling my days with watching that\nsandstorm... {{5:0}}That's all I did, unless I was\nsleeping.",
+      "tr": "{{3:1:0000}}Günlerimi o kum fırtınasını izleyerek\ngeçiriyordum... {{5:0}}Uyumadığım zamanlar\ntek yaptığım buydu."
+    },
+    {
+      "label": "Talk_52",
+      "en": "{{3:1:0910}}It was always there...{{5:0}} So reliable.{{5:1}}\nBut now it's never there.{{5:0}}\nWhat happened?{{1:4:000001000001}}",
+      "tr": "{{3:1:0910}}Hep oradaydı...{{5:0}} Ne kadar da güvenilirdi.{{5:1}}\nAma artık hiç yok.{{5:0}}\nNe oldu?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_53",
+      "en": "{{3:1:0000}}I was thinking of going to the giant\ntower, you know.{{5:1}} With the sandstorm\ngone, maybe I can go now?",
+      "tr": "{{3:1:0000}}Şu dev kuleye gitmeyi düşünüyordum.{{5:1}}\nKum fırtınası geçtiğine göre artık\ngidebilir miyim acaba?"
+    },
+    {
+      "label": "Talk_54",
+      "en": "{{3:1:0000}}I'm waiting for the sandstorm to appear...{{5:1}}\nWanna sit and wait together?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Kum fırtınasının çıkmasını bekliyorum...{{5:1}}\nOturup birlikte bekleyelim mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_55",
+      "en": "{{3:1:0310}}I'd heard that the sandstorm\ndies down sometimes, but...{{5:1}}\nit seems like it's dead forever.\nI guess I need to find a new hobby.{{5:2}}\nMaybe I'll take up sleeping.\n",
+      "tr": "{{3:1:0310}}Kum fırtınasının bazen dindiğini\nduymuştum ama...{{5:1}} sonsuza dek dinmiş\ngibi görünüyor.\nYeni bir hobi bulmam gerek sanırım.{{5:2}}\nBelki uyumaya başlarım.\n"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_Zora008.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:0103}}Helloooo!",
+      "tr": "{{3:1:0103}}Merhabaaaa!"
+    },
+    {
+      "label": "near01",
+      "en": "{{3:1:0103}}Linnyyyy!",
+      "tr": "{{3:1:0103}}Linkçiiiiik!"
+    },
+    {
+      "label": "0004",
+      "en": "Precisely.",
+      "tr": "Ta kendisi."
+    },
+    {
+      "label": "0005",
+      "en": "Linny?",
+      "tr": "Linkçik mi?"
+    },
+    {
+      "label": "0006",
+      "en": "Mipha?",
+      "tr": "Mipha mı?"
+    },
+    {
+      "label": "0007",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0008",
+      "en": "Linny?",
+      "tr": "Linkçik mi?"
+    },
+    {
+      "label": "0009",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0010",
+      "en": "Great!",
+      "tr": "Harika!"
+    },
+    {
+      "label": "0011",
+      "en": "OK, I guess...",
+      "tr": "İdare eder..."
+    },
+    {
+      "label": "0012",
+      "en": "You're welcome.",
+      "tr": "Rica ederim."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Hello!{{5:0}} Welcome to the {{0:3:0200}}Seabed Inn{{0:3:FFFF}}.\nHere we—\n\n...\n\n\n...\n\n\n{{3:1:0A14}}Could it be?{{5:0}} Linny?! {{5:2}}It is! It's Linny!!{{1:4:040005000002}}",
+      "tr": "{{3:1:0102}}Merhaba!{{5:0}} {{0:3:0200}}Deniz Yatağı Hanı'na{{0:3:FFFF}} hoş geldin.\nBurada biz -\n\n...\n\n\n...\n\n\n{{3:1:0A14}}Yoksa?{{5:0}} Linkçik?! {{5:2}}Evet! Bu Linkçik!!{{1:4:040005000002}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Hello, Linny!",
+      "tr": "{{3:1:0102}}Merhaba Linkçik!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Good evening, Linny!",
+      "tr": "{{3:1:0102}}İyi akşamlar Linkçik!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:010B}}Yes, I'm sure of it! {{5:0}}You're Linny!{{5:2}}\nWow, it's been such a long time!\n\nWait, but...I thought you and Mipha...{{5:0}}\nfell to {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}.\n\nAnd if you've been alive all this time,\nwhere have you been?{{5:2}} What have you\nbeen doing?{{5:0}} Please, tell me!\n...\n\n\n{{3:1:0913}}Oh, I'm so sorry...{{5:0}} I'm an adult, and yet\nhere I am, making a ruckus.\n\n{{3:1:0001}}Has it really been 100 years?\nIn a way, it feels like yesterday...\n\n{{3:1:0104}}We've both been through a lot, I'm sure.{{5:0}}\nIf you don't mind, I'd love to catch up\nsometime soon.",
+      "tr": "{{3:1:010B}}Evet, adım gibi eminim! {{5:0}}Sen Linkçik'sin!{{5:2}}\nVay canına, ne kadar da uzun zaman oldu!\n\nDur ama... Ben senin ve Mipha'nın...{{5:0}}\n{{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} yenik düştüğünüzü sanıyordum.\n\nMadem bunca zamandır hayattaydın,\nnerelerdeydin?{{5:2}} Neler yapıyordun?{{5:0}}\nLütfen anlat bana!\n...\n\n\n{{3:1:0913}}Ah, çok özür dilerim...{{5:0}} Koskoca kadın oldum\nama şurada kopardığım yaygaraya bak.\n\n{{3:1:0001}}Gerçekten 100 yıl geçti mi?\nBir bakıma daha dün gibi geliyor...\n\n{{3:1:0104}}İkimiz de çok şey yaşadık eminim.{{5:0}}\nSakıncası yoksa yakında oturup uzun uzun\nhasret gidermeyi çok isterim."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0A14}}Huh?! Linny...{{5:2}} You didn't forget about\nMipha, did you?",
+      "tr": "{{3:1:0A14}}Ha?! Linkçik...{{5:2}} Yoksa Mipha'yı unuttun mu?"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0102}}Hello!",
+      "tr": "{{3:1:0102}}Merhaba!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0102}}Good morning, Linny!",
+      "tr": "{{3:1:0102}}Günaydın Linkçik!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0106}}Oh! Do you need something?{{1:8:060000000700000008000000090000000003}}",
+      "tr": "{{3:1:0106}}Aa! Bir şeye mi ihtiyacın var?{{1:8:060000000700000008000000090000000003}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:010B}}Mipha was a princess.{{5:0}} She was also\nKing Dorephan's daughter and\nSidon's older sister.\nShe was the Zora Champion and could\nheal wounds with ease. We all loved\nher dearly.\nA hundred years ago, she piloted the\n{{0:3:0200}}Divine Beast Vah Ruta{{0:3:FFFF}} to help fight\n{{0:3:0000}}Calamity Ganon{{0:3:FFFF}}.\n{{3:1:0310}}As for what happened next, well...{{5:0}}\nI'm sure you can figure it out.",
+      "tr": "{{3:1:010B}}Mipha bir prensesti.{{5:0}} Kral Dorephan'ın kızı\nve Sidon'un ablasıydı.\n\nYaraları kolayca iyileştirebilen Zora\nŞampiyonuydu. Hepimiz onu canımızdan\nçok severdik.\nYüz yıl önce {{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} karşı\nsavaşmak için {{0:3:0200}}İlahi Canavar Vah Ruta'yı{{0:3:FFFF}}\nyönetti.\n{{3:1:0310}}Sonrasında ne olduğuna gelince...{{5:0}}\neminim tahmin edebiliyorsundur."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0109}}OK. See you later.",
+      "tr": "{{3:1:0109}}Tamam. Sonra görüşürüz."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:020E}}You're terrible, Linny!{{5:1}} It's me, Kodah!\n\n\nA hundred years ago, I asked you...\nto choose between me and Mipha.{{5:2}}\nI...{{5:0}}I'm sorry about that.\n{{3:1:010A}}Now I'm married to Kayden, and I'm a\nmother of one. {{5:0}}My daughter's name is\nFinley. We're all very happy.",
+      "tr": "{{3:1:020E}}Çok kötüsün Linkçik!{{5:1}} Benim, Kodah!\n\n\nYüz yıl önce senden... benimle Mipha\narasında bir seçim yapmanı istemiştim.{{5:2}}\nO...{{5:0}} o konu için özür dilerim.\n{{3:1:010A}}Şimdi Kayden ile evliyim ve bir çocuk\nannesiyim. {{5:0}}Kızımın adı Finley.\nHepimiz çok mutluyuz."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0109}}Heh, that's the nickname I gave you\n100 years ago!{{5:2}} Isn't it the cutest?\n\nThough much time has passed, I still\nremember that your real name...\nis Link.\nAnd that you're the Hylian Champion!{{5:0}}\nYou went with Mipha to fight back\nagainst {{0:3:0000}}Calamity Ganon{{0:3:FFFF}}.\nYou should know that the council of\nelders is angry about...{{5:0}}what happened.\nThey say \"that {{0:3:0200}}Hylian{{0:3:FFFF}}\" stole Mipha away.\nBut us Zora who are around 100 years\nold now...we know what it was like back\nthen.{{5:0}} We don't believe that.\n{{3:1:0104}}You and Mipha are the Champions who\nheld back the Calamity for all of us!",
+      "tr": "{{3:1:0109}}Heh, 100 yıl önce sana taktığım lakap bu!{{5:2}}\nÇok sevimli, değil mi?\n\nAradan çok zaman geçmiş olsa da gerçek\nadının... Link olduğunu hala hatırlıyorum.\n\nVe Hylian Şampiyon olduğunu da!{{5:0}}\n{{0:3:0000}}Felaket Ganon'a{{0:3:FFFF}} karşı koymak için\nMipha ile birlikte savaşa gitmiştin.\nBilmelisin ki yaşlılar konseyi...{{5:0}} yaşananlar\nyüzünden öfkeli. \"Şu {{0:3:0200}}Hylian{{0:3:FFFF}}\" Mipha'yı\nelimizden aldı diyorlar.\nAma şimdi 100 yaşlarında olan biz Zoralar...\no günlerin nasıl olduğunu çok iyi biliyoruz.{{5:0}}\nBu söylenenlere inanmıyoruz.\n{{3:1:0104}}Sen ve Mipha hepimiz uğruna Felaket'e\ngöğüs geren Şampiyonlarsınız!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0106}}Is there anything else you'd like to ask?{{1:8:060000000700000008000000090000000003}}",
+      "tr": "{{3:1:0106}}Sormak istediğin başka bir şey var mı?{{1:8:060000000700000008000000090000000003}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0B12}}The rain has stopped...{{5:1}} I wonder if {{0:3:0200}}Ruta{{0:3:FFFF}}\nhas stopped as well...\n\n{{3:1:0001}}Oh! {{5:1}}Sorry, Linny.",
+      "tr": "{{3:1:0B12}}Yağmur dindi...{{5:1}} Acaba {{0:3:0200}}Ruta{{0:3:FFFF}} da\ndurdu mu ki...\n\n{{3:1:0001}}Aa! {{5:1}}Kusura bakma Linkçik."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0A14}}Linny!{{5:0}} Were you able to appease the\nDivine Beast?!",
+      "tr": "{{3:1:0A14}}Linkçik!{{5:0}} İlahi Canavarı yatıştırmayı\nbaşardın mı?!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:010B}}Linny...{{5:1}} Thank you for appeasing the\nDivine Beast!{{1:8:0C0000000700000008000000090000000003}}",
+      "tr": "{{3:1:010B}}Linkçik...{{5:1}} İlahi Canavarı yatıştırdığın için\nteşekkür ederim!{{1:8:0C0000000700000008000000090000000003}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0B10}}That said...{{5:1}} I can't find my daughter,\nFinley. I've looked everywhere!\n\n{{3:1:0001}}When last we spoke, she said something\ncrazy like, \"I want to find a prince of my\nvery own!\"\n{{3:1:0506}}Hmm, I wonder if she's on her way to\nthe {{0:3:0200}}Bank of Wishes{{0:3:FFFF}} again...",
+      "tr": "{{3:1:0B10}}Bununla birlikte...{{5:1}} Kızım Finley'yi hiçbir\nyerde bulamıyorum. Her yere baktım!\n\n{{3:1:0001}}En son konuştuğumuzda, \"Kendime ait\nbir prens bulmak istiyorum!\" gibi çılgınca\nbir şey söylemişti.\n{{3:1:0506}}Hmm, yoksa yine {{0:3:0200}}Dilek Kıyısı'na{{0:3:FFFF}} doğru mu\ngidiyor acaba..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0B10}}That said...{{5:0}} The \"prince\" my daughter\nbrought home...\n\n{{3:1:0001}}He's a Hylian like you, heh.{{5:0}} I don't think\nhe's quite what we expected, though.\n\n{{3:1:030C}}Her horrible taste in men...{{5:0}}it reminds me\nof a certain someone.",
+      "tr": "{{3:1:0B10}}Gel gör ki...{{5:0}} Kızımın eve getirdiği şu\n\"prens\"...\n\n{{3:1:0001}}Senin gibi bir Hylian çıktı, heh.{{5:0}} Gerçi pek\nbeklediğimiz gibi biri olduğu söylenemez.\n\n{{3:1:030C}}Erkeklerdeki bu berbat zevki...{{5:0}} bana\ntanıdık birini hatırlatıyor."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:070B}}You went for the water bed, right?{{5:0}}\nHow did you sleep?{{1:4:0A000B000002}}",
+      "tr": "{{3:1:070B}}Su yatağını seçmiştin, değil mi?{{5:0}}\nNasıl uyudun?{{1:4:0A000B000002}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0709}}Oh! I'm so glad!\n\n\nI knew it was worth the investment to\nhave a bed made especially for Hylians!",
+      "tr": "{{3:1:0709}}Aa! Çok sevindim!\n\n\nHylianlar için özel yatak yaptırma yatırımına\ndeğeceğini biliyordum!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:090C}}Oh. I see. {{5:1}}Perhaps I cooled it down\ntoo much...",
+      "tr": "{{3:1:090C}}Aa. Anlıyorum. {{5:1}}Belki de yatağı biraz\nfazla soğutmuşumdur..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0101}}This is the cooking area. We Zora mostly\neat raw fish, but...\n\nHylians get much more benefit out of\ncooked food, right?\n\n{{3:1:0104}}Yes, I thought so. {{5:0}}Please feel free to use\nthis area as often as you wish.",
+      "tr": "{{3:1:0101}}Burası yemek pişirme alanı. Biz Zoralar\nçoğunlukla çiğ balık yeriz ama...\n\nHylianlar pişmiş yemekten çok daha fazla\nfayda sağlıyor, değil mi?\n\n{{3:1:0104}}Evet, tahmin etmiştim. {{5:0}}Lütfen burayı\ndilediğin sıklıkta rahatça kullan."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0101}}That's the Hylian Champion for you!",
+      "tr": "{{3:1:0101}}İşte Hylian Şampiyon dediğin böyle olur!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0101}}I can't believe my dear Linny reappeared\nafter 100 years...and was also the one\nto appease {{0:3:0200}}Ruta{{0:3:FFFF}} for us!\nI really can't get over it!",
+      "tr": "{{3:1:0101}}Sevgili Linkçik'imin 100 yıl sonra yeniden\nortaya çıkmasına... üstelik bizim için\n{{0:3:0200}}Ruta'yı{{0:3:FFFF}} yatıştırmasına inanamıyorum!\nGerçekten aklım almıyor!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:030C}}It really was unfortunate about Mipha...{{5:0}}\nBut I was saddest about you, Linny.",
+      "tr": "{{3:1:030C}}Mipha'ya olanlar gerçekten çok acıydı...{{5:0}}\nAma en çok senin için üzülmüştüm Linkçik."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0601}}Wait...what was I going to say?",
+      "tr": "{{3:1:0601}}Dur... ne diyecektim ben?"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0510}}I can never decide {{5:0}}what to make for\ndinner.{{5:2}} Anyhoo.",
+      "tr": "{{3:1:0510}}Akşam yemeğine ne yapacağıma{{5:0}} asla karar\nveremiyorum.{{5:2}} Neyse işte."
+    }
+  ]
+}

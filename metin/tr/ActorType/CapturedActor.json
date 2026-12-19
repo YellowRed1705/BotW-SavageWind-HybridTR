@@ -1,0 +1,290 @@
+{
+  "file": "ActorType/CapturedActor.msbt",
+  "entries": [
+    {
+      "label": "BeeHome_Name",
+      "en": "Courser Bee Honey",
+      "tr": "Yaban Arısı Balı"
+    },
+    {
+      "label": "BeeHome_Desc",
+      "en": "Honey straight from the hive is chock-full of\nnutrients. Cooking this into a meal unlocks\nthe potential of these nutrients and provides\na stamina-recovery effect.",
+      "tr": "Kovandan taze çıkmış bu bal besinlerle\ndoludur. Yemeklerde pişirildiğinde besleyici\ngücü açığa çıkar ve dayanıklılık yenileme\netkisi sağlar."
+    },
+    {
+      "label": "BeeHome_PictureBook",
+      "en": "Honey straight from the hive is chock-full of\nnutrients. Cooking this into a meal unlocks\nthe potential of these nutrients and provides\na stamina-recovery effect.",
+      "tr": "Kovandan taze çıkmış bu bal besinlerle\ndoludur. Yemeklerde pişirildiğinde besleyici\ngücü açığa çıkar ve dayanıklılık yenileme\netkisi sağlar."
+    },
+    {
+      "label": "Animal_Insect_F_Name",
+      "en": "Fairy",
+      "tr": "Peri"
+    },
+    {
+      "label": "Animal_Insect_F_Desc",
+      "en": "This fairy will fly from your pouch and heal all\nyour wounds the moment you lose your last\nheart. It's easily mistaken for a firefly at first,\nbut it glows in the daylight as well as night.",
+      "tr": "Son kalbini kaybettiğin anda bu peri çantandan\nuçup çıkarak tüm yaralarını iyileştirir. İlk\nbakışta ateş böceğiyle karıştırılabilir ama\ngece olduğu kadar gündüz de parıldar."
+    },
+    {
+      "label": "Animal_Insect_F_PictureBook",
+      "en": "This fairy will fly from your pouch and heal all\nyour wounds the moment you lose your last\nheart. It's easily mistaken for a firefly at first,\nbut it glows in the daylight as well as night.",
+      "tr": "Son kalbini kaybettiğin anda bu peri çantandan\nuçup çıkarak tüm yaralarını iyileştirir. İlk\nbakışta ateş böceğiyle karıştırılabilir ama\ngece olduğu kadar gündüz de parıldar."
+    },
+    {
+      "label": "Animal_Insect_N_Name",
+      "en": "Winterwing Butterfly",
+      "tr": "Kış Kanatlı Kelebek"
+    },
+    {
+      "label": "Animal_Insect_N_Desc",
+      "en": "The powdery scales of this butterfly's wings\ncool the air around it. Watching it flutter\naround snowflakes is a thing of beauty. Cook\nit with monster parts for a heat-resistant elixir.",
+      "tr": "Kanatlarındaki tozsu pullar çevresindeki havayı\nserinletir. Kar taneleri arasında süzülüşünü\nizlemek büyüleyicidir. Canavar parçalarıyla\npişirirsen sıcak direnci veren iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_N_PictureBook",
+      "en": "The powdery scales of this butterfly's wings\ncool the air around it. Watching it flutter\naround snowflakes is a thing of beauty. Cook\nit with monster parts for a heat-resistant elixir.",
+      "tr": "Kanatlarındaki tozsu pullar çevresindeki havayı\nserinletir. Kar taneleri arasında süzülüşünü\nizlemek büyüleyicidir. Canavar parçalarıyla\npişirirsen sıcak direnci veren iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_Q_Name",
+      "en": "Summerwing Butterfly",
+      "tr": "Yaz Kanatlı Kelebek"
+    },
+    {
+      "label": "Animal_Insect_Q_Desc",
+      "en": "A butterfly found in the woods and plains of\nwarm regions. Its wings absorb the warmth of\nthe sun. Cook it with monster parts to create\nan elixir that makes you feel warm and fuzzy.",
+      "tr": "Sıcak bölgelerin orman ve ovalarında yaşayan\nbir kelebek. Kanatları güneşin sıcaklığını\nemer. Canavar parçalarıyla pişirirsen içini\nısıtan bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_Q_PictureBook",
+      "en": "A butterfly found in the woods and plains of\nwarm regions. Its wings absorb the warmth of\nthe sun. Cook it with monster parts to create\nan elixir that makes you feel warm and fuzzy.",
+      "tr": "Sıcak bölgelerin orman ve ovalarında yaşayan\nbir kelebek. Kanatları güneşin sıcaklığını\nemer. Canavar parçalarıyla pişirirsen içini\nısıtan bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_R_Name",
+      "en": "Thunderwing Butterfly",
+      "tr": "Yıldırım Kanatlı Kelebek"
+    },
+    {
+      "label": "Animal_Insect_R_Desc",
+      "en": "This rare butterfly only shows itself when it\nrains. The organs in its body produce an\ninsulating compound. When made into\nan elixir, it offers electrical resistance.",
+      "tr": "Bu nadir kelebek yalnızca yağmur yağarken\nortaya çıkar. Gövdesindeki organlar yalıtkan\nbir madde üretir. İksir yapıldığında elektrik\ndirenci sağlar."
+    },
+    {
+      "label": "Animal_Insect_R_PictureBook",
+      "en": "This rare butterfly only shows itself when it\nrains. The organs in its body produce an\ninsulating compound. When made into\nan elixir, it offers electrical resistance.",
+      "tr": "Bu nadir kelebek yalnızca yağmur yağarken\nortaya çıkar. Gövdesindeki organlar yalıtkan\nbir madde üretir. İksir yapıldığında elektrik\ndirenci sağlar."
+    },
+    {
+      "label": "Animal_Insect_AB_Name",
+      "en": "Smotherwing Butterfly",
+      "tr": "Yanmaz Kanatlı Kelebek"
+    },
+    {
+      "label": "Animal_Insect_AB_Desc",
+      "en": "This rare butterfly lives in volcanic regions.\nIts body contains a heat-resistant liquid,\nwhich can be turned into a topical elixir\nthat offers resistance to flames.",
+      "tr": "Bu nadir kelebek volkanik bölgelerde yaşar.\nGövdesindeki ısıya dayanıklı sıvıdan alevlere\nkarşı direnç sağlayan bir iksir yapılabilir."
+    },
+    {
+      "label": "Animal_Insect_AB_PictureBook",
+      "en": "This rare butterfly lives in volcanic regions.\nIts body contains a heat-resistant liquid,\nwhich can be turned into a topical elixir\nthat offers resistance to flames.",
+      "tr": "Bu nadir kelebek volkanik bölgelerde yaşar.\nGövdesindeki ısıya dayanıklı sıvıdan alevlere\nkarşı direnç sağlayan bir iksir yapılabilir."
+    },
+    {
+      "label": "Animal_Insect_C_Name",
+      "en": "Cold Darner",
+      "tr": "Soğuk Yusufçuk"
+    },
+    {
+      "label": "Animal_Insect_C_Desc",
+      "en": "This dragonfly prefers the cool shade of\ntrees to the warmth of the sun. Its wings\ndisperse heat from its body, which can be\ncooked into a heat-resistance elixir.",
+      "tr": "Bu yusufçuk güneşin sıcağı yerine ağaçların\nserin gölgesini sever. Kanatları gövdesindeki\nısıyı dağıtır; pişirildiğinde sıcak direnci\nsağlayan bir iksir verir."
+    },
+    {
+      "label": "Animal_Insect_C_PictureBook",
+      "en": "This dragonfly prefers the cool shade of\ntrees to the warmth of the sun. Its wings\ndisperse heat from its body, which can be\ncooked into a heat-resistance elixir.",
+      "tr": "Bu yusufçuk güneşin sıcağı yerine ağaçların\nserin gölgesini sever. Kanatları gövdesindeki\nısıyı dağıtır; pişirildiğinde sıcak direnci\nsağlayan bir iksir verir."
+    },
+    {
+      "label": "Animal_Insect_T_Name",
+      "en": "Warm Darner",
+      "tr": "Sıcak Yusufçuk"
+    },
+    {
+      "label": "Animal_Insect_T_Desc",
+      "en": "This dragonfly has a special organ that\ncauses it to sweat profusely. Cook it with\nmonster parts for an elixir that will raise your\ncore temperature so you can resist the cold.",
+      "tr": "Bu yusufçuğun bolca terlemesini sağlayan özel\nbir organı vardır. Canavar parçalarıyla\npişirirsen vücut ısını artırıp soğuğa direnç\nveren bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_T_PictureBook",
+      "en": "This dragonfly has a special organ that\ncauses it to sweat profusely. Cook it with\nmonster parts for an elixir that will raise your\ncore temperature so you can resist the cold.",
+      "tr": "Bu yusufçuğun bolca terlemesini sağlayan özel\nbir organı vardır. Canavar parçalarıyla\npişirirsen vücut ısını artırıp soğuğa direnç\nveren bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_I_Name",
+      "en": "Electric Darner",
+      "tr": "Elektrikli Yusufçuk"
+    },
+    {
+      "label": "Animal_Insect_I_Desc",
+      "en": "This rare dragonfly only appears in the rain.\nIts wings direct electricity away from its body.\nCook it with monster parts for an electricity-\nresistance elixir.",
+      "tr": "Bu nadir yusufçuk yalnızca yağmurda ortaya\nçıkar. Kanatları elektriği gövdesinden uzağa\nyönlendirir. Canavar parçalarıyla pişirirsen\nelektrik direnci sağlayan iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_I_PictureBook",
+      "en": "This rare dragonfly only appears in the rain.\nIts wings direct electricity away from its body.\nCook it with monster parts for an electricity-\nresistance elixir.",
+      "tr": "Bu nadir yusufçuk yalnızca yağmurda ortaya\nçıkar. Kanatları elektriği gövdesinden uzağa\nyönlendirir. Canavar parçalarıyla pişirirsen\nelektrik direnci sağlayan iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_H_Name",
+      "en": "Restless Cricket",
+      "tr": "Kıpır Kıpır Cırcır Böceği"
+    },
+    {
+      "label": "Animal_Insect_H_Desc",
+      "en": "A very energetic cricket.\nCook it with monster parts to create\na stamina-recovery elixir.",
+      "tr": "Son derece enerjik bir cırcır böceği.\nCanavar parçalarıyla pişirirsen dayanıklılık\nyenileyen bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_H_PictureBook",
+      "en": "A very energetic cricket.\nCook it with monster parts to create\na stamina-recovery elixir.",
+      "tr": "Son derece enerjik bir cırcır böceği.\nCanavar parçalarıyla pişirirsen dayanıklılık\nyenileyen bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_G_Name",
+      "en": "Bladed Rhino Beetle",
+      "tr": "Bıçaklı Gergedan Böceği"
+    },
+    {
+      "label": "Animal_Insect_G_Desc",
+      "en": "This beetle's razor-sharp horns demand that\nyou handle it with care. Boil the horns\nalongside monster parts to concoct an elixir\nthat will raise your attack power.",
+      "tr": "Jilet gibi keskin boynuzları yüzünden bu\nböceği dikkatle tutmalısın. Boynuzlarını\ncanavar parçalarıyla kaynatırsan saldırı\ngücünü artıran bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_G_PictureBook",
+      "en": "This beetle's razor-sharp horns demand that\nyou handle it with care. Boil the horns\nalongside monster parts to concoct an elixir\nthat will raise your attack power.",
+      "tr": "Jilet gibi keskin boynuzları yüzünden bu\nböceği dikkatle tutmalısın. Boynuzlarını\ncanavar parçalarıyla kaynatırsan saldırı\ngücünü artıran bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_P_Name",
+      "en": "Rugged Rhino Beetle",
+      "tr": "Zırhlı Gergedan Böceği"
+    },
+    {
+      "label": "Animal_Insect_P_Desc",
+      "en": "This beetle's hard body resembles armor.\nWhen the shell is cooked with monster parts,\nthe resulting elixir boosts your defense.",
+      "tr": "Bu böceğin sert gövdesi adeta zırhı andırır.\nKabuğu canavar parçalarıyla pişirildiğinde\nsavunmanı artıran bir iksir elde edilir."
+    },
+    {
+      "label": "Animal_Insect_P_PictureBook",
+      "en": "This beetle's hard body resembles armor.\nWhen the shell is cooked with monster parts,\nthe resulting elixir boosts your defense.",
+      "tr": "Bu böceğin sert gövdesi adeta zırhı andırır.\nKabuğu canavar parçalarıyla pişirildiğinde\nsavunmanı artıran bir iksir elde edilir."
+    },
+    {
+      "label": "Animal_Insect_AA_Name",
+      "en": "Energetic Rhino Beetle",
+      "tr": "Enerjik Gergedan Böceği"
+    },
+    {
+      "label": "Animal_Insect_AA_Desc",
+      "en": "This valuable beetle can live up to ten\nyears. When cooked with monster parts,\nits impressive vitality translates into an\nelixir that will greatly restore your stamina.",
+      "tr": "Bu değerli böcek on yıla kadar yaşayabilir.\nCanavar parçalarıyla pişirildiğinde etkileyici\ndinçliği sayesinde dayanıklılığını büyük\nölçüde yenileyen bir iksir verir."
+    },
+    {
+      "label": "Animal_Insect_AA_PictureBook",
+      "en": "This valuable beetle can live up to ten\nyears. When cooked with monster parts,\nits impressive vitality translates into an\nelixir that will greatly restore your stamina.",
+      "tr": "Bu değerli böcek on yıla kadar yaşayabilir.\nCanavar parçalarıyla pişirildiğinde etkileyici\ndinçliği sayesinde dayanıklılığını büyük\nölçüde yenileyen bir iksir verir."
+    },
+    {
+      "label": "Animal_Insect_E_Name",
+      "en": "Sunset Firefly",
+      "tr": "Günbatımı Ateş Böceği"
+    },
+    {
+      "label": "Animal_Insect_E_Desc",
+      "en": "These fireflies glow gently in the dark. When\ncooked with monster parts, the compound\nthat causes it to glow results in an elixir that\nwill allow you to move more quietly.",
+      "tr": "Bu ateş böcekleri karanlıkta usulca parıldar.\nCanavar parçalarıyla pişirildiğinde parlaklığını\nveren madde, daha sessiz hareket etmeni\nsağlayan bir iksire dönüşür."
+    },
+    {
+      "label": "Animal_Insect_E_PictureBook",
+      "en": "These fireflies glow gently in the dark. When\ncooked with monster parts, the compound\nthat causes it to glow results in an elixir that\nwill allow you to move more quietly.",
+      "tr": "Bu ateş böcekleri karanlıkta usulca parıldar.\nCanavar parçalarıyla pişirildiğinde parlaklığını\nveren madde, daha sessiz hareket etmeni\nsağlayan bir iksire dönüşür."
+    },
+    {
+      "label": "Animal_Insect_A_Name",
+      "en": "Hot-Footed Frog",
+      "tr": "Çevik Kurbağa"
+    },
+    {
+      "label": "Animal_Insect_A_Desc",
+      "en": "A quick frog that can be found\nhopping around near water. Cook it with\nmonster parts to draw out its speed-boost\neffect.",
+      "tr": "Su kenarlarında zıplayıp duran hızlı bir\nkurbağa. Hız artırıcı etkisini açığa çıkarmak\niçin canavar parçalarıyla pişir."
+    },
+    {
+      "label": "Animal_Insect_A_PictureBook",
+      "en": "A quick frog that can be found\nhopping around near water. Cook it with\nmonster parts to draw out its speed-boost\neffect.",
+      "tr": "Su kenarlarında zıplayıp duran hızlı bir\nkurbağa. Hız artırıcı etkisini açığa çıkarmak\niçin canavar parçalarıyla pişir."
+    },
+    {
+      "label": "Animal_Insect_B_Name",
+      "en": "Tireless Frog",
+      "tr": "Yorulmaz Kurbağa"
+    },
+    {
+      "label": "Animal_Insect_B_Desc",
+      "en": "This rare frog only ventures out in the rain.\nWhen cooked with monster parts, the elixir\nit produces will temporarily increase your\nmaximum stamina.",
+      "tr": "Bu nadir kurbağa yalnızca yağmurda dışarı\nçıkar. Canavar parçalarıyla pişirildiğinde\nmaksimum dayanıklılığını geçici olarak artıran\nbir iksir elde edilir."
+    },
+    {
+      "label": "Animal_Insect_B_PictureBook",
+      "en": "This rare frog only ventures out in the rain.\nWhen cooked with monster parts, the elixir\nit produces will temporarily increase your\nmaximum stamina.",
+      "tr": "Bu nadir kurbağa yalnızca yağmurda dışarı\nçıkar. Canavar parçalarıyla pişirildiğinde\nmaksimum dayanıklılığını geçici olarak artıran\nbir iksir elde edilir."
+    },
+    {
+      "label": "Animal_Insect_S_Name",
+      "en": "Hightail Lizard",
+      "tr": "Hızlı Kertenkele"
+    },
+    {
+      "label": "Animal_Insect_S_Desc",
+      "en": "A lizard found throughout Hyrule. It's a bit\nslow to react at times, but if given a chance\nto escape, it will dart off quickly. Cook it with\nmonster parts for a speed-boosting elixir.",
+      "tr": "Hyrule genelinde görülen bir kertenkele.\nBazen tepki vermekte gecikse de kaçma fırsatı\nbulunca hızla fırlar. Canavar parçalarıyla\npişirirsen hız artıran bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_S_PictureBook",
+      "en": "A lizard found throughout Hyrule. It's a bit\nslow to react at times, but if given a chance\nto escape, it will dart off quickly. Cook it with\nmonster parts for a speed-boosting elixir.",
+      "tr": "Hyrule genelinde görülen bir kertenkele.\nBazen tepki vermekte gecikse de kaçma fırsatı\nbulunca hızla fırlar. Canavar parçalarıyla\npişirirsen hız artıran bir iksir elde edersin."
+    },
+    {
+      "label": "Animal_Insect_M_Name",
+      "en": "Hearty Lizard",
+      "tr": "Doyurucu Kertenkele"
+    },
+    {
+      "label": "Animal_Insect_M_Desc",
+      "en": "This rare lizard lives deep in the forests. It\nfeeds on high-nutrient foods, giving it great\nvitality. When used to make elixirs, they\ntemporarily increase your maximum hearts.",
+      "tr": "Bu nadir kertenkele ormanların derinliklerinde\nyaşar. Besleyici yiyeceklerle beslendiğinden\nçok dinçtir. İksir yapımında kullanıldığında\nmaksimum kalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Animal_Insect_M_PictureBook",
+      "en": "This rare lizard lives deep in the forests. It\nfeeds on high-nutrient foods, giving it great\nvitality. When used to make elixirs, they\ntemporarily increase your maximum hearts.",
+      "tr": "Bu nadir kertenkele ormanların derinliklerinde\nyaşar. Besleyici yiyeceklerle beslendiğinden\nçok dinçtir. İksir yapımında kullanıldığında\nmaksimum kalp sayını geçici olarak artırır."
+    },
+    {
+      "label": "Animal_Insect_X_Name",
+      "en": "Fireproof Lizard",
+      "tr": "Yanmaz Kertenkele"
+    },
+    {
+      "label": "Animal_Insect_X_Desc",
+      "en": "This rare lizard can only be found in the\nEldin region. Its scales have heat-resistant\nproperties, so when cooked with monster\nparts, it produces a heat-resistance elixir.",
+      "tr": "Bu nadir kertenkele yalnızca Eldin bölgesinde\nbulunur. Pulları ısıya dirençli özelliklere\nsahip olduğundan canavar parçalarıyla\npişirildiğinde ısı direnci sağlayan iksir verir."
+    },
+    {
+      "label": "Animal_Insect_X_PictureBook",
+      "en": "This rare lizard can only be found in the\nEldin region. Its scales have heat-resistant\nproperties, so when cooked with monster\nparts, it produces a heat-resistance elixir.",
+      "tr": "Bu nadir kertenkele yalnızca Eldin bölgesinde\nbulunur. Pulları ısıya dirençli özelliklere\nsahip olduğundan canavar parçalarıyla\npişirildiğinde ısı direnci sağlayan iksir verir."
+    }
+  ]
+}

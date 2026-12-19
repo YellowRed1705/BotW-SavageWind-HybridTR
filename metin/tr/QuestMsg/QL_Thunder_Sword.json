@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_Thunder_Sword.msbt",
+  "entries": [
+    {
+      "label": "QL_Thunder_Sword_Name",
+      "en": "A Song of Storms",
+      "tr": "Fırtınaların Şarkısı"
+    },
+    {
+      "label": "QL_Thunder_Sword_Desc",
+      "en": "\"When a lost hero calls down lightning{{0:3:0000}}{{0:3:FFFF}}\nfrom the sky / The monk responds from\na giant mound{{0:3:0000}} {{0:3:FFFF}}on high.\"\n\nSolve the riddle of the song you learned from\nKass and seek out the hero's trial.",
+      "tr": "\"Yitik kahraman gökten yıldırım{{0:3:0000}}{{0:3:FFFF}}\nçağırdığında / Keşiş yüksekteki dev\ntepeden{{0:3:0000}} {{0:3:FFFF}}yanıt verir ona.\"\n\nKass'tan öğrendiğin şarkının bilmecesini çöz\nve kahramanın sınavını ara."
+    },
+    {
+      "label": "QL_Thunder_Sword_Step010",
+      "en": "\"When a lost hero calls down lightning{{0:3:0000}}{{0:3:FFFF}}\nfrom the sky / The monk responds from\na giant mound{{0:3:0000}} {{0:3:FFFF}}on high.\"\n\nBy attracting a lightning strike, you shattered\nthe large rock and revealed an ancient shrine\nconcealed within.",
+      "tr": "\"Yitik kahraman gökten yıldırım{{0:3:0000}}{{0:3:FFFF}}\nçağırdığında / Keşiş yüksekteki dev\ntepeden{{0:3:0000}} {{0:3:FFFF}}yanıt verir ona.\"\n\nÜzerine yıldırım çekerek büyük kayayı\nparçaladın ve içinde gizlenen kadim tapınağı\nortaya çıkardın."
+    },
+    {
+      "label": "QL_Thunder_Sword_Finish",
+      "en": "\"When a lost hero calls down lightning{{0:3:0000}}{{0:3:FFFF}}\nfrom the sky / The monk responds from\na giant mound{{0:3:0000}} {{0:3:FFFF}}on high.\"\n\nYou found an ancient shrine inside the rock \nthat you shattered with lightning!",
+      "tr": "\"Yitik kahraman gökten yıldırım{{0:3:0000}}{{0:3:FFFF}}\nçağırdığında / Keşiş yüksekteki dev\ntepeden{{0:3:0000}} {{0:3:FFFF}}yanıt verir ona.\"\n\nYıldırımla parçaladığın kayanın içinde kadim\nbir tapınak buldun!"
+    }
+  ]
+}

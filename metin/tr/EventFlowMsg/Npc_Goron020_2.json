@@ -1,0 +1,185 @@
+{
+  "file": "EventFlowMsg/Npc_Goron020_2.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hnkkk... Zzzz...",
+      "tr": "Hnkkk... Zzzz..."
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Stop it, goro!",
+      "tr": "Kes şunu, goro!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Waaaaaah, goro!",
+      "tr": "Vaaaaaah, goro!"
+    },
+    {
+      "label": "TerrorBomb",
+      "en": "What in the goro?!",
+      "tr": "Ne oluyor, goro?!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "Gyaaaah, goro!",
+      "tr": "Gyaaaah, goro!"
+    },
+    {
+      "label": "0000",
+      "en": "Umm...",
+      "tr": "Şey..."
+    },
+    {
+      "label": "0001",
+      "en": "Rudania?",
+      "tr": "Rudania mı?"
+    },
+    {
+      "label": "0002",
+      "en": "Daruk's Protection?",
+      "tr": "Daruk'un Koruması mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0004",
+      "en": "You did your best!",
+      "tr": "Elinden geleni yaptın!"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0002}}Heyo, good morning.",
+      "tr": "{{3:1:0002}}Selam, günaydın."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0002}}Ah, it's you.",
+      "tr": "{{3:1:0002}}Aa, senmişsin."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0002}}Good evening.",
+      "tr": "{{3:1:0002}}İyi akşamlar."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0006}}Huh?",
+      "tr": "{{3:1:0006}}Ha?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0106}}Anything else you wanna ask about,\ngoro?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0106}}Sormak istediğin başka bir şey var mı,\ngoro?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}HNKKKGH{{0:2:7D00}}...{{0:2:6400}}",
+      "tr": "{{3:1:0001}}HNKKKGH{{0:2:7D00}}...{{0:2:6400}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0001}}{{0:2:7D00}}GRUUUGH...{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:7D00}}GRUUUGH...{{0:2:6400}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0001}}{{0:2:7D00}}GRARGHHH...{{0:2:6400}}",
+      "tr": "{{3:1:0001}}{{0:2:7D00}}GRARGHHH...{{0:2:6400}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}*{{0:2:7D00}}GURRRGLE*{{0:2:6400}}",
+      "tr": "{{3:1:0001}}*{{0:2:7D00}}GURRRK*{{0:2:6400}}"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0106}}You need somethin', goro?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0106}}Bir isteğin mi var, goro?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}See ya later, goro.",
+      "tr": "{{3:1:0004}}Sonra görüşürüz, goro."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0013}}So you figured it out, goro...",
+      "tr": "{{3:1:0013}}Demek çözdün işi, goro..."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0004}}Ever since {{0:3:0200}}Rudania {{0:3:FFFF}}settled down there,{{5:0}}\nit hasn't moved at all, goro. {{5:0}}To think\nwe actually fought that thing...",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Rudania{{0:3:FFFF}} oraya yerleştiğinden beri{{5:0}}\nkılı bile kıpırdamadı, goro. {{5:0}}Düşünsene,\nbiz o şeyle gerçekten savaştık..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0004}}Ever since we fought {{0:3:0200}}Rudania{{0:3:FFFF}}, I have this\ncrazy feeling...{{5:0}}that my ancestor is always\nwith me. {{5:0}}Strange, goro.",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Rudania{{0:3:FFFF}} ile savaştığımızdan beri içimde\ntuhaf bir his var...{{5:0}} sanki atam hep\nyanımdaymış gibi. {{5:0}}Garip, goro."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0100}}So long as I have {{0:3:0200}}Daruk's Protection{{0:3:FFFF}},\nI have nothing to fear!",
+      "tr": "{{3:1:0100}}{{0:3:0200}}Daruk'un Koruması{{0:3:FFFF}} yanımda olduğu\nsürece hiçbir şeyden korkmam!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0123}}Hehe, we're on our way to a secret spot.\n{{5:0}}If you wanna talk, just wait until we\nget there, goro.",
+      "tr": "{{3:1:0123}}Hehe, gizli bir noktaya gidiyoruz.\n{{5:0}}Konuşmak istiyorsan oraya varana\nkadar bekle, goro."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0100}}I'm goin' for a walk today, goro.{{5:0}}\nHey, wanna come along?",
+      "tr": "{{3:1:0100}}Bugün yürüyüşe çıkıyorum, goro.{{5:0}}\nHey, sen de gelmek ister misin?"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}Welcome to my secret hideout, goro!",
+      "tr": "{{3:1:0000}}Gizli sığınağıma hoş geldin, goro!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}To think we actually fought that thing...{{5:0}}\nAmazing, goro.\n\nAnd I wasn't even scared of it...\nuntil just now.",
+      "tr": "{{3:1:0000}}O şeyle gerçekten savaştığımızı\ndüşününce...{{5:0}} İnanılmaz, goro.\n\nÜstelik ondan hiç korkmamıştım...\nTa ki şu ana kadar."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}Mmm, time to get some shut-eye!{{5:2}}\n...Don't you ever sleep, goro?",
+      "tr": "{{3:1:0000}}Mmm, biraz kestirme vakti!{{5:2}}\n...Sen hiç uyumaz mısın, goro?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}I'm sleepy, and now my whole body is\nall warm and cozy...{{5:0}} Come back later if\nyou wanna chat.",
+      "tr": "{{3:1:0000}}Uykum geldi, bütün vücudum da\nsıcacık olup mayıştı...{{5:0}} Sohbet etmek\nistiyorsan sonra uğra."
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0100}}The {{0:3:0200}}Boss{{0:3:FFFF}} said his back is all better, goro!{{5:0}}\nOh, and {{0:3:0200}}Rudania {{0:3:FFFF}}stopped rampaging!\n\nI feel like...I can finally take it easy, goro.",
+      "tr": "{{3:1:0100}}{{0:3:0200}}Patron{{0:3:FFFF}} belinin tamamen iyileştiğini söyledi, goro!{{5:0}}\nHa, {{0:3:0200}}Rudania{{0:3:FFFF}} da öfkeyle saldırmayı bıraktı!\n\nSanırım... artık rahat bir nefes alabilirim, goro."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0104}}Now that I defeated {{0:3:0200}}Rudania{{0:3:FFFF}},{{5:0}} I guess\nthat means I've proven myself! Right?\n\nNow maybe I can get the respect\nI deserve...{{5:0}}goro.\n\nAnd my ancestor... {{5:0}}I'll have to do my\nbest to keep honoring Lord Daruk's\nlegacy and all that!",
+      "tr": "{{3:1:0104}}Artık {{0:3:0200}}Rudania'yı{{0:3:FFFF}} alt ettiğime göre{{5:0}}\nkendimi kanıtlamış sayılırım! Değil mi?\n\nBelki artık hak ettiğim saygıyı\ngörürüm...{{5:0}} goro.\n\nAtama gelince... {{5:0}}Lord Daruk'un mirasını\nyaşatmak için elimden gelenin en iyisini\nyapmaya devam etmeliyim!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:000B}}Take a look over there, goro!\n\n\nSee? {{5:2}}This is the best place to get a nice\nview of {{0:3:0200}}Rudania{{0:3:FFFF}}!",
+      "tr": "{{3:1:000B}}Şuraya bir bak, goro!\n\n\nGördün mü? {{5:2}}{{0:3:0200}}Rudania'yı{{0:3:FFFF}} en güzel\nburadan izleyebilirsin!"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0006}}I...{{5:0}}I did well, didn't I? Goro?{{1:10:040001CD}}\n\n\n{{3:1:0104}}Yeah... {{5:0}}Yeah, I thought so!{{5:2}}\nThanks, brother!\n\n{{3:1:0000}}This spot is our little secret, OK?{{5:0}}\nJust between you and me.\n\nAnytime you want a great view of\n{{0:3:0200}}Rudania{{0:3:FFFF}},{{5:0}} just come here, goro!",
+      "tr": "{{3:1:0006}}Ben...{{5:0}} iyi iş çıkardım, değil mi? Goro?{{1:10:040001CD}}\n\n\n{{3:1:0104}}Evet... {{5:0}}Evet, ben de öyle düşünmüştüm!{{5:2}}\nSağ ol kardeşim!\n\n{{3:1:0000}}Burası ikimizin küçük sırrı olsun, tamam mı?{{5:0}}\nSadece seninle benim aramda.\n\nNe zaman {{0:3:0200}}Rudania'yı{{0:3:FFFF}} güzelce izlemek\nistersen{{5:0}} buraya gelmen yeter, goro!"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0000}}Hey!",
+      "tr": "{{3:1:0000}}Hey!"
+    }
+  ]
+}

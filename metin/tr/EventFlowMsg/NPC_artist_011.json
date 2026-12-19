@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_011.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B04}}The gorgeous ocean and those who live\nin harmony with it... {{5:1}}Words alone can't\ndescribe such exquisite scenery.",
+      "tr": "{{3:1:0B04}}Muhteşem okyanus ve onunla uyum içinde\nyaşayan insanlar... {{5:1}}Böylesi eşsiz bir\nmanzarayı kelimeler anlatmaya yetmez."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B06}}Hm?{{5:0}} Oh, yes, this is {{0:3:0200}}Hyrule Castle{{0:3:FFFF}}.{{5:1}}\nIt appears to be a view of it from\nbefore the Great Calamity.\n{{3:1:0001}}Rather than the castle, it focuses on the\nsurrounding cloisters.{{5:1}} What a fascinating\ncomposition for a picture...",
+      "tr": "{{3:1:0B06}}Hım?{{5:0}} Ah, evet, bu {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}}.{{5:1}}\nBüyük Felaket'ten önceki haline benziyor.\n\n{{3:1:0001}}Kaleden ziyade çevresindeki revaklara\nodaklanılmış.{{5:1}} Bir resim için ne kadar\nilginç bir kompozisyon..."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0B10}}Whoever left this picture behind...\nI feel like they were trying to convey\nsomething special to the viewer.",
+      "tr": "{{3:1:0B10}}Bu resmi geride kim bıraktıysa...\nBakan kişiye özel bir şey anlatmak\nistemiş gibi hissediyorum."
+    }
+  ]
+}

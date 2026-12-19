@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_SandStorm.msbt",
+  "entries": [
+    {
+      "label": "QL_SandStorm_Name",
+      "en": "The Eye of the Sandstorm",
+      "tr": "Kum Fırtınasının Gözü"
+    },
+    {
+      "label": "QL_SandStorm_Desc",
+      "en": "At the Kara Kara Bazaar, they say that the\nsandstorm visible from camp hides a\n{{0:3:0000}}treasure left by the ancients{{0:3:FFFF}}.\n\nKeep close watch for when the sandstorm\ndisappears, and then quickly hunt for the\ntreasure.",
+      "tr": "Kara Kara Çarşısı'nda, kamptan görünen kum\nfırtınasının {{0:3:0000}}kadimlerden kalma bir hazineyi{{0:3:FFFF}}\ngizlediği söylenir.\n\nKum fırtınasının ne zaman dindiğini dikkatle\nizle ve hemen hazinenin peşine düş."
+    },
+    {
+      "label": "QL_SandStorm_Finish",
+      "en": "The treasure sleeping in the sandstorm visible\nfrom the Kara Kara Bazaar turned out to be an\nancient shrine.\n\nAll that is left now is to overcome the\nhero's trial within.",
+      "tr": "Kara Kara Çarşısı'ndan görünen kum\nfırtınasının içinde uyuyan hazine kadim bir\ntapınak çıktı.\n\nŞimdi geriye kalan tek şey, içerideki\nkahramanın sınavını aşmak."
+    }
+  ]
+}

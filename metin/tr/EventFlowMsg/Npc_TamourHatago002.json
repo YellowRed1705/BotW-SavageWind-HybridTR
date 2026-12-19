@@ -1,0 +1,150 @@
+{
+  "file": "EventFlowMsg/Npc_TamourHatago002.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "A sacred article...",
+      "tr": "Kutsal bir emanet..."
+    },
+    {
+      "label": "near01",
+      "en": "To the Spring of Power...",
+      "tr": "Güç Pınarı'na..."
+    },
+    {
+      "label": "near02",
+      "en": "The princess's ritual...",
+      "tr": "Prensesin ayini..."
+    },
+    {
+      "label": "0000",
+      "en": "You know Hudson?",
+      "tr": "Hudson'ı tanıyor musun?"
+    },
+    {
+      "label": "0001",
+      "en": "This area?",
+      "tr": "Bu bölge?"
+    },
+    {
+      "label": "0002",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0004",
+      "en": "Farther areas?",
+      "tr": "Daha uzak yerler?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0613}}Oh...",
+      "tr": "{{3:1:0613}}Ah..."
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0B13}}Hm? {{5:0}}I haven't seen you around here.\n\n\n{{3:1:0000}}Boy, you sure have strange tastes. {{5:0}}\nYou look like someone who has traveled\nwilly-nilly all over the world.{{1:4:020003000001}}",
+      "tr": "{{3:1:0B13}}Hm?{{5:0}} Seni buralarda daha önce\ngörmemiştim.\n\n{{3:1:0000}}Vay be, ne tuhaf zevklerin varmış.{{5:0}}\nDünyayı dört bir yandan gelişigüzel\ngezmiş birine benziyorsun.{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Good morning.",
+      "tr": "{{3:1:0004}}Günaydın."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0004}}Hello.",
+      "tr": "{{3:1:0004}}Merhaba."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Good evening.",
+      "tr": "{{3:1:0004}}İyi akşamlar."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0001}}I've traveled everywhere, but at the end\nof the day,{{5:0}} I like {{0:3:0200}}Akkala {{0:3:FFFF}}best of all.",
+      "tr": "{{3:1:0001}}Her yeri gezdim ama günün sonunda{{5:0}}\nen çok {{0:3:0200}}Akkala'yı{{0:3:FFFF}} seviyorum."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0922}}You woke me up...{{5:2}} I guess that's OK.",
+      "tr": "{{3:1:0922}}Beni uyandırdın...{{5:2}} Neyse, sorun değil."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0001}}That's why I'm pretty familiar{{5:0}} with stuff\naround here.",
+      "tr": "{{3:1:0001}}O yüzden buralarda olup bitenleri{{5:0}}\nçok iyi bilirim."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0601}}Is there something you wanna know?{{1:8:00003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000100000004000000030000000003}}",
+      "tr": "{{3:1:0601}}Bilmek istediğin bir şey mi var?{{1:8:00003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000100000004000000030000000003}}"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0619}}Let's see...{{0:3:0200}}{{5:0}}{{0:3:FFFF}} If you go {{0:3:0000}}west{{0:3:FFFF}} of the stable,{{5:0}}\nthere's a sacred place called the\n{{0:3:0000}}Spring of Power{{0:3:FFFF}}!\n\"Offer the {{0:3:0000}}sacred article {{0:3:FFFF}}to the\nSpring of Power.\" {{5:2}}That's what\nthe legend says{{0:2:5000}}.{{0:2:6400}}\n{{4:2:10005400680069006E006B005F0030003000}}Maybe it was part of a ritual the {{0:3:0000}}princess{{0:3:FFFF}}\nof {{0:3:0200}}Hyrule Castle {{0:3:FFFF}}used to perform?",
+      "tr": "{{3:1:0619}}Bakalım...{{0:3:0200}}{{5:0}}{{0:3:FFFF}} Ahırın {{0:3:0000}}batısına{{0:3:FFFF}} gidersen{{5:0}}\n{{0:3:0000}}Güç Pınarı{{0:3:FFFF}} denen kutsal bir yer var!\n\n\"{{0:3:0000}}Kutsal emaneti{{0:3:FFFF}} Güç Pınarı'na sun.\"\n{{5:2}}Efsane böyle diyor{{0:2:5000}}.{{0:2:6400}}\n\n{{4:2:10005400680069006E006B005F0030003000}}Belki de {{0:3:0200}}Hyrule Kalesi{{0:3:FFFF}} {{0:3:0000}}prensesinin{{0:3:FFFF}}\nyaptığı bir ayinin parçasıydı?"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0109}}See ya!",
+      "tr": "{{3:1:0109}}Görüşürüz!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0009}}I'm Nobo.",
+      "tr": "{{3:1:0009}}Ben Nobo."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0601}}What is it?{{1:4:020003000001}}",
+      "tr": "{{3:1:0601}}Ne oldu?{{1:4:020003000001}}"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0506}}Hudson?{{5:2}} Who's that? {{5:0}}He's a carpenter?",
+      "tr": "{{3:1:0506}}Hudson mı?{{5:2}} O da kim?{{5:0}} Marangoz muymuş?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0601}}Anything else you wanna know?{{1:8:00003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000100000004000000030000000003}}",
+      "tr": "{{3:1:0601}}Bilmek istediğin başka bir şey var mı?{{1:8:00003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000100000004000000030000000003}}"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0301}}Sorry! {{5:0}}I haven't introduced myself.",
+      "tr": "{{3:1:0301}}Kusura bakma!{{5:0}} Kendimi tanıtmadım."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0312}}Yes, yes...",
+      "tr": "{{3:1:0312}}Evet, evet..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}There's a lighthouse-lookin' home {{0:3:0000}}north{{0:3:FFFF}}\nof here.{{5:0}}{{3:1:0510}} No one was there when I last\nstopped by, though...",
+      "tr": "{{3:1:0001}}Buranın {{0:3:0000}}kuzeyinde{{0:3:FFFF}} deniz fenerine\nbenzeyen bir ev var.{{5:0}}{{3:1:0510}} En son uğradığımda\nkimse yoktu ama..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0610}}I'm not quite sure...\n\n\nI've been hearing clanging and banging\nby {{0:3:0200}}Lake Akkala{{0:3:FFFF}}. {{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}}That's {{0:3:0000}}south{{0:3:FFFF}} of here.{{5:0}}\nWhy don't you go check it out?",
+      "tr": "{{3:1:0610}}Pek emin değilim...\n\n\n{{0:3:0200}}Akkala Gölü{{0:3:FFFF}} tarafından takır tukur\nsesler duyuyorum.{{0:3:0200}}{{3:1:0001}}{{0:3:FFFF}} Buranın {{0:3:0000}}güneyinde{{0:3:FFFF}}\nkalıyor.{{5:0}} Gidip bir baksana?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0619}}The {{0:3:0200}}{{0:3:0000}}Spring of Power{{0:3:0200}} {{0:3:FFFF}}{{0:3:0000}}west{{0:3:FFFF}} of the stable {{5:0}}is\nwhere the princess used to go to perform\nher cleansing rituals.\nThere's even a legend that says,\n\"Offer the {{0:3:0000}}sacred article {{0:3:FFFF}}to the\nSpring of Power.\"\nMaybe the princess {{5:0}}used this {{0:3:0000}}sacred\narticle {{0:3:FFFF}}in her rituals...",
+      "tr": "{{3:1:0619}}Ahırın {{0:3:0000}}batısındaki{{0:3:FFFF}} {{0:3:0200}}{{0:3:0000}}Güç Pınarı{{0:3:0200}}{{0:3:FFFF}}{{5:0}}\nprensesin arınma ayinleri için gittiği\nyermiş.\nHatta şöyle bir efsane var:\n\"{{0:3:0000}}Kutsal emaneti{{0:3:FFFF}} Güç Pınarı'na sun.\"\n\nBelki de prenses{{5:0}} ayinlerinde bu {{0:3:0000}}kutsal\nemaneti{{0:3:FFFF}} kullanıyordu..."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0601}}West of this stable there's—\n\n\n{{3:1:0A14}}Huh?{{5:1}} You already went to the\n{{0:3:0200}}Spring of Power{{0:3:FFFF}}?\n\n{{3:1:0601}}I've actually never been there...{{5:2}}\nWhen you live so close to it,{{5:0}}\nit's easy to procrastinate.",
+      "tr": "{{3:1:0601}}Bu ahırın batısında...\n\n\n{{3:1:0A14}}Ha?{{5:1}} {{0:3:0200}}Güç Pınarı'na{{0:3:FFFF}} çoktan gittin mi?\n\n\n{{3:1:0601}}Aslında ben hiç gitmedim...{{5:2}}\nBu kadar yakınında yaşayınca{{5:0}} insan\nerteleyip duruyor."
+    }
+  ]
+}

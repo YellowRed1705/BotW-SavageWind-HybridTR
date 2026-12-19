@@ -1,0 +1,335 @@
+{
+  "file": "DemoMsg/Demo035_0.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0000",
+      "en": "Yes, please.",
+      "tr": "Evet, lütfen."
+    },
+    {
+      "label": "0001",
+      "en": "Thanks, but no.",
+      "tr": "Sağ ol, kalsın."
+    },
+    {
+      "label": "0003",
+      "en": "Never mind.",
+      "tr": "Vazgeç."
+    },
+    {
+      "label": "0004",
+      "en": "Heart Container.",
+      "tr": "Kalp Kabı."
+    },
+    {
+      "label": "0005",
+      "en": "Stamina Vessel.",
+      "tr": "Dayanıklılık Kabı."
+    },
+    {
+      "label": "0009",
+      "en": "I've had enough.",
+      "tr": "Bu kadar yeter."
+    },
+    {
+      "label": "0010",
+      "en": "A different container.",
+      "tr": "Başka bir kap."
+    },
+    {
+      "label": "0011",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0012",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "0013",
+      "en": "Tell me more...",
+      "tr": "Biraz daha anlat..."
+    },
+    {
+      "label": "0015",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0017",
+      "en": "Give it back.",
+      "tr": "Geri ver onu."
+    },
+    {
+      "label": "0018",
+      "en": "Give me a heart.",
+      "tr": "Bana bir kalp ver."
+    },
+    {
+      "label": "0019",
+      "en": "Give me stamina.",
+      "tr": "Bana dayanıklılık ver."
+    },
+    {
+      "label": "0020",
+      "en": "I'm all right for now.",
+      "tr": "Şimdilik iyiyim."
+    },
+    {
+      "label": "0024",
+      "en": "Ugh...",
+      "tr": "Of..."
+    },
+    {
+      "label": "0025",
+      "en": "You can talk?!",
+      "tr": "Konuşabiliyor musun?!"
+    },
+    {
+      "label": "0026",
+      "en": "Have another one.",
+      "tr": "Bir tane daha al."
+    },
+    {
+      "label": "0027",
+      "en": "I want one back.",
+      "tr": "Birini geri istiyorum."
+    },
+    {
+      "label": "talk01",
+      "en": "What's the worst that could happen?",
+      "tr": "En kötü ne olabilir ki?"
+    },
+    {
+      "label": "talk04",
+      "en": "Very interesting choice... Just don't\ncome crying to me later.",
+      "tr": "Pek ilginç bir seçim... Sonradan bana\nağlamaya gelme de."
+    },
+    {
+      "label": "talk05",
+      "en": "I know from swindles, boy, and I can\nplainly tell that you don't have the\n{{0:3:0000}}120 rupees{{0:3:FFFF}} required.",
+      "tr": "Üçkağıttan anlarım delikanlı; gereken\n{{0:3:0000}}120 rupinin{{0:3:FFFF}} sende olmadığı apaçık ortada."
+    },
+    {
+      "label": "talk16",
+      "en": "Then...{{5:0}} What are you still doing here?",
+      "tr": "O zaman...{{5:0}} Hala burada ne arıyorsun?"
+    },
+    {
+      "label": "talk17",
+      "en": "You...",
+      "tr": "Sen..."
+    },
+    {
+      "label": "talk18",
+      "en": "It's simple. {{5:0}}I'll give you {{0:3:0000}}100 rupees {{0:3:FFFF}}to\ntake one of your {{0:3:0200}}Heart Containers {{0:3:FFFF}}or a\n{{0:3:0200}}Stamina Vessel{{0:3:FFFF}} off your hands.\nYou can have one back for {{0:3:0000}}120 rupees{{0:3:FFFF}}.{{5:0}}\nAnd if it's not the same one you gave\nme, why, I won't tell a soul.\nExchanging a {{0:3:0200}}Heart Container{{0:3:FFFF}} for a\n{{0:3:0200}}Stamina Vessel{{0:3:FFFF}}, or vice versa, for only\n{{0:3:0000}}20 rupees {{0:3:FFFF}}sounds good, doesn't it?\nYou must be salivating at the idea, so\nlet's go ahead and strike our bargain.{{1:5:00000D0001000002}}",
+      "tr": "Çok basit. {{5:0}}{{0:3:0000}}100 rupi {{0:3:FFFF}}verip elinden bir\n{{0:3:0200}}Kalp Kabını {{0:3:FFFF}}ya da {{0:3:0200}}Dayanıklılık Kabını{{0:3:FFFF}}\nalacağım.\nBirini {{0:3:0000}}120 rupiye{{0:3:FFFF}} geri alabilirsin.{{5:0}}\nHem bana verdiğinle aynı olmazsa da\nkimselere çıtlatmam, merak etme.\nSadece {{0:3:0000}}20 rupiye {{0:3:FFFF}}bir {{0:3:0200}}Kalp Kabını{{0:3:FFFF}}\n{{0:3:0200}}Dayanıklılık Kabıyla{{0:3:FFFF}} - ya da tam tersi -\ntakas etmek kulağa hoş geliyor, değil mi?\nAğzının suyu akmıştır bile, hadi gel şu\nanlaşmamızı yapalım.{{1:5:00000D0001000002}}"
+    },
+    {
+      "label": "talk20",
+      "en": "The price to return a {{0:3:0200}}Heart Container{{0:3:FFFF}} to\nyou will be {{0:3:0000}}120 rupees{{0:3:FFFF}}.{{1:4:0B000C000001}}",
+      "tr": "Bir {{0:3:0200}}Kalp Kabını{{0:3:FFFF}} geri almanın bedeli\n{{0:3:0000}}120 rupi{{0:3:FFFF}} olacak.{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "talk21",
+      "en": "I'll gladly pay you {{0:3:0200}}{{0:3:0000}}100 rupees{{0:3:0200}} {{0:3:FFFF}}for one\nof your {{0:3:0200}}Heart Containers{{0:3:FFFF}}. Is that what\nyou want?{{1:4:0B000C000001}}",
+      "tr": "Bir {{0:3:0200}}Kalp Kabın{{0:3:FFFF}} için sana memnuniyetle\n{{0:3:0200}}{{0:3:0000}}100 rupi{{0:3:0200}} {{0:3:FFFF}}öderim. İstediğin bu mu?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "talk22",
+      "en": "The price to return a {{0:3:0200}}Stamina Vessel{{0:3:FFFF}} to\nyou will be {{0:3:0000}}120 rupees{{0:3:FFFF}}.{{1:4:0B000C000001}}",
+      "tr": "Bir {{0:3:0200}}Dayanıklılık Kabını{{0:3:FFFF}} geri almanın\nbedeli {{0:3:0000}}120 rupi{{0:3:FFFF}} olacak.{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "talk23",
+      "en": "I'll gladly pay you {{0:3:0200}}{{0:3:0000}}100 rupees{{0:3:0200}} {{0:3:FFFF}}for one\nof your {{0:3:0200}}Stamina Vessels{{0:3:FFFF}}. Is that what\nyou want?{{1:4:0B000C000001}}",
+      "tr": "Bir {{0:3:0200}}Dayanıklılık Kabın{{0:3:FFFF}} için memnuniyetle\n{{0:3:0200}}{{0:3:0000}}100 rupi{{0:3:0200}} {{0:3:FFFF}}öderim. İstediğin bu mu?{{1:4:0B000C000001}}"
+    },
+    {
+      "label": "talk26",
+      "en": "I have {{0:3:0000}}{{2:14:2E004E0070006300440065006D006F006E005300740061007400750065005F0055007400750077006100530075006D000000}}{{0:3:FFFF}} of your {{0:3:0200}}essences {{0:3:FFFF}}so far.\nWhat now, hmmmm?{{1:5:1A001B0009000002}}",
+      "tr": "Şu ana kadar {{0:3:0000}}{{2:14:2E004E0070006300440065006D006F006E005300740061007400750065005F0055007400750077006100530075006D000000}}{{0:3:FFFF}} {{0:3:0200}}özün {{0:3:FFFF}}bende duruyor.\nŞimdi ne yapalım, hımmm?{{1:5:1A001B0009000002}}"
+    },
+    {
+      "label": "talk31",
+      "en": "Come to tamper with your {{0:3:0200}}essence{{0:3:FFFF}}, yes?{{1:5:00000D0001000002}}",
+      "tr": "{{0:3:0200}}Özünle{{0:3:FFFF}} oynamaya geldin, değil mi?{{1:5:00000D0001000002}}"
+    },
+    {
+      "label": "talk32",
+      "en": "No, eh? {{5:1}}Fa ha ha... If you say so.{{0:4}}Just know that I'm willing to strike a\nbargain with anyone who can hear\nmy voice.",
+      "tr": "Hayır mı? {{5:1}}Fa ha ha... Sen bilirsin.{{0:4}}Şunu bil ki sesimi duyabilen herkesle\npazarlık yapmaya hazırım."
+    },
+    {
+      "label": "talk33",
+      "en": "I still have {{0:3:0200}}{{2:14:2E004E0070006300440065006D006F006E005300740061007400750065005F0055007400750077006100530075006D000000}}{{0:3:FFFF}} of your {{0:3:0200}}essences{{0:3:FFFF}}...{{5:0}}\nShall I return another {{0:3:0200}}Heart Container{{0:3:FFFF}}\nto you?{{1:5:00000A000F000002}}",
+      "tr": "Hala {{0:3:0200}}{{2:14:2E004E0070006300440065006D006F006E005300740061007400750065005F0055007400750077006100530075006D000000}}{{0:3:FFFF}} {{0:3:0200}}özün{{0:3:FFFF}} bende duruyor...{{5:0}}\nSana bir {{0:3:0200}}Kalp Kabı{{0:3:FFFF}} daha vereyim mi?{{1:5:00000A000F000002}}"
+    },
+    {
+      "label": "talk34",
+      "en": "I wouldn't object if you wanted to give\nme more {{0:3:0200}}Heart Containers{{0:3:FFFF}}.{{1:5:00000A000F000002}}",
+      "tr": "Bana daha fazla {{0:3:0200}}Kalp Kabı{{0:3:FFFF}} vermek\nistersen hiç itiraz etmem.{{1:5:00000A000F000002}}"
+    },
+    {
+      "label": "talk35",
+      "en": "I still have {{0:3:0200}}{{2:14:2E004E0070006300440065006D006F006E005300740061007400750065005F0055007400750077006100530075006D000000}}{{0:3:FFFF}} of your {{0:3:0200}}essences{{0:3:FFFF}}...{{5:0}}\nShall I return another {{0:3:0200}}Stamina Vessel{{0:3:FFFF}}\nto you?{{1:5:00000A000F000002}}",
+      "tr": "Hala {{0:3:0200}}{{2:14:2E004E0070006300440065006D006F006E005300740061007400750065005F0055007400750077006100530075006D000000}}{{0:3:FFFF}} {{0:3:0200}}özün{{0:3:FFFF}} bende duruyor...{{5:0}}\nSana bir {{0:3:0200}}Dayanıklılık Kabı{{0:3:FFFF}} daha\nvereyim mi?{{1:5:00000A000F000002}}"
+    },
+    {
+      "label": "talk36",
+      "en": "I wouldn't object if you wanted to give\nme more {{0:3:0200}}Stamina Vessels{{0:3:FFFF}}.{{1:5:00000A000F000002}}",
+      "tr": "Bana daha fazla {{0:3:0200}}Dayanıklılık Kabı{{0:3:FFFF}}\nvermek istersen hiç itiraz etmem.{{1:5:00000A000F000002}}"
+    },
+    {
+      "label": "talk37",
+      "en": "I don't see how you can reduce your\n{{0:3:0200}}Heart Containers {{0:3:FFFF}}any further.",
+      "tr": "{{0:3:0200}}Kalp Kaplarını {{0:3:FFFF}}daha fazla nasıl\nazaltabilirsin ki?"
+    },
+    {
+      "label": "talk38",
+      "en": "I don't see how you can reduce your\n{{0:3:0200}}Stamina Vessels {{0:3:FFFF}}any further.",
+      "tr": "{{0:3:0200}}Dayanıklılık Kaplarını {{0:3:FFFF}}daha fazla nasıl\nazaltabilirsin ki?"
+    },
+    {
+      "label": "talk39",
+      "en": "I don't see how you can increase your\n{{0:3:0200}}Heart Containers {{0:3:FFFF}}any further.",
+      "tr": "{{0:3:0200}}Kalp Kaplarını {{0:3:FFFF}}daha fazla nasıl\nartırabilirsin ki?"
+    },
+    {
+      "label": "talk40",
+      "en": "I don't see how you can increase your\n{{0:3:0200}}Stamina Vessels {{0:3:FFFF}}any further.",
+      "tr": "{{0:3:0200}}Dayanıklılık Kaplarını {{0:3:FFFF}}daha fazla nasıl\nartırabilirsin ki?"
+    },
+    {
+      "label": "talk41",
+      "en": "Careful... Give away any more of your\n{{0:3:0200}}Heart Containers{{0:3:FFFF}}, and it could have a\nfatal effect on your health.",
+      "tr": "Dikkatli ol... Bir {{0:3:0200}}Kalp Kabını{{0:3:FFFF}} daha\nverirsen bunun sağlığın üzerinde ölümcül\nbir etkisi olabilir."
+    },
+    {
+      "label": "talk42",
+      "en": "Have a care... Give me any more of your\n{{0:3:0200}}Stamina Vessels{{0:3:FFFF}}, and you may not have\nthe strength to stand.",
+      "tr": "Kendine dikkat et... Bir {{0:3:0200}}Dayanıklılık\nKabını{{0:3:FFFF}} daha bana verirsen ayakta\nduracak gücün kalmayabilir."
+    },
+    {
+      "label": "talk43",
+      "en": "No, no... I'm afraid you already have all\nthe {{0:3:0200}}Heart Containers {{0:3:FFFF}}you possibly can.",
+      "tr": "Yok, yok... Korkarım alabileceğin tüm\n{{0:3:0200}}Kalp Kaplarına {{0:3:FFFF}}zaten sahipsin."
+    },
+    {
+      "label": "talk44",
+      "en": "No, no... I'm afraid you already have all\nthe {{0:3:0200}}Stamina Vessels {{0:3:FFFF}}you possibly can.",
+      "tr": "Yok, yok... Korkarım alabileceğin tüm\n{{0:3:0200}}Dayanıklılık Kaplarına {{0:3:FFFF}}zaten sahipsin."
+    },
+    {
+      "label": "talk45",
+      "en": "Then the bargain is struck!",
+      "tr": "O halde anlaşma tamamlandı!"
+    },
+    {
+      "label": "talk47",
+      "en": "I'm currently without any of your\n{{0:3:0200}}essences{{0:3:FFFF}}. Are you in the mood to sell?{{1:4:0B0003000001}}",
+      "tr": "Şu an bende hiç {{0:3:0200}}özün{{0:3:FFFF}} yok.\nSatmaya niyetin var mı?{{1:4:0B0003000001}}"
+    },
+    {
+      "label": "talk52",
+      "en": "Ahhhh... {{5:2}}So there are some who still\npay me homage.{{5:1}}{{1:10:190001CD}}",
+      "tr": "Ahhhh... {{5:2}}Demek hala bana hürmet\ngösterenler varmış.{{5:1}}{{1:10:190001CD}}"
+    },
+    {
+      "label": "talk53",
+      "en": "You don't say... You can hear my voice?{{1:4:0B000C000002}}",
+      "tr": "Yok artık... Sesimi duyabiliyor musun?{{1:4:0B000C000002}}"
+    },
+    {
+      "label": "talk54",
+      "en": "Now, that is a surprise.{{0:4}}What were you praying for? Long life? \nWealth, like so many of your kind?{{0:4}}Whichever it was, you came to the\nright place.",
+      "tr": "İşte bu sürpriz oldu.{{0:4}}Ne için dua ediyordun? Uzun bir ömür mü?\nYoksa senin gibilerin çoğu gibi servet mi?{{0:4}}Her neyse, doğru yere geldin."
+    },
+    {
+      "label": "talk57",
+      "en": "You came to pray, then... You want what\neveryone wants. Long life and wealth.",
+      "tr": "Demek dua etmeye geldin... Herkesin\nistediğini istiyorsun. Uzun ömür ve servet."
+    },
+    {
+      "label": "talk58",
+      "en": "What's wrong, then? Have your prayers\ngone unanswered?{{1:4:110018000001}}",
+      "tr": "Neyin var o halde? Duaların\ncevapsız mı kaldı?{{1:4:110018000001}}"
+    },
+    {
+      "label": "talk59",
+      "en": "Hmm...",
+      "tr": "Hımm..."
+    },
+    {
+      "label": "talk65",
+      "en": "My touch is as subtle as ever...{{0:4}}Note how I took that {{0:3:0000}}essence{{0:3:FFFF}} from you{{0:3:0000}}{{0:3:FFFF}}\nwithout leaving a mark.",
+      "tr": "Dokunuşum her zamanki gibi zarif...{{0:4}}Bak, o {{0:3:0000}}özü{{0:3:FFFF}} senden tek bir iz bile{{0:3:0000}}{{0:3:FFFF}}\nbırakmadan nasıl aldım."
+    },
+    {
+      "label": "talk68",
+      "en": "Which type of {{0:3:0200}}essence {{0:3:FFFF}}will you surrender\nto me?{{1:5:0400050009000002}}",
+      "tr": "Bana hangi tür {{0:3:0200}}özünü {{0:3:FFFF}}teslim edeceksin?{{1:5:0400050009000002}}"
+    },
+    {
+      "label": "talk69",
+      "en": "Which type of {{0:3:0200}}essence {{0:3:FFFF}}shall I grant you?{{1:5:0400050009000002}}",
+      "tr": "Sana hangi tür {{0:3:0200}}özü {{0:3:FFFF}}bahşedeyim?{{1:5:0400050009000002}}"
+    },
+    {
+      "label": "talk77",
+      "en": "A dealer in life and power...\nThat was me, once.{{0:4}}Alas, my life-for-money bargains didn't\nsit well with the {{0:3:0200}}Goddess Hylia{{0:3:FFFF}}.{{0:4}}She trapped me in this stone statue\nlong, long ago.{{0:4}}The villagers here call me the Horned\nStatue{{5:0}} and don't even bother to wipe\naway the bird droppings.\nOne would think years upon years of\nsuch treatment would have made me\nmend my ways...\nOne would think wrongly.{{0:4}}I have only been biding my time for the\nmoment someone who can hear me\nappears. {{5:1}}Someone such as you.\nBut I've said enough.{{5:2}}",
+      "tr": "Yaşam ve güç taciri...\nBir zamanlar öyleydim.{{0:4}}Ne yazık ki para karşılığı yaşam\npazarlıklarım {{0:3:0200}}Tanrıça Hylia'nın{{0:3:FFFF}} hiç\nhoşuna gitmedi.{{0:4}}Beni çok, çok uzun zaman önce bu taş\nheykele hapsetti.{{0:4}}Buradaki köylüler bana Boynuzlu Heykel\ndiyor{{5:0}} ve üzerimdeki kuş pisliklerini\nsilmeye bile zahmet etmiyorlar.\nİnsan, yıllar boyu böyle muamele\ngörünce uslanıp doğru yola döneceğimi\nsanar değil mi...\nYanılır.{{0:4}}Sadece sesimi duyabilecek birinin\nçıkagelmesini bekleyerek zamanımı\nkolladım. {{5:1}}Tıpkı senin gibi birinin.\nAma bu kadar laf yeter.{{5:2}}"
+    },
+    {
+      "label": "talk78",
+      "en": "Then stay that way. No further action on\nyour part is required.",
+      "tr": "O halde öylece kal. Senin tarafından\nbaşka bir şey yapmana gerek yok."
+    },
+    {
+      "label": "talk80",
+      "en": "What's this?{{5:0}}{{0:4}}You haven't received even one more\n{{0:3:0000}}Heart Container {{0:3:FFFF}}or {{0:3:0000}}Stamina Vessel{{0:3:FFFF}}?{{5:0}}{{0:4}}Such a pity... I was eager to help you\nwith a minor {{0:3:0000}}transaction{{0:3:FFFF}}.{{5:0}} But not if you\nhave nothing to trade.\nConsult a {{0:3:0000}}Goddess Statue {{0:3:FFFF}}to improve\nyourself,{{5:0}} and then return here to pray.",
+      "tr": "Bu da ne?{{5:0}}{{0:4}}Tek bir {{0:3:0000}}Kalp Kabı {{0:3:FFFF}}ya da {{0:3:0000}}Dayanıklılık Kabı{{0:3:FFFF}}\nbile mi kazanmadın?{{5:0}}{{0:4}}Ne yazık... Küçük bir {{0:3:0000}}alışverişte{{0:3:FFFF}} sana\nyardım etmeye can atıyordum.{{5:0}} Ama takas\nedecek bir şeyin yoksa olmaz.\nKendini geliştirmek için bir {{0:3:0000}}Tanrıça\nHeykeli'ne{{0:3:FFFF}} danış,{{5:0}} sonra dua etmek için\nburaya geri dön."
+    },
+    {
+      "label": "talk82",
+      "en": "Fa ha ha...",
+      "tr": "Fa ha ha..."
+    },
+    {
+      "label": "talk84",
+      "en": "Fa ha ha...{{5:0}} Did you think I'd\ndeceived you?{{0:4}}Perish the thought. {{5:0}}I hope that ours\nwill be a long and profitable relationship.\nSo which will it be?",
+      "tr": "Fa ha ha...{{5:0}} Seni kandırdığımı mı\nsandın?{{0:4}}Aklından bile geçirme. {{5:0}}Umarım aramızda\nuzun ve kazançlı bir ilişki olur.\nEee, hangisi olsun?"
+    },
+    {
+      "label": "talk85",
+      "en": "As I may have mentioned once or twice,\nI'm a dealer in life and power. {{5:0}}I can\nprovide a valuable service to you.{{0:4}}I take {{0:3:0000}}Heart Containers {{0:3:FFFF}}or {{0:3:0000}}Stamina\nVessels {{0:3:FFFF}}from you...{{5:2}}and then, for a price,\nreturn whichever of the two you like.{{1:5:1200130014000002}}",
+      "tr": "Bir iki kez değindiğim gibi, ben bir yaşam\nve güç taciriyim. {{5:0}}Sana pek değerli bir\nhizmet sunabilirim.{{0:4}}Senden {{0:3:0000}}Kalp Kapları {{0:3:FFFF}}ya da {{0:3:0000}}Dayanıklılık\nKapları {{0:3:FFFF}}alırım...{{5:2}} sonra da bir bedel\nkarşılığında ikisinden istediğini veririm.{{1:5:1200130014000002}}"
+    },
+    {
+      "label": "talk86",
+      "en": "Which type of essence would you like\nin return?{{1:5:1200130014000002}}",
+      "tr": "Karşılığında hangi tür özü istersin?{{1:5:1200130014000002}}"
+    },
+    {
+      "label": "talk87",
+      "en": "A wise choice. Now, remain still.",
+      "tr": "Akıllıca bir seçim. Şimdi kıpırdama."
+    },
+    {
+      "label": "talk88",
+      "en": "You look skeptical. {{5:0}}Not to worry.{{0:4}}Money and life are all as one to me.{{0:4}}If you're ready to begin, then first you\nmust sell me either type of {{0:3:0000}}essence {{0:3:FFFF}}for\n{{0:3:0000}}100 rupees{{0:3:FFFF}}.\nIf you want to buy an essence back,\nthe price rises to {{0:3:0000}}120 rupees{{0:3:FFFF}}.{{0:4}}Before you cry foul, know that you may\nchoose which one I return to you:{{5:0}}\na {{0:3:0000}}Heart Container {{0:3:FFFF}}or a {{0:3:0000}}Stamina Vessel{{0:3:FFFF}}.\nI'm eager to help tamper with your\nessence anytime you want to return\nand pray here.",
+      "tr": "Şüpheli görünüyorsun. {{5:0}}Merak etme.{{0:4}}Benim için para da yaşam da birdir.{{0:4}}Başlamaya hazırsan, önce iki tür {{0:3:0000}}özden {{0:3:FFFF}}\nbirini bana {{0:3:0000}}100 rupiye{{0:3:FFFF}} satmalısın.\nBir özü geri satın almak istersen\nfiyat {{0:3:0000}}120 rupiye{{0:3:FFFF}} çıkar.{{0:4}}Hemen haksızlık diye bağırmadan önce bil\nki hangisini geri alacağını sen seçersin:{{5:0}}\nbir {{0:3:0000}}Kalp Kabı {{0:3:FFFF}}ya da {{0:3:0000}}Dayanıklılık Kabı{{0:3:FFFF}}.\nNe zaman geri dönüp burada dua etmek\nistersen, özünle oynamaya yardım etmek\niçin sabırsızlanıyorum."
+    },
+    {
+      "label": "talk89",
+      "en": "Now then, shall we strike a bargain?",
+      "tr": "Pekala, anlaşma yapalım mı?"
+    }
+  ]
+}

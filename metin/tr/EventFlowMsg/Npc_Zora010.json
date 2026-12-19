@@ -1,0 +1,125 @@
+{
+  "file": "EventFlowMsg/Npc_Zora010.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:011A}}♪Big catch, big catch...♪",
+      "tr": "{{3:1:011A}}♪Bereketli av, bereketli av...♪"
+    },
+    {
+      "label": "near01",
+      "en": "Oh dear, oh dear...",
+      "tr": "Eyvahlar olsun, eyvah..."
+    },
+    {
+      "label": "near02",
+      "en": "{{3:1:011A}}♪Laaa!♪",
+      "tr": "{{3:1:011A}}♪Laaa!♪"
+    },
+    {
+      "label": "0000",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0002",
+      "en": "Zora's Domain?",
+      "tr": "Zora Diyarı mı?"
+    },
+    {
+      "label": "0003",
+      "en": "Do you know Fronk?",
+      "tr": "Fronk'u tanır mısın?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0102}}Good morning!",
+      "tr": "{{3:1:0102}}Günaydın!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0102}}Good day!",
+      "tr": "{{3:1:0102}}İyi günler!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0102}}Good evening!",
+      "tr": "{{3:1:0102}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}Hello!",
+      "tr": "{{3:1:0102}}Merhaba!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:010B}}What lovely weather we're having!{{1:4:000001000001}}",
+      "tr": "{{3:1:010B}}Ne kadar da güzel bir hava var!{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:010B}}Today's weather is unfortunate, isn't it?{{1:4:000001000001}}",
+      "tr": "{{3:1:010B}}Bugün hava pek tatsız, değil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0104}}Farewell!",
+      "tr": "{{3:1:0104}}Uğurlar olsun!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0109}}I'm catching fish!{{5:1}} They'll sell in no\ntime flat at the general store in\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}}!{{1:4:020001000001}}",
+      "tr": "{{3:1:0109}}Balık tutuyorum!{{5:1}} {{0:3:0200}}Zora Diyarı'ndaki{{0:3:FFFF}}\ngenel dükkanda kapış kapış\nsatılacaklar!{{1:4:020001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0104}}Yes!{{5:1}} We're pretty far away right now...\n\n\n{{3:1:0101}}But there are a lot of rare fish to\ncatch here, so it's a lot of fun!",
+      "tr": "{{3:1:0104}}Evet!{{5:1}} Şu an oradan epey uzaktayız...\n\n\n{{3:1:0101}}Ama burada yakalanacak bir sürü nadir\nbalık var, o yüzden çok eğlenceli!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:010A}}We got a big haul today! {{5:0}}Fishing is so\nmuch fun!{{1:10:030001CD}}",
+      "tr": "{{3:1:010A}}Bugün çok bereketli bir av oldu! {{5:0}}Balık\ntutmak çok eğlenceli!{{1:10:030001CD}}"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0413}}Hm?{{5:0}} Fronk?{{5:1}} Yes, he's my darling.\nMy love! Why, is something wrong?\n\n...\n\n\n...\n\n\n{{3:1:0A16}}{{0:2:7D00}}WAAAAAAH!!{{0:2:6400}}\n\n\n{{3:1:041F}}My darling! I'm sooooorry!{{5:2}}\nI completely forgoooooot!\nI got carried awaaaaay!\n{{3:1:0A01}}I-I-I've gotta get back home right away!{{5:2}}\nHere, you can have these!",
+      "tr": "{{3:1:0413}}Hm?{{5:0}} Fronk mu?{{5:1}} Evet, o benim hayatım.\nBiricik aşkım! Neden sordun, bir sorun mu var?\n\n...\n\n\n...\n\n\n{{3:1:0A16}}{{0:2:7D00}}VAAAAAAH!!{{0:2:6400}}\n\n\n{{3:1:041F}}Sevgilim! Çok özür dileriiiiim!{{5:2}}\nTamamen unutmuşuuuuuum!\nKendimi fazla kaptırmışııııım!\n{{3:1:0A01}}H-h-hemen eve dönmem lazım!{{5:2}}\nAl bakalım, bunlar senin olsun!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0506}}Well...{{5:0}} I mean, I'd like to give them\nto you, but it looks like you can't hold\nthese {{0:3:0000}}five{{0:3:FFFF}} {{0:3:0200}}staminoka bass{{0:3:FFFF}}...\nGo sell them somewhere or something!{{5:2}}\nGo on! Quickly!",
+      "tr": "{{3:1:0506}}Şey...{{5:0}} Yani bunları sana vermek isterdim\nama görünüşe göre bu {{0:3:0000}}beş{{0:3:FFFF}} {{0:3:0200}}dinçlik\nlevreğini{{0:3:FFFF}} taşıyacak yerin yok...\nGit bir yerlerde bir şeyler satıp yer aç!{{5:2}}\nHaydi! Çabuk ol!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0104}}OK! {{5:1}}Now they're all yours.\n\n\nNow then...{{5:0}} Time for me to go home to\n{{0:3:0200}}Zora's Domain{{0:3:FFFF}}!{{5:1}} See ya!",
+      "tr": "{{3:1:0104}}Tamamdır! {{5:1}}Artık hepsi senin.\n\n\nÖyleyse...{{5:0}} Artık {{0:3:0200}}Zora Diyarı'ndaki{{0:3:FFFF}} evime\ndönme vaktim geldi!{{5:1}} Görüşürüz!"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:030C}}After we last met, my darling{{5:0}} gave me a\ngood scolding...\n\nHe said I shouldn't go wandering about\nanymore for a while...{{5:2}} *sigh*\nI suppose that's only fair.",
+      "tr": "{{3:1:030C}}Son görüşmemizden sonra sevgilim{{5:0}} beni\ngüzelce azarladı...\n\nBir süre oralarda buralarda tek başıma\ngezinmememi söyledi...{{5:2}} *iç çeker*\nSanırım yerden göğe kadar haklı."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0510}}I want to work, but...\n\n\n{{3:1:0109}}I gave my darling such a scare, I suppose\nI'll let him take care of things for a while.\nI'll just try to take it easy.",
+      "tr": "{{3:1:0510}}Çalışmak istiyorum ama...\n\n\n{{3:1:0109}}Sevgilimin ödünü kopardığım için bir süre\nişleri ona bırakacağım sanırım.\nBen de biraz dinlenmeye bakacağım."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0510}}Ugh... I'm so bored...\n\n\nBut my darling is looking after the kids\ntoday...{{5:0}} So all I have to worry about is\nhaving fun and being fancy-free!",
+      "tr": "{{3:1:0510}}Of... Çok sıkıldım...\n\n\nAma bugün çocuklarla sevgilim\nilgileniyor...{{5:0}} Yani tek düşünmem gereken\ngönlümce eğlenip keyfime bakmak!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0413}}Ah! It's you!{{5:2}} Here, you can have these!",
+      "tr": "{{3:1:0413}}Aa! Sensin!{{5:2}} Al bakalım, bunlar senin olsun!"
+    }
+  ]
+}

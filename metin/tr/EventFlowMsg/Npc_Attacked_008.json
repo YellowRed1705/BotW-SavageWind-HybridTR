@@ -1,0 +1,120 @@
+{
+  "file": "EventFlowMsg/Npc_Attacked_008.msbt",
+  "entries": [
+    {
+      "label": "SavedLv1_00",
+      "en": "{{3:1:0709}}Thanks. {{5:0}}I was starting to sweat until you\nshowed up!",
+      "tr": "{{3:1:0709}}Sağ ol. {{5:0}}Sen gelene kadar ecel terleri\ndöküyordum!"
+    },
+    {
+      "label": "SavedLv1_01",
+      "en": "{{3:1:0B0C}}Those things are such a nuisance.{{5:0}}\nThanks for getting them off of me.",
+      "tr": "{{3:1:0B0C}}Şu yaratıklar tam bir baş belası.{{5:0}}\nBaşından savdığın için sağ ol."
+    },
+    {
+      "label": "SavedLv2_00",
+      "en": "{{3:1:0700}}Way to send those things packing!{{5:0}}\nYou could use this, right?",
+      "tr": "{{3:1:0700}}Hepsini güzelce dağıttın!{{5:0}}\nBu işine yarar, değil mi?"
+    },
+    {
+      "label": "SavedLv2_01",
+      "en": "{{3:1:0704}}Hah! You sure showed them. {{5:0}}I can't\nafford to hire you as a real bodyguard,\nbut I can at least give you this.",
+      "tr": "{{3:1:0704}}Hah! Günlerini iyi gösterdin. {{5:0}}\nSeni koruma tutmaya param yetmez\nama en azından bunu verebilirim."
+    },
+    {
+      "label": "SavedLv3_00",
+      "en": "{{3:1:0700}}I'm...I'm not dead! {{5:1}}Thank you so much!",
+      "tr": "{{3:1:0700}}Ben... ölmedim! {{5:1}}Çok teşekkür ederim!"
+    },
+    {
+      "label": "SavedLv3_01",
+      "en": "{{3:1:0704}}Are you some kind of wandering do-\ngooder? {{5:1}}Because the world could really\nuse a few more of those! {{5:0}}Thanks!",
+      "tr": "{{3:1:0704}}Sen gezgin bir iyilik meleği misin? {{5:1}}\nÇünkü dünyanın senin gibilere çok\nihtiyacı var! {{5:0}}Teşekkürler!"
+    },
+    {
+      "label": "Failed00",
+      "en": "{{3:1:0920}}Ow ow ow... {{5:0}}And here I was just telling\nMeghyn to be more careful of her\nsurroundings.\n{{3:1:0001}}Still, for hearty truffles, I'd put up\nwith worse!",
+      "tr": "{{3:1:0920}}Ah ah ah... {{5:0}}Ben de tam Meghyn'e\netrafına daha dikkatli bakmasını\nsöylüyordum.\n{{3:1:0001}}Yine de doyurucu yer mantarı için\ndaha beterine bile katlanırım!"
+    },
+    {
+      "label": "Failed01",
+      "en": "{{3:1:0920}}Eesh... They never fight fair! {{5:0}}They always\nlurk in wait to ambush us. {{5:0}}What a bunch\nof cowards!\n{{3:1:0001}}Seems like every time I go out hunting\nfor hearty truffles, I'm taking my life in\nmy hands.",
+      "tr": "{{3:1:0920}}Of... Hiç adil dövüşmüyorlar! {{5:0}}Hep\npusuya yatıp saldırıyorlar. {{5:0}}Korkak\nsürüsü!\n{{3:1:0001}}Ne zaman doyurucu yer mantarı\naramaya çıksam canımı tehlikeye\natıyorum resmen."
+    },
+    {
+      "label": "Atacked00",
+      "en": "{{3:1:032A}}Why are there monsters here?! {{5:0}}This isn't\nfair at all!",
+      "tr": "{{3:1:032A}}Burada neden canavarlar var?! {{5:0}}\nBu hiç adil değil!"
+    },
+    {
+      "label": "Atacked01",
+      "en": "{{3:1:032A}}What do I do... What do I do?!",
+      "tr": "{{3:1:032A}}Ne yapacağım... Ne yapacağım ben?!"
+    },
+    {
+      "label": "PairFailed00",
+      "en": "{{3:1:032A}}Meghyn, wake up... {{5:0}}Come on! Meghyn!",
+      "tr": "{{3:1:032A}}Meghyn, uyan... {{5:0}}Hadi! Meghyn!"
+    },
+    {
+      "label": "PairFailed01",
+      "en": "{{3:1:031F}}Nooo! Meghyn!",
+      "tr": "{{3:1:031F}}Hayııır! Meghyn!"
+    },
+    {
+      "label": "PairAtacked00",
+      "en": "{{3:1:032A}}There's still some monsters left. {{5:0}}Is my\nsister gonna be OK?",
+      "tr": "{{3:1:032A}}Hala birkaç canavar var. {{5:0}}Kardeşim\niyi olacak mı?"
+    },
+    {
+      "label": "PairAtacked01",
+      "en": "{{3:1:032A}}Don't talk to me! Go help my sister!",
+      "tr": "{{3:1:032A}}Benimle konuşma! Git kardeşime\nyardım et!"
+    },
+    {
+      "label": "Guardian00",
+      "en": "{{3:1:091F}}A Guardian! Run!",
+      "tr": "{{3:1:091F}}Bir Muhafız! Kaç!"
+    },
+    {
+      "label": "After00",
+      "en": "{{3:1:0004}}We're traveling all over to find\nhearty truffles.{{0:4}}I know, I know—it's dangerous for two\nfolks to travel on their own these days.{{5:0}}\nYou don't have to tell me twice!\n{{3:1:0709}}But when I think about how wonderful\nthose truffles taste, all the worries and\nwarnings melt away.",
+      "tr": "{{3:1:0004}}Doyurucu yer mantarı bulmak için\ndört bir yanı dolaşıyoruz.{{0:4}}Biliyorum, biliyorum; bu devirde iki\nkişinin tek başına gezmesi tehlikeli.{{5:0}}\nSöylemene gerek yok!\n{{3:1:0709}}Ama o mantarların enfes tadını\ndüşününce bütün endişelerim ve\nuyarılar uçup gidiyor."
+    },
+    {
+      "label": "Meeting00",
+      "en": "{{3:1:0704}}Hearty truffles aren't your run-of-the-mill\nmushrooms you find growing on half the\ntrees in the forest.\nThey're a gourmet treat that soothes\nyour fatigue and brings you back up to\ntip-top shape!\n{{3:1:0B00}}I know that it's dangerous for the two of\nus to be out here without protection.{{5:0}}\nWe've been in our share of scrapes.\n{{3:1:0001}}But there's no reward without risk, right?",
+      "tr": "{{3:1:0704}}Doyurucu yer mantarları, ormanda her\nağaç dibinde biten sıradan mantarlara\nbenzemez.\nYorgunluğunu alan, seni yeniden zinde\nyapan nefis bir lezzettir!\n\n{{3:1:0B00}}İkimizin korumasız buralarda gezmesi\ntehlikeli, biliyorum.{{5:0}} Başımız çok kez\nderde girdi.\n{{3:1:0001}}Ama risk almadan kazanç olmaz, değil mi?"
+    },
+    {
+      "label": "Meeting01",
+      "en": "{{3:1:0A0E}}Nat! {{5:0}}Try not to make it sound so much\nlike we only care about the money!{{0:4}}It's not worth anything if we don't make\nit back home to spend it, you know?",
+      "tr": "{{3:1:0A0E}}Nat! {{5:0}}Sadece parayı önemsiyormuşuz\ngibi konuşma!{{0:4}}Eve sağ salim dönüp harcayamadıktan\nsonra ne anlamı var ki?"
+    },
+    {
+      "label": "Meeting02",
+      "en": "{{3:1:0800}}It'll be fine! Either we get a little practice\nfighting, or we find more hearty truffles.\nWin-win, right?",
+      "tr": "{{3:1:0800}}Bir şey olmaz! Ya biraz dövüş pratiği\nyaparız ya da daha çok doyurucu yer\nmantarı buluruz. Her türlü karlıyız!"
+    },
+    {
+      "label": "Meeting03",
+      "en": "{{3:1:0900}}You are going to be the death of me.",
+      "tr": "{{3:1:0900}}Bir gün beni kalpten götüreceksin."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0109}}Time to stop floofing around here.\nLet's get back to the hunt for\nhearty truffles!",
+      "tr": "{{3:1:0109}}Burada oyalanmayı bırakalım artık.\nDoyurucu yer mantarı avına dönelim!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:10CD}}Breathe in... Breathe out...",
+      "tr": "{{4:1:10CD}}Nefes al... Nefes ver..."
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:18CD}}Hearty truffles...",
+      "tr": "{{4:1:18CD}}Doyurucu yer mantarı..."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_003.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B00}}A canyon painstakingly carved out by the\nmighty wind over countless years...{{5:1}}\nWhat a magnificent sight to behold.",
+      "tr": "{{3:1:0B00}}Sayısız yıl boyunca sert rüzgarların\nincelikle oyduğu bir kanyon...{{5:1}}\nSeyrine doyum olmayan bir manzara."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Hmm. This picture...{{5:1}} Oh! Isn't this the\n{{0:3:0200}}Kara Kara Bazaar{{0:3:FFFF}}?\n\n{{3:1:0001}}It's an oasis just outside Gerudo Town.\nIf you head southwest from here,\nyou can't miss it.",
+      "tr": "{{3:1:0B04}}Hım. Bu resim...{{5:1}} Ah! Burası\n{{0:3:0200}}Kara Kara Çarşısı{{0:3:FFFF}} değil mi?\n\n{{3:1:0001}}Gerudo Kasabası'nın hemen dışında bir\nvahadır. Buradan güneybatıya gidersen\ngözünden kaçması imkansız."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0109}}It's a great place, just brimming with an\nexotic atmosphere. It's certainly worth\nvisiting at least once in your life.",
+      "tr": "{{3:1:0109}}Egzotik havasıyla harika bir yerdir.\nİnsanın ömründe en az bir kez görmesi\ngerek."
+    }
+  ]
+}

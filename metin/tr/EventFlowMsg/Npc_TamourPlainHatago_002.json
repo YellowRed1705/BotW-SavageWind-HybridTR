@@ -1,0 +1,325 @@
+{
+  "file": "EventFlowMsg/Npc_TamourPlainHatago_002.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Hmm...",
+      "tr": "Hmm..."
+    },
+    {
+      "label": "0000",
+      "en": "I'm just hanging out...",
+      "tr": "Öyle takılıyorum..."
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0004",
+      "en": "Hudson?",
+      "tr": "Hudson?"
+    },
+    {
+      "label": "0005",
+      "en": "I'm a traveler.",
+      "tr": "Gezginim."
+    },
+    {
+      "label": "0006",
+      "en": "I'm just wandering.",
+      "tr": "Öyle dolaşıyorum."
+    },
+    {
+      "label": "0007",
+      "en": "Your sister?",
+      "tr": "Kız kardeşin mi?"
+    },
+    {
+      "label": "0008",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "label": "0009",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0010",
+      "en": "Sure.",
+      "tr": "Olur."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0613}}What do YOU want?{{1:4:000001000001}}",
+      "tr": "{{3:1:0613}}SEN ne istiyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}We'll see about that...",
+      "tr": "{{3:1:0000}}Göreceğiz bakalım..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}Hmph.",
+      "tr": "{{3:1:0001}}Hıh."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0B10}}Hmmm... What's that?{{5:0}} What do you have\nthere?{{5:2}} That's {{0:3:0200}}armoranth{{0:3:FFFF}}, isn't it?!\n\n{{3:1:0001}}Could you...{{5:0}}um...{{5:2}}maybe give me some?{{1:4:0A0001000001}}",
+      "tr": "{{3:1:0B10}}Hmmm... O da ne?{{5:0}} Elindeki ne öyle?{{5:2}}\nO {{0:3:0200}}zırh otu{{0:3:FFFF}}, değil mi?!\n\n{{3:1:0001}}Acaba...{{5:0}} şey...{{5:2}} bana biraz verebilir\nmisin?{{1:4:0A0001000001}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}For you to be walking around with my\nfavorite plant...{{5:0}} It seems you and I\nmay just get along after all.",
+      "tr": "{{3:1:0000}}En sevdiğim bitkiyi yanında\ntaşıyorsun demek...{{5:0}} Seninle iyi\nanlaşacağız gibi duruyor."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0009}}Thank you!",
+      "tr": "{{3:1:0009}}Teşekkürler!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}That said...\n\n\n{{0:3:0200}}Akkala{{0:3:FFFF}} is famous for... Well, nothing.{{5:0}}\nSo I have to ask... What could you\npossibly have come here for?{{1:8:04003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000500000006000000FFFF00000004}}",
+      "tr": "{{3:1:0006}}Gerçi...\n\n\n{{0:3:0200}}Akkala{{0:3:FFFF}} hiçbir şeyiyle meşhur değildir.{{5:0}}\nO yüzden sormak zorundayım... Buraya\nneden geldin ki?{{1:8:04003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000500000006000000FFFF00000004}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0601}}I see...{{5:0}} A traveler, eh?\n\n\nIn that case, I have a request for you.\n\n\nMy little sister, Gleema, is a huge fan\nof {{0:3:0200}}insects{{0:3:FFFF}}. I know, I don't get it either.\n\nBut apparently there's a certain {{0:3:0200}}insect{{0:3:FFFF}}\nshe's dying to see in real life.{{5:0}} She won't\ntell me about it, though.\n{{3:1:0B00}}I suppose there are some things you\njust can't talk about with those you're\nclosest to.\n{{3:1:0601}}Anyway,{{5:0}} would you mind talking to her\nand trying to figure out which silly\n{{0:3:0200}}insect {{0:3:FFFF}}she's so crazy about?\nIt's for her birthday...{{5:0}} Think of it as a\nspecial birthday favor. {{5:0}}Ooh, or even\na birthday quest. {{5:2}}Look, just do it, OK?",
+      "tr": "{{3:1:0601}}Anladım...{{5:0}} Gezginsin demek?\n\n\nO zaman senden bir ricam olacak.\n\n\nKüçük kardeşim Gleema tam bir {{0:3:0200}}böcek{{0:3:FFFF}}\nhayranı. Biliyorum, ben de anlamıyorum.\n\nAma gerçek hayatta görmeyi çok\nistediği belirli bir {{0:3:0200}}böcek{{0:3:FFFF}} varmış.{{5:0}}\nFakat bana söylemiyor.\n{{3:1:0B00}}İnsanın en yakınlarına bile\nanlatamadığı şeyler oluyor sanırım.\n\n{{3:1:0601}}Neyse,{{5:0}} onunla konuşup kafayı hangi\nsaçma {{0:3:0200}}böcekle{{0:3:FFFF}} bozduğunu öğrenebilir\nmisin?\nDoğum günü için...{{5:0}} Özel bir doğum\ngünü iyiliği gibi düşün.{{5:0}} Hatta doğum\ngünü görevi!{{5:2}} Hadi, yap şunu tamam mı?"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0004}}I'm Jana, the second eldest.{{5:0}}\nI'm in charge of the flower patch.\n\nMy big sister, Kaifa, is in the back taking\ncare of the livestock.",
+      "tr": "{{3:1:0004}}Ben Jana, ortanca kızım.{{5:0}}\nÇiçek tarhından ben sorumluyum.\n\nAblam Kaifa da arkada hayvanlarla\nilgileniyor."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0606}}Hudson? {{5:2}}Oh...\n\n\nThat {{0:3:0200}}carpenter{{0:3:FFFF}} did stop by here,\nas it were.\n\nHe said something like, \"I'm gonna\nbuild a village from the ground up.\"{{5:2}}\nI think he went off toward {{0:3:0200}}Lake Akkala{{0:3:FFFF}}.",
+      "tr": "{{3:1:0606}}Hudson mı?{{5:2}} Ah...\n\n\nO {{0:3:0200}}marangoz{{0:3:FFFF}} buraya uğramıştı sahiden.\n\n\n\"Sıfırdan bir köy kuracağım\" gibi bir\nşeyler söyledi.{{5:2}} Sanırım {{0:3:0200}}Akkala Gölü{{0:3:FFFF}}\ntarafına doğru gitti."
+    },
+    {
+      "label": "talk11",
+      "en": "{{0:3:0200}}{{3:1:0001}}Lake Akkala{{0:3:FFFF}} is to the east of here.{{5:0}}\nIf you're curious, you should head\nover there.",
+      "tr": "{{0:3:0200}}{{3:1:0001}}Akkala Gölü{{0:3:FFFF}} buranın doğusunda.{{5:0}}\nMerak ediyorsan oraya bir bak."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0606}}So. It's YOU.",
+      "tr": "{{3:1:0606}}Demek SENSİN."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0606}}It's so early, but you're already up?",
+      "tr": "{{3:1:0606}}Saat bu kadar erken ama şimdiden\nayakta mısın?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Hey. Mornin'.",
+      "tr": "{{3:1:0000}}Hey. Günaydın."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}Hey. The sun's pretty high in the sky,\ndon't you think?",
+      "tr": "{{3:1:0000}}Hey. Güneş epey yükseldi, değil mi?"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}Hey. Unfortunate weather we're having.",
+      "tr": "{{3:1:0000}}Hey. Hava pek şanssız bugün."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0000}}Hey.",
+      "tr": "{{3:1:0000}}Hey."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0000}}It sure has cooled off, hasn't it?",
+      "tr": "{{3:1:0000}}Hava epey serinledi, değil mi?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Hey. {{5:0}}If you're looking for a place\nto crash, you can stay here.",
+      "tr": "{{3:1:0000}}Hey.{{5:0}} Başını sokacak yer arıyorsan\nburada kalabilirsin."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0001}}Need me for something?{{1:6:07000800090001000003}}",
+      "tr": "{{3:1:0001}}Benden bir şey mi istiyorsun?{{1:6:07000800090001000003}}"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0001}}If you're looking for Hudson\nthe {{0:3:0200}}carpenter{{0:3:FFFF}}...\n\nHe said something about building a\nvillage {{0:3:0000}}from the ground up{{0:3:FFFF}}.{{5:0}} Then he\nheaded off toward {{0:3:0200}}Lake Akkala{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Marangoz{{0:3:FFFF}} Hudson'ı arıyorsan...\n\n\n{{0:3:0000}}Sıfırdan{{0:3:FFFF}} bir köy kurmaktan bahsetti.{{5:0}}\nSonra da {{0:3:0200}}Akkala Gölü{{0:3:FFFF}} tarafına gitti."
+    },
+    {
+      "label": "talk23",
+      "en": "{{4:1:02CD}}{{3:1:0001}}This is the {{0:3:0200}}South Akkala Stable{{0:3:FFFF}}.\n\n\nFrom just past the farm to the east,\nyou can take in a sweeping view of \n{{0:3:0200}}Lake Akkala{{0:3:FFFF}} and the {{0:3:0200}}Akkala Sea{{0:3:FFFF}}.\nThat's about it as far as local\nattractions go...",
+      "tr": "{{4:1:02CD}}{{3:1:0001}}Burası {{0:3:0200}}Güney Akkala Ahırı{{0:3:FFFF}}.\n\n\nDoğudaki çiftliği biraz geçince\n{{0:3:0200}}Akkala Gölü{{0:3:FFFF}} ve {{0:3:0200}}Akkala Denizi'nin{{0:3:FFFF}}\ngeniş manzarasını görebilirsin.\nBuranın görülecek yerleri bundan\nibaret..."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0B06}}Ah, that reminds me...",
+      "tr": "{{3:1:0B06}}Ah, aklıma gelmişken..."
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0001}}My little sister, Gleema,{{5:0}} is looking\nfor {{0:3:0200}}insects{{0:3:FFFF}} around here today.",
+      "tr": "{{3:1:0001}}Küçük kardeşim Gleema{{5:0}} bugün\nburalarda {{0:3:0200}}böcek{{0:3:FFFF}} arıyor."
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0001}}My little sister, Gleema, is probably\nasleep right now.",
+      "tr": "{{3:1:0001}}Küçük kardeşim Gleema şu an uyuyordur\nbüyük ihtimalle."
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0B00}}But I wonder{{5:0}} what kind of {{0:3:0200}}insect\nGleema{{0:3:FFFF}} wants to see...",
+      "tr": "{{3:1:0B00}}Acaba{{5:0}} {{0:3:0200}}Gleema hangi böceği{{0:3:FFFF}} görmek\nistiyor..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0601}}I wonder why she won't tell me\nabout it...\n\nPlease... {{5:2}}Can you ask her for me?",
+      "tr": "{{3:1:0601}}Bana neden söylemiyor acaba...\n\n\nLütfen...{{5:2}} Benim için ona sorar mısın?"
+    },
+    {
+      "label": "talk29",
+      "en": "{{3:1:0601}}When she wakes up, will you ask her?",
+      "tr": "{{3:1:0601}}Uyanınca ona sorar mısın?"
+    },
+    {
+      "label": "talk30",
+      "en": "{{3:1:0B00}}Gleema...\n\n\n{{3:1:0800}}She... {{5:0}}She...{{5:2}}wants to see {{0:3:0200}}dragonflies{{0:3:FFFF}},\nof all things?!\n\n{{3:1:0B00}}And to make it worse, {{0:3:0000}}three different\nkinds{{0:3:FFFF}}?! A {{0:3:0200}}warm darner{{0:3:FFFF}},{{5:0}} a {{0:3:0200}}cold darner{{0:3:FFFF}},{{5:0}}\nand an {{0:3:0200}}electric darner{{0:3:FFFF}}...\n{{3:1:0900}}Eek...{{5:0}} It had to be {{0:3:0200}}dragonflies{{0:3:FFFF}}, didn't it?\nJust thinking about those nasty eyes...{{5:2}}\nBlargh! So gross!",
+      "tr": "{{3:1:0B00}}Gleema...\n\n\n{{3:1:0800}}O...{{5:0}} O...{{5:2}} onca şey arasından\n{{0:3:0200}}yusufçuk{{0:3:FFFF}} mu görmek istiyormuş?!\n\n{{3:1:0B00}}Yetmezmiş gibi bir de {{0:3:0000}}üç farklı\ntür{{0:3:FFFF}}?! {{0:3:0200}}Sıcak yusufçuk{{0:3:FFFF}},{{5:0}} {{0:3:0200}}soğuk yusufçuk{{0:3:FFFF}}{{5:0}}\nve {{0:3:0200}}elektrikli yusufçuk{{0:3:FFFF}}...\n{{3:1:0900}}Iyy...{{5:0}} İlla {{0:3:0200}}yusufçuk{{0:3:FFFF}} olmak zorunda\nmıydı? O iğrenç gözlerini düşündükçe...{{5:2}}\nÖğk! Çok iğrenç!"
+    },
+    {
+      "label": "talk31",
+      "en": "{{3:1:0001}}Bring me a {{0:3:0200}}warm darner{{0:3:FFFF}},{{5:0}} {{0:3:0200}}cold darner{{0:3:FFFF}},{{5:0}}\nand {{0:3:0200}}electric darner{{0:3:FFFF}}, please.\n\nI want to surprise Gleema, {{5:0}}so don't tell\nher about this!",
+      "tr": "{{3:1:0001}}Bana bir {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}},{{5:0}} {{0:3:0200}}soğuk\nyusufçuk{{0:3:FFFF}}{{5:0}} ve {{0:3:0200}}elektrikli yusufçuk{{0:3:FFFF}} getir,\nlütfen.\nGleema'ya sürpriz yapmak istiyorum,{{5:0}}\no yüzden ona sakın söyleme!"
+    },
+    {
+      "label": "talk32",
+      "en": "{{3:1:0B00}}But enough about that...\n\n\nHave you secured a {{0:3:0200}}warm darner{{0:3:FFFF}},{{5:0}}\n{{0:3:0200}}cold darner{{0:3:FFFF}},{{5:0}} and {{0:3:0200}}electric darner{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B00}}Neyse, bunu boş ver...\n\n\n{{0:3:0200}}Sıcak yusufçuk{{0:3:FFFF}},{{5:0}} {{0:3:0200}}soğuk yusufçuk{{0:3:FFFF}}{{5:0}} ve\n{{0:3:0200}}elektrikli yusufçuk{{0:3:FFFF}} bulabildin mi?"
+    },
+    {
+      "label": "talk32_2",
+      "en": "{{3:1:0000}}{{0:3:0300}}{{0:2:5000}}*gulp*{{0:2:6400}}{{0:3:FFFF}}\n\n\nRight... {{5:0}}In that case, may I have them?",
+      "tr": "{{3:1:0000}}{{0:3:0300}}{{0:2:5000}}*yutkunur*{{0:2:6400}}{{0:3:FFFF}}\n\n\nTamam...{{5:0}} Öyleyse alabilir miyim?"
+    },
+    {
+      "label": "talk32_3",
+      "en": "{{3:1:0001}}...\n\n\n...\n\n\n{{3:1:0900}}{{0:2:5000}}Ewww...{{0:2:6400}}",
+      "tr": "{{3:1:0001}}...\n\n\n...\n\n\n{{3:1:0900}}{{0:2:5000}}Iyyy...{{0:2:6400}}"
+    },
+    {
+      "label": "talk32_4",
+      "en": "{{3:1:0901}}BAH! I CAN'T DO THIS!{{5:2}} Please give\nthem to her...{{5:0}}just...give them to\nGleema yourself!",
+      "tr": "{{3:1:0901}}AY, YAPAMAYACAĞIM!{{5:2}} Lütfen ona sen\nver...{{5:0}} onları Gleema'ya kendin ver!"
+    },
+    {
+      "label": "talk33",
+      "en": "{{3:1:0001}}So long as they don't tamper with my\nflowers,{{5:0}} I have no problem with {{0:3:0200}}insects{{0:3:FFFF}}.\n\nWell...except for one type of {{0:3:0200}}insect{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Çiçeklerime dokunmadıkları sürece{{5:0}}\n{{0:3:0200}}böceklerle{{0:3:FFFF}} bir derdim yok.\n\nYani... tek bir {{0:3:0200}}böcek{{0:3:FFFF}} türü hariç."
+    },
+    {
+      "label": "talk34",
+      "en": "{{3:1:0A00}}AHHH!!\n\n\nDon't w-worry about me. {{5:0}}Just hurry up\nand get those {{0:3:0200}}dragonflies{{0:3:FFFF}} to Gleema!",
+      "tr": "{{3:1:0A00}}AAAH!!\n\n\nBeni me-merak etme.{{5:0}} Çabuk şu\n{{0:3:0200}}yusufçukları{{0:3:FFFF}} Gleema'ya götür!"
+    },
+    {
+      "label": "talk35",
+      "en": "{{3:1:0912}}I've managed to calm down. Somehow.",
+      "tr": "{{3:1:0912}}Sakinleşmeyi başardım. Zar zor da olsa."
+    },
+    {
+      "label": "talk36",
+      "en": "{{3:1:0601}}Now then...{{5:0}} I must thank you for\ncatching those {{0:3:0200}}dragonflies{{0:3:FFFF}}.\n\nHere, take this.",
+      "tr": "{{3:1:0601}}Şimdi...{{5:0}} o {{0:3:0200}}yusufçukları{{0:3:FFFF}} yakaladığın\niçin sana teşekkür etmeliyim.\n\nAl, bunu kabul et."
+    },
+    {
+      "label": "talk37",
+      "en": "{{3:1:0001}}I'm fine with most insects. The only ones\nI simply can't stand{{5:0}} are {{0:3:0200}}dragonflies{{0:3:FFFF}}.\n\nWhen I think about them looking at me\nwith those evil eyes... {{5:0}}*shudder*",
+      "tr": "{{3:1:0001}}Çoğu böcekle aram iyidir. Tek\ntahammül edemediğim{{5:0}} {{0:3:0200}}yusufçuklar{{0:3:FFFF}}.\n\nO şeytani gözleriyle bana baktıklarını\ndüşününce...{{5:0}} *ürperir*"
+    },
+    {
+      "label": "talk38",
+      "en": "{{3:1:0B01}}I see. So Gleema knows that I despise\n{{0:3:0200}}dragonflies{{0:3:FFFF}},{{5:0}} and that's why she wouldn't\ntell me how much she loves them...\n{{3:1:0001}}Well, this is her birthday wish...{{5:0}}\nI didn't have a choice.",
+      "tr": "{{3:1:0B01}}Anladım. Demek Gleema {{0:3:0200}}yusufçuklardan{{0:3:FFFF}}\nnefret ettiğimi biliyor,{{5:0}} o yüzden onları\nne kadar sevdiğini bana söylememiş...\n{{3:1:0001}}Eh, doğum günü dileği bu...{{5:0}}\nBaşka çarem yoktu."
+    },
+    {
+      "label": "talk39",
+      "en": "{{3:1:0B00}}Enough about that. What about those\n{{0:3:0200}}dragonflies{{0:3:FFFF}}?{{5:2}} Did they get away?\n\n{{3:1:0601}}Well, I can't force you to help me.\n\n\nBut when you get your hands on a\n{{0:3:0200}}warm darner{{0:3:FFFF}},{{5:0}} a {{0:3:0200}}cold darner{{0:3:FFFF}},{{5:0}}\nand an {{0:3:0200}}electric darner{{0:3:FFFF}}...\nI'd appreciate it if you could give them\ndirectly to my sister.",
+      "tr": "{{3:1:0B00}}Bu kadar yeter. O {{0:3:0200}}yusufçuklara{{0:3:FFFF}} ne\noldu?{{5:2}} Kaçtılar mı?\n\n{{3:1:0601}}Neyse, seni yardım etmeye zorlayamam.\n\n\nAma eline bir {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}},{{5:0}} bir\n{{0:3:0200}}soğuk yusufçuk{{0:3:FFFF}}{{5:0}} ve bir {{0:3:0200}}elektrikli\nyusufçuk{{0:3:FFFF}} geçerse...\nOnları doğrudan kardeşime vermeni\nrica ediyorum."
+    },
+    {
+      "label": "talk40",
+      "en": "{{3:1:0A00}}You don't need to{{5:0}} bring them here\nto me. {{5:0}}Got it?!",
+      "tr": "{{3:1:0A00}}Onları buraya,{{5:0}} bana getirmene gerek\nyok.{{5:0}} Anlaşıldı mı?!"
+    },
+    {
+      "label": "talk41",
+      "en": "{{3:1:0912}}*sigh*{{5:2}} That was rough.{{5:2}}\nOK... I need to take a deep breath.",
+      "tr": "{{3:1:0912}}*iç çeker*{{5:2}} Zorluydu.{{5:2}}\nTamam... Derin bir nefes almam gerek."
+    },
+    {
+      "label": "talk42",
+      "en": "{{3:1:0001}}Now then, time to get back to work.",
+      "tr": "{{3:1:0001}}Hadi bakalım, iş başına dönme vakti."
+    },
+    {
+      "label": "talk43",
+      "en": "{{3:1:0001}}You want to ask me something,\ndon't you?{{1:8:04003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000800000009000000010000000003}}",
+      "tr": "{{3:1:0001}}Bana bir şey soracaksın, değil mi?{{1:8:04003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000800000009000000010000000003}}"
+    },
+    {
+      "label": "talk44",
+      "en": "{{3:1:0001}}Take care.",
+      "tr": "{{3:1:0001}}Kendine iyi bak."
+    },
+    {
+      "label": "talk45",
+      "en": "{{3:1:0001}}Anything else?{{1:6:07000800090001000003}}",
+      "tr": "{{3:1:0001}}Başka bir şey var mı?{{1:6:07000800090001000003}}"
+    },
+    {
+      "label": "talk46",
+      "en": "{{3:1:0001}}Anything else you want to ask me?{{1:8:04003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000800000009000000010000000003}}",
+      "tr": "{{3:1:0001}}Bana sormak istediğin başka bir şey\nvar mı?{{1:8:04003E004D0069006E0061006B006B00610072006500480061007400610067006F005F004E00500043003000300032005F0049006300680069006B006100720061000800000009000000010000000003}}"
+    },
+    {
+      "label": "talk47",
+      "en": "{{3:1:0613}}Hey...{{5:0}}\n\n\nYou already found them all, didn't you?",
+      "tr": "{{3:1:0613}}Hey...{{5:0}}\n\n\nHepsini çoktan buldun, değil mi?"
+    },
+    {
+      "label": "talk48",
+      "en": "{{3:1:0601}}Oh. Too bad.",
+      "tr": "{{3:1:0601}}Ah. Ne yazık."
+    },
+    {
+      "label": "talk49",
+      "en": "{{3:1:0001}}I'm thinking about something right now...{{5:2}}\nCan you please not bother me?",
+      "tr": "{{3:1:0001}}Şu an bir şey düşünüyorum...{{5:2}}\nBeni rahatsız etmez misin?"
+    },
+    {
+      "label": "talk50",
+      "en": "{{3:1:0601}}See ya.",
+      "tr": "{{3:1:0601}}Görüşürüz."
+    },
+    {
+      "label": "talk51",
+      "en": "{{3:1:0001}}Gleema...",
+      "tr": "{{3:1:0001}}Gleema..."
+    },
+    {
+      "label": "talk52",
+      "en": "{{3:1:0A00}}No... {{5:0}}No way!{{5:2}} Of all things, she wants to\nsee a gross {{0:3:0200}}dragonfly{{0:3:FFFF}}?!\n\n{{3:1:0B01}}A {{0:3:0200}}warm darner{{0:3:FFFF}}, a {{0:3:0200}}cold darner{{0:3:FFFF}},\nAND an {{0:3:0200}}electric darner{{0:3:FFFF}}?{{5:0}}\n{{0:3:0000}}Three different types{{0:3:FFFF}}?!\n{{3:1:0900}}Ugggh... {{5:0}}Anything but {{0:3:0200}}dragonflies{{0:3:FFFF}}...{{5:2}}\nJust thinking about their eyes makes\nme feel sick.",
+      "tr": "{{3:1:0A00}}Hayır...{{5:0}} Olamaz!{{5:2}} Onca şey arasından\niğrenç bir {{0:3:0200}}yusufçuk{{0:3:FFFF}} mu görmek\nistiyormuş?!\n{{3:1:0B01}}Bir {{0:3:0200}}sıcak yusufçuk{{0:3:FFFF}}, bir {{0:3:0200}}soğuk yusufçuk{{0:3:FFFF}}\nVE bir {{0:3:0200}}elektrikli yusufçuk{{0:3:FFFF}} mu?{{5:0}}\n{{0:3:0000}}Üç farklı tür{{0:3:FFFF}}?!\n{{3:1:0900}}Öööğk...{{5:0}} {{0:3:0200}}Yusufçuklar{{0:3:FFFF}} hariç her şey\nolurdu...{{5:2}} Gözlerini düşündükçe midem\nbulanıyor."
+    }
+  ]
+}

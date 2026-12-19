@@ -1,0 +1,295 @@
+{
+  "file": "EventFlowMsg/Npc_Goron005.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "PROTEIN PALACE!!!",
+      "tr": "PROTEİN SARAYI!!!"
+    },
+    {
+      "label": "Attention00",
+      "en": "Uh, don't climb that...",
+      "tr": "Şey, oraya tırmanma..."
+    },
+    {
+      "label": "Attention01",
+      "en": "Please stop...",
+      "tr": "Lütfen dur..."
+    },
+    {
+      "label": "Attention02",
+      "en": "Argh!",
+      "tr": "Ah!"
+    },
+    {
+      "label": "Attention03",
+      "en": "Please stop that...",
+      "tr": "Lütfen yapma şunu..."
+    },
+    {
+      "label": "0000",
+      "en": "I'll buy.",
+      "tr": "Alacağım."
+    },
+    {
+      "label": "0001",
+      "en": "I'll sell.",
+      "tr": "Satacağım."
+    },
+    {
+      "label": "0002",
+      "en": "What is this place?",
+      "tr": "Burası neresi?"
+    },
+    {
+      "label": "0003",
+      "en": "See ya.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Good mornin', bud!",
+      "tr": "{{3:1:0000}}Günaydın ahbap!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}How's it goin'?",
+      "tr": "{{3:1:0000}}Nasıl gidiyor?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Good evenin'!",
+      "tr": "{{3:1:0000}}İyi akşamlar!"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}Yo!",
+      "tr": "{{3:1:0000}}Selam!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0B01}}You need somethin'?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B01}}Bir şey mi lazımdı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0A15}}Wow, really?! {{5:0}}I haven't had a customer\nin ages!",
+      "tr": "{{3:1:0A15}}Vay be, gerçekten mi?! {{5:0}}Uzun zamandır tek\nbir müşterim bile olmamıştı!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0004}}Come back any ol' time!",
+      "tr": "{{3:1:0004}}Ne zaman istersen yine gel!"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0709}}Well, take a look around.\nThis is a grilling joint!\n\nNormally Gorons only eat rocks. Mmm,\nthe good stuff! Still, we sell this kinda\nthing for the tourists. They love it.",
+      "tr": "{{3:1:0709}}Şöyle etrafına bir bak bakalım.\nBurası ızgara mekanı!\n\nNormalde Goronlar sadece kaya yer. Mmm,\nen hasından! Yine de turistler için böyle\nşeyler satıyoruz. Bayılıyorlar."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0A00}}Again?!",
+      "tr": "{{3:1:0A00}}Yine mi?!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}Come on! Eat up, and get yourself a\nmeaty muscle body like us Gorons!",
+      "tr": "{{3:1:0000}}Hadi bakalım! Ye de tıpkı biz Goronlar\ngibi etli kaslı bir vücudun olsun!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0A00}}H-{{5:0}}h-{{5:0}}h-{{5:0}}hey!",
+      "tr": "{{3:1:0A00}}H-{{5:0}}h-{{5:0}}h-{{5:0}}hey!"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0900}}Can you please...{{5:0}}get down from there...",
+      "tr": "{{3:1:0900}}Lütfen...{{5:0}} iner misin şuradan..."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0900}}Can you please...get down from there...{{5:0}}\nCome on, I'm beggin' ya...",
+      "tr": "{{3:1:0900}}Lütfen... şuradan iner misin...{{5:0}}\nHadi ama, yalvarıyorum sana..."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0900}}What, no greeting, bud?{{5:0}}\nJust what kinda upbringing\ndid ya have, anyway?",
+      "tr": "{{3:1:0900}}Ne yani, selam sabah yok mu ahbap?{{5:0}}\nSeni nasıl yetiştirdiler böyle kuzum?"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0900}}Really, now...{{5:0}} If ya wanna talk to me,\nplease get down from there first.",
+      "tr": "{{3:1:0900}}Yapma ama...{{5:0}} Benimle konuşmak\nistiyorsan önce şuradan aşağı in lütfen."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}I'll tell ya somethin' interesting...\nGoron City is so hot, if ya put anything\non the ground, it'll cook up in no time.\n{{3:1:0900}}Once people figured that out, we lost all\nour customers. All of 'em!\n\n{{3:1:0700}}So...yeah. If ya see somethin' ya want,\njust grab it hot off the grill!",
+      "tr": "{{3:1:0000}}Sana ilginç bir şey söyleyeyim...\nGoron Şehri o kadar sıcaktır ki yere ne\nkoyarsan koy anında pişer.\n{{3:1:0900}}Millet bunu çakozlayınca bütün\nmüşterilerimizi kaybettik. Hepsini!\n\n{{3:1:0700}}Yani... öyle işte. Gözüne kestirdiğin bir\nşey olursa ızgaradan sıcak sıcak kapıver!"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0600}}I really appreciate ya browsin' our stuff,\nseein' as how you can just put food on\nthe ground and cook it up for free.\n{{3:1:0100}}But hey, I don't sweat the small stuff!\nIf ya see somethin' ya want, just grab\nit straight from the grill!",
+      "tr": "{{3:1:0600}}Yiyecekleri yere koyup bedavaya pişirmek\nvarken gelip tezgahımıza bakman beni\nçok mutlu etti doğrusu.\n{{3:1:0100}}Ama hey, ufak şeyleri kafaya takmam!\nCanının çektiği bir şey görürsen doğrudan\nızgaradan kapıver!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0104}}I'm glad ya asked that...{{5:0}} I'm happy to\nexplain anything!",
+      "tr": "{{3:1:0104}}Bunu sorduğuna sevindim...{{5:0}} Her şeyi\nmemnuniyetle anlatırım!"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0702}}Welcome to {{0:3:0200}}Protein Palace{{0:3:FFFF}}, the hot spot\nfor on-the-rocks grilling!",
+      "tr": "{{3:1:0702}}Taş üstü ızgaranın en sıcak adresi\n{{0:3:0200}}Protein Sarayı'na{{0:3:FFFF}} hoş geldin!"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0B01}}Need anything else?{{1:6:00000100020003000003}}",
+      "tr": "{{3:1:0B01}}Başka bir isteğin var mı?{{1:6:00000100020003000003}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0B00}}Hmm...{{5:0}} Lately those {{0:3:0200}}magma bombs{{0:3:FFFF}}\nhave stopped fallin' from the sky...\n\n{{3:1:0700}}Those things were bad for business.\nThey messed up the merchandise.{{5:2}}\nNow I'm saved!",
+      "tr": "{{3:1:0B00}}Hımm...{{5:0}} Son zamanlarda gökten o\n{{0:3:0200}}magma bombalarının{{0:3:FFFF}} yağması kesildi...\n\n{{3:1:0700}}O meretler işleri çok baltalıyordu.\nMalları mahvediyorlardı.{{5:2}}\nArtık kurtuldum!"
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{3:1:0606}}What do you wanna sell?",
+      "tr": "{{3:1:0606}}Ne satmak istiyorsun?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "{{3:1:0001}}You wanna sell that, right?\nHow does {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}sound?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0001}}Bunu satmak istiyorsun, değil mi?\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi {{0:3:FFFF}}nasıl fikir?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{3:1:0709}}Thanks, little buddy!",
+      "tr": "{{3:1:0709}}Sağ ol küçük dostum!"
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{3:1:0700}}Thanks, brother!",
+      "tr": "{{3:1:0700}}Sağ ol kardeşim!"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{3:1:0709}}OK!",
+      "tr": "{{3:1:0709}}Tamamdır!"
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{3:1:0700}}Good business, eh?",
+      "tr": "{{3:1:0700}}Güzel ticaret oldu, değil mi?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{3:1:0300}}Ah, too bad.",
+      "tr": "{{3:1:0300}}Ah, yazık oldu."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "{{3:1:0001}}Anything else?",
+      "tr": "{{3:1:0001}}Başka bir şey?"
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "{{3:1:0001}}Sell me stuff!",
+      "tr": "{{3:1:0001}}Sat bakalım bir şeyler!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "{{3:1:0001}}OK, show me what you wanna sell!",
+      "tr": "{{3:1:0001}}Tamam, ne satacağını göster bakalım!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "{{3:1:0001}}I'll buy up anything ya got!",
+      "tr": "{{3:1:0001}}Elinde ne varsa alırım!"
+    },
+    {
+      "label": "Com_Talk_11",
+      "en": "{{3:1:0700}}Thanks, little buddy!",
+      "tr": "{{3:1:0700}}Sağ ol küçük dostum!"
+    },
+    {
+      "label": "Com_Talk_11b",
+      "en": "{{3:1:0709}}I'm all sold out!",
+      "tr": "{{3:1:0709}}Elimde hiç kalmadı!"
+    },
+    {
+      "label": "Com_Talk_11c",
+      "en": "{{3:1:0700}}I'll restock for next time!",
+      "tr": "{{3:1:0700}}Bir dahaki sefere yenilerini getiririm!"
+    },
+    {
+      "label": "Com_Talk_11d",
+      "en": "{{3:1:0709}}That's delicious!",
+      "tr": "{{3:1:0709}}Tadı nefistir!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "{{3:1:0001}}All right. How many?{{1:5:7C1584157F150002}}",
+      "tr": "{{3:1:0001}}Pekala. Kaç tane?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{3:1:0001}}That totals out to {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!\nHow about it?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0001}}Toplam {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} yapıyor!\nNe dersin?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{3:1:0010}}We don't buy those here!",
+      "tr": "{{3:1:0010}}Burada onlardan satın almıyoruz!"
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{3:1:0010}}If ya wanna sell me your clothes,\ndo me a favor and pick somethin'\nyou're not wearin'!",
+      "tr": "{{3:1:0010}}Bana kıyafetlerini satmak istiyorsan bir\niyilik yap da üstünde olmayan bir şey\nseç!"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "{{3:1:0001}}Just the one?{{5:0}} I'll give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}\nfor it! That work?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0001}}Sadece bir tane mi?{{5:0}} Onun için sana\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} veririm! Uyar mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "{{3:1:0001}}You'll sell all of 'em?!{{5:2}} For that many,\nI can give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}!\nThat work?{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0001}}Hepsini mi satacaksın?!{{5:2}} O kadarı için\nsana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim!\nUyar mı?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "{{3:1:0004}}For that, how's {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}sound?{{5:0}}\nGood, right?!{{1:4:7C157D150001}}",
+      "tr": "{{3:1:0004}}Bunun için {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi {{0:3:FFFF}}kulağa nasıl geliyor?{{5:0}}\nİyi değil mi?!{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_52",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}If you want 'em, that'll cost ya\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}! Sound good?{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Bunları istiyorsan sana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupiye{{0:3:FFFF}}\npatlar! Uygun mu?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{3:1:0900}}Oh?! Well, that's too bad.",
+      "tr": "{{3:1:0900}}Aa?! Peki, yazık oldu."
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsini."
+    }
+  ]
+}

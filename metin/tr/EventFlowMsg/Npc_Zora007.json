@@ -1,0 +1,210 @@
+{
+  "file": "EventFlowMsg/Npc_Zora007.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "{{3:1:011A}}♪A light scale...♪",
+      "tr": "{{3:1:011A}}♪Işıktan bir pul...♪"
+    },
+    {
+      "label": "near01",
+      "en": "{{3:1:011A}}♪It's hiding...♪",
+      "tr": "{{3:1:011A}}♪Gizleniyor...♪"
+    },
+    {
+      "label": "near02",
+      "en": "{{3:1:011A}}♪At Veiled Falls...♪",
+      "tr": "{{3:1:011A}}♪Peçeli Şelale'de...♪"
+    },
+    {
+      "label": "near03",
+      "en": "{{3:1:011A}}♪A trial awaits...♪",
+      "tr": "{{3:1:011A}}♪Bir sınav bekler...♪"
+    },
+    {
+      "label": "near04",
+      "en": "{{3:1:010B}}So dreamy!",
+      "tr": "{{3:1:010B}}Çok rüya gibi!"
+    },
+    {
+      "label": "near05",
+      "en": "{{3:1:010B}}Prince Sidon!",
+      "tr": "{{3:1:010B}}Prens Sidon!"
+    },
+    {
+      "label": "near06",
+      "en": "I'm sleepy...",
+      "tr": "Uykum geldi..."
+    },
+    {
+      "label": "0000",
+      "en": "I'm a Hylian.",
+      "tr": "Hylianyım."
+    },
+    {
+      "label": "0001",
+      "en": "I'm a swordsman.",
+      "tr": "Kılıç ustasıyım."
+    },
+    {
+      "label": "0002",
+      "en": "That song?",
+      "tr": "O şarkı ne?"
+    },
+    {
+      "label": "0003",
+      "en": "Prince Sidon?",
+      "tr": "Prens Sidon mu?"
+    },
+    {
+      "label": "0004",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0005",
+      "en": "I want to hear it.",
+      "tr": "Dinlemek isterim."
+    },
+    {
+      "label": "0006",
+      "en": "Not right now.",
+      "tr": "Şimdi değil."
+    },
+    {
+      "label": "0007",
+      "en": "Trello?",
+      "tr": "Trello mu?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0102}}♪Hellooo!♪{{5:2}}\nI'm Laruta!",
+      "tr": "{{3:1:0102}}♪Merhabaaa!♪{{5:2}}\nBen Laruta!"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0021}}Zzz... {{5:0}}*mumble*",
+      "tr": "{{3:1:0021}}Zzz... {{5:0}}*mırıldanır*"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0322}}It's time for bed.{{5:0}} I'll see you later.",
+      "tr": "{{3:1:0322}}Uyku vakti geldi.{{5:0}} Sonra görüşürüz."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0106}}Wanna talk?{{1:8:070028004E00700063005F005A006F00720061003000300037005F004D0069006600610053006F006E0067000200000003000000040000000003}}",
+      "tr": "{{3:1:0106}}Konuşalım mı?{{1:8:070028004E00700063005F005A006F00720061003000300037005F004D0069006600610053006F006E0067000200000003000000040000000003}}"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0106}}Who are you?{{1:4:000001000002}}",
+      "tr": "{{3:1:0106}}Sen kimsin?{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0A14}}A Hylian?! {{5:0}}Cool!",
+      "tr": "{{3:1:0A14}}Hylian mı?! {{5:0}}Çok havalı!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0A14}}A swordsman! A traveling one?!{{5:0}}\nSo cool!",
+      "tr": "{{3:1:0A14}}Kılıç ustası mı! Hem de gezgin?!{{5:0}}\nÇok havalı!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0101}}But, ya know, {{0:3:0000}}Prince Sidon{{0:3:FFFF}}...{{5:0}}\nis much cooler!{{5:2}} Hee hee!",
+      "tr": "{{3:1:0101}}Ama biliyor musun, {{0:3:0000}}Prens Sidon{{0:3:FFFF}}...{{5:0}}\nçok daha havalı!{{5:2}} Kih kih!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:011A}}♪A gift from the sky...{{5:0}}\na {{0:3:0000}}scale of light{{0:3:FFFF}}...♪",
+      "tr": "{{3:1:011A}}♪Gökten bir armağan...{{5:0}}\n{{0:3:0000}}ışıktan bir pul{{0:3:FFFF}}...♪"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:011A}}♪Splits the feet...{{5:0}}\nof a {{0:3:0000}}Veiled Falls {{0:3:FFFF}}sight...♪",
+      "tr": "{{3:1:011A}}♪{{0:3:0000}}Peçeli Şelale'nin{{0:3:FFFF}}...{{5:0}}\neteklerini yarar...♪"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:011A}}♪Your {{0:3:0000}}trial{{0:3:FFFF}} awaits...{{5:0}}\nIt's glowing bright...♪",
+      "tr": "{{3:1:011A}}♪{{0:3:0000}}Sınavın{{0:3:FFFF}} seni bekler...{{5:0}}\nParıl parıl parlar...♪"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0104}}Bye-bye!",
+      "tr": "{{3:1:0104}}Güle güle!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0109}}Prince Sidon is soooo handsome!{{5:0}}\nHe's what every girl dreams of!",
+      "tr": "{{3:1:0109}}Prens Sidon çooook yakışıklı!{{5:0}}\nHer kızın hayallerini süslüyor!"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0106}}Is there anything else you'd like to\nask me about?{{1:8:070028004E00700063005F005A006F00720061003000300037005F004D0069006600610053006F006E0067000200000003000000040000000003}}",
+      "tr": "{{3:1:0106}}Bana sormak istediğin başka bir şey\nvar mı?{{1:8:070028004E00700063005F005A006F00720061003000300037005F004D0069006600610053006F006E0067000200000003000000040000000003}}"
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:011A}}The rain stopped!{{5:0}}\n♪La dee daaa!♪",
+      "tr": "{{3:1:011A}}Yağmur dindi!{{5:0}}\n♪La li laaa!♪"
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:010B}}I just looooove singing!{{5:2}} I even remember\nthe song from the Champion Festival!\n\n{{3:1:0106}}...Do you want to hear it?{{1:4:050006000001}}",
+      "tr": "{{3:1:010B}}Şarkı söylemeye bayılıyorum!{{5:2}} Şampiyon\nFestivali'ndeki şarkıyı bile hatırlıyorum!\n\n{{3:1:0106}}...Dinlemek ister misin?{{1:4:050006000001}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:080E}}Pfffft!",
+      "tr": "{{3:1:080E}}Pıffff!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:010B}}OK! I'm gonna sing it now!{{5:1}}\nThe Champion Festival Song!",
+      "tr": "{{3:1:010B}}Tamam! Şimdi söylüyorum!{{5:1}}\nŞampiyon Festivali Şarkısı!"
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0109}}I don't really get what the song's about,{{5:0}}\nbut I'm gonna sing it at the next\nChampion Festival!\nMr. Trello is supposed to get the festival\ntogether, but he hasn't done anything\nfor it yet.\n{{3:1:0510}}I wonder what's wrong with him...{{5:1}}\nDid he forget that's his job?",
+      "tr": "{{3:1:0109}}Şarkının ne anlattığını pek anlamıyorum{{5:0}}\nama bir sonraki Şampiyon Festivali'nde\nbunu ben söyleyeceğim!\nBay Trello'nun festivali düzenlemesi\ngerekiyor ama henüz hiçbir hazırlık\nyapmadı.\n{{3:1:0510}}Acaba neyi var...{{5:1}}\nBunun kendi görevi olduğunu mu unuttu?"
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0104}}Trello is the old man who organizes the\nChampion Festival.\n\nHis family has been entrusted with\nguarding the {{0:3:0200}}Lightscale Trident{{0:3:FFFF}} used in\nthe Champion Festival for generations!",
+      "tr": "{{3:1:0104}}Trello, Şampiyon Festivali'ni düzenleyen\nyaşlı amcadır.\n\nŞampiyon Festivali'nde kullanılan {{0:3:0200}}Işık Pullu\nÜç Dişli Mızrak'ı{{0:3:FFFF}} korumak nesillerdir\nonun ailesine emanettir!"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0A13}}Oh! {{5:0}}You're the Hylian who helped our\nPrince Sidon!{{5:2}} You're sooo handsome!\n\n{{3:1:0001}}Your looks still don't compare to\nPrince Sidon, of course...\n\n{{3:1:0109}}But you're not half bad!{{5:0}} In fact...\nI wouldn't mind talking with you\nfor a bit. {{5:0}}Hee hee.",
+      "tr": "{{3:1:0A13}}Aa! {{5:0}}Sen Prens Sidon'umuza yardım eden\no Hyliansın!{{5:2}} Çoook yakışıklısın!\n\n{{3:1:0001}}Tabii yakışıklılığın Prens Sidon ile boy\nölçüşemez ama...\n\n{{3:1:0109}}Yine de hiç fena sayılmazsın!{{5:0}} Hatta...\nseninle biraz sohbet etmeye hayır\ndemem. {{5:0}}Kih kih."
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:011A}}♪La la laaaa!♪",
+      "tr": "{{3:1:011A}}♪La la laaaa!♪"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:011A}}♪La dee dooo!♪",
+      "tr": "{{3:1:011A}}♪La li luuu!♪"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0510}}He started mumbling and walked over\nthere in a huff... I wonder if he's upset\nabout having to prepare the festival.",
+      "tr": "{{3:1:0510}}Kendi kendine homurdanarak öfkeyle\nşuraya doğru yürüdü... Festivali hazırlamak\nzorunda olduğu için mi kızgın acaba?"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0B01}}I'm a little worried about him...",
+      "tr": "{{3:1:0B01}}Onun için biraz endişeleniyorum..."
+    },
+    {
+      "label": "talk28",
+      "en": "{{3:1:0109}}I don't really know what the song means,{{5:0}}\nbut I'm gonna get to sing it at the next\nChampion Festival!\nOh! {{5:1}}That reminds me! {{5:0}}Trello is in charge\nof planning the Champion Festival.\n\nThey're even gonna have Dento{{5:0}}\nmake the same spear Mipha had!",
+      "tr": "{{3:1:0109}}Şarkının ne anlama geldiğini pek\nbilmiyorum{{5:0}} ama bir sonraki Şampiyon\nFestivali'nde onu ben söyleyeceğim!\nAa! {{5:1}}Aklıma gelmişken! {{5:0}}Şampiyon Festivali'ni\nplanlamaktan Trello sorumlu.\n\nHatta Dento'ya{{5:0}} Mipha'nın mızrağının\naynısından yaptıracaklarmış!"
+    }
+  ]
+}

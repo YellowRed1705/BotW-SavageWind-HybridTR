@@ -1,0 +1,165 @@
+{
+  "file": "EventFlowMsg/Npc_oasis017.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0700}}A foreign vai!{{5:1}}\nSav'otta!",
+      "tr": "{{3:1:0700}}Yabancı bir vai!{{5:1}}\nSav'otta!"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0700}}A foreign vai!{{5:1}}\nSav'aaq!",
+      "tr": "{{3:1:0700}}Yabancı bir vai!{{5:1}}\nSav'aaq!"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0700}}A foreign vai!\nSav'saaba!",
+      "tr": "{{3:1:0700}}Yabancı bir vai!\nSav'saaba!"
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0B11}}I wonder where I should pa-troll\ntomorrow...",
+      "tr": "{{3:1:0B11}}Yarın nerede dev-riye gezsem acaba..."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0000}}Oh...you're that foreign vai...\nSav'saaba...\n\n{{3:1:0900}}*sigh*{{5:0}} Night after night, the voices of\nthe people in the cant-eenter come right\nin my window. {{5:1}}They're super loud...\nIf you stand under the window, you can\nhear everything they're saying...\n\n{{3:1:0800}}When I grow up, I'm always going to\nspeak in a quiet voice. {{5:2}}Even if I'm\nhaving a really great time!",
+      "tr": "{{3:1:0000}}Ah... sen o yabancı vai'sin...\nSav'saaba...\n\n{{3:1:0900}}*of*{{5:0}} Her gece mey-hanecideki\ninsanların sesleri penceremden içeri\ndoluyor. {{5:1}}Aşırı gürültülüler...\nPencerenin altında durursan konuştukları\nher şeyi duyabiliyorsun...\n\n{{3:1:0800}}Büyüdüğümde hep kısık sesle konuşacağım.{{5:2}}\nÇok eğleniyor olsam bile!"
+    },
+    {
+      "label": "Talk_24",
+      "en": "{{3:1:0900}}*sigh* {{5:0}}If you stand under the window,\nyou can hear everything they're saying...\n\n{{3:1:0800}}When I grow up, I'm always going to\nspeak in a quiet voice. {{5:2}}Even if I'm\nhaving a really great time!",
+      "tr": "{{3:1:0900}}*of* {{5:0}}Pencerenin altında durursan\nkonuştukları her şeyi duyabiliyorsun...\n\n{{3:1:0800}}Büyüdüğümde hep kısık sesle konuşacağım.{{5:2}}\nÇok eğleniyor olsam bile!"
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0000}}It's already dark outside. Are you still\nplanning to go out?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Dışarısı karardı bile. Hala dışarı\nçıkmayı mı düşünüyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "label": "0001",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0413}}Oh, I know! You're going out to the\ncant-eenter, aren't you?\n\nThe place next to my house is where\npeople go to relax and grab a drink.\nIt's real lively at night!\n{{3:1:0910}}...Which means I can hear their voices\nthrough my {{0:3:0200}}window{{0:3:FFFF}}. It sorta annoys\nme and my big sister, Rotana...",
+      "tr": "{{3:1:0413}}Ah, biliyorum! Mey-haneciye gidiyorsun,\ndeğil mi?\n\nEvimizin yanındaki yer, insanların\ndinlenip içki içtiği yer. Geceleri çok\nhareketli oluyor!\n{{3:1:0910}}...Bu yüzden sesleri {{0:3:0200}}penceremden{{0:3:FFFF}}\ngeliyor. Ablam Rotana'yı da beni de\nbiraz sinir ediyor..."
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0109}}I know all about it! Grown-ups go to the\ncant-eenter, right?\n\nMy house is right next door, see?\nBut the voices come through the\n{{0:3:0200}}window{{0:3:FFFF}}, and it's really annoying...\nThey're so loud, it's like I'm in the\ncant-eenter too, you know?",
+      "tr": "{{3:1:0109}}Her şeyi biliyorum! Büyükler mey-haneciye\ngider, değil mi?\n\nBizim ev hemen bitişiğinde, bak.\nAma sesler {{0:3:0200}}pencereden{{0:3:FFFF}} geliyor, çok\nrahatsız edici...\nO kadar gürültülüler ki sanki ben de\nmey-hanecideymişim gibi oluyor!"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0000}}What's wrong, foreign vai?\nWanna play at my house?{{1:4:060007000001}}",
+      "tr": "{{3:1:0000}}Ne oldu, yabancı vai?\nBizim evde oynamak ister misin?{{1:4:060007000001}}"
+    },
+    {
+      "label": "0006",
+      "en": "Yeah!",
+      "tr": "Evet!"
+    },
+    {
+      "label": "0007",
+      "en": "I just followed you.",
+      "tr": "Seni takip ettim sadece."
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:090D}}Sorry...{{5:2}} I have to get home now.\n\n\nThe ladies at the cant-eenter next door\nare always so noisy, so I don't sleep\nwell... But I still gotta be home on time.\nOtherwise, my sister, Rotana, will get\nreal mad at me.\n\n{{3:1:0000}}I'll play with you next time, OK?\nSav'orq!",
+      "tr": "{{3:1:090D}}Üzgünüm...{{5:2}} Şimdi eve gitmem lazım.\n\n\nYandaki mey-hanecideki ablalar hep çok\ngürültü yaptığı için iyi uyuyamıyorum...\nYine de eve vaktinde dönmem gerek.\nYoksa ablam Rotana bana çok kızar.\n\n\n{{3:1:0000}}Bir dahaki sefere oynarız, tamam mı?\nSav'orq!"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0413}}Ah! I know what that is!\nIt's when you follow someone around\nwithout asking if it's OK!\n{{3:1:0B00}}Um...umm...{{5:2}}\nSt...{{5:0}} Sto...{{5:0}} Oh!{{5:2}}\n\n{{3:1:0700}}{{0:2:7D00}}STOCKINGS!!{{0:2:6400}}\n\n\n{{3:1:0100}}Heh heh! My big sister, Rotana, told me\nalllll about it! She's super smart and\nknows about all sorts of stuff!",
+      "tr": "{{3:1:0413}}Ah! Onun ne olduğunu biliyorum!\nBirini izin almadan peşinden izlemek!\n\n{{3:1:0B00}}Şey... şeeey...{{5:2}}\nTak...{{5:0}} Taki...{{5:0}} Buldum!{{5:2}}\n\n{{3:1:0700}}{{0:2:7D00}}TAKUNYACILIK!!{{0:2:6400}}\n\n\n{{3:1:0100}}Heh heh! Ablam Rotana bana her şeyi\nanlattı! Çok akıllıdır, bir sürü şey\nbilir!"
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0000}}Sorry, but I can't play with you right\nnow, lady.{{1:4:020003000001}}",
+      "tr": "{{3:1:0000}}Üzgünüm abla ama şu an seninle\noynayamam.{{1:4:020003000001}}"
+    },
+    {
+      "label": "0002",
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "label": "0003",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0004}}I'm pretending to be Lady Urbosa!\n\n\nLady Urbosa was an amazing\nperson who was born a long, long time\nbefore I was.\nShe was a Champion who saved this\ntown from an evil ghost!\n\nI'm going on pa-trolls every day to make\nsure that no more bad monsters\nshow up.",
+      "tr": "{{3:1:0004}}Leydi Urbosa'cılık oynuyorum!\n\n\nLeydi Urbosa, benden çok ama çok önce\ndoğmuş harika bir kişiymiş.\n\nBu kasabayı kötü bir hayaletten kurtaran\nbir Şampiyonmuş!\n\nBir daha kötü canavarlar çıkmasın diye\nher gün dev-riye geziyorum."
+    },
+    {
+      "label": "Talk_11",
+      "en": "{{3:1:0004}}Sav'orq!",
+      "tr": "{{3:1:0004}}Sav'orq!"
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{3:1:0000}}Are you going somewhere now?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Şimdi bir yere mi gidiyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_13",
+      "en": "{{3:1:0413}}Oh, I know! You're going to visit the\ncant-eenter, right?\n\nThe place next door to my house is a\nplace where people go to drink, and it's\nbusy at all hours of the day!\n{{3:1:0900}}But that means I can hear their voices\nfrom my house, and it's a little\nbothersome...",
+      "tr": "{{3:1:0413}}Ah, biliyorum! Mey-haneciye gidiyorsun,\ndeğil mi?\n\nEvimizin yanındaki yer, insanların içki\niçmeye gittiği yer; günün her saati\nkalabalık oluyor!\n{{3:1:0900}}Ama bu yüzden sesleri evimden duyuluyor,\nbiraz rahatsız edici..."
+    },
+    {
+      "label": "Talk_14",
+      "en": "{{3:1:0004}}When the sun is up, it's super hot.\nBe careful, OK?",
+      "tr": "{{3:1:0004}}Güneş tepedeyken çok sıcak oluyor.\nDikkatli ol, tamam mı?"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:070A}}Sue... Nah... Zarashi...\nThey were all so cute today.",
+      "tr": "{{3:1:070A}}Sue... Nah... Zarashi...\nBugün hepsi çok tatlıydı."
+    },
+    {
+      "label": "Talk_21",
+      "en": "{{3:1:070A}}Sue! {{5:1}}Nah! {{5:1}}Zarashi!{{5:1}}\nLooks like everyone's doing fine!",
+      "tr": "{{3:1:070A}}Sue! {{5:1}}Nah! {{5:1}}Zarashi!{{5:1}}\nHepsi iyi görünüyor!"
+    },
+    {
+      "label": "Talk_16",
+      "en": "{{3:1:0B00}}Do you have rice balls where you come\nfrom?\n\n{{3:1:0100}}Take fluffy steamed {{0:3:0200}}Hylian rice{{0:3:FFFF}}, add\n{{0:3:0200}}rock salt {{0:3:FFFF}}and mushrooms, and you've\ngot {{0:3:0200}}mushroom rice balls{{0:3:FFFF}}!\n{{3:1:0000}}My sister's been really busy with her\nresearch on {{0:3:0200}}the seven heroines{{0:3:FFFF}} lately...\nMaybe I'll make some to bring to her.",
+      "tr": "{{3:1:0B00}}Senin geldiğin yerde pirinç topu var mı?\n\n\n{{3:1:0100}}Yumuşacık pişmiş {{0:3:0200}}Hylian pirincine{{0:3:FFFF}}\n{{0:3:0200}}kaya tuzu{{0:3:FFFF}} ve mantar eklersen {{0:3:0200}}mantarlı\npirinç topu{{0:3:FFFF}} olur!\n{{3:1:0000}}Ablam son zamanlarda {{0:3:0200}}yedi kahraman{{0:3:FFFF}}\naraştırmasıyla çok meşgul... Belki biraz\nyapıp ona götürürüm."
+    },
+    {
+      "label": "Talk_20",
+      "en": "{{3:1:0000}}Are you shopping, too?\n\n\n{{3:1:090D}}That's why I'm here, but they're all out\nof stuff I need...\n\nMy sister is busy researching the {{0:3:0200}}seven\nheroines{{0:3:FFFF}}, so I wanted to make and bring\nher some {{0:3:0200}}mushroom rice balls{{0:3:FFFF}}.{{1:4:080009000001}}",
+      "tr": "{{3:1:0000}}Sen de mi alışveriştesin?\n\n\n{{3:1:090D}}Ben de o yüzden buradayım ama lazım\nolan her şey bitmiş...\n\nAblam {{0:3:0200}}yedi kahramanı{{0:3:FFFF}} araştırıyor, ona\n{{0:3:0200}}mantarlı pirinç topu{{0:3:FFFF}} yapıp götürmek\nistemiştim.{{1:4:080009000001}}"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0406}}Do you have rice balls where you're\nfrom?\n\n{{3:1:0100}}You make {{0:3:0000}}mushroom rice balls{{0:3:FFFF}} with\n{{0:3:0200}}Hylian rice{{0:3:FFFF}}, {{0:3:0200}}rock salt{{0:3:FFFF}}, and {{0:3:0200}}mushrooms{{0:3:FFFF}}!\n\nI like mushrooms so it's fine with me, but\nmy sister likes {{0:3:0200}}zapshrooms{{0:3:FFFF}}, which make\nthem {{0:3:0200}}electro{{0:3:FFFF}} {{0:3:0200}}mushroom rice balls{{0:3:FFFF}}!\nMaybe it's a grown-up thing to like that\nlittle jolt they give you when you bite\ninto them.",
+      "tr": "{{3:1:0406}}Sizin orada pirinç topu var mı?\n\n\n{{3:1:0100}}{{0:3:0000}}Mantarlı pirinç topu{{0:3:FFFF}} {{0:3:0200}}Hylian pirinci{{0:3:FFFF}},\n{{0:3:0200}}kaya tuzu{{0:3:FFFF}} ve {{0:3:0200}}mantarla{{0:3:FFFF}} yapılır!\n\nBen normal mantar severim ama ablam\n{{0:3:0200}}şok mantarı{{0:3:FFFF}} sever, o zaman {{0:3:0200}}elektrikli{{0:3:FFFF}}\n{{0:3:0200}}mantarlı pirinç topu{{0:3:FFFF}} olur!\nIsırınca verdiği o küçük çarpılmayı\nsevmek büyüklerin işi herhalde."
+    },
+    {
+      "label": "Talk_23",
+      "en": "{{3:1:0800}}Hmmm...{{5:2}} I know what happened here...\nMy sister bought them out of everything!",
+      "tr": "{{3:1:0800}}Hmmm...{{5:2}} Ne olduğunu anladım...\nHepsini ablam satın alıp bitirmiş!"
+    },
+    {
+      "label": "0008",
+      "en": "Mushroom rice balls?",
+      "tr": "Mantarlı pirinç topu?"
+    },
+    {
+      "label": "0009",
+      "en": "That's too bad...",
+      "tr": "Yazık olmuş..."
+    }
+  ]
+}

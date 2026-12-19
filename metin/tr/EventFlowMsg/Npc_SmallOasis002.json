@@ -1,0 +1,120 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis002.msbt",
+  "entries": [
+    {
+      "label": "0000",
+      "en": "Rito Village?",
+      "tr": "Rito Köyü mü?"
+    },
+    {
+      "label": "0001",
+      "en": "I've been there!",
+      "tr": "Oraya gitmiştim!"
+    },
+    {
+      "label": "0003",
+      "en": "So long.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "label": "0004",
+      "en": "Not gonna leave yet?",
+      "tr": "Hala gitmiyor musun?"
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Good morning... Though it's \"sav'otta\" in\nGerudo, isn't it?",
+      "tr": "{{3:1:0000}}Günaydın... Gerçi Gerudo dilinde\n\"sav'otta\" deniyor, değil mi?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0000}}Hello there...",
+      "tr": "{{3:1:0000}}Merhaba..."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0000}}Good evening... Though I guess it's\n\"sav'saaba\" in Gerudo, isn't it?",
+      "tr": "{{3:1:0000}}İyi akşamlar... Gerçi Gerudo dilinde\n\"sav'saaba\" deniyor sanırım, değil mi?"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}I came here from Rito Village...{{1:4:000001000002}}",
+      "tr": "{{3:1:0000}}Buraya Rito Köyü'nden geldim...{{1:4:000001000002}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0004}}Yes, Rito Village...",
+      "tr": "{{3:1:0004}}Evet, Rito Köyü..."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0700}}Ah... {{5:0}}It must have felt quite cold to you,\ndidn't it?",
+      "tr": "{{3:1:0700}}Ah... {{5:0}}Sana epey soğuk gelmiş olmalı,\ndeğil mi?"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0000}}I had a great plan, you know. I left\nRito Village to try to earn some money\nout in the world...\n{{3:1:0B01}}But it's so incredibly hot here during the\nday.{{5:0}} It's been tough to work up the will\nto go any farther.\nI would like to see what Gerudo Town\nlooks like, even if I can't go inside...{{5:1}}\nIt's just so hot...",
+      "tr": "{{3:1:0000}}Harika bir planım vardı. Dünyayı gezip\nbiraz para kazanmak için Rito Köyü'nden\nayrıldım...\n{{3:1:0B01}}Ama gündüzleri burası inanılmaz sıcak\noluyor.{{5:0}} Daha ileri gitmeye bir türlü\ngüç bulamıyorum.\nİçeri giremesem bile Gerudo Kasabası\nnasıl bir yermiş görmek isterdim...{{5:1}}\nAma hava çok sıcak..."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}But before I say any more...{{5:2}}\nHave we...{{5:0}}met before?",
+      "tr": "{{3:1:0000}}Ama daha fazla konuşmadan önce...{{5:2}}\nBiz...{{5:0}} daha önce tanışmış mıydık?"
+    },
+    {
+      "label": "talk09",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}I heard there's an {{0:3:0000}}elixir that can help \nbeat the heat{{0:3:FFFF}}. It's made from {{0:3:0200}}insects \nwith cooling effects {{0:3:FFFF}}and {{0:3:0200}}monster parts{{0:3:FFFF}}.\n{{3:1:0900}}But they don't seem to be selling the\nelixir anywhere...{{5:1}}\n\nI've heard {{0:3:0200}}insects with these cooling \neffects{{0:3:FFFF}} live in {{0:3:0000}}the cold parts of the\nGerudo Highlands{{0:3:FFFF}}, but...\n{{3:1:0B0C}}Well, the monsters there are rough, to\nsay the least,{{5:1}} so I'm not having a lot of\nsuccess getting myself motivated...",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}{{0:3:0000}}Sıcağı yenmeye yarayan bir iksir{{0:3:FFFF}}\nolduğunu duydum. {{0:3:0200}}Serinletici etkili\nböcekler{{0:3:FFFF}} ile {{0:3:0200}}canavar parçalarından{{0:3:FFFF}}\nyapılıyormuş.\n{{3:1:0900}}Ama o iksiri hiçbir yerde satmıyorlar\ngibi...{{5:1}}\n\nBu {{0:3:0200}}serinletici etkili böceklerin{{0:3:FFFF}} {{0:3:0000}}Gerudo\nYaylaları'nın soğuk bölgelerinde{{0:3:FFFF}} yaşadığını\nduydum ama...\n{{3:1:0B0C}}Oradaki canavarlar epey çetinmiş,{{5:1}}\no yüzden kendimi bir türlü motive\nedemiyorum..."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0013}}Hm?{{5:2}}\nOof...{{5:2}}\n\nLooks like I fell asleep...",
+      "tr": "{{3:1:0013}}Hm?{{5:2}}\nOf...{{5:2}}\n\nUyuyakalmışım..."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0000}}I never knew the desert in the middle of\nthe day could get so darned hot.\n\nI guess you can't really understand\nsomething until you've experienced it\nfor yourself, huh...{{1:4:040003000001}}",
+      "tr": "{{3:1:0000}}Günün ortasında çölün bu kadar korkunç\nsıcak olabileceğini hiç bilmezdim.\n\nİnsan bizzat yaşamadan gerçekten\nanlayamıyormuş demek...{{1:4:040003000001}}"
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0004}}With the elixir, I can go as soon as I\nwant, but... {{5:0}}Well, the desert isn't all that\nsafe at night.\nI think I'll wait till it's light out.",
+      "tr": "{{3:1:0004}}İksir sayesinde istediğim an yola\nçıkabilirim ama... {{5:0}}Gece çöl pek güvenli\ndeğil.\nHava aydınlanana kadar bekleyeyim."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0004}}With the elixir, I can go as soon as I\nwant, but...{{5:0}}there's no rush, really.\nI think I'll leave tomorrow.",
+      "tr": "{{3:1:0004}}İksir sayesinde istediğim an yola\nçıkabilirim ama...{{5:0}} acelem yok.\nYarın yola çıkarım herhalde."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Far to the north of here...{{5:0}}\nIt's a modest village on the\n{{0:3:0200}}Tabantha Frontier{{0:3:FFFF}}...",
+      "tr": "{{3:1:0000}}Buranın çok kuzeyinde...{{5:0}}\n{{0:3:0200}}Tabantha Sınırı'nda{{0:3:FFFF}} mütevazı bir köy..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0004}}I'm going to have to get my young one\nto get out and travel too...someday...",
+      "tr": "{{3:1:0004}}Bir gün benim yavruyu da gezmeye\nyollamam gerekecek..."
+    },
+    {
+      "label": "near02",
+      "en": "{{0:2:5000}}Snrrk...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Hırrk...{{0:2:6400}}"
+    },
+    {
+      "label": "near03",
+      "en": "{{0:2:5000}}Snrrrrzzz...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Hırrrrzzz...{{0:2:6400}}"
+    },
+    {
+      "label": "near04",
+      "en": "{{0:2:5000}}Phwee...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Füüü...{{0:2:6400}}"
+    },
+    {
+      "label": "near05",
+      "en": "{{0:2:5000}}Hngghhk...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}Hınghhk...{{0:2:6400}}"
+    }
+  ]
+}

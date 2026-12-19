@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_HigakkareMini_StrangeMan.msbt",
+  "entries": [
+    {
+      "label": "QL_HigakkareMini_StrangeMan_Name",
+      "en": "A Shady Customer",
+      "tr": "Şüpheli Bir Tip"
+    },
+    {
+      "label": "QL_HigakkareMini_StrangeMan_Desc",
+      "en": "A mercenary named Hoz at East Akkala Stable\nasked you to investigate a suspicious character.\n\nWhoever it is apparently runs a business that he\ncalls {{0:3:0000}}Fang and Bone{{0:3:FFFF}}.\n\nIf you find someone fitting that description,\nget an image of him to show Hoz.",
+      "tr": "Doğu Akkala Ahırı'ndaki Hoz adlı paralı asker,\nşüpheli bir kişiyi araştırmanı istedi.\n\nBu kişi her kimse, görünüşe göre {{0:3:0000}}Diş ve Kemik{{0:3:FFFF}}\ndediği bir dükkan işletiyormuş.\n\nBu tarife uyan birini bulursan Hoz'a göstermek\niçin fotoğrafını çek."
+    },
+    {
+      "label": "QL_HigakkareMini_StrangeMan_Finish",
+      "en": "You showed Hoz a picture of Kilton.\n\nHoz seems to have a better understanding of\nKilton's strange countenance.",
+      "tr": "Hoz'a Kilton'un bir fotoğrafını gösterdin.\n\nHoz artık Kilton'un tuhaf görünüşü hakkında\ndaha iyi bir fikre sahip görünüyor."
+    }
+  ]
+}

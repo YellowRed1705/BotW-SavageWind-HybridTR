@@ -1,0 +1,220 @@
+{
+  "file": "EventFlowMsg/Gerudo_CarryIce.msbt",
+  "entries": [
+    {
+      "label": "Npc_GerudoMilkflost_002",
+      "en": "{{3:1:0000}}Vasaaq...{{5:1}} A Hylian vai, huh...\n\n\nI can't tell how old you are, but this\nplace is definitely not for young vai.\n\nBecause the drinks we make here are\ndifferent from regular drinks. For one,\nthey have a rare treat in them—ice...{{1:4:0E0010000001}}",
+      "tr": "{{3:1:0000}}Vasaaq...{{5:1}} Bir Hylian vai ha...\n\n\nYaşını kestiremiyorum ama burası genç\nvai'lere göre bir yer değil.\n\nÇünkü burada yaptığımız içecekler\nsıradan değildir. Bir kere içlerinde nadir\nbir nimet bulunur: buz...{{1:4:0E0010000001}}"
+    },
+    {
+      "label": "0014",
+      "en": "Noble Pursuit?",
+      "tr": "Asil Tutku?"
+    },
+    {
+      "label": "0016",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_004",
+      "en": "{{3:1:0019}}You want to try our signature\ndrink, {{0:3:0200}}Noble Pursuit{{0:3:FFFF}}?\n\nUnfortunately, I need a huge amount of\nice to make that drink, and I'm fresh out\nright now.\nBesides, it's a really strong drink. \n\n\nEven if I could make it, I wouldn't sell it\nto a little vai like you.{{1:10:110001CD}}",
+      "tr": "{{3:1:0019}}Meşhur içeceğimiz {{0:3:0200}}Asil Tutku'yu{{0:3:FFFF}}\nmı denemek istiyorsun?\n\nNe yazık ki o içecek için bolca buz\ngerekir ve şu an elimde hiç kalmadı.\n\nÜstelik oldukça sert bir içecektir.\n\n\nYapabilsem bile senin gibi küçük bir\nvai'ye satmam.{{1:10:110001CD}}"
+    },
+    {
+      "label": "0017",
+      "en": "Actually...",
+      "tr": "Aslında..."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_017",
+      "en": "{{3:1:0A00}}What'd you say?\n\n\nPokki's collapsed?\n\n\n{{3:1:0B00}}Hmm. I want to help her out, but I can't\nmake a you-know-what without ice.\n\nThere's ice at the {{0:3:0000}}icehouse{{0:3:FFFF}}, but my legs\naren't in the best shape for hauling ice...{{1:10:160001CD}}",
+      "tr": "{{3:1:0A00}}Ne dedin?\n\n\nPokki mi yığılıp kalmış?\n\n\n{{3:1:0B00}}Hmm. Ona yardım etmek isterim ama\nbuz olmadan o malum içeceği yapamam.\n\n{{0:3:0000}}Buzhane'de{{0:3:FFFF}} buz var ama bacaklarım buz\ntaşıyacak halde değil...{{1:10:160001CD}}"
+    },
+    {
+      "label": "0022",
+      "en": "Should I get it for you?",
+      "tr": "Ben getireyim mi?"
+    },
+    {
+      "label": "Npc_GerudoMilkflost_019",
+      "en": "{{3:1:000B}}Are you serious? You'll get it?\nThat'd be a huge help.\n\nPokki is my best customer, after all.\nI wish I could get the ice myself...\n\nAnyway, the {{0:3:0000}}icehouse{{0:3:FFFF}} is north of town.\n\n\nAnche manages it, but I think if you \nexplain the situation, she'll let you have\nsome ice.\n{{3:1:0B00}}You should know that she heads to bed\nquite early. \n\nIf you plan to go, you'll need to get there\nwhile it's bright out.",
+      "tr": "{{3:1:000B}}Ciddi misin? Sen mi getireceksin?\nBüyük iyilik edersin.\n\nNe de olsa Pokki en iyi müşterimdir.\nKeşke buzu kendim alabilseydim...\n\nNeyse, {{0:3:0000}}buzhane{{0:3:FFFF}} kasabanın kuzeyinde.\n\n\nOranın sorumlusu Anche. Durumu\nanlatırsan biraz buz almana izin\nverecektir.\n{{3:1:0B00}}Yalnız şunu bil, kendisi erkenden\nuyur.\n\nGideceksen hava aydınlıkken oraya\nvarman gerek."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_020",
+      "en": "{{3:1:0004}}Oh, {{5:1}}young lady...\n\n\nCarrying ice all the way through the\ndesert and then all the way to town?\nI can't let that stand.\nIf you bring the ice to the {{0:3:0000}}entrance to\nthe ruins{{0:3:FFFF}}—between town and the\nicehouse—I can take it from there.",
+      "tr": "{{3:1:0004}}Ah, {{5:1}}genç hanım...\n\n\nBuzu bütün çölü aşıp kasabaya kadar\ntaşımana gönlüm razı olmaz.\n\nKasaba ile buzhane arasındaki {{0:3:0000}}harabelerin\ngirişine{{0:3:FFFF}} kadar getirirsen oradan ben\ndevralırım."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_018",
+      "en": "{{3:1:0B00}}I was wondering why I hadn't seen her in\na while. \n\nI had no idea she was in such a dire\nsituation.\n\n{{3:1:0900}}Why'd I have to run out of ice at a time\nlike this?{{1:4:140015000001}}",
+      "tr": "{{3:1:0B00}}Ben de bir süredir neden uğramadı diye\nmerak ediyordum.\n\nBu kadar zor durumda olduğundan\nhaberim yoktu.\n\n{{3:1:0900}}Buzun da tam biteceği zamanı buldu!{{1:4:140015000001}}"
+    },
+    {
+      "label": "0020",
+      "en": "Ice?",
+      "tr": "Buz mu?"
+    },
+    {
+      "label": "0021",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_005",
+      "en": "{{3:1:0B00}}I haven't seen Pokki in a while...{{5:1}}\nShe used to come in and order a {{0:3:0200}}Noble\nPursuit{{0:3:FFFF}} almost every day...\n{{3:1:0000}}Ah, sorry. This has nothing to do with\nyou, little vai.",
+      "tr": "{{3:1:0B00}}Pokki'yi bir süredir görmedim...{{5:1}}\nEskiden neredeyse her gün gelip bir\n{{0:3:0200}}Asil Tutku{{0:3:FFFF}} söylerdi...\n{{3:1:0000}}Ah, kusura bakma. Bunların seninle\nilgisi yok, küçük vai."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_006",
+      "en": "{{3:1:050D}}I was just thinking about how I haven't\nseen Pokki lately...{{5:2}}\n\nShe's such a handful.",
+      "tr": "{{3:1:050D}}Ben de son zamanlarda Pokki'yi hiç\ngörmediğimi düşünüyordum...{{5:2}}\n\nNe baş belasıdır o."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_007",
+      "en": "{{3:1:0000}}The icehouse is located north of\nthe city.\n\nAnche will be on duty there. Just let her\nknow what's going on, and she'll\nprobably part with some ice.\n{{3:1:0B00}}Remember, though... She goes to bed\npretty early.\n\nYou'll have to make sure to get there\nwhile it's bright out.",
+      "tr": "{{3:1:0000}}Buzhane şehrin kuzeyinde yer alıyor.\n\n\nOrada Anche nöbet tutuyordur. Neler\nolduğunu anlatırsan biraz buz vermeye\nrazı olur.\n{{3:1:0B00}}Ama unutma... Erkenden yatar.\n\n\nHava aydınlıkken oraya varmaya\ndikkat et."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_008",
+      "en": "{{3:1:0900}}I'd just found the shrine too...{{5:2}}\n\n\nUgh, my throat...{{5:1}} It's so dry...{{5:2}}\nI can't move a muscle...\n\nIf this really is the end...{{5:2}}\n\n\nI wish I could have one last taste...{{5:1}}\nOne sip...{{5:1}}\n\nOne sip of an ice-cold {{0:3:0000}}Noble Pursuit{{0:3:FFFF}}...",
+      "tr": "{{3:1:0900}}Tapınağı da yeni bulmuştum...{{5:2}}\n\n\nAh, boğazım...{{5:1}} Kupkuru oldu...{{5:2}}\nKılımı bile kıpırdatamıyorum...\n\nEğer sonum gerçekten geldiyse...{{5:2}}\n\n\nKeşke son bir kez tadabilseydim...{{5:1}}\nBir yudum...{{5:1}}\n\nBuz gibi bir {{0:3:0000}}Asil Tutku'dan{{0:3:FFFF}} tek bir yudum..."
+    },
+    {
+      "label": "near00",
+      "en": "I'm done for...",
+      "tr": "Bittim ben..."
+    },
+    {
+      "label": "Npc_GerudoMilkflost_016",
+      "en": "{{3:1:0000}}Thanks to you, I was able to make what\nmight be my best {{0:3:0200}}Noble Pursuit{{0:3:FFFF}} ever.\n\nIf it's not too much to ask, could you\nplease go tell {{0:3:0200}}Pokki{{0:3:FFFF}} that some of the best\nNoble Pursuit is waiting for her here?\nWhat?{{5:0}} Trust me on this!{{5:0}} Knowing her,\nshe'll come sprinting back the moment\nshe hears what you have to say.",
+      "tr": "{{3:1:0000}}Sayende belki de hayatımın en iyi\n{{0:3:0200}}Asil Tutku'sunu{{0:3:FFFF}} hazırladım.\n\nZahmet olmazsa {{0:3:0200}}Pokki'ye{{0:3:FFFF}} gidip en enfes\nAsil Tutku'nun burada onu beklediğini\nsöyler misin?\nNe?{{5:0}} Güven bana!{{5:0}} Onu tanıyorsam,\nsözlerini duyar duymaz koşarak buraya\ngelecektir."
+    },
+    {
+      "label": "Npc_GerudoDesert003_R_001",
+      "en": "{{3:1:0000}}This is an {{0:3:0200}}icehouse{{0:3:FFFF}} used for storing the\nice brought down from the mountains.\n\nSeeing as we live in a desert, it's pretty\nimportant stuff for us Gerudo... {{5:0}}So I\nmanage this place 24 hours a day.",
+      "tr": "{{3:1:0000}}Burası dağlardan getirilen buzların\nsaklandığı {{0:3:0200}}buzhane{{0:3:FFFF}}.\n\nÇölde yaşadığımız için biz Gerudolar\niçin çok değerlidir... {{5:0}}Bu yüzden\nburayı gece gündüz ben idare ederim."
+    },
+    {
+      "label": "Npc_GerudoDesert003_S01_002",
+      "en": "{{3:1:0000}}This is an {{0:3:0200}}icehouse{{0:3:FFFF}} used for storing the\nice brought down from the mountains.\n\nSeeing as we live in a desert, it's pretty\nimportant stuff for us Gerudo... {{5:0}}So I\nguard the icehouse 24 hours a day.{{1:10:110001CD}}",
+      "tr": "{{3:1:0000}}Burası dağlardan getirilen buzların\nsaklandığı {{0:3:0200}}buzhane{{0:3:FFFF}}.\n\nÇölde yaşadığımız için biz Gerudolar\niçin çok değerlidir... {{5:0}}Bu yüzden\nbuzhaneyi gece gündüz ben korurum.{{1:10:110001CD}}"
+    },
+    {
+      "label": "Npc_GerudoDesert003_S01_001",
+      "en": "{{3:1:0B12}}I see... Well, if Furosa wants ice, then\nyou should bring her some.\n\nYou're permitted to take some ice.\n\n\nYou've taken the heat into account,\nright? If you move too slowly, the ice will\nsurely melt.\nFurosa has no use for water...",
+      "tr": "{{3:1:0B12}}Anladım... Furosa buz istiyorsa ona\nbiraz götürmelisin.\n\nBuz almana izin veriyorum.\n\n\nSıcağı hesaba kattın, değil mi?\nAğır davranırsan buz kesinlikle erir.\n\nFurosa'nın suyla işi olmaz..."
+    },
+    {
+      "label": "Npc_GerudoDesert003_S01_101",
+      "en": "{{4:2:10005400680069006E006B005F0030003100}}{{0:2:5000}}...Who are you?\nMy work's...done for the day...\n\nIf you...need something...\ncome back...tomorrow...{{0:2:6400}}",
+      "tr": "{{4:2:10005400680069006E006B005F0030003100}}{{0:2:5000}}...Kimsin sen?\nBugünlük işim... bitti...\n\nBir şey... lazımsa...\nyarın... gel...{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_GerudoDesert003_S01_102",
+      "en": "{{3:1:0000}}My work's done for the day.{{1:10:110001CD}}",
+      "tr": "{{3:1:0000}}Bugünlük işim bitti.{{1:10:110001CD}}"
+    },
+    {
+      "label": "Npc_GerudoDesert003_S01_104",
+      "en": "{{3:1:0012}}Sorry, you're out of luck.\n\n\nI'm exhausted from work.\nLet me get some rest. \n\nCome back later if you need something.",
+      "tr": "{{3:1:0012}}Üzgünüm, şansın yok.\n\n\nİşten yorgun düştüm.\nBırak da biraz dinleneyim.\n\nLazımsa daha sonra gel."
+    },
+    {
+      "label": "Npc_GerudoDesert003_S01_103",
+      "en": "{{3:1:0B12}}Sorry, but I'm done for the day.\n\n\nI know... It's a request from Furosa.\nReally, I'd like to help, but rules are\nrules, and I'm off the clock.",
+      "tr": "{{3:1:0B12}}Üzgünüm ama bugünlük işim bitti.\n\n\nBiliyorum... Furosa'nın ricası.\nYardım etmek isterdim ama kural kuraldır,\nmesaim doldu."
+    },
+    {
+      "label": "Npc_GerudoDesert002_S02_001",
+      "en": "{{3:1:0004}}Be careful!",
+      "tr": "{{3:1:0004}}Dikkatli ol!"
+    },
+    {
+      "label": "Npc_GerudoDesert003_S02_001",
+      "en": "{{3:1:0006}}...You've got to be kidding me.",
+      "tr": "{{3:1:0006}}...Şaka yapıyor olmalısın."
+    },
+    {
+      "label": "Npc_GerudoDesert003_S02_002",
+      "en": "{{3:1:0000}}Ah, I figured as much...\n\n\nEven the Gerudo make mistakes\ntransporting ice, sometimes. Just grab\nanother block and try again.",
+      "tr": "{{3:1:0000}}Ah, tahmin etmiştim...\n\n\nGerudolar bile bazen buz taşırken hata\nyapar. Bir kalıp daha al ve tekrar dene."
+    },
+    {
+      "label": "Npc_GerudoDesert003_S02_101",
+      "en": "{{3:1:0000}}You've walked through the desert...\nYou know how hot it can get. Don't take\nyour time, or the ice will melt.{{1:4:070008000002}}",
+      "tr": "{{3:1:0000}}Çölü yürüyerek geldin... Ne kadar sıcak\nolduğunu biliyorsun. Oyalanma, yoksa\nbuz erir.{{1:4:070008000002}}"
+    },
+    {
+      "label": "0007",
+      "en": "Off I go!",
+      "tr": "Gidiyorum!"
+    },
+    {
+      "label": "0008",
+      "en": "Let me try again...",
+      "tr": "Bir daha deneyeyim..."
+    },
+    {
+      "label": "Npc_GerudoDesert003_S02_102",
+      "en": "{{3:1:0B00}}I can't believe it...\n\n\nOK, I know this is a request from Furosa,\nbut please remember that ice is precious\naround here!",
+      "tr": "{{3:1:0B00}}İnanamıyorum...\n\n\nTamam, Furosa'nın ricası olduğunu\nbiliyorum ama buralarda buzun çok\nkıymetli olduğunu unutma!"
+    },
+    {
+      "label": "Npc_oasis025_S02_001",
+      "en": "{{3:1:0000}}I'm sorry, but could you bring the ice\nhere to me?",
+      "tr": "{{3:1:0000}}Kusura bakma ama buzu bana buraya\ngetirebilir misin?"
+    },
+    {
+      "label": "Npc_oasis025_S02_002",
+      "en": "{{4:1:14CD}}Heeey! {{5:1}}Over here!{{5:0}} This way!{{5:0}}\nBring the ice over here!",
+      "tr": "{{4:1:14CD}}Heyyy! {{5:1}}Buradayım!{{5:0}} Bu tarafa!{{5:0}}\nBuzu buraya getir!"
+    },
+    {
+      "label": "Npc_oasis025_S02_104",
+      "en": "{{3:1:0019}}Looks like the ice is in good shape.\nSarqso.\n\nWith this, I'll be able to make the\nultimate {{0:3:0200}}Noble Pursuit{{0:3:FFFF}}.\n\nSorry, but could you please let {{0:3:0200}}Pokki{{0:3:FFFF}} \nknow? Tell her that I made the best one\never and I've got it waiting for her...\n{{4:1:00CD}}Knowing her, she'll probably come\nrunning when she hears that there's an\namazing drink with her name on it.",
+      "tr": "{{3:1:0019}}Buz gayet iyi durumda görünüyor.\nSarqso.\n\nBununla eşsiz bir {{0:3:0200}}Asil Tutku{{0:3:FFFF}}\nhazırlayabileceğim.\n\nZahmet olacak ama {{0:3:0200}}Pokki'ye{{0:3:FFFF}} haber verir\nmisin? En iyisini yaptığımı ve onu\nbeklediğini söyle...\n{{4:1:00CD}}Onu tanıyorsam, adına harika bir içecek\nhazırlandığını duyduğu an koşarak gelir."
+    },
+    {
+      "label": "Npc_oasis025_S02_105",
+      "en": "{{3:1:0006}}Hm?{{5:1}} You're...{{5:1}}\nWell, whatever...{{5:0}} I don't care who you\nare, as long as I get my ice.{{5:2}}",
+      "tr": "{{3:1:0006}}Hm?{{5:1}} Sen...{{5:1}}\nNeyse, boş ver...{{5:0}} Buzumu aldığım sürece\nkim olduğun umurumda değil.{{5:2}}"
+    },
+    {
+      "label": "Npc_oasis025_S02_101",
+      "en": "{{3:1:0019}}Whoa. No doubt about it, that's\ndefinitely ice {{0:3:0000}}from the icehouse{{0:3:FFFF}}. \n\nI'll be able to make a {{0:3:0200}}Noble Pursuit{{0:3:FFFF}} with\nthis. It may be the best I've ever made...\n\nI've got one more favor to ask.{{5:0}} Could you\ngo and let {{0:3:0200}}Pokki{{0:3:FFFF}} know? Just tell her the\nbest drink ever is waiting for her...\n{{4:1:00CD}}What? {{5:1}}No, of course this will work.\nKnowing her, if she hears a delicious\ndrink is waiting, she'll come running.",
+      "tr": "{{3:1:0019}}Vay be. Şüphe yok, bu kesinlikle\n{{0:3:0000}}buzhaneden gelen{{0:3:FFFF}} buz.\n\nBununla bir {{0:3:0200}}Asil Tutku{{0:3:FFFF}} yapabileceğim.\nBelki de şimdiye dek yaptığım en iyisi...\n\nSenden bir ricam daha var.{{5:0}} Gidip {{0:3:0200}}Pokki'ye{{0:3:FFFF}}\nhaber verir misin? En güzel içeceğin onu\nbeklediğini söyle...\n{{4:1:00CD}}Ne? {{5:1}}Hayır, elbette işe yarar.\nOnu tanıyorsam, leziz bir içeceğin\nbeklediğini duyunca koşarak gelir."
+    },
+    {
+      "label": "Npc_oasis025_S02_201",
+      "en": "{{3:1:0000}}It looks like the ice isn't here yet...{{5:2}}\n\n\nIf you ask Anche, she'd probably let you\nhave some ice. Sorry to ask you again, \nbut could you do this for me?",
+      "tr": "{{3:1:0000}}Görünüşe göre buz hala gelmemiş...{{5:2}}\n\n\nAnche'ye sorarsan biraz buz verecektir.\nTekrar rica ettiğim için kusura bakma,\nbunu benim için yapar mısın?"
+    },
+    {
+      "label": "Npc_GerudoDesert003_F_001",
+      "en": "So you were able to get the ice all the\nway to Furosa? Excellent.\n\nThat reminds me... It's been so long\nsince I've had a {{0:3:0200}}Noble Pursuit{{0:3:FFFF}} like\nFurosa makes...",
+      "tr": "Demek buzu Furosa'ya kadar ulaştırmayı\nbaşardın? Harika.\n\nAklıma geldi de... Furosa'nın elinden\nçıkma bir {{0:3:0200}}Asil Tutku{{0:3:FFFF}} içmeyeli çok uzun\nzaman oldu..."
+    },
+    {
+      "label": "Npc_GerudoDesert002_F_001",
+      "en": "{{3:1:0902}}I can't take it anymore...\n\n\nI'm going to rot here...{{1:10:110001CD}}",
+      "tr": "{{3:1:0902}}Artık dayanamıyorum...\n\n\nBurada çürüyüp gideceğim...{{1:10:110001CD}}"
+    },
+    {
+      "label": "Npc_GerudoDesert002_F_002",
+      "en": "{{3:1:0000}}Huh?",
+      "tr": "{{3:1:0000}}Ha?"
+    },
+    {
+      "label": "Npc_GerudoDesert002_F_003",
+      "en": "{{3:1:0014}}Did you say \"best {{0:3:0200}}Noble Pursuit {{0:3:FFFF}}ever\"?\n\n\nPfft, I am GONE!",
+      "tr": "{{3:1:0014}}\"Şimdiye kadarki en iyi {{0:3:0200}}Asil Tutku{{0:3:FFFF}}\"\nmı dedin?\n\nPeh, ben KAÇTIM!"
+    },
+    {
+      "label": "near01",
+      "en": "Over here...",
+      "tr": "Buradayım..."
+    }
+  ]
+}

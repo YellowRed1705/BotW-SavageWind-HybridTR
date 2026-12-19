@@ -1,0 +1,30 @@
+{
+  "file": "EventFlowMsg/Npc_GerudoDesert002.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0004}}I ask you, Furosa, is there anything\nbetter than a taste of {{0:3:0200}}Noble Pursuit{{0:3:FFFF}}?",
+      "tr": "{{3:1:0004}}Sorarım sana Furosa, {{0:3:0200}}Asil Tutku'nun{{0:3:FFFF}}\ntadından daha güzel bir şey var mı?"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0019}}You were at death's door and you ran\nall the way here for that! Good grief... \nYou're in incredible shape...\nDoes that mean you don't plan to\ninvestigate that shrine anymore?",
+      "tr": "{{3:1:0019}}Ölümün eşiğindeydin ve bunun için ta\nburaya kadar koştun! Pes doğrusu...\nMüthiş formdasın...\nBu artık o tapınağı incelemeyi\ndüşünmediğin anlamına mı geliyor?"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0900}}Definitely. I never dreamed that kind of\nwork would be so dull...",
+      "tr": "{{3:1:0900}}Kesinlikle. O işin bu kadar sıkıcı\nolacağını hayal bile edemezdim..."
+    },
+    {
+      "label": "Talk_04",
+      "en": "{{3:1:0002}}I'm not surprised you found it dull.\nThat sort of thing isn't really \"you.\"",
+      "tr": "{{3:1:0002}}Sıkıcı bulmana şaşırmadım.\nO tarz işler pek \"senlik\" değil."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0004}}Yeah, you know what really is \"me\"?\nDrinking.",
+      "tr": "{{3:1:0004}}Evet, neyin tam \"benlik\" olduğunu\nbiliyor musun? İçmek."
+    }
+  ]
+}

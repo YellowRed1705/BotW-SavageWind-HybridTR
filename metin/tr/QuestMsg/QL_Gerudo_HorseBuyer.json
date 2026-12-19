@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_Gerudo_HorseBuyer.msbt",
+  "entries": [
+    {
+      "label": "QL_Gerudo_HorseBuyer_Name",
+      "en": "Good-Sized Horse",
+      "tr": "Uygun Boyutta Bir At"
+    },
+    {
+      "label": "QL_Gerudo_HorseBuyer_Desc",
+      "en": "You ran into a traveler named Zyle on a road in\nthe Gerudo region—he's in trouble after losing\nhis horse on his journey.\n\nHe says he'll give you {{0:3:0000}}300 rupees {{0:3:FFFF}}if you bring\nhim a horse...but it has to be{{0:3:0000}} appropriately\nsized {{0:3:FFFF}}for Zyle's body frame.",
+      "tr": "Gerudo bölgesinde bir yolda Zyle adlı bir\ngezginle karşılaştın; yolculuğu sırasında atını\nkaybettiği için zor durumda kalmış.\n\nOna bir at getirirsen {{0:3:0000}}300 rupi{{0:3:FFFF}} vereceğini\nsöylüyor... ancak atın Zyle'ın yapısına {{0:3:0000}}uygun\nboyutta{{0:3:FFFF}} olması şart."
+    },
+    {
+      "label": "QL_Gerudo_HorseBuyer_Finish",
+      "en": "Zyle lost his horse during his travels and he\nseems to have approved of the one that you\ngave him to replace it.\n\nYou gave the horse to him for {{0:3:0000}}300 rupees{{0:3:FFFF}}.",
+      "tr": "Yolculuğu sırasında atını kaybeden Zyle,\nyerine getirdiğin atı beğenmiş görünüyor.\n\nAtı ona {{0:3:0000}}300 rupi{{0:3:FFFF}} karşılığında sattın."
+    }
+  ]
+}

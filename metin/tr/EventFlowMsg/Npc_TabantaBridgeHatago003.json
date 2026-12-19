@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_TabantaBridgeHatago003.msbt",
+  "entries": [
+    {
+      "label": "talk001",
+      "en": "{{3:1:0000}}Mr. Goat, Mr. Goat! \nEat that grass, eat that grass!\n\nFill up on that go-go grass,\nand then dash super go-go fast!\n\nGet it in your guts! And run like nuts!\nWith a healthy! Heaping! Helping!",
+      "tr": "{{3:1:0000}}Keçi Amca, Keçi Amca!\nYe şu otu, ye şu otu!\n\nMideni doldur o hızlı otla,\nsonra da koş rüzgar gibi hızla!\n\nAt midene, fırlayıver deli gibi!\nKocaman! Dopdolu! Şifalı bir öğün!"
+    },
+    {
+      "label": "talk010",
+      "en": "{{3:1:0000}}Car-go! Car-go! Helping out!\n\n\nHey, mister. Do you put your cargo in\nyour pouch?\n\nDidja hear the rumor about how the\nforest people can give you a bigger\ninventory? Didja?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Yükler! Yükler! Yardım ediyorum!\n\n\nHey, abi. Eşyalarını çantana mı\nkoyuyorsun?\n\nOrman halkının çantanı büyütebildiğine\ndair söylentiyi duydun mu? Duydun mu?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I did hear that.",
+      "tr": "Evet, duydum."
+    },
+    {
+      "label": "0001",
+      "en": "I hadn't heard that.",
+      "tr": "Duymamıştım."
+    },
+    {
+      "label": "talk011",
+      "en": "{{3:1:0700}}You heard?! Yaaaay!\nNow we're friends!\nNow we're friends!\nI hear you can collect things the forest\nchildren drop! What do you think their\ndroppings look like?",
+      "tr": "{{3:1:0700}}Duydun mu?! Yaşasııın!\nArtık arkadaşız!\nArtık arkadaşız!\nOrman çocuklarının düşürdüğü şeyleri\ntoplayabiliyormuşsun! Sence bıraktıkları\nşeyler neye benziyordur?"
+    },
+    {
+      "label": "talk012",
+      "en": "{{3:1:0A00}}You haven't heard?! I heard about it from\na fairy!\n\n{{3:1:0000}}He said, \"If you're nice to a really big\nforest kid, he'll make your inventory\nbigger!\"\nI don't know what an inventory is, but\nbigger is always better if you ask me!",
+      "tr": "{{3:1:0A00}}Duymadın mı?! Ben bir periden duydum!\n\n\n{{3:1:0000}}Dedi ki: \"Kocaman bir orman çocuğuna\niyi davranırsan çantanı büyütür!\"\n\nÇanta büyütmek nasıl oluyor bilmem\nama bence büyük olan her zaman daha\niyidir!"
+    },
+    {
+      "label": "talk013",
+      "en": "{{3:1:0000}}Car-go! Car-go! Helping out!\n\n\nI wonder if the big forest kid ever leaves\nthe forest...",
+      "tr": "{{3:1:0000}}Yükler! Yükler! Yardım ediyorum!\n\n\nAcaba o kocaman orman çocuğu ormandan\nhiç çıkıyor mudur..."
+    },
+    {
+      "label": "talk020",
+      "en": "{{3:1:0100}}♪Horsey!{{5:0}} Horsey!{{5:1}} I'll make you a BED!♪{{5:2}}\n♪Horsey!{{5:0}} Horsey!{{5:1}} Rest your head!♪\n\nI heard that song from some guy who\ncame by here riding a REALLY \ncool-looking horse!{{1:10:020001CD}}",
+      "tr": "{{3:1:0100}}♪Atçık!{{5:0}} Atçık!{{5:1}} YATAK yapayım sana!♪{{5:2}}\n♪Atçık!{{5:0}} Atçık!{{5:1}} Başını yasla!♪\n\nBu şarkıyı ÇOK havalı bir atla buradan\ngeçen bir adamdan duydum!{{1:10:020001CD}}"
+    },
+    {
+      "label": "talk021",
+      "en": "{{3:1:0100}}He also said that there's a small secret\ntunnel just west of the castle entrance.\n\n{{3:1:0001}}And that if you go through that tunnel,\nyou can get INSIDE the castle!{{5:1}}\n\nBut the man also said not to go near\nthe castle because it's dangerous.\n\nThat goes for you too, mister!",
+      "tr": "{{3:1:0100}}Bir de dedi ki, kale girişinin hemen\nbatısında küçük gizli bir tünel varmış.\n\n{{3:1:0001}}O tünelden geçersen kalenin İÇİNE\ngirebiliyormuşsun!{{5:1}}\n\nAma adam tehlikeli olduğu için kaleye\nyaklaşmamamı da söyledi.\n\nBu senin için de geçerli abi!"
+    },
+    {
+      "label": "talk022",
+      "en": "{{3:1:0100}}♪Horsey!{{5:0}} Horsey!{{5:1}} I'll make you a BED!♪{{5:2}}\n♪Horsey!{{5:0}} Horsey!{{5:1}} Rest your head!♪\n\n{{3:1:0000}}I heard there's a small tunnel west of the\ncastle entrance.{{5:1}}\n\nBut no matter how fast your horse is,\nyou shouldn't go there because it's too\ndangerous!",
+      "tr": "{{3:1:0100}}♪Atçık!{{5:0}} Atçık!{{5:1}} YATAK yapayım sana!♪{{5:2}}\n♪Atçık!{{5:0}} Atçık!{{5:1}} Başını yasla!♪\n\n{{3:1:0000}}Kale girişinin batısında küçük bir\ntünel olduğunu duydum.{{5:1}}\n\nAma atın ne kadar hızlı olursa olsun\noraya gitmemelisin, çok tehlikeli!"
+    },
+    {
+      "label": "0002",
+      "en": "That's nice.",
+      "tr": "Ne güzelmiş."
+    },
+    {
+      "label": "talk100",
+      "en": "{{3:1:0000}}Rain, rain, drippity drip...\nI should bring Mr. Goat inside too.",
+      "tr": "{{3:1:0000}}Yağmur, yağmur, şıpır şıpır...\nKeçi Amca'yı da içeri alsam iyi olur."
+    },
+    {
+      "label": "talk200",
+      "en": "{{4:1:1FCD}}{{0:2:5000}}Mmm... Mmm...{{0:2:6400}}",
+      "tr": "{{4:1:1FCD}}{{0:2:5000}}Mmm... Mmm...{{0:2:6400}}"
+    },
+    {
+      "label": "talk201",
+      "en": "{{0:2:5000}}{{3:1:0000}}I helped out...\nI...I'm sleepy...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}Yardım ettim...\nÇok... uykum geldi...{{0:2:6400}}"
+    },
+    {
+      "label": "near001",
+      "en": "♪Poopy poop pooooop!♪",
+      "tr": "♪Kaka da kakaaaa!♪"
+    }
+  ]
+}

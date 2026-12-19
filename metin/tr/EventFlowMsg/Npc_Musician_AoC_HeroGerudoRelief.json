@@ -1,0 +1,35 @@
+{
+  "file": "EventFlowMsg/Npc_Musician_AoC_HeroGerudoRelief.msbt",
+  "entries": [
+    {
+      "label": "Challenge000",
+      "en": "{{3:1:0700}}Ah, we meet again!{{5:0}}\nI trust you're doing well?",
+      "tr": "{{3:1:0700}}Ah, yine karşılaştık!{{5:0}}\nUmarım iyisindir?"
+    },
+    {
+      "label": "TerrorFire",
+      "en": "{{4:1:14CD}}Yikes!",
+      "tr": "{{4:1:14CD}}Aman!"
+    },
+    {
+      "label": "TerrorSword",
+      "en": "Stop this madness!",
+      "tr": "Bu deliliğe son ver!"
+    },
+    {
+      "label": "TerrorArrow",
+      "en": "Please don't do that!",
+      "tr": "Lütfen yapma!"
+    },
+    {
+      "label": "TerrorExplosion",
+      "en": "WAAAH!",
+      "tr": "VAAAH!"
+    },
+    {
+      "label": "TerrorHorse",
+      "en": "Whoa there!",
+      "tr": "Yavaş ol!"
+    }
+  ]
+}

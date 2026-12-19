@@ -1,0 +1,230 @@
+{
+  "file": "EventFlowMsg/Npc_SmallOasis009.msbt",
+  "entries": [
+    {
+      "label": "Talk_01",
+      "en": "{{3:1:0000}}Good...day...\n\n\nHeh, that's how you say it where you're\nfrom, isn't it?\n\nHere, we say \"sav'aaq.\"{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}İyi... günler...\n\n\nHeh, sizin orada böyle deniyor,\ndeğil mi?\n\nBiz burada \"sav'aaq\" deriz.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_10",
+      "en": "{{3:1:0000}}Good...evening...\n\n\nHeh, that's how you say it where you're\nfrom, isn't it?\n\nHere, we say \"sav'saaba.\"{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}İyi... akşamlar...\n\n\nHeh, sizin orada böyle deniyor,\ndeğil mi?\n\nBiz burada \"sav'saaba\" deriz.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_15",
+      "en": "{{3:1:0000}}Good...morning...\n\n\nHeh, that's how you say it where you're\nfrom, isn't it?\n\nHere, we say \"sav'otta.\"{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Gün... aydın...\n\n\nHeh, sizin orada böyle deniyor,\ndeğil mi?\n\nBiz burada \"sav'otta\" deriz.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_17",
+      "en": "{{3:1:0000}}Well...come...\n\n\nDid I get that right? Isn't that how you\nsay it where you're from?\n\nHere, we say \"vasaaq.\"{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Hoş... geldin...\n\n\nDoğru söyledim mi? Sizin orada böyle\ndenmiyor mu?\n\nBiz burada \"vasaaq\" deriz.{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_22",
+      "en": "{{3:1:0000}}Thank...you...for...shopping...\n\n\nThat's how they say it where you're\nfrom, right?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Alış... veriş... için... teşekkürler...\n\n\nSizin orada böyle diyorlar, değil mi?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Talk_02",
+      "en": "{{3:1:0004}}Come back anytime!",
+      "tr": "{{3:1:0004}}İstediğin zaman yine gel!"
+    },
+    {
+      "label": "Talk_03",
+      "en": "{{3:1:0004}}My little sister runs a butcher shop over\nin {{0:3:0200}}Gerudo Town{{0:3:FFFF}}.\n\nShe's traveled all over, so she knows\nyour language pretty well. You should\nstop by and...\n{{3:1:0B0C}}Oh, of course. You're a voe, so you\nwon't even be able to get past the front\ngates...",
+      "tr": "{{3:1:0004}}Küçük kız kardeşim {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}}\nkasap dükkanı işletiyor.\n\nHer yeri gezdiği için sizin dilinizi\nepey iyi bilir. Uğrayıp bir...\n\n{{3:1:0B0C}}Ah, tabii ya. Sen bir voe'sun, ön\nkapılardan bile geçemezsin..."
+    },
+    {
+      "label": "Talk_09",
+      "en": "{{3:1:0004}}My kid sister runs a butcher shop over in\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}.\n\nShe's traveled all over, so she knows\nyour language pretty well.\n\nShe's pretty cute too, so if you stop by\n{{0:3:0200}}Gerudo Town{{0:3:FFFF}}, you should say hello to\nher, at least.",
+      "tr": "{{3:1:0004}}Küçük kız kardeşim {{0:3:0200}}Gerudo Kasabası'nda{{0:3:FFFF}}\nkasap dükkanı işletiyor.\n\nHer yeri gezdiği için sizin dilinizi\nepey iyi bilir.\n\nÇok da şirindir, {{0:3:0200}}Gerudo Kasabası'na{{0:3:FFFF}}\nuğrarsan en azından ona bir selam ver."
+    },
+    {
+      "label": "Talk_05",
+      "en": "{{3:1:0004}}Oh, sure thing.",
+      "tr": "{{3:1:0004}}Ah, elbette."
+    },
+    {
+      "label": "Talk_06",
+      "en": "{{3:1:0004}}And now I'm all sold out...\nGuess I'll have to go hunting again.",
+      "tr": "{{3:1:0004}}Ve şimdi her şeyim tükendi...\nYine ava çıkmam gerekecek."
+    },
+    {
+      "label": "Talk_07",
+      "en": "{{3:1:0700}}Thanks...boss...\n\n\nHehe, that's how they say it where\nyou're from, right?",
+      "tr": "{{3:1:0700}}Sağ ol... patron...\n\n\nHehe, sizin orada böyle deniyor,\ndeğil mi?"
+    },
+    {
+      "label": "Talk_18",
+      "en": "{{3:1:0700}}Sarqso! Eat it and regain your strength!",
+      "tr": "{{3:1:0700}}Sarqso! Ye de gücünü topla!"
+    },
+    {
+      "label": "Talk_19",
+      "en": "{{3:1:0709}}Thank...you! Sarqso!",
+      "tr": "{{3:1:0709}}Teşekkür... ler! Sarqso!"
+    },
+    {
+      "label": "Talk_08",
+      "en": "{{3:1:0006}}You want to know if I've seen a\nsuspicious-looking male merchant?\n\n{{3:1:0510}}Suspicious, huh...{{5:1}}\nHmmmm...{{5:2}}\n\n{{3:1:000C}}Ahh, I dunno. It's hard to say. I spend all\nmy time right here, and I don't know how\nI'd tell if someone was a merchant...\nAnyway, there are Hylian merchants here,\ntoo. Why don't you go ask one of them?{{1:4:050001000001}}",
+      "tr": "{{3:1:0006}}Şüpheli görünen erkek bir tüccar görüp\ngörmediğimi mi soruyorsun?\n\n{{3:1:0510}}Şüpheli ha...{{5:1}}\nHmmmm...{{5:2}}\n\n{{3:1:000C}}Ah, bilmiyorum. Söylemesi zor. Bütün\nvaktimi tam burada geçiriyorum, birinin\ntüccar olduğunu nasıl anlarım ki...\nNeyse, burada Hylian tüccarlar da var.\nOnlardan birine sorsana?{{1:4:050001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I have things to sell!",
+      "tr": "Satacak şeylerim var!"
+    },
+    {
+      "label": "0001",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0005",
+      "en": "Then...buy my stuff!",
+      "tr": "O zaman... eşyalarımı al!"
+    },
+    {
+      "label": "Near001",
+      "en": "{{4:1:01CD}}All this stuff is fresh!",
+      "tr": "{{4:1:01CD}}Hepsi taptaze!"
+    },
+    {
+      "label": "Near002",
+      "en": "Those clothes suit you.",
+      "tr": "O kıyafetler sana yakışmış."
+    },
+    {
+      "label": "Com_Talk_00",
+      "en": "{{4:3}}So what do you want to sell me?",
+      "tr": "{{4:3}}Ee, bana ne satmak istiyorsun?"
+    },
+    {
+      "label": "Com_Talk_01",
+      "en": "Hmm... I could give you {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}{{1:4:7C157D150001}}.",
+      "tr": "Hmm... Sana {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} verebilirim.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_02",
+      "en": "{{4:1:07CD}}Sarqso! Is that all?",
+      "tr": "{{4:1:07CD}}Sarqso! Hepsi bu kadar mı?"
+    },
+    {
+      "label": "Com_Talk_04",
+      "en": "{{4:1:02CD}}Oh, yeah, no need to rush...",
+      "tr": "{{4:1:02CD}}Ah, evet, aceleye gerek yok..."
+    },
+    {
+      "label": "Com_Talk_05",
+      "en": "I'll buy anything!",
+      "tr": "Her şeyi alırım!"
+    },
+    {
+      "label": "Com_Talk_13",
+      "en": "How many do you want to sell me?{{1:5:7C1584157F150002}}",
+      "tr": "Bana kaç tane satmak istiyorsun?{{1:5:7C1584157F150002}}"
+    },
+    {
+      "label": "Com_Talk_14",
+      "en": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}All right, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them? That comes to...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees {{0:3:FFFF}}altogether.{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}{{3:1:0000}}{{0:3:FFFF}}Pekala, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane mi? Toplam...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} ediyor.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_15",
+      "en": "{{4:1:11CD}}What even is that?\nI'm sorry... I have a policy forbidding\nbuying things I don't understand.",
+      "tr": "{{4:1:11CD}}Bu da ne böyle?\nÜzgünüm... Ne olduğunu anlamadığım\nşeyleri almama prensibim var."
+    },
+    {
+      "label": "Com_Talk_16",
+      "en": "{{4:1:11CD}}What, you want me to take that\nright off of you? Take it off yourself\nbefore selling it to me!",
+      "tr": "{{4:1:11CD}}Ne, bunu üstünden benim çıkarmamı\nmı bekliyorsun? Bana satmadan önce\nkendin çıkar!"
+    },
+    {
+      "label": "Com_Talk_33",
+      "en": "One?{{5:0}} That'll be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}.{{1:4:7C157D150001}}",
+      "tr": "Bir tane mi?{{5:0}} {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} eder.{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_50",
+      "en": "That{{0:3:0200}} {{0:3:FFFF}}will be {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}}...{{1:4:7C157D150001}}",
+      "tr": "{{0:3:0200}}Bunun{{0:3:FFFF}} fiyatı {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}}...{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "Com_Talk_53",
+      "en": "{{4:1:02CD}}No need to make any hasty decisions.",
+      "tr": "{{4:1:02CD}}Acele karar vermeye gerek yok."
+    },
+    {
+      "label": "Com_Talk_02b",
+      "en": "{{4:1:09CD}}Thank...you... Hehe, that's how they\nsay it where you're from, right?",
+      "tr": "{{4:1:09CD}}Teşekkür... ler... Hehe, sizin orada\nböyle diyorlar, değil mi?"
+    },
+    {
+      "label": "Com_Talk_02c",
+      "en": "{{4:1:07CD}}Sarqso. Good, good.",
+      "tr": "{{4:1:07CD}}Sarqso. Güzel, güzel."
+    },
+    {
+      "label": "Com_Talk_02d",
+      "en": "{{4:1:09CD}}Nice, nice. Sarqso.",
+      "tr": "{{4:1:09CD}}Harika, harika. Sarqso."
+    },
+    {
+      "label": "Com_Talk_05b",
+      "en": "If there's anything you want to sell,\ndon't hesitate to talk to me!",
+      "tr": "Satmak istediğin bir şey varsa bana\nsöylemekten çekinme!"
+    },
+    {
+      "label": "Com_Talk_05c",
+      "en": "I'll buy as much as you've got!",
+      "tr": "Elinde ne kadar varsa alırım!"
+    },
+    {
+      "label": "Com_Talk_05d",
+      "en": "That can't be all, right? Sold, sold!",
+      "tr": "Hepsi bu kadar olamaz, değil mi?\nSattım gitti!"
+    },
+    {
+      "label": "Com_Talk_35",
+      "en": "So then, {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} of them...\nYou'd agree that {{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupees{{0:3:FFFF}} is a fair\nprice, yes?{{1:4:7C157D150001}}",
+      "tr": "Yani {{2:15:2200530068006F0070005F00540072006100640065004900740065006D004E0075006D000000}} tane...\n{{0:3:0000}}{{2:18:1C00530068006F00700054007200610064006500500072006900630065000000}} rupi{{0:3:FFFF}} adil bir fiyat, değil mi?{{1:4:7C157D150001}}"
+    },
+    {
+      "label": "5500",
+      "en": "OK.",
+      "tr": "Tamam."
+    },
+    {
+      "label": "5501",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5503",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "5507",
+      "en": "I'll take 'em all!",
+      "tr": "Hepsini alıyorum!"
+    },
+    {
+      "label": "5508",
+      "en": "All of them.",
+      "tr": "Hepsi."
+    },
+    {
+      "label": "Talk_12",
+      "en": "{{4:1:0CCD}}You're getting in the way.",
+      "tr": "{{4:1:0CCD}}Yolumu kapatıyorsun."
+    },
+    {
+      "label": "Talk_21",
+      "en": "I need to go hunting...",
+      "tr": "Ava çıkmam lazım..."
+    }
+  ]
+}

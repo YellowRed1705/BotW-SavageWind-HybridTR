@@ -1,0 +1,25 @@
+{
+  "file": "EventFlowMsg/TwnObj_Village_SheikerBook_A_01.msbt",
+  "entries": [
+    {
+      "label": "BookFirst",
+      "en": "{{1:2}}Rumor Mill: Volume 1{{1:4:000001000001}}",
+      "tr": "{{1:2}}Söylenti Dergisi: Cilt 1{{1:4:000001000001}}"
+    },
+    {
+      "label": "Book00",
+      "en": "{{1:2}}Who loves gossip more than a solid\nthree meals a day? Traysi, of course!\nAnd anyone else reading this, I'm sure!\nToday's top gossip spot is...\n\n\n{{0:2:7D00}}The Lover's Pond!{{0:2:6400}}\n\n\nLegend says that those who find this\npond are sure to also find their true love!\nSounds worthwhile to me!\nTraysi's Recommendation: ★★★★★",
+      "tr": "{{1:2}}Dedikoduyu günde üç öğün sağlam\nyemekten bile çok seven kimdir? Tabii ki\nTraysi! Eminim okuyan herkes de öyledir!\nBugünün bir numaralı dedikodu mekanı...\n\n\n{{0:2:7D00}}Aşıklar Göleti!{{0:2:6400}}\n\n\nEfsaneye göre bu göleti bulanlar gerçek\naşklarını da mutlaka bulurmuş!\nBana kalırsa denemeye değer!\nTraysi'nin Tavsiyesi: ★★★★★"
+    },
+    {
+      "label": "0000",
+      "en": "Read.",
+      "tr": "Oku."
+    },
+    {
+      "label": "0001",
+      "en": "Don't read.",
+      "tr": "Okuma."
+    }
+  ]
+}

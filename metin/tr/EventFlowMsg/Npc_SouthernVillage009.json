@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage009.msbt",
+  "entries": [
+    {
+      "label": "talk00",
+      "en": "{{3:1:011A}}I'm gonna go have dinner!{{5:1}}\nI have to hurry back home!",
+      "tr": "{{3:1:011A}}Akşam yemeği yemeye gidiyorum!{{5:1}}\nAcele edip eve dönmeliyim!"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0100}}Mom's home cooking is the best!",
+      "tr": "{{3:1:0100}}Annemin ev yemekleri gibisi yok!"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0021}}Zzz...",
+      "tr": "{{3:1:0021}}Zzz..."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0022}}I'm going to sleep!{{5:1}}\nGood night!",
+      "tr": "{{3:1:0022}}Uyumaya gidiyorum!{{5:1}}\nİyi geceler!"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0000}}Have you heard?{{5:1}} There's this really\ninteresting spot at {{0:3:0200}}Palmorae Beach{{0:3:FFFF}}.\n\nI went there with Garini before, and it\nwas so exciting!\n\nHe said they were {{0:3:0000}}ruins {{0:3:FFFF}}or something.{{5:1}}\nHey, mister, are you interested in old\nstuff like that?{{1:4:000001000001}}",
+      "tr": "{{3:1:0000}}Duydun mu?{{5:1}} {{0:3:0200}}Palmorae Kumsalı'nda{{0:3:FFFF}}\ngerçekten çok ilginç bir yer var.\n\nDaha önce Garini ile oraya gitmiştim,\nçok heyecan vericiydi!\n\nOrasının {{0:3:0000}}harabe{{0:3:FFFF}} mi ne olduğunu söyledi.{{5:1}}\nHey abi, öyle eski şeylere ilgin var mı?{{1:4:000001000001}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0600}}We're not there yet!",
+      "tr": "{{3:1:0600}}Daha varmadık!"
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0709}}We made it!",
+      "tr": "{{3:1:0709}}İşte geldik!"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Those are the {{0:3:0000}}ruins{{0:3:FFFF}}!",
+      "tr": "{{3:1:0000}}İşte {{0:3:0000}}harabeler{{0:3:FFFF}} şurada!"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0004}}See ya!",
+      "tr": "{{3:1:0004}}Görüşürüz!"
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}We're almost there.\nFollow me!",
+      "tr": "{{3:1:0000}}Neredeyse geldik.\nBeni takip et!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0700}}Then I'll take you there!{{5:1}}\nFollow me!",
+      "tr": "{{3:1:0700}}O zaman seni oraya götüreyim!{{5:1}}\nBeni takip et!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0900}}Whaa, really?{{5:1}} That's too bad.",
+      "tr": "{{3:1:0900}}Yaaa, gerçekten mi?{{5:1}} Çok yazık."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}Tell Garini I said hi!",
+      "tr": "{{3:1:0000}}Garini'ye benden selam söyle!"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0000}}How were the {{0:3:0000}}ruins{{0:3:FFFF}}?{{5:0}} Were they\nexciting?",
+      "tr": "{{3:1:0000}}{{0:3:0000}}Harabeler{{0:3:FFFF}} nasıldı?{{5:0}} Heyecan verici\nmiydi?"
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0100}}Rain, rain...{{5:1}} I love to run and jump and\nplay in the rain...",
+      "tr": "{{3:1:0100}}Yağmur, yağmur...{{5:1}} Yağmurda koşup\nzıplamaya ve oynamaya bayılıyorum..."
+    },
+    {
+      "label": "0000",
+      "en": "I am!",
+      "tr": "İlgim var!"
+    },
+    {
+      "label": "0001",
+      "en": "Eh. Not really.",
+      "tr": "Eh, pek sayılmaz."
+    },
+    {
+      "label": "Near00",
+      "en": "It's rainy!",
+      "tr": "Yağmur yağıyor!"
+    },
+    {
+      "label": "Near01",
+      "en": "*yawn*",
+      "tr": "*esner*"
+    },
+    {
+      "label": "Near03",
+      "en": "This way! This way!",
+      "tr": "Bu taraftan! Bu taraftan!"
+    },
+    {
+      "label": "Near04",
+      "en": "Zzz...",
+      "tr": "Zzz..."
+    },
+    {
+      "label": "Near06",
+      "en": "Food. Foooood...",
+      "tr": "Yemek. Yemeeeek..."
+    }
+  ]
+}

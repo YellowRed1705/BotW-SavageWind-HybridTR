@@ -1,0 +1,25 @@
+{
+  "file": "QuestMsg/QL_UMiiMini_GiveCake.msbt",
+  "entries": [
+    {
+      "label": "QL_UMiiMini_GiveCake_Name",
+      "en": "A Parent's Love",
+      "tr": "Anne Baba Sevgisi"
+    },
+    {
+      "label": "QL_UMiiMini_GiveCake_Desc",
+      "en": "You overheard a fight between Hagie and Ruli,\nhusband and wife. Their daughter Hunnie is sick\nand won't get better if she doesn't eat. But the\nthing is, the only food she has an appetite for is\ncake, and finding a particular cake to please her\nhas proven nearly impossible. Ruli is at her wit's\nend, ready to even trade her soul to a {{0:3:0000}}monster{{0:3:FFFF}}\nif it means finding a cake her daughter will eat.\n\nWhere are you going to find a suitable {{0:3:0000}}cake{{0:3:FFFF}}?",
+      "tr": "Karı koca Hagie ile Ruli'nin kavgasına kulak\nmisafiri oldun. Kızları Hunnie hasta ve yemek\nyemezse iyileşmeyecek. Ama tek derdi pasta;\nonu memnun edecek doğru pastayı bulmak ise\nneredeyse imkansız. Ruli çaresizlikten,\nkızının yiyeceği bir pasta bulmak uğruna\nruhunu bir {{0:3:0000}}canavara{{0:3:FFFF}} bile satmaya hazır.\n\nUygun bir {{0:3:0000}}pastayı{{0:3:FFFF}} nereden bulacaksın?"
+    },
+    {
+      "label": "QL_UMiiMini_GiveCake_Give",
+      "en": "You gave Ruli a monster cake!\n\nHer sick daughter, Hunnie, who has not\nhad an appetite for anything but cake\nlately, was able to eat it.\n\nCheck in with {{0:3:0000}}Ruli{{0:3:FFFF}} to find out how Hunnie\nis doing.",
+      "tr": "Ruli'ye bir canavar pastası verdin!\n\nSon zamanlarda pastadan başka hiçbir şeye\niştahı olmayan hasta kızı Hunnie bunu\nyiyebildi.\n\nHunnie'nin nasıl olduğunu öğrenmek için\n{{0:3:0000}}Ruli'ye{{0:3:FFFF}} uğra."
+    },
+    {
+      "label": "QL_UMiiMini_GiveCake_Finish",
+      "en": "You were generously rewarded for giving Ruli\na monster cake.\n\nHer daughter Hunnie seems to have made\na full recovery, well enough even to play\noutside again.",
+      "tr": "Ruli'ye canavar pastası verdiğin için cömertçe\nödüllendirildin.\n\nKızı Hunnie tamamen iyileşmiş, hatta yeniden\ndışarıda oynayabilecek kadar toparlanmış\ngörünüyor."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "file": "EventFlowMsg/Npc_SouthernVillage013.msbt",
+  "entries": [
+    {
+      "label": "talk08",
+      "en": "{{3:1:0B00}}The large island in the sea to the east of\nthe village...{{5:1}}is called {{0:3:0200}}Eventide Island{{0:3:FFFF}}.\n\nThere are some legends about that\nisland, so the village fishermen tend to\navoid it whenever possible.",
+      "tr": "{{3:1:0B00}}Köyün doğusundaki denizde yer alan büyük\nadaya...{{5:1}} {{0:3:0200}}Eventide Adası{{0:3:FFFF}} denir.\n\nO ada hakkında bazı efsaneler anlatılır,\nbu yüzden köyün balıkçıları mümkün\nolduğunca oradan uzak durur."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0B00}}When you're on the island, you start\nhearing voices... {{5:1}}I don't know if it's\nreal or just a dream, though.",
+      "tr": "{{3:1:0B00}}Adaya ayak bastığında sesler duymaya\nbaşlıyormuşsun... {{5:1}}Gerçek mi yoksa rüya mı\nbilemem tabii."
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0B00}}The large island in the sea to the east of\nthe village...{{5:1}}is called {{0:3:0200}}Eventide Island{{0:3:FFFF}}.\n\nThere are some legends about that\nisland, so the village fishermen tend to\navoid it whenever possible.{{1:10:010001CD}}",
+      "tr": "{{3:1:0B00}}Köyün doğusundaki denizde yer alan büyük\nadaya...{{5:1}} {{0:3:0200}}Eventide Adası{{0:3:FFFF}} denir.\n\nO ada hakkında bazı efsaneler anlatılır,\nbu yüzden köyün balıkçıları mümkün\nolduğunca oradan uzak durur.{{1:10:010001CD}}"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0A00}}What?{{5:0}} You've been there?{{5:0}}\nThat's amazing.",
+      "tr": "{{3:1:0A00}}Ne?{{5:0}} Oraya gittin mi?{{5:0}}\nİnanılmaz."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:0000}}I have a daughter. {{5:0}}She got married and\nwent to Hateno Village recently.\nI wonder if she's doing well.{{1:10:000001CD}}",
+      "tr": "{{3:1:0000}}Bir kızım var. {{5:0}}Yakın zamanda evlenip\nHateno Köyü'ne yerleşti.\nAcaba keyfi yerinde midir.{{1:10:000001CD}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0700}}Yes! Ralera!{{5:1}}\nShe's doing well? That's good to hear.",
+      "tr": "{{3:1:0700}}Evet! Ralera!{{5:1}}\nKeyfi yerinde miymiş? Bunu duyduğuma çok sevindim."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0600}}Are you a traveler?{{5:1}}\nWelcome to Lurelin Village.\n\nI'm Rozel.{{5:1}} I'm the head of this village.",
+      "tr": "{{3:1:0600}}Gezgin misin?{{5:1}}\nLurelin Köyü'ne hoş geldin.\n\nBen Rozel.{{5:1}} Bu köyün muhtarıyım."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}It's a shame that it's raining.",
+      "tr": "{{3:1:0000}}Yağmur yağması ne kötü oldu."
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:0000}}What nice weather.{{5:0}} It's a fine day to go\nout to sea.",
+      "tr": "{{3:1:0000}}Ne güzel bir hava.{{5:0}} Denize açılmak için\nharika bir gün."
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0000}}It rains pretty often around here.{{5:0}}\nYou should definitely be careful if you're\nplanning on going out to sea.",
+      "tr": "{{3:1:0000}}Buralarda oldukça sık yağmur yağar.{{5:0}}\nDenize açılmayı planlıyorsan mutlaka\ndikkatli olmalısın."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0000}}It isn't a large village, so take your time\nlooking around.",
+      "tr": "{{3:1:0000}}Pek büyük bir köy değildir, o yüzden\nacele etmeden etrafı gezebilirsin."
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0000}}Have you taken a liking to this village?",
+      "tr": "{{3:1:0000}}Köyümüz hoşuna gitti mi?"
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}Feel free to ask me any questions you\nmay have about local things.{{1:6:02000300040005000004}}",
+      "tr": "{{3:1:0000}}Buralarla ilgili merak ettiğin bir şey olursa\nbana çekinmeden sorabilirsin.{{1:6:02000300040005000004}}"
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0109}}Lurelin Village is a fishing village.{{5:0}}\nWhen I was younger, I used to be a\nfisherman myself.\nThe fish here are fresh and delicious!{{5:0}}\nYou should try some at least once.",
+      "tr": "{{3:1:0109}}Lurelin Köyü bir balıkçı köyüdür.{{5:0}}\nGençliğimde ben de balıkçılık yapardım.\n\nBuranın balıkları taptaze ve çok lezzetlidir!{{5:0}}\nEn az bir kez tadına bakmalısın."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0109}}Lurelin Village is a fishing village.{{5:0}}\nWhen I was younger, I used to be a\nfisherman myself.\nBut you can't go out fishing on a rainy\nday like this. It's just too dangerous.\n\nThere are some fisherman here who\namuse themselves with a treasure-\nchest game, too.{{1:10:070001CD}}",
+      "tr": "{{3:1:0109}}Lurelin Köyü bir balıkçı köyüdür.{{5:0}}\nGençliğimde ben de balıkçılık yapardım.\n\nAma böyle yağmurlu bir günde balığa\nçıkamazsın. Çok tehlikeli olur.\n\nGerçi burada vakit geçirmek için hazine\nsandığı oyunuyla eğlenen balıkçılar da var.{{1:10:070001CD}}"
+    },
+    {
+      "label": "talk27",
+      "en": "{{3:1:0004}}That's right. Cloyne runs a shop where\nyou can test your luck in his treasure-\nchest game.\nIt's fun to try every once in a while, but\ndefinitely don't go crazy with your\nsavings.",
+      "tr": "{{3:1:0004}}Doğru. Cloyne hazine sandığı oyununda\nşansını deneyebileceğin bir dükkan işletiyor.\n\nArada sırada denemek eğlencelidir ama\nsakın ola birikimini kaptırıp kendini kaybetme."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0604}}There may still be {{0:3:0000}}treasure{{0:3:FFFF}} submerged in\nthe ocean.{{5:1}}\n\nI bet you could see it if you looked into\nthe sea really hard...",
+      "tr": "{{3:1:0604}}Okyanusun suları altında hala batık\n{{0:3:0000}}hazineler{{0:3:FFFF}} olabilir.{{5:1}}\n\nDenize iyice dikkatli bakarsan eminim\nonları seçebilirsin..."
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0604}}If you walk east from the village and\nkeep going for a bit, you'll end up\nat {{0:3:0200}}Palmorae Beach{{0:3:FFFF}}.\nThere are some old {{0:3:0000}}ruins{{0:3:FFFF}} there.{{5:1}} One of\nthe youths from the village, Garini, goes\nthere often to poke around.",
+      "tr": "{{3:1:0604}}Köyden doğuya doğru yürüyüp biraz ilerlersen\n{{0:3:0200}}Palmorae Kumsalı'na{{0:3:FFFF}} çıkarsın.\n\nOrada eski {{0:3:0000}}harabeler{{0:3:FFFF}} var.{{5:1}} Köyün gençlerinden\nGarini sık sık oraya gidip etrafı inceler."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:0000}}Garini visits the ruins often, even when\nit rains.\n\nIf you're interested, you should\ndefinitely go check them out.",
+      "tr": "{{3:1:0000}}Garini yağmur yağdığında bile sık sık\nharabeleri ziyaret eder.\n\nİlgini çekiyorsa kesinlikle gidip bir\ngöz atmalısın."
+    },
+    {
+      "label": "talk21",
+      "en": "{{3:1:0000}}If you're interested, you should go see\nthem.\n\nGarini should be able to tell you a lot\nmore about them.",
+      "tr": "{{3:1:0000}}İlgini çekiyorsa gidip görmelisin.\n\nGarini sana orası hakkında çok daha fazla\nbilgi verecektir."
+    },
+    {
+      "label": "talk22",
+      "en": "{{3:1:0000}}Anything else you'd like to know?{{1:6:02000300040006000003}}",
+      "tr": "{{3:1:0000}}Öğrenmek istediğin başka bir şey var mı?{{1:6:02000300040006000003}}"
+    },
+    {
+      "label": "talk24",
+      "en": "{{3:1:0000}}Anything else you'd like to know?{{1:6:02000300050006000003}}",
+      "tr": "{{3:1:0000}}Öğrenmek istediğin başka bir şey var mı?{{1:6:02000300050006000003}}"
+    },
+    {
+      "label": "talk25",
+      "en": "{{3:1:0000}}Anything else you'd like to know?{{1:6:03000400050006000003}}",
+      "tr": "{{3:1:0000}}Öğrenmek istediğin başka bir şey var mı?{{1:6:03000400050006000003}}"
+    },
+    {
+      "label": "talk26",
+      "en": "{{3:1:0000}}Anything else you'd like to know?{{1:6:02000400050006000003}}",
+      "tr": "{{3:1:0000}}Öğrenmek istediğin başka bir şey var mı?{{1:6:02000400050006000003}}"
+    },
+    {
+      "label": "talk23",
+      "en": "{{3:1:0004}}All right. If you think of anything else to\nask, come on back and talk to me.",
+      "tr": "{{3:1:0004}}Pekala. Aklına soracak başka bir şey\ngelirse yine uğrayıp benimle konuşursun."
+    },
+    {
+      "label": "0000",
+      "en": "You mean Ralera?",
+      "tr": "Ralera'yı mı diyorsun?"
+    },
+    {
+      "label": "0001",
+      "en": "I've been there.",
+      "tr": "Oraya gittim."
+    },
+    {
+      "label": "0002",
+      "en": "About the village...",
+      "tr": "Köy hakkında..."
+    },
+    {
+      "label": "0003",
+      "en": "About the ocean...",
+      "tr": "Okyanus hakkında..."
+    },
+    {
+      "label": "0004",
+      "en": "Eventide Island?",
+      "tr": "Eventide Adası mı?"
+    },
+    {
+      "label": "0005",
+      "en": "Ruins?",
+      "tr": "Harabeler mi?"
+    },
+    {
+      "label": "0006",
+      "en": "That's it.",
+      "tr": "Bu kadar."
+    },
+    {
+      "label": "0007",
+      "en": "Treasure-chest game?",
+      "tr": "Hazine sandığı oyunu?"
+    }
+  ]
+}

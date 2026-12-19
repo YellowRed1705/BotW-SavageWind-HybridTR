@@ -1,0 +1,20 @@
+{
+  "file": "EventFlowMsg/NPC_artist_002.msbt",
+  "entries": [
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0B04}}Yes...{{5:0}} It's nice to relax and observe the\nanimals every once in a while.",
+      "tr": "{{3:1:0B04}}Evet...{{5:0}} Ara sıra dinlenip hayvanları\nizlemek iyi geliyor."
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:0B04}}Ah, these are...{{5:1}}the {{0:3:0200}}ancient columns{{0:3:FFFF}}.{{0:4}}{{3:1:0001}}If you cross the {{0:3:0200}}Tabantha Great Bridge{{0:3:FFFF}}\nover there, there's a large cliff to the\nsouth.{{5:1}} The ruins are atop that cliff.",
+      "tr": "{{3:1:0B04}}Ah, bunlar...{{5:1}} {{0:3:0200}}kadim sütunlar{{0:3:FFFF}}.{{0:4}}{{3:1:0001}}Şuradaki {{0:3:0200}}Büyük Tabantha Köprüsü'nden{{0:3:FFFF}}\ngeçince güneyde büyük bir uçurum var.{{5:1}}\nHarabeler o uçurumun tepesinde."
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0004}}I recall that {{0:3:0000}}shrine{{0:3:FFFF}} you can see on the\nright there, too, so I'm pretty certain\nthat's the place.",
+      "tr": "{{3:1:0004}}Sağ tarafta görünen o {{0:3:0000}}tapınağı{{0:3:FFFF}} da\nhatırlıyorum, yani orası olduğundan\nneredeyse eminim."
+    }
+  ]
+}

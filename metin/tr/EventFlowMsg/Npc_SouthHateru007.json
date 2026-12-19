@@ -1,0 +1,275 @@
+{
+  "file": "EventFlowMsg/Npc_SouthHateru007.msbt",
+  "entries": [
+    {
+      "label": "FirstTalk00",
+      "en": "{{3:1:0B10}}Hmm...",
+      "tr": "{{3:1:0B10}}Hmm..."
+    },
+    {
+      "label": "FirstTalk01",
+      "en": "{{3:1:0413}}Oh, sorry...\n\n\n{{3:1:0001}}I didn't notice you... I was a bit lost in\nthought there.",
+      "tr": "{{3:1:0413}}Ah, kusura bakma...\n\n\n{{3:1:0001}}Seni fark etmedim... Biraz dalmışım."
+    },
+    {
+      "label": "FirstTalk01_1",
+      "en": "{{3:1:0004}}What's up?",
+      "tr": "{{3:1:0004}}Ne var ne yok?"
+    },
+    {
+      "label": "FirstTalk02",
+      "en": "I've been doing rigorous research day\nand night to figure out the mystery of \nthat {{0:3:0000}}blood moon{{0:3:FFFF}}.{{1:5:0000010002000002}}",
+      "tr": "Şu {{0:3:0000}}kanlı ayın{{0:3:FFFF}} gizemini çözmek için\ngece gündüz titizlikle araştırma\nyapıyorum.{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "0000",
+      "en": "Blood moon?",
+      "tr": "Kanlı ay mı?"
+    },
+    {
+      "label": "0001",
+      "en": "I've seen it.",
+      "tr": "Gördüm onu."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "FirstTalk03",
+      "en": "{{3:1:0414}}You don't know it?\n\n\n{{3:1:0001}}That's inexcusable. Listen up and I'll tell\nyou about it.",
+      "tr": "{{3:1:0414}}Bilmiyor musun?\n\n\n{{3:1:0001}}Bu kabul edilemez. Dinle de sana\nanlatayım."
+    },
+    {
+      "label": "FirstTalk04",
+      "en": "{{3:1:0506}}Hmmm...{{5:1}} Are you just pretending to\nknow what I was talking about?\n\n{{3:1:0001}}That's fine, so long as you'll listen to me\nnow while I tell you about it.",
+      "tr": "{{3:1:0506}}Hmmm...{{5:1}} Yoksa neden bahsettiğimi\nbiliyormuş gibi mi yapıyorsun?\n\n{{3:1:0001}}Sorun değil, şimdi beni dinlersen\nsana anlatırım."
+    },
+    {
+      "label": "FirstTalk05",
+      "en": "{{3:1:030C}}Hmm...{{5:1}}\nAll the same, take a minute and listen\nwhile I tell you about it.",
+      "tr": "{{3:1:030C}}Hmm...{{5:1}}\nYine de bir dakikanı ayırıp beni\ndinle, sana anlatayım."
+    },
+    {
+      "label": "FirstTalk06",
+      "en": "{{3:1:0001}}For 100 years now, every so often when\nthe clock strikes midnight, the sky turns\nred and a full moon rises...\nAt that moment, {{0:3:0200}}monsters{{0:3:FFFF}} that had been\npreviously defeated will come back\nto life.",
+      "tr": "{{3:1:0001}}100 yıldır ara sıra gece yarısı\nolduğunda gökyüzü kızıla bürünür\nve dolunay doğar...\nO anda, daha önce yenilmiş {{0:3:0200}}canavarlar{{0:3:FFFF}}\nyeniden hayata döner."
+    },
+    {
+      "label": "FirstTalk07",
+      "en": "{{3:1:070B}}{{0:2:7D00}}And that's what is known as the\n{{0:3:0000}}blood moon{{0:3:FFFF}}!{{0:2:6400}}",
+      "tr": "{{3:1:070B}}{{0:2:7D00}}İşte buna {{0:3:0000}}kanlı ay{{0:3:FFFF}} denir!{{0:2:6400}}"
+    },
+    {
+      "label": "FirstTalk08",
+      "en": "{{3:1:0001}}Why do the {{0:3:0200}}monsters{{0:3:FFFF}} return to life? {{5:1}}\nWhy does it only happen when the sky\nturns red?\nNo one really has the answers to those\nquestions. It's a mysterious\nphenomenon...\n{{3:1:010B}}If you learn anything about the {{0:3:0000}}blood\nmoon{{0:3:FFFF}} as you travel, be sure to come\nback and tell me.",
+      "tr": "{{3:1:0001}}{{0:3:0200}}Canavarlar{{0:3:FFFF}} neden yeniden diriliyor? {{5:1}}\nNeden sadece gökyüzü kızıla dönünce\noluyor?\nKimsenin bu sorulara cevabı yok.\nGizemli bir doğa olayı...\n\n{{3:1:010B}}Yolculuğunda {{0:3:0000}}kanlı ay{{0:3:FFFF}} hakkında bir\nşey öğrenirsen mutlaka gelip bana\nanlat."
+    },
+    {
+      "label": "Talk00",
+      "en": "{{3:1:0000}}Oh, you again...\nAre you interested in my research?{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:0000}}Aa, yine sen...\nAraştırmamla mı ilgileniyorsun?{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk01",
+      "en": "{{3:1:0000}}Well, ask me anything.{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:0000}}Hadi, ne istersen sor.{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk02",
+      "en": "{{3:1:0000}}Oh, you again.{{5:0}}\nThe moon is about to come out...{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:0000}}Aa, yine sen.{{5:0}}\nAy çıkmak üzere...{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk03",
+      "en": "{{3:1:010B}}Oh, you again.{{5:0}}\nA beautiful moon tonight, isn't it?{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:010B}}Aa, yine sen.{{5:0}}\nBu gece ay ne kadar güzel, değil mi?{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk03_1",
+      "en": "{{3:1:0A15}}Oh...{{5:1}} You were researching the\n{{0:3:0000}}blood moon{{0:3:FFFF}}, as well?{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:0A15}}Ah...{{5:1}} Sen de mi {{0:3:0000}}kanlı ayı{{0:3:FFFF}}\naraştırıyordun?{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk04",
+      "en": "{{3:1:030C}}Oh...\nIt looks like the moon has already\ndisappeared today...{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:030C}}Ah...\nGörünüşe göre ay bugünlük çoktan\ngözden kaybolmuş...{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk05",
+      "en": "{{3:1:0001}}Anything else you want to ask?{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:0001}}Sormak istediğin başka bir şey var mı?{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk06",
+      "en": "{{3:1:030C}}What is it? I was just about to get some\nsleep so I can be rested for researching\nthe moon tonight...{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:030C}}Ne oldu? Bu gece ayı araştırabilmek\niçin biraz uyuyup dinlenecektim...{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Talk07",
+      "en": "{{3:1:030C}}What is it? I was just sleeping so I'd be\nwell rested for researching the moon\ntonight...{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:030C}}Ne oldu? Bu gece ayı araştırmak için\niyice dinleneyim diye uyuyordum...{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "1000",
+      "en": "Blood moon?",
+      "tr": "Kanlı ay mı?"
+    },
+    {
+      "label": "1001",
+      "en": "Tonight's moon?",
+      "tr": "Bu gecenin ayı?"
+    },
+    {
+      "label": "1002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "BloodyMoon00",
+      "en": "{{3:1:010B}}Whenever the clock strikes midnight on\nunlucky nights, the sky turns blood red.\nThat's the {{0:3:0000}}blood moon{{0:3:FFFF}}.\nWhen that happens, {{0:3:0200}}monsters{{0:3:FFFF}} come back\nto life, no matter how many times you've\ndefeated them.\nIt's happened for so long now that no\none really pays it any mind, but I have no\nplans to give up on my research.",
+      "tr": "{{3:1:010B}}Uğursuz gecelerde saat gece yarısını\nvurduğunda gökyüzü kan kırmızısına\ndöner. İşte o {{0:3:0000}}kanlı aydır{{0:3:FFFF}}.\nÖyle olunca, kaç kez yenmiş olursan\nol {{0:3:0200}}canavarlar{{0:3:FFFF}} yeniden dirilir.\n\nO kadar uzun süredir oluyor ki kimse\naldırmıyor artık, ama araştırmamdan\nvazgeçmeye hiç niyetim yok."
+    },
+    {
+      "label": "Moon00",
+      "en": "{{3:1:010B}}Tonight is the {{0:3:0000}}blood moon{{0:3:FFFF}}, at last...",
+      "tr": "{{3:1:010B}}Bu gece sonunda {{0:3:0000}}kanlı ay{{0:3:FFFF}} var..."
+    },
+    {
+      "label": "Moon00_After",
+      "en": "{{3:1:0300}}The {{0:3:0000}}blood moon {{0:3:FFFF}}has come and gone.\nTime to start waiting for the next one...",
+      "tr": "{{3:1:0300}}{{0:3:0000}}Kanlı ay{{0:3:FFFF}} geldi ve geçti.\nŞimdi bir sonrakini bekleme vakti..."
+    },
+    {
+      "label": "Moon00_Befor",
+      "en": "{{3:1:0B10}}I'm getting that feeling again...{{5:1}}\nSomething is going to happen tonight.{{5:0}}\nI can taste it!",
+      "tr": "{{3:1:0B10}}Yine o his geldi...{{5:1}}\nBu gece bir şey olacak.{{5:0}}\nTadını alabiliyorum!"
+    },
+    {
+      "label": "Moon00_Full",
+      "en": "{{3:1:0004}}Tonight is a full moon...\n\n\nLooks like it could come falling down any\nminute. I can't take my eyes off of it.",
+      "tr": "{{3:1:0004}}Bu gece dolunay var...\n\n\nSanki her an aşağı düşecekmiş gibi.\nGözlerimi ondan alamıyorum."
+    },
+    {
+      "label": "Moon01",
+      "en": "{{3:1:0004}}Tonight's moon will be a little smaller\nthan yesterday's full moon. It's nice in\nits own way, really...",
+      "tr": "{{3:1:0004}}Bu geceki ay dünkü dolunaydan biraz\ndaha küçük olacak. Kendi çapında\ngüzel doğrusu..."
+    },
+    {
+      "label": "Moon02",
+      "en": "{{3:1:0004}}Tonight is the third-quarter moon.{{5:2}}\nLike a bow aiming for the heavens above.",
+      "tr": "{{3:1:0004}}Bu gece son dördün.{{5:2}}\nYukarıdaki göklere nişan almış bir\nyay gibi."
+    },
+    {
+      "label": "Moon03",
+      "en": "{{3:1:0004}}Tonight is the 26th-day moon...{{5:1}}\nIts sloping line is really wonderful.",
+      "tr": "{{3:1:0004}}Bu gece yirmi altıncı gün ayı...{{5:1}}\nO eğimli çizgisi gerçekten harika."
+    },
+    {
+      "label": "Moon04",
+      "en": "{{3:1:0004}}Tonight is a new moon...{{5:1}}\nEven though we can't see it, isn't it\ngreat just knowing it's there?",
+      "tr": "{{3:1:0004}}Bu gece yeni ay...{{5:1}}\nOnu göremesek de orada olduğunu\nbilmek harika değil mi?"
+    },
+    {
+      "label": "Moon05",
+      "en": "{{3:1:0004}}Tonight is a crescent moon...{{5:2}}\nThat shape makes me hungry for some\nreason...",
+      "tr": "{{3:1:0004}}Bu gece hilal var...{{5:2}}\nO şekil nedense karnımı acıktırıyor..."
+    },
+    {
+      "label": "Moon06",
+      "en": "{{3:1:0004}}Tonight is a seven-day moon...\nLike a bow aiming for the land below,\nit really is quite beautiful.",
+      "tr": "{{3:1:0004}}Bu gece ilk dördün...\nAşağıdaki toprağa nişan almış bir\nyay gibi, gerçekten çok güzel."
+    },
+    {
+      "label": "Moon07",
+      "en": "{{3:1:0004}}Tonight is the 13th-day moon...{{5:1}}\nNow it will slowly expand. So beautiful...",
+      "tr": "{{3:1:0004}}Bu gece on üçüncü gün ayı...{{5:1}}\nŞimdi yavaşça büyüyecek. Çok güzel..."
+    },
+    {
+      "label": "GoodBye00",
+      "en": "{{3:1:0B10}}Hmm...\n\n\n{{3:1:0401}}Oh, I'm sorry...\n\n\n{{3:1:0001}}I spend so much time thinking about the\nmoon that it's all I can talk about.",
+      "tr": "{{3:1:0B10}}Hmm...\n\n\n{{3:1:0401}}Ah, kusura bakma...\n\n\n{{3:1:0001}}Ay hakkında o kadar çok düşünüyorum\nki başka bir şey konuşamıyorum."
+    },
+    {
+      "label": "GoodBye01",
+      "en": "{{3:1:0B10}}Hmm...",
+      "tr": "{{3:1:0B10}}Hmm..."
+    },
+    {
+      "label": "BloodyTalk00",
+      "en": "{{0:3:0000}}{{0:2:7D00}}{{3:1:070A}}It's...so...RED!\nSo gloriously RED!{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0000}}{{0:2:7D00}}{{3:1:070A}}Çok... ama çok... KIZIL!\nGörkemli bir KIZILLIK!{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "BloodyTalk01",
+      "en": "{{0:3:0000}}{{0:2:7D00}}{{3:1:0724}}My blood...it's boiling!{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0000}}{{0:2:7D00}}{{3:1:0724}}Kanım... kaynıyor!{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "BloodyTalk02",
+      "en": "{{0:3:0000}}{{0:2:7D00}}{{3:1:070A}}Arise, monsters!{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0000}}{{0:2:7D00}}{{3:1:070A}}Uyanın, canavarlar!{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "BloodyTalk03",
+      "en": "{{0:3:0000}}{{0:2:7D00}}{{3:1:0824}}Gr...gr...gr...{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{0:3:0000}}{{0:2:7D00}}{{3:1:0824}}Hır... hır... hır...{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "Rain00",
+      "en": "{{3:1:030C}}Hmm...{{5:1}} Can't see the moon like this.{{1:5:E803E903EA030002}}",
+      "tr": "{{3:1:030C}}Hmm...{{5:1}} Böyleyken ay görünmüyor.{{1:5:E803E903EA030002}}"
+    },
+    {
+      "label": "Rain01",
+      "en": "{{3:1:030C}}I'm taking cover from the rain!\nWe'll talk later!",
+      "tr": "{{3:1:030C}}Yağmurdan sığınıyorum!\nSonra konuşuruz!"
+    },
+    {
+      "label": "Rain02",
+      "en": "{{3:1:020E}}Can't see anything in this rain!",
+      "tr": "{{3:1:020E}}Bu yağmurda hiçbir şey görünmüyor!"
+    },
+    {
+      "label": "Near00",
+      "en": "{{4:1:0ECD}}Hmm...",
+      "tr": "{{4:1:0ECD}}Hmm..."
+    },
+    {
+      "label": "Near01",
+      "en": "ZZZzzz...",
+      "tr": "ZZZzzz..."
+    },
+    {
+      "label": "Near02",
+      "en": "{{4:1:0ECD}}Tonight...",
+      "tr": "{{4:1:0ECD}}Bu gece..."
+    },
+    {
+      "label": "Near03",
+      "en": "{{4:1:0ACD}}Rain...",
+      "tr": "{{4:1:0ACD}}Yağmur..."
+    },
+    {
+      "label": "Near04",
+      "en": "Rain!",
+      "tr": "Yağmur!"
+    },
+    {
+      "label": "Near05",
+      "en": "{{4:1:20CD}}I'm sleeping...",
+      "tr": "{{4:1:20CD}}Uyuyorum..."
+    },
+    {
+      "label": "Near06",
+      "en": "{{4:1:08CD}}{{0:3:0000}}BLOOD!{{0:3:FFFF}}",
+      "tr": "{{4:1:08CD}}{{0:3:0000}}KAN!{{0:3:FFFF}}"
+    },
+    {
+      "label": "Near07",
+      "en": "{{4:1:08CD}}{{0:3:0000}}Here...it...COMES!{{0:3:FFFF}}",
+      "tr": "{{4:1:08CD}}{{0:3:0000}}İşte... GELİYOR!{{0:3:FFFF}}"
+    }
+  ]
+}

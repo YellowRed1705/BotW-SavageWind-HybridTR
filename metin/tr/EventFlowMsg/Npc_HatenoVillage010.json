@@ -1,0 +1,140 @@
+{
+  "file": "EventFlowMsg/Npc_HatenoVillage010.msbt",
+  "entries": [
+    {
+      "label": "near00",
+      "en": "Come on in!",
+      "tr": "Buyurun içeri!"
+    },
+    {
+      "label": "near01",
+      "en": "Haah...",
+      "tr": "Haah..."
+    },
+    {
+      "label": "near02",
+      "en": "Whew...",
+      "tr": "Oh be..."
+    },
+    {
+      "label": "near03",
+      "en": "Now then...",
+      "tr": "Şimdi bakalım..."
+    },
+    {
+      "label": "0000",
+      "en": "She's doing great!",
+      "tr": "Gayet iyi durumda!"
+    },
+    {
+      "label": "0001",
+      "en": "...",
+      "tr": "..."
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0B06}}Hoo, that {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:0}} Doesn't it belong\nto old woman Purah?",
+      "tr": "{{3:1:0B06}}Huu, şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:0}} Yaşlı Purah'ya ait\ndeğil mi o?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:000C}}Can old-woman Purah{{5:0}} not get around on\nher own anymore?{{5:0}} Is she making\nthe youth carry things around for her?",
+      "tr": "{{3:1:000C}}Yaşlı Purah{{5:0}} artık kendi başına dolaşamıyor mu?{{5:0}}\nÖteberisini gençlere mi taşıtıyor?"
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0001}}I haven't seen Purah lately...{{5:0}} I wonder\nif those rumors are true...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0001}}Son zamanlarda Purah'yı hiç görmedim...{{5:0}}\nAcaba o söylentiler doğru mu...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:010B}}Well, that's a relief to hear. {{5:0}}Us village\nfolk get worried so easily, y'know?",
+      "tr": "{{3:1:010B}}Bunu duyduğuma içim rahatladı doğrusu.{{5:0}}\nBiz köylü milleti hemen telaşlanıveriyoruz,\nbilirsin işte."
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0001}}Yes, indeed...",
+      "tr": "{{3:1:0001}}Öyle ya, hakikaten..."
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0001}}Best place to rest up in all of\nHateno Village is {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}!",
+      "tr": "{{3:1:0001}}Tüm Hateno Köyü'nde dinlenmek için en\nala yer {{0:3:0200}}Ton Pu Hanı'dır{{0:3:FFFF}}!"
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Fancy seeing ya so early in the morn.",
+      "tr": "{{3:1:0000}}Sabahın bu köründe seni görmek ne hoş."
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Good day.",
+      "tr": "{{3:1:0000}}İyi günler."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0000}}Good to see ya, even at this hour.",
+      "tr": "{{3:1:0000}}Bu saatte bile olsa seni görmek güzel."
+    },
+    {
+      "label": "talk10",
+      "en": "{{3:1:0000}}Good to see ya, even in this bad weather.",
+      "tr": "{{3:1:0000}}Bu kötü havada bile seni görmek güzel."
+    },
+    {
+      "label": "talk11",
+      "en": "{{3:1:0000}}If ya need to rest those bones, go\ncheck out {{0:3:0200}}Ton Pu Inn{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}Yorgun kemiklerini dinlendirmen lazımsa\n{{0:3:0200}}Ton Pu Hanı'na{{0:3:FFFF}} bir uğra."
+    },
+    {
+      "label": "talk12",
+      "en": "{{3:1:0B06}}That {{0:3:0200}}blue flame{{0:3:FFFF}}...{{5:1}} Isn't it from the\n{{0:3:0200}}Hateno Ancient Tech Lab{{0:3:FFFF}}?",
+      "tr": "{{3:1:0B06}}Şu {{0:3:0200}}Mavi Alev{{0:3:FFFF}}...{{5:1}} {{0:3:0200}}Hateno Kadim Teknoloji\nLaboratuvarı'ndan{{0:3:FFFF}} değil mi?"
+    },
+    {
+      "label": "talk13",
+      "en": "{{3:1:000C}}Is the director having trouble getting\naround these days?",
+      "tr": "{{3:1:000C}}Müdür bugünlerde gezip dolaşmakta\nzorlanıyor mu yoksa?"
+    },
+    {
+      "label": "talk14",
+      "en": "{{3:1:0002}}The weather isn't going to get any\nbetter anytime soon. How's a roof over\nyour head sound?",
+      "tr": "{{3:1:0002}}Havanın yakın zamanda açacağı yok.\nBaşını sokacak sıcak bir çatıya ne dersin?"
+    },
+    {
+      "label": "talk15",
+      "en": "{{3:1:0002}}Mr. Traveler, don't give it a second\nthought—just take a load off at the inn.",
+      "tr": "{{3:1:0002}}Bay Gezgin, hiç iki kere düşünme; gir\nhana da yorgunluğunu at."
+    },
+    {
+      "label": "talk16",
+      "en": "{{3:1:000C}}Starting to rain...",
+      "tr": "{{3:1:000C}}Yağmur çiselemeye başladı..."
+    },
+    {
+      "label": "talk17",
+      "en": "{{3:1:0001}}If you plan to stay, just talk to the clerk\n{{0:3:0000}}across the counter{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Kalmayı düşünüyorsan {{0:3:0000}}tezgahın karşısından{{0:3:FFFF}}\ngörevliyle konuşman yeter."
+    },
+    {
+      "label": "talk18",
+      "en": "{{3:1:0001}}If you plan to stay, just talk to the clerk\n{{0:3:0000}}across the counter{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Kalmayı düşünüyorsan {{0:3:0000}}tezgahın karşısından{{0:3:FFFF}}\ngörevliyle konuşman yeter."
+    },
+    {
+      "label": "talk19",
+      "en": "{{3:1:0B06}}A kid...\n\n\n{{3:1:040B}}Ahh!",
+      "tr": "{{3:1:0B06}}Bir çocuk mu...\n\n\n{{3:1:040B}}Haa!"
+    },
+    {
+      "label": "talk20",
+      "en": "{{3:1:0001}}Aha! You gave it away! So the rumor\nabout Purah's grandkid visiting her is\ntrue after all?!\nI can't think of any other reason why\n{{0:3:0000}}a young girl{{0:3:FFFF}} would be hanging around\nthe {{0:3:0200}}research lab{{0:3:FFFF}}.",
+      "tr": "{{3:1:0001}}Aha! Ağzından kaçırdın işte! Demek\nPurah'nın torununun ziyarete geldiği\ndedikodusu doğruymuş ha?!\n{{0:3:0000}}Küçük bir kızın{{0:3:FFFF}} {{0:3:0200}}araştırma laboratuvarında{{0:3:FFFF}}\ndolanmasının başka bir sebebini\ndüşünemiyorum doğrusu."
+    }
+  ]
+}

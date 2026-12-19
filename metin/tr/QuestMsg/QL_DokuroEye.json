@@ -1,0 +1,20 @@
+{
+  "file": "QuestMsg/QL_DokuroEye.msbt",
+  "entries": [
+    {
+      "label": "QL_DokuroEye_Name",
+      "en": "The Skull's Eye",
+      "tr": "Kurukafanın Gözü"
+    },
+    {
+      "label": "QL_DokuroEye_Desc",
+      "en": "Jerrin told you of an ancient shrine atop\nthe {{0:3:0000}}left eye of Skull Lake{{0:3:FFFF}}.\n\nHowever, the sheer cliffs surrounding it may\nmake it next to impossible to reach...",
+      "tr": "Jerrin sana {{0:3:0000}}Kurukafa Gölü'nün sol gözünün{{0:3:FFFF}}\ntepesinde kadim bir tapınak olduğundan\nbahsetti.\n\nAncak etrafını saran sarp kayalıklar yüzünden\noraya ulaşmak neredeyse imkansız olabilir..."
+    },
+    {
+      "label": "QL_DokuroEye_Finish",
+      "en": "You gained entry into the ancient shrine atop\nthe left eye of Skull Lake.\n\nYou understand now what Jerrin meant when\nshe said that the real trial was getting there.",
+      "tr": "Kurukafa Gölü'nün sol gözünün tepesindeki\nkadim tapınağa girmeyi başardın.\n\nJerrin'in asıl sınavın oraya ulaşmak olduğunu\nsöylerken ne demek istediğini şimdi anlıyorsun."
+    }
+  ]
+}

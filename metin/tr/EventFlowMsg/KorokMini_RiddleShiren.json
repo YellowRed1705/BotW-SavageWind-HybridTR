@@ -1,0 +1,135 @@
+{
+  "file": "EventFlowMsg/KorokMini_RiddleShiren.msbt",
+  "entries": [
+    {
+      "label": "Npc_kokiri002_R_Talk000",
+      "en": "{{3:1:0013}}...{{5:0}}Hmmmm?{{0:4}}{{4:1:20CD}}*yawn*{{5:0}}\nAnd I was having such a nice dream...\n\n{{3:1:0B19}}Wait, if you're here...{{5:1}} Does this mean\nyou want to face the {{0:3:0000}}ultimate trial{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0013}}...{{5:0}}Hımmm?{{0:4}}{{4:1:20CD}}*esner*{{5:0}}\nNe de güzel bir rüya görüyordum...\n\n{{3:1:0B19}}Dur bakayım, buraya geldiğine göre...{{5:1}}\n{{0:3:0000}}Nihai sınava{{0:3:FFFF}} mı girmek istiyorsun?{{1:4:000001000001}}"
+    },
+    {
+      "label": "Npc_kokiri002_R_Talk010",
+      "en": "{{3:1:0022}}*yawn*{{5:0}}\nAre you here for the {{0:3:0000}}ultimate trial{{0:3:FFFF}}?{{1:4:000001000001}}",
+      "tr": "{{3:1:0022}}*esner*{{5:0}}\n{{0:3:0000}}Nihai sınav{{0:3:FFFF}} için mi geldin?{{1:4:000001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "I'll try it!",
+      "tr": "Deneyeceğim!"
+    },
+    {
+      "label": "0001",
+      "en": "Not right now...",
+      "tr": "Şimdi değil..."
+    },
+    {
+      "label": "Npc_kokiri002_R_Talk020",
+      "en": "{{3:1:0612}}*ahem*{{5:1}}\nThe {{0:3:0000}}ultimate trial{{0:3:FFFF}}...{{5:0}}has begun!\n\nI'll tell you a riddle about an object.\nYour job is to solve the riddle and\nbring me the correct object.\nHere comes your first riddle!",
+      "tr": "{{3:1:0612}}*öhöm*{{5:1}}\n{{0:3:0000}}Nihai sınav{{0:3:FFFF}}...{{5:0}}başladı!\n\nSana bir nesne hakkında bilmece soracağım.\nGörevin, bilmeceyi çözüp bana doğru\nnesneyi getirmek.\nİşte ilk bilmecen geliyor!"
+    },
+    {
+      "label": "Npc_kokiri002_R_Talk030",
+      "en": "{{3:1:070A}}Fahaha!\nDid I intimidate you?",
+      "tr": "{{3:1:070A}}Fahaha!\nGözünü mü korkuttum?"
+    },
+    {
+      "label": "Npc_kokiri002_R_Talk040",
+      "en": "{{3:1:0000}}Have you figured it out?{{5:1}} I'm guessing\nyou're more stumped than the base of\na felled tree!\nIf you place the right object on the leaf,\nI'll dance for you!",
+      "tr": "{{3:1:0000}}Çözebildin mi?{{5:1}} Bence kütük gibi\ntakılıp kaldın!\n\nDoğru nesneyi yaprağın üstüne koyarsan\nsenin için dans edeceğim!"
+    },
+    {
+      "label": "Npc_kokiri002_R_Talk500",
+      "en": "{{3:1:0700}}{{0:3:0000}}Small{{0:3:FFFF}}, {{0:3:0000}}{{5:0}}red{{0:3:FFFF}}, {{0:3:0000}}{{5:0}}round{{0:3:FFFF}}, {{0:3:0000}}{{5:0}}and sweet{{0:3:FFFF}}!{{5:1}}\nBring me one of this simple treat!",
+      "tr": "{{3:1:0700}}{{0:3:0000}}Küçük{{0:3:FFFF}}, {{0:3:0000}}{{5:0}}kırmızı{{0:3:FFFF}}, {{0:3:0000}}{{5:0}}yuvarlak{{0:3:FFFF}}, {{0:3:0000}}{{5:0}}hem de tatlı{{0:3:FFFF}}!{{5:1}}\nGetir bana bu basit lezzetten bir tane!"
+    },
+    {
+      "label": "Npc_kokiri002_S010_Talk500",
+      "en": "{{3:1:0700}}Kakariko Village's specialty fruit!\nIts {{0:3:0000}}rock-hard{{0:3:FFFF}} flesh is quite resolute!",
+      "tr": "{{3:1:0700}}Kakariko Köyü'nün meşhur ürünüdür bu!\n{{0:3:0000}}Taş gibi sert{{0:3:FFFF}} etiyle bilinir, çok sağlamdır!"
+    },
+    {
+      "label": "Npc_kokiri002_S020_Talk500",
+      "en": "{{3:1:0700}}{{0:3:0000}}This sultry shroom will warm your bones{{0:3:FFFF}}.\nIt makes its home in warmer zones.",
+      "tr": "{{3:1:0700}}{{0:3:0000}}Bu sıcak mantar kemiklerini ısıtır{{0:3:FFFF}}.\nSıcak diyarlarda yetişir, güneşi sever."
+    },
+    {
+      "label": "Npc_kokiri002_S030_Talk500",
+      "en": "{{3:1:0700}}{{0:3:0000}}Its scales and tail will zap you, no doubt{{0:3:FFFF}}!\nThis shocking swimmer is called a...{{5:2}}fish.",
+      "tr": "{{3:1:0700}}{{0:3:0000}}Pulları ve kuyruğu çarpar seni, şüphesiz{{0:3:FFFF}}!\nBu elektrikli yüzücüye denir bir...{{5:2}}balık."
+    },
+    {
+      "label": "Npc_kokiri002_S040_Talk500",
+      "en": "{{3:1:0700}}If stepped on by this, you will go poof!\n{{0:3:0000}}It starts with an H and ends with an oof{{0:3:FFFF}}!",
+      "tr": "{{3:1:0700}}Bunun altında ezilirsen toz olursun!\n{{0:3:0000}}T ile başlar, ynak ile biter{{0:3:FFFF}}, bulursun!"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk000",
+      "en": "{{3:1:0022}}...Hrmm?{{5:0}}\n*yawn*",
+      "tr": "{{3:1:0022}}...Hımm?{{5:0}}\n*esner*"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk010",
+      "en": "{{3:1:0000}}If you think you know the answer, place\nthe object on the {{0:3:0000}}leaf {{0:3:FFFF}}there. {{5:1}}If you place\nthe right thing, I'll sing your praises!\n{{4:1:1FCD}}But if it's wrong...{{5:2}}\nZ{{5:0}}z{{5:0}}z{{5:0}}...",
+      "tr": "{{3:1:0000}}Cevabı bildiğini düşünüyorsan nesneyi\nşuradaki {{0:3:0000}}yaprağın{{0:3:FFFF}} üstüne koy. {{5:1}}Doğru\nşeyi koyarsan sana övgüler dizerim!\n{{4:1:1FCD}}Ama yanlışsa...{{5:2}}\nZ{{5:0}}z{{5:0}}z{{5:0}}..."
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk020",
+      "en": "{{0:2:7D00}}{{3:1:071A}}That's it! {{5:0}}THAT'S IT!{{0:4}}{{4:1:08CD}}You got it!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:071A}}İşte bu! {{5:0}}İŞTE BU!{{0:4}}{{4:1:08CD}}Bildin!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk021",
+      "en": "{{3:1:0000}}*ahem*{{5:1}}\nThe next riddle is...",
+      "tr": "{{3:1:0000}}*öhöm*{{5:1}}\nSıradaki bilmece geliyor..."
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk022",
+      "en": "{{3:1:0000}}This is the last riddle!{{5:0}}\nPrepare yourself!",
+      "tr": "{{3:1:0000}}Bu son bilmece!{{5:0}}\nKendini hazırla!"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk030",
+      "en": "{{3:1:070A}}I knew you could do it, Mr. Hero!\nHere is your reward!",
+      "tr": "{{3:1:070A}}Yapabileceğini biliyordum, Bay Kahraman!\nİşte ödülün!"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk031",
+      "en": "{{3:1:0B01}}{{4:2:10005400680069006E006B005F0030003100}}Hmm?{{5:1}} You are overflowing with\ndiamonds!\n\n{{3:1:0000}}I was gonna give you some diamonds\nfor solving my riddles, but...\n\nZ{{5:0}}z{{5:0}}z{{5:0}}z{{5:0}}z...",
+      "tr": "{{3:1:0B01}}{{4:2:10005400680069006E006B005F0030003100}}Hımm?{{5:1}} Çantan elmaslarla dolup taşmış!\n\n\n{{3:1:0000}}Bilmecelerimi çözdüğün için sana birkaç\nelmas verecektim ama...\n\nZ{{5:0}}z{{5:0}}z{{5:0}}z{{5:0}}z..."
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk040",
+      "en": "{{3:1:0620}}I'm fresh out of riddles.{{5:0}}\nYou've outwhittled me...\nVery impressive!",
+      "tr": "{{3:1:0620}}Elimde hiç bilmece kalmadı.{{5:0}}\nBeni alt ettin...\nÇok etkileyici!"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk050",
+      "en": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Apple{{0:3:FFFF}}!{{0:3:0000}}{{5:1}}{{0:3:FFFF}} It's an {{0:3:0000}}apple{{0:3:FFFF}}!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Elma{{0:3:FFFF}}!{{0:3:0000}}{{5:1}}{{0:3:FFFF}} Bu bir {{0:3:0000}}elma{{0:3:FFFF}}!{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk051",
+      "en": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Fortified pumpkin!{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Zırhlı balkabağı!{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk052",
+      "en": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Sunshroom!{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Güneş mantarı!{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk053",
+      "en": "{{4:1:09CD}}{{0:3:0000}}{{0:2:7D00}}Voltfin trout!{{0:2:6400}}{{0:3:FFFF}}",
+      "tr": "{{4:1:09CD}}{{0:3:0000}}{{0:2:7D00}}Elektrikli alabalık!{{0:2:6400}}{{0:3:FFFF}}"
+    },
+    {
+      "label": "Npc_kokiri002_F_Talk054",
+      "en": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Lynel hoof!{{0:3:FFFF}}{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{4:1:09CD}}{{0:3:0000}}Lynel toynağı!{{0:3:FFFF}}{{0:2:6400}}"
+    },
+    {
+      "label": "Npc_kokiri002_R_Near000",
+      "en": "{{4:1:1FCD}}Mmmm...",
+      "tr": "{{4:1:1FCD}}Mmmm..."
+    }
+  ]
+}

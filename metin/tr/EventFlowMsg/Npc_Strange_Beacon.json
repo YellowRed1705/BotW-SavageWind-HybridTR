@@ -1,0 +1,195 @@
+{
+  "file": "EventFlowMsg/Npc_Strange_Beacon.msbt",
+  "entries": [
+    {
+      "label": "Talk_011",
+      "en": "{{3:1:0413}}Huh?{{5:0}} Who are you?!{{1:10:0C0001CD}}",
+      "tr": "{{3:1:0413}}Ha?{{5:0}} Sen de kimsin?!{{1:10:0C0001CD}}"
+    },
+    {
+      "label": "Talk_010",
+      "en": "{{3:1:0000}}Me? My name is {{0:3:0200}}Moza{{0:3:FFFF}}.{{5:0}} I'm trying to\nperfect my ultimate dish, so I'm training\nin isolation right now.{{1:10:0D0001CD}}",
+      "tr": "{{3:1:0000}}Ben mi? Adım {{0:3:0200}}Moza{{0:3:FFFF}}.{{5:0}} En kusursuz\nyemeğimi mükemmelleştirmek için burada\ninzivaya çekilip çalışıyorum.{{1:10:0D0001CD}}"
+    },
+    {
+      "label": "Talk_000",
+      "en": "{{3:1:0406}}{{0:3:0000}}Smoke signal{{0:3:FFFF}}?{{5:0}} Oh, you mean this smoke?{{5:0}}{{0:4}}{{3:1:0201}}This is NOT a smoke signal! As you can\nplainly see, I'm in the middle of cooking!{{1:10:000001CD}}",
+      "tr": "{{3:1:0406}}{{0:3:0000}}Duman işareti{{0:3:FFFF}} mi?{{5:0}} Ha, şu dumanı mı\ndiyorsun?{{5:0}}{{0:4}}{{3:1:0201}}Bu duman işareti DEĞİL! Gördüğün gibi\nyemek pişiriyorum!{{1:10:000001CD}}"
+    },
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0300}}I'm burning it?! So then...you're saying\nI've messed it up. I see.",
+      "tr": "{{3:1:0300}}Yakıyor muyum?! Yani... yine berbat\nettiğimi söylüyorsun. Anladım."
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0300}}*sigh* For some reason, no matter how\nhard I try to cook something wonderful,\nit always turns out badly.\nI thought up this ultimate recipe myself,\ntoo. Why is this happening?!{{1:4:060001000001}}",
+      "tr": "{{3:1:0300}}*iç çeker* Nedense ne kadar harika bir\nyemek yapmaya çalışsam hep kötü\nçıkıyor.\nBu eşsiz tarifi de kendim uydurmuştum\noysa. Neden böyle oluyor?!{{1:4:060001000001}}"
+    },
+    {
+      "label": "Talk_003",
+      "en": "{{3:1:0004}}Oh, I would love to! I don't mind at all.\nI'm sure you'll be able to cook something\nreally tasty. I mean...probably.\nI have recipes for a lavish meat dish,\nan ancient meat dish, and an ultimate\nsurvival dish. Which will you learn?{{1:6:0700080009000B000003}}",
+      "tr": "{{3:1:0004}}Ah, bayılırım! Hiç sorun değil.\nSenin gerçekten lezzetli bir şeyler\npişireceğinden eminim. Yani... herhalde.\nGörkemli et yemeği, kadim et yemeği ve\nnihai hayatta kalma yemeği tariflerim\nvar. Hangisini öğrenmek istersin?{{1:6:0700080009000B000003}}"
+    },
+    {
+      "label": "Talk_004",
+      "en": "{{3:1:0009}}Sure thing! I'll happily teach you the\nrecipe for my lavish meat dish.\n\nFirst, prepare the meat you want to use.\nI recommend either bird meat or steak.\nThen you toss in some niiiice freeesh...\n{{0:2:7D00}}{{3:1:082D}}ORE!!{{0:2:6400}}{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0009}}Olur! Görkemli et yemeği tarifimi\nmemnuniyetle öğretirim.\n\nÖnce kullanacağın eti hazırla.\nKuş eti ya da biftek öneririm.\nSonra içine taaaze, gıcır gıcır...\n{{0:2:7D00}}{{3:1:082D}}MADEN AT!!{{0:2:6400}}{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "Talk_005",
+      "en": "{{3:1:082C}}Hey! That's not nice! {{5:1}}Cooking delicious\nmeat with shiny ore is the only way!\n\nHow else would one create a truly lavish\nmeat dish, silly?!",
+      "tr": "{{3:1:082C}}Hey! Bu hiç hoş değil! {{5:1}}Lezzetli eti\nparlak madenle pişirmek tek yol!\n\nBaşka türlü gerçekten görkemli bir et\nyemeği nasıl yapılır ki, şapşal?!"
+    },
+    {
+      "label": "Talk_006",
+      "en": "{{3:1:0009}}Sure thing! I'll happily teach you the\nrecipe for my ancient meat dish.\n\nFirst, prepare the meat you want to use.\nI recommend either bird meat or steak.\n\nAnd then you'll cook it with something\nfrom a broken Guardian...\n{{0:2:7D00}}\n{{3:1:082D}}AN ANCIENT PART!!{{0:2:6400}}{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0009}}Olur! Kadim et yemeği tarifimi\nmemnuniyetle öğretirim.\n\nÖnce kullanacağın eti hazırla.\nKuş eti ya da biftek öneririm.\n\nSonra da onu bozuk bir Muhafızdan\nçıkan bir şeyle pişireceksin...\n{{0:2:7D00}}\n{{3:1:082D}}BİR KADİM PARÇAYLA!!{{0:2:6400}}{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "Talk_007",
+      "en": "{{3:1:082C}}Hey! That's not nice! {{5:1}}Cooking delicious\nmeat with something that smacks of\nhistory is the only way!\nHow else would one create an ancient\nmeat dish the likes of which no one\nhas ever seen before?!",
+      "tr": "{{3:1:082C}}Hey! Bu hiç hoş değil! {{5:1}}Lezzetli eti\ntarih kokan bir şeyle pişirmek tek yol!\n\nBaşka türlü kimsenin daha önce görmediği\nbir kadim et yemeği nasıl yapılır ki?!"
+    },
+    {
+      "label": "Talk_008",
+      "en": "{{3:1:0009}}Sure thing! I'll happily teach you the\nrecipe for my ultimate survival dish.\n\nFirst, you'll have to defeat a monster!!{{5:1}}\nAfter that, just find yourself a cooking\npot and toss in...\n{{0:2:7D00}}{{3:1:082D}}tons of monster parts!!{{0:2:6400}}{{1:10:0A0001CD}}",
+      "tr": "{{3:1:0009}}Olur! Nihai hayatta kalma yemeği\ntarifimi memnuniyetle öğretirim.\n\nÖnce bir canavar yenmelisin!!{{5:1}}\nSonra kendine bir tencere bulup içine...\n\n{{0:2:7D00}}{{3:1:082D}}bolca canavar parçası at!!{{0:2:6400}}{{1:10:0A0001CD}}"
+    },
+    {
+      "label": "Talk_009",
+      "en": "{{0:2:7D00}}{{3:1:0800}}In order to survive out in the\nwild, you've got to be willing\nto eat anything!\nThat's the idea behind my\nultimate survival dish!!{{0:2:6400}}",
+      "tr": "{{0:2:7D00}}{{3:1:0800}}Doğada hayatta kalmak için\nher şeyi yemeye hazır olmalısın!\n\nNihai hayatta kalma yemeğimin\nfelsefesi bu!!{{0:2:6400}}"
+    },
+    {
+      "label": "Talk_100",
+      "en": "{{3:1:0000}}To be honest, what I always end up\nmaking is {{0:3:0200}}dubious food{{0:3:FFFF}}...{{5:1}} Though I\ndon't see what's so dubious about it!",
+      "tr": "{{3:1:0000}}Doğrusunu istersen, elimde hep\n{{0:3:0200}}şüpheli yemek{{0:3:FFFF}} kalıyor...{{5:1}} Nesi bu kadar\nşüpheli anlamıyorum ama!"
+    },
+    {
+      "label": "Talk_101",
+      "en": "{{3:1:0000}}To be honest, what I always end up\nmaking is {{0:3:0200}}rock-hard food{{0:3:FFFF}}...{{5:1}} How did\nit even get that rocky anyway?",
+      "tr": "{{3:1:0000}}Doğrusunu istersen, elimde hep\n{{0:3:0200}}taş gibi yemek{{0:3:FFFF}} kalıyor...{{5:1}} Nasıl bu\nkadar taşlaştığını da anlamıyorum!"
+    },
+    {
+      "label": "Talk_102",
+      "en": "{{3:1:0000}}I may end up with nothing to eat but\n{{0:3:0200}}dubious food{{0:3:FFFF}}...but I won't achieve my\ngoal unless I make some sacrifices!\n{{3:1:0001}}I don't see what's so dubious about\nusing monster parts, though...",
+      "tr": "{{3:1:0000}}Elimde yiyecek olarak sadece {{0:3:0200}}şüpheli\nyemek{{0:3:FFFF}} kalsa da... fedakarlık yapmadan\nhedefime ulaşamam!\n{{3:1:0001}}Canavar parçası kullanmanın nesi\nşüpheli onu da anlamıyorum gerçi..."
+    },
+    {
+      "label": "Talk_103",
+      "en": "{{3:1:0500}}Even when I use ingredients I'm certain\nwill be perfect, there are lots of times I\nstill mess it up.{{5:1}} Cooking is complicated.",
+      "tr": "{{3:1:0500}}Kusursuz olacağına emin olduğum\nmalzemeleri kullansam bile çoğu zaman\nyine batırıyorum.{{5:1}} Aşçılık karmaşık iş."
+    },
+    {
+      "label": "Talk_050",
+      "en": "{{3:1:0009}}Oh, thank you! Now I'm going to keep up\nmy cooking practice!\n\nNext up...{{5:1}}adding a subtle splash\nof seasoning!!",
+      "tr": "{{3:1:0009}}Ah, teşekkürler! Şimdi yemek pratiğime\ndevam edeceğim!\n\nSıradaki adım...{{5:1}} ince bir tutam\nbaharat eklemek!!"
+    },
+    {
+      "label": "Talk_051",
+      "en": "{{3:1:0001}}Oh, that's too bad. It was a pretty\nspecial recipe, too...",
+      "tr": "{{3:1:0001}}Ah, ne yazık. Çok da özel bir\ntarifti oysa..."
+    },
+    {
+      "label": "Talk_052",
+      "en": "{{3:1:0000}}Hey, it's you! You don't have to say a\nword. You're back to hear the recipes\nI came up with again, aren't you?\nI have recipes for a lavish meat dish,\nan ancient meat dish, and an ultimate\nsurvival dish. Which will you learn?{{1:6:0700080009000B000003}}",
+      "tr": "{{3:1:0000}}Hey, sensin! Tek kelime etmene gerek\nyok. Bulduğum tarifleri tekrar dinlemeye\ngeldin, değil mi?\nGörkemli et yemeği, kadim et yemeği ve\nnihai hayatta kalma yemeği tariflerim\nvar. Hangisini öğrenmek istersin?{{1:6:0700080009000B000003}}"
+    },
+    {
+      "label": "Talk_053",
+      "en": "{{3:1:0000}}Do you want to hear another recipe?{{1:6:0700080009000B000003}}",
+      "tr": "{{3:1:0000}}Başka bir tarif dinlemek ister misin?{{1:6:0700080009000B000003}}"
+    },
+    {
+      "label": "Talk_054",
+      "en": "{{3:1:0300}}My endeavors today have only added to\nthe wreckage that is my culinary career...\n\nBut tomorrow... Tomorrow is definitely\nthe day I turn it all around!",
+      "tr": "{{3:1:0300}}Bugünkü çabalarım aşçılık kariyerimin\nenkazına yenilerini eklemekten başka\nişe yaramadı...\nAma yarın... Yarın her şeyi tersine\nçevireceğim gün olacak!"
+    },
+    {
+      "label": "Talk_055",
+      "en": "{{3:1:0000}}Hm?{{5:0}} Oh, it's you...\n\n\nYou have a satisfied look on your face,\nlike you've accomplished something\nand are all proud of it and stuff.\n{{3:1:0500}}Wish I knew what it was like to have\nthat look...\n\n{{3:1:0000}}Well, anyway. To show off the fruits of my\ntraining, I'm going to tell you all about\nthe recipes I've created!\nI have recipes for a lavish meat dish,\nan ancient meat dish, and an ultimate\nsurvival dish. Which will you learn?{{1:6:0700080009000B000003}}",
+      "tr": "{{3:1:0000}}Hı?{{5:0}} Ah, sensin...\n\n\nYüzünde bir şeyi başarmış ve bundan\ngurur duymuş gibi memnun bir ifade var.\n\n{{3:1:0500}}Keşke o ifadenin nasıl bir his olduğunu\nbilseydim...\n\n{{3:1:0000}}Neyse. Çalışmalarımın meyvesini\ngöstermek için sana yarattığım tarifleri\nanlatacağım!\nGörkemli et yemeği, kadim et yemeği ve\nnihai hayatta kalma yemeği tariflerim\nvar. Hangisini öğrenmek istersin?{{1:6:0700080009000B000003}}"
+    },
+    {
+      "label": "Talk_056",
+      "en": "{{3:1:0010}}*sigh* Why do I mess it up every time\nI try to cook?{{1:4:060001000001}}",
+      "tr": "{{3:1:0010}}*iç çeker* Ne zaman yemek yapmaya\nçalışsam neden batırıyorum?{{1:4:060001000001}}"
+    },
+    {
+      "label": "0000",
+      "en": "It's burning. Badly.",
+      "tr": "Yanıyor. Hem de fena."
+    },
+    {
+      "label": "0001",
+      "en": "Good luck!",
+      "tr": "İyi şanslar!"
+    },
+    {
+      "label": "0006",
+      "en": "Teach me a recipe.",
+      "tr": "Bana bir tarif öğret."
+    },
+    {
+      "label": "0007",
+      "en": "Lavish meat dish",
+      "tr": "Görkemli et yemeği"
+    },
+    {
+      "label": "0008",
+      "en": "Ancient meat dish",
+      "tr": "Kadim et yemeği"
+    },
+    {
+      "label": "0009",
+      "en": "Ultimate survival dish",
+      "tr": "Nihai hayatta kalma yemeği"
+    },
+    {
+      "label": "0010",
+      "en": "That sounds gross.",
+      "tr": "Kulağa iğrenç geliyor."
+    },
+    {
+      "label": "0011",
+      "en": "Never mind.",
+      "tr": "Boş ver."
+    },
+    {
+      "label": "0012",
+      "en": "Who are YOU?",
+      "tr": "SEN kimsin?"
+    },
+    {
+      "label": "0013",
+      "en": "Your smoke signal?",
+      "tr": "Duman işaretin mi?"
+    },
+    {
+      "label": "Talk006",
+      "en": "{{4:1:2BCD}}A tablespoon of rock salt!",
+      "tr": "{{4:1:2BCD}}Bir yemek kaşığı kaya tuzu!"
+    },
+    {
+      "label": "Talk008",
+      "en": "{{4:1:2BCD}}Now add some Lynel guts!",
+      "tr": "{{4:1:2BCD}}Şimdi biraz Lynel iç organı ekle!"
+    },
+    {
+      "label": "Talk009",
+      "en": "{{4:1:2CCD}}Luminous stone to taste!",
+      "tr": "{{4:1:2CCD}}Tadına göre parlayan taş!"
+    },
+    {
+      "label": "Talk010",
+      "en": "{{4:1:2CCD}}Now add an ancient gear!",
+      "tr": "{{4:1:2CCD}}Şimdi bir kadim dişli ekle!"
+    },
+    {
+      "label": "Talk007",
+      "en": "{{4:1:1FCD}}{{0:2:5000}}Zzz... Needs more salt... Nooo, too much salt...{{0:2:6400}}",
+      "tr": "{{4:1:1FCD}}{{0:2:5000}}Zzz... Biraz daha tuz... Hayır, çok tuzlu oldu...{{0:2:6400}}"
+    }
+  ]
+}

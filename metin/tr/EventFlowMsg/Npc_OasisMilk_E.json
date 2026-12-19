@@ -1,0 +1,80 @@
+{
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "entries": [
+    {
+      "label": "talk10",
+      "en": "{{3:1:0001}}{{4:1:1CCD}}Vasaaq...",
+      "tr": "{{3:1:0001}}{{4:1:1CCD}}Vasaaq..."
+    },
+    {
+      "label": "talk00",
+      "en": "{{3:1:0000}}Oh, are you a Hylian vai?\nWe don't see too many of you...\n\nI can't tell how old you are, but you look\na little young to be coming to my shop.\n\nYou see, we mix special drinks here.\nDrinks that are definitely just for adults...{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Oo, bir Hylian vai misin?\nSizin gibileri pek sık görmeyiz...\n\nYaşını kestiremiyorum ama dükkanıma\ngelmek için biraz genç görünüyorsun.\n\nBak, biz burada özel içecekler hazırlarız.\nKesinlikle sadece yetişkinlere göre...{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk04",
+      "en": "{{3:1:0000}}Oh, are you a Hylian vai?\nWe don't see too many of you...\n\nI can't tell how old you are, but you look\na little young to be coming to my shop.\n\nYou see, we mix special drinks here.\nDrinks that are definitely just for adults...{{1:6:00000100030002000003}}",
+      "tr": "{{3:1:0000}}Oo, bir Hylian vai misin?\nSizin gibileri pek sık görmeyiz...\n\nYaşını kestiremiyorum ama dükkanıma\ngelmek için biraz genç görünüyorsun.\n\nBak, biz burada özel içecekler hazırlarız.\nKesinlikle sadece yetişkinlere göre...{{1:6:00000100030002000003}}"
+    },
+    {
+      "label": "0000",
+      "en": "Special drinks?",
+      "tr": "Özel içecekler mi?"
+    },
+    {
+      "label": "0001",
+      "en": "Recommendations?",
+      "tr": "Ne önerirsin?"
+    },
+    {
+      "label": "0002",
+      "en": "Good-bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "label": "0003",
+      "en": "How about milk?",
+      "tr": "Peki ya süt?"
+    },
+    {
+      "label": "talk01",
+      "en": "{{3:1:0004}}Well, a big part of the drink is the\nice we use from the {{0:3:0200}}icehouse{{0:3:FFFF}}.\nIt makes them especially refreshing.",
+      "tr": "{{3:1:0004}}Aslında işin büyük sırrı {{0:3:0200}}buzhaneden{{0:3:FFFF}}\ngetirdiğimiz buzda.\nİçecekleri olağanüstü ferahlatıcı yapıyor."
+    },
+    {
+      "label": "talk02",
+      "en": "{{3:1:0004}}Our featured cocktail is called {{0:3:0200}}Noble\nPursuit{{0:3:FFFF}}. Many of our customers come\nhere specifically to order it.\nThe light, sweet taste... {{5:1}}The cool\nsensation from each sip...{{5:1}} It's like\ndrinking distilled motivation!",
+      "tr": "{{3:1:0004}}En meşhur kokteylimiz {{0:3:0200}}Asil Tutku{{0:3:FFFF}}.\nMüşterilerimizin çoğu özellikle onu\niçmek için gelir.\nHafif, tatlı lezzeti... {{5:1}}Her yudumda\nverdiği serinlik...{{5:1}} Adeta damıtılmış\nmotivasyon içmek gibi!"
+    },
+    {
+      "label": "talk06",
+      "en": "{{3:1:0006}}Milk?!{{5:2}} We don't carry anything as\nchildish as milk here!\n\nDid Greta tell you to come here and ask\nthat? That store clerk is just playing\na prank on you.\n{{3:1:0B00}}Good grief, doesn't she have anything\nbetter to do with her time?\n\nShe's always being so secretive about\nher shop. But hiding something just\nmakes young people more interested...",
+      "tr": "{{3:1:0006}}Süt mü?!{{5:2}} Burada süt gibi çocukça\nşeyler bulundurmayız!\n\nBuraya gelip bunu sormanı Greta mı\nsöyledi? O tezgahtar sana şaka yapıyor.\n\n{{3:1:0B00}}Pes doğrusu, yapacak daha iyi bir işi\nyok mu onun?\n\nDükkanı konusunda hep böyle gizemli\ndavranır. Ama bir şeyi saklamak gençlerin\nilgisini daha da çeker..."
+    },
+    {
+      "label": "talk03",
+      "en": "{{3:1:000D}}Sav'orq, little vai...",
+      "tr": "{{3:1:000D}}Sav'orq, küçük vai..."
+    },
+    {
+      "label": "talk09",
+      "en": "{{3:1:0B00}}That reminds me... I haven't seen Pokki\naround lately...\n\nShe used to come here every day to\ndrink a {{0:3:0200}}Noble Pursuit{{0:3:FFFF}}, too.\n\n{{3:1:0002}}Oh, I'm sorry! I don't know why I'm even\ntelling you this.",
+      "tr": "{{3:1:0B00}}Aklıma geldi... Pokki'yi son zamanlarda\nhiç görmedim...\n\nEskiden her gün gelip bir {{0:3:0200}}Asil Tutku{{0:3:FFFF}}\niçerdi.\n\n{{3:1:0002}}Ah, kusura bakma! Bunu sana niye\nanlatıyorum ki."
+    },
+    {
+      "label": "talk07",
+      "en": "{{3:1:0000}}Well, you're a little too young to be\nhere, don't you think?{{1:5:0000010002000002}}",
+      "tr": "{{3:1:0000}}Burada olmak için biraz fazla gençsin,\nsence de öyle değil mi?{{1:5:0000010002000002}}"
+    },
+    {
+      "label": "talk08",
+      "en": "{{3:1:0000}}Well, you're a little too young to be\nhere, don't you think?{{1:6:00000100030002000003}}",
+      "tr": "{{3:1:0000}}Burada olmak için biraz fazla gençsin,\nsence de öyle değil mi?{{1:6:00000100030002000003}}"
+    },
+    {
+      "label": "talk05",
+      "en": "{{3:1:0119}}Vasaaq, little Hylian vai.{{5:2}} I've heard\npeople beyond our walls were cold, but\nyou don't seem to be...\nBe sure to come back when you're all\ngrown up. I'll help you celebrate with\na {{0:3:0200}}Noble Pursuit{{0:3:FFFF}}!",
+      "tr": "{{3:1:0119}}Vasaaq, küçük Hylian vai.{{5:2}} Surlarımızın\ndışındaki insanların soğuk olduğunu\nduymuştum ama sen öyle değilsin...\nBüyüyünce mutlaka tekrar gel.\nBunu bir {{0:3:0200}}Asil Tutku{{0:3:FFFF}} ile kutlarız!"
+    }
+  ]
+}

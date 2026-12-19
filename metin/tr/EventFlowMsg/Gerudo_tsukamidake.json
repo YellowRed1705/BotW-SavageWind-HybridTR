@@ -1,0 +1,115 @@
+{
+  "file": "EventFlowMsg/Gerudo_tsukamidake.msbt",
+  "entries": [
+    {
+      "label": "Talk_001",
+      "en": "{{3:1:0000}}Buddy...\n\n\nGot any {{0:3:0200}}rushrooms{{0:3:FFFF}}?{{1:10:000001CD}}",
+      "tr": "{{3:1:0000}}Ahbap...\n\n\nHiç {{0:3:0200}}hız mantarın{{0:3:FFFF}} var mı?{{1:10:000001CD}}"
+    },
+    {
+      "label": "Talk_011",
+      "en": "{{3:1:0000}}Lady...{{5:2}}\n\n\nOh, uhh... {{5:2}}I mean, buddy... \nThrew me off with that outfit...{{5:2}}\n\nAnyway...{{5:2}} Got any {{0:3:0200}}rushrooms{{0:3:FFFF}}?{{1:10:000001CD}}",
+      "tr": "{{3:1:0000}}Hanımefendi...{{5:2}}\n\n\nAh, şey... {{5:2}}Yani ahbap...\nO kıyafet kafamı karıştırdı...{{5:2}}\n\nNeyse...{{5:2}} Hiç {{0:3:0200}}hız mantarın{{0:3:FFFF}} var mı?{{1:10:000001CD}}"
+    },
+    {
+      "label": "0000",
+      "en": "What's the matter?",
+      "tr": "Ne oldu?"
+    },
+    {
+      "label": "Talk_002",
+      "en": "{{3:1:0900}}See, I... I'm tired.\n\n\nTired of going normal speed, I mean...\n\n\nI first tried {{0:3:0200}}rushrooms {{0:3:FFFF}}when I was five\nyears old...\n\nAnd come to think of it, I ate them every\nday since without fail...\n\n{{3:1:0000}}Back in the day, I'd win every race I ran\nthanks to those things...\n\n{{3:1:0900}}Cut to 55 years later...{{5:2}}\n\n\nNow I can barely drag these bones off\nthe ground without those {{0:3:0200}}rushrooms{{0:3:FFFF}}.\n\nBut no matter how many I eat to fortify\nmyself...\n\nI'm just too old to get up the cliffs to\npick {{0:3:0200}}rushrooms{{0:3:FFFF}} where they grow...\n\n{{3:1:0004}}That's why I'm letting all able-bodied\nsorts know that I'm in the market for 'em.\n\nI'll give a {{0:3:0000}}diamond{{0:3:FFFF}} for {{0:3:0200}}55 rushrooms{{0:3:FFFF}}. \nThat's worth the effort, right?\n\nIf you want to do business, just come\ntalk to me. I'm always here.",
+      "tr": "{{3:1:0900}}Bak, ben... yoruldum.\n\n\nNormal hızda yaşamaktan yoruldum yani...\n\n\n{{0:3:0200}}Hız mantarını{{0:3:FFFF}} ilk kez beş yaşındayken\ntatmıştım...\n\nDüşünüyorum da o günden beri tek bir\ngün bile aksatmadan yedim...\n\n{{3:1:0000}}Eskiden onlar sayesinde girdiğim her\nyarışı kazanırdım...\n\n{{3:1:0900}}Aradan 55 yıl geçti...{{5:2}}\n\n\nŞimdi o {{0:3:0200}}hız mantarları{{0:3:FFFF}} olmadan bu\nkemikleri yerden zor kaldırıyorum.\n\nAma kendime gelmek için ne kadar yersem\nyiyeyim...\n\n{{0:3:0200}}Hız mantarlarının{{0:3:FFFF}} yetiştiği kayalıklara\ntırmanamayacak kadar yaşlandım artık...\n\n{{3:1:0004}}O yüzden eli ayağı tutan herkese alıcı\nolduğumu duyuruyorum.\n\n{{0:3:0200}}55 hız mantarına{{0:3:FFFF}} bir {{0:3:0000}}elmas{{0:3:FFFF}} veririm.\nZahmete değer, değil mi?\n\nTicaret yapmak istersen gelip beni bul.\nHep buradayım."
+    },
+    {
+      "label": "Talk_050",
+      "en": "{{3:1:0004}}I thought you'd come back...\n\n\nYou bring the stuff?{{1:5:0400050006000002}}",
+      "tr": "{{3:1:0004}}Döneceğini biliyordum...\n\n\nMalı getirdin mi?{{1:5:0400050006000002}}"
+    },
+    {
+      "label": "0004",
+      "en": "I brought 'em.",
+      "tr": "Getirdim."
+    },
+    {
+      "label": "0005",
+      "en": "Where are they?",
+      "tr": "Nerede yetişirler?"
+    },
+    {
+      "label": "0006",
+      "en": "Not yet.",
+      "tr": "Henüz değil."
+    },
+    {
+      "label": "Talk_051",
+      "en": "{{3:1:0000}}{{0:2:5000}}5... {{5:0}}15... {{5:0}}25... {{5:0}}35...{{5:0}} 55...{{0:2:6400}}\n\n\n{{3:1:0009}}Heh, yep, they're all here...{{5:2}}\n\n\nI left that rock I promised you {{0:3:0200}}behind the\nstable{{0:3:FFFF}}.\n\n{{3:1:0510}}Beats me why anyone would go to such\ntrouble for a little ol' rock...\n\n{{3:1:0000}}I'd rather have {{0:3:0200}}rushrooms{{0:3:FFFF}} any day.",
+      "tr": "{{3:1:0000}}{{0:2:5000}}5... {{5:0}}15... {{5:0}}25... {{5:0}}35...{{5:0}} 55...{{0:2:6400}}\n\n\n{{3:1:0009}}Heh, evet, hepsi tamam...{{5:2}}\n\n\nSana söz verdiğim o taşı {{0:3:0200}}ahırın arkasına{{0:3:FFFF}}\nbıraktım.\n\n{{3:1:0510}}Birinin ufacık bir taş için bunca\nzahmete girmesine aklım ermiyor...\n\n{{3:1:0000}}Ben her zaman {{0:3:0200}}hız mantarını{{0:3:FFFF}} tercih\nederim."
+    },
+    {
+      "label": "Talk_059",
+      "en": "{{0:2:5000}}{{3:1:0000}}5... {{5:0}}15... {{5:0}}25... {{5:0}}35...{{5:0}} 55...{{0:2:6400}}\n\n\n{{3:1:0009}}Yesss. That's what I like to see!{{5:2}}",
+      "tr": "{{0:2:5000}}{{3:1:0000}}5... {{5:0}}15... {{5:0}}25... {{5:0}}35...{{5:0}} 55...{{0:2:6400}}\n\n\n{{3:1:0009}}Eveet. İşte görmek istediğim bu!{{5:2}}"
+    },
+    {
+      "label": "Talk_052",
+      "en": "{{3:1:0009}}Heh. Come back when you get more.\nI'm always here.\n\n{{3:1:0510}}I can't give you any more diamonds,\nbut I CAN offer twice the market value\nfor 'em.\n{{3:1:0000}}Just remember that I won't deal in any\nvolume other than {{0:3:0200}}55{{0:3:FFFF}} at a time.",
+      "tr": "{{3:1:0009}}Heh. Daha fazla bulunca yine gel.\nHep buradayım.\n\n{{3:1:0510}}Artık elmas veremem ama piyasa\ndeğerinin iki katını öderim.\n\n{{3:1:0000}}Yalnız unutma, tek seferde {{0:3:0200}}55{{0:3:FFFF}}\ntaneden başka miktarla iş yapmam."
+    },
+    {
+      "label": "Talk_063",
+      "en": "{{3:1:0009}}I'll happily take another batch anytime\nyou've got one. I'll always be right here.",
+      "tr": "{{3:1:0009}}Bir parti daha bulduğunda memnuniyetle\nalırım. Her zaman tam burada olacağım."
+    },
+    {
+      "label": "Talk_053",
+      "en": "{{3:1:0210}}...Buddy.{{5:2}} You know the deal was for {{0:3:0200}}55{{0:3:FFFF}}...\n\n\nI have no use for a random number of\n{{0:3:0200}}rushrooms{{0:3:FFFF}}. Just can't do it.\n\n{{3:1:0000}}If you want to make a deal with me,\nbring me {{0:3:0200}}55{{0:3:FFFF}} {{0:3:0200}}rushrooms{{0:3:FFFF}}.",
+      "tr": "{{3:1:0210}}...Ahbap.{{5:2}} Anlaşmamız {{0:3:0200}}55{{0:3:FFFF}} taneydi...\n\n\nRastgele sayıda {{0:3:0200}}hız mantarı{{0:3:FFFF}} işime\nyaramaz. Kusura bakma.\n\n{{3:1:0000}}Benimle iş yapmak istiyorsan {{0:3:0200}}55{{0:3:FFFF}}\n{{0:3:0200}}hız mantarı{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "Talk_054",
+      "en": "{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}5... {{5:0}}15...{{5:2}} Uh...{{5:0}} Huh.{{5:2}}\n\n\n{{3:1:0210}}...Hey. {{5:0}}Buddy.{{5:2}} The deal was for {{0:3:0200}}55{{0:3:FFFF}}.\n\n\nWhat am I supposed to do with some\nrandom number of {{0:3:0200}}rushrooms{{0:3:FFFF}}?\n\n{{3:1:0000}}If you want to make a deal with me,\nbring me {{0:3:0200}}55{{0:3:FFFF}} {{0:3:0200}}rushrooms{{0:3:FFFF}}.",
+      "tr": "{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}5... {{5:0}}15...{{5:2}} Şey...{{5:0}} Ha.{{5:2}}\n\n\n{{3:1:0210}}...Hey. {{5:0}}Ahbap.{{5:2}} Anlaşmamız {{0:3:0200}}55{{0:3:FFFF}} taneydi.\n\n\nRastgele sayıda {{0:3:0200}}hız mantarını{{0:3:FFFF}} ne\nyapayım ben?\n\n{{3:1:0000}}Benimle iş yapmak istiyorsan {{0:3:0200}}55{{0:3:FFFF}}\n{{0:3:0200}}hız mantarı{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "Talk_056",
+      "en": "{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}5... {{5:0}}15... {{5:0}}25...{{5:2}} Uh...{{5:0}} Huh.{{5:2}}\n\n\n{{0:2:5000}}{{3:1:0210}}{{0:2:6400}}...Hey. {{5:0}}Buddy.{{5:2}} The deal was for {{0:3:0200}}55{{0:3:FFFF}}.\n\n\nWhat am I supposed to do with some\nrandom number of {{0:3:0200}}rushrooms{{0:3:FFFF}}?\n\n{{3:1:0000}}If you want to make a deal with me,\nbring me {{0:3:0200}}55{{0:3:FFFF}} {{0:3:0200}}rushrooms{{0:3:FFFF}}.",
+      "tr": "{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}5... {{5:0}}15... {{5:0}}25...{{5:2}} Şey...{{5:0}} Ha.{{5:2}}\n\n\n{{0:2:5000}}{{3:1:0210}}{{0:2:6400}}...Hey. {{5:0}}Ahbap.{{5:2}} Anlaşmamız {{0:3:0200}}55{{0:3:FFFF}} taneydi.\n\n\nRastgele sayıda {{0:3:0200}}hız mantarını{{0:3:FFFF}} ne\nyapayım ben?\n\n{{3:1:0000}}Benimle iş yapmak istiyorsan {{0:3:0200}}55{{0:3:FFFF}}\n{{0:3:0200}}hız mantarı{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "Talk_057",
+      "en": "{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}5... {{5:0}}15... {{5:0}}25... 35...{{5:2}} Uh...{{5:0}} Huh.{{5:2}}\n\n\n{{0:2:5000}}{{3:1:0210}}{{0:2:6400}}...Hey. {{5:0}}Buddy.{{5:2}} The deal was for {{0:3:0200}}55{{0:3:FFFF}}.\n\n\nWhat am I supposed to do with some\nrandom number of {{0:3:0200}}rushrooms{{0:3:FFFF}}?\n\n{{3:1:0000}}If you want to make a deal with me,\nbring me {{0:3:0200}}55{{0:3:FFFF}} {{0:3:0200}}rushrooms{{0:3:FFFF}}.",
+      "tr": "{{0:2:5000}}{{3:1:0001}}{{0:2:6400}}5... {{5:0}}15... {{5:0}}25... 35...{{5:2}} Şey...{{5:0}} Ha.{{5:2}}\n\n\n{{0:2:5000}}{{3:1:0210}}{{0:2:6400}}...Hey. {{5:0}}Ahbap.{{5:2}} Anlaşmamız {{0:3:0200}}55{{0:3:FFFF}} taneydi.\n\n\nRastgele sayıda {{0:3:0200}}hız mantarını{{0:3:FFFF}} ne\nyapayım ben?\n\n{{3:1:0000}}Benimle iş yapmak istiyorsan {{0:3:0200}}55{{0:3:FFFF}}\n{{0:3:0200}}hız mantarı{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "Talk_055",
+      "en": "{{3:1:0004}}You want to know where to pick\n{{0:3:0200}}rushrooms{{0:3:FFFF}}?\n\nThey grow all over the place.\n\n\n{{0:3:0200}}Rushrooms {{0:3:FFFF}}tend to grow on cliffs, \nso they'll be everywhere around here.\nNo shortage of cliffs.\nIf I was five years younger, I'd be picking\nthem myself...",
+      "tr": "{{3:1:0004}}{{0:3:0200}}Hız mantarlarını{{0:3:FFFF}} nereden toplayacağını\nmı öğrenmek istiyorsun?\n\nHer yerde yetişirler.\n\n\n{{0:3:0200}}Hız mantarları{{0:3:FFFF}} genelde kayalıklarda\nçıkar, o yüzden buralarda bolca vardır.\nKayalık bol ne de olsa.\nBeş yaş daha genç olsam kendim\ntoplardım..."
+    },
+    {
+      "label": "Talk_060",
+      "en": "{{3:1:0000}}Heyyy...{{5:2}}",
+      "tr": "{{3:1:0000}}Heyyy...{{5:2}}"
+    },
+    {
+      "label": "Talk_061",
+      "en": "{{3:1:0004}}The deal's for {{0:3:0200}}55{{0:3:FFFF}}...{{5:2}} It might be a pain to\nget 'em all, but I hear {{0:3:0200}}diamonds {{0:3:FFFF}}have a\npretty high value throughout Hyrule.\nNot a bad deal, eh?{{5:2}} And I'm always\nwaiting right here when you're ready\nto do business.",
+      "tr": "{{3:1:0004}}Anlaşma {{0:3:0200}}55{{0:3:FFFF}} tane...{{5:2}} Hepsini toplamak\nzahmetli olabilir ama duyduğuma göre\n{{0:3:0200}}elmas{{0:3:FFFF}} tüm Hyrule'da çok para edermiş.\nFena anlaşma değil, ha?{{5:2}} İş yapmaya\nhazır olduğunda ben hep burada\nbekliyor olacağım."
+    },
+    {
+      "label": "Talk_062",
+      "en": "{{3:1:0000}}...Zero.{{5:2}}{{0:4}}{{0:2:5000}}{{3:1:0210}}{{0:2:6400}}...Hey.{{5:0}} Buddy.{{5:2}} The deal was for {{0:3:0200}}55{{0:3:FFFF}}...\n\n\nI have no use for jokes. They're a waste\nof both breath and time.\n\n{{3:1:0000}}If you want to make a deal with me,\nbring me {{0:3:0200}}55 rushrooms{{0:3:FFFF}}.",
+      "tr": "{{3:1:0000}}...Sıfır.{{5:2}}{{0:4}}{{0:2:5000}}{{3:1:0210}}{{0:2:6400}}...Hey.{{5:0}} Ahbap.{{5:2}} Anlaşmamız {{0:3:0200}}55{{0:3:FFFF}} taneydi...\n\n\nŞakalara karnım tok. Hem nefes hem\nvakit israfı.\n\n{{3:1:0000}}Benimle iş yapmak istiyorsan {{0:3:0200}}55 hız\nmantarı{{0:3:FFFF}} getir."
+    },
+    {
+      "label": "Talk_1000",
+      "en": "{{0:2:5000}}{{4:1:1FCD}}Rush... Rush...{{0:2:6400}}",
+      "tr": "{{0:2:5000}}{{4:1:1FCD}}Hız... Hız...{{0:2:6400}}"
+    },
+    {
+      "label": "Near01",
+      "en": "{{4:1:0BCD}}Not enough...",
+      "tr": "{{4:1:0BCD}}Yeterli değil..."
+    }
+  ]
+}

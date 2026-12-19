@@ -1,0 +1,605 @@
+{
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "entries": [
+    {
+      "label": "Weapon_Lsword_056_Name",
+      "en": "Korok Leaf",
+      "tr": "Korok Yaprağı"
+    },
+    {
+      "label": "Weapon_Lsword_056_Desc",
+      "en": "A single swing of this giant, sturdy leaf can\ncreate a gust of wind strong enough to blow\naway light objects. These will sometimes fall\noff trees as they're chopped down.",
+      "tr": "Bu dev ve sağlam yaprağın tek bir savruluşu,\nhafif nesneleri uçuracak kadar güçlü bir rüzgar\nyaratır. Bazen ağaçlar kesildiğinde dallardan\ndüşebilir."
+    },
+    {
+      "label": "Weapon_Lsword_056_PictureBook",
+      "en": "A single swing of this giant, sturdy leaf can\ncreate a gust of wind strong enough to blow\naway light objects. These will sometimes fall\noff trees as they're chopped down.",
+      "tr": "Bu dev ve sağlam yaprağın tek bir savruluşu,\nhafif nesneleri uçuracak kadar güçlü bir rüzgar\nyaratır. Bazen ağaçlar kesildiğinde dallardan\ndüşebilir."
+    },
+    {
+      "label": "Weapon_Lsword_045_Name",
+      "en": "Farming Hoe",
+      "tr": "Çiftçi Çapası"
+    },
+    {
+      "label": "Weapon_Lsword_045_Desc",
+      "en": "A farming tool primarily used for tilling fields.\nIts fine craftsmanship is sturdy enough\nto withstand backbreaking fieldwork, but\nits battle applications are untested.",
+      "tr": "Öncelikle tarla sürmek için kullanılan bir\ntarım aleti. İnce işçiliği zorlu tarla işlerine\ndayanacak kadar sağlamdır ama savaşta ne\nişe yarayacağı denenmemiştir."
+    },
+    {
+      "label": "Weapon_Lsword_045_PictureBook",
+      "en": "A farming tool primarily used for tilling fields.\nIts fine craftsmanship is sturdy enough\nto withstand backbreaking fieldwork, but\nits battle applications are untested.",
+      "tr": "Öncelikle tarla sürmek için kullanılan bir\ntarım aleti. İnce işçiliği zorlu tarla işlerine\ndayanacak kadar sağlamdır ama savaşta ne\nişe yarayacağı denenmemiştir."
+    },
+    {
+      "label": "Weapon_Lsword_038_Name",
+      "en": "Boat Oar",
+      "tr": "Sandal Küreği"
+    },
+    {
+      "label": "Weapon_Lsword_038_Desc",
+      "en": "Made for paddling boats, but it was made\nsturdy enough to fight strong currents.\nMaybe it's useful for self-defense in a pinch.",
+      "tr": "Sandal çekmek için üretilmiştir ama güçlü\nakıntılara dayanacak kadar sağlamdır. Zorda\nkalındığında kendini savunmak için iş görebilir."
+    },
+    {
+      "label": "Weapon_Lsword_038_PictureBook",
+      "en": "Made for paddling boats, but it was made\nsturdy enough to fight strong currents.\nMaybe it's useful for self-defense in a pinch.",
+      "tr": "Sandal çekmek için üretilmiştir ama güçlü\nakıntılara dayanacak kadar sağlamdır. Zorda\nkalındığında kendini savunmak için iş görebilir."
+    },
+    {
+      "label": "Weapon_Lsword_032_Name",
+      "en": "Woodcutter's Axe",
+      "tr": "Oduncu Baltası"
+    },
+    {
+      "label": "Weapon_Lsword_032_Desc",
+      "en": "A woodcutter's tool of choice for felling trees.\nIts formidable weight and uneven balancing\nmake it a slow, inefficient weapon.",
+      "tr": "Oduncuların ağaç keserken tercih ettiği alet.\nAşırı ağırlığı ve dengesiz yapısı yüzünden\nyavaş ve verimsiz bir silahtır."
+    },
+    {
+      "label": "Weapon_Lsword_032_PictureBook",
+      "en": "A woodcutter's tool of choice for felling trees.\nIts formidable weight and uneven balancing\nmake it a slow, inefficient weapon.",
+      "tr": "Oduncuların ağaç keserken tercih ettiği alet.\nAşırı ağırlığı ve dengesiz yapısı yüzünden\nyavaş ve verimsiz bir silahtır."
+    },
+    {
+      "label": "Weapon_Lsword_030_Name",
+      "en": "Double Axe",
+      "tr": "Çift Ağızlı Balta"
+    },
+    {
+      "label": "Weapon_Lsword_030_Desc",
+      "en": "This double-sided axe was designed with\nfighting in mind. It's a bit unwieldy, so it\nrequires a well-practiced technique to\nuse efficiently.",
+      "tr": "Savaş için tasarlanmış çift ağızlı bir balta.\nKullanması biraz güç olduğundan verimli\nbiçimde savurmak için sağlam bir teknik\ngerektirir."
+    },
+    {
+      "label": "Weapon_Lsword_030_PictureBook",
+      "en": "This double-sided axe was designed with\nfighting in mind. It's a bit unwieldy, so it\nrequires a well-practiced technique to\nuse efficiently.",
+      "tr": "Savaş için tasarlanmış çift ağızlı bir balta.\nKullanması biraz güç olduğundan verimli\nbiçimde savurmak için sağlam bir teknik\ngerektirir."
+    },
+    {
+      "label": "Weapon_Lsword_031_Name",
+      "en": "Iron Sledgehammer",
+      "tr": "Demir Balyoz"
+    },
+    {
+      "label": "Weapon_Lsword_031_Desc",
+      "en": "This large iron sledgehammer was originally\nused for mining, but it works reasonably well\nas a weapon too. ",
+      "tr": "Aslen madencilikte kullanılan bu büyük demir\nbalyoz, silah olarak da hiç fena iş çıkarmaz."
+    },
+    {
+      "label": "Weapon_Lsword_031_PictureBook",
+      "en": "This large iron sledgehammer was originally\nused for mining, but it works reasonably well\nas a weapon too. ",
+      "tr": "Aslen madencilikte kullanılan bu büyük demir\nbalyoz, silah olarak da hiç fena iş çıkarmaz."
+    },
+    {
+      "label": "Weapon_Lsword_051_Name",
+      "en": "Giant Boomerang",
+      "tr": "Dev Bumerang"
+    },
+    {
+      "label": "Weapon_Lsword_051_Desc",
+      "en": "This massive boomerang requires two hands.\nOriginally used for hunting, it was modified\nfor use as a weapon. The blades on the\ninner curves make it a bit tricky to wield.",
+      "tr": "İki elle kullanılan bu devasa bumerang, aslen\navcılık içindi ancak silaha dönüştürüldü.\nİç kıvrımlarındaki bıçaklar yüzünden kullanması\nbiraz ustalık ister."
+    },
+    {
+      "label": "Weapon_Lsword_051_PictureBook",
+      "en": "This massive boomerang requires two hands.\nOriginally used for hunting, it was modified\nfor use as a weapon. The blades on the\ninner curves make it a bit tricky to wield.",
+      "tr": "İki elle kullanılan bu devasa bumerang, aslen\navcılık içindi ancak silaha dönüştürüldü.\nİç kıvrımlarındaki bıçaklar yüzünden kullanması\nbiraz ustalık ister."
+    },
+    {
+      "label": "Weapon_Lsword_001_Name",
+      "en": "Traveler's Claymore",
+      "tr": "Gezgin Büyük Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_001_Desc",
+      "en": "A basic two-handed sword often\nwielded by aspiring adventurers.\nIts immense weight can knock enemies'\nshields right out of their hands.",
+      "tr": "Maceraya yeni atılanların sıkça kullandığı\nsade bir çift elli kılıç. Muazzam ağırlığıyla\ndüşmanların kalkanlarını ellerinden fırlatıp\natabilir."
+    },
+    {
+      "label": "Weapon_Lsword_001_PictureBook",
+      "en": "A basic two-handed sword often\nwielded by aspiring adventurers.\nIts immense weight can knock enemies'\nshields right out of their hands.",
+      "tr": "Maceraya yeni atılanların sıkça kullandığı\nsade bir çift elli kılıç. Muazzam ağırlığıyla\ndüşmanların kalkanlarını ellerinden fırlatıp\natabilir."
+    },
+    {
+      "label": "Weapon_Lsword_002_Name",
+      "en": "Soldier's Claymore",
+      "tr": "Asker Büyük Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_002_Desc",
+      "en": "A two-handed sword designed for combat.\nIt's heavy and hard to use but has decent\nbuild quality and durability.",
+      "tr": "Savaş için tasarlanmış çift elli bir kılıç.\nAğır ve kullanması zordur ama işçiliği ve\ndayanıklılığı gayet iyidir."
+    },
+    {
+      "label": "Weapon_Lsword_002_PictureBook",
+      "en": "A two-handed sword designed for combat.\nIt's heavy and hard to use but has decent\nbuild quality and durability.",
+      "tr": "Savaş için tasarlanmış çift elli bir kılıç.\nAğır ve kullanması zordur ama işçiliği ve\ndayanıklılığı gayet iyidir."
+    },
+    {
+      "label": "Weapon_Lsword_003_Name",
+      "en": "Knight's Claymore",
+      "tr": "Şövalye Büyük Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_003_Desc",
+      "en": "Only the most confident of Hyrule Castle's\nknights carried this two-handed sword. Its\ncutting edge is finely honed.",
+      "tr": "Hyrule Kalesi'nin yalnızca kendine en çok\ngüvenen şövalyeleri bu çift elli kılıcı taşırdı.\nKesici ağzı ince bir ustalıkla bilenmiştir."
+    },
+    {
+      "label": "Weapon_Lsword_003_PictureBook",
+      "en": "Only the most confident of Hyrule Castle's\nknights carried this two-handed sword. Its\ncutting edge is finely honed.",
+      "tr": "Hyrule Kalesi'nin yalnızca kendine en çok\ngüvenen şövalyeleri bu çift elli kılıcı taşırdı.\nKesici ağzı ince bir ustalıkla bilenmiştir."
+    },
+    {
+      "label": "Weapon_Lsword_024_Name",
+      "en": "Royal Claymore",
+      "tr": "Kraliyet Büyük Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_024_Desc",
+      "en": "A two-handed sword issued to the Hyrulean\nroyal family's immediate guard detail.\nIts powerful strikes are said to crush an\nopponent's body and resolve alike.",
+      "tr": "Hyrule kraliyet ailesinin yakın muhafızlarına\nverilen çift elli bir kılıç. Güçlü darbelerinin\ndüşmanın hem bedenini hem de iradesini\nezdiği söylenir."
+    },
+    {
+      "label": "Weapon_Lsword_024_PictureBook",
+      "en": "A two-handed sword issued to the Hyrulean\nroyal family's immediate guard detail.\nIts powerful strikes are said to crush an\nopponent's body and resolve alike.",
+      "tr": "Hyrule kraliyet ailesinin yakın muhafızlarına\nverilen çift elli bir kılıç. Güçlü darbelerinin\ndüşmanın hem bedenini hem de iradesini\nezdiği söylenir."
+    },
+    {
+      "label": "Weapon_Lsword_027_Name",
+      "en": "Silver Longsword",
+      "tr": "Gümüş Uzun Kılıç"
+    },
+    {
+      "label": "Weapon_Lsword_027_Desc",
+      "en": "Although the Zora prefer spears to swords,\nthey made this two-handed weapon using\na special metal. It found popularity among\nHylians for its unique design.",
+      "tr": "Zoralar kılıç yerine mızrağı tercih etse de\nbu çift elli silahı özel bir metalden ürettiler.\nÖzgün tasarımıyla Hylianlar arasında büyük\nrağbet gördü."
+    },
+    {
+      "label": "Weapon_Lsword_027_PictureBook",
+      "en": "Although the Zora prefer spears to swords,\nthey made this two-handed weapon using\na special metal. It found popularity among\nHylians for its unique design.",
+      "tr": "Zoralar kılıç yerine mızrağı tercih etse de\nbu çift elli silahı özel bir metalden ürettiler.\nÖzgün tasarımıyla Hylianlar arasında büyük\nrağbet gördü."
+    },
+    {
+      "label": "Weapon_Lsword_036_Name",
+      "en": "Cobble Crusher",
+      "tr": "Taş Ezen"
+    },
+    {
+      "label": "Weapon_Lsword_036_Desc",
+      "en": "A Goron-made two-handed weapon. It's\nmade from thick, hard metal and has no\ncutting edge, so it relies on its sheer\nweight to crush all opponents.",
+      "tr": "Goron yapımı çift elli bir silah. Kalın, sert\nbir metalden üretilmiştir ve kesici ağzı\nyoktur; tüm rakiplerini sırf ağırlığıyla\nezmeye dayanır."
+    },
+    {
+      "label": "Weapon_Lsword_036_PictureBook",
+      "en": "A Goron-made two-handed weapon. It's\nmade from thick, hard metal and has no\ncutting edge, so it relies on its sheer\nweight to crush all opponents.",
+      "tr": "Goron yapımı çift elli bir silah. Kalın, sert\nbir metalden üretilmiştir ve kesici ağzı\nyoktur; tüm rakiplerini sırf ağırlığıyla\nezmeye dayanır."
+    },
+    {
+      "label": "Weapon_Lsword_037_Name",
+      "en": "Stone Smasher",
+      "tr": "Kaya Parçalayıcı"
+    },
+    {
+      "label": "Weapon_Lsword_037_Desc",
+      "en": "A two-handed weapon forged from a rare\nmetal mined in Goron City. Its center of\ngravity is at its tip, so it uses centrifugal force\nand its sheer weight to smash opponents flat.",
+      "tr": "Goron Şehri'nde çıkarılan nadir bir metalden\ndövülmüş çift elli silah. Ağırlık merkezi\nucunda olduğu için savurma ivmesi ve ağırlığı\nile rakipleri dümdüz eder."
+    },
+    {
+      "label": "Weapon_Lsword_037_PictureBook",
+      "en": "A two-handed weapon forged from a rare\nmetal mined in Goron City. Its center of\ngravity is at its tip, so it uses centrifugal force\nand its sheer weight to smash opponents flat.",
+      "tr": "Goron Şehri'nde çıkarılan nadir bir metalden\ndövülmüş çift elli silah. Ağırlık merkezi\nucunda olduğu için savurma ivmesi ve ağırlığı\nile rakipleri dümdüz eder."
+    },
+    {
+      "label": "Weapon_Lsword_054_Name",
+      "en": "Boulder Breaker",
+      "tr": "Kaya Kırıcı"
+    },
+    {
+      "label": "Weapon_Lsword_054_Desc",
+      "en": "This two-handed weapon was once wielded\nby the Goron Champion Daruk. Daruk made\nswinging it around look easy, but a Hylian\nwould need an immense amount of strength.",
+      "tr": "Bir zamanlar Goron Şampiyonu Daruk'un\nkullandığı çift elli silah. Daruk onu kolayca\nsavururdu ama bir Hylian'ın taşıyabilmesi için\nmuazzam bir güce ihtiyacı vardır."
+    },
+    {
+      "label": "Weapon_Lsword_054_PictureBook",
+      "en": "This two-handed weapon was once wielded\nby the Goron Champion Daruk. Daruk made\nswinging it around look easy, but a Hylian\nwould need an immense amount of strength.",
+      "tr": "Bir zamanlar Goron Şampiyonu Daruk'un\nkullandığı çift elli silah. Daruk onu kolayca\nsavururdu ama bir Hylian'ın taşıyabilmesi için\nmuazzam bir güce ihtiyacı vardır."
+    },
+    {
+      "label": "Weapon_Lsword_029_Name",
+      "en": "Golden Claymore",
+      "tr": "Altın Büyük Kılıç"
+    },
+    {
+      "label": "Weapon_Lsword_029_Desc",
+      "en": "Only the most talented Gerudo sword fighters\ncarry this two-handed sword. It's actually\nmuch lighter than it appears and is\nsurprisingly easy to wield.",
+      "tr": "Bu çift elli kılıcı yalnızca en yetenekli\nGerudo kılıç ustaları taşır. Göründüğünden\nçok daha hafiftir ve şaşırtıcı derecede kolay\nkullanılır."
+    },
+    {
+      "label": "Weapon_Lsword_029_PictureBook",
+      "en": "Only the most talented Gerudo sword fighters\ncarry this two-handed sword. It's actually\nmuch lighter than it appears and is\nsurprisingly easy to wield.",
+      "tr": "Bu çift elli kılıcı yalnızca en yetenekli\nGerudo kılıç ustaları taşır. Göründüğünden\nçok daha hafiftir ve şaşırtıcı derecede kolay\nkullanılır."
+    },
+    {
+      "label": "Weapon_Lsword_041_Name",
+      "en": "Eightfold Longblade",
+      "tr": "Sekiz Katlı Uzun Kılıç"
+    },
+    {
+      "label": "Weapon_Lsword_041_Desc",
+      "en": "A single-edged sword seldom seen in Hyrule.\nThis weapon is passed down through the\nSheikah tribe and has an astonishingly\nsharp edge ideal for slicing.",
+      "tr": "Hyrule'da nadiren görülen tek ağızlı bir kılıç.\nSheikah kabilesinde kuşaktan kuşağa aktarılır\nve kesmek için ideal, akıl almaz keskinlikte\nbir ağza sahiptir."
+    },
+    {
+      "label": "Weapon_Lsword_041_PictureBook",
+      "en": "A single-edged sword seldom seen in Hyrule.\nThis weapon is passed down through the\nSheikah tribe and has an astonishingly\nsharp edge ideal for slicing.",
+      "tr": "Hyrule'da nadiren görülen tek ağızlı bir kılıç.\nSheikah kabilesinde kuşaktan kuşağa aktarılır\nve kesmek için ideal, akıl almaz keskinlikte\nbir ağza sahiptir."
+    },
+    {
+      "label": "Weapon_Lsword_055_Name",
+      "en": "Edge of Duality",
+      "tr": "İkilik Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_055_Desc",
+      "en": "A curious double-edged sword crafted using\nSheikah technology. It was originally made\nfor Hyrulean knights unfamiliar with single-\nedged blades.",
+      "tr": "Sheikah teknolojisiyle üretilmiş ilginç bir\nçift ağızlı kılıç. Aslen tek ağızlı kılıçlara\nalışkın olmayan Hyrule şövalyeleri için\nyapılmıştır."
+    },
+    {
+      "label": "Weapon_Lsword_055_PictureBook",
+      "en": "A curious double-edged sword crafted using\nSheikah technology. It was originally made\nfor Hyrulean knights unfamiliar with single-\nedged blades.",
+      "tr": "Sheikah teknolojisiyle üretilmiş ilginç bir\nçift ağızlı kılıç. Aslen tek ağızlı kılıçlara\nalışkın olmayan Hyrule şövalyeleri için\nyapılmıştır."
+    },
+    {
+      "label": "Weapon_Lsword_023_Name",
+      "en": "Ancient Bladesaw",
+      "tr": "Kadim Testere Kılıç"
+    },
+    {
+      "label": "Weapon_Lsword_023_Desc",
+      "en": "This two-handed sword was forged using\nancient Sheikah technology. Its unique\nrotating blades give it impressive cutting\npower that will slice enemies to shreds.",
+      "tr": "Kadim Sheikah teknolojisiyle dövülmüş çift\nelli bir kılıç. Özgün döner bıçakları sayesinde\ndüşmanları paramparça eden etkileyici bir\nkesme gücüne sahiptir."
+    },
+    {
+      "label": "Weapon_Lsword_023_PictureBook",
+      "en": "This two-handed sword was forged using\nancient Sheikah technology. Its unique\nrotating blades give it impressive cutting\npower that will slice enemies to shreds.",
+      "tr": "Kadim Sheikah teknolojisiyle dövülmüş çift\nelli bir kılıç. Özgün döner bıçakları sayesinde\ndüşmanları paramparça eden etkileyici bir\nkesme gücüne sahiptir."
+    },
+    {
+      "label": "Weapon_Lsword_020_Name",
+      "en": "Rusty Claymore",
+      "tr": "Paslı Büyük Kılıç"
+    },
+    {
+      "label": "Weapon_Lsword_020_Desc",
+      "en": "A two-handed sword not properly cared for.\nAlthough it can be used as a weapon, its\ndurability is very low. Don't expect it to\nlast for more than a few strikes.",
+      "tr": "Bakımı ihmal edilmiş çift elli bir kılıç. Silah\nolarak kullanılabilse de dayanıklılığı çok\ndüşüktür. Birkaç darbeden fazlasına\ndayanmasını bekleme."
+    },
+    {
+      "label": "Weapon_Lsword_020_PictureBook",
+      "en": "A two-handed sword not properly cared for.\nAlthough it can be used as a weapon, its\ndurability is very low. Don't expect it to\nlast for more than a few strikes.",
+      "tr": "Bakımı ihmal edilmiş çift elli bir kılıç. Silah\nolarak kullanılabilse de dayanıklılığı çok\ndüşüktür. Birkaç darbeden fazlasına\ndayanmasını bekleme."
+    },
+    {
+      "label": "Weapon_Lsword_047_Name",
+      "en": "Royal Guard's Claymore",
+      "tr": "Kraliyet Muhafızı Büyük Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_047_Desc",
+      "en": "The Sheikah used the very essence of\nancient technology to forge this greatsword.\nIt was designed to oppose the Calamity, but\nits low durability made it impractical in battle.",
+      "tr": "Sheikahlar bu büyük kılıcı kadim teknolojinin\nözünü kullanarak dövdü. Felaket'e karşı\nkoymak için tasarlandı ama düşük dayanıklılığı\nonu savaşta kullanışsız kıldı."
+    },
+    {
+      "label": "Weapon_Lsword_047_PictureBook",
+      "en": "The Sheikah used the very essence of\nancient technology to forge this greatsword.\nIt was designed to oppose the Calamity, but\nits low durability made it impractical in battle.",
+      "tr": "Sheikahlar bu büyük kılıcı kadim teknolojinin\nözünü kullanarak dövdü. Felaket'e karşı\nkoymak için tasarlandı ama düşük dayanıklılığı\nonu savaşta kullanışsız kıldı."
+    },
+    {
+      "label": "Weapon_Lsword_033_Name",
+      "en": "Great Flameblade",
+      "tr": "Büyük Alev Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_033_Desc",
+      "en": "This magic-infused greatsword was forged\nin the fires of Death Mountain by Goron\nsmiths in an ancient age. Attack when the\nblade glows red to expel flames.",
+      "tr": "Kadim bir çağda Goron demircilerinin\nÖlüm Dağı'nın ateşinde dövdüğü büyü yüklü\nbüyük kılıç. Alev savurmak için namlusu\nkızıl parladığında saldır."
+    },
+    {
+      "label": "Weapon_Lsword_033_PictureBook",
+      "en": "This magic-infused greatsword was forged\nin the fires of Death Mountain by Goron\nsmiths in an ancient age. Attack when the\nblade glows red to expel flames.",
+      "tr": "Kadim bir çağda Goron demircilerinin\nÖlüm Dağı'nın ateşinde dövdüğü büyü yüklü\nbüyük kılıç. Alev savurmak için namlusu\nkızıl parladığında saldır."
+    },
+    {
+      "label": "Weapon_Lsword_034_Name",
+      "en": "Great Frostblade",
+      "tr": "Büyük Buz Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_034_Desc",
+      "en": "This magic-infused greatsword was forged\nby smelting ore found in the Hebra\nMountains' permafrost. Attack when the\nblade glows blue to expel freezing air.",
+      "tr": "Hebra Dağları'nın donmuş topraklarındaki\ncevherlerin eritilmesiyle dövülmüş büyü yüklü\nbüyük kılıç. Dondurucu hava savurmak için\nnamlusu mavi parladığında saldır."
+    },
+    {
+      "label": "Weapon_Lsword_034_PictureBook",
+      "en": "This magic-infused greatsword was forged\nby smelting ore found in the Hebra\nMountains' permafrost. Attack when the\nblade glows blue to expel freezing air.",
+      "tr": "Hebra Dağları'nın donmuş topraklarındaki\ncevherlerin eritilmesiyle dövülmüş büyü yüklü\nbüyük kılıç. Dondurucu hava savurmak için\nnamlusu mavi parladığında saldır."
+    },
+    {
+      "label": "Weapon_Lsword_035_Name",
+      "en": "Great Thunderblade",
+      "tr": "Büyük Yıldırım Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_035_Desc",
+      "en": "This magic-infused greatsword was forged\nby the Hyrulean royal family using lightning\nfrom the Hyrule Hills. Attack when the blade\nglows golden to expel lightning.",
+      "tr": "Hyrule kraliyet ailesinin Hyrule Tepeleri'ndeki\nyıldırımları kullanarak dövdüğü büyü yüklü\nbüyük kılıç. Yıldırım savurmak için namlusu\naltın rengi parladığında saldır."
+    },
+    {
+      "label": "Weapon_Lsword_035_PictureBook",
+      "en": "This magic-infused greatsword was forged\nby the Hyrulean royal family using lightning\nfrom the Hyrule Hills. Attack when the blade\nglows golden to expel lightning.",
+      "tr": "Hyrule kraliyet ailesinin Hyrule Tepeleri'ndeki\nyıldırımları kullanarak dövdüğü büyü yüklü\nbüyük kılıç. Yıldırım savurmak için namlusu\naltın rengi parladığında saldır."
+    },
+    {
+      "label": "Weapon_Lsword_057_Name",
+      "en": "Sword of the Six Sages",
+      "tr": "Altı Bilgenin Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_057_Desc",
+      "en": "The Six Sages are said to have forged this\nlongsword to seal a demon king in the world\nwhere the hero fought against the beasts of\ntwilight. The blade shines with a holy luster.",
+      "tr": "Kahramanın alacakaranlık canavarlarıyla\nsavaştığı dünyada Altı Bilge'nin bir iblis kralı\nmühürlemek için dövdüğü söylenen uzun kılıç.\nNamlusu kutsal bir parıltıyla ışıldar."
+    },
+    {
+      "label": "Weapon_Lsword_059_Name",
+      "en": "Biggoron's Sword",
+      "tr": "Biggoron'un Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_059_Desc",
+      "en": "A legendary greatsword forged by a Goron\ncraftsman for a hero who traveled through\ntime. The exceptionally sharp cutting edge\nis a testament to the craftsman's mastery.",
+      "tr": "Bir Goron ustasının zamanda yolculuk eden\nbir kahraman için dövdüğü efsanevi büyük kılıç.\nOlağanüstü keskin ağzı, zanaatkarın ustalığının\nbir kanıtıdır."
+    },
+    {
+      "label": "Weapon_Lsword_060_Name",
+      "en": "Fierce Deity Sword",
+      "tr": "Hiddetli Tanrı Kılıcı"
+    },
+    {
+      "label": "Weapon_Lsword_060_Desc",
+      "en": "A peculiar greatsword allegedly used by a\nhero from a world in which the moon\nthreatened to fall. It slashes wildly in battle\nas if possessed by a fierce deity.",
+      "tr": "Ayın düşme tehdidi altındaki bir dünyadan\ngelen kahramanın kullandığı söylenen tuhaf\nbüyük kılıç. Savaşta adeta hiddetli bir tanrı\ntarafından ele geçirilmişçesine savrulur."
+    },
+    {
+      "label": "Weapon_Lsword_004_Name",
+      "en": "Boko Bat",
+      "tr": "Boko Tokmağı"
+    },
+    {
+      "label": "Weapon_Lsword_004_Desc",
+      "en": "A clunky club made by a Bokoblin. If you\nswing it at an enemy's shield, it may be\nable to knock the shield out of your\nfoe's hand.",
+      "tr": "Bir Bokoblin'in yaptığı hantal bir tokmak.\nDüşmanın kalkanına savurduğunda kalkanı\nrakibin elinden düşürebilir."
+    },
+    {
+      "label": "Weapon_Lsword_004_PictureBook",
+      "en": "A clunky club made by a Bokoblin. If you\nswing it at an enemy's shield, it may be\nable to knock the shield out of your\nfoe's hand.",
+      "tr": "Bir Bokoblin'in yaptığı hantal bir tokmak.\nDüşmanın kalkanına savurduğunda kalkanı\nrakibin elinden düşürebilir."
+    },
+    {
+      "label": "Weapon_Lsword_005_Name",
+      "en": "Spiked Boko Bat",
+      "tr": "Dikenli Boko Tokmağı"
+    },
+    {
+      "label": "Weapon_Lsword_005_Desc",
+      "en": "After much consideration by Bokoblins on\nhow to improve the Boko bat, they simply\nattached sharp spikes to it. A skilled fighter\ncan cause immense damage with this.",
+      "tr": "Bokoblinler Boko Tokmağı'nı nasıl\ngeliştireceklerini uzun uzun düşündükten\nsonra üstüne sivri dikenler çakmakla yetindi.\nUsta bir savaşçı bununla büyük hasar verebilir."
+    },
+    {
+      "label": "Weapon_Lsword_005_PictureBook",
+      "en": "After much consideration by Bokoblins on\nhow to improve the Boko bat, they simply\nattached sharp spikes to it. A skilled fighter\ncan cause immense damage with this.",
+      "tr": "Bokoblinler Boko Tokmağı'nı nasıl\ngeliştireceklerini uzun uzun düşündükten\nsonra üstüne sivri dikenler çakmakla yetindi.\nUsta bir savaşçı bununla büyük hasar verebilir."
+    },
+    {
+      "label": "Weapon_Lsword_006_Name",
+      "en": "Dragonbone Boko Bat",
+      "tr": "Ejder Kemiği Boko Tokmağı"
+    },
+    {
+      "label": "Weapon_Lsword_006_Desc",
+      "en": "Used by only the toughest Bokoblin warriors,\nthis Boko bat has been fortified by fossilized\nbone. It boasts a high durability and is strong\nenough to beat down powerful foes.",
+      "tr": "Yalnızca en çetin Bokoblin savaşçılarının\nkullandığı, fosil kemikle güçlendirilmiş bir\nBoko Tokmağı. Yüksek dayanıklılığa sahiptir\nve güçlü rakipleri yere serebilir."
+    },
+    {
+      "label": "Weapon_Lsword_006_PictureBook",
+      "en": "Used by only the toughest Bokoblin warriors,\nthis Boko bat has been fortified by fossilized\nbone. It boasts a high durability and is strong\nenough to beat down powerful foes.",
+      "tr": "Yalnızca en çetin Bokoblin savaşçılarının\nkullandığı, fosil kemikle güçlendirilmiş bir\nBoko Tokmağı. Yüksek dayanıklılığa sahiptir\nve güçlü rakipleri yere serebilir."
+    },
+    {
+      "label": "Weapon_Lsword_010_Name",
+      "en": "Moblin Club",
+      "tr": "Moblin Sopası"
+    },
+    {
+      "label": "Weapon_Lsword_010_Desc",
+      "en": "A crudely fashioned club favored by Moblins.\nIt's carved from a sturdy tree but is sloppily\nmade, so it breaks easily.",
+      "tr": "Moblinlerin sevdiği kaba saba bir sopa.\nSağlam bir ağaçtan yontulmuştur ama özensiz\nyapıldığı için kolayca kırılır."
+    },
+    {
+      "label": "Weapon_Lsword_010_PictureBook",
+      "en": "A crudely fashioned club favored by Moblins.\nIt's carved from a sturdy tree but is sloppily\nmade, so it breaks easily.",
+      "tr": "Moblinlerin sevdiği kaba saba bir sopa.\nSağlam bir ağaçtan yontulmuştur ama özensiz\nyapıldığı için kolayca kırılır."
+    },
+    {
+      "label": "Weapon_Lsword_011_Name",
+      "en": "Spiked Moblin Club",
+      "tr": "Dikenli Moblin Sopası"
+    },
+    {
+      "label": "Weapon_Lsword_011_Desc",
+      "en": "Animal bone has been affixed to this\nMoblin club to greatly improve its damage.",
+      "tr": "Hasarını büyük ölçüde artırmak için üzerine\nhayvan kemiği tutturulmuş bir Moblin Sopası."
+    },
+    {
+      "label": "Weapon_Lsword_011_PictureBook",
+      "en": "Animal bone has been affixed to this\nMoblin club to greatly improve its damage.",
+      "tr": "Hasarını büyük ölçüde artırmak için üzerine\nhayvan kemiği tutturulmuş bir Moblin Sopası."
+    },
+    {
+      "label": "Weapon_Lsword_012_Name",
+      "en": "Dragonbone Moblin Club",
+      "tr": "Ejder Kemiği Moblin Sopası"
+    },
+    {
+      "label": "Weapon_Lsword_012_Desc",
+      "en": "The bone of an ancient beast has been\naffixed to this Moblin club, further increasing\nits damage. Moblins carrying these in battle\nare particularly dangerous.",
+      "tr": "Hasarını daha da artırmak için kadim bir\ncanavarın kemiğiyle güçlendirilmiş bir Moblin\nSopası. Savaşta bunu taşıyan Moblinler\nözellikle tehlikelidir."
+    },
+    {
+      "label": "Weapon_Lsword_012_PictureBook",
+      "en": "The bone of an ancient beast has been\naffixed to this Moblin club, further increasing\nits damage. Moblins carrying these in battle\nare particularly dangerous.",
+      "tr": "Hasarını daha da artırmak için kadim bir\ncanavarın kemiğiyle güçlendirilmiş bir Moblin\nSopası. Savaşta bunu taşıyan Moblinler\nözellikle tehlikelidir."
+    },
+    {
+      "label": "Weapon_Lsword_013_Name",
+      "en": "Ancient Battle Axe",
+      "tr": "Kadim Savaş Baltası"
+    },
+    {
+      "label": "Weapon_Lsword_013_Desc",
+      "en": "A weapon used by Guardian Scouts.\nIts unique blade was forged using ancient\ntechnology. Although powerful, its unusual\nshape causes it to break easily.",
+      "tr": "Keşif Muhafızlarının kullandığı bir silah.\nÖzgün ağzı kadim teknolojiyle üretilmiştir.\nGüçlü olsa da sıradışı biçimi yüzünden\nkolayca kırılır."
+    },
+    {
+      "label": "Weapon_Lsword_013_PictureBook",
+      "en": "A weapon used by Guardian Scouts.\nIts unique blade was forged using ancient\ntechnology. Although powerful, its unusual\nshape causes it to break easily.",
+      "tr": "Keşif Muhafızlarının kullandığı bir silah.\nÖzgün ağzı kadim teknolojiyle üretilmiştir.\nGüçlü olsa da sıradışı biçimi yüzünden\nkolayca kırılır."
+    },
+    {
+      "label": "Weapon_Lsword_014_Name",
+      "en": "Ancient Battle Axe+",
+      "tr": "Kadim Savaş Baltası+"
+    },
+    {
+      "label": "Weapon_Lsword_014_Desc",
+      "en": "This ancient battle axe's damage output\nhas been increased to maximum. It's sharp\nenough to cut through almost anything, so\nit may have been used to forge new routes.",
+      "tr": "Hasar gücü en üst düzeye çıkarılmış bir\nKadim Savaş Baltası. Neredeyse her şeyi\nkesebilecek kadar keskin olduğundan yeni\nyollar açmak için kullanılmış olabilir."
+    },
+    {
+      "label": "Weapon_Lsword_014_PictureBook",
+      "en": "This ancient battle axe's damage output\nhas been increased to maximum. It's sharp\nenough to cut through almost anything, so\nit may have been used to forge new routes.",
+      "tr": "Hasar gücü en üst düzeye çıkarılmış bir\nKadim Savaş Baltası. Neredeyse her şeyi\nkesebilecek kadar keskin olduğundan yeni\nyollar açmak için kullanılmış olabilir."
+    },
+    {
+      "label": "Weapon_Lsword_015_Name",
+      "en": "Ancient Battle Axe++",
+      "tr": "Kadim Savaş Baltası++"
+    },
+    {
+      "label": "Weapon_Lsword_015_Desc",
+      "en": "This ancient battle axe's damage output is\nscaled up to peak performance. Ancient\ntechnology makes it possible to enhance\ncutting power beyond metal weapons' limits.",
+      "tr": "Hasar gücü zirve noktasına taşınmış bir Kadim\nSavaş Baltası. Kadim teknoloji, kesme gücünü\nmetal silahların sınırlarının çok ötesine\nçıkarmayı mümkün kılar."
+    },
+    {
+      "label": "Weapon_Lsword_015_PictureBook",
+      "en": "This ancient battle axe's damage output is\nscaled up to peak performance. Ancient\ntechnology makes it possible to enhance\ncutting power beyond metal weapons' limits.",
+      "tr": "Hasar gücü zirve noktasına taşınmış bir Kadim\nSavaş Baltası. Kadim teknoloji, kesme gücünü\nmetal silahların sınırlarının çok ötesine\nçıkarmayı mümkün kılar."
+    },
+    {
+      "label": "Weapon_Lsword_016_Name",
+      "en": "Lynel Crusher",
+      "tr": "Lynel Ezicisi"
+    },
+    {
+      "label": "Weapon_Lsword_016_Desc",
+      "en": "This two-handed weapon is favored by the\nLynels. It may be more accurate to call it a\nlump of metal than a weapon, but if wielded\nby a Lynel, it can pound you into a fine dust.",
+      "tr": "Lynellerin sevdiği çift elli bir silah. Buna\nsilahtan çok bir metal kütlesi demek daha\ndoğru olur, ama bir Lynel'in elinde seni un\nufak edebilir."
+    },
+    {
+      "label": "Weapon_Lsword_016_PictureBook",
+      "en": "This two-handed weapon is favored by the\nLynels. It may be more accurate to call it a\nlump of metal than a weapon, but if wielded\nby a Lynel, it can pound you into a fine dust.",
+      "tr": "Lynellerin sevdiği çift elli bir silah. Buna\nsilahtan çok bir metal kütlesi demek daha\ndoğru olur, ama bir Lynel'in elinde seni un\nufak edebilir."
+    },
+    {
+      "label": "Weapon_Lsword_017_Name",
+      "en": "Mighty Lynel Crusher",
+      "tr": "Güçlü Lynel Ezicisi"
+    },
+    {
+      "label": "Weapon_Lsword_017_Desc",
+      "en": "This Lynel-made two-handed weapon has\nbeen reinforced to increase its durability\nand striking power. Its overwhelming heft\nwill crush your foe, shield and all.",
+      "tr": "Dayanıklılığını ve vuruş gücünü artırmak için\ngüçlendirilmiş Lynel yapımı çift elli bir silah.\nEzici ağırlığı düşmanını kalkanıyla birlikte\nyerle bir eder."
+    },
+    {
+      "label": "Weapon_Lsword_017_PictureBook",
+      "en": "This Lynel-made two-handed weapon has\nbeen reinforced to increase its durability\nand striking power. Its overwhelming heft\nwill crush your foe, shield and all.",
+      "tr": "Dayanıklılığını ve vuruş gücünü artırmak için\ngüçlendirilmiş Lynel yapımı çift elli bir silah.\nEzici ağırlığı düşmanını kalkanıyla birlikte\nyerle bir eder."
+    },
+    {
+      "label": "Weapon_Lsword_018_Name",
+      "en": "Savage Lynel Crusher",
+      "tr": "Vahşi Lynel Ezicisi"
+    },
+    {
+      "label": "Weapon_Lsword_018_Desc",
+      "en": "This Lynel-made two-handed weapon is\nimmensely heavy thanks to a rare metal\nfrom Death Mountain's peak. The power of\nits downward swing is in a class all its own.",
+      "tr": "Ölüm Dağı'nın doruğundaki nadir bir metalden\nyapıldığı için akıl almaz derecede ağır bir\nLynel silahı. Yukarıdan inen darbesinin gücü\neşi benzeri olmayan bir sınıftadır."
+    },
+    {
+      "label": "Weapon_Lsword_018_PictureBook",
+      "en": "This Lynel-made two-handed weapon is\nimmensely heavy thanks to a rare metal\nfrom Death Mountain's peak. The power of\nits downward swing is in a class all its own.",
+      "tr": "Ölüm Dağı'nın doruğundaki nadir bir metalden\nyapıldığı için akıl almaz derecede ağır bir\nLynel silahı. Yukarıdan inen darbesinin gücü\neşi benzeri olmayan bir sınıftadır."
+    },
+    {
+      "label": "Weapon_Lsword_074_Name",
+      "en": "Windcleaver",
+      "tr": "Rüzgaryaran"
+    },
+    {
+      "label": "Weapon_Lsword_074_Desc",
+      "en": "This sword is favored by high-ranking\nmembers of the Yiga. When wielded by a\nproficient fighter, its unique shape cleaves\nthe very wind and creates a vacuum.",
+      "tr": "Yüksek rütbeli Yigaların gözde kılıcı. Usta\nbir savaşçının elinde savrulduğunda özgün\nbiçimi rüzgarı bile yarıp bir vakum dalgası\nyaratır."
+    },
+    {
+      "label": "Weapon_Lsword_074_PictureBook",
+      "en": "This sword is favored by high-ranking\nmembers of the Yiga. When wielded by a\nproficient fighter, its unique shape cleaves\nthe very wind and creates a vacuum.",
+      "tr": "Yüksek rütbeli Yigaların gözde kılıcı. Usta\nbir savaşçının elinde savrulduğunda özgün\nbiçimi rüzgarı bile yarıp bir vakum dalgası\nyaratır."
+    },
+    {
+      "label": "Weapon_Lsword_019_Name",
+      "en": "Moblin Arm",
+      "tr": "Moblin Kolu"
+    },
+    {
+      "label": "Weapon_Lsword_019_Desc",
+      "en": "A Moblin bone that continues to move even\nafter being detached from its body. The bone\nis thick enough to be used as a weapon but\nis extremely brittle and easily broken.",
+      "tr": "Gövdesinden ayrıldıktan sonra bile hareket\netmeye devam eden bir Moblin kemiği. Silah\nolarak kullanılabilecek kadar kalındır ama\nçok kırılgandır ve kolayca kırılır."
+    },
+    {
+      "label": "Weapon_Lsword_019_PictureBook",
+      "en": "A Moblin bone that continues to move even\nafter being detached from its body. The bone\nis thick enough to be used as a weapon but\nis extremely brittle and easily broken.",
+      "tr": "Gövdesinden ayrıldıktan sonra bile hareket\netmeye devam eden bir Moblin kemiği. Silah\nolarak kullanılabilecek kadar kalındır ama\nçok kırılgandır ve kolayca kırılır."
+    }
+  ]
+}
