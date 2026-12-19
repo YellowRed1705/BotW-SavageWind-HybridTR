@@ -38,7 +38,7 @@ const texts={
     confirmUpdate:"Yeni uygulama sürümü indirilecek. Mevcut uygulama dosyaları yedeklenerek güncellenecek. Devam edilsin mi?",
     confirmRollback:"Önceki uygulama sürümü geri yüklenecek. Devam edilsin mi?",
     noBackup:"Önceki sürüm yedeği bulunmuyor.",backup:"Önceki sürüm yedeği mevcut.",
-    noUpdate:"Daha yeni bir tarayıcı Beta sürümü yayımlanmamış.",patchSuccess:"İşlem başarıyla tamamlandı.",patchFailed:"İşlem tamamlanamadı.",
+    noUpdate:"Daha yeni bir tarayıcı Beta sürümü yayımlanmamış.",updateAvailable:"Yeni sürüm bulundu",patchSuccess:"İşlem başarıyla tamamlandı.",patchFailed:"İşlem tamamlanamadı.",
     checking:"Kontrol ediliyor…",installed:"Oyun klasörü doğrulandı.",searching:"Oyun klasörleri taranıyor…",exit:"Kapat",confirmExit:"Hibrit Yama uygulaması kapatılacak. Devam edilsin mi?",closing:"Uygulama kapatılıyor…"
   },
   en:{
@@ -56,7 +56,7 @@ const texts={
     confirmUpdate:"The new application version will be downloaded. Existing application files will be backed up before replacement. Continue?",
     confirmRollback:"The previous application version will be restored. Continue?",
     noBackup:"No previous version backup was found.",backup:"A previous version backup is available.",
-    noUpdate:"No newer browser Beta has been published.",patchSuccess:"Operation completed successfully.",patchFailed:"The operation could not be completed.",
+    noUpdate:"No newer browser Beta has been published.",updateAvailable:"Update available",patchSuccess:"Operation completed successfully.",patchFailed:"The operation could not be completed.",
     checking:"Checking…",installed:"Game folder verified.",searching:"Searching game folders…",exit:"Exit",confirmExit:"The HybridTR application will close. Continue?",closing:"Closing application…"
   }
 };
