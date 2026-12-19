@@ -806,33 +806,50 @@ internal sealed class MainForm : Form
     private async Task InstallAsync()
     {
         if (_busy) return;
+        bool tr = _language == UiLanguage.Turkish;
         string? target = _selectedExe;
-        if (string.IsNullOrWhiteSpace(target)) { MessageBox.Show(this, "Önce SavageWind oyun klasörünü seçin."); return; }
+        if (string.IsNullOrWhiteSpace(target))
+        {
+            MessageBox.Show(this, tr ? "Önce SavageWind oyun klasörünü seçin." : "Select a SavageWind game folder first.");
+            return;
+        }
         if (!GameLocator.Validate(target, out var reason))
         {
-            MessageBox.Show(this, reason, "Kurulum doğrulanamadı", MessageBoxButtons.OK, MessageBoxIcon.Warning); return;
+            MessageBox.Show(this, reason, tr ? "Kurulum doğrulanamadı" : "Installation could not be verified", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            return;
         }
-        string summary = "Orijinal Türkçe mod ve Hibrit mod Savage Wind klasörüne kurulacak. Mevcut mod klasörleri ve mods.txt güvenli biçimde yedeklenecek.";
-        if (MessageBox.Show(this, summary + "\n\nDevam edilsin mi?", "Kurulum özeti", MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes) return;
-        SetBusy(true, "Kaynaklar doğrulanıyor ve hibrit paketler hazırlanıyor...");
+
+        string gameRoot = Path.GetDirectoryName(Path.GetFullPath(target))!;
+        string summary = tr
+            ? "Orijinal Türkçe mod ve Hibrit mod yalnızca seçili Savage Wind klasörüne kurulacak. Mevcut modlar ve mods.txt güvenli biçimde yedeklenecek.\n\nHedef: " + gameRoot
+            : "The Original Turkish and Hybrid mods will be installed only to the selected Savage Wind folder. Existing mods and mods.txt will be backed up.\n\nTarget: " + gameRoot;
+        if (MessageBox.Show(this, summary + (tr ? "\n\nDevam edilsin mi?" : "\n\nContinue?"),
+            tr ? "Kurulum özeti" : "Installation summary", MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes)
+            return;
+
+        SetBusy(true, tr ? "Kaynaklar doğrulanıyor ve hibrit paketler hazırlanıyor..." : "Verifying sources and preparing hybrid packs...");
         _progress.Value = 5;
         try
         {
-            var result = await Task.Run(() => InstallerEngine.Install(target, _launcherLanguage.SelectedIndex == 0, p => BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))), m => BeginInvoke(new Action(() => Log(m)))));
+            var result = await Task.Run(() => InstallerEngine.Install(target, _launcherLanguage.SelectedIndex == 0,
+                p => BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))),
+                m => BeginInvoke(new Action(() => Log(m)))));
             _progress.Value = 100;
             Log(result.Message);
             if (result.Success)
             {
-                try { CreateStartMenuShortcut(); Log("Başlat Menüsü kısayolu oluşturuldu."); }
-                catch (Exception shortcutError) { Log("Başlat Menüsü kısayolu oluşturulamadı: " + shortcutError.Message); }
+                try { CreateStartMenuShortcut(); Log(tr ? "Başlat Menüsü kısayolu oluşturuldu." : "Start Menu shortcut created."); }
+                catch (Exception shortcutError) { Log((tr ? "Başlat Menüsü kısayolu oluşturulamadı: " : "Could not create Start Menu shortcut: ") + shortcutError.Message); }
             }
-            SetStatus(result.Success ? "İşlem tamamlandı." : "İşlem tamamlanamadı.");
-            MessageBox.Show(this, result.Message, result.Success ? "Tamamlandı" : "Hata", MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
+            SetStatus(result.Success ? (tr ? "İşlem tamamlandı." : "Operation completed.") : (tr ? "İşlem tamamlanamadı." : "Operation failed."));
+            MessageBox.Show(this, result.Message, result.Success ? (tr ? "Tamamlandı" : "Completed") : (tr ? "Hata" : "Error"),
+                MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
         }
         catch (Exception ex)
         {
-            Log(ex.ToString()); SetStatus("Kurulum başarısız.");
-            MessageBox.Show(this, ex.Message, "Kurulum hatası", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            Log(ex.ToString());
+            SetStatus(tr ? "Kurulum başarısız." : "Installation failed.");
+            MessageBox.Show(this, ex.Message, tr ? "Kurulum hatası" : "Installation error", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
         finally { SetBusy(false); }
     }
@@ -840,35 +857,52 @@ internal sealed class MainForm : Form
     private async Task RestoreAsync()
     {
         if (_busy) return;
+        bool tr = _language == UiLanguage.Turkish;
         string? target = _selectedExe;
         if (string.IsNullOrWhiteSpace(target))
         {
-            MessageBox.Show(this, "Önce geri alınacak SavageWind kurulumunu seçin.", "Geri alma", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(this,
+                tr ? "Önce geri alınacak SavageWind kurulumunu seçin." : "Select the SavageWind installation to restore first.",
+                tr ? "Geri alma" : "Restore", MessageBoxButtons.OK, MessageBoxIcon.Information);
             return;
         }
         if (!GameLocator.Validate(target, out string reason))
         {
-            MessageBox.Show(this, reason, "SavageWind kurulumu doğrulanamadı", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            MessageBox.Show(this, reason,
+                tr ? "SavageWind kurulumu doğrulanamadı" : "SavageWind installation could not be verified",
+                MessageBoxButtons.OK, MessageBoxIcon.Warning);
             return;
         }
         if (!InstallerEngine.HasExistingStandaloneInstall(target))
         {
-            MessageBox.Show(this, "Seçili SavageWind kurulumu için geri alınabilecek bir yama kaydı bulunamadı.", "Geri alma", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(this,
+                tr ? "Seçili SavageWind kurulumu için geri alınabilecek bir yama kaydı bulunamadı." : "No patch installation record was found for the selected SavageWind folder.",
+                tr ? "Geri alma" : "Restore", MessageBoxButtons.OK, MessageBoxIcon.Information);
             return;
         }
 
         string gameRoot = Path.GetDirectoryName(Path.GetFullPath(target))!;
-        string summary = "Yalnızca seçili SavageWind kurulumu geri alınacak. Önceki mod klasörleri ve mods.txt geri yüklenecek; mevcut kurulum kopyası yedekte tutulacak.\n\nHedef: " + gameRoot;
-        if (MessageBox.Show(this, summary + "\n\nDevam edilsin mi?", "Geri alma özeti", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
+        string summary = tr
+            ? "Yalnızca seçili SavageWind kurulumu geri alınacak. Önceki mod klasörleri ve mods.txt geri yüklenecek; mevcut kurulum kopyası yedekte tutulacak.\n\nHedef: " + gameRoot
+            : "Only the selected SavageWind installation will be restored. Previous mod folders and mods.txt will be restored; the current installation will be kept in the backup.\n\nTarget: " + gameRoot;
+        if (MessageBox.Show(this, summary + (tr ? "\n\nDevam edilsin mi?" : "\n\nContinue?"),
+            tr ? "Geri alma özeti" : "Restore summary", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
+            return;
 
-        SetBusy(true, "Önceki kurulum geri yükleniyor...");
+        SetBusy(true, tr ? "Önceki kurulum geri yükleniyor..." : "Restoring the previous installation...");
         try
         {
             var result = await Task.Run(() => InstallerEngine.RestoreLast(target));
-            Log(result.Message); SetStatus(result.Success ? "Geri alma tamamlandı." : "Geri alma tamamlanamadı.");
-            MessageBox.Show(this, result.Message, result.Success ? "Geri alma" : "Hata", MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
+            Log(result.Message);
+            SetStatus(result.Success ? (tr ? "Geri alma tamamlandı." : "Restore completed.") : (tr ? "Geri alma tamamlanamadı." : "Restore failed."));
+            MessageBox.Show(this, result.Message, result.Success ? (tr ? "Geri alma" : "Restore") : (tr ? "Hata" : "Error"),
+                MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
         }
-        catch (Exception ex) { Log(ex.ToString()); MessageBox.Show(this, ex.Message, "Geri alma hatası", MessageBoxButtons.OK, MessageBoxIcon.Error); }
+        catch (Exception ex)
+        {
+            Log(ex.ToString());
+            MessageBox.Show(this, ex.Message, tr ? "Geri alma hatası" : "Restore error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
         finally { SetBusy(false); }
     }
 
