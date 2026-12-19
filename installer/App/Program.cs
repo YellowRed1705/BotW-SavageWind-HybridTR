@@ -675,6 +675,7 @@ internal static class InstallerEngine
             string metadata = Path.Combine(payloadRoot, "Payload", "HybridSource", "Metadata");
             string targetRoot = Path.GetDirectoryName(Path.GetFullPath(target))!;
             string regionSource = Path.Combine(targetRoot, "extracted", "romfs", "Pack");
+            string euPack = Path.Combine(regionSource, "Bootup_EUen.pack");
             string usPack = Path.Combine(regionSource, "Bootup_USen.pack");
             if (!File.Exists(euPack)) throw new InvalidDataException("Bootup_EUen.pack bulunamadı. Her iki kurulum türünde de yerel oyun paketleri gerekir.");
             string gameRstb = Path.Combine(targetRoot, "extracted", "romfs", "System", "Resource", "ResourceSizeTable.product.srsizetable");

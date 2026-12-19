@@ -1,4 +1,4 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     [ValidateSet('Initialize','Release','All')]
     [string]$Mode = 'Initialize',
@@ -242,10 +242,27 @@ function Ensure-RepositoryClone([string]$Gh, [string]$Target, [string]$Owner) {
         Invoke-Native -File $git -CliArgs @('clone','--origin','origin',"https://github.com/$Target.git",$script:repoPath) | Out-Null
     }
 
-    # Never rewrite remotes in a dirty working tree.
-    $status = & $git -C $script:repoPath status --porcelain
+    # Preserve unknown local edits. Only .NET's disposable build outputs are
+    # tolerated here because a previous failed build can leave App/bin and
+    # App/obj behind. These folders are never staged as source and are added to
+    # installer/.gitignore by the overlay below.
+    $status = @(& $git -C $script:repoPath status --porcelain --untracked-files=all)
     if ($LASTEXITCODE -ne 0) { Fail 'Git calisma durumu okunamadi.' }
-    if (@($status).Count -gt 0) { Fail "Yerel fork klasorunde kaydedilmemis degisiklikler var. Dosyalari korumak icin islem durduruldu: $script:repoPath" }
+    $unexpectedStatus = @()
+    foreach ($statusLine in $status) {
+        $entry = [string]$statusLine
+        if ($entry.Length -lt 4) { $unexpectedStatus += $entry; continue }
+        $changedPath = $entry.Substring(3).Trim().Trim('"').Replace('\','/')
+        if ($changedPath -match '^installer/App/(bin|obj)/') { continue }
+        $unexpectedStatus += $entry
+    }
+    if ($unexpectedStatus.Count -gt 0) {
+        $details = ($unexpectedStatus | Select-Object -First 8) -join '; '
+        Fail "Yerel fork klasorunde baska kaydedilmemis degisiklikler var. Dosyalara dokunulmayacak. Once bunlari incele veya commit et: $details | Klasor: $script:repoPath"
+    }
+    if ($status.Count -gt 0) {
+        Write-Warn 'Onceki .NET derlemesinden kalan App/bin ve App/obj ciktilari korundu; bu klasorler kaynak commitine eklenmeyecek.'
+    }
 
     $expectedOrigin = Normalize-GitRemote "https://github.com/$Target.git"
     $expectedUpstream = Normalize-GitRemote "https://github.com/$sourceRepo.git"
