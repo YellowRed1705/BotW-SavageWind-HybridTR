@@ -1455,10 +1455,27 @@ internal static class InstallerEngine
             if (!File.Exists(statePath)) return false;
             AssertNoReparseIfExists(statePath);
             var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions);
-            return state is not null && string.Equals(Path.GetFullPath(state.GameRoot), root, StringComparison.OrdinalIgnoreCase)
-                && Directory.Exists(state.BackupRoot)
-                && Directory.Exists(Path.Combine(root, "mods", OriginalMod))
-                && Directory.Exists(Path.Combine(root, "mods", HybridMod));
+            return state is not null
+                && string.Equals(Path.GetFullPath(state.GameRoot), root, StringComparison.OrdinalIgnoreCase)
+                && IsSafeBackupRoot(root, state.BackupRoot);
+        }
+        catch { return false; }
+    }
+
+    internal static bool IsSafeBackupRoot(string gameRoot, string backupRoot)
+    {
+        try
+        {
+            string root = Path.GetFullPath(gameRoot);
+            string expectedBase = Path.GetFullPath(Path.Combine(root, "backups", Product)) + Path.DirectorySeparatorChar;
+            string backup = Path.GetFullPath(backupRoot);
+            if (!backup.StartsWith(expectedBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(backup))
+                return false;
+
+            AssertNoReparse(backup, root);
+            string manifest = Path.Combine(backup, "backup-manifest.json");
+            AssertNoReparseIfExists(manifest);
+            return File.Exists(manifest);
         }
         catch { return false; }
     }
