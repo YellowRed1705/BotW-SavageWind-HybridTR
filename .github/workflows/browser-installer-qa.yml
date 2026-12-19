@@ -70,7 +70,7 @@ jobs:
           if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\index.html") -PathType Leaf)) { throw "Browser UI missing." }
           if (-not (Test-Path -LiteralPath (Join-Path $app "Updater\Apply-Browser-Update.ps1") -PathType Leaf)) { throw "Self-update helper missing." }
           $items = @(Get-ChildItem -LiteralPath $package -Force)
-          if ($items.Count -ne 2 -or -not ($items | Where-Object Name -eq "00 Hibrit Yamayı Kur.bat") -or -not ($items | Where-Object Name -eq "HybridTR" -and $_.PSIsContainer)) { throw "Package root must contain only the BAT launcher and HybridTR folder." }
+          if ($items.Count -ne 2 -or -not ($items | Where-Object { $_.Name -eq "00 Hibrit Yamayı Kur.bat" }) -or -not ($items | Where-Object { $_.Name -eq "HybridTR" -and $_.PSIsContainer })) { throw "Package root must contain only the BAT launcher and HybridTR folder." }
           $zip = Join-Path $dist "BotW-SavageWind-HybridTR-Browser.zip"
           if (Test-Path $zip) { Remove-Item $zip -Force }
           Compress-Archive -Path (Join-Path $package "*") -DestinationPath $zip -CompressionLevel Optimal

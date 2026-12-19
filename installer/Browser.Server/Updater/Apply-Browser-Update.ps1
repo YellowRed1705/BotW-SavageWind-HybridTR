@@ -45,6 +45,10 @@ function Save-AppBackup([string]$Label) {
         installRoot = $InstallRoot
     }
     $manifest | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $backup 'backup.json') -Encoding UTF8
+    Get-ChildItem -LiteralPath $BackupRoot -Directory |
+        Sort-Object LastWriteTimeUtc -Descending |
+        Select-Object -Skip 3 |
+        Remove-Item -Recurse -Force
     return $backup
 }
 function Remove-AppFiles {
