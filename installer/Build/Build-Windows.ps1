@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [string]$UpdateRepositoryOwner = 'YellowRed1705',
-    [string]$Version = 'v0.1.0-beta.2'
+    [string]$Version = 'v0.1.0-beta.3'
 )
 $ErrorActionPreference = 'Stop'
 $versionMatch = [regex]::Match($Version, '^v?(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)-beta\.(?<beta>\d+)$')

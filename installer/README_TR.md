@@ -53,3 +53,7 @@ Publisher kayitli GitHub CLI oturumunu kullanir; her calistirmada zorunlu giris 
 ## Arayüz ve ekran ölçeği
 
 Uygulama Windows Per-Monitor V2 DPI farkındalığıyla açılır. Kart başlıkları için ayrı alan kullanılır; dar pencerelerde düğme ve tercih satırları kayar. Arayüzü yeniden boyutlandırırken içeriklerin kesilmemesi hedeflenir.
+
+## Beta 3 arayüz notu
+
+Ana pencere içerik tabanlı otomatik yükseklik kullanır. Ekran alanı daraldığında sayfa dikey kaydırılır; metin ve düğmeler kesilmemelidir. .NET 10 yüksek DPI desteği proje özelliğinden PerMonitorV2 olarak etkinleştirilir.

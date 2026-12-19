@@ -2,7 +2,7 @@
 param(
     [ValidateSet('Initialize','Release','All')]
     [string]$Mode = 'Initialize',
-    [string]$Version = 'v0.1.0-beta.2'
+    [string]$Version = 'v0.1.0-beta.3'
 )
 
 $ErrorActionPreference = 'Stop'
