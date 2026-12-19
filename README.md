@@ -29,7 +29,7 @@ Kurulum aracı şu seçenekleri sunar:
 
 Savage Wind arayüz dili ile kurulum aracının arayüz dili birbirinden bağımsız seçilebilir.
 
-**Not:** Savage Wind arayüz dili `SAVAGEWIND_MENU_LANG` adlı Windows kullanıcı ortam değişkeniyle ayarlanır. Bu tercih seçili oyun klasörüne değil, mevcut Windows kullanıcı hesabına aittir; aynı hesapta başlatılan diğer Savage Wind kurulumlarını da etkileyebilir.
+**Not:** Savage Wind arayüz dili `SAVAGEWIND_MENU_LANG` adlı Windows kullanıcı ortam değişkeniyle ayarlanır. Bu tercih seçili oyun klasörüne değil, mevcut Windows kullanıcı hesabına aittir; aynı hesapta başlatılan diğer Savage Wind kurulumlarını da etkileyebilir. Bir kurulumun geri alınması bu ortak değeri o kurulumdan önceki kayda döndürdüğü için diğer örneklerin menü dili de değişebilir.
 
 ## Kurulum
 
