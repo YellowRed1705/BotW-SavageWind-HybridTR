@@ -1,14 +1,12 @@
 # Beta release notes
 
-## v0.1.0-beta.5
+## v0.1.0-beta.6
 
-- Arayüz yeniden sadeleştirildi: antrasit zemin, zümrüt yüzeyler ve ölçülü altın vurgu.
-- Ana içerik sabit dar bir kolona sıkışmadan pencere genişliğini kullanır; küçük pencerelerde dikey kaydırma devreye girer.
-- İki dil seçicisi tek satırda, kompakt ve eşit kontrastlı biçimde sunulur; açılır liste ve seçili alan özel çizimle koyu tema üzerinde okunur.
-- Düğmeler orta boy dikdörtgen tutuldu; Türkçe Yama'yı Kur ana eylemi görsel olarak öne çıkarıldı.
-- İşlem durumu kısa tutuldu; ayrıntılı teknik günlük isteğe bağlı açılır panelde gösterilir ve hata mesajlarında otomatik açılır.
-- Kurulum, yedekleme, geri alma, oyun başlatma, otomatik SavageWind bulma ve güncelleme iş mantığı korunmuştur.
+- Beta 5'te uygulamanın açılışını engelleyebilen Tercihler kartı tablo satırı tanımı düzeltildi: açıklama metni için ikinci satır açıkça ayrıldı.
+- Açılış, Windows Forms UI ve beklenmeyen uygulama hataları artık sessizce kapanmak yerine kullanıcıya hata penceresi gösterir.
+- Tanılama kaydı `%LOCALAPPDATA%\BotW-SavageWind-HybridTR\Logs\startup-errors.log` konumuna yazılır (bu konum kullanılamazsa geçici klasör kullanılır).
+- Beta 5'in SavageWind-only kapsamı, arayüzü, otomatik oyun bulucusu, kurulum ve güncelleme işlevleri korunur.
 
 Orijinal Türkçe çeviri için Yusuf Talha Alişan'a emeği için teşekkür ederiz. Bazı oyun terimleri ve özel isimler yapay zekâ desteğiyle İngilizce asıllarına döndürülmüştür.
 
-**Test notu:** Windows üzerinde gerçek derleme, pencere boyutu ve farklı ekran ölçeklerinde görsel doğrulama gereklidir.
+**Test notu:** Kaynak düzeyindeki açılış hatası giderildi. Gerçek Windows derlemesi ve uygulama açılışı kullanıcı bilgisayarında doğrulanmalıdır.

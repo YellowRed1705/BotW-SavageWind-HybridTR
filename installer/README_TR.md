@@ -1,4 +1,4 @@
-# BotW-SavageWind-HybridTR
+﻿# BotW-SavageWind-HybridTR
 
 **The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama**
 
@@ -38,4 +38,4 @@ Tüm diskleri baştan sona taramaz. Arama derinlik ve klasör sayısıyla sını
 
 Windows üzerinde .NET 10 SDK gerekir. Publisher bu SDK'yı WinGet ile kurabilir. Son kullanıcı EXE'si self-contained, tek dosya ve çevrimdışı kurulum içindir. Uygulama açılışta beta güncellemesini kontrol eder; yeni EXE ve SHA-256 doğrulanır.
 
-**Hedef sürüm:** `v0.1.0-beta.5`
+**Hedef sürüm:** `v0.1.0-beta.6`

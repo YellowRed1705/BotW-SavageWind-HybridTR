@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.IO.Compression;
 using System.Reflection;
 using System.Runtime.Loader;
@@ -14,13 +14,81 @@ namespace BotW.SavageWind.HybridTR.Setup;
 
 internal static class Program
 {
+    private static int _fatalDialogShown;
+
     [STAThread]
     private static void Main(string[] args)
     {
-        // DPI awareness is configured once through ApplicationHighDpiMode in the project file.
-        ApplicationConfiguration.Initialize();
-        bool postUpdate = args.Any(x => string.Equals(x, "--post-update", StringComparison.OrdinalIgnoreCase));
-        Application.Run(new MainForm(postUpdate));
+        try
+        {
+            // Catch failures from form construction and UI events, and write a
+            // readable diagnostic instead of exiting silently.
+            Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);
+            Application.ThreadException += (_, e) =>
+            {
+                ReportFatal("Windows Forms UI", e.Exception);
+                Application.Exit();
+            };
+            AppDomain.CurrentDomain.UnhandledException += (_, e) =>
+            {
+                var exception = e.ExceptionObject as Exception
+                    ?? new Exception(Convert.ToString(e.ExceptionObject) ?? "Unknown unhandled exception.");
+                ReportFatal("AppDomain", exception);
+            };
+            TaskScheduler.UnobservedTaskException += (_, e) =>
+            {
+                WriteDiagnostic("Unobserved background task", e.Exception);
+                e.SetObserved();
+            };
+
+            // DPI awareness is configured once through ApplicationHighDpiMode in the project file.
+            ApplicationConfiguration.Initialize();
+            bool postUpdate = args.Any(x => string.Equals(x, "--post-update", StringComparison.OrdinalIgnoreCase));
+            Application.Run(new MainForm(postUpdate));
+        }
+        catch (Exception ex)
+        {
+            ReportFatal("Application startup", ex);
+            Environment.ExitCode = 1;
+        }
+    }
+
+    private static string WriteDiagnostic(string source, Exception exception)
+    {
+        string folder = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            "BotW-SavageWind-HybridTR", "Logs");
+        string file = Path.Combine(folder, "startup-errors.log");
+        string entry = $"[{DateTime.Now:yyyy-MM-dd HH:mm:ss}] {source}{Environment.NewLine}" +
+                       exception + Environment.NewLine + new string('-', 72) + Environment.NewLine;
+        try
+        {
+            Directory.CreateDirectory(folder);
+            File.AppendAllText(file, entry, new UTF8Encoding(false));
+        }
+        catch
+        {
+            file = Path.Combine(Path.GetTempPath(), "BotW-SavageWind-HybridTR-startup-errors.log");
+            try { File.AppendAllText(file, entry, new UTF8Encoding(false)); } catch { }
+        }
+        return file;
+    }
+
+    private static void ReportFatal(string source, Exception exception)
+    {
+        string logPath = WriteDiagnostic(source, exception);
+        if (Interlocked.Exchange(ref _fatalDialogShown, 1) != 0) return;
+        string message = "BotW-SavageWind-HybridTR başlatılamadı veya beklenmeyen bir hata oluştu." +
+                         Environment.NewLine + Environment.NewLine +
+                         exception.GetType().FullName + Environment.NewLine + exception.Message +
+                         Environment.NewLine + Environment.NewLine +
+                         "Tanılama kaydı:" + Environment.NewLine + logPath;
+        try
+        {
+            MessageBox.Show(message, "BotW-SavageWind-HybridTR – Başlatma Hatası",
+                MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+        catch { }
     }
 }
 
@@ -616,13 +684,17 @@ internal sealed class MainForm : Form
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 ColumnCount = 1,
-                RowCount = 1,
+                // The Preferences card contains both the language row and its
+                // explanatory text. Two explicit rows prevent a startup-time
+                // TableLayoutPanel exception when the second control is added.
+                RowCount = 2,
                 Margin = new Padding(0),
                 Padding = new Padding(0),
                 GrowStyle = TableLayoutPanelGrowStyle.FixedSize,
                 BackColor = Color.Transparent
             };
             Body.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            Body.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             Body.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             Controls.Add(Heading, 0, 0);
             Controls.Add(Body, 0, 1);
