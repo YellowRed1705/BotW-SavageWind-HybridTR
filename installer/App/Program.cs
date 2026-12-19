@@ -17,6 +17,8 @@ internal static class Program
     [STAThread]
     private static void Main(string[] args)
     {
+        // Use real per-monitor DPI instead of Windows bitmap scaling.
+        Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
         ApplicationConfiguration.Initialize();
         bool postUpdate = args.Any(x => string.Equals(x, "--post-update", StringComparison.OrdinalIgnoreCase));
         Application.Run(new MainForm(postUpdate));
@@ -62,13 +64,15 @@ internal sealed class MainForm : Form
     {
         _postUpdate = postUpdate;
         Text = "BotW-SavageWind-HybridTR";
-        Width = 860;
-        Height = 700;
-        MinimumSize = new Size(720, 620);
+        AutoScaleMode = AutoScaleMode.Dpi;
+        AutoScaleDimensions = new SizeF(96F, 96F);
+        ClientSize = new Size(980, 720);
+        MinimumSize = new Size(760, 600);
         StartPosition = FormStartPosition.CenterScreen;
-        BackColor = Color.FromArgb(15, 25, 22);
+        WindowState = FormWindowState.Maximized;
+        BackColor = Color.FromArgb(13, 22, 19);
         ForeColor = Color.FromArgb(238, 243, 236);
-        Font = new Font("Segoe UI", 9.5F);
+        Font = new Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point);
         BuildUi();
         _uiLanguage.Items.AddRange(new object[] { "Türkçe", "English" });
         _uiLanguage.SelectedIndex = 0;
@@ -102,69 +106,267 @@ internal sealed class MainForm : Form
 
     private void BuildUi()
     {
-        var root = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(24), ColumnCount = 1, RowCount = 7 };
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 92));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 126));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 130));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 86));
+        // Common control styling is explicit so Windows theme/DPI changes do
+        // not leave bright default controls against the dark interface.
+        StyleInput(_gamePath);
+        StyleInput(_exportPath);
+        StyleInput(_log);
+        StyleCombo(_launcherLanguage);
+        StyleCombo(_uiLanguage);
+        _standalone.ForeColor = ForeColor;
+        _swmm.ForeColor = ForeColor;
+        _standalone.Font = Font;
+        _swmm.Font = Font;
+        _status.AutoSize = false;
+        _status.Dock = DockStyle.Fill;
+        _status.TextAlign = ContentAlignment.MiddleLeft;
+        _status.AutoEllipsis = true;
+        _status.ForeColor = Color.FromArgb(210, 222, 212);
+        _log.Font = new Font("Consolas", 9.5F, FontStyle.Regular, GraphicsUnit.Point);
+        _gameHint.AutoSize = false;
+        _gameHint.Dock = DockStyle.Fill;
+        _gameHint.TextAlign = ContentAlignment.MiddleLeft;
+        _gameHint.AutoEllipsis = true;
+        _launcherDescription.AutoSize = false;
+        _launcherDescription.Dock = DockStyle.Fill;
+        _launcherDescription.TextAlign = ContentAlignment.MiddleLeft;
+        _launcherDescription.AutoEllipsis = true;
+        _launcherLabel.AutoSize = false;
+        _launcherLabel.Width = 142;
+        _launcherLabel.Height = 34;
+        _launcherLabel.TextAlign = ContentAlignment.MiddleLeft;
+        _appLabel.AutoSize = false;
+        _appLabel.Width = 82;
+        _appLabel.Height = 34;
+        _appLabel.TextAlign = ContentAlignment.MiddleLeft;
+        _versionLabel.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
+
+        var root = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            Padding = new Padding(18),
+            ColumnCount = 1,
+            RowCount = 7,
+            BackColor = BackColor,
+            GrowStyle = TableLayoutPanelGrowStyle.FixedSize
+        };
+        root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 78));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 116));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 180));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 94));
         root.RowStyles.Add(new RowStyle(SizeType.Absolute, 58));
         root.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 54));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 36));
         Controls.Add(root);
 
-        var header = new Panel { Dock = DockStyle.Fill, BackColor = Color.FromArgb(21, 39, 32), Padding = new Padding(18, 12, 18, 10) };
-        var name = new Label { Text = "BotW-SavageWind-HybridTR", Font = new Font("Segoe UI Semibold", 19F, FontStyle.Bold), ForeColor = Color.FromArgb(236, 219, 164), AutoSize = true, Location = new Point(12, 8) };
-        var sub = new Label { Text = "The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama", ForeColor = Color.FromArgb(207, 219, 207), AutoSize = true, Location = new Point(14, 48) };
-        header.Controls.Add(name); header.Controls.Add(sub);
+        // Header uses a two-row layout; long product names are ellipsized,
+        // never allowed to overlap the subtitle or clip at the right edge.
+        var header = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            BackColor = Color.FromArgb(21, 39, 32),
+            Padding = new Padding(18, 8, 18, 8),
+            ColumnCount = 1,
+            RowCount = 2,
+            Margin = new Padding(0, 0, 0, 8)
+        };
+        header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        header.RowStyles.Add(new RowStyle(SizeType.Absolute, 34));
+        header.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        var name = new Label
+        {
+            Text = "BotW-SavageWind-HybridTR",
+            Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point),
+            ForeColor = Color.FromArgb(236, 219, 164),
+            Dock = DockStyle.Fill,
+            AutoSize = false,
+            AutoEllipsis = true,
+            TextAlign = ContentAlignment.MiddleLeft,
+            Margin = new Padding(0)
+        };
+        var sub = new Label
+        {
+            Text = "The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama",
+            ForeColor = Color.FromArgb(207, 219, 207),
+            Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point),
+            Dock = DockStyle.Fill,
+            AutoSize = false,
+            AutoEllipsis = true,
+            TextAlign = ContentAlignment.MiddleLeft,
+            Margin = new Padding(1, 0, 0, 0)
+        };
+        header.Controls.Add(name, 0, 0);
+        header.Controls.Add(sub, 0, 1);
         root.Controls.Add(header, 0, 0);
 
         var game = Card("OYUN KLASÖRÜ");
-        var gameGrid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 3, RowCount = 2, Padding = new Padding(10, 4, 10, 8) };
-        gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 90)); gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 120));
-        gameGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 38)); gameGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 38));
-        gameGrid.Controls.Add(_gamePath, 0, 0); gameGrid.SetColumnSpan(_gamePath, 1);
-        gameGrid.Controls.Add(_browseGameButton, 1, 0); gameGrid.Controls.Add(_detectButton, 2, 0);
+        var gameGrid = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            ColumnCount = 3,
+            RowCount = 2,
+            Padding = new Padding(2, 0, 2, 0),
+            Margin = new Padding(0)
+        };
+        gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 92));
+        gameGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 124));
+        gameGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 40));
+        gameGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        _gamePath.Margin = new Padding(3, 4, 8, 4);
+        _browseGameButton.Dock = DockStyle.Fill;
+        _browseGameButton.Margin = new Padding(2, 3, 5, 3);
+        _detectButton.Dock = DockStyle.Fill;
+        _detectButton.Margin = new Padding(2, 3, 2, 3);
         _gameHint.Text = "savagewind.exe ve extracted\\romfs\\Pack\\Bootup_EUen.pack aranır.";
-        gameGrid.Controls.Add(_gameHint, 0, 1); gameGrid.SetColumnSpan(_gameHint, 3);
-        game.Controls.Add(gameGrid); root.Controls.Add(game, 0, 1);
+        _gameHint.Font = new Font("Segoe UI", 8.5F, FontStyle.Regular, GraphicsUnit.Point);
+        _gameHint.Margin = new Padding(4, 0, 4, 0);
+        gameGrid.Controls.Add(_gamePath, 0, 0);
+        gameGrid.Controls.Add(_browseGameButton, 1, 0);
+        gameGrid.Controls.Add(_detectButton, 2, 0);
+        gameGrid.Controls.Add(_gameHint, 0, 1);
+        gameGrid.SetColumnSpan(_gameHint, 3);
+        game.Controls.Add(gameGrid);
+        root.Controls.Add(game, 0, 1);
 
         var mode = Card("KURULUM TÜRÜ");
-        var modeGrid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 4, Padding = new Padding(10, 2, 10, 6) };
-        modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 27)); modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 27)); modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 32)); modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 24));
-        modeGrid.Controls.Add(_standalone, 0, 0); modeGrid.Controls.Add(_swmm, 0, 1);
-        var exportRow = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2 };
-        exportRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); exportRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 110));
-        exportRow.Controls.Add(_exportPath, 0, 0); exportRow.Controls.Add(_browseExportButton, 1, 0);
-        modeGrid.Controls.Add(exportRow, 0, 2); modeGrid.Controls.Add(_launcherDescription, 0, 3);
-        mode.Controls.Add(modeGrid); root.Controls.Add(mode, 0, 2);
+        var modeGrid = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            ColumnCount = 1,
+            RowCount = 4,
+            Padding = new Padding(2, 0, 2, 0),
+            Margin = new Padding(0)
+        };
+        modeGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 27));
+        modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 27));
+        modeGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 38));
+        modeGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        _standalone.Margin = new Padding(3, 2, 3, 1);
+        _swmm.Margin = new Padding(3, 2, 3, 1);
+        var exportRow = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            ColumnCount = 2,
+            RowCount = 1,
+            Margin = new Padding(0)
+        };
+        exportRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        exportRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 112));
+        _exportPath.Margin = new Padding(3, 4, 8, 4);
+        _browseExportButton.Dock = DockStyle.Fill;
+        _browseExportButton.Margin = new Padding(2, 3, 2, 3);
+        exportRow.Controls.Add(_exportPath, 0, 0);
+        exportRow.Controls.Add(_browseExportButton, 1, 0);
+        _launcherDescription.Font = new Font("Segoe UI", 8.5F, FontStyle.Regular, GraphicsUnit.Point);
+        _launcherDescription.Margin = new Padding(4, 1, 4, 0);
+        modeGrid.Controls.Add(_standalone, 0, 0);
+        modeGrid.Controls.Add(_swmm, 0, 1);
+        modeGrid.Controls.Add(exportRow, 0, 2);
+        modeGrid.Controls.Add(_launcherDescription, 0, 3);
+        mode.Controls.Add(modeGrid);
+        root.Controls.Add(mode, 0, 2);
 
         var settings = Card("TERCİHLER");
-        var settingsGrid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 4, Padding = new Padding(10, 6, 10, 6) };
-        settingsGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 145)); settingsGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 190)); settingsGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 80)); settingsGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        var settingsGrid = new FlowLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            FlowDirection = FlowDirection.LeftToRight,
+            WrapContents = true,
+            AutoScroll = false,
+            Padding = new Padding(2, 0, 2, 0),
+            Margin = new Padding(0)
+        };
         _launcherLabel.Text = "SavageWind arayüzü";
         _appLabel.Text = "Uygulama";
-        settingsGrid.Controls.Add(_launcherLabel, 0, 0);
-        settingsGrid.Controls.Add(_launcherLanguage, 1, 0);
-        settingsGrid.Controls.Add(_appLabel, 2, 0);
-        settingsGrid.Controls.Add(_uiLanguage, 3, 0);
-        settings.Controls.Add(settingsGrid); root.Controls.Add(settings, 0, 3);
+        _launcherLanguage.Width = 178;
+        _uiLanguage.Width = 138;
+        foreach (Control control in new Control[] { _launcherLabel, _launcherLanguage, _appLabel, _uiLanguage })
+            control.Margin = new Padding(3, 2, 8, 2);
+        settingsGrid.Controls.Add(_launcherLabel);
+        settingsGrid.Controls.Add(_launcherLanguage);
+        settingsGrid.Controls.Add(_appLabel);
+        settingsGrid.Controls.Add(_uiLanguage);
+        settings.Controls.Add(settingsGrid);
+        root.Controls.Add(settings, 0, 3);
 
-        var actions = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight, WrapContents = false, Padding = new Padding(0, 8, 0, 0) };
-        StyleButton(_installButton, true); StyleButton(_restoreButton, false); StyleButton(_launchButton, false); StyleButton(_updateButton, false);
-        actions.Controls.Add(_installButton); actions.Controls.Add(_restoreButton); actions.Controls.Add(_launchButton); actions.Controls.Add(_updateButton);
+        var actions = new FlowLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            FlowDirection = FlowDirection.LeftToRight,
+            WrapContents = true,
+            AutoScroll = false,
+            Padding = new Padding(0, 5, 0, 0),
+            Margin = new Padding(0)
+        };
+        StyleButton(_installButton, true);
+        StyleButton(_restoreButton, false);
+        StyleButton(_launchButton, false);
+        StyleButton(_updateButton, false);
+        _installButton.Width = 154;
+        _restoreButton.Width = 154;
+        _launchButton.Width = 132;
+        _updateButton.Width = 190;
+        actions.Controls.Add(_installButton);
+        actions.Controls.Add(_restoreButton);
+        actions.Controls.Add(_launchButton);
+        actions.Controls.Add(_updateButton);
         root.Controls.Add(actions, 0, 4);
 
         var logCard = Card("İŞLEM DURUMU");
-        var logGrid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 2, Padding = new Padding(10, 4, 10, 8) };
-        logGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 24)); logGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-        logGrid.Controls.Add(_status, 0, 0); logGrid.Controls.Add(_log, 0, 1);
-        logCard.Controls.Add(logGrid); root.Controls.Add(logCard, 0, 5);
+        var logGrid = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            ColumnCount = 1,
+            RowCount = 2,
+            Padding = new Padding(2, 0, 2, 0),
+            Margin = new Padding(0)
+        };
+        logGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        logGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 28));
+        logGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        _log.Margin = new Padding(2, 2, 2, 2);
+        logGrid.Controls.Add(_status, 0, 0);
+        logGrid.Controls.Add(_log, 0, 1);
+        logCard.Controls.Add(logGrid);
+        root.Controls.Add(logCard, 0, 5);
 
-        var footer = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, Padding = new Padding(0, 8, 0, 0) };
-        footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); footer.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 190));
+        var footer = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            ColumnCount = 2,
+            RowCount = 1,
+            Padding = new Padding(0, 5, 0, 0),
+            Margin = new Padding(0)
+        };
+        footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        footer.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 210));
+        _progress.Margin = new Padding(2, 7, 14, 7);
         footer.Controls.Add(_progress, 0, 0);
         _versionLabel.Text = "Beta v" + AppBuildInfo.CurrentVersion + " · Çevrimdışı kurulum";
-        footer.Controls.Add(_versionLabel, 1, 0); root.Controls.Add(footer, 0, 6);
+        footer.Controls.Add(_versionLabel, 1, 0);
+        root.Controls.Add(footer, 0, 6);
+    }
+
+    private static void StyleInput(TextBox input)
+    {
+        input.BackColor = Color.FromArgb(12, 22, 19);
+        input.ForeColor = Color.FromArgb(235, 241, 234);
+        input.BorderStyle = BorderStyle.FixedSingle;
+        input.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point);
+        input.Margin = new Padding(3);
+    }
+
+    private static void StyleCombo(ComboBox combo)
+    {
+        combo.DropDownStyle = ComboBoxStyle.DropDownList;
+        combo.FlatStyle = FlatStyle.Flat;
+        combo.BackColor = Color.FromArgb(20, 34, 29);
+        combo.ForeColor = Color.FromArgb(235, 241, 234);
+        combo.Font = new Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point);
+        combo.Margin = new Padding(3);
     }
 
     private static string PreferencesFile => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "BotW-SavageWind-HybridTR", "preferences.json");
@@ -217,9 +419,29 @@ internal sealed class MainForm : Form
 
     private Panel Card(string title)
     {
-        var panel = new Panel { Dock = DockStyle.Fill, BackColor = Color.FromArgb(24, 37, 32), Padding = new Padding(10), Margin = new Padding(0, 0, 0, 10) };
-        var label = new Label { Text = title, Dock = DockStyle.Top, Height = 24, Font = new Font("Segoe UI Semibold", 8.5F, FontStyle.Bold), ForeColor = Color.FromArgb(222, 194, 119) };
+        // Reserve a dedicated title band in the panel's display rectangle.
+        // Child content is docked only below this band, so adding a Fill
+        // control can never cover the section heading.
+        var panel = new Panel
+        {
+            Dock = DockStyle.Fill,
+            BackColor = Color.FromArgb(24, 37, 32),
+            Padding = new Padding(14, 36, 14, 10),
+            Margin = new Padding(0, 0, 0, 8)
+        };
+        var label = new Label
+        {
+            Text = title,
+            AutoSize = false,
+            Location = new Point(14, 6),
+            Height = 24,
+            Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
+            Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point),
+            ForeColor = Color.FromArgb(222, 194, 119),
+            TextAlign = ContentAlignment.MiddleLeft
+        };
         panel.Controls.Add(label);
+        label.BringToFront();
         _sectionHeaders[title] = label;
         return panel;
     }
@@ -231,8 +453,12 @@ internal sealed class MainForm : Form
         button.FlatAppearance.BorderColor = primary ? Color.FromArgb(185, 155, 88) : Color.FromArgb(74, 107, 85);
         button.BackColor = primary ? Color.FromArgb(105, 127, 78) : Color.FromArgb(39, 61, 49);
         button.ForeColor = Color.White;
-        button.Font = new Font("Segoe UI Semibold", 9.5F, FontStyle.Bold);
+        button.Font = new Font("Segoe UI Semibold", 9.5F, FontStyle.Bold, GraphicsUnit.Point);
         button.Cursor = Cursors.Hand;
+        button.AutoSize = false;
+        button.Height = 42;
+        button.Margin = new Padding(0, 2, 8, 2);
+        button.Padding = new Padding(8, 0, 8, 0);
     }
 
     private void ApplyUiLanguage()

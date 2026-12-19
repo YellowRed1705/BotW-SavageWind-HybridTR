@@ -2,7 +2,7 @@
 setlocal
 cd /d "%~dp0"
 title BotW-SavageWind-HybridTR - One Click Fork and Beta Publish
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Publish-Project.ps1" -Mode All -Version "v0.1.0-beta.1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Publish-Project.ps1" -Mode All -Version "v0.1.0-beta.2"
 if errorlevel 1 (
   echo.
   echo Yayin tamamlanamadi. Yukaridaki aciklamayi kontrol edin.

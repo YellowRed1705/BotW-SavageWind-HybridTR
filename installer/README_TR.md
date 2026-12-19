@@ -1,4 +1,4 @@
-﻿# BotW-SavageWind-HybridTR
+# BotW-SavageWind-HybridTR
 
 **The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama**
 
@@ -49,3 +49,7 @@ Güncelleme kanalı: **Beta** (`vX.Y.Z-beta.N`).
 ### Giris ve fork remote duzeltmesi
 
 Publisher kayitli GitHub CLI oturumunu kullanir; her calistirmada zorunlu giris acmaz. Hedef fork dogrudan klonlanir ve `origin` hedef fork, `upstream` kaynak depo olacak sekilde dogrulanir. Onceki calistirmadan kalan bilinen yanlis remote adresleri guvenli sekilde duzeltilir.
+
+## Arayüz ve ekran ölçeği
+
+Uygulama Windows Per-Monitor V2 DPI farkındalığıyla açılır. Kart başlıkları için ayrı alan kullanılır; dar pencerelerde düğme ve tercih satırları kayar. Arayüzü yeniden boyutlandırırken içeriklerin kesilmemesi hedeflenir.
