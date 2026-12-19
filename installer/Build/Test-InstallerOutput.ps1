@@ -13,6 +13,15 @@ if (-not (Test-Path -LiteralPath $hashPath -PathType Leaf)) { throw "SHA256 dosy
 
 $exe = Get-Item -LiteralPath $exePath
 if ($exe.Length -lt 5MB) { throw "Installer beklenenden kucuk: $($exe.Length) bytes" }
+
+$unexpectedFiles = @(
+    Get-ChildItem -LiteralPath $dist -File |
+        Where-Object { $_.Name -notin @('BotW-SavageWind-HybridTR-Setup.exe', 'SHA256.txt') }
+)
+if ($unexpectedFiles.Count -gt 0) {
+    throw ("Single-file dagitim klasorunde beklenmeyen yan dosyalar var: " + (($unexpectedFiles.Name) -join ', '))
+}
+
 $checksumText = (Get-Content -LiteralPath $hashPath -Raw -Encoding UTF8).Trim()
 $checksumMatch = [regex]::Match($checksumText, '^(?<hash>[a-fA-F0-9]{64})\s+BotW-SavageWind-HybridTR-Setup\.exe$')
 if (-not $checksumMatch.Success) { throw 'SHA256.txt beklenen tek satirli checksum biciminde degil.' }
@@ -53,6 +62,12 @@ finally {
 }
 
 $versionInfo = [Diagnostics.FileVersionInfo]::GetVersionInfo($exePath)
+if ($versionInfo.FileVersion -ne '0.1.0.0') {
+    throw "Installer FileVersion beklenmiyor: $($versionInfo.FileVersion)"
+}
+if ($versionInfo.ProductVersion -notmatch '0\.1\.0-beta\.6') {
+    throw "Installer ProductVersion beklenmiyor: $($versionInfo.ProductVersion)"
+}
 Write-Host 'Installer build dogrulamasi basarili.'
 Write-Host ("Boyut: {0:N0} bytes" -f $exe.Length)
 Write-Host "SHA-256: $actual"
