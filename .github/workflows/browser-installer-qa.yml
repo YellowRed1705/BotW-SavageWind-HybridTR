@@ -57,7 +57,9 @@ jobs:
           $app = Join-Path $package "HybridTR"
           New-Item -ItemType Directory -Force -Path $app | Out-Null
           Copy-Item -Path (Join-Path $dist "HybridTR\*") -Destination $app -Recurse -Force
-          Copy-Item -LiteralPath "00 Hibrit Yamayı Kur.bat" -Destination $package
+          $launchers = @(Get-ChildItem -LiteralPath $PWD -File -Filter "*.bat")
+          if ($launchers.Count -ne 1) { throw "Expected exactly one root BAT launcher." }
+          Copy-Item -LiteralPath $launchers[0].FullName -Destination $package
           Copy-Item -LiteralPath "installer\README_BROWSER_TR.txt" -Destination (Join-Path $app "README_TR.txt")
           $version = [ordered]@{
             version = "0.1.0-beta.6-browser.1"
@@ -70,7 +72,9 @@ jobs:
           if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\index.html") -PathType Leaf)) { throw "Browser UI missing." }
           if (-not (Test-Path -LiteralPath (Join-Path $app "Updater\Apply-Browser-Update.ps1") -PathType Leaf)) { throw "Self-update helper missing." }
           $items = @(Get-ChildItem -LiteralPath $package -Force)
-          if ($items.Count -ne 2 -or -not ($items | Where-Object { $_.Name -eq "00 Hibrit Yamayı Kur.bat" }) -or -not ($items | Where-Object { $_.Name -eq "HybridTR" -and $_.PSIsContainer })) { throw "Package root must contain only the BAT launcher and HybridTR folder." }
+          $batchFiles = @($items | Where-Object { -not $_.PSIsContainer -and $_.Extension -ieq ".bat" })
+          $appFolders = @($items | Where-Object { $_.PSIsContainer -and $_.Name -eq "HybridTR" })
+          if ($items.Count -ne 2 -or $batchFiles.Count -ne 1 -or $appFolders.Count -ne 1) { throw "Package root must contain only one BAT launcher and the HybridTR folder." }
           $zip = Join-Path $dist "BotW-SavageWind-HybridTR-Browser.zip"
           if (Test-Path $zip) { Remove-Item $zip -Force }
           Compress-Archive -Path (Join-Path $package "*") -DestinationPath $zip -CompressionLevel Optimal

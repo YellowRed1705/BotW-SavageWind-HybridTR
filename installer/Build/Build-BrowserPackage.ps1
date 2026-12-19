@@ -63,7 +63,9 @@ if ($LASTEXITCODE -ne 0) { throw "Browser backend publish basarisiz (exit $LASTE
 
 New-Item -ItemType Directory -Force -Path $appRoot | Out-Null
 Copy-Item -Path (Join-Path $publishDir '*') -Destination $appRoot -Recurse -Force
-Copy-Item -LiteralPath (Join-Path $RepoDir '00 Hibrit Yamayı Kur.bat') -Destination $packageRoot
+$launchers = @(Get-ChildItem -LiteralPath $RepoDir -File -Filter '*.bat')
+if ($launchers.Count -ne 1) { throw 'Beklenen tek ana BAT baslaticisi bulunamadi.' }
+Copy-Item -LiteralPath $launchers[0].FullName -Destination $packageRoot
 Copy-Item -LiteralPath (Join-Path $RepoDir 'installer\README_BROWSER_TR.txt') -Destination (Join-Path $appRoot 'README_TR.txt')
 $versionInfo = [ordered]@{
     version = $browserVersion
@@ -78,9 +80,9 @@ if (-not (Test-Path -LiteralPath (Join-Path $appRoot 'wwwroot\index.html') -Path
 if (-not (Test-Path -LiteralPath (Join-Path $appRoot 'Updater\Apply-Browser-Update.ps1') -PathType Leaf)) { throw 'Self-update yardimci betigi publish cikisinda bulunamadi.' }
 
 $rootItems = @(Get-ChildItem -LiteralPath $packageRoot -Force)
-if ($rootItems.Count -ne 2 -or
-    -not ($rootItems | Where-Object { $_.Name -eq '00 Hibrit Yamayı Kur.bat' -and -not $_.PSIsContainer }) -or
-    -not ($rootItems | Where-Object { $_.Name -eq 'HybridTR' -and $_.PSIsContainer })) {
+$rootBatch = @($rootItems | Where-Object { -not $_.PSIsContainer -and $_.Extension -ieq '.bat' })
+$rootApp = @($rootItems | Where-Object { $_.PSIsContainer -and $_.Name -eq 'HybridTR' })
+if ($rootItems.Count -ne 2 -or $rootBatch.Count -ne 1 -or $rootApp.Count -ne 1) {
     throw 'Tarayici paketinin kokunde yalnizca ana BAT ve HybridTR klasoru bulunmali.'
 }
 
