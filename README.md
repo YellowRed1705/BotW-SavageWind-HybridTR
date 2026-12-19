@@ -1,33 +1,33 @@
-﻿# The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama
+# Savage Wind Hibrit Türkçe Yama
 
-Savage Wind PC için orijinal Türkçe çeviriyi ve hibrit düzenlemeyi tek kurulumda sunan topluluk projesi. Bu beta Windows Savage Wind standalone kurulumunu hedefler.
+**The Legend of Zelda: Breath of the Wild – Savage Wind** için hazırlanmış hibrit Türkçe yama.
 
-## Translation Experience & Knowledge Base
+Oyunu Türkçe oynarken alışık olduğumuz İngilizce oyun terimlerini korumayı amaçlar.
 
-Bu depoda yalnızca oyun yaması değil, gelecekteki oyun yerelleştirme projelerinde de kullanılabilecek kapsamlı bir deneyim ve yöntem paketi bulunur.
+## Hibrit yama nedir?
 
-**Yeni bir oyun çeviri projesi için başlangıç noktası:** [Translation Experience & Knowledge Base](docs/translation-experience/README.md)
+Orijinal Türkçe çeviriyi temel alır. Hikâye ve diyaloglar Türkçe kalırken silah, eşya, karakter, bölge ve oyun içi terimler İngilizce karşılıklarıyla gösterilir.
 
-Paket; kullanım rehberi, AI Master Prompt, evrensel iş akışı, terminoloji ve yerelleştirme yöntemleri, mühendislik/güvenlik ilkeleri, QA ve yayın kontrol listeleri, BOTW vaka çalışması ve yeniden kullanılabilir şablonları içerir. Yeni bir yapay zekâ asistanına önce bu klasörün README dosyasını, ardından 00 ve 01 numaralı belgeleri okutun.
+**Türkçe hikâye, İngilizce oyun terminolojisi.**
 
-> Not: Yöntemler yeniden kullanılabilir; BOTW/Savage Wind'e özgü terimler, ID'ler, yollar, hash'ler, mod yükleyici varsayımları ve kurulum detayları yeni projeye doğrulanmadan aktarılmamalıdır.
+| Türkçe çeviri | Hibrit kullanım |
+| --- | --- |
+| Kadim Canavar | Divine Beast |
+| Usta Kılıcı | Master Sword |
+| Tapınak | Shrine |
 
 ## Kurulum
 
-GitHub Releases bölümünden `BotW-SavageWind-HybridTR-Setup.exe` dosyasını indirip çalıştır. Akıllı bulucu Savage Wind klasörünü otomatik arar; bulunamazsa `savagewind.exe` dosyasını elle seçebilirsin. Kurulum, kullanıcının kendi oyun verisini kullanır; Nintendo oyun dosyaları dağıtıma dahil edilmez.
-
-## Dil seçenekleri
-
-- **Hibrit Türkçe:** Hibrit mod açık.
-- **Orijinal Türkçe:** Hibrit mod kapalı, orijinal Türkçe mod açık.
-- **İngilizce:** İki Türkçe mod da kapalı.
-
-Savage Wind arayüz dili uygulama içinden ayrıca seçilebilir.
+[Releases](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases) bölümünden güncel kurulum dosyasını indirip çalıştır. Kurulum kendi oyun dosyalarını kullanır; oyun dosyaları dağıtıma dahil değildir.
 
 ## Teşekkür
 
-Orijinal Türkçe çeviri ve emeği için Yusuf Talha Alişan'a teşekkür ederiz: https://github.com/YusufAlisan53/BotW-SavageWind-Turkce. Bazı oyun terimleri ve özel isimler yapay zekâ desteğiyle İngilizce asıllarına döndürülmüştür.
+Bu çalışma, **Yusuf Talha Alişan'ın** hazırladığı orijinal Türkçe yama üzerine kuruludur. Çevirinin asıl sahibi ve büyük emeğin sahibi kendisidir. Değerli çalışması için kendisine teşekkür ederim.
 
-## Lisans
+Hibrit düzenleme, ilk olarak oyunu kendi istediğim şekilde oynayabilmek için ChatGPT desteğiyle hazırladığım kişisel bir çalışma olarak başladı. Orijinal yama yapımcısıyla görüştükten ve fork olarak paylaşabileceğime dair onay aldıktan sonra projeyi geliştirmeye başladım.
 
-Çeviri metinleri ve türev düzenlemeler CC BY-NC-SA 4.0 koşullarıyla paylaşılır. Araçlar için MIT ve diğer üçüncü taraf atıfları `installer/` içindeki bildirimlerde yer alır.
+Hibrit metin düzenlemeleri yapay zekâ desteğiyle; kurulum ve yardımcı araçlar ise vibe coding yöntemiyle geliştirildi.
+
+---
+
+*Bağımsız bir uyarlamadır. Orijinal Türkçe çevirinin yerini almaz.*
