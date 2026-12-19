@@ -77,7 +77,30 @@ jobs:
           if ($items.Count -ne 2 -or $batchFiles.Count -ne 1 -or $appFolders.Count -ne 1) { throw "Package root must contain only one BAT launcher and the HybridTR folder." }
           $zip = Join-Path $dist "BotW-SavageWind-HybridTR-Browser.zip"
           if (Test-Path $zip) { Remove-Item $zip -Force }
-          Compress-Archive -Path (Join-Path $package "*") -DestinationPath $zip -CompressionLevel Optimal
+          Add-Type -AssemblyName System.IO.Compression
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $archive = [System.IO.Compression.ZipFile]::Open($zip, [System.IO.Compression.ZipArchiveMode]::Create)
+          try {
+            foreach ($file in Get-ChildItem -LiteralPath $package -File -Recurse) {
+              $relative = $file.FullName.Substring($package.Length).TrimStart([char[]]@('\', '/')).Replace('\', '/')
+              [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $file.FullName, $relative, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+            }
+          }
+          finally { $archive.Dispose() }
+
+          $verify = Join-Path $dist "verify-extraction"
+          Expand-Archive -LiteralPath $zip -DestinationPath $verify -Force
+          $verifiedItems = @(Get-ChildItem -LiteralPath $verify -Force)
+          $verifiedBats = @($verifiedItems | Where-Object { -not $_.PSIsContainer -and $_.Name -like "00*.bat" })
+          $verifiedApps = @($verifiedItems | Where-Object { $_.PSIsContainer -and $_.Name -eq "HybridTR" })
+          $verifyApp = Join-Path $verify "HybridTR"
+          if ($verifiedItems.Count -ne 2 -or $verifiedBats.Count -ne 1 -or $verifiedApps.Count -ne 1 -or
+              -not (Test-Path -LiteralPath (Join-Path $verifyApp "HybridTR.Server.exe") -PathType Leaf) -or
+              -not (Test-Path -LiteralPath (Join-Path (Join-Path $verifyApp "wwwroot") "index.html") -PathType Leaf)) {
+            throw "ZIP extraction did not produce the expected BAT + HybridTR root layout."
+          }
+          Remove-Item -LiteralPath $verify -Recurse -Force
+
           $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
           Set-Content -LiteralPath (Join-Path $dist "SHA256.txt") -Value ($hash + "  BotW-SavageWind-HybridTR-Browser.zip") -Encoding ASCII
           Write-Host "Package: $zip"

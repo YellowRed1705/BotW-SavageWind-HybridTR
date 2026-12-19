@@ -87,7 +87,32 @@ if ($rootItems.Count -ne 2 -or $rootBatch.Count -ne 1 -or $rootApp.Count -ne 1) 
 }
 
 $browserZip = Join-Path $dist 'BotW-SavageWind-HybridTR-Browser.zip'
-Compress-Archive -Path (Join-Path $packageRoot '*') -DestinationPath $browserZip -CompressionLevel Optimal
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$archive = [System.IO.Compression.ZipFile]::Open($browserZip, [System.IO.Compression.ZipArchiveMode]::Create)
+try {
+    foreach ($file in Get-ChildItem -LiteralPath $packageRoot -File -Recurse) {
+        $relative = $file.FullName.Substring($packageRoot.Length).TrimStart([char[]]@('\', '/')).Replace('\', '/')
+        [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile(
+            $archive, $file.FullName, $relative, [System.IO.Compression.CompressionLevel]::Optimal
+        ) | Out-Null
+    }
+}
+finally { $archive.Dispose() }
+
+$verifyRoot = Join-Path $dist 'verify-extraction'
+if (Test-Path -LiteralPath $verifyRoot) { Remove-Item -LiteralPath $verifyRoot -Recurse -Force }
+Expand-Archive -LiteralPath $browserZip -DestinationPath $verifyRoot -Force
+$verifiedItems = @(Get-ChildItem -LiteralPath $verifyRoot -Force)
+$verifiedBats = @($verifiedItems | Where-Object { -not $_.PSIsContainer -and $_.Name -like '00*.bat' })
+$verifiedApp = @($verifiedItems | Where-Object { $_.PSIsContainer -and $_.Name -eq 'HybridTR' })
+$verifiedAppRoot = Join-Path $verifyRoot 'HybridTR'
+if ($verifiedItems.Count -ne 2 -or $verifiedBats.Count -ne 1 -or $verifiedApp.Count -ne 1 -or
+    -not (Test-Path -LiteralPath (Join-Path $verifiedAppRoot 'HybridTR.Server.exe') -PathType Leaf) -or
+    -not (Test-Path -LiteralPath (Join-Path (Join-Path $verifiedAppRoot 'wwwroot') 'index.html') -PathType Leaf)) {
+    throw 'ZIP extraction did not produce the expected BAT + HybridTR root layout.'
+}
+Remove-Item -LiteralPath $verifyRoot -Recurse -Force
 $browserHash = (Get-FileHash -LiteralPath $browserZip -Algorithm SHA256).Hash.ToLowerInvariant()
 $hashFile = Join-Path $RepoDir 'installer\dist\SHA256.txt'
 if (-not (Test-Path -LiteralPath $hashFile)) { throw 'EXE SHA256 dosyasi browser paketi olusturulmadan once bulunamadi.' }
