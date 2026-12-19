@@ -6,7 +6,7 @@ Savage Wind PC için orijinal Türkçe çeviriyi ve hibrit düzenlemeyi tek bir 
 
 ## İndir
 
-[**En son Beta sürümünü ve kurulum dosyasını aç**](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/latest)
+[**Beta sürümlerini ve kurulum dosyasını aç**](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases)
 
 Release sayfasında `BotW-SavageWind-HybridTR-Setup.exe` ve `SHA256.txt` dosyaları birlikte yayımlanır. İndirdiğiniz EXE'nin SHA-256 değerini, aynı Release içindeki dosyayla karşılaştırın.
 
@@ -31,7 +31,7 @@ Savage Wind arayüz dili ile kurulum aracının arayüz dili birbirinden bağım
 
 ## Kurulum
 
-1. [En son Beta Release sayfasını](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/latest) açın.
+1. [Beta Release listesini](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases) açın.
 2. `BotW-SavageWind-HybridTR-Setup.exe` dosyasını indirin.
 3. Aynı sürümdeki `SHA256.txt` ile indirdiğiniz dosyanın bütünlüğünü doğrulayın.
 4. EXE'yi çalıştırın ve bulunan Savage Wind kurulumunu kontrol edin.
