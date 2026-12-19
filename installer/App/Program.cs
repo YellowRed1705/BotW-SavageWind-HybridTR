@@ -1620,11 +1620,14 @@ internal static class InstallerEngine
             previousInstallState = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(previousStateBackupPath), JsonOptions)
                 ?? throw new InvalidDataException("Önceki kurulum kaydı okunamadı; hiçbir dosya değiştirilmedi.");
             string previousBackupRoot = Path.GetFullPath(previousInstallState.BackupRoot);
+            string previousManifestPath = Path.Combine(previousBackupRoot, "backup-manifest.json");
             if (!string.Equals(Path.GetFullPath(previousInstallState.GameRoot), Path.GetFullPath(state.GameRoot), StringComparison.OrdinalIgnoreCase)
                 || !previousBackupRoot.StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase)
                 || !Directory.Exists(previousBackupRoot)
-                || !File.Exists(Path.Combine(previousBackupRoot, "backup-manifest.json")))
+                || !File.Exists(previousManifestPath))
                 throw new InvalidDataException("Önceki kurulum kaydı güvenli biçimde doğrulanamadı; hiçbir dosya değiştirilmedi.");
+            AssertNoReparse(previousBackupRoot, state.GameRoot);
+            AssertNoReparseIfExists(previousManifestPath);
         }
         string modsDir = Path.Combine(state.GameRoot, "mods");
         if (Directory.Exists(modsDir) && (File.GetAttributes(modsDir) & FileAttributes.ReparsePoint) != 0) return new OperationResult(false, "mods klasörü bağlantı noktası; hiçbir dosya değiştirilmedi.");
