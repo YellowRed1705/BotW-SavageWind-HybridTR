@@ -28,6 +28,9 @@ internal enum UiLanguage { Turkish, English }
 internal sealed class ThemedProgressBar : Control
 {
     private int _value;
+    [System.ComponentModel.Browsable(false)]
+    [System.ComponentModel.DesignerSerializationVisibility(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
+    [System.ComponentModel.DefaultValue(0)]
     public int Value
     {
         get => _value;
@@ -1086,7 +1089,7 @@ internal static class GameLocator
                         if (settings.TryGetProperty("library_dir", out JsonElement defaultLibrary) && defaultLibrary.ValueKind == JsonValueKind.String)
                             AddFolder(defaultLibrary.GetString(), 230);
                         if (settings.TryGetProperty("library_dirs", out JsonElement extraLibraries) && extraLibraries.ValueKind == JsonValueKind.Array)
-                            foreach (JsonElement folder in extraLibraries)
+                            foreach (JsonElement folder in extraLibraries.EnumerateArray())
                                 if (folder.ValueKind == JsonValueKind.String) AddFolder(folder.GetString(), 220);
                     }
                     if (root.TryGetProperty("installed", out JsonElement installed) && installed.ValueKind == JsonValueKind.Object)
