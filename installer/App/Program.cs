@@ -1649,6 +1649,13 @@ internal static class InstallerEngine
         }
         string preservedRoot = Path.Combine(state.BackupRoot, "Current-Before-Restore-" + Guid.NewGuid().ToString("N"));
         string failedRoot = Path.Combine(state.BackupRoot, "Failed-Restore-" + Guid.NewGuid().ToString("N"));
+        object? launcherEnvBeforeRestore = null;
+        bool launcherEnvExistedBeforeRestore = false;
+        using (var environmentKey = Registry.CurrentUser.OpenSubKey("Environment", writable: false))
+        {
+            launcherEnvBeforeRestore = environmentKey?.GetValue("SAVAGEWIND_MENU_LANG", null, RegistryValueOptions.DoNotExpandEnvironmentNames);
+            launcherEnvExistedBeforeRestore = launcherEnvBeforeRestore is not null;
+        }
         try
         {
             foreach (string name in new[] { OriginalMod, HybridMod })
@@ -1700,7 +1707,7 @@ internal static class InstallerEngine
             }
             if (modsTxtRollback is not null && File.Exists(modsTxtRollback)) File.Copy(modsTxtRollback, modsTxtPath, true);
             else if (!hadModsTxtBeforeRestore && File.Exists(modsTxtPath)) File.Delete(modsTxtPath);
-            try { RestoreLauncherLanguage(manifest); } catch { }
+            try { RestoreLauncherLanguage(launcherEnvExistedBeforeRestore, launcherEnvBeforeRestore?.ToString()); } catch { }
             throw;
         }
     }
@@ -2148,10 +2155,13 @@ internal static class InstallerEngine
         BroadcastEnvironmentChange();
     }
 
-    private static void RestoreLauncherLanguage(BackupManifest manifest)
+    private static void RestoreLauncherLanguage(BackupManifest manifest) =>
+        RestoreLauncherLanguage(manifest.LauncherEnvExisted, manifest.LauncherEnvValue);
+
+    private static void RestoreLauncherLanguage(bool existed, string? value)
     {
         using var key = Registry.CurrentUser.CreateSubKey("Environment", writable: true);
-        if (manifest.LauncherEnvExisted) key.SetValue("SAVAGEWIND_MENU_LANG", manifest.LauncherEnvValue ?? "", RegistryValueKind.String);
+        if (existed) key.SetValue("SAVAGEWIND_MENU_LANG", value ?? "", RegistryValueKind.String);
         else key.DeleteValue("SAVAGEWIND_MENU_LANG", false);
         BroadcastEnvironmentChange();
     }
