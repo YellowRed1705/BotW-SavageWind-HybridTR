@@ -25,6 +25,7 @@
     <DebugSymbols>false</DebugSymbols>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="BotW.SavageWind.HybridTR.Setup.Tests" />
     <EmbeddedResource Include="..\Payload\Installer-Payload.zip" LogicalName="BotW.SavageWind.HybridTR.Payload.zip" />
     <EmbeddedResource Include="..\Vendor\BotwTr.dll" LogicalName="BotW.SavageWind.HybridTR.BotwTr.dll" />
     <EmbeddedResource Include="Updater\Apply-Update.ps1" LogicalName="BotW.SavageWind.HybridTR.Setup.Updater.Apply-Update.ps1" />
