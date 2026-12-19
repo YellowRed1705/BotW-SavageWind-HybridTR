@@ -105,6 +105,67 @@ jobs:
           Set-Content -LiteralPath (Join-Path $dist "SHA256.txt") -Value ($hash + "  BotW-SavageWind-HybridTR-Browser.zip") -Encoding ASCII
           Write-Host "Package: $zip"
           Write-Host "SHA256: $hash"
+      - name: Smoke-test local browser server
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          $app = Join-Path $PWD "installer\dist-browser\package\HybridTR"
+          $serverExe = Join-Path $app "HybridTR.Server.exe"
+          $sessionFile = Join-Path $env:LOCALAPPDATA "BotW-SavageWind-HybridTR\Browser\server-session.json"
+          if (Test-Path -LiteralPath $sessionFile) { Remove-Item -LiteralPath $sessionFile -Force }
+
+          $process = Start-Process -FilePath $serverExe -ArgumentList @("--no-browser") -WorkingDirectory $app -PassThru
+          try {
+            $session = $null
+            for ($attempt = 0; $attempt -lt 30; $attempt++) {
+              $process.Refresh()
+              if ($process.HasExited) { throw "Browser server exited before becoming ready." }
+              if (Test-Path -LiteralPath $sessionFile) {
+                try {
+                  $candidate = Get-Content -LiteralPath $sessionFile -Raw | ConvertFrom-Json
+                  if ($candidate.pid -eq $process.Id) { $session = $candidate; break }
+                } catch { }
+              }
+              Start-Sleep -Seconds 1
+            }
+            if ($null -eq $session) { throw "Browser server did not publish its local session." }
+
+            $launchUri = [Uri]$session.url
+            $baseUrl = $launchUri.GetLeftPart([System.UriPartial]::Authority)
+            $tokenMatch = [regex]::Match($launchUri.Query, '[?&]session=([^&]+)')
+            if (-not $tokenMatch.Success) { throw "Local session token is missing from the launch URL." }
+            $token = [Uri]::UnescapeDataString($tokenMatch.Groups[1].Value)
+
+            $health = Invoke-WebRequest -Uri ($baseUrl + "/api/health") -UseBasicParsing
+            if ($health.StatusCode -ne 200) { throw "Health endpoint did not return HTTP 200." }
+
+            $page = Invoke-WebRequest -Uri ($baseUrl + "/") -UseBasicParsing
+            if ($page.StatusCode -ne 200 -or $page.Content -notmatch "HybridTR") {
+              throw "Browser UI static files were not served correctly."
+            }
+
+            try {
+              Invoke-WebRequest -Uri ($baseUrl + "/api/status") -UseBasicParsing | Out-Null
+              throw "Unauthenticated status request was unexpectedly accepted."
+            }
+            catch {
+              if (-not $_.Exception.Response -or [int]$_.Exception.Response.StatusCode -ne 401) { throw }
+            }
+
+            $headers = @{ "X-HybridTR-Session" = $token }
+            $status = Invoke-RestMethod -Uri ($baseUrl + "/api/status") -Headers $headers
+            if ([string]::IsNullOrWhiteSpace([string]$status.version)) { throw "Authenticated status response is incomplete." }
+
+            Invoke-RestMethod -Uri ($baseUrl + "/api/exit") -Method Post -Headers $headers -ContentType "application/json" -Body "{}" | Out-Null
+            Wait-Process -Id $process.Id -Timeout 15
+            Write-Host "Local server, static UI, session authentication and graceful exit passed."
+          }
+          finally {
+            $process.Refresh()
+            if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force -ErrorAction SilentlyContinue }
+            if (Test-Path -LiteralPath $sessionFile) { Remove-Item -LiteralPath $sessionFile -Force -ErrorAction SilentlyContinue }
+          }
+
       - name: Upload browser test package
         uses: actions/upload-artifact@v4
         with:

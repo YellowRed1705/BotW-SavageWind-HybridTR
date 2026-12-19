@@ -35,7 +35,7 @@ internal static class BrowserServerProgram
 
         try
         {
-            await RunServerAsync();
+            await RunServerAsync(args.Contains("--no-browser", StringComparer.OrdinalIgnoreCase));
             return 0;
         }
         catch (Exception ex)
@@ -50,7 +50,7 @@ internal static class BrowserServerProgram
         }
     }
 
-    private static async Task RunServerAsync()
+    private static async Task RunServerAsync(bool suppressBrowser)
     {
         string token = Convert.ToBase64String(RandomNumberGenerator.GetBytes(32))
             .TrimEnd('=').Replace('+', '-').Replace('/', '_');
@@ -317,14 +317,17 @@ internal static class BrowserServerProgram
         string launchUrl = baseAddress.TrimEnd('/') + "/?session=" + Uri.EscapeDataString(token);
         BrowserSession.Save(launchUrl);
 
-        try
+        if (!suppressBrowser)
         {
-            Process.Start(new ProcessStartInfo(launchUrl) { UseShellExecute = true });
-        }
-        catch (Exception ex)
-        {
-            WriteLog("Tarayıcı açılamadı: " + ex.Message);
-            throw new InvalidOperationException("Varsayılan tarayıcı açılamadı. BAT dosyasını yeniden çalıştırın.", ex);
+            try
+            {
+                Process.Start(new ProcessStartInfo(launchUrl) { UseShellExecute = true });
+            }
+            catch (Exception ex)
+            {
+                WriteLog("Tarayıcı açılamadı: " + ex.Message);
+                throw new InvalidOperationException("Varsayılan tarayıcı açılamadı. BAT dosyasını yeniden çalıştırın.", ex);
+            }
         }
 
         try

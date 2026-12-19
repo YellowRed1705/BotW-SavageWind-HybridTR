@@ -34,7 +34,8 @@ const copy = {
     restore:"Önceki yamayı geri al", updates:"Uygulama güncellemeleri",
     checkUpdates:"Güncellemeleri kontrol et", installUpdate:"Yeni sürümü yükle",
     rollbackApp:"Önceki uygulama sürümüne dön",
-    backupAvailable:"Önceki sürüm yedeği mevcut.", noBackup:"Önceki sürüm yedeği bulunamadı.",
+    patchBackupAvailable:"Önceki yama geri alınabilir.", noPatchBackup:"Geri alınabilecek yama yedeği bulunamadı.",
+    appBackupAvailable:"Önceki uygulama sürümü yedekli.", noAppBackup:"Geri dönülebilecek uygulama yedeği yok.",
     noUpdate:"Uygulama güncel.", updateAvailable:"Yeni sürüm bulundu",
     working:"İşlem devam ediyor…", progress:"İlerleme",
     showDetails:"İşlem kayıtlarını göster", hideDetails:"İşlem kayıtlarını gizle",
@@ -61,7 +62,8 @@ const copy = {
     restore:"Restore previous patch", updates:"Application updates",
     checkUpdates:"Check for updates", installUpdate:"Install update",
     rollbackApp:"Restore previous app version",
-    backupAvailable:"A previous version backup is available.", noBackup:"No previous version backup was found.",
+    patchBackupAvailable:"The previous patch can be restored.", noPatchBackup:"No patch backup is available.",
+    appBackupAvailable:"The previous app version is backed up.", noAppBackup:"No previous app version backup is available.",
     noUpdate:"The application is up to date.", updateAvailable:"Update available",
     working:"Working…", progress:"Progress",
     showDetails:"Show operation log", hideDetails:"Hide operation log",
@@ -326,7 +328,7 @@ function App() {
         <summary><span>{t.advanced}</span><ChevronIcon /></summary>
         <div className="advanced-content">
           <div className="advanced-row">
-            <div><strong>{t.restore}</strong><small>{status?.canRestorePatch ? t.backupAvailable : t.noBackup}</small></div>
+            <div><strong>{t.restore}</strong><small>{status?.canRestorePatch ? t.patchBackupAvailable : t.noPatchBackup}</small></div>
             <button className="button button-outline" onClick={() => runOperation("restore")} disabled={!status?.canRestorePatch || busy || updating}><UndoIcon />{t.restore}</button>
           </div>
           <div className="advanced-row">
@@ -335,7 +337,7 @@ function App() {
           </div>
           {update?.available && <button className="button button-primary advanced-full" onClick={installUpdate} disabled={updating || busy}><DownloadIcon />{t.installUpdate}</button>}
           <div className="advanced-row">
-            <div><strong>{t.rollbackApp}</strong><small>{status?.canRollbackApp || update?.canRollback ? t.backupAvailable : t.noBackup}</small></div>
+            <div><strong>{t.rollbackApp}</strong><small>{status?.canRollbackApp || update?.canRollback ? t.appBackupAvailable : t.noAppBackup}</small></div>
             <button className="button button-outline" onClick={rollbackApp} disabled={updating || busy || !(status?.canRollbackApp || update?.canRollback)}><HistoryIcon />{t.rollbackApp}</button>
           </div>
         </div>
