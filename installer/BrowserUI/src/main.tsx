@@ -39,7 +39,7 @@ const texts={
     confirmRollback:"Önceki uygulama sürümü geri yüklenecek. Devam edilsin mi?",
     noBackup:"Önceki sürüm yedeği bulunmuyor.",backup:"Önceki sürüm yedeği mevcut.",
     noUpdate:"Daha yeni bir tarayıcı Beta sürümü yayımlanmamış.",patchSuccess:"İşlem başarıyla tamamlandı.",patchFailed:"İşlem tamamlanamadı.",
-    checking:"Kontrol ediliyor…",installed:"Oyun klasörü doğrulandı.",searching:"Oyun klasörleri taranıyor…"
+    checking:"Kontrol ediliyor…",installed:"Oyun klasörü doğrulandı.",searching:"Oyun klasörleri taranıyor…",exit:"Kapat",confirmExit:"Hibrit Yama uygulaması kapatılacak. Devam edilsin mi?",closing:"Uygulama kapatılıyor…"
   },
   en:{
     eyebrow:"THE LEGEND OF ZELDA · SAVAGE WIND",title:"Hybrid Turkish Patch",subtitle:"Install, restore and update from one clean interface.",
@@ -57,7 +57,7 @@ const texts={
     confirmRollback:"The previous application version will be restored. Continue?",
     noBackup:"No previous version backup was found.",backup:"A previous version backup is available.",
     noUpdate:"No newer browser Beta has been published.",patchSuccess:"Operation completed successfully.",patchFailed:"The operation could not be completed.",
-    checking:"Checking…",installed:"Game folder verified.",searching:"Searching game folders…"
+    checking:"Checking…",installed:"Game folder verified.",searching:"Searching game folders…",exit:"Exit",confirmExit:"The HybridTR application will close. Continue?",closing:"Closing application…"
   }
 };
 
@@ -160,13 +160,19 @@ function App(){
     try{await api("/api/games/launch",{method:"POST",body:"{}"});setMessage(language==="tr"?"Oyun başlatıldı.":"Game launched.");}
     catch(e){setMessage(e instanceof Error?e.message:String(e));}
   };
+  const exitApp=async()=>{
+    if(!window.confirm(t.confirmExit))return;
+    setMessage(t.closing);
+    try{await api("/api/exit",{method:"POST",body:"{}"});}
+    catch(e){setMessage(e instanceof Error?e.message:String(e));}
+  };
   const logEntries=useMemo(()=>operation?.logs??[],[operation]);
 
   return <main className="app-shell">
     <div className="ambient ambient-one"/><div className="ambient ambient-two"/>
     <header className="topbar">
       <a className="brand" href="#"><span className="brand-mark">H</span><span className="brand-copy"><strong>HYBRID<span>TR</span></strong><small>SAVAGE WIND PATCH</small></span></a>
-      <div className="topbar-right"><span className="local-pill"><i/>{t.local}</span><div className="language-switch"><button className={language==="tr"?"active":""} onClick={()=>savePreferences("tr",launcherTurkish)}>TR</button><button className={language==="en"?"active":""} onClick={()=>savePreferences("en",launcherTurkish)}>EN</button></div></div>
+      <div className="topbar-right"><span className="local-pill"><i/>{t.local}</span><div className="language-switch"><button className={language==="tr"?"active":""} onClick={()=>savePreferences("tr",launcherTurkish)}>TR</button><button className={language==="en"?"active":""} onClick={()=>savePreferences("en",launcherTurkish)}>EN</button></div><button className="exit-button" onClick={exitApp}><PowerIcon/>{t.exit}</button></div>
     </header>
     <section className="hero">
       <div className="hero-copy"><div className="eyebrow"><span className="eyebrow-line"/>{t.eyebrow}</div><h1>{t.title}<span className="title-period">.</span></h1><p>{t.subtitle}</p></div>
@@ -229,5 +235,6 @@ function ActivityIcon(){return <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 1
 function RefreshIcon(){return <svg viewBox="0 0 24 24"><path d="M20 7v5h-5"/><path d="M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></svg>;}
 function DownloadIcon(){return <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>;}
 function HistoryIcon(){return <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8"/><path d="M3 3v5h5m4-1v5l3 2"/></svg>;}
+function PowerIcon(){return <svg viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M5.2 5.2a9.6 9.6 0 1 0 13.6 0"/></svg>;}
 
 createRoot(document.getElementById("root")!).render(<React.StrictMode><App/></React.StrictMode>);

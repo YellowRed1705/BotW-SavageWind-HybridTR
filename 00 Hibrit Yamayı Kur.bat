@@ -3,6 +3,7 @@ setlocal
 title BotW Savage Wind - Hibrit Turkce Yama
 
 set "APP=%~dp0HybridTR\HybridTR.Server.exe"
+set "APPDIR=%~dp0HybridTR"
 
 if not exist "%APP%" (
     echo.
@@ -13,5 +14,5 @@ if not exist "%APP%" (
     exit /b 1
 )
 
-start "" "%APP%"
+start "" /D "%APPDIR%" "%APP%"
 endlocal

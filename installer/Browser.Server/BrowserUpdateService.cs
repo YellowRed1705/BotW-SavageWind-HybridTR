@@ -178,6 +178,9 @@ internal static class BrowserUpdateService
                 "Data", "Backups", "PreviousVersions");
             if (!Directory.Exists(root)) return null;
             return Directory.GetDirectories(root)
+                .Where(path =>
+                    File.Exists(Path.Combine(path, "backup.json")) &&
+                    File.Exists(Path.Combine(path, "AppFiles", "HybridTR.Server.exe")))
                 .OrderByDescending(Directory.GetLastWriteTimeUtc)
                 .FirstOrDefault();
         }

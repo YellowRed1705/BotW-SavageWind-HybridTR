@@ -39,16 +39,15 @@ function Save-AppBackup([string]$Label) {
     foreach ($item in Get-AppItems) {
         Copy-Item -LiteralPath $item.FullName -Destination $files -Recurse -Force
     }
+    if (-not (Test-Path -LiteralPath (Join-Path $files 'HybridTR.Server.exe') -PathType Leaf)) {
+        throw 'Önceki uygulama sürümü yedeği doğrulanamadı; güncelleme durduruldu.'
+    }
     $manifest = [ordered]@{
         label = $Label
         createdUtc = [DateTime]::UtcNow.ToString('o')
         installRoot = $InstallRoot
     }
     $manifest | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $backup 'backup.json') -Encoding UTF8
-    Get-ChildItem -LiteralPath $BackupRoot -Directory |
-        Sort-Object LastWriteTimeUtc -Descending |
-        Select-Object -Skip 3 |
-        Remove-Item -Recurse -Force
     return $backup
 }
 function Remove-AppFiles {

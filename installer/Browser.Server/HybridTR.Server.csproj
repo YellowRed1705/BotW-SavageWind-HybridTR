@@ -23,5 +23,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\App\BotW.SavageWind.HybridTR.Setup.csproj" />
+    <Content Include="Updater\Apply-Browser-Update.ps1" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

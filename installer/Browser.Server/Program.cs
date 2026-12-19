@@ -55,7 +55,11 @@ internal static class BrowserServerProgram
         string token = Convert.ToBase64String(RandomNumberGenerator.GetBytes(32))
             .TrimEnd('=').Replace('+', '-').Replace('/', '_');
 
-        var builder = WebApplication.CreateBuilder();
+        var builder = WebApplication.CreateBuilder(new WebApplicationOptions
+        {
+            ContentRootPath = AppContext.BaseDirectory,
+            WebRootPath = Path.Combine(AppContext.BaseDirectory, "wwwroot")
+        });
         builder.WebHost.ConfigureKestrel(options => options.Listen(IPAddress.Loopback, 0));
 
         var settings = new BrowserSettingsStore();
@@ -282,6 +286,16 @@ internal static class BrowserServerProgram
             });
 
             return Results.Ok(new { message = "Önceki uygulama sürümü geri yükleniyor." });
+        });
+
+        app.MapPost("/api/exit", (IHostApplicationLifetime lifetime) =>
+        {
+            _ = Task.Run(async () =>
+            {
+                await Task.Delay(300);
+                lifetime.StopApplication();
+            });
+            return Results.Ok(new { message = "Hibrit Yama uygulaması kapatılıyor." });
         });
 
         app.MapFallbackToFile("index.html");
