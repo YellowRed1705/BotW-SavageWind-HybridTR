@@ -1,18 +1,71 @@
-name: BotwTr Unit Tests
+name: Project QA
 
 on:
   push:
-    branches: [ main, "chore/**" ]
+    branches:
+      - main
+      - "chore/**"
+      - "fix/**"
   pull_request:
     branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: project-qa-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  test:
+  botwtr-tests:
+    name: BotwTr unit tests (Ubuntu)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
-      - name: Run BotwTr xUnit tests
-        run: dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --verbosity normal
+          cache: true
+          cache-dependency-path: |
+            araclar/BotwTr/BotwTr.csproj
+            araclar/BotwTr.Tests/BotwTr.Tests.csproj
+      - name: Run BotwTr tests
+        run: dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --configuration Release --verbosity normal
+
+  installer-build-and-tests:
+    name: Windows installer build and regression tests
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+          cache: true
+          cache-dependency-path: |
+            installer/App/BotW.SavageWind.HybridTR.Setup.csproj
+            installer/Tests/BotW.SavageWind.HybridTR.Setup.Tests.csproj
+      - name: Build self-contained installer and validate source payload
+        shell: powershell
+        run: |
+          & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.6
+          if ($LASTEXITCODE -ne 0) { throw "Installer build failed: $LASTEXITCODE" }
+      - name: Run installer rollback regression tests
+        shell: powershell
+        run: dotnet test installer/Tests/BotW.SavageWind.HybridTR.Setup.Tests.csproj --configuration Release --verbosity normal
+      - name: Verify single-file GUI executable and SHA-256
+        shell: powershell
+        run: .\installer\Build\Test-InstallerOutput.ps1
+      - name: Upload verified installer build
+        uses: actions/upload-artifact@v4
+        with:
+          name: BotW-SavageWind-HybridTR-beta6-validation
+          path: |
+            installer/dist/BotW-SavageWind-HybridTR-Setup.exe
+            installer/dist/SHA256.txt
+          if-no-files-found: error
+          retention-days: 7
