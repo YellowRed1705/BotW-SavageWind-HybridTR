@@ -4,4 +4,7 @@ Windows'ta `tools/publisher/Run-Publisher.cmd` dosyasını çalıştır. Araç G
 
 İlk kullanımda tarayıcı üzerinden bir kez GitHub girişi gerekir. Eksik Git, GitHub CLI ve .NET 10 SDK WinGet ile kurulur.
 
-Araç mevcut ve farklı bir depoyu değiştirmez; var olan tag veya Release'i silmez. Bir doğrulama başarısız olursa işlemi durdurur.
+Araç mevcut ve farklı bir depoyu değiştirmez. Yayımlanmış Release tag ve dosyalarına dokunmaz. Kesintili bir denemeden kalmış, henüz Release'e dönüşmemiş tag yalnızca güncel main commit'inin atasıysa güvenli şekilde ileri taşınabilir. Bir doğrulama başarısız olursa işlem durur.
+
+
+Release kontrolü, mevcut olmayan Release durumunu hata saymayan GitHub CLI API listelemesiyle yapılır. Yayın sonrası tag, prerelease durumu ve EXE/SHA256 dosyaları tekrar doğrulanır.

@@ -67,6 +67,43 @@ function Invoke-Native {
     return $code
 }
 
+function Invoke-NativeCapture {
+    param([Parameter(Mandatory=$true)][string]$File, [Parameter(Mandatory=$true)][string[]]$CliArgs)
+    $previousPreference = $ErrorActionPreference
+    $captured = @()
+    $code = 1
+    try {
+        # GitHub CLI uses a non-zero exit code for an absent Release. Capture
+        # stderr without allowing the script's global Stop preference to abort.
+        $ErrorActionPreference = 'Continue'
+        $captured = @(& $File @CliArgs 2>&1)
+        $code = $LASTEXITCODE
+    }
+    catch {
+        $captured = @($_.Exception.Message)
+        if ($null -ne $LASTEXITCODE) { $code = $LASTEXITCODE }
+    }
+    finally {
+        $ErrorActionPreference = $previousPreference
+    }
+    return [pscustomobject]@{ ExitCode = [int]$code; Output = @($captured) }
+}
+
+function Test-RemoteReleaseExists([string]$Gh, [string]$Target, [string]$Version) {
+    # List the complete release collection. Unlike `gh release view <tag>`,
+    # an empty result is a normal success and cannot throw on stderr under
+    # $ErrorActionPreference = Stop.
+    $query = Invoke-NativeCapture -File $Gh -CliArgs @('api','--paginate',"repos/$Target/releases?per_page=100",'--jq','.[].tag_name')
+    if ($query.ExitCode -ne 0) {
+        $detail = (($query.Output | ForEach-Object { [string]$_ }) -join ' ').Trim()
+        Fail "GitHub Release listesi okunamadi (exit $($query.ExitCode)): $detail"
+    }
+    foreach ($entry in @($query.Output)) {
+        if (([string]$entry).Trim() -ceq $Version) { return $true }
+    }
+    return $false
+}
+
 function Install-WinGetPackage([string]$Id) {
     $winget = Get-Command winget.exe -ErrorAction SilentlyContinue
     if (-not $winget) { Fail 'WinGet bulunamadi. Windows App Installer (WinGet) yuklu olmali. Herhangi bir degisiklik yapilmadi.' }
@@ -439,36 +476,88 @@ function Publish-Beta([string]$Gh, [string]$Target, [string]$RepoDir, [string]$O
     $recorded = (Get-Content -LiteralPath $hashFile -Raw -Encoding UTF8).Trim().Split(' ')[0].ToLowerInvariant()
     if ($computed -ne $recorded) { Fail 'EXE SHA-256 degeri uyuşmuyor. Release olusturulmadi.' }
 
-    $git = (Get-Command git.exe -ErrorAction Stop).Source
-    $tagLines = @(& $git -C $RepoDir ls-remote --tags origin "refs/tags/$tag" "refs/tags/$tag^{}" 2>$null)
-    if ($LASTEXITCODE -ne 0) { Fail 'Uzak tag kontrolu basarisiz.' }
-    $headCommit = (& $git -C $RepoDir rev-parse 'HEAD' | Select-Object -First 1)
-    if ($tagLines.Count -eq 0) {
-        $localTag = @(& $git -C $RepoDir tag --list $tag)
-        if ($localTag.Count -gt 0) {
-            $localTagCommit = (& $git -C $RepoDir rev-parse "$tag^{commit}" | Select-Object -First 1)
-            if ($localTagCommit -ne $headCommit) { Fail "Yerel tag $tag baska bir commit'e ait. Degistirilmeyecek." }
-        } else {
-            Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'tag','-a',$tag,'-m',"$projectTitle $tag") | Out-Null
-        }
-        Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'push','origin',$tag) | Out-Null
-    } else {
-        $peeled = @($tagLines | Where-Object { $_ -match "refs/tags/$([regex]::Escape($tag))\^\{\}$" })
-        $selectedTagLine = if ($peeled.Count -gt 0) { $peeled[0] } else { $tagLines[0] }
-        $remoteTagCommit = ($selectedTagLine -split '\s+')[0]
-        if ($remoteTagCommit -ne $headCommit) { Fail "Uzak tag $tag mevcut HEAD ile ayni commit'i gostermiyor. Tag degistirilmeyecek." }
-        Write-Warn "Ayni commit'e ait tag zaten mevcut: $tag. Kullanilacak."
-    }
-
-    & $Gh release view $tag --repo $Target *> $null
-    if ($LASTEXITCODE -eq 0) { Fail "Bu tag icin bir GitHub Release zaten var: $tag. Mevcut yayin degistirilmeyecek." }
-
     $notes = Join-Path $RepoDir 'docs\RELEASE-NOTES-beta.md'
     if (-not (Test-Path -LiteralPath $notes)) { Fail 'Turkce Release notu bulunamadi.' }
-    Write-Step "Beta Release olusturuluyor: $tag"
-    Invoke-Native -File $Gh -CliArgs @('release','create',$tag,$exe,$hashFile,'--repo',$Target,'--title',"$projectTitle $tag",'--notes-file',$notes,'--prerelease','--verify-tag') | Out-Null
-    Invoke-Native -File $Gh -CliArgs @('release','view',$tag,'--repo',$Target) | Out-Null
-    Write-Ok "Beta yayini dogrulandi: https://github.com/$Target/releases/tag/$tag"
+
+    # An already-published Release is immutable from this publisher's point
+    # of view: never move its tag or replace its assets.
+    if (Test-RemoteReleaseExists -Gh $Gh -Target $Target -Version $Version) {
+        Fail "Bu tag icin bir GitHub Release zaten var: $Version. Mevcut yayin degistirilmeyecek."
+    }
+
+    $git = (Get-Command git.exe -ErrorAction Stop).Source
+    $headResult = Invoke-NativeCapture -File $git -CliArgs @('-C',$RepoDir,'rev-parse','HEAD')
+    if ($headResult.ExitCode -ne 0 -or @($headResult.Output).Count -eq 0) { Fail 'Yerel HEAD commit bilgisi okunamadi.' }
+    $headCommit = ([string]$headResult.Output[0]).Trim()
+
+    $tagResult = Invoke-NativeCapture -File $git -CliArgs @('-C',$RepoDir,'ls-remote','--tags','origin',"refs/tags/$Version","refs/tags/$Version^{}")
+    if ($tagResult.ExitCode -ne 0) { Fail 'Uzak tag kontrolu basarisiz.' }
+    $tagLines = @($tagResult.Output | ForEach-Object { [string]$_ } | Where-Object { $_ -match '^[0-9a-fA-F]{40,64}\s+refs/tags/' })
+
+    if ($tagLines.Count -eq 0) {
+        $localTagResult = Invoke-NativeCapture -File $git -CliArgs @('-C',$RepoDir,'tag','--list',$Version)
+        if ($localTagResult.ExitCode -ne 0) { Fail 'Yerel tag kontrolu basarisiz.' }
+        $localTags = @($localTagResult.Output | ForEach-Object { [string]$_ } | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
+        if ($localTags.Count -gt 0) {
+            $localCommitResult = Invoke-NativeCapture -File $git -CliArgs @('-C',$RepoDir,'rev-parse',"$Version^{commit}")
+            if ($localCommitResult.ExitCode -ne 0 -or @($localCommitResult.Output).Count -eq 0) { Fail 'Yerel tag commit bilgisi okunamadi.' }
+            $localTagCommit = ([string]$localCommitResult.Output[0]).Trim()
+            if ($localTagCommit -ne $headCommit) {
+                $ancestor = Invoke-NativeCapture -File $git -CliArgs @('-C',$RepoDir,'merge-base','--is-ancestor',$localTagCommit,$headCommit)
+                if ($ancestor.ExitCode -ne 0) { Fail "Yerel tag $Version baska bir commit'e ait ve HEAD'in atasi degil. Tag degistirilmeyecek." }
+                Write-Warn "Yayina cikmamis yerel tag $Version, guncel main commit'ine guvenli sekilde ilerletiliyor."
+                Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'tag','-f','-a',$Version,'-m',"$projectTitle $Version",$headCommit) | Out-Null
+            }
+        } else {
+            Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'tag','-a',$Version,'-m',"$projectTitle $Version",$headCommit) | Out-Null
+        }
+        Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'push','origin',"refs/tags/$Version") | Out-Null
+        Write-Ok "Tag uzak depoya gonderildi: $Version"
+    } else {
+        $peeled = @($tagLines | Where-Object { $_ -match "refs/tags/$([regex]::Escape($Version))\^\{\}$" })
+        $selectedTagLine = if ($peeled.Count -gt 0) { $peeled[0] } else { $tagLines[0] }
+        $remoteTagCommit = (($selectedTagLine -split '\s+')[0]).Trim()
+        if ($remoteTagCommit -ne $headCommit) {
+            $ancestor = Invoke-NativeCapture -File $git -CliArgs @('-C',$RepoDir,'merge-base','--is-ancestor',$remoteTagCommit,$headCommit)
+            if ($ancestor.ExitCode -ne 0) {
+                Fail "Uzak tag $Version mevcut HEAD'in atasi degil. Guvenlik icin tag degistirilmeyecek."
+            }
+            # Re-check immediately before changing a pending tag. A published
+            # Release must never have its tag moved by this recovery path.
+            if (Test-RemoteReleaseExists -Gh $Gh -Target $Target -Version $Version) {
+                Fail "Bu tag icin Release yayinlanmis; tag degistirilmeyecek: $Version"
+            }
+            Write-Warn "Yarim kalan yayin denemesinden tag mevcut. Release henuz yok ve eski tag HEAD'in atasi; tag guncel commit'e ilerletiliyor."
+            Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'tag','-f','-a',$Version,'-m',"$projectTitle $Version",$headCommit) | Out-Null
+            Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'push','--force','origin',"refs/tags/$Version") | Out-Null
+        } else {
+            Write-Ok "Ayni commit'e ait tag zaten mevcut: $Version"
+        }
+    }
+
+    # Final guard against a duplicate Release created during the build/tag step.
+    if (Test-RemoteReleaseExists -Gh $Gh -Target $Target -Version $Version) {
+        Fail "Bu tag icin bir GitHub Release yayinlanmis: $Version. Mevcut yayin degistirilmeyecek."
+    }
+
+    Write-Step "Beta Release olusturuluyor: $Version"
+    Invoke-Native -File $Gh -CliArgs @('release','create',$Version,$exe,$hashFile,'--repo',$Target,'--title',"$projectTitle $Version",'--notes-file',$notes,'--prerelease','--verify-tag') | Out-Null
+
+    $viewResult = Invoke-NativeCapture -File $Gh -CliArgs @('release','view',$Version,'--repo',$Target,'--json','tagName,isPrerelease,assets,url')
+    if ($viewResult.ExitCode -ne 0) {
+        $detail = (($viewResult.Output | ForEach-Object { [string]$_ }) -join ' ').Trim()
+        Fail "Release olusturuldu ancak dogrulama okunamadi: $detail"
+    }
+    $viewJson = (@($viewResult.Output | ForEach-Object { [string]$_ }) -join "`n")
+    try { $releaseInfo = $viewJson | ConvertFrom-Json }
+    catch { Fail 'Olusturulan Release JSON bilgisi okunamadi.' }
+    if ([string]$releaseInfo.tagName -cne $Version) { Fail 'GitHub Release tag bilgisi beklenen surumle eslesmiyor.' }
+    if (-not [bool]$releaseInfo.isPrerelease) { Fail 'GitHub Release prerelease olarak isaretlenmemis.' }
+    $assetNames = @($releaseInfo.assets | ForEach-Object { [string]$_.name })
+    if ($assetNames -notcontains 'BotW-SavageWind-HybridTR-Setup.exe' -or $assetNames -notcontains 'SHA256.txt') {
+        Fail 'Release olustu ancak beklenen EXE/SHA256 dosyalarinin ikisi de yuklenmis gorunmuyor.'
+    }
+    Write-Ok "Beta yayini ve iki dosya dogrulandi: https://github.com/$Target/releases/tag/$Version"
 }
 
 try {
