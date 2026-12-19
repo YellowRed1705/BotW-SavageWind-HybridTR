@@ -1572,7 +1572,7 @@ internal static class InstallerEngine
                 }
                 catch
                 {
-                    if (previousStateExisted && File.Exists(previousStateBackup)) File.Copy(previousStateBackup, statePath, true);
+                    if (previousStateExisted && File.Exists(previousStateBackup)) RestoreInstallStateSnapshot(statePath, previousStateBackup);
                     else if (File.Exists(statePath)) File.Delete(statePath);
                     throw;
                 }
@@ -1689,7 +1689,7 @@ internal static class InstallerEngine
             // Keep the previous install record when this was an update/reinstall,
             // so the user can roll back one installation generation at a time.
             if (previousInstallState is not null)
-                File.Copy(previousStateBackupPath, statePath, true);
+                RestoreInstallStateSnapshot(statePath, previousStateBackupPath);
             else
                 File.Delete(statePath);
             return new OperationResult(true, "Önceki mod klasörleri geri yüklendi. Güncel kurulum kopyası yedekte Current-Before-Restore altında saklandı.\n\nYedek: " + state.BackupRoot);
@@ -2185,6 +2185,33 @@ internal static class InstallerEngine
         try
         {
             File.WriteAllText(temp, JsonSerializer.Serialize(new InstallState(gameRoot, backupRoot), JsonOptions), new UTF8Encoding(false));
+            if (File.Exists(statePath)) File.Replace(temp, statePath, null);
+            else File.Move(temp, statePath);
+        }
+        finally
+        {
+            if (File.Exists(temp)) File.Delete(temp);
+        }
+    }
+
+    internal static void RestoreInstallStateSnapshot(string statePath, string backupStatePath)
+    {
+        AssertNoReparseIfExists(statePath);
+        AssertNoReparseIfExists(backupStatePath);
+        if (!File.Exists(backupStatePath))
+            throw new FileNotFoundException("Önceki kurulum kaydı yedeği bulunamadı; mevcut kayıt değiştirilmedi.", backupStatePath);
+
+        string parent = Path.GetDirectoryName(Path.GetFullPath(statePath))!;
+        Directory.CreateDirectory(parent);
+        string temp = Path.Combine(parent, "." + Path.GetFileName(statePath) + ".restore-" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            File.Copy(backupStatePath, temp, overwrite: false);
+            string backupHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(backupStatePath))).ToLowerInvariant();
+            string tempHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(temp))).ToLowerInvariant();
+            if (!backupHash.Equals(tempHash, StringComparison.Ordinal))
+                throw new IOException("Önceki kurulum kaydı kopyası doğrulanamadı; mevcut kayıt değiştirilmedi.");
+
             if (File.Exists(statePath)) File.Replace(temp, statePath, null);
             else File.Move(temp, statePath);
         }
