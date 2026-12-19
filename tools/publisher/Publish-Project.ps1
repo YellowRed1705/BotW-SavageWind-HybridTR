@@ -434,7 +434,7 @@ function Commit-And-Push([string]$Gh, [string]$Target, [string]$Owner, [string]$
     Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'config','user.name',$displayName) | Out-Null
     Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'config','user.email',$email) | Out-Null
 
-    Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'add','--','README.md','PROJECT-INFO.json','installer','tools/publisher','.github/ISSUE_TEMPLATE','docs') | Out-Null
+    Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'add','--','README.md','PROJECT-INFO.json','kurulum.bat','ceviri_raporu.md','installer','tools/publisher','.github/ISSUE_TEMPLATE','.github/workflows','docs') | Out-Null
     & $git -C $RepoDir diff --cached --quiet
     $diffCode = $LASTEXITCODE
     if ($diffCode -eq 1) {
