@@ -98,6 +98,8 @@ internal static class UpdateService
 
     public static async Task<StagedUpdate> DownloadAndStageAsync(UpdateRelease release, string runningExe, Action<string>? progress = null, CancellationToken cancellationToken = default)
     {
+        if (!IsTrustedReleaseAssetUrl(release.ExeUrl) || !IsTrustedReleaseAssetUrl(release.ChecksumUrl))
+            throw new InvalidDataException("Güncelleme için güvenilmeyen Release indirme adresi reddedildi.");
         EnsureTargetDirectoryWritable(runningExe);
         string tempRoot = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "BotW-SavageWind-HybridTR", "updates");
         Directory.CreateDirectory(tempRoot);
@@ -252,11 +254,22 @@ internal static class UpdateService
             || !string.IsNullOrEmpty(uri.Fragment))
             return false;
 
-        string expectedPrefix = $"/{RepositoryOwner}/{RepositoryName}/releases/download/";
-        if (!uri.AbsolutePath.StartsWith(expectedPrefix, StringComparison.OrdinalIgnoreCase))
+        string[] segments = uri.Segments;
+        // Canonical route: /owner/repository/releases/download/{beta-tag}/{asset}
+        // Requiring the exact segment count prevents nested trailing paths.
+        if (segments.Length != 7
+            || segments[0] != "/"
+            || !segments[1].TrimEnd('/').Equals(RepositoryOwner, StringComparison.OrdinalIgnoreCase)
+            || !segments[2].TrimEnd('/').Equals(RepositoryName, StringComparison.OrdinalIgnoreCase)
+            || !segments[3].TrimEnd('/').Equals("releases", StringComparison.OrdinalIgnoreCase)
+            || !segments[4].TrimEnd('/').Equals("download", StringComparison.OrdinalIgnoreCase))
             return false;
 
-        string assetName = Uri.UnescapeDataString(uri.Segments[^1]);
+        string tag = Uri.UnescapeDataString(segments[5].TrimEnd('/'));
+        if (!BetaVersion.IsMatch(tag)) return false;
+
+        string assetName = Uri.UnescapeDataString(segments[6]);
+        if (assetName.Contains('/') || assetName.Contains('\\')) return false;
         return assetName.Equals(ExeAssetName, StringComparison.OrdinalIgnoreCase)
             || assetName.Equals(ChecksumAssetName, StringComparison.OrdinalIgnoreCase);
     }

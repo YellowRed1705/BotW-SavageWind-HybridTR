@@ -4,6 +4,18 @@ Savage Wind PC için orijinal Türkçe çeviriyi ve hibrit düzenlemeyi tek bir 
 
 > **Beta yazılımı:** Kurulum aracını kullanmadan önce aşağıdaki destek koşullarını ve yedekleme notlarını okuyun.
 
+
+## Translation Experience & Knowledge Base
+
+Bu depo, BOTW/Savage Wind yama çalışmasının yanında gelecekteki oyun yerelleştirme projelerinde de kullanılabilecek yeniden kullanılabilir bir deneyim ve yöntem paketi içerir.
+
+**Yeni bir oyun çeviri projesi için başlangıç noktası:** [Translation Experience & Knowledge Base](docs/translation-experience/README.md)
+
+Paket; AI Master Prompt, evrensel iş akışı, terminoloji ve yerelleştirme yöntemleri, mühendislik/güvenlik ilkeleri, QA ve yayın kontrol listeleri, BOTW vaka çalışması ve yeniden kullanılabilir şablonları kapsar. Yeni bir projede önce bu klasörün README dosyasını, ardından 00 ve 01 numaralı belgeleri okuyun.
+
+> Yöntemler yeniden kullanılabilir; BOTW/Savage Wind'e özgü terimler, ID'ler, yollar, hash'ler, mod yükleyici varsayımları ve kurulum ayrıntıları yeni projeye doğrulanmadan aktarılmamalıdır.
+
+
 ## İndir
 
 [**Beta sürümlerini ve kurulum dosyasını aç**](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases)

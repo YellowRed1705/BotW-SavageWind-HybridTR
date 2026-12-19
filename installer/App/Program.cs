@@ -1763,6 +1763,37 @@ internal static class InstallerEngine
         return root;
     }
 
+    internal static void ValidateManifestPathSet(IEnumerable<string> manifestPaths, IEnumerable<string> actualPaths, string label)
+    {
+        static string Normalize(string path) => path.Replace('\\', '/');
+        var listed = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (string rawPath in manifestPaths)
+        {
+            string path = Normalize(rawPath);
+            if (string.IsNullOrWhiteSpace(path))
+                throw new InvalidDataException($"{label} manifestinde boş dosya yolu var.");
+            if (!listed.Add(path))
+                throw new InvalidDataException($"{label} manifestinde yinelenen dosya yolu var: {path}");
+        }
+
+        string[] actualList = actualPaths.Select(Normalize).ToArray();
+        var actual = new HashSet<string>(actualList, StringComparer.OrdinalIgnoreCase);
+        if (actual.Count != actualList.Length || !listed.SetEquals(actual))
+            throw new InvalidDataException($"{label} manifestindeki dosya listesi gerçek JSON dosyalarıyla birebir eşleşmiyor.");
+    }
+
+    private static string NormalizeAndValidateRelativePath(string relative, string label)
+    {
+        string normalized = relative.Replace('\\', '/');
+        if (string.IsNullOrWhiteSpace(normalized)
+            || normalized.StartsWith("/", StringComparison.Ordinal)
+            || normalized.Contains(':')
+            || Path.IsPathRooted(normalized)
+            || normalized.Split('/').Any(segment => segment.Length == 0 || segment is "." or ".."))
+            throw new InvalidDataException($"{label} içinde güvenli olmayan göreli yol: {relative}");
+        return normalized;
+    }
+
     private static void ValidateOriginalSource(string sourceText, string metadata, Action<string> log)
     {
         string contextPath = Path.Combine(metadata, "SOURCE-INFO.json");
@@ -1772,24 +1803,30 @@ internal static class InstallerEngine
         int count = context.RootElement.GetProperty("source_file_count").GetInt32();
         if (commit != "06654862829f7b9947f6dcbea3aed3cd5b1b75f9" || count != 1060)
             throw new InvalidDataException("Orijinal Türkçe kaynak sürümü beklenen v1.3.0 kaynağı değil.");
+
         int verified = 0;
+        var manifestPaths = new List<string>();
         foreach (var row in ReadCsv(File.ReadAllText(treePath, Encoding.UTF8)).Skip(1))
         {
             if (row.Count < 4) continue;
-            string relative = row[0].Replace('/', Path.DirectorySeparatorChar);
-            if (relative.Contains("..") || Path.IsPathRooted(relative)) throw new InvalidDataException("Orijinal kaynak manifestinde geçersiz yol.");
-            string file = Path.GetFullPath(Path.Combine(sourceText, relative));
+            string relative = NormalizeAndValidateRelativePath(row[0], "Orijinal kaynak manifesti");
+            string file = Path.GetFullPath(Path.Combine(sourceText, relative.Replace('/', Path.DirectorySeparatorChar)));
             if (!file.StartsWith(Path.GetFullPath(sourceText) + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("Orijinal kaynak yolu kök dışına çıkıyor.");
             if (!File.Exists(file)) throw new FileNotFoundException("Orijinal Türkçe kaynak dosyası eksik: " + relative);
             var info = new FileInfo(file);
-            if (info.Length != long.Parse(row[1])) throw new InvalidDataException("Orijinal kaynak boyutu uyuşmuyor: " + relative);
+            if (info.Length != long.Parse(row[1], System.Globalization.CultureInfo.InvariantCulture)) throw new InvalidDataException("Orijinal kaynak boyutu uyuşmuyor: " + relative);
             string hash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(file))).ToLowerInvariant();
             if (!hash.Equals(row[2], StringComparison.OrdinalIgnoreCase) || row[3] != commit) throw new InvalidDataException("Orijinal kaynak hash/commit uyuşmuyor: " + relative);
             using var json = JsonDocument.Parse(File.ReadAllText(file, Encoding.UTF8));
             if (!json.RootElement.TryGetProperty("entries", out var entries) || entries.ValueKind != JsonValueKind.Array) throw new InvalidDataException("Orijinal JSON entries yapısı geçersiz: " + relative);
+            manifestPaths.Add(relative);
             verified++;
         }
-        if (verified != 1060 || Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories).Length != 1060)
+
+        string[] actualPaths = Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories)
+            .Select(path => Path.GetRelativePath(sourceText, path).Replace('\\', '/')).ToArray();
+        ValidateManifestPathSet(manifestPaths, actualPaths, "Orijinal Türkçe kaynak");
+        if (verified != 1060 || actualPaths.Length != 1060)
             throw new InvalidDataException($"Orijinal Türkçe kaynak doğrulaması eksik: {verified}/1060.");
         log("Orijinal Türkçe kaynakları doğrulandı: 1.060/1.060.");
     }
@@ -1806,24 +1843,30 @@ internal static class InstallerEngine
         string expectedManifestHash = root.GetProperty("integrity").GetProperty("candidate_tree_manifest_sha256").GetString() ?? "";
         if (commit != "06654862829f7b9947f6dcbea3aed3cd5b1b75f9" || count != 1060 || manifestHash != expectedManifestHash)
             throw new InvalidDataException("Hibrit kaynak manifesti beklenen sürümle uyuşmuyor.");
+
         int verified = 0;
+        var manifestPaths = new List<string>();
         foreach (var row in ReadCsv(File.ReadAllText(treePath, Encoding.UTF8)).Skip(1))
         {
             if (row.Count < 4) continue;
-            string relative = row[0].Replace('/', Path.DirectorySeparatorChar);
-            if (relative.Contains("..") || Path.IsPathRooted(relative)) throw new InvalidDataException("Kaynak manifestinde geçersiz yol.");
-            string path = Path.GetFullPath(Path.Combine(sourceText, relative));
+            string relative = NormalizeAndValidateRelativePath(row[0], "Hibrit kaynak manifesti");
+            string path = Path.GetFullPath(Path.Combine(sourceText, relative.Replace('/', Path.DirectorySeparatorChar)));
             if (!path.StartsWith(Path.GetFullPath(sourceText) + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("Kaynak yolu kök dışına çıkıyor.");
             if (!File.Exists(path)) throw new FileNotFoundException("Hibrit kaynak dosyası eksik: " + relative);
             var fi = new FileInfo(path);
-            if (fi.Length != long.Parse(row[1])) throw new InvalidDataException("Kaynak boyutu uyuşmuyor: " + relative);
+            if (fi.Length != long.Parse(row[1], System.Globalization.CultureInfo.InvariantCulture)) throw new InvalidDataException("Kaynak boyutu uyuşmuyor: " + relative);
             string hash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant();
             if (!hash.Equals(row[2], StringComparison.OrdinalIgnoreCase) || row[3] != commit) throw new InvalidDataException("Kaynak hash/commit uyuşmuyor: " + relative);
+            manifestPaths.Add(relative);
             verified++;
         }
-        if (verified != 1060) throw new InvalidDataException($"Hibrit kaynak doğrulaması eksik: {verified}/1060.");
-        int actualJson = Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories).Length;
-        if (actualJson != 1060) throw new InvalidDataException("Kaynak klasöründe manifest dışı veya eksik JSON bulundu.");
+
+        string[] actualPaths = Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories)
+            .Select(path => Path.GetRelativePath(sourceText, path).Replace('\\', '/')).ToArray();
+        ValidateManifestPathSet(manifestPaths, actualPaths, "Hibrit kaynak");
+        if (verified != 1060 || actualPaths.Length != 1060)
+            throw new InvalidDataException($"Hibrit kaynak doğrulaması eksik: {verified}/1060.");
+
         VerifyTask07Patches(sourceText, Path.Combine(metadata, "TASK07-RECORD-PATCH.csv"));
         log("Hibrit çeviri kaynakları doğrulandı: 1.060/1.060.");
     }
@@ -1832,12 +1875,18 @@ internal static class InstallerEngine
     {
         var rows = ReadCsv(File.ReadAllText(csvPath, Encoding.UTF8)).Skip(1).ToList();
         if (rows.Count != 168) throw new InvalidDataException("Task07 onaylı terim listesi 168 satır değil.");
+        string sourceRoot = Path.GetFullPath(sourceText) + Path.DirectorySeparatorChar;
+        var seenRecords = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var row in rows)
         {
             if (row.Count < 7) throw new InvalidDataException("Task07 CSV kaydı bozuk.");
-            string relative = row[2].Replace('/', Path.DirectorySeparatorChar);
+            string relative = NormalizeAndValidateRelativePath(row[2], "Task07 onaylı terim listesi");
             string label = row[3]; string sourceEn = row[4]; string approvedTr = row[6];
-            string file = Path.Combine(sourceText, relative);
+            if (string.IsNullOrWhiteSpace(label) || !seenRecords.Add(relative + "\0" + label))
+                throw new InvalidDataException("Task07 onaylı terim listesinde boş veya yinelenen kayıt var.");
+            string file = Path.GetFullPath(Path.Combine(sourceText, relative.Replace('/', Path.DirectorySeparatorChar)));
+            if (!file.StartsWith(sourceRoot, StringComparison.OrdinalIgnoreCase) || !File.Exists(file))
+                throw new InvalidDataException("Task07 kaynak yolu bulunamadı veya kaynak kökünün dışında: " + relative);
             using var doc = JsonDocument.Parse(File.ReadAllText(file, Encoding.UTF8));
             var match = doc.RootElement.GetProperty("entries").EnumerateArray().Where(e => e.GetProperty("label").GetString() == label).ToArray();
             if (match.Length != 1 || match[0].GetProperty("en").GetString() != sourceEn || match[0].GetProperty("tr").GetString() != approvedTr)
@@ -2097,24 +2146,59 @@ internal static class InstallerEngine
             ValidateInstalledMods(gameRoot);
             log("mods.txt ve kurulu modlar doğrulandı; Hibrit mod birinci öncelikte.");
         }
-        catch
+        catch (Exception installationError)
         {
+            var rollbackErrors = new List<Exception>();
             string failedRoot = Path.Combine(backupRoot, "Failed-Install");
             foreach (string name in names.Reverse())
             {
                 string live = Path.Combine(mods, name);
                 string previous = Path.Combine(liveSnapshot, name);
-                if (Directory.Exists(live))
+                try
                 {
-                    string failed = Path.Combine(failedRoot, name);
-                    Directory.CreateDirectory(Path.GetDirectoryName(failed)!);
-                    if (!Directory.Exists(failed)) Directory.Move(live, failed);
+                    if (Directory.Exists(live))
+                    {
+                        string failed = Path.Combine(failedRoot, name);
+                        Directory.CreateDirectory(Path.GetDirectoryName(failed)!);
+                        if (!Directory.Exists(failed)) Directory.Move(live, failed);
+                    }
+                    if (Directory.Exists(previous) && !Directory.Exists(live)) Directory.Move(previous, live);
                 }
-                if (Directory.Exists(previous) && !Directory.Exists(live)) Directory.Move(previous, live);
+                catch (Exception ex)
+                {
+                    rollbackErrors.Add(new IOException("Kurulum geri alınırken mod klasörü kurtarılamadı: " + name, ex));
+                }
             }
-            var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)!;
-            RestorePreviousModLines(modsTxt, manifest, backupRoot);
-            RestoreLauncherLanguage(manifest);
+
+            try
+            {
+                var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)
+                    ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
+                RestorePreviousModLines(modsTxt, manifest, backupRoot);
+            }
+            catch (Exception ex)
+            {
+                rollbackErrors.Add(new IOException("Önceki mods.txt geri yüklenemedi.", ex));
+            }
+
+            try
+            {
+                var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)
+                    ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
+                RestoreLauncherLanguage(manifest);
+            }
+            catch (Exception ex)
+            {
+                rollbackErrors.Add(new IOException("SavageWind menü dili önceki değerine döndürülemedi.", ex));
+            }
+
+            if (rollbackErrors.Count > 0)
+            {
+                rollbackErrors.Insert(0, installationError);
+                throw new AggregateException(
+                    "Kurulum başarısız oldu; geri alma sırasında da hata oluştu. Oyun klasörünü ve yedekleri kontrol edin.",
+                    rollbackErrors);
+            }
             throw;
         }
     }
@@ -2298,19 +2382,45 @@ internal static class InstallerEngine
         File.WriteAllText(Path.Combine(modRoot, "info.json"), JsonSerializer.Serialize(info, JsonOptions), new UTF8Encoding(false));
     }
 
-    private static string DirectoryTreeHash(string root)
+    internal static string DirectoryTreeHash(string root)
     {
-        if (!Directory.Exists(root) || (File.GetAttributes(root) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("Klasör normal bir dizin değil: " + root);
-        foreach (string dir in Directory.GetDirectories(root, "*", SearchOption.AllDirectories))
-            if ((File.GetAttributes(dir) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("Klasörde junction/symlink var: " + dir);
-        using var sha = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
-        foreach (string file in Directory.GetFiles(root, "*", SearchOption.AllDirectories).OrderBy(x => Path.GetRelativePath(root, x), StringComparer.OrdinalIgnoreCase))
+        if (!Directory.Exists(root) || (File.GetAttributes(root) & FileAttributes.ReparsePoint) != 0)
+            throw new InvalidDataException("Klasör normal bir dizin değil: " + root);
+
+        // Walk one directory at a time. Recursive SearchOption enumeration can
+        // descend into a junction before the caller gets a chance to reject it.
+        var pending = new Stack<DirectoryInfo>();
+        var files = new List<FileInfo>();
+        pending.Push(new DirectoryInfo(root));
+        while (pending.Count > 0)
         {
-            if ((File.GetAttributes(file) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("Dosya reparse point: " + file);
-            string relative = Path.GetRelativePath(root, file).Replace('\\', '/');
+            DirectoryInfo current = pending.Pop();
+            if (!current.Exists || (current.Attributes & FileAttributes.ReparsePoint) != 0)
+                throw new InvalidDataException("Klasörde junction/symlink var: " + current.FullName);
+
+            foreach (FileInfo file in current.GetFiles())
+            {
+                if ((file.Attributes & FileAttributes.ReparsePoint) != 0)
+                    throw new InvalidDataException("Dosya reparse point: " + file.FullName);
+                files.Add(file);
+            }
+
+            foreach (DirectoryInfo directory in current.GetDirectories())
+            {
+                if ((directory.Attributes & FileAttributes.ReparsePoint) != 0)
+                    throw new InvalidDataException("Klasörde junction/symlink var: " + directory.FullName);
+                pending.Push(directory);
+            }
+        }
+
+        // Keep the existing hash format for compatibility with Beta 6 backups.
+        using var sha = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        foreach (FileInfo file in files.OrderBy(x => Path.GetRelativePath(root, x.FullName), StringComparer.OrdinalIgnoreCase))
+        {
+            string relative = Path.GetRelativePath(root, file.FullName).Replace('\\', '/');
             byte[] name = Encoding.UTF8.GetBytes(relative + "\0");
             sha.AppendData(name);
-            using var stream = File.OpenRead(file);
+            using var stream = file.OpenRead();
             byte[] buffer = new byte[1024 * 128]; int read;
             while ((read = stream.Read(buffer, 0, buffer.Length)) > 0) sha.AppendData(buffer, 0, read);
         }

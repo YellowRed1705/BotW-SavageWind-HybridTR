@@ -27,3 +27,12 @@ public sealed class UpdateAssetTrustTests
         Assert.False(UpdateService.IsTrustedReleaseAssetUrl(url));
     }
 }
+
+    [Theory]
+    [InlineData("https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/nested/BotW-SavageWind-HybridTR-Setup.exe")]
+    [InlineData("https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/latest/BotW-SavageWind-HybridTR-Setup.exe")]
+    [InlineData("https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/SHA256.txt/extra")]
+    public void NestedOrNonBetaReleaseRoutes_AreRejected(string url)
+    {
+        Assert.False(UpdateService.IsTrustedReleaseAssetUrl(url));
+    }
