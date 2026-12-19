@@ -1,8 +1,8 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     [ValidateSet('Initialize','Release','All')]
     [string]$Mode = 'Initialize',
-    [string]$Version = 'v0.1.0-beta.4'
+    [string]$Version = 'v0.1.0-beta.5'
 )
 
 $ErrorActionPreference = 'Stop'

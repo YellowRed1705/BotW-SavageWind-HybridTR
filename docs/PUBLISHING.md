@@ -12,4 +12,7 @@ Release kontrolü, mevcut olmayan Release durumunu hata saymayan GitHub CLI API 
 
 
 
-Beta 4 targets Savage Wind standalone installations only. SWMM+ / UKMM export has been removed from the Windows application.
+Beta 5 targets Savage Wind standalone installations only. SWMM+ / UKMM export has been removed from the Windows application.
+
+
+Beta 5 UI profile: full-width responsive page, two compact owner-drawn dark language selectors on one row, medium rectangular buttons, and a collapsed technical log.

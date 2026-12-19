@@ -1,4 +1,4 @@
-﻿# 02. Adım — Windows Kurulum Uygulaması
+# 02. Adım — Windows Kurulum Uygulaması
 
 ## Hazırlananlar
 
@@ -42,6 +42,6 @@ Bu çalışma ortamında Windows, PowerShell ve .NET 10 SDK bulunmadığı için
 - Önceki kurulum kaydı yedeklenir ve geri alma zincirinde korunur.
 
 
-## Beta 4 kapsam notu
+## Güncel kapsam notu
 
-Bu rapor önceki proje aşamasının tarihsel kaydıdır. Güncel Beta 4 Windows uygulamasında SWMM+ / UKMM dışa aktarım arayüzü ve uygulama kodu kaldırılmıştır; yalnızca Savage Wind standalone kurulumu desteklenir.
+Bu rapor önceki proje aşamasının tarihsel kaydıdır. Güncel Beta 5 Windows uygulamasında SWMM+ / UKMM dışa aktarım arayüzü ve uygulama kodu kaldırılmıştır; yalnızca Savage Wind standalone kurulumu desteklenir. Beta 5 arayüzü tam genişlikli, iki dil menüsü aynı satırda ve ayrıntılı günlük kapalı başlayacak şekilde yeniden tasarlanmıştır.

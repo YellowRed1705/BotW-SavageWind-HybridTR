@@ -1,4 +1,4 @@
-﻿# BotW-SavageWind-HybridTR
+# BotW-SavageWind-HybridTR
 
 **The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama**
 
@@ -16,13 +16,15 @@ Bulucu adayları şu kaynaklardan toplar:
 
 Tüm diskleri baştan sona taramaz. Arama derinlik ve klasör sayısıyla sınırlandırılır; Windows sistem klasörleri ve bağlantı noktaları atlanır. Her aday `savagewind.exe`, `extracted\exefs\main`, `extracted\romfs\Pack\Bootup_EUen.pack` ve `ResourceSizeTable.product.srsizetable` ile doğrulanır. Birden fazla geçerli kurulum bulunursa puanlanmış adaylar kullanıcıya sunulur.
 
-## Arayüz
+## Arayüz — Beta 5
 
-- Daha büyük yazılar, alanlar ve düğmeler; sade kart yerleşimi.
-- Büyük ekranlarda işlem günlüğü kalan dikey alanı kullanır; küçük pencerelerde sayfa dikey kaydırılır.
-- Düğmeler, metin kutuları, açılır listeler ve ilerleme göstergesi koyu temaya göre özel renklendirilir; sistemin beyaz kontrol yüzeylerine beyaz metin basılmaz.
+- Ultra minimal antrasit zemin, zümrüt kartlar ve ölçülü altın vurgular.
+- Ana yerleşim pencerenin kullanılabilir genişliğini doldurur; yalnızca içerik sığmadığında dikey kaydırma açılır.
+- SavageWind arayüzü ve kurulum aracı dil menüleri aynı satırda kompakt sunulur. Seçili alan ve açılır liste özel koyu çizim kullanır; beyaz metin / beyaz arka plan sorunu engellenir.
+- Orta boy dikdörtgen kontroller; “Türkçe Yamayı Kur” ana eylem olarak belirgindir.
+- İşlem durumu kısa tutulur. Ayrıntılı günlük kapalı başlar, düğmeyle açılır ve hata durumunda otomatik gösterilir.
 - Özgün, altın “B” BOTW temalı simge EXE'ye ve Başlat Menüsü kısayoluna gömülür.
-- SavageWind arayüz dili ile kurulum aracı dili ayrı ayarlanır.
+- SavageWind arayüz dili ile kurulum aracı dili birbirinden bağımsızdır.
 
 ## Kurulum işlevleri
 
@@ -36,4 +38,4 @@ Tüm diskleri baştan sona taramaz. Arama derinlik ve klasör sayısıyla sını
 
 Windows üzerinde .NET 10 SDK gerekir. Publisher bu SDK'yı WinGet ile kurabilir. Son kullanıcı EXE'si self-contained, tek dosya ve çevrimdışı kurulum içindir. Uygulama açılışta beta güncellemesini kontrol eder; yeni EXE ve SHA-256 doğrulanır.
 
-**Hedef sürüm:** `v0.1.0-beta.4`
+**Hedef sürüm:** `v0.1.0-beta.5`
