@@ -63,7 +63,7 @@ if ($LASTEXITCODE -ne 0) { throw "Browser backend publish basarisiz (exit $LASTE
 
 New-Item -ItemType Directory -Force -Path $appRoot | Out-Null
 Copy-Item -Path (Join-Path $publishDir '*') -Destination $appRoot -Recurse -Force
-$launchers = @(Get-ChildItem -LiteralPath $RepoDir -File -Filter '*.bat')
+$launchers = @(Get-ChildItem -LiteralPath $RepoDir -File -Filter '00*.bat')
 if ($launchers.Count -ne 1) { throw 'Beklenen tek ana BAT baslaticisi bulunamadi.' }
 Copy-Item -LiteralPath $launchers[0].FullName -Destination $packageRoot
 Copy-Item -LiteralPath (Join-Path $RepoDir 'installer\README_BROWSER_TR.txt') -Destination (Join-Path $appRoot 'README_TR.txt')

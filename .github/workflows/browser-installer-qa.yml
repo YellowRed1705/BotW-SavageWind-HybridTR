@@ -57,7 +57,7 @@ jobs:
           $app = Join-Path $package "HybridTR"
           New-Item -ItemType Directory -Force -Path $app | Out-Null
           Copy-Item -Path (Join-Path $dist "HybridTR\*") -Destination $app -Recurse -Force
-          $launchers = @(Get-ChildItem -LiteralPath $PWD -File -Filter "*.bat")
+          $launchers = @(Get-ChildItem -LiteralPath $PWD -File -Filter "00*.bat")
           if ($launchers.Count -ne 1) { throw "Expected exactly one root BAT launcher." }
           Copy-Item -LiteralPath $launchers[0].FullName -Destination $package
           Copy-Item -LiteralPath "installer\README_BROWSER_TR.txt" -Destination (Join-Path $app "README_TR.txt")
