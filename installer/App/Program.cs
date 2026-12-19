@@ -1552,6 +1552,7 @@ internal static class InstallerEngine
         AssertNoReparseIfExists(backupManifestPath);
         var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(backupManifestPath), JsonOptions) ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
         string previousStateBackupPath = Path.Combine(state.BackupRoot, "install-state.previous.json");
+        AssertNoReparseIfExists(previousStateBackupPath);
         InstallState? previousInstallState = null;
         if (File.Exists(previousStateBackupPath))
         {
@@ -1933,6 +1934,8 @@ internal static class InstallerEngine
         Directory.CreateDirectory(baseRoot);
         string backup = Path.Combine(baseRoot, DateTime.UtcNow.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(backup);
+        try
+        {
         string mods = Path.Combine(gameRoot, "mods");
         bool originalExists = Directory.Exists(Path.Combine(mods, OriginalMod));
         bool hybridExists = Directory.Exists(Path.Combine(mods, HybridMod));
@@ -1970,6 +1973,14 @@ internal static class InstallerEngine
         File.WriteAllText(Path.Combine(backup, "backup-manifest.json"), JsonSerializer.Serialize(manifest, JsonOptions), new UTF8Encoding(false));
         log("Mevcut iki modun tam kopyası ve mods.txt yedeklendi; hash doğrulaması tamamlandı.");
         return backup;
+        }
+        catch
+        {
+            // A failed snapshot is never a usable rollback point. Remove its
+            // partial contents so the next attempt starts from a clean backup.
+            TryDeleteDirectory(backup);
+            throw;
+        }
     }
 
     private static void ApplyStandaloneTransaction(string gameRoot, string stageOriginal, string stageHybrid, string modsTxt, string backupRoot, bool launcherTurkish, Action<string> log)
