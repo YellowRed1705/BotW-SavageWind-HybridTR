@@ -241,9 +241,25 @@ internal static class UpdateService
     }
 
     private static int CompareVersions(string left, string right) => ParseVersion(left).CompareTo(ParseVersion(right));
-    private static bool IsTrustedReleaseAssetUrl(string value) =>
-        Uri.TryCreate(value, UriKind.Absolute, out var uri) && uri.Scheme == Uri.UriSchemeHttps
-        && uri.Host.Equals("github.com", StringComparison.OrdinalIgnoreCase);
+    internal static bool IsTrustedReleaseAssetUrl(string value)
+    {
+        if (!Uri.TryCreate(value, UriKind.Absolute, out var uri)
+            || uri.Scheme != Uri.UriSchemeHttps
+            || !uri.Host.Equals("github.com", StringComparison.OrdinalIgnoreCase)
+            || !uri.IsDefaultPort
+            || !string.IsNullOrEmpty(uri.UserInfo)
+            || !string.IsNullOrEmpty(uri.Query)
+            || !string.IsNullOrEmpty(uri.Fragment))
+            return false;
+
+        string expectedPrefix = $"/{RepositoryOwner}/{RepositoryName}/releases/download/";
+        if (!uri.AbsolutePath.StartsWith(expectedPrefix, StringComparison.OrdinalIgnoreCase))
+            return false;
+
+        string assetName = Uri.UnescapeDataString(uri.Segments[^1]);
+        return assetName.Equals(ExeAssetName, StringComparison.OrdinalIgnoreCase)
+            || assetName.Equals(ChecksumAssetName, StringComparison.OrdinalIgnoreCase);
+    }
     private static string GetString(JsonElement element, string name) => element.TryGetProperty(name, out var value) && value.ValueKind == JsonValueKind.String ? value.GetString() ?? "" : "";
     private static bool GetBool(JsonElement element, string name) => element.TryGetProperty(name, out var value) && value.ValueKind == JsonValueKind.True;
     private static void TryDelete(string path) { try { if (File.Exists(path)) File.Delete(path); } catch { } }
