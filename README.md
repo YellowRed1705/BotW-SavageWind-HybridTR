@@ -66,4 +66,4 @@ Orijinal kaynak sürümü ve lisans bilgileri kurulum paketindeki üçüncü tar
 
 ## Lisans
 
-Çeviri metinleri ve türev düzenlemeler, kaynak projede belirtilen **CC BY-NC-SA 4.0** koşulları çerçevesinde paylaşılır. Araçlar ve üçüncü taraf bileşenleri kendi lisanslarına tabidir; ayrıntılar için [üçüncü taraf bildirimlerine](installer/THIRD-PARTY-NOTICES.md) bakın.
+Çeviri metinleri ve türev düzenlemeler, kaynak projede belirtilen **CC BY-NC-SA 4.0** koşulları çerçevesinde paylaşılır. Orijinal `BotwTr` araçları MIT lisanslıdır. Yeni HybridTR installer ve publisher kodu için henüz ayrı bir lisans tanımlanmamıştır; bu kodun MIT kapsamında olduğunu varsaymayın. Ayrıntılar için [lisans ve üçüncü taraf bildirimlerine](installer/THIRD-PARTY-NOTICES.md) bakın.
