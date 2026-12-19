@@ -30,6 +30,8 @@ Tüm diskleri baştan sona taramaz. Arama derinlik ve klasör sayısıyla sını
 
 - Orijinal Türkçe ve Hibrit Türkçe modlarını Savage Wind klasörüne kurar; iki mod da kendi Türkçe fontlarını taşır.
 - Önceki mod klasörlerini, `mods.txt` dosyasını ve SavageWind arayüz dili tercihlerini yedekler.
+- Her Savage Wind oyun klasörünün kurulum / geri alma kaydı ayrı tutulur; başka bir kurulumun kaydı kullanılmaz.
+- Beta 6'nın eski tekil kayıt dosyası, yalnızca kayıtlı oyun klasörü seçilen klasörle eşleşiyorsa güvenli biçimde yeni konuma taşınır.
 - Hibrit modu `mods.txt` içinde en yüksek önceliğe alır; diğer mod kayıtlarını korur.
 - Son kurulumu geri alma / önceki modları geri yükleme seçeneği sunar.
 - Geri alma, önceki `mods.txt` dosyasının tamamını bayt düzeyinde geri yükleyerek satır sırasını, yorumları, kodlamayı ve satır sonlarını korur.
