@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "project": "NEW_GAME_PROJECT",
+  "source_language": "en",
+  "target_language": "tr",
+  "rules": [
+    {
+      "id": "TERM-0001",
+      "source_term": "Canonical Source Term",
+      "target_term": "Canonical Source Term",
+      "class": "KEEP_CANONICAL",
+      "category": ["ItemName"],
+      "source_files": ["path/to/file.json"],
+      "labels": ["EXACT_LABEL"],
+      "context_note": "Describe the in-game meaning and where the term appears.",
+      "inflection_policy": "NO_AUTOMATIC_SUFFIX",
+      "allowed_forms": [],
+      "blocked_forms": [],
+      "case_sensitive": true,
+      "exact_match_only": true,
+      "decision_id": "D-0001",
+      "status": "PROPOSAL_ONLY",
+      "evidence": ["source path, screenshot, official source or user approval reference"],
+      "updated_at": "YYYY-MM-DD"
+    }
+  ],
+  "global_protections": {
+    "do_not_apply_global_regex": true,
+    "require_exact_source_precondition": true,
+    "block_unknown_labels": true,
+    "preserve_control_tags": true
+  }
+}
