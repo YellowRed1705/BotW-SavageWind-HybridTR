@@ -151,10 +151,27 @@ try {
     if ($sha -ne $expectedGitBlob) { Remove-Item $dll -Force; throw "BotwTr derleyicisi doğrulanamadı. Beklenen Git blob: $expectedGitBlob; bulunan: $sha" }
 
     # 6) Publish a self-contained, single-file Windows GUI installer.
-    $dotnet = Get-Command dotnet -ErrorAction SilentlyContinue
-    if (-not $dotnet) { throw '.NET 10 SDK bulunamadı. EXE oluşturmak için bu bilgisayarda .NET 10 SDK gerekir; son kullanıcı kurulumunda SDK gerekmez.' }
-    $sdks = & $dotnet.Source --list-sdks
-    if (($sdks -join "`n") -notmatch '^10\.') { throw '.NET 10 SDK gerekli. Son kullanıcı uygulaması self-contained olarak yayımlanır.' }
+    # `dotnet --list-sdks` can return several SDK versions. Match each output
+    # line independently; a plain ^10\. check only examines the first line
+    # and incorrectly rejects SDK 10 when an older SDK is listed before it.
+    $dotnet = Get-Command dotnet.exe -ErrorAction SilentlyContinue
+    if (-not $dotnet) { $dotnet = Get-Command dotnet -ErrorAction SilentlyContinue }
+    if (-not $dotnet) { throw '.NET SDK komutu bulunamadı. .NET 10 SDK kurulumundan sonra dotnet.exe PATH üzerinde görünmüyor.' }
+
+    $sdkOutput = @(& $dotnet.Source --list-sdks 2>&1)
+    $sdkExitCode = $LASTEXITCODE
+    if ($sdkExitCode -ne 0) {
+        $sdkDetails = (($sdkOutput | ForEach-Object { [string]$_ }) -join ' ').Trim()
+        throw "dotnet --list-sdks başarısız (exit $sdkExitCode): $sdkDetails"
+    }
+    $net10Sdks = @(
+        $sdkOutput | Where-Object { [regex]::IsMatch([string]$_, '^\s*10\.\d+\.\d+') }
+    )
+    if ($net10Sdks.Count -eq 0) {
+        $installedSdks = (($sdkOutput | ForEach-Object { [string]$_ }) -join '; ').Trim()
+        throw ".NET 10 SDK gerekli. Algılanan SDK'lar: $installedSdks. Son kullanıcı uygulaması self-contained olarak yayımlanır."
+    }
+    Write-Host ("Doğrulanan .NET 10 SDK: {0}" -f ([string]$net10Sdks[0]).Trim()) -ForegroundColor Green
     if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }
     New-Item -ItemType Directory -Force -Path $dist | Out-Null
     Push-Location $app
