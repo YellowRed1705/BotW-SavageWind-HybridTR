@@ -21,6 +21,7 @@ Tüm diskleri baştan sona taramaz. Arama derinlik ve klasör sayısıyla sını
 - Antrasit zemin, zümrüt yüzeyler ve ölçülü altın vurgular.
 - Ana yerleşim pencerenin kullanılabilir genişliğini doldurur; içerik sığmadığında dikey kaydırma açılır.
 - SavageWind arayüz dili ve kurulum aracı dili birbirinden bağımsız seçilebilir.
+- SavageWind arayüz dili `SAVAGEWIND_MENU_LANG` Windows kullanıcı ortam değişkeniyle ayarlanır; aynı Windows hesabındaki diğer Savage Wind kurulumlarını da etkileyen ortak bir tercihtir.
 - Dil seçicileri koyu temada okunaklıdır; düğmeler orta boy dikdörtgen biçimindedir.
 - Ayrıntılı teknik günlük kapalı başlar, düğmeyle açılır ve hata durumunda otomatik gösterilir.
 - Özgün, altın “B” BOTW temalı simge EXE'ye ve Başlat Menüsü kısayoluna gömülüdür.
