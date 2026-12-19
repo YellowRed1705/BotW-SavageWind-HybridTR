@@ -257,8 +257,11 @@ internal static class BrowserServerProgram
             });
         });
 
-        app.MapPost("/api/updates/install", async (IHostApplicationLifetime lifetime) =>
+        app.MapPost("/api/updates/install", async (IHostApplicationLifetime lifetime, OperationManager manager) =>
         {
+            if (manager.IsRunning)
+                return Results.Conflict(new { message = "Kurulum veya geri alma işlemi devam ederken uygulama güncellenemez." });
+
             var update = await BrowserUpdateService.CheckLatestAsync();
             if (!update.Available || update.LatestTag is null)
                 return Results.BadRequest(new { message = update.Message });
@@ -273,8 +276,11 @@ internal static class BrowserServerProgram
             return Results.Ok(new { message = "Güncelleme doğrulandı. Önceki sürüm yedeklenerek uygulanıyor." });
         });
 
-        app.MapPost("/api/updates/rollback", (IHostApplicationLifetime lifetime) =>
+        app.MapPost("/api/updates/rollback", (IHostApplicationLifetime lifetime, OperationManager manager) =>
         {
+            if (manager.IsRunning)
+                return Results.Conflict(new { message = "Kurulum veya geri alma işlemi devam ederken uygulama sürümü değiştirilemez." });
+
             if (BrowserUpdateService.FindLatestBackup() is null)
                 return Results.BadRequest(new { message = "Geri döndürülebilecek bir uygulama sürümü yedeği bulunamadı." });
 
@@ -480,6 +486,8 @@ internal sealed class OperationManager
 {
     private readonly ConcurrentDictionary<string, OperationState> _operations = new();
     private int _running;
+
+    public bool IsRunning => Volatile.Read(ref _running) != 0;
 
     public OperationState? TryStart(
         string kind,
