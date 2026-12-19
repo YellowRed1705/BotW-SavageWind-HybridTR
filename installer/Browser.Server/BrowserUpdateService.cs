@@ -230,7 +230,12 @@ internal static class BrowserUpdateService
         start.ArgumentList.Add(helperScript);
         foreach (string arg in arguments) start.ArgumentList.Add(arg);
 
-        try { Process.Start(start) ?? throw new InvalidOperationException("Güncelleme yardımcı işlemi başlatılamadı."); }
+        try
+        {
+            using var process = Process.Start(start);
+            if (process is null)
+                throw new InvalidOperationException("Güncelleme yardımcı işlemi başlatılamadı.");
+        }
         catch
         {
             try { Directory.Delete(helperDirectory, true); } catch { }
