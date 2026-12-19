@@ -26,7 +26,6 @@ public sealed class UpdateAssetTrustTests
     {
         Assert.False(UpdateService.IsTrustedReleaseAssetUrl(url));
     }
-}
 
     [Theory]
     [InlineData("https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/nested/BotW-SavageWind-HybridTR-Setup.exe")]
@@ -36,3 +35,4 @@ public sealed class UpdateAssetTrustTests
     {
         Assert.False(UpdateService.IsTrustedReleaseAssetUrl(url));
     }
+}
