@@ -1,0 +1,89 @@
+name: Browser Installer QA
+on:
+  push:
+    branches: [ feature/browser-installer-v1 ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: browser-installer-qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser-installer:
+    name: Browser UI, C# backend and Windows package
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare verified installer payload and compiler
+        shell: powershell
+        run: |
+          & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.6
+          if ($LASTEXITCODE -ne 0) { throw "Payload preparation failed: $LASTEXITCODE" }
+      - name: Build browser frontend
+        shell: powershell
+        working-directory: installer/BrowserUI
+        run: |
+          npm install --no-audit --no-fund
+          if ($LASTEXITCODE -ne 0) { throw "npm install failed." }
+          npm run build
+          if ($LASTEXITCODE -ne 0) { throw "Browser UI build failed." }
+      - name: Run installer engine regression tests
+        shell: powershell
+        run: |
+          dotnet test installer/Tests/BotW.SavageWind.HybridTR.Setup.Tests.csproj --configuration Release --verbosity normal
+          if ($LASTEXITCODE -ne 0) { throw "Installer regression tests failed." }
+      - name: Publish self-contained browser backend
+        shell: powershell
+        run: |
+          dotnet publish installer/Browser.Server/HybridTR.Server.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:PublishTrimmed=false -p:InformationalVersion=0.1.0-beta.6-browser.1 --output installer/dist-browser/HybridTR
+          if ($LASTEXITCODE -ne 0) { throw "Browser backend publish failed." }
+      - name: Assemble clean two-item package
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          $dist = Join-Path $PWD "installer\dist-browser"
+          $package = Join-Path $dist "package"
+          $app = Join-Path $package "HybridTR"
+          New-Item -ItemType Directory -Force -Path $app | Out-Null
+          Copy-Item -Path (Join-Path $dist "HybridTR\*") -Destination $app -Recurse -Force
+          Copy-Item -LiteralPath "00 Hibrit Yamayı Kur.bat" -Destination $package
+          Copy-Item -LiteralPath "installer\README_BROWSER_TR.txt" -Destination (Join-Path $app "README_TR.txt")
+          $version = [ordered]@{
+            version = "0.1.0-beta.6-browser.1"
+            channel = "beta"
+            build = "${{ github.run_number }}"
+            commit = "${{ github.sha }}"
+          }
+          $version | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $app "Version.json") -Encoding UTF8
+          if (-not (Test-Path -LiteralPath (Join-Path $app "HybridTR.Server.exe") -PathType Leaf)) { throw "Server EXE missing." }
+          if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\index.html") -PathType Leaf)) { throw "Browser UI missing." }
+          if (-not (Test-Path -LiteralPath (Join-Path $app "Updater\Apply-Browser-Update.ps1") -PathType Leaf)) { throw "Self-update helper missing." }
+          $items = @(Get-ChildItem -LiteralPath $package -Force)
+          if ($items.Count -ne 2 -or -not ($items | Where-Object Name -eq "00 Hibrit Yamayı Kur.bat") -or -not ($items | Where-Object Name -eq "HybridTR" -and $_.PSIsContainer)) { throw "Package root must contain only the BAT launcher and HybridTR folder." }
+          $zip = Join-Path $dist "BotW-SavageWind-HybridTR-Browser.zip"
+          if (Test-Path $zip) { Remove-Item $zip -Force }
+          Compress-Archive -Path (Join-Path $package "*") -DestinationPath $zip -CompressionLevel Optimal
+          $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          Set-Content -LiteralPath (Join-Path $dist "SHA256.txt") -Value ($hash + "  BotW-SavageWind-HybridTR-Browser.zip") -Encoding ASCII
+          Write-Host "Package: $zip"
+          Write-Host "SHA256: $hash"
+      - name: Upload browser test package
+        uses: actions/upload-artifact@v4
+        with:
+          name: BotW-SavageWind-HybridTR-Browser-Test
+          path: |
+            installer/dist-browser/BotW-SavageWind-HybridTR-Browser.zip
+            installer/dist-browser/SHA256.txt
+          if-no-files-found: error
+          retention-days: 14
