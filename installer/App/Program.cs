@@ -2082,8 +2082,15 @@ internal static class InstallerEngine
                 output.Add(line);
             }
             string temp = modsTxt + ".new." + Guid.NewGuid().ToString("N");
-            File.WriteAllText(temp, string.Join(Environment.NewLine, output) + Environment.NewLine, new UTF8Encoding(false));
-            if (File.Exists(modsTxt)) File.Replace(temp, modsTxt, null); else File.Move(temp, modsTxt);
+            try
+            {
+                File.WriteAllText(temp, string.Join(Environment.NewLine, output) + Environment.NewLine, new UTF8Encoding(false));
+                if (File.Exists(modsTxt)) File.Replace(temp, modsTxt, null); else File.Move(temp, modsTxt);
+            }
+            finally
+            {
+                if (File.Exists(temp)) File.Delete(temp);
+            }
             SetLauncherLanguage(launcherTurkish);
             ValidateInstalledMods(gameRoot);
             log("mods.txt ve kurulu modlar doğrulandı; Hibrit mod birinci öncelikte.");
@@ -2103,10 +2110,8 @@ internal static class InstallerEngine
                 }
                 if (Directory.Exists(previous) && !Directory.Exists(live)) Directory.Move(previous, live);
             }
-            string backupModsTxt = Path.Combine(backupRoot, "mods.txt");
             var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)!;
-            if (manifest.ModsTxtExisted && File.Exists(backupModsTxt)) File.Copy(backupModsTxt, modsTxt, true);
-            else if (!manifest.ModsTxtExisted && File.Exists(modsTxt)) File.Delete(modsTxt);
+            RestorePreviousModLines(modsTxt, manifest, backupRoot);
             RestoreLauncherLanguage(manifest);
             throw;
         }
