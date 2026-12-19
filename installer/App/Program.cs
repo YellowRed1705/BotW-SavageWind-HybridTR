@@ -1539,12 +1539,18 @@ internal static class InstallerEngine
     {
         string statePath = StatePath();
         if (!File.Exists(statePath)) return new OperationResult(false, "Geri alınacak bir kurulum kaydı bulunamadı.");
+        AssertNoReparseIfExists(statePath);
         var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions) ?? throw new InvalidDataException("Kurulum kaydı okunamadı.");
         if (!GameLocator.Validate(Path.Combine(state.GameRoot, "savagewind.exe"), out _)) return new OperationResult(false, "Kayıtlı SavageWind kurulumu doğrulanamadı; hiçbir dosya değiştirilmedi.");
         string expectedBackupBase = Path.GetFullPath(Path.Combine(state.GameRoot, "backups", Product)) + Path.DirectorySeparatorChar;
-        if (!Path.GetFullPath(state.BackupRoot).StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(state.BackupRoot)) return new OperationResult(false, "Yedek yolu güvenli değil veya bulunamadı; hiçbir dosya değiştirilmedi.");
-        if ((File.GetAttributes(state.BackupRoot) & FileAttributes.ReparsePoint) != 0) return new OperationResult(false, "Yedek klasörü bağlantı noktası; hiçbir dosya değiştirilmedi.");
-        var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(state.BackupRoot, "backup-manifest.json")), JsonOptions) ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
+        string backupFullPath = Path.GetFullPath(state.BackupRoot);
+        if (!backupFullPath.StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(backupFullPath)) return new OperationResult(false, "Yedek yolu güvenli değil veya bulunamadı; hiçbir dosya değiştirilmedi.");
+        // Check every existing parent between the game root and backup folder.
+        // Checking only the final directory would miss a junction in an ancestor.
+        AssertNoReparse(backupFullPath, state.GameRoot);
+        string backupManifestPath = Path.Combine(backupFullPath, "backup-manifest.json");
+        AssertNoReparseIfExists(backupManifestPath);
+        var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(backupManifestPath), JsonOptions) ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
         string previousStateBackupPath = Path.Combine(state.BackupRoot, "install-state.previous.json");
         InstallState? previousInstallState = null;
         if (File.Exists(previousStateBackupPath))
@@ -1571,6 +1577,8 @@ internal static class InstallerEngine
         Directory.CreateDirectory(modsDir);
         string? modsTxtRollback = null;
         string modsTxtPath = Path.Combine(state.GameRoot, "mods.txt");
+        AssertNoReparseIfExists(modsTxtPath);
+        AssertNoReparseIfExists(Path.Combine(state.BackupRoot, "mods.txt"));
         bool hadModsTxtBeforeRestore = File.Exists(modsTxtPath);
         if (hadModsTxtBeforeRestore)
         {
@@ -1604,7 +1612,7 @@ internal static class InstallerEngine
                 }
                 if (restoreTemp is not null) Directory.Move(restoreTemp, live);
             }
-            RestorePreviousModLines(modsTxtPath, manifest);
+            RestorePreviousModLines(modsTxtPath, manifest, state.BackupRoot);
             RestoreLauncherLanguage(manifest);
             // Keep the previous install record when this was an update/reinstall,
             // so the user can roll back one installation generation at a time.
@@ -2022,20 +2030,42 @@ internal static class InstallerEngine
         }
     }
 
-    private static void RestorePreviousModLines(string modsTxt, BackupManifest manifest)
+    private static void RestorePreviousModLines(string modsTxt, BackupManifest manifest, string backupRoot)
     {
-        var current = File.Exists(modsTxt) ? File.ReadAllLines(modsTxt, Encoding.UTF8).ToList() : new List<string>();
-        current.RemoveAll(line => Regex.IsMatch(line, @"^\s*[01]\s+(BotW-Hybrid-Localization|BotW-Turkce-Yama)\s*$", RegexOptions.IgnoreCase));
-        // The most reliable source is the full backup kept in the active install record.
-        string? backupRoot = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(StatePath()), JsonOptions)?.BackupRoot;
-        if (backupRoot is not null && File.Exists(Path.Combine(backupRoot, "mods.txt")))
+        RestorePreviousModList(modsTxt, backupRoot, manifest.ModsTxtExisted);
+    }
+
+    // Restore the complete snapshot, not just the project's two entries. This
+    // preserves the user's exact mod order, comments, blank lines, encoding and
+    // line endings from before installation.
+    internal static void RestorePreviousModList(string modsTxt, string backupRoot, bool modsTxtExisted)
+    {
+        AssertNoReparseIfExists(modsTxt);
+        string backupModsTxt = Path.Combine(backupRoot, "mods.txt");
+        if (modsTxtExisted)
         {
-            var oldLines = File.ReadAllLines(Path.Combine(backupRoot, "mods.txt"), Encoding.UTF8);
-            var oldOwned = oldLines.Where(line => Regex.IsMatch(line, @"^\s*[01]\s+(BotW-Hybrid-Localization|BotW-Turkce-Yama)\s*$", RegexOptions.IgnoreCase)).ToList();
-            current.InsertRange(0, oldOwned);
+            AssertNoReparseIfExists(backupModsTxt);
+            if (!File.Exists(backupModsTxt))
+                throw new FileNotFoundException("Önceki mods.txt yedeği bulunamadı; mevcut dosya değiştirilmedi.", backupModsTxt);
+
+            string parent = Path.GetDirectoryName(Path.GetFullPath(modsTxt))!;
+            Directory.CreateDirectory(parent);
+            string temp = Path.Combine(parent, "." + Path.GetFileName(modsTxt) + ".restore-" + Guid.NewGuid().ToString("N"));
+            try
+            {
+                File.Copy(backupModsTxt, temp, overwrite: false);
+                if (File.Exists(modsTxt)) File.Replace(temp, modsTxt, null);
+                else File.Move(temp, modsTxt);
+            }
+            finally
+            {
+                if (File.Exists(temp)) File.Delete(temp);
+            }
         }
-        if (current.Count == 0 && !manifest.ModsTxtExisted) { if (File.Exists(modsTxt)) File.Delete(modsTxt); }
-        else File.WriteAllText(modsTxt, string.Join(Environment.NewLine, current) + Environment.NewLine, new UTF8Encoding(false));
+        else if (File.Exists(modsTxt))
+        {
+            File.Delete(modsTxt);
+        }
     }
 
     private static void SetLauncherLanguage(bool turkish)
