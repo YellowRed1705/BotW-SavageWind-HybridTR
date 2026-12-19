@@ -29,11 +29,13 @@ Kurulum aracı şu seçenekleri sunar:
 
 Savage Wind arayüz dili ile kurulum aracının arayüz dili birbirinden bağımsız seçilebilir.
 
+**Not:** Savage Wind arayüz dili `SAVAGEWIND_MENU_LANG` adlı Windows kullanıcı ortam değişkeniyle ayarlanır. Bu tercih seçili oyun klasörüne değil, mevcut Windows kullanıcı hesabına aittir; aynı hesapta başlatılan diğer Savage Wind kurulumlarını da etkileyebilir.
+
 ## Kurulum
 
 1. [Beta Release listesini](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases) açın.
 2. `BotW-SavageWind-HybridTR-Setup.exe` dosyasını indirin.
-3. Aynı sürümdeki `SHA256.txt` ile indirdiğiniz dosyanın bütünlüğünü doğrulayın.
+3. Aynı sürümdeki `SHA256.txt` ile indirdiğiniz dosyanın bütünlüğünü doğrulayın. PowerShell'de `Get-FileHash .\BotW-SavageWind-HybridTR-Setup.exe -Algorithm SHA256` komutuyla yerel hash'i görebilirsiniz.
 4. EXE'yi çalıştırın ve bulunan Savage Wind kurulumunu kontrol edin.
 5. İstediğiniz dil seçeneğini belirleyip kurulum adımlarını izleyin.
 
