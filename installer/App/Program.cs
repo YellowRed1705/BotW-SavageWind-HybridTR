@@ -746,6 +746,8 @@ internal sealed class MainForm : Form
     private void RefreshInstallAvailability()
     {
         _installButton.Enabled = !_busy && _selectedExe is not null;
+        _restoreButton.Enabled = !_busy && _selectedExe is not null
+            && InstallerEngine.HasExistingStandaloneInstall(_selectedExe);
     }
 
     private async Task DetectGameAsync()
@@ -838,11 +840,31 @@ internal sealed class MainForm : Form
     private async Task RestoreAsync()
     {
         if (_busy) return;
-        if (MessageBox.Show(this, "Son kurulum geri alınacak. Önceki mod klasörleri geri yüklenecek; mevcut kurulum kopyası yedekte tutulacak. Devam edilsin mi?", "Geri alma", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
+        string? target = _selectedExe;
+        if (string.IsNullOrWhiteSpace(target))
+        {
+            MessageBox.Show(this, "Önce geri alınacak SavageWind kurulumunu seçin.", "Geri alma", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            return;
+        }
+        if (!GameLocator.Validate(target, out string reason))
+        {
+            MessageBox.Show(this, reason, "SavageWind kurulumu doğrulanamadı", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            return;
+        }
+        if (!InstallerEngine.HasExistingStandaloneInstall(target))
+        {
+            MessageBox.Show(this, "Seçili SavageWind kurulumu için geri alınabilecek bir yama kaydı bulunamadı.", "Geri alma", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            return;
+        }
+
+        string gameRoot = Path.GetDirectoryName(Path.GetFullPath(target))!;
+        string summary = "Yalnızca seçili SavageWind kurulumu geri alınacak. Önceki mod klasörleri ve mods.txt geri yüklenecek; mevcut kurulum kopyası yedekte tutulacak.\n\nHedef: " + gameRoot;
+        if (MessageBox.Show(this, summary + "\n\nDevam edilsin mi?", "Geri alma özeti", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
+
         SetBusy(true, "Önceki kurulum geri yükleniyor...");
         try
         {
-            var result = await Task.Run(InstallerEngine.RestoreLast);
+            var result = await Task.Run(() => InstallerEngine.RestoreLast(target));
             Log(result.Message); SetStatus(result.Success ? "Geri alma tamamlandı." : "Geri alma tamamlanamadı.");
             MessageBox.Show(this, result.Message, result.Success ? "Geri alma" : "Hata", MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
         }
@@ -1394,10 +1416,11 @@ internal static class InstallerEngine
         try
         {
             if (!GameLocator.Validate(gameExe, out _)) return false;
-            string statePath = StatePath();
-            if (!File.Exists(statePath)) return false;
-            var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions);
             string root = Path.GetDirectoryName(Path.GetFullPath(gameExe))!;
+            string statePath = ResolveStatePathForGame(root, migrateLegacy: false);
+            if (!File.Exists(statePath)) return false;
+            AssertNoReparseIfExists(statePath);
+            var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions);
             return state is not null && string.Equals(Path.GetFullPath(state.GameRoot), root, StringComparison.OrdinalIgnoreCase)
                 && Directory.Exists(state.BackupRoot)
                 && Directory.Exists(Path.Combine(root, "mods", OriginalMod))
@@ -1498,7 +1521,7 @@ internal static class InstallerEngine
                 string modsTxt = Path.Combine(targetRoot, "mods.txt");
                 AssertNoReparseIfExists(modsTxt);
                 string backupRoot = CreateBackup(targetRoot, modsTxt, launcherTurkish, log);
-                string statePath = StatePath();
+                string statePath = ResolveStatePathForGame(targetRoot, migrateLegacy: true);
                 string previousStateBackup = Path.Combine(backupRoot, "install-state.previous.json");
                 bool previousStateExisted = File.Exists(statePath);
                 if (previousStateExisted)
@@ -1535,13 +1558,17 @@ internal static class InstallerEngine
         }
     }
 
-    public static OperationResult RestoreLast()
+    public static OperationResult RestoreLast(string gameExe)
     {
-        string statePath = StatePath();
-        if (!File.Exists(statePath)) return new OperationResult(false, "Geri alınacak bir kurulum kaydı bulunamadı.");
+        if (!GameLocator.Validate(gameExe, out string validationMessage))
+            return new OperationResult(false, "Seçili SavageWind kurulumu doğrulanamadı; hiçbir dosya değiştirilmedi. " + validationMessage);
+        string selectedGameRoot = Path.GetDirectoryName(Path.GetFullPath(gameExe))!;
+        string statePath = ResolveStatePathForGame(selectedGameRoot, migrateLegacy: true);
+        if (!File.Exists(statePath)) return new OperationResult(false, "Seçili SavageWind kurulumu için geri alınacak bir kurulum kaydı bulunamadı.");
         AssertNoReparseIfExists(statePath);
         var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions) ?? throw new InvalidDataException("Kurulum kaydı okunamadı.");
-        if (!GameLocator.Validate(Path.Combine(state.GameRoot, "savagewind.exe"), out _)) return new OperationResult(false, "Kayıtlı SavageWind kurulumu doğrulanamadı; hiçbir dosya değiştirilmedi.");
+        if (!string.Equals(Path.GetFullPath(state.GameRoot), selectedGameRoot, StringComparison.OrdinalIgnoreCase))
+            return new OperationResult(false, "Kurulum kaydı seçili SavageWind klasörüyle eşleşmiyor; hiçbir dosya değiştirilmedi.");
         string expectedBackupBase = Path.GetFullPath(Path.Combine(state.GameRoot, "backups", Product)) + Path.DirectorySeparatorChar;
         string backupFullPath = Path.GetFullPath(state.BackupRoot);
         if (!backupFullPath.StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(backupFullPath)) return new OperationResult(false, "Yedek yolu güvenli değil veya bulunamadı; hiçbir dosya değiştirilmedi.");
@@ -2104,10 +2131,74 @@ internal static class InstallerEngine
 
     private static void SaveInstallState(string gameRoot, string backupRoot)
     {
-        string dir = Path.GetDirectoryName(StatePath())!; Directory.CreateDirectory(dir);
-        File.WriteAllText(StatePath(), JsonSerializer.Serialize(new InstallState(gameRoot, backupRoot), JsonOptions), new UTF8Encoding(false));
+        string statePath = StatePath(gameRoot);
+        string dir = Path.GetDirectoryName(statePath)!;
+        Directory.CreateDirectory(dir);
+        string temp = statePath + ".tmp-" + Guid.NewGuid().ToString("N");
+        try
+        {
+            File.WriteAllText(temp, JsonSerializer.Serialize(new InstallState(gameRoot, backupRoot), JsonOptions), new UTF8Encoding(false));
+            if (File.Exists(statePath)) File.Replace(temp, statePath, null);
+            else File.Move(temp, statePath);
+        }
+        finally
+        {
+            if (File.Exists(temp)) File.Delete(temp);
+        }
     }
-    private static string StatePath() => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Product, "install-state.json");
+
+    internal static string StatePath(string gameRoot)
+    {
+        string normalizedRoot = Path.GetFullPath(gameRoot)
+            .TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)
+            .ToUpperInvariant();
+        string key = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(normalizedRoot))).ToLowerInvariant();
+        return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Product, "Installs", key + ".json");
+    }
+
+    private static string LegacyStatePath() =>
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Product, "install-state.json");
+
+    private static string ResolveStatePathForGame(string gameRoot, bool migrateLegacy)
+    {
+        string statePath = StatePath(gameRoot);
+        if (File.Exists(statePath))
+        {
+            AssertNoReparseIfExists(statePath);
+            return statePath;
+        }
+
+        string legacyPath = LegacyStatePath();
+        if (!File.Exists(legacyPath)) return statePath;
+        AssertNoReparseIfExists(legacyPath);
+        var legacyState = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(legacyPath), JsonOptions);
+        if (legacyState is null
+            || !string.Equals(Path.GetFullPath(legacyState.GameRoot), Path.GetFullPath(gameRoot), StringComparison.OrdinalIgnoreCase))
+            return statePath;
+
+        // Beta 6 stored one global state file. Migrate it only when its recorded
+        // game root matches the selected installation; never attach it to another game.
+        if (!migrateLegacy) return legacyPath;
+
+        string directory = Path.GetDirectoryName(statePath)!;
+        Directory.CreateDirectory(directory);
+        string temp = statePath + ".migration-" + Guid.NewGuid().ToString("N");
+        try
+        {
+            File.Copy(legacyPath, temp, overwrite: false);
+            string sourceHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(legacyPath))).ToLowerInvariant();
+            string copyHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(temp))).ToLowerInvariant();
+            if (!sourceHash.Equals(copyHash, StringComparison.Ordinal))
+                throw new IOException("Önceki Beta 6 kurulum kaydı taşınırken doğrulanamadı.");
+            File.Move(temp, statePath);
+            try { File.Delete(legacyPath); } catch { }
+            return statePath;
+        }
+        finally
+        {
+            if (File.Exists(temp)) File.Delete(temp);
+        }
+    }
 
     private static void WriteModMetadata(string modRoot, string version, string description)
     {
