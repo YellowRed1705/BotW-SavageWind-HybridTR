@@ -143,7 +143,6 @@ jobs:
       - name: Add installer images
         run: |
           cp assets/header.webp installer/OnlineInstaller/public/savagewind-header.webp
-          cp assets/emblem.webp installer/OnlineInstaller/public/savagewind-emblem.webp
 
       - name: Build static site
         working-directory: installer/OnlineInstaller
@@ -159,7 +158,6 @@ jobs:
           test -s installer/OnlineInstaller/dist/compiler/main.js
           test -s installer/OnlineInstaller/dist/compiler/_framework/dotnet.js
           test -s installer/OnlineInstaller/dist/savagewind-header.webp
-          test -s installer/OnlineInstaller/dist/savagewind-emblem.webp
           test -s installer/OnlineInstaller/dist/payload/Installer-Payload.zip
           wasm_files="$(find installer/OnlineInstaller/dist/compiler -type f -name '*.wasm' -print)"
           test -n "$wasm_files"
