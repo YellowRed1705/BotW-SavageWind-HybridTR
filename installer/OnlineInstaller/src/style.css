@@ -6,8 +6,8 @@ button{font:inherit;cursor:pointer}
 button:disabled{cursor:not-allowed;opacity:.45}
 [hidden]{display:none!important}
 #app{width:min(920px,100%);margin:0 auto}
-.hero{width:100%;aspect-ratio:3/1;min-height:180px;max-height:270px;overflow:hidden;border:1px solid rgba(218,184,112,.3);border-radius:14px;background:#09252d;box-shadow:0 12px 32px rgba(0,0,0,.2)}
-.hero-image{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.hero{width:100%;margin:0 auto;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
+.hero-image{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
 main{width:min(540px,100%);margin:12px auto 0}
 .installer-card{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(13,40,43,.98),rgba(8,27,32,.98));box-shadow:0 12px 32px rgba(0,0,0,.16)}
 .brand-copy{text-align:center}
@@ -36,7 +36,6 @@ h1{margin:5px 0 2px;font-size:clamp(21px,3vw,27px);line-height:1.1;letter-spacin
 button:focus-visible{outline:2px solid #e0c27f;outline-offset:3px}
 @media(max-width:420px){
  body{padding:7px}
- .hero{border-radius:11px}
  main{margin-top:8px}
  .installer-card{gap:10px;padding:13px;border-radius:12px}
  .button{min-height:43px;font-size:11px}
@@ -45,7 +44,6 @@ button:focus-visible{outline:2px solid #e0c27f;outline-offset:3px}
 }
 @media(max-height:620px){
  body{padding-top:6px;padding-bottom:6px}
- .hero{max-height:190px}
  main{margin-top:7px}
  .installer-card{gap:8px;padding:12px}
  .button{min-height:40px}
