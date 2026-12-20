@@ -1,15 +1,14 @@
 import { unzipSync, strFromU8 } from "fflate";
 
 const $ = (selector) => document.querySelector(selector);
-const state = { directory:null, savedDirectory:null, searchRoot:null, checks:null, running:false, backupRoot:null, log:[] };
+const state = { directory:null, checks:null, running:false, backupRoot:null };
 const ui = {
-  choose:$("#choose-folder"), reconnect:$("#reconnect-folder"), savedLocation:$("#saved-location"), savedFolder:$("#saved-folder-name"),
-  recheck:$("#recheck-folder"), install:$("#install"), restore:$("#restore"),
-  status:$("#game-status"), folder:$("#folder-name"), checks:$("#game-checks"), notice:$("#browser-notice"),
+  choose:$("#choose-folder"), install:$("#install"), restore:$("#restore"),
+  status:$("#game-status"), folder:$("#folder-name"), notice:$("#browser-notice"),
   progressPanel:$("#progress-panel"), progressTitle:$("#progress-title"), progressMessage:$("#progress-message"),
-  progressPercent:$("#progress-percent"), progressFill:$("#progress-fill"), progressTrack:$(".progress-track"), logs:$("#log-output")
+  progressPercent:$("#progress-percent"), progressFill:$("#progress-fill"), progressTrack:$(".progress-track")
 };
-function log(message){state.log.push("["+new Date().toLocaleTimeString()+"] "+message);if(state.log.length>180)state.log.shift();ui.logs.textContent=state.log.join("\n");}
+function log(message){console.info("[HybridTR]",message);}
 function progress(value,title,message){
   ui.progressPanel.hidden=false;ui.progressTitle.textContent=title;ui.progressMessage.textContent=message;
   if(value===null){ui.progressPercent.textContent="…";ui.progressFill.style.width="32%";ui.progressTrack.classList.add("indeterminate");ui.progressTrack.removeAttribute("aria-valuenow");}
@@ -17,38 +16,12 @@ function progress(value,title,message){
   log(message);
 }
 function endProgress(success,message){progress(success?100:(Number.parseInt(ui.progressPercent.textContent,10)||0),success?"Tamamlandı":"İşlem durduruldu",message);}
-function setBusy(value){state.running=value;ui.choose.disabled=value;ui.reconnect.disabled=value||(!state.savedDirectory&&!state.searchRoot);ui.recheck.disabled=value||!state.directory;ui.install.disabled=value||!state.checks?.valid;ui.restore.disabled=value||!state.directory||!state.backupRoot;}
+function setBusy(value){
+  state.running=value;ui.choose.disabled=value;
+  ui.install.disabled=value||!state.checks?.valid;
+  ui.restore.disabled=value||!state.backupRoot;
+}
 function supported(){return window.isSecureContext&&typeof window.showDirectoryPicker==="function"&&!!crypto?.subtle?.digest;}
-const HANDLE_DB="savage-wind-hybridtr";
-function openHandleDb(){return new Promise((resolve,reject)=>{const req=indexedDB.open(HANDLE_DB,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains("handles"))req.result.createObjectStore("handles");};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error("Klasör bilgisi kaydedilemedi."));});}
-async function saveDirectoryHandle(handle,key="game"){const db=await openHandleDb();return new Promise((resolve,reject)=>{const tx=db.transaction("handles","readwrite");tx.objectStore("handles").put(handle,key);tx.oncomplete=()=>{db.close();resolve();};tx.onerror=()=>{db.close();reject(tx.error||new Error("Konum bilgisi kaydedilemedi."));};});}
-async function readDirectoryHandle(key="game"){const db=await openHandleDb();return new Promise((resolve,reject)=>{const tx=db.transaction("handles","readonly"),req=tx.objectStore("handles").get(key);req.onsuccess=()=>{db.close();resolve(req.result||null);};req.onerror=()=>{db.close();reject(req.error||new Error("Kayıtlı konum okunamadı."));};});}
-async function connectRememberedFolder(){
- if(state.savedDirectory){
-  const permission=await state.savedDirectory.requestPermission({mode:"readwrite"});
-  if(permission==="granted"){await folderCheck(state.savedDirectory);return;}
- }
- if(state.searchRoot){
-  const permission=await state.searchRoot.requestPermission({mode:"readwrite"});
-  if(permission==="granted"){await findGameFolder(state.searchRoot);return;}
- }
- throw new Error("Kayıtlı konuma erişim izni verilmedi. Yeniden arama yapabilirsin.");
-}
-async function restoreRememberedFolder(){
- try{
-  const [game,root]=await Promise.all([readDirectoryHandle("game"),readDirectoryHandle("search-root")]);
-  state.savedDirectory=game;state.searchRoot=root;
-  if(!game&&!root)return;
-  const remembered=game||root;
-  ui.savedLocation.hidden=false;ui.savedFolder.textContent=remembered.name||"Kayıtlı konum";
-  ui.reconnect.hidden=false;ui.folder.textContent=game?"Önceki oyun klasörü kayıtlı":"Önceki arama konumu kayıtlı";
-  ui.status.textContent="Kayıtlı konum";
-  if(game&&await game.queryPermission({mode:"readwrite"})==="granted"){await folderCheck(game);return;}
-  if(root&&await root.queryPermission({mode:"readwrite"})==="granted"){await findGameFolder(root);return;}
-  log("Önceki konum bulundu. Yeniden taramak için onay gerekiyor.");
- }catch(error){log("Kayıtlı konum açılamadı: "+(error?.message||String(error)));}
-}
-function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);}
 function safePath(path){const p=String(path).replaceAll("\\","/");if(!p||p.startsWith("/")||p.includes(":")||p.split("/").some(x=>!x||x==="."||x===".."))throw new Error("Güvenli olmayan dosya yolu: "+path);return p;}
 async function dirAt(root,path,create=false){let current=root;for(const part of safePath(path).split("/"))current=await current.getDirectoryHandle(part,{create});return current;}
 async function fileAt(root,path){const bits=safePath(path).split("/");const name=bits.pop();const parent=bits.length?await dirAt(root,bits.join("/")):root;return parent.getFileHandle(name);}
@@ -64,99 +37,82 @@ async function inspectFolder(root){
  ]);
  return {exe,main,eu,rstb,valid:exe&&main&&eu&&rstb};
 }
-async function folderCheck(root,knownChecks=null){
- progress(null,"Oyun klasörü kontrol ediliyor","Bulunan Savage Wind dosyaları kontrol ediliyor…");
- state.directory=root;state.checks=knownChecks||await inspectFolder(root);
- state.savedDirectory=root;
- ui.folder.textContent=root.name||"Savage Wind";
- ui.checks.hidden=false;
- ui.checks.innerHTML=[["savagewind.exe",state.checks.exe],["extracted/exefs/main",state.checks.main],["Bootup_EUen.pack",state.checks.eu],["ResourceSizeTable",state.checks.rstb]].map(([name,ok])=>'<div class="check-item '+(ok?"ok":"bad")+'"><span></span><span>'+escapeHtml(name)+'</span><small>'+(ok?"Tamam":"Eksik")+'</small></div>').join("");
- ui.status.textContent=state.checks.valid?"Savage Wind bulundu":"Dosyalar eksik";ui.status.classList.toggle("invalid",!state.checks.valid);
- ui.savedLocation.hidden=true;ui.reconnect.hidden=true;ui.choose.textContent="Başka konumda ara";
- try{await saveDirectoryHandle(root,"game");}catch(error){log("Oyun klasörü kaydedilemedi: "+(error?.message||String(error)));}
- const backup=await latestBackup(root);state.backupRoot=backup?.backupRoot??null;
- ui.recheck.hidden=false;ui.recheck.disabled=false;ui.restore.hidden=!state.backupRoot;ui.restore.disabled=!state.backupRoot||state.running;ui.install.disabled=!state.checks.valid||state.running;
- if(!state.running)ui.progressPanel.hidden=true;
- log(state.checks.valid?"Savage Wind klasörü doğrulandı.":"Yama için gerekli dosyalardan bazıları eksik.");
-}
-const SKIP_DIRS=new Set(["$recycle.bin","system volume information","windows","recovery","programdata","appdata","windowsapps","config.msi","perflogs","node_modules",".git","system32","winsxs"]);
-const PRIORITY_DIRS=["savage wind","savagewind","games","steam library","steamlibrary","xboxgames","gog games","epic games","ubisoft game launcher","recomp","emulators","steamapps","common"];
-async function findGameFolder(searchRoot){
- setBusy(true);
- try{
- state.searchRoot=searchRoot;state.savedDirectory=null;state.directory=null;state.checks=null;state.backupRoot=null;
- ui.install.disabled=true;ui.restore.hidden=true;ui.checks.hidden=true;
- ui.folder.textContent=(searchRoot.name||"Seçilen konum")+" içinde aranıyor…";
- ui.status.textContent="Savage Wind aranıyor";
- ui.savedLocation.hidden=true;
- progress(null,"Savage Wind aranıyor","Seçtiğin disk veya oyun kütüphanesi taranıyor…");
- const queue=[{handle:searchRoot,depth:0}],maxDirectories=8000,maxDepth=8;
- let scanned=0,partial=null,found=null;
- const priority=name=>{const n=name.toLowerCase();const i=PRIORITY_DIRS.indexOf(n);return i<0?999:i;};
- while(queue.length&&scanned<maxDirectories){
-  const current=queue.shift();scanned++;
-  try{
-   if(await fileExists(current.handle,"savagewind.exe")){
-    const checks=await inspectFolder(current.handle);
-    if(checks.valid){found={handle:current.handle,checks};break;}
-    if(!partial)partial={handle:current.handle,checks};
-   }
-  }catch{}
-  if(current.depth>=maxDepth)continue;
-  try{
-   const children=[];
-   for await(const [name,handle] of current.handle.entries()){
-    if(handle.kind!=="directory"||SKIP_DIRS.has(name.toLowerCase()))continue;
-    children.push({name,handle,depth:current.depth+1});
-   }
-   children.sort((a,b)=>priority(a.name)-priority(b.name)||a.name.localeCompare(b.name));
-   for(const child of children)queue.push(child);
-  }catch(error){log("Bazı klasörler taranamadı: "+(error?.message||String(error)));}
-  if(scanned%50===0)progress(null,"Savage Wind aranıyor",scanned.toLocaleString("tr-TR")+" klasör kontrol edildi…");
- }
- try{await saveDirectoryHandle(searchRoot,"search-root");}catch(error){log("Arama konumu hatırlanamadı: "+(error?.message||String(error)));}
- if(found){
-  state.savedDirectory=found.handle;
-  await folderCheck(found.handle,found.checks);
-  endProgress(true,"Savage Wind bulundu. Kuruluma hazırsın.");
-  return found.handle;
- }
- if(partial){
-  state.savedDirectory=partial.handle;
-  await folderCheck(partial.handle,partial.checks);
-  endProgress(false,"savagewind.exe bulundu ancak gerekli oyun dosyaları eksik. Oyun klasörünü güncelle veya başka konumda ara.");
-  return null;
- }
- ui.savedLocation.hidden=false;ui.savedFolder.textContent=searchRoot.name||"Seçilen disk";
- ui.reconnect.hidden=false;ui.reconnect.disabled=false;
- endProgress(false,scanned>=maxDirectories?"Arama sınırına ulaşıldı. Daha dar bir oyun kütüphanesinde tekrar ara.":"Bu konumda Savage Wind bulunamadı. Başka bir disk veya oyun kütüphanesi seç.");
- return null;
- }finally{setBusy(false);}
+async function folderCheck(root){
+  state.directory=root;
+  state.checks=await inspectFolder(root);
+  ui.folder.textContent=root.name||"Savage Wind";
+  ui.status.textContent=state.checks.valid?"Savage Wind hazır":"Gerekli oyun dosyaları bulunamadı";
+  ui.status.classList.toggle("ready",state.checks.valid);
+  ui.status.classList.toggle("invalid",!state.checks.valid);
+  const backup=await latestBackup(root);
+  state.backupRoot=backup?.backupRoot??null;
+  ui.restore.hidden=!state.backupRoot;
+  ui.restore.disabled=!state.backupRoot||state.running;
+  ui.install.disabled=!state.checks.valid||state.running;
+  if(!state.running)ui.progressPanel.hidden=true;
 }
 async function chooseFolder(){
- if(!supported())return;
- try{
-  const root=await showDirectoryPicker({mode:"readwrite",id:"savage-wind-search-root"});
-  if(await root.requestPermission({mode:"readwrite"})!=="granted")throw new Error("Seçilen konum için erişim izni verilmedi.");
-  state.searchRoot=root;
-  try{await saveDirectoryHandle(root,"search-root");}catch(error){log("Arama konumu hatırlanamadı: "+(error?.message||String(error)));}
-  await findGameFolder(root);
- }catch(error){if(error?.name!=="AbortError")endProgress(false,error.message||String(error));}
+  if(!supported()||state.running)return;
+  ui.choose.disabled=true;
+  try{
+    const root=await showDirectoryPicker({mode:"readwrite",id:"savage-wind-game-folder"});
+    await folderCheck(root);
+  }catch(error){
+    if(error?.name!=="AbortError"){
+      ui.status.textContent=error?.message||"Klasör seçilemedi.";
+      ui.status.classList.add("invalid");
+    }
+  }finally{
+    ui.choose.disabled=false;
+    ui.install.disabled=state.running||!state.checks?.valid;
+  }
 }
 let compilerPromise;
+let compilerScript=null;
 function getCompiler(){
- if(globalThis.botwTrWasm)return Promise.resolve(globalThis.botwTrWasm);
- if(globalThis.__botwTrCompilerError)return Promise.reject(globalThis.__botwTrCompilerError);
- if(!compilerPromise)compilerPromise=new Promise((resolve,reject)=>{
-  const ready=()=>{cleanup();resolve(globalThis.botwTrWasm);};
-  const fail=e=>{cleanup();reject(e.detail||e.error||new Error("WASM derleyicisi başlatılamadı."));};
-  const cleanup=()=>{removeEventListener("botwtr-wasm-ready",ready);removeEventListener("botwtr-wasm-error",fail);};
-  addEventListener("botwtr-wasm-ready",ready,{once:true});addEventListener("botwtr-wasm-error",fail,{once:true});
-  setTimeout(()=>{if(!globalThis.botwTrWasm){cleanup();reject(new Error("WASM yükleme zaman aşımına uğradı. Sayfayı yenileyin."));}},60000);
- });
- return compilerPromise;
+  if(globalThis.botwTrWasm)return Promise.resolve(globalThis.botwTrWasm);
+  if(globalThis.__botwTrCompilerError)return Promise.reject(globalThis.__botwTrCompilerError);
+  if(!compilerPromise){
+    compilerPromise=new Promise((resolve,reject)=>{
+      let settled=false;
+      let timeoutId;
+      const cleanup=()=>{
+        if(timeoutId)clearTimeout(timeoutId);
+        removeEventListener("botwtr-wasm-ready",ready);
+        removeEventListener("botwtr-wasm-error",fail);
+        compilerScript?.removeEventListener("error",scriptError);
+      };
+      const finish=(error,value)=>{
+        if(settled)return;
+        settled=true;cleanup();
+        if(error)reject(error);else resolve(value);
+      };
+      const ready=()=>finish(globalThis.botwTrWasm?null:new Error("WebAssembly derleyicisi başlatılamadı."),globalThis.botwTrWasm);
+      const fail=e=>finish(e.detail||e.error||new Error("WebAssembly derleyicisi başlatılamadı."));
+      const scriptError=()=>fail({detail:new Error("WebAssembly dosyaları yüklenemedi.")});
+      timeoutId=setTimeout(()=>finish(new Error("WebAssembly yükleme zaman aşımına uğradı.")),60000);
+      addEventListener("botwtr-wasm-ready",ready,{once:true});
+      addEventListener("botwtr-wasm-error",fail,{once:true});
+      compilerScript=document.createElement("script");
+      compilerScript.type="module";
+      compilerScript.src=new URL("../compiler/main.js",import.meta.url).href;
+      compilerScript.addEventListener("error",scriptError,{once:true});
+      document.head.append(compilerScript);
+    });
+  }
+  return compilerPromise;
 }
 let payloadPromise;
+function shutdownCompiler(){
+  try{globalThis.botwTrWasmExit?.(0);}catch(error){console.warn("[HybridTR] WebAssembly kapatılırken hata:",error);}
+  delete globalThis.botwTrWasm;
+  delete globalThis.botwTrWasmExit;
+  delete globalThis.__botwTrCompilerError;
+  compilerPromise=null;
+  payloadPromise=null;
+  compilerScript?.remove();
+  compilerScript=null;
+}
 function parseCsv(text){const rows=[];let row=[],field="",quoted=false;for(let i=0;i<text.length;i++){const c=text[i];if(quoted){if(c==='"'&&text[i+1]==='"'){field+='"';i++;}else if(c==='"')quoted=false;else field+=c;}else if(c==='"')quoted=true;else if(c===","){row.push(field);field="";}else if(c==="\n"){row.push(field.replace(/\r$/,""));rows.push(row);row=[];field="";}else field+=c;}if(field.length||row.length){row.push(field.replace(/\r$/,""));rows.push(row);}return rows;}
 function findEntry(entries,prefix,suffix){const found=Object.keys(entries).find(p=>p.startsWith(prefix)&&p.endsWith(suffix));if(!found)throw new Error("Kaynak metadata dosyası bulunamadı: "+suffix);return found;}
 async function verifySources(entries,root){
@@ -277,8 +233,23 @@ async function installTransaction(game,built){
 }
 async function install(){
  if(!state.directory||!state.checks?.valid||state.running)return;
- if(!confirm("Seçilen Savage Wind klasörüne iki mod kurulacak. Mevcut proje modları ve mods.txt yedeklenecek. Devam edilsin mi?"))return;
- setBusy(true);state.log=[];try{progress(1,"Derleyici hazırlanıyor","BotwTr WebAssembly yükleniyor…");const compiler=await getCompiler();const payload=await loadPayload();const built=await buildMods(compiler,payload,state.directory);const backup=await installTransaction(state.directory,built);await folderCheck(state.directory);endProgress(true,"Yama kuruldu. Oyunu RecompLauncher üzerinden başlatabilirsiniz. Yedek: "+state.backupRoot);}catch(e){endProgress(false,e?.message||String(e));log(e?.stack||String(e));console.error(e);}finally{setBusy(false);}
+ if(!confirm("Seçilen Savage Wind klasörüne yama kurulacak. Mevcut proje modları ve mods.txt yedeklenecek. Devam edilsin mi?"))return;
+ setBusy(true);
+ try{
+  progress(1,"Hazırlanıyor","Kurulum bileşenleri yükleniyor…");
+  const compiler=await getCompiler();
+  const payload=await loadPayload();
+  const built=await buildMods(compiler,payload,state.directory);
+  await installTransaction(state.directory,built);
+  await folderCheck(state.directory);
+  endProgress(true,"Kurulum tamamlandı. Yedek: "+state.backupRoot);
+ }catch(error){
+  endProgress(false,error?.message||String(error));
+  console.error(error);
+ }finally{
+  shutdownCompiler();
+  setBusy(false);
+ }
 }
 async function restore(){
  if(!state.directory||state.running)return;const backup=await latestBackup(state.directory);if(!backup){endProgress(false,"Geri alınabilecek online kurulum yedeği bulunamadı.");return;}
@@ -286,18 +257,10 @@ async function restore(){
  setBusy(true);try{progress(10,"Yedek doğrulanıyor","Yedeklenen dosyaların SHA-256 değerleri kontrol ediliyor…");const dir=await dirAt(state.directory,backup.backupRoot);for(const f of backup.manifest.files){const b=await readBytes(dir,f.path);if(b.length!==f.size||await sha256(b)!==f.sha256)throw new Error("Yedek dosyası doğrulanamadı: "+f.path);}if(backup.manifest.modsTxtExisted&&await sha256(await readBytes(dir,"mods.txt"))!==backup.manifest.modsTxtSha256)throw new Error("mods.txt yedeği doğrulanamadı.");progress(65,"Önceki kurulum geri yükleniyor","Mod klasörleri ve mod listesi geri alınıyor…");await restoreFromBackup(state.directory,backup.backupRoot,backup.manifest);state.backupRoot=null;endProgress(true,"Önceki modlar ve mods.txt geri yüklendi.");await folderCheck(state.directory);}catch(e){endProgress(false,e?.message||String(e));}finally{setBusy(false);}
 }
 ui.choose.addEventListener("click",chooseFolder);
-ui.reconnect.addEventListener("click",async()=>{ui.reconnect.disabled=true;try{await connectRememberedFolder();}catch(error){endProgress(false,error?.message||String(error));}finally{ui.reconnect.disabled=false;}});
-ui.recheck.addEventListener("click",async()=>{if(!state.directory)return;setBusy(true);try{await folderCheck(state.directory);}catch(e){endProgress(false,e.message||String(e));}finally{setBusy(false);}});
-ui.install.addEventListener("click",install);ui.restore.addEventListener("click",restore);
-if(!supported()){ui.notice.hidden=false;ui.choose.disabled=true;ui.reconnect.disabled=true;ui.install.disabled=true;ui.notice.querySelector("p").textContent="Kurulum için güncel masaüstü Chrome veya Edge gerekiyor.";}else restoreRememberedFolder();
-if(!globalThis.botwTrWasm)log("WASM derleyicisi sayfa açılırken başlatılıyor…");
-
-const wasmHostScript=document.createElement("script");
-wasmHostScript.type="module";
-wasmHostScript.src=new URL("../compiler/main.js",import.meta.url).href;
-wasmHostScript.addEventListener("error",()=>{
- const error=new Error("WebAssembly derleyici dosyaları yüklenemedi. Sayfayı yenileyin veya daha sonra tekrar deneyin.");
- globalThis.__botwTrCompilerError=error;
- window.dispatchEvent(new CustomEvent("botwtr-wasm-error",{detail:error}));
-},{once:true});
-document.head.append(wasmHostScript);
+ui.install.addEventListener("click",install);
+ui.restore.addEventListener("click",restore);
+if(!supported()){
+  ui.notice.hidden=false;
+  ui.choose.disabled=true;
+  ui.install.disabled=true;
+}
