@@ -6,10 +6,6 @@
 
 <p align="center"><em>The Legend of Zelda: Breath of the Wild – Savage Wind</em> için hazırlanmış hibrit Türkçe yama.</p>
 
-<p align="center">
-  <a href="https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/BotW-SavageWind-HybridTR-Setup.exe"><strong>Yamayı indir</strong></a>
-</p>
-
 ---
 
 ## Hibrit yama ne işe yarar?
