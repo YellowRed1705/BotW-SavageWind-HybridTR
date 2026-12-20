@@ -1,7 +1,8 @@
 ﻿[CmdletBinding()]
 param(
     [string]$UpdateRepositoryOwner = 'YellowRed1705',
-    [string]$Version = 'v0.1.0-beta.8'
+    [string]$Version = 'v0.1.0-beta.8',
+    [switch]$PreparePayloadOnly
 )
 $ErrorActionPreference = 'Stop'
 $versionMatch = [regex]::Match($Version, '^v?(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)-beta\.(?<beta>\d+)$')
@@ -125,6 +126,11 @@ try {
     if (Test-Path $installerPayload) { Remove-Item $installerPayload -Force }
     Compress-Archive -Path $payloadRoot -DestinationPath $installerPayload -CompressionLevel Optimal
     Write-Host "Kurulum payload'ı hazır: $installerPayload" -ForegroundColor Green
+
+    if ($PreparePayloadOnly) {
+        Write-Host "Online Installer payload hazırlığı tamamlandı; Windows EXE derlemesi atlandı." -ForegroundColor Green
+        return
+    }
 
     # 5) Fetch and verify the upstream BotwTr compiler binary before embedding.
     $dll = Join-Path $vendor 'BotwTr.dll'
