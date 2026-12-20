@@ -115,8 +115,10 @@ jobs:
           name: BotwTr-Installer-Payload
           path: installer/OnlineInstaller/public/payload
 
-      - name: Add installer header image
-        run: cp installer/BrowserUI/public/hybrid-banner.webp installer/OnlineInstaller/public/hybrid-banner.webp
+      - name: Add installer images
+        run: |
+          cp installer/BrowserUI/public/hybrid-banner.webp installer/OnlineInstaller/public/hybrid-banner.webp
+          cp installer/BrowserUI/public/hybrid-emblem.webp installer/OnlineInstaller/public/hybrid-emblem.webp
 
       - name: Build static site
         working-directory: installer/OnlineInstaller
@@ -132,6 +134,7 @@ jobs:
           test -s installer/OnlineInstaller/dist/compiler/main.js
           test -s installer/OnlineInstaller/dist/compiler/_framework/dotnet.js
           test -s installer/OnlineInstaller/dist/hybrid-banner.webp
+          test -s installer/OnlineInstaller/dist/hybrid-emblem.webp
           test -s installer/OnlineInstaller/dist/payload/Installer-Payload.zip
           wasm_files="$(find installer/OnlineInstaller/dist/compiler -type f -name '*.wasm' -print)"
           test -n "$wasm_files"
