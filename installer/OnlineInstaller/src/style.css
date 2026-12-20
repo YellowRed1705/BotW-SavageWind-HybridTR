@@ -6,8 +6,8 @@ button{font:inherit;cursor:pointer}
 button:disabled{cursor:not-allowed;opacity:.45}
 [hidden]{display:none!important}
 #app{width:min(920px,100%);margin:0 auto}
-.hero{width:100%;margin:0 auto;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
-.hero-image{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
+.site-header{display:block;width:100%;margin:0 auto;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
+.site-header-image{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
 main{width:min(540px,100%);margin:12px auto 0}
 .installer-card{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(13,40,43,.98),rgba(8,27,32,.98));box-shadow:0 12px 32px rgba(0,0,0,.16)}
 .brand-copy{text-align:center}
