@@ -418,7 +418,7 @@ internal static class AppVersion
     public static string Current =>
         typeof(BrowserServerProgram).Assembly.GetCustomAttributes(typeof(System.Reflection.AssemblyInformationalVersionAttribute), false)
             .OfType<System.Reflection.AssemblyInformationalVersionAttribute>()
-            .FirstOrDefault()?.InformationalVersion ?? "0.1.0-beta.6-browser.1";
+            .FirstOrDefault()?.InformationalVersion ?? "0.1.0-beta.8-browser.1";
 }
 
 internal static class BrowserPaths

@@ -14,7 +14,7 @@ jobs:
     name: Build, test and publish Windows Beta
     runs-on: windows-latest
     env:
-      RELEASE_VERSION: v0.1.0-beta.7
+      RELEASE_VERSION: v0.1.0-beta.8
       RELEASE_SOURCE_REF: feature/browser-installer-v1
     steps:
       - name: Check out source
@@ -136,7 +136,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: powershell
         run: |
-          gh release create "$env:RELEASE_VERSION" "./installer/dist/BotW-SavageWind-HybridTR-Setup.exe" "./installer/dist-browser/BotW-SavageWind-HybridTR-Browser.zip" "./installer/dist/SHA256.txt" --repo "$env:GITHUB_REPOSITORY" --title "Savage Wind Hibrit Türkçe Yama $env:RELEASE_VERSION" --notes-file "./docs/RELEASE-NOTES-beta.7.md" --prerelease --target "$env:RELEASE_SOURCE_REF"
+          gh release create "$env:RELEASE_VERSION" "./installer/dist/BotW-SavageWind-HybridTR-Setup.exe" "./installer/dist-browser/BotW-SavageWind-HybridTR-Browser.zip" "./installer/dist/SHA256.txt" --repo "$env:GITHUB_REPOSITORY" --title "Savage Wind Hibrit Türkçe Yama $env:RELEASE_VERSION" --notes-file "./docs/RELEASE-NOTES-beta.8.md" --prerelease --target "$env:RELEASE_SOURCE_REF"
           if ($LASTEXITCODE -ne 0) { throw "GitHub Release creation failed: $LASTEXITCODE" }
       - name: Confirm published assets
         env:
