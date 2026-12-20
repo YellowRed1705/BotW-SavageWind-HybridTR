@@ -110,7 +110,8 @@ function App() {
   }, []);
 
   const checkUpdates = useCallback(async (silent = false) => {
-    setChecking(true);
+    setChecking(true); setOperation(null); setShowLogs(false);
+    if (!silent) setMessage(language === "tr" ? copy.tr.checkingUpdates : copy.en.checkingUpdates);
     try {
       const next = await api<UpdateInfo>("/api/updates/check");
       setUpdate(next);
@@ -120,7 +121,7 @@ function App() {
     } finally {
       setChecking(false);
     }
-  }, []);
+  }, [language]);
 
   useEffect(() => {
     if (!SESSION) { setMessage(copy.tr.startupError); return; }
@@ -139,7 +140,7 @@ function App() {
   };
 
   const detectGames = async () => {
-    setBusy(true); setMessage(t.searching); setCandidates([]);
+    setBusy(true); setOperation(null); setShowLogs(false); setMessage(t.searching); setCandidates([]);
     try {
       const result = await api<{ candidates:string[]; message:string }>("/api/games/detect");
       setCandidates(result.candidates); setMessage(result.message); await refreshStatus();
@@ -149,7 +150,7 @@ function App() {
   };
 
   const selectGame = async (exePath: string) => {
-    setBusy(true); setMessage(t.validating);
+    setBusy(true); setOperation(null); setShowLogs(false); setMessage(t.validating);
     try {
       await api("/api/games/select", { method:"POST", body:JSON.stringify({ exePath }) });
       setCandidates([]); setMessage(t.selected); await refreshStatus();
@@ -159,7 +160,7 @@ function App() {
   };
 
   const browseGame = async () => {
-    setBusy(true); setMessage(t.selecting);
+    setBusy(true); setOperation(null); setShowLogs(false); setMessage(t.selecting);
     try {
       const result = await api<{ cancelled:boolean }>("/api/games/browse", { method:"POST", body:"{}" });
       if (!result.cancelled) { setMessage(t.selected); await refreshStatus(); }
@@ -201,7 +202,7 @@ function App() {
 
   const installUpdate = async () => {
     if (!window.confirm(t.confirmUpdate)) return;
-    setUpdating(true); setMessage(t.updatingApp);
+    setUpdating(true); setOperation(null); setShowLogs(false); setMessage(t.updatingApp);
     try {
       const result = await api<{ message:string }>("/api/updates/install", { method:"POST", body:"{}" });
       setMessage(result.message);
@@ -213,7 +214,7 @@ function App() {
 
   const rollbackApp = async () => {
     if (!window.confirm(t.confirmRollback)) return;
-    setUpdating(true); setMessage(t.updatingApp);
+    setUpdating(true); setOperation(null); setShowLogs(false); setMessage(t.updatingApp);
     try {
       const result = await api<{ message:string }>("/api/updates/rollback", { method:"POST", body:"{}" });
       setMessage(result.message);
@@ -224,6 +225,7 @@ function App() {
   };
 
   const launchGame = async () => {
+    setOperation(null); setShowLogs(false);
     try {
       await api("/api/games/launch", { method:"POST", body:"{}" });
       setMessage(language === "tr" ? "Oyun başlatıldı." : "Game launched.");
@@ -272,8 +274,8 @@ function App() {
           <span className={selectedGame ? "path-value" : "path-value muted"}>{selectedGame ?? t.noGame}</span>
         </div>
         <div className="folder-actions">
-          <button className="button button-secondary" onClick={detectGames} disabled={busy}><ScanIcon />{busy ? t.working : t.detect}</button>
-          <button className="button button-secondary" onClick={browseGame} disabled={busy}><FolderIcon />{t.browse}</button>
+          <button className="button button-secondary" onClick={detectGames} disabled={busy || updating}><ScanIcon />{busy ? t.working : t.detect}</button>
+          <button className="button button-secondary" onClick={browseGame} disabled={busy || updating}><FolderIcon />{t.browse}</button>
           {status?.gameValid && <button className="button button-quiet launch-button" onClick={launchGame} disabled={busy}><PlayIcon />{t.launch}</button>}
         </div>
         {candidates.length > 0 && (
@@ -318,7 +320,7 @@ function App() {
                     ? <strong className="activity-done">{t.done}</strong>
                     : <span className="activity-pulse" aria-hidden="true" />}
               </div>
-              <p className="activity-step">{operation?.message || message || (checking ? t.checkingUpdates : updating ? t.updatingApp : t.working)}</p>
+              <p className="activity-step">{operation?.message || (checking ? t.checkingUpdates : message || (updating ? t.updatingApp : t.working))}</p>
               <div className={"progress-track" + (operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? "" : operation?.success === true ? " is-complete" : " is-indeterminate")}>
                 <span style={operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? { width:operation.progress + "%" } : operation?.success === true ? { width:"100%" } : undefined} />
               </div>
