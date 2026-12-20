@@ -2,48 +2,48 @@
   <a href="https://raw.githubusercontent.com/YellowRed1705/BotW-SavageWind-HybridTR/main/assets/header.webp"><img src="./assets/header.webp" alt="Savage Wind Hibrit Türkçe Yama – Hyrule temalı proje başlığı" width="100%"></a>
 </p>
 
-<table>
-  <tr>
-    <td width="22%" align="center" valign="middle">
-      <img src="./assets/emblem.webp" alt="Savage Wind Hibrit Türkçe Yama amblemi" width="150">
-    </td>
-    <td valign="middle">
-      <h1>Savage Wind Hibrit Türkçe Yama</h1>
-      <p><strong>Türkçe hikâye, İngilizce oyun terminolojisi.</strong></p>
-      <p><em>The Legend of Zelda: Breath of the Wild – Savage Wind</em> için hazırlanmış hibrit Türkçe yama.</p>
-      <p><a href="https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/BotW-SavageWind-HybridTR-Setup.exe"><strong>Kurulum dosyasını indir</strong></a> &nbsp;·&nbsp; <a href="https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases">Tüm sürümler</a></p>
-    </td>
-  </tr>
-</table>
+<h2 align="center">Türkçe hikâye, İngilizce oyun terminolojisi.</h2>
+
+<p align="center"><em>The Legend of Zelda: Breath of the Wild – Savage Wind</em> için hazırlanmış hibrit Türkçe yama.</p>
+
+<p align="center">
+  <a href="https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/BotW-SavageWind-HybridTR-Setup.exe"><strong>Yamayı indir</strong></a>
+</p>
 
 ---
 
-## Yama nasıl çalışıyor?
+## Hibrit yama ne işe yarar?
 
-Hikâye ve diyaloglar Türkçe kalır. Silah, eşya, yetenek, karakter, bölge adları ve oyunun yerleşik terimleri İngilizce kullanılır. Amaç, hikâyeyi Türkçe takip ederken oyunun dünyasında alışılmış İngilizce terimlerle devam edebilmektir.
+Hikâye ve diyalogları Türkçe takip ederken oyunun kendi terminolojisini korumanı sağlar. Silah, eşya, yetenek, karakter ve bölge adları gibi yerleşik oyun terimleri İngilizce kalır. Böylece hikâyeyi Türkçe deneyimlerken oyunun dünyasında alışık olduğun İngilizce terimleri kullanmaya devam edersin.
 
-## Kimler için?
+## Kimin için?
 
-Bu yama herkese hitap etmeyebilir. Hikâyeyi ve diyalogları Türkçe oynamak isteyen, ancak silah, eşya, karakter, bölge ve diğer oyun terimlerini İngilizce görmeyi tercih eden oyuncular için hazırlandı.
+Bu yama herkese hitap etmez. Hikâye ve diyalogları Türkçe deneyimlerken silah, eşya, yetenek, karakter ve bölge adları gibi oyun terimlerini alışık oldukları İngilizce karşılıklarıyla görmeyi tercih eden oyuncular için hazırlandı.
 
 ## Çeviri örnekleri
 
-| Orijinal çeviri | Hibrit çeviri |
-|---|---|
-| Usta Kılıç | **Master Sword** |
-| Yıldırım Miğferi | **Thunder Helm** |
-| Sheikah Tableti | **Sheikah Slate** |
-| Ruh Küresi | **Spirit Orb** |
-| Mipha'nın Lütfu | **Mipha's Grace** |
-| Leydi Riju | **Lady Riju** |
-| Hyrule Kalesi | **Hyrule Castle** |
-| Tapınak | **Shrine** |
-| Bir İlahi Canavar kadar kudretli bir varlığı dizginleyebilecek gücün olduğunu mu sanıyorsun? | Bir **Divine Beast** kadar kudretli bir varlığı dizginleyebilecek gücün olduğunu mu sanıyorsun? |
-| Devasa bir kum fırtınasına bürünmüş, yaklaşmaya cüret eden herkese yıldırım yağdıran İlahi Canavar Vah Naboris. | Devasa bir kum fırtınasına bürünmüş, yaklaşmaya cüret eden herkese yıldırım yağdıran **Divine Beast Vah Naboris.** |
+<table width="100%" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr>
+      <th align="left" width="50%">Orijinal çeviri</th>
+      <th align="left" width="50%">Hibrit çeviri</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Usta Kılıç</td><td><strong>Master Sword</strong></td></tr>
+    <tr><td>Yıldırım Miğferi</td><td><strong>Thunder Helm</strong></td></tr>
+    <tr><td>Sheikah Tableti</td><td><strong>Sheikah Slate</strong></td></tr>
+    <tr><td>Ruh Küresi</td><td><strong>Spirit Orb</strong></td></tr>
+    <tr><td>Mipha'nın Lütfu</td><td><strong>Mipha's Grace</strong></td></tr>
+    <tr><td>Leydi Riju</td><td><strong>Lady Riju</strong></td></tr>
+    <tr><td>Hyrule Kalesi</td><td><strong>Hyrule Castle</strong></td></tr>
+    <tr><td>Tapınak</td><td><strong>Shrine</strong></td></tr>
+    <tr><td>Bir İlahi Canavar kadar kudretli bir varlığı dizginleyebilecek gücün olduğunu mu sanıyorsun?</td><td>Bir <strong>Divine Beast</strong> kadar kudretli bir varlığı dizginleyebilecek gücün olduğunu mu sanıyorsun?</td></tr>
+    <tr><td>Devasa bir kum fırtınasına bürünmüş, yaklaşmaya cüret eden herkese yıldırım yağdıran İlahi Canavar Vah Naboris.</td><td>Devasa bir kum fırtınasına bürünmüş, yaklaşmaya cüret eden herkese yıldırım yağdıran <strong>Divine Beast Vah Naboris.</strong></td></tr>
+  </tbody>
+</table>
 
 ## Oyundan görüntüler
-
-<p><sub>Her görsel, tıklandığında özgün 2048 × 1152 WebP dosyası olarak açılır. Galeri görselleri yeniden boyutlandırılmamış veya yeniden sıkıştırılmamıştır.</sub></p>
 
 <table>
   <tr><td width="50%" valign="top">
@@ -77,14 +77,6 @@ Bu yama herkese hitap etmeyebilir. Hikâyeyi ve diyalogları Türkçe oynamak is
   <tr><td colspan="2" align="center" valign="top"><a href="https://raw.githubusercontent.com/YellowRed1705/BotW-SavageWind-HybridTR/main/docs/release-images/09-key-items.webp"><img src="./docs/release-images/09-key-items.webp" alt="Önemli eşyalar envanteri" width="49%"></a><p align="center"><strong>Önemli Eşyalar</strong></p></td></tr>
 </table>
 
-## Kurulum
-
-1. <a href="https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases/download/v0.1.0-beta.6/BotW-SavageWind-HybridTR-Setup.exe">Güncel kurulum dosyasını</a> indir.
-2. Kurulum uygulamasını çalıştır ve ekrandaki adımları izle.
-3. Kurulum sırasında **Hybrid Turkish**, **Original Turkish** veya **English** profilini seç.
-
-Şu an yalnızca **Windows – Savage Wind Standalone** sürümü destekleniyor. Kurulum, oyunun bilgisayarındaki dosyalarını kullanır; oyun dosyaları dağıtıma dahil değildir.
-
 ## Teşekkür
 
 Bu çalışma, **Yusuf Talha Alişan'ın** hazırladığı orijinal Türkçe yama üzerine kurulu. Çevirinin asıl sahibi ve büyük emeğin sahibi kendisi. Değerli çalışması için içtenlikle teşekkür ederim.
@@ -92,3 +84,7 @@ Bu çalışma, **Yusuf Talha Alişan'ın** hazırladığı orijinal Türkçe yam
 Hibrit düzenleme ilk olarak oyunu kendi tercih ettiğim şekilde oynayabilmek için hazırladığım kişisel bir çalışma olarak başladı. Orijinal yama yapımcısıyla görüştükten ve ayrı bir fork olarak paylaşabileceğime dair onay aldıktan sonra projeyi geliştirmeye devam ettim.
 
 Hibrit metin düzenlemelerinde yapay zekâ desteğinden, kurulum ve yardımcı araçları geliştirirken ise vibe coding yönteminden yararlandım.
+
+<p align="center">
+  <img src="./assets/emblem.webp" alt="Savage Wind Hibrit Türkçe Yama amblemi" width="130">
+</p>
