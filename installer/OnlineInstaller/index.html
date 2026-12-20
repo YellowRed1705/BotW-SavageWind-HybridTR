@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071c22">
+  <meta name="description" content="Savage Wind Hibrit Türkçe Yama çevrimiçi kurulum aracı. Dosyalar doğrudan bilgisayarınızda işlenir.">
+  <title>Savage Wind · Hibrit Türkçe Yama</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="hero">
+      <img class="hero-image" src="./hybrid-banner.webp" alt="Savage Wind Hibrit Türkçe Yama">
+      <div class="hero-shade"></div>
+      <div class="hero-tools"><span class="version">ONLINE BETA</span></div>
+      <div class="hero-copy">
+        <span class="eyebrow">THE LEGEND OF ZELDA · BREATH OF THE WILD · SAVAGE WIND</span>
+        <h1>Hibrit Türkçe Yama</h1>
+        <p>Tek bağlantı. Güvenli kurulum. İndirme yok.</p>
+      </div>
+    </header>
+    <main>
+      <section class="notice" id="browser-notice" hidden>
+        <span class="notice-icon">!</span>
+        <div><strong>Desteklenen tarayıcı gerekli</strong><p>Çevrimiçi kurulum için güncel masaüstü Google Chrome veya Microsoft Edge kullanın. Site HTTPS üzerinden açılmalıdır.</p></div>
+      </section>
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-heading">
+            <div><span class="step">01 · OYUN</span><h2>Oyun klasörü</h2></div>
+            <span class="status" id="game-status">Seçilmedi</span>
+          </div>
+          <p class="muted">savagewind.exe dosyasının bulunduğu ana klasörü seçin. Bilgisayarınız otomatik taranmaz.</p>
+          <div class="folder-display"><span class="folder-icon">▰</span><span id="folder-name">Henüz klasör seçilmedi</span></div>
+          <div class="action-row">
+            <button class="secondary-button" id="choose-folder">📁 Oyun klasörünü seç</button>
+            <button class="ghost-button" id="recheck-folder" disabled>Yeniden kontrol et</button>
+          </div>
+          <div class="check-list" id="game-checks">
+            <div class="check-item pending"><span></span><span>savagewind.exe</span><small>Bekleniyor</small></div>
+            <div class="check-item pending"><span></span><span>extracted/exefs/main</span><small>Bekleniyor</small></div>
+            <div class="check-item pending"><span></span><span>Bootup_EUen.pack</span><small>Bekleniyor</small></div>
+            <div class="check-item pending"><span></span><span>ResourceSizeTable</span><small>Bekleniyor</small></div>
+          </div>
+        </article>
+        <article class="panel install-panel">
+          <div class="panel-heading">
+            <div><span class="step">02 · KURULUM</span><h2>Hibrit yamayı kur</h2></div>
+            <span class="secure-tag">⌑ YEREL İŞLEM</span>
+          </div>
+          <p class="muted">Derleyici ve çeviri kaynakları çevrimiçi yüklenir. Oyun paketleri ve yedekler bilgisayarınızdan çıkmaz.</p>
+          <div class="install-summary">
+            <div><span>Çeviri katmanı</span><strong>Türkçe hikâye + İngilizce terimler</strong></div>
+            <div><span>Yedekleme</span><strong>SHA-256 doğrulamalı</strong></div>
+            <div><span>Geri alma</span><strong>Önceki dosyaları geri yükle</strong></div>
+          </div>
+          <button class="primary-button" id="install" disabled>◈ &nbsp; YAMAYI KUR</button>
+          <p class="micro-note">Mevcut modlar ve mods.txt önce ayrı bir yedek klasörüne kopyalanır.</p>
+          <button class="restore-button" id="restore" disabled>↶ &nbsp; Önceki kurulumu geri al</button>
+        </article>
+      </section>
+      <section class="progress-panel" id="progress-panel" hidden aria-live="polite">
+        <div class="progress-top">
+          <div><span class="step">İŞLEM DURUMU</span><h2 id="progress-title">Hazırlanıyor</h2></div>
+          <strong id="progress-percent">0%</strong>
+        </div>
+        <p id="progress-message">Başlatılıyor…</p>
+        <div class="progress-track" role="progressbar" aria-label="İlerleme" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
+        <details class="logs"><summary>İşlem ayrıntıları</summary><pre id="log-output"></pre></details>
+      </section>
+      <section class="bottom-note">
+        <div class="note-card"><span class="note-symbol">◉</span><div><strong>Gizlilik</strong><p>Oyun paketleri, modlar ve kişisel dosyalarınız GitHub'a yüklenmez. İşlem seçtiğiniz klasörde yapılır.</p></div></div>
+        <div class="note-card"><span class="note-symbol">⚙</span><div><strong>Önemli not</strong><p>Tarayıcı Windows kayıt defterini değiştiremez veya oyunu başlatamaz. Menü dilini RecompLauncher'dan ayarlayın ve oyunu oradan açın.</p></div></div>
+      </section>
+      <footer><span>Orijinal Türkçe çeviri: Yusuf Talha Alişan.</span><span>HYBRIDTR · ONLINE INSTALLER</span></footer>
+    </main>
+  </div>
+  <script type="module" src="./compiler/main.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
