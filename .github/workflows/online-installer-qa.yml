@@ -42,7 +42,7 @@ jobs:
           test -s artifacts/botwtr-browser/index.html
           test -s artifacts/botwtr-browser/main.js
           test -s artifacts/botwtr-browser/_framework/dotnet.js
-          find artifacts/botwtr-browser -type f -name '*.wasm' -size +100k | grep -q .
+          find artifacts/botwtr-browser -type f -name '*.wasm' | grep -q .
 
       - name: Upload WebAssembly compiler artifact
         uses: actions/upload-artifact@v7

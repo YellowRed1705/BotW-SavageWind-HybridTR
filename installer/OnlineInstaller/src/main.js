@@ -177,7 +177,7 @@ async function installTransaction(game,built){
 async function install(){
  if(!state.directory||!state.checks?.valid||state.running)return;
  if(!confirm("Seçilen Savage Wind klasörüne iki mod kurulacak. Mevcut proje modları ve mods.txt yedeklenecek. Devam edilsin mi?"))return;
- setBusy(true);state.log=[];try{progress(1,"Derleyici hazırlanıyor","BotwTr WebAssembly yükleniyor…");const compiler=await getCompiler();const payload=await loadPayload();const built=await buildMods(compiler,payload,state.directory);const backup=await installTransaction(state.directory,built);endProgress(true,"Yama kuruldu. Oyunu RecompLauncher üzerinden başlatabilirsiniz. Yedek: "+backup);await folderCheck(state.directory);}catch(e){endProgress(false,e?.message||String(e));log(e?.stack||String(e));console.error(e);}finally{setBusy(false);}
+ setBusy(true);state.log=[];try{progress(1,"Derleyici hazırlanıyor","BotwTr WebAssembly yükleniyor…");const compiler=await getCompiler();const payload=await loadPayload();const built=await buildMods(compiler,payload,state.directory);const backup=await installTransaction(state.directory,built);await folderCheck(state.directory);endProgress(true,"Yama kuruldu. Oyunu RecompLauncher üzerinden başlatabilirsiniz. Yedek: "+state.backupRoot);}catch(e){endProgress(false,e?.message||String(e));log(e?.stack||String(e));console.error(e);}finally{setBusy(false);}
 }
 async function restore(){
  if(!state.directory||state.running)return;const backup=await latestBackup(state.directory);if(!backup){endProgress(false,"Geri alınabilecek online kurulum yedeği bulunamadı.");return;}
