@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: online-installer-wasm-\${{ github.ref }}
+  group: online-installer-wasm-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -39,15 +39,22 @@ jobs:
       - name: Verify compiler host and WebAssembly outputs
         shell: bash
         run: |
+          set -euo pipefail
           test -s artifacts/botwtr-browser/index.html
           test -s artifacts/botwtr-browser/main.js
           test -s artifacts/botwtr-browser/_framework/dotnet.js
-          find artifacts/botwtr-browser -type f -name '*.wasm' | grep -q .
+          wasm_files="$(find artifacts/botwtr-browser -type f -name '*.wasm' -print)"
+          test -n "$wasm_files"
+          echo "WebAssembly modules:"
+          printf '%s\n' "$wasm_files"
+          echo "Published compiler files:"
+          find artifacts/botwtr-browser -type f -printf '%P (%s bytes)\n' | sort
 
       - name: Upload WebAssembly compiler artifact
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: BotwTr-WebAssembly-Compiler
           path: artifacts/botwtr-browser
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 14

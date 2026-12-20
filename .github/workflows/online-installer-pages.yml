@@ -10,6 +10,7 @@ on:
       - "araclar/BotwTr.Browser/**"
       - "installer/Build/Build-Windows.ps1"
       - "installer/OnlineInstaller/**"
+      - "installer/BrowserUI/public/hybrid-banner.webp"
       - ".github/workflows/online-installer-pages.yml"
   workflow_dispatch:
 
@@ -19,7 +20,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: online-installer-pages-\${{ github.ref }}
+  group: online-installer-pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -39,8 +40,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: npm
-          cache-dependency-path: installer/OnlineInstaller/package.json
 
       - name: Install .NET browser WebAssembly tools
         shell: powershell
@@ -63,6 +62,8 @@ jobs:
           if (-not (Test-Path artifacts/compiler/_framework/dotnet.js)) { throw "WebAssembly runtime missing." }
           $wasm = @(Get-ChildItem artifacts/compiler -Recurse -File -Filter "*.wasm")
           if ($wasm.Count -eq 0) { throw "No WebAssembly runtime or compiler module was emitted." }
+          Write-Host "Published WebAssembly modules:"
+          $wasm | ForEach-Object { Write-Host $_.FullName }
 
       - name: Build signed-source installer payload only
         shell: powershell
@@ -81,6 +82,7 @@ jobs:
           $public = Join-Path $PWD "public"
           New-Item -ItemType Directory -Force -Path (Join-Path $public "compiler"), (Join-Path $public "payload") | Out-Null
           Copy-Item -Path (Join-Path $PWD "..\..\artifacts\compiler\*") -Destination (Join-Path $public "compiler") -Recurse -Force
+          Copy-Item -LiteralPath (Join-Path $PWD "..\BrowserUI\public\hybrid-banner.webp") -Destination (Join-Path $public "hybrid-banner.webp") -Force
           Copy-Item -LiteralPath (Join-Path $PWD "..\Payload\Installer-Payload.zip") -Destination (Join-Path $public "payload\Installer-Payload.zip") -Force
           npm install --no-audit --no-fund
           if ($LASTEXITCODE -ne 0) { throw "npm install failed." }
@@ -88,9 +90,11 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Online installer site build failed." }
           if (-not (Test-Path (Join-Path $PWD "dist\index.html"))) { throw "Pages index file missing." }
           if (-not (Test-Path (Join-Path $PWD "dist\compiler\main.js"))) { throw "WASM compiler entry missing from Pages output." }
+          if (-not (Test-Path (Join-Path $PWD "dist\compiler\_framework\dotnet.js"))) { throw "WASM runtime missing from Pages output." }
+          if (-not (Test-Path (Join-Path $PWD "dist\hybrid-banner.webp"))) { throw "Online installer header image missing." }
           if (-not (Test-Path (Join-Path $PWD "dist\payload\Installer-Payload.zip"))) { throw "Installer payload missing from Pages output." }
-          $banner = Join-Path $PWD "dist\hybrid-banner.webp"
-          if (-not (Test-Path $banner)) { Write-Warning "Header image not found in online site; CSS fallback remains visible." }
+          $wasm = @(Get-ChildItem (Join-Path $PWD "dist\compiler") -Recurse -File -Filter "*.wasm")
+          if ($wasm.Count -eq 0) { throw "WebAssembly module missing from Pages output." }
           New-Item -ItemType File -Force -Path (Join-Path $PWD "dist\.nojekyll") | Out-Null
 
       - name: Upload GitHub Pages artifact
@@ -105,7 +109,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: \${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
