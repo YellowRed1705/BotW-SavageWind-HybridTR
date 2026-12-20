@@ -17,7 +17,7 @@ function progress(value,title,message){
   log(message);
 }
 function endProgress(success,message){progress(success?100:(Number.parseInt(ui.progressPercent.textContent,10)||0),success?"Tamamlandı":"İşlem durduruldu",message);}
-function setBusy(value){state.running=value;ui.choose.disabled=value;ui.reconnect.disabled=value||!state.savedDirectory;ui.recheck.disabled=value||!state.directory;ui.install.disabled=value||!state.checks?.valid;ui.restore.disabled=value||!state.directory||!state.backupRoot;}
+function setBusy(value){state.running=value;ui.choose.disabled=value;ui.reconnect.disabled=value||(!state.savedDirectory&&!state.searchRoot);ui.recheck.disabled=value||!state.directory;ui.install.disabled=value||!state.checks?.valid;ui.restore.disabled=value||!state.directory||!state.backupRoot;}
 function supported(){return window.isSecureContext&&typeof window.showDirectoryPicker==="function"&&!!crypto?.subtle?.digest;}
 const HANDLE_DB="savage-wind-hybridtr";
 function openHandleDb(){return new Promise((resolve,reject)=>{const req=indexedDB.open(HANDLE_DB,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains("handles"))req.result.createObjectStore("handles");};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error("Klasör bilgisi kaydedilemedi."));});}
@@ -82,6 +82,8 @@ async function folderCheck(root,knownChecks=null){
 const SKIP_DIRS=new Set(["$recycle.bin","system volume information","windows","recovery","programdata","appdata","windowsapps","config.msi","perflogs","node_modules",".git","system32","winsxs"]);
 const PRIORITY_DIRS=["savage wind","savagewind","games","steam library","steamlibrary","xboxgames","gog games","epic games","ubisoft game launcher","recomp","emulators","steamapps","common"];
 async function findGameFolder(searchRoot){
+ setBusy(true);
+ try{
  state.searchRoot=searchRoot;state.directory=null;state.checks=null;state.backupRoot=null;
  ui.install.disabled=true;ui.restore.hidden=true;ui.checks.hidden=true;
  ui.folder.textContent=(searchRoot.name||"Seçilen konum")+" içinde aranıyor…";
@@ -129,6 +131,7 @@ async function findGameFolder(searchRoot){
  ui.reconnect.hidden=false;ui.reconnect.disabled=false;
  endProgress(false,scanned>=maxDirectories?"Arama sınırına ulaşıldı. Daha dar bir oyun kütüphanesinde tekrar ara.":"Bu konumda Savage Wind bulunamadı. Başka bir disk veya oyun kütüphanesi seç.");
  return null;
+ }finally{setBusy(false);}
 }
 async function chooseFolder(){
  if(!supported())return;
