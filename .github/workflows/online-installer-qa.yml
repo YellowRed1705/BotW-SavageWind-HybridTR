@@ -1,0 +1,53 @@
+name: Online Installer WASM QA
+
+on:
+  push:
+    branches: [ feature/online-installer-wasm ]
+  pull_request:
+    branches: [ feature/browser-installer-v1 ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: online-installer-wasm-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  wasm-compiler:
+    name: Build portable BotwTr WebAssembly compiler
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install browser WebAssembly build tools
+        run: dotnet workload install wasm-tools
+
+      - name: Run existing BotwTr regression tests
+        run: dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --configuration Release --verbosity normal
+
+      - name: Publish browser WebAssembly compiler
+        run: dotnet publish araclar/BotwTr.Browser/BotwTr.Browser.csproj --configuration Release --output artifacts/botwtr-browser
+
+      - name: Verify compiler host and WebAssembly outputs
+        shell: bash
+        run: |
+          test -s artifacts/botwtr-browser/index.html
+          test -s artifacts/botwtr-browser/main.js
+          test -s artifacts/botwtr-browser/_framework/dotnet.js
+          find artifacts/botwtr-browser -type f -name '*.wasm' -size +100k | grep -q .
+
+      - name: Upload WebAssembly compiler artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: BotwTr-WebAssembly-Compiler
+          path: artifacts/botwtr-browser
+          if-no-files-found: error
+          retention-days: 14
