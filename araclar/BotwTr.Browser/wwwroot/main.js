@@ -1,9 +1,10 @@
 import { dotnet } from "./_framework/dotnet.js";
 
-const { getAssemblyExports, getConfig, runMain } = await dotnet
+const runtime = await dotnet
   .withDiagnosticTracing(false)
   .create();
 
+const { getAssemblyExports, getConfig, runMain } = runtime;
 const config = getConfig();
 const assembly = await getAssemblyExports(config.mainAssemblyName);
 
@@ -22,9 +23,14 @@ function findCompilerExports(value, seen = new Set()) {
 }
 
 const compiler = findCompilerExports(assembly);
-if (!compiler) throw new Error("BotwTr WebAssembly exports were not found in the loaded assembly.");
+if (!compiler) {
+  runtime.exit(1, new Error("BotwTr WebAssembly exports were not found."));
+  throw new Error("BotwTr WebAssembly exports were not found in the loaded assembly.");
+}
+
+await runMain();
 globalThis.botwTrWasm = compiler;
+globalThis.botwTrWasmExit = (code = 0) => runtime.exit(code);
 globalThis.dispatchEvent(new CustomEvent("botwtr-wasm-ready", {
   detail: { version: compiler.GetVersion() }
 }));
-await runMain();
