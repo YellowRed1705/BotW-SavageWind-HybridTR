@@ -1,0 +1,195 @@
+name: Browser Installer QA
+on:
+  push:
+    branches: [ feature/browser-installer-v1 ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: browser-installer-qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser-installer:
+    name: Browser UI, C# backend and Windows package
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare verified installer payload and compiler
+        shell: powershell
+        run: |
+          & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.7
+          if ($LASTEXITCODE -ne 0) { throw "Payload preparation failed: $LASTEXITCODE" }
+      - name: Build browser frontend
+        shell: powershell
+        working-directory: installer/BrowserUI
+        run: |
+          npm install --no-audit --no-fund
+          if ($LASTEXITCODE -ne 0) { throw "npm install failed." }
+          npm run build
+          if ($LASTEXITCODE -ne 0) { throw "Browser UI build failed." }
+      - name: Run installer engine regression tests
+        shell: powershell
+        run: |
+          dotnet test installer/Tests/BotW.SavageWind.HybridTR.Setup.Tests.csproj --configuration Release --verbosity normal
+          if ($LASTEXITCODE -ne 0) { throw "Installer regression tests failed." }
+      - name: Publish self-contained browser backend
+        shell: powershell
+        run: |
+          dotnet publish installer/Browser.Server/HybridTR.Server.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:PublishTrimmed=false -p:InformationalVersion=0.1.0-beta.7-browser.1 --output installer/dist-browser/HybridTR
+          if ($LASTEXITCODE -ne 0) { throw "Browser backend publish failed." }
+      - name: Assemble clean two-item package
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          $dist = Join-Path $PWD "installer\dist-browser"
+          $package = Join-Path $dist "package"
+          $app = Join-Path $package "HybridTR"
+          New-Item -ItemType Directory -Force -Path $app | Out-Null
+          Copy-Item -Path (Join-Path $dist "HybridTR\*") -Destination $app -Recurse -Force
+          $launchers = @(Get-ChildItem -LiteralPath $PWD -File -Filter "00*.bat")
+          if ($launchers.Count -ne 1) { throw "Expected exactly one root BAT launcher." }
+          Copy-Item -LiteralPath $launchers[0].FullName -Destination $package
+          Copy-Item -LiteralPath "installer\README_BROWSER_TR.txt" -Destination (Join-Path $app "README_TR.txt")
+          $version = [ordered]@{
+            version = "0.1.0-beta.7-browser.1"
+            channel = "beta"
+            build = "${{ github.run_number }}"
+            commit = "${{ github.sha }}"
+          }
+          $version | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $app "Version.json") -Encoding UTF8
+          if (-not (Test-Path -LiteralPath (Join-Path $app "HybridTR.Server.exe") -PathType Leaf)) { throw "Server EXE missing." }
+          if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\index.html") -PathType Leaf)) { throw "Browser UI missing." }
+          if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\hybrid-banner.webp") -PathType Leaf)) { throw "HybridTR header banner missing." }
+          if (-not (Test-Path -LiteralPath (Join-Path $app "Updater\Apply-Browser-Update.ps1") -PathType Leaf)) { throw "Self-update helper missing." }
+          $items = @(Get-ChildItem -LiteralPath $package -Force)
+          $batchFiles = @($items | Where-Object { -not $_.PSIsContainer -and $_.Extension -ieq ".bat" })
+          $appFolders = @($items | Where-Object { $_.PSIsContainer -and $_.Name -eq "HybridTR" })
+          if ($items.Count -ne 2 -or $batchFiles.Count -ne 1 -or $appFolders.Count -ne 1) { throw "Package root must contain only one BAT launcher and the HybridTR folder." }
+          $zip = Join-Path $dist "BotW-SavageWind-HybridTR-Browser.zip"
+          if (Test-Path $zip) { Remove-Item $zip -Force }
+          Add-Type -AssemblyName System.IO.Compression
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $archive = [System.IO.Compression.ZipFile]::Open($zip, [System.IO.Compression.ZipArchiveMode]::Create)
+          try {
+            foreach ($file in Get-ChildItem -LiteralPath $package -File -Recurse) {
+              $relative = $file.FullName.Substring($package.Length).TrimStart([char[]]@('\', '/')).Replace('\', '/')
+              [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $file.FullName, $relative, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+            }
+          }
+          finally { $archive.Dispose() }
+
+          $verify = Join-Path $dist "verify-extraction"
+          Expand-Archive -LiteralPath $zip -DestinationPath $verify -Force
+          $verifiedItems = @(Get-ChildItem -LiteralPath $verify -Force)
+          $verifiedBats = @($verifiedItems | Where-Object { -not $_.PSIsContainer -and $_.Name -like "00*.bat" })
+          $verifiedApps = @($verifiedItems | Where-Object { $_.PSIsContainer -and $_.Name -eq "HybridTR" })
+          $verifyApp = Join-Path $verify "HybridTR"
+          if ($verifiedItems.Count -ne 2 -or $verifiedBats.Count -ne 1 -or $verifiedApps.Count -ne 1 -or
+              -not (Test-Path -LiteralPath (Join-Path $verifyApp "HybridTR.Server.exe") -PathType Leaf) -or
+              -not (Test-Path -LiteralPath (Join-Path (Join-Path $verifyApp "wwwroot") "index.html") -PathType Leaf)) {
+            throw "ZIP extraction did not produce the expected BAT + HybridTR root layout."
+          }
+          Remove-Item -LiteralPath $verify -Recurse -Force
+
+          $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          Set-Content -LiteralPath (Join-Path $dist "SHA256.txt") -Value ($hash + "  BotW-SavageWind-HybridTR-Browser.zip") -Encoding ASCII
+          Write-Host "Package: $zip"
+          Write-Host "SHA256: $hash"
+      - name: Smoke-test local browser server
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          $app = Join-Path $PWD "installer\dist-browser\package\HybridTR"
+          $serverExe = Join-Path $app "HybridTR.Server.exe"
+          $sessionFile = Join-Path $env:LOCALAPPDATA "BotW-SavageWind-HybridTR\Browser\server-session.json"
+          if (Test-Path -LiteralPath $sessionFile) { Remove-Item -LiteralPath $sessionFile -Force }
+
+          $process = Start-Process -FilePath $serverExe -ArgumentList @("--no-browser") -WorkingDirectory $app -PassThru
+          try {
+            $session = $null
+            for ($attempt = 0; $attempt -lt 30; $attempt++) {
+              $process.Refresh()
+              if ($process.HasExited) { throw "Browser server exited before becoming ready." }
+              if (Test-Path -LiteralPath $sessionFile) {
+                try {
+                  $candidate = Get-Content -LiteralPath $sessionFile -Raw | ConvertFrom-Json
+                  if ($candidate.pid -eq $process.Id) { $session = $candidate; break }
+                } catch { }
+              }
+              Start-Sleep -Seconds 1
+            }
+            if ($null -eq $session) { throw "Browser server did not publish its local session." }
+
+            $launchUri = [Uri]$session.url
+            $baseUrl = $launchUri.GetLeftPart([System.UriPartial]::Authority)
+            $tokenMatch = [regex]::Match($launchUri.Query, '[?&]session=([^&]+)')
+            if (-not $tokenMatch.Success) { throw "Local session token is missing from the launch URL." }
+            $token = [Uri]::UnescapeDataString($tokenMatch.Groups[1].Value)
+
+            $health = Invoke-WebRequest -Uri ($baseUrl + "/api/health") -UseBasicParsing
+            if ($health.StatusCode -ne 200) { throw "Health endpoint did not return HTTP 200." }
+
+            $page = Invoke-WebRequest -Uri ($baseUrl + "/") -UseBasicParsing
+            if ($page.StatusCode -ne 200 -or $page.Content -notmatch "HybridTR") {
+              throw "Browser UI static files were not served correctly."
+            }
+            $banner = Invoke-WebRequest -Uri ($baseUrl + "/hybrid-banner.webp") -UseBasicParsing
+            if ($banner.StatusCode -ne 200 -or $banner.RawContentLength -lt 5000) {
+              throw "The panoramic header image was not served correctly."
+            }
+
+            try {
+              Invoke-WebRequest -Uri ($baseUrl + "/api/status") -UseBasicParsing | Out-Null
+              throw "Unauthenticated status request was unexpectedly accepted."
+            }
+            catch {
+              if (-not $_.Exception.Response -or [int]$_.Exception.Response.StatusCode -ne 401) { throw }
+            }
+
+            $headers = @{ "X-HybridTR-Session" = $token }
+            $status = Invoke-RestMethod -Uri ($baseUrl + "/api/status") -Headers $headers
+            if ([string]::IsNullOrWhiteSpace([string]$status.version)) { throw "Authenticated status response is incomplete." }
+
+            $detectStart = Invoke-WebRequest -Uri ($baseUrl + "/api/games/detect") -Headers $headers -UseBasicParsing
+            if ($detectStart.StatusCode -ne 202) { throw "Game detection did not start as an asynchronous operation." }
+            $detectOperation = $detectStart.Content | ConvertFrom-Json
+            $detectDone = $false
+            for ($attempt = 0; $attempt -lt 100; $attempt++) {
+              $latest = Invoke-RestMethod -Uri ($baseUrl + "/api/operations/" + $detectOperation.id) -Headers $headers
+              if (-not $latest.running) { $detectDone = $true; break }
+              Start-Sleep -Milliseconds 250
+            }
+            if (-not $detectDone -or $latest.kind -ne "detect" -or $null -eq $latest.data.candidates) {
+              throw "Asynchronous game detection did not return its result payload."
+            }
+
+            Invoke-RestMethod -Uri ($baseUrl + "/api/exit") -Method Post -Headers $headers -ContentType "application/json" -Body "{}" | Out-Null
+            Wait-Process -Id $process.Id -Timeout 15
+            Write-Host "Local server, static UI, session authentication and graceful exit passed."
+          }
+          finally {
+            $process.Refresh()
+            if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force -ErrorAction SilentlyContinue }
+            if (Test-Path -LiteralPath $sessionFile) { Remove-Item -LiteralPath $sessionFile -Force -ErrorAction SilentlyContinue }
+          }
+
+      - name: Upload browser test package
+        uses: actions/upload-artifact@v4
+        with:
+          name: BotW-SavageWind-HybridTR-Browser-Test
+          path: |
+            installer/dist-browser/BotW-SavageWind-HybridTR-Browser.zip
+            installer/dist-browser/SHA256.txt
+          if-no-files-found: error
+          retention-days: 14

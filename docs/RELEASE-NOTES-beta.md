@@ -1,12 +1,16 @@
 # Beta release notes
 
-## v0.1.0-beta.6
+## v0.1.0-beta.7
 
-- Beta 5'te uygulamanın açılışını engelleyebilen Tercihler kartı tablo satırı tanımı düzeltildi: açıklama metni için ikinci satır açıkça ayrıldı.
-- Açılış, Windows Forms UI ve beklenmeyen uygulama hataları artık sessizce kapanmak yerine kullanıcıya hata penceresi gösterir.
-- Tanılama kaydı `%LOCALAPPDATA%\BotW-SavageWind-HybridTR\Logs\startup-errors.log` konumuna yazılır (bu konum kullanılamazsa geçici klasör kullanılır).
-- Beta 5'in SavageWind-only kapsamı, arayüzü, otomatik oyun bulucusu, kurulum ve güncelleme işlevleri korunur.
+- Ana kurulum deneyimi yerel tarayıcı arayüzüne taşındı; mevcut C# kurulum motoru korundu.
+- Ana ekran oyun klasörüne, oyun menü diline ve tek büyük yama kurulum işlemine odaklandı.
+- Geri yükleme, uygulama güncellemesi ve sürüm geri alma seçenekleri Gelişmiş seçenekler altında toplandı.
+- Proje amblemi uygulama üst alanına ve tarayıcı sekmesine eklendi; geniş banner README'de kullanılıyor.
+- Kurulum ilerlemesi gerçek yüzde ve adım metniyle gösterilir. Yüzde bilgisi bulunmayan işlemler sahte ilerleme üretmez.
+- Browser ZIP paketi tek BAT başlatıcısı ve HybridTR klasöründen oluşur.
+- Yerel sunucu yalnızca 127.0.0.1 üzerinde çalışır; oturum anahtarı kullanır.
+- Yayınlama öncesi Windows derlemesi, kurulum motoru testleri, paket kontrolü ve yerel sunucu smoke testi çalıştırılır.
 
-Orijinal Türkçe çeviri için Yusuf Talha Alişan'a emeği için teşekkür ederiz. Bazı oyun terimleri ve özel isimler yapay zekâ desteğiyle İngilizce asıllarına döndürülmüştür.
+Orijinal Türkçe çeviri için Yusuf Talha Alişan'a emeği için teşekkür ederiz. Bazı oyun terimleri ve özel isimlerin İngilizce asıllarına döndürülmesinde yapay zekâ desteğinden yararlanılmıştır.
 
-**Test notu:** Kaynak düzeyindeki açılış hatası giderildi. Gerçek Windows derlemesi ve uygulama açılışı kullanıcı bilgisayarında doğrulanmalıdır.
+**Test notu:** Otomatik CI, gerçek Savage Wind oyun klasöründe yama kurulumu veya oyun içi doğrulama yapmaz. Bu son kontrol kullanıcı bilgisayarında, tercihen oyun klasörünün bir kopyasında yapılmalıdır.

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifier>browser-wasm</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <OutputType>Exe</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <WasmMainJSPath>wwwroot/main.js</WasmMainJSPath>
+    <WasmBuildNative>false</WasmBuildNative>
+    <WasmEnableHotReload>false</WasmEnableHotReload>
+    <AssemblyName>BotwTr.Browser</AssemblyName>
+    <RootNamespace>BotwTr.Browser</RootNamespace>
+    <PublishTrimmed>false</PublishTrimmed>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BotwTr\BotwTr.csproj" AdditionalProperties="OutputType=Library" />
+  </ItemGroup>
+</Project>

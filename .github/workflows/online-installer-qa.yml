@@ -1,0 +1,60 @@
+name: Online Installer WASM QA
+
+on:
+  push:
+    branches: [ feature/online-installer-wasm ]
+  pull_request:
+    branches: [ feature/browser-installer-v1 ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: online-installer-wasm-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  wasm-compiler:
+    name: Build portable BotwTr WebAssembly compiler
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install browser WebAssembly build tools
+        run: dotnet workload install wasm-tools
+
+      - name: Run existing BotwTr regression tests
+        run: dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --configuration Release --verbosity normal
+
+      - name: Publish browser WebAssembly compiler
+        run: dotnet publish araclar/BotwTr.Browser/BotwTr.Browser.csproj --configuration Release --output artifacts/botwtr-browser
+
+      - name: Verify compiler host and WebAssembly outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s artifacts/botwtr-browser/wwwroot/index.html
+          test -s artifacts/botwtr-browser/wwwroot/main.js
+          test -s artifacts/botwtr-browser/wwwroot/_framework/dotnet.js
+          wasm_files="$(find artifacts/botwtr-browser/wwwroot -type f -name '*.wasm' -print)"
+          test -n "$wasm_files"
+          echo "WebAssembly modules:"
+          printf '%s\n' "$wasm_files"
+          echo "Published compiler files:"
+          find artifacts/botwtr-browser -type f -printf '%P (%s bytes)\n' | sort
+
+      - name: Upload WebAssembly compiler artifact
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: BotwTr-WebAssembly-Compiler
+          path: artifacts/botwtr-browser/wwwroot
+          if-no-files-found: warn
+          retention-days: 14
