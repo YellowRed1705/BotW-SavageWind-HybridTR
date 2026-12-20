@@ -13,6 +13,6 @@
     <PublishTrimmed>false</PublishTrimmed>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\BotwTr\BotwTr.csproj" />
+    <ProjectReference Include="..\BotwTr\BotwTr.csproj" AdditionalProperties="OutputType=Library" />
   </ItemGroup>
 </Project>
