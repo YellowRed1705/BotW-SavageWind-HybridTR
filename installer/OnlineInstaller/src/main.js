@@ -39,6 +39,7 @@ async function folderCheck(root){
   ui.status.textContent=state.checks.valid?"✓ Oyun bulundu":"Eksik dosya";ui.status.classList.toggle("invalid",!state.checks.valid);
   const backup=await latestBackup(root);state.backupRoot=backup?.backupRoot??null;
   ui.recheck.disabled=false;ui.restore.disabled=!state.backupRoot||state.running;ui.install.disabled=!state.checks.valid||state.running;
+  if(!state.running)ui.progressPanel.hidden=true;
   log(state.checks.valid?"SavageWind klasörü doğrulandı.":"Gerekli oyun dosyalarından en az biri eksik.");
 }
 async function chooseFolder(){if(!supported())return;try{const handle=await showDirectoryPicker({mode:"readwrite",id:"savage-wind-game-folder"});if(await handle.requestPermission({mode:"readwrite"})!=="granted")throw new Error("Oyun klasörüne yazma izni verilmedi.");await folderCheck(handle);}catch(error){if(error?.name!=="AbortError")endProgress(false,error.message||String(error));}}
