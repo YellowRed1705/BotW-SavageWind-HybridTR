@@ -81,7 +81,7 @@ jobs:
           $ErrorActionPreference = "Stop"
           $public = Join-Path $PWD "public"
           New-Item -ItemType Directory -Force -Path (Join-Path $public "compiler"), (Join-Path $public "payload") | Out-Null
-          Copy-Item -Path (Join-Path $PWD "..\..\artifacts\compiler\*") -Destination (Join-Path $public "compiler") -Recurse -Force
+          Copy-Item -Path (Join-Path $PWD "..\..\artifacts\compiler\wwwroot\*") -Destination (Join-Path $public "compiler") -Recurse -Force
           Copy-Item -LiteralPath (Join-Path $PWD "..\BrowserUI\public\hybrid-banner.webp") -Destination (Join-Path $public "hybrid-banner.webp") -Force
           Copy-Item -LiteralPath (Join-Path $PWD "..\Payload\Installer-Payload.zip") -Destination (Join-Path $public "payload\Installer-Payload.zip") -Force
           npm install --no-audit --no-fund
