@@ -46,11 +46,12 @@ async function chooseFolder(){if(!supported())return;try{const handle=await show
 let compilerPromise;
 function getCompiler(){
  if(globalThis.botwTrWasm)return Promise.resolve(globalThis.botwTrWasm);
+ if(globalThis.__botwTrCompilerError)return Promise.reject(globalThis.__botwTrCompilerError);
  if(!compilerPromise)compilerPromise=new Promise((resolve,reject)=>{
   const ready=()=>{cleanup();resolve(globalThis.botwTrWasm);};
-  const fail=e=>{cleanup();reject(e.error||new Error("WASM derleyicisi başlatılamadı."));};
-  const cleanup=()=>{removeEventListener("botwtr-wasm-ready",ready);removeEventListener("error",fail);};
-  addEventListener("botwtr-wasm-ready",ready,{once:true});addEventListener("error",fail,{once:true});
+  const fail=e=>{cleanup();reject(e.detail||e.error||new Error("WASM derleyicisi başlatılamadı."));};
+  const cleanup=()=>{removeEventListener("botwtr-wasm-ready",ready);removeEventListener("botwtr-wasm-error",fail);};
+  addEventListener("botwtr-wasm-ready",ready,{once:true});addEventListener("botwtr-wasm-error",fail,{once:true});
   setTimeout(()=>{if(!globalThis.botwTrWasm){cleanup();reject(new Error("WASM yükleme zaman aşımına uğradı. Sayfayı yenileyin."));}},60000);
  });
  return compilerPromise;
