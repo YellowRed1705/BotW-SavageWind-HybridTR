@@ -37,8 +37,11 @@ const copy = {
     patchBackupAvailable:"Önceki yama geri alınabilir.", noPatchBackup:"Geri alınabilecek yama yedeği bulunamadı.",
     appBackupAvailable:"Önceki uygulama sürümü yedekli.", noAppBackup:"Geri dönülebilecek uygulama yedeği yok.",
     noUpdate:"Uygulama güncel.", updateAvailable:"Yeni sürüm bulundu",
-    working:"İşlem devam ediyor…", progress:"İlerleme",
-    showDetails:"İşlem kayıtlarını göster", hideDetails:"İşlem kayıtlarını gizle",
+    working:"İşlem devam ediyor…", progress:"İlerleme", operation:"İşlem durumu",
+    installing:"Hibrit yama kuruluyor", restoring:"Önceki yama geri yükleniyor",
+    checkingUpdates:"Güncellemeler kontrol ediliyor", updatingApp:"Uygulama güncelleniyor",
+    done:"Tamamlandı", showDetails:"Ayrıntıları göster", hideDetails:"Ayrıntıları gizle",
+    detecting:"Oyun kurulumları aranıyor…", validating:"Oyun klasörü doğrulanıyor…", selecting:"Oyun klasörü seçiliyor…",
     close:"Kapat",
     confirmInstall:"Hibrit Türkçe yama seçilen oyun klasörüne kurulacak. Mevcut modlar ve ayarlar yedeklenecek. Devam edilsin mi?",
     confirmRestore:"Seçilen oyun klasöründeki mevcut yama geri alınacak. Devam edilsin mi?",
@@ -65,8 +68,11 @@ const copy = {
     patchBackupAvailable:"The previous patch can be restored.", noPatchBackup:"No patch backup is available.",
     appBackupAvailable:"The previous app version is backed up.", noAppBackup:"No previous app version backup is available.",
     noUpdate:"The application is up to date.", updateAvailable:"Update available",
-    working:"Working…", progress:"Progress",
-    showDetails:"Show operation log", hideDetails:"Hide operation log",
+    working:"Working…", progress:"Progress", operation:"Operation status",
+    installing:"Installing the hybrid patch", restoring:"Restoring the previous patch",
+    checkingUpdates:"Checking for updates", updatingApp:"Updating the application",
+    done:"Completed", showDetails:"Show details", hideDetails:"Hide details",
+    detecting:"Searching for game installations…", validating:"Validating game folder…", selecting:"Selecting game folder…",
     close:"Exit",
     confirmInstall:"The Hybrid Turkish patch will be installed in the selected game folder. Existing mods and settings will be backed up. Continue?",
     confirmRestore:"The current patch in the selected game folder will be restored. Continue?",
@@ -143,7 +149,7 @@ function App() {
   };
 
   const selectGame = async (exePath: string) => {
-    setBusy(true);
+    setBusy(true); setMessage(t.validating);
     try {
       await api("/api/games/select", { method:"POST", body:JSON.stringify({ exePath }) });
       setCandidates([]); setMessage(t.selected); await refreshStatus();
@@ -153,7 +159,7 @@ function App() {
   };
 
   const browseGame = async () => {
-    setBusy(true);
+    setBusy(true); setMessage(t.selecting);
     try {
       const result = await api<{ cancelled:boolean }>("/api/games/browse", { method:"POST", body:"{}" });
       if (!result.cancelled) { setMessage(t.selected); await refreshStatus(); }
@@ -164,7 +170,7 @@ function App() {
 
   const runOperation = async (kind: "install" | "restore") => {
     if (!window.confirm(kind === "install" ? t.confirmInstall : t.confirmRestore)) return;
-    setBusy(true); setOperation(null); setMessage(t.working);
+    setBusy(true); setOperation(null); setShowLogs(false); setMessage(kind === "install" ? t.installing : t.restoring);
     try {
       const initial = await api<Operation>("/api/" + kind, {
         method:"POST",
@@ -195,7 +201,7 @@ function App() {
 
   const installUpdate = async () => {
     if (!window.confirm(t.confirmUpdate)) return;
-    setUpdating(true); setMessage(t.working);
+    setUpdating(true); setMessage(t.updatingApp);
     try {
       const result = await api<{ message:string }>("/api/updates/install", { method:"POST", body:"{}" });
       setMessage(result.message);
@@ -207,7 +213,7 @@ function App() {
 
   const rollbackApp = async () => {
     if (!window.confirm(t.confirmRollback)) return;
-    setUpdating(true); setMessage(t.working);
+    setUpdating(true); setMessage(t.updatingApp);
     try {
       const result = await api<{ message:string }>("/api/updates/rollback", { method:"POST", body:"{}" });
       setMessage(result.message);
@@ -238,29 +244,24 @@ function App() {
   return (
     <main className="app-shell">
       <header className="topbar">
-        <a className="brand" href="#" aria-label="HybridTR">
-          <span className="brand-mark">H</span>
-          <span className="brand-copy"><strong>HYBRID<span>TR</span></strong><small>SAVAGE WIND</small></span>
+        <a className="brand" href="#" aria-label="BotW-SavageWind-HybridTR">
+          <img className="brand-emblem" src="/assets/project-emblem.svg" alt="" />
+          <span className="brand-copy">
+            <strong>BotW-SavageWind-HybridTR</strong>
+            <small>The Legend of Zelda: Breath of the Wild Savage Wind Hybrid Türkçe Yama</small>
+          </span>
         </a>
         <div className="topbar-actions">
           <span className="version-pill">{status?.version ?? "BETA"}</span>
-          <div className="language-switch" aria-label="Interface language">
-            <button className={language === "tr" ? "active" : ""} onClick={() => savePreferences("tr", launcherTurkish)}>TR</button>
-            <button className={language === "en" ? "active" : ""} onClick={() => savePreferences("en", launcherTurkish)}>EN</button>
+          <div className="language-switch" role="group" aria-label="Interface language">
+            <button className={language === "tr" ? "active" : ""} onClick={() => savePreferences("tr", launcherTurkish)} aria-label="Türkçe" aria-pressed={language === "tr"} title="Türkçe"><TurkeyFlagIcon /></button>
+            <button className={language === "en" ? "active" : ""} onClick={() => savePreferences("en", launcherTurkish)} aria-label="English" aria-pressed={language === "en"} title="English"><UnitedStatesFlagIcon /></button>
           </div>
           <button className="exit-button" onClick={exitApp} title={t.close}><PowerIcon /></button>
         </div>
       </header>
 
-      <section className="intro">
-        <div className="intro-mark">H</div>
-        <div className="intro-copy">
-          <div className="eyebrow">THE LEGEND OF ZELDA · SAVAGE WIND</div>
-          <h1>{t.title}</h1>
-          <p>{t.subtitle}</p>
-        </div>
-      </section>
-
+      <div className="primary-grid">
       <section className="setup-card">
         <div className="section-heading">
           <div><span className="section-label">01</span><h2>{t.gameFolder}</h2></div>
@@ -285,15 +286,7 @@ function App() {
 
       <section className="install-card">
         <div className="section-heading">
-          <div><span className="section-label">02</span><h2>{language === "tr" ? "Kurulum" : "Installation"}</h2></div>
-          <span className="hybrid-mark">HYBRID</span>
-        </div>
-        <div className="patch-summary">
-          <span className="patch-symbol">✦</span>
-          <div>
-            <strong>{language === "tr" ? "Hibrit Türkçe Yama" : "Hybrid Turkish Patch"}</strong>
-            <p>{language === "tr" ? "Türkçe hikâye, İngilizce oyun terminolojisi." : "Turkish story, English in-game terminology."}</p>
-          </div>
+          <div><h2>{language === "tr" ? "Yama kurulumu" : "Patch installation"}</h2></div>
         </div>
         <div className="menu-language">
           <span>{t.menuLanguage}</span>
@@ -308,19 +301,35 @@ function App() {
         </button>
         <p className="install-hint"><ShieldIcon />{t.installHint}</p>
       </section>
+      </div>
 
-      {(operation || message) && (
-        <section className="activity-card" aria-live="polite">
-          {operation && (
+      {(operation || busy || checking || updating || message) && (
+        <section className={"activity-card" + (operation?.success === true ? " is-success" : operation?.success === false ? " is-failed" : "")} aria-live="polite">
+          {(operation || busy || checking || updating) ? (
             <>
-              <div className="activity-heading"><h2>{t.working}</h2><strong>{operation.progress}%</strong></div>
-              <p>{operation.message || message}</p>
-              <div className="progress-track"><span style={{ width:operation.progress + "%" }} /></div>
-              <button className="log-toggle" onClick={() => setShowLogs(!showLogs)}>{showLogs ? t.hideDetails : t.showDetails}</button>
-              {showLogs && <div className="log-window">{logs.map((line, index) => <div key={index}>{line}</div>)}</div>}
+              <div className="activity-heading">
+                <div>
+                  <span className="activity-kicker">{t.operation}</span>
+                  <h2>{operation ? (operation.kind === "restore" ? t.restoring : t.installing) : checking ? t.checkingUpdates : updating ? t.updatingApp : t.working}</h2>
+                </div>
+                {operation?.kind === "install" && (operation.progress > 0 || operation.success === true)
+                  ? <strong className="activity-percent">{operation.progress}%</strong>
+                  : operation?.success === true
+                    ? <strong className="activity-done">{t.done}</strong>
+                    : <span className="activity-pulse" aria-hidden="true" />}
+              </div>
+              <p className="activity-step">{operation?.message || message || (checking ? t.checkingUpdates : updating ? t.updatingApp : t.working)}</p>
+              <div className={"progress-track" + (operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? "" : operation?.success === true ? " is-complete" : " is-indeterminate")}>
+                <span style={operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? { width:operation.progress + "%" } : operation?.success === true ? { width:"100%" } : undefined} />
+              </div>
+              {operation && logs.length > 0 && (
+                <button className="log-toggle" onClick={() => setShowLogs(!showLogs)} aria-expanded={showLogs}>
+                  {showLogs ? t.hideDetails : t.showDetails}
+                </button>
+              )}
+              {showLogs && operation && <div className="log-window">{logs.map((line, index) => <div key={index}>{line}</div>)}</div>}
             </>
-          )}
-          {message && !operation?.running && <p className="feedback-message">{message}</p>}
+          ) : <p className="feedback-message">{message}</p>}
         </section>
       )}
 
@@ -345,7 +354,7 @@ function App() {
 
       <footer className="footer"><span>{t.credit}</span><span>HYBRIDTR · {status?.version ?? "BETA"}</span></footer>
 
-      {updating && <div className="update-overlay"><Spinner /><strong>{language === "tr" ? "Uygulama güncelleniyor" : "Updating application"}</strong><span>{language === "tr" ? "Mevcut sürüm yedekleniyor. Yeni arayüz birazdan açılacak." : "The current version is being backed up. The new interface will open shortly."}</span></div>}
+
     </main>
   );
 }
@@ -362,5 +371,16 @@ function DownloadIcon() { return <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5
 function HistoryIcon() { return <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8"/><path d="M3 3v5h5m4-1v5l3 2"/></svg>; }
 function PowerIcon() { return <svg viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M5.2 5.2a9.6 9.6 0 1 0 13.6 0"/></svg>; }
 function Spinner() { return <span className="spinner" aria-hidden="true" />; }
+function TurkeyFlagIcon() {
+  return <svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" rx="2" fill="#E30A17"/><circle cx="9.1" cy="8" r="4.25" fill="#fff"/><circle cx="10.35" cy="8" r="3.4" fill="#E30A17"/><path d="m15.1 4.35 1.02 2.48 2.67.2-2.05 1.73.66 2.6-2.3-1.42-2.28 1.42.65-2.6-2.04-1.73 2.67-.2z" fill="#fff"/></svg>;
+}
+function UnitedStatesFlagIcon() {
+  return <svg viewBox="0 0 24 16" aria-hidden="true">
+    <rect width="24" height="16" rx="2" fill="#fff"/>
+    <path fill="#B22234" d="M0 0h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24V16H0"/>
+    <path fill="#3C3B6E" d="M0 0h10.4v8.62H0z"/>
+    <g fill="#fff"><circle cx="1.5" cy="1.3" r=".42"/><circle cx="4" cy="1.3" r=".42"/><circle cx="6.5" cy="1.3" r=".42"/><circle cx="9" cy="1.3" r=".42"/><circle cx="2.75" cy="3.25" r=".42"/><circle cx="5.25" cy="3.25" r=".42"/><circle cx="7.75" cy="3.25" r=".42"/><circle cx="1.5" cy="5.2" r=".42"/><circle cx="4" cy="5.2" r=".42"/><circle cx="6.5" cy="5.2" r=".42"/><circle cx="9" cy="5.2" r=".42"/><circle cx="2.75" cy="7.15" r=".42"/><circle cx="5.25" cy="7.15" r=".42"/><circle cx="7.75" cy="7.15" r=".42"/></g>
+  </svg>;
+}
 
 createRoot(document.getElementById("root")!).render(<React.StrictMode><App /></React.StrictMode>);
