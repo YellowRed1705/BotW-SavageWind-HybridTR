@@ -102,7 +102,12 @@ jobs:
             $status = Invoke-RestMethod ($base + "/api/status") -Headers $headers
             if ([string]::IsNullOrWhiteSpace([string]$status.version)) { throw "Authenticated status response is incomplete." }
             Invoke-RestMethod ($base + "/api/exit") -Method Post -Headers $headers -ContentType "application/json" -Body "{}" | Out-Null
-            Wait-Process -Id $server.Id -Timeout 15
+            $deadline = [DateTime]::UtcNow.AddSeconds(15)
+            do {
+              Start-Sleep -Milliseconds 200
+              $server.Refresh()
+            } while (-not $server.HasExited -and [DateTime]::UtcNow -lt $deadline)
+            if (-not $server.HasExited) { throw "Browser server did not shut down within 15 seconds after /api/exit." }
             Write-Host "Exact ZIP package, browser UI, authentication and graceful shutdown passed."
           }
           finally {
