@@ -264,7 +264,7 @@ function App() {
       <div className="primary-grid">
       <section className="setup-card">
         <div className="section-heading">
-          <div><span className="section-label">01</span><h2>{t.gameFolder}</h2></div>
+          <div><h2>{t.gameFolder}</h2></div>
           {status?.gameValid && <span className="verified"><CheckIcon />{t.verified}</span>}
         </div>
         <div className="game-path">
@@ -310,7 +310,7 @@ function App() {
               <div className="activity-heading">
                 <div>
                   <span className="activity-kicker">{t.operation}</span>
-                  <h2>{operation ? (operation.kind === "restore" ? t.restoring : t.installing) : checking ? t.checkingUpdates : updating ? t.updatingApp : t.working}</h2>
+                  <h2>{operation ? (operation.kind === "restore" ? t.restoring : t.installing) : checking ? t.checkingUpdates : updating ? t.updatingApp : busy ? (message || t.working) : t.working}</h2>
                 </div>
                 {operation?.kind === "install" && (operation.progress > 0 || operation.success === true)
                   ? <strong className="activity-percent">{operation.progress}%</strong>
