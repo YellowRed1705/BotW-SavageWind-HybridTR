@@ -25,9 +25,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: Build static site, WASM compiler and verified source payload
-    runs-on: windows-latest
+  wasm:
+    name: Build and verify browser compiler
+    runs-on: ubuntu-latest
     steps:
       - name: Check out source
         uses: actions/checkout@v7
@@ -37,65 +37,107 @@ jobs:
         with:
           dotnet-version: "10.0.x"
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: "22"
-
-      - name: Install .NET browser WebAssembly tools
-        shell: powershell
-        run: |
-          dotnet workload install wasm-tools
-          if ($LASTEXITCODE -ne 0) { throw "wasm-tools workload install failed." }
+      - name: Install browser WebAssembly build tools
+        run: dotnet workload install wasm-tools
 
       - name: Run BotwTr regression tests
-        shell: powershell
-        run: |
-          dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --configuration Release --verbosity normal
-          if ($LASTEXITCODE -ne 0) { throw "BotwTr tests failed." }
+        run: dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --configuration Release --verbosity normal
 
-      - name: Publish BotwTr browser WebAssembly compiler
-        shell: powershell
-        run: |
-          dotnet publish araclar/BotwTr.Browser/BotwTr.Browser.csproj --configuration Release --output artifacts/compiler
-          if ($LASTEXITCODE -ne 0) { throw "BotwTr WebAssembly publish failed." }
-          if (-not (Test-Path artifacts/compiler/wwwroot/main.js)) { throw "Compiler main.js missing." }
-          if (-not (Test-Path artifacts/compiler/wwwroot/_framework/dotnet.js)) { throw "WebAssembly runtime missing." }
-          $wasm = @(Get-ChildItem artifacts/compiler/wwwroot -Recurse -File -Filter "*.wasm")
-          if ($wasm.Count -eq 0) { throw "No WebAssembly runtime or compiler module was emitted." }
-          Write-Host "Published WebAssembly modules:"
-          $wasm | ForEach-Object { Write-Host $_.FullName }
+      - name: Publish BotwTr WebAssembly compiler
+        run: dotnet publish araclar/BotwTr.Browser/BotwTr.Browser.csproj --configuration Release --output artifacts/compiler
 
-      - name: Build signed-source installer payload only
+      - name: Verify published WebAssembly files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s artifacts/compiler/wwwroot/index.html
+          test -s artifacts/compiler/wwwroot/main.js
+          test -s artifacts/compiler/wwwroot/_framework/dotnet.js
+          wasm_files="$(find artifacts/compiler/wwwroot -type f -name '*.wasm' -print)"
+          test -n "$wasm_files"
+          echo "Verified WebAssembly modules:"
+          printf '%s\n' "$wasm_files"
+
+      - name: Upload browser compiler
+        uses: actions/upload-artifact@v7
+        with:
+          name: BotwTr-WebAssembly-Compiler
+          path: artifacts/compiler/wwwroot
+          if-no-files-found: error
+          retention-days: 1
+
+  payload:
+    name: Build signed-source installer payload
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Prepare verified payload only
         shell: powershell
         run: |
           & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.8 -PreparePayloadOnly
           $payload = ".\installer\Payload\Installer-Payload.zip"
           if (-not (Test-Path $payload)) { throw "Installer payload ZIP missing." }
           if ((Get-Item $payload).Length -lt 100000) { throw "Installer payload ZIP unexpectedly small." }
+          Write-Host "Verified installer payload: $((Get-Item $payload).Length) bytes"
 
-      - name: Assemble and build the online installer site
-        shell: powershell
+      - name: Upload installer payload
+        uses: actions/upload-artifact@v7
+        with:
+          name: BotwTr-Installer-Payload
+          path: installer/Payload/Installer-Payload.zip
+          if-no-files-found: error
+          retention-days: 1
+
+  assemble:
+    name: Assemble and verify online installer site
+    needs: [ wasm, payload ]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Download browser compiler
+        uses: actions/download-artifact@v8
+        with:
+          name: BotwTr-WebAssembly-Compiler
+          path: installer/OnlineInstaller/public/compiler
+
+      - name: Download signed-source payload
+        uses: actions/download-artifact@v8
+        with:
+          name: BotwTr-Installer-Payload
+          path: installer/OnlineInstaller/public/payload
+
+      - name: Add installer header image
+        run: cp installer/BrowserUI/public/hybrid-banner.webp installer/OnlineInstaller/public/hybrid-banner.webp
+
+      - name: Build static site
         working-directory: installer/OnlineInstaller
         run: |
-          $ErrorActionPreference = "Stop"
-          $public = Join-Path $PWD "public"
-          New-Item -ItemType Directory -Force -Path (Join-Path $public "compiler"), (Join-Path $public "payload") | Out-Null
-          Copy-Item -Path (Join-Path $PWD "..\..\artifacts\compiler\wwwroot\*") -Destination (Join-Path $public "compiler") -Recurse -Force
-          Copy-Item -LiteralPath (Join-Path $PWD "..\BrowserUI\public\hybrid-banner.webp") -Destination (Join-Path $public "hybrid-banner.webp") -Force
-          Copy-Item -LiteralPath (Join-Path $PWD "..\Payload\Installer-Payload.zip") -Destination (Join-Path $public "payload\Installer-Payload.zip") -Force
           npm install --no-audit --no-fund
-          if ($LASTEXITCODE -ne 0) { throw "npm install failed." }
           npm run build
-          if ($LASTEXITCODE -ne 0) { throw "Online installer site build failed." }
-          if (-not (Test-Path (Join-Path $PWD "dist\index.html"))) { throw "Pages index file missing." }
-          if (-not (Test-Path (Join-Path $PWD "dist\compiler\main.js"))) { throw "WASM compiler entry missing from Pages output." }
-          if (-not (Test-Path (Join-Path $PWD "dist\compiler\_framework\dotnet.js"))) { throw "WASM runtime missing from Pages output." }
-          if (-not (Test-Path (Join-Path $PWD "dist\hybrid-banner.webp"))) { throw "Online installer header image missing." }
-          if (-not (Test-Path (Join-Path $PWD "dist\payload\Installer-Payload.zip"))) { throw "Installer payload missing from Pages output." }
-          $wasm = @(Get-ChildItem (Join-Path $PWD "dist\compiler") -Recurse -File -Filter "*.wasm")
-          if ($wasm.Count -eq 0) { throw "WebAssembly module missing from Pages output." }
-          New-Item -ItemType File -Force -Path (Join-Path $PWD "dist\.nojekyll") | Out-Null
+
+      - name: Verify GitHub Pages artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s installer/OnlineInstaller/dist/index.html
+          test -s installer/OnlineInstaller/dist/compiler/main.js
+          test -s installer/OnlineInstaller/dist/compiler/_framework/dotnet.js
+          test -s installer/OnlineInstaller/dist/hybrid-banner.webp
+          test -s installer/OnlineInstaller/dist/payload/Installer-Payload.zip
+          wasm_files="$(find installer/OnlineInstaller/dist/compiler -type f -name '*.wasm' -print)"
+          test -n "$wasm_files"
+          touch installer/OnlineInstaller/dist/.nojekyll
+          echo "All site assets verified."
+          du -sh installer/OnlineInstaller/dist
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5
@@ -103,9 +145,9 @@ jobs:
           path: installer/OnlineInstaller/dist
 
   deploy:
-    name: Deploy the single online installer page
+    name: Deploy the online installer page
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: assemble
     runs-on: ubuntu-latest
     environment:
       name: github-pages
