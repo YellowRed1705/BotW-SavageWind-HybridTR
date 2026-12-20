@@ -1,4 +1,4 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     [string]$UpdateRepositoryOwner = 'YellowRed1705',
     [string]$Version = 'v0.1.0-beta.8',
@@ -22,15 +22,38 @@ New-Item -ItemType Directory -Force -Path $vendor, $payloadDir | Out-Null
 if (Test-Path $work) { Remove-Item $work -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $work | Out-Null
 
-$upstream = 'https://api.github.com/repos/YusufAlisan53/BotW-SavageWind-Turkce'
+$sourceRepository = 'https://github.com/YusufAlisan53/BotW-SavageWind-Turkce.git'
+$sourceArchiveUrl = 'https://codeload.github.com/YusufAlisan53/BotW-SavageWind-Turkce/zip/refs/tags/v1.3.0'
+$sourceRawBase = 'https://raw.githubusercontent.com/YusufAlisan53/BotW-SavageWind-Turkce/v1.3.0'
 $tag = 'v1.3.0'
 $expectedCommit = '06654862829f7b9947f6dcbea3aed3cd5b1b75f9'
 $headers = @{ 'User-Agent' = 'BotW-SavageWind-HybridTR-Builder/0.1.0' }
 
 try {
-    # 1) Confirm the immutable upstream source tag.
-    $ref = Invoke-RestMethod -Uri "$upstream/git/ref/tags/$tag" -Headers $headers -UseBasicParsing
-    if ($ref.object.sha -ne $expectedCommit) { throw "Orijinal çeviri kaynağı beklenen commit değil: $($ref.object.sha)" }
+    # 1) Confirm the immutable upstream source tag without the REST API quota.
+    $git = Get-Command git.exe -ErrorAction SilentlyContinue
+    if (-not $git) { $git = Get-Command git -ErrorAction SilentlyContinue }
+    if (-not $git) { throw 'Git komutu bulunamadı; kaynak etiketi doğrulanamadı.' }
+    $tagRefs = @(& $git.Source ls-remote --tags $sourceRepository "refs/tags/$tag" "refs/tags/$tag^{}" 2>&1)
+    $gitExitCode = $LASTEXITCODE
+    if ($gitExitCode -ne 0) {
+        $gitDetails = (($tagRefs | ForEach-Object { [string]$_ }) -join ' ').Trim()
+        throw "Orijinal kaynak etiketi Git üzerinden okunamadı (exit $gitExitCode): $gitDetails"
+    }
+    $directTagCommit = $null
+    $peeledTagCommit = $null
+    $tagPattern = '^(?<sha>[0-9a-fA-F]{40})\s+refs/tags/' + [regex]::Escape($tag) + '(?<peeled>\^\{\})?$'
+    foreach ($line in $tagRefs) {
+        $match = [regex]::Match([string]$line, $tagPattern)
+        if (-not $match.Success) { continue }
+        if ($match.Groups['peeled'].Success) { $peeledTagCommit = $match.Groups['sha'].Value.ToLowerInvariant() }
+        else { $directTagCommit = $match.Groups['sha'].Value.ToLowerInvariant() }
+    }
+    $verifiedTagCommit = if ($peeledTagCommit) { $peeledTagCommit } else { $directTagCommit }
+    if (-not $verifiedTagCommit) { throw "Orijinal kaynak etiketi bulunamadı: $tag" }
+    if ($verifiedTagCommit -ne $expectedCommit) {
+        throw "Orijinal çeviri kaynağı beklenen commit değil: $verifiedTagCommit"
+    }
 
     # 2) Expand Step 01 and prepare a clean installer payload.
     $step1Zip = Join-Path $payloadDir 'STEP01-Dual-Mod-Source-Payload.zip'
@@ -64,7 +87,7 @@ try {
     # 3) Retrieve the full original Turkish text sources (not compiled game data).
     $sourceZip = Join-Path $work 'upstream-v1.3.0.zip'
     Write-Host 'Orijinal v1.3.0 Türkçe metin kaynakları alınıyor...' -ForegroundColor Cyan
-    Invoke-WebRequest -Uri "$upstream/zipball/$tag" -OutFile $sourceZip -UseBasicParsing -Headers $headers
+    Invoke-WebRequest -Uri $sourceArchiveUrl -OutFile $sourceZip -UseBasicParsing -Headers $headers
     $sourceExtract = Join-Path $work 'upstream'
     Expand-Archive -LiteralPath $sourceZip -DestinationPath $sourceExtract -Force
     $originalCandidates = @(Get-ChildItem -LiteralPath $sourceExtract -Directory -Recurse | Where-Object {
@@ -136,15 +159,8 @@ try {
     $dll = Join-Path $vendor 'BotwTr.dll'
     $expectedGitBlob = 'bc3b4e749bb21cfa165779cdb8895dbeb22c5ba9'
     if (-not (Test-Path $dll)) {
-        $url = "$upstream/contents/araclar/bin/BotwTr.dll?ref=$tag"
-        $item = Invoke-RestMethod -Uri $url -Headers $headers -UseBasicParsing
-        if ($item.content) {
-            [IO.File]::WriteAllBytes($dll, [Convert]::FromBase64String(($item.content -replace '\s','')))
-        }
-        else {
-            $raw = "https://raw.githubusercontent.com/YusufAlisan53/BotW-SavageWind-Turkce/$tag/araclar/bin/BotwTr.dll"
-            Invoke-WebRequest -Uri $raw -OutFile $dll -UseBasicParsing -Headers $headers
-        }
+        $raw = "$sourceRawBase/araclar/bin/BotwTr.dll"
+        Invoke-WebRequest -Uri $raw -OutFile $dll -UseBasicParsing -Headers $headers
     }
     $bytes = [IO.File]::ReadAllBytes($dll)
     $prefix = [Text.Encoding]::ASCII.GetBytes("blob $($bytes.Length)`0")
