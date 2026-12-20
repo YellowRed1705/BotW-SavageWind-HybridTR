@@ -111,9 +111,9 @@ async function buildMods(compiler,payload,game){
  if(us){progress(40,"Orijinal Türkçe US paketi derleniyor","US dil paketi işleniyor…");result=JSON.parse(compiler.BuildPack(toBase64(us),originalTexts,toBase64(originalRstb),"Bootup_USen.pack",false));original.set("romfs/Pack/Bootup_USen.pack",fromBase64(result.packBase64));originalRstb=fromBase64(result.rstbBase64||toBase64(originalRstb));}
  let hybridRstb=originalRstb;
  progress(57,"Hibrit EU paketi derleniyor","İngilizce terimler orijinal Türkçe paket üstüne uygulanıyor…");
- result=JSON.parse(compiler.BuildPack(toBase64(original.get("romfs/Pack/Bootup_EUen.pack")),hybridTexts,toBase64(hybridRstb),"Bootup_EUen.pack",false));
+ result=JSON.parse(compiler.BuildPack(toBase64(original.get("romfs/Pack/Bootup_EUen.pack")),hybridTexts,toBase64(hybridRstb),"Bootup_EUen.pack",true));
  hybridMod.set("romfs/Pack/Bootup_EUen.pack",fromBase64(result.packBase64));hybridRstb=fromBase64(result.rstbBase64||toBase64(hybridRstb));
- if(us){progress(73,"Hibrit US paketi derleniyor","US dil paketi son kez doğrulanıyor…");result=JSON.parse(compiler.BuildPack(toBase64(original.get("romfs/Pack/Bootup_USen.pack")),hybridTexts,toBase64(hybridRstb),"Bootup_USen.pack",false));hybridMod.set("romfs/Pack/Bootup_USen.pack",fromBase64(result.packBase64));hybridRstb=fromBase64(result.rstbBase64||toBase64(hybridRstb));}
+ if(us){progress(73,"Hibrit US paketi derleniyor","US dil paketi son kez doğrulanıyor…");result=JSON.parse(compiler.BuildPack(toBase64(original.get("romfs/Pack/Bootup_USen.pack")),hybridTexts,toBase64(hybridRstb),"Bootup_USen.pack",true));hybridMod.set("romfs/Pack/Bootup_USen.pack",fromBase64(result.packBase64));hybridRstb=fromBase64(result.rstbBase64||toBase64(hybridRstb));}
  original.set("romfs/System/Resource/ResourceSizeTable.product.srsizetable",originalRstb);
  hybridMod.set("romfs/System/Resource/ResourceSizeTable.product.srsizetable",hybridRstb);
  original.set("info.json",metadata("BOTW Türkçe Yama","Yusuf Talha Alişan","1.3.0","Orijinal tam Türkçe PC yaması. Kaynak: Yusuf Talha Alişan.","https://github.com/YusufAlisan53/BotW-SavageWind-Turkce"));
