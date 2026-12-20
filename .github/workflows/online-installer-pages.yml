@@ -1,0 +1,115 @@
+name: Online Installer · GitHub Pages
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+    paths:
+      - "araclar/BotwTr/**"
+      - "araclar/BotwTr.Browser/**"
+      - "installer/Build/Build-Windows.ps1"
+      - "installer/OnlineInstaller/**"
+      - ".github/workflows/online-installer-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: online-installer-pages-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build static site, WASM compiler and verified source payload
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: installer/OnlineInstaller/package.json
+
+      - name: Install .NET browser WebAssembly tools
+        shell: powershell
+        run: |
+          dotnet workload install wasm-tools
+          if ($LASTEXITCODE -ne 0) { throw "wasm-tools workload install failed." }
+
+      - name: Run BotwTr regression tests
+        shell: powershell
+        run: |
+          dotnet test araclar/BotwTr.Tests/BotwTr.Tests.csproj --configuration Release --verbosity normal
+          if ($LASTEXITCODE -ne 0) { throw "BotwTr tests failed." }
+
+      - name: Publish BotwTr browser WebAssembly compiler
+        shell: powershell
+        run: |
+          dotnet publish araclar/BotwTr.Browser/BotwTr.Browser.csproj --configuration Release --output artifacts/compiler
+          if ($LASTEXITCODE -ne 0) { throw "BotwTr WebAssembly publish failed." }
+          if (-not (Test-Path artifacts/compiler/main.js)) { throw "Compiler main.js missing." }
+          if (-not (Test-Path artifacts/compiler/_framework/dotnet.js)) { throw "WebAssembly runtime missing." }
+          $wasm = @(Get-ChildItem artifacts/compiler -Recurse -File -Filter "*.wasm")
+          if ($wasm.Count -eq 0) { throw "No WebAssembly runtime or compiler module was emitted." }
+
+      - name: Build signed-source installer payload only
+        shell: powershell
+        run: |
+          & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.8 -PreparePayloadOnly
+          if ($LASTEXITCODE -ne 0) { throw "Online installer payload preparation failed: $LASTEXITCODE" }
+          $payload = ".\installer\Payload\Installer-Payload.zip"
+          if (-not (Test-Path $payload)) { throw "Installer payload ZIP missing." }
+          if ((Get-Item $payload).Length -lt 100000) { throw "Installer payload ZIP unexpectedly small." }
+
+      - name: Assemble and build the online installer site
+        shell: powershell
+        working-directory: installer/OnlineInstaller
+        run: |
+          $ErrorActionPreference = "Stop"
+          $public = Join-Path $PWD "public"
+          New-Item -ItemType Directory -Force -Path (Join-Path $public "compiler"), (Join-Path $public "payload") | Out-Null
+          Copy-Item -Path (Join-Path $PWD "..\..\artifacts\compiler\*") -Destination (Join-Path $public "compiler") -Recurse -Force
+          Copy-Item -LiteralPath (Join-Path $PWD "..\Payload\Installer-Payload.zip") -Destination (Join-Path $public "payload\Installer-Payload.zip") -Force
+          npm install --no-audit --no-fund
+          if ($LASTEXITCODE -ne 0) { throw "npm install failed." }
+          npm run build
+          if ($LASTEXITCODE -ne 0) { throw "Online installer site build failed." }
+          if (-not (Test-Path (Join-Path $PWD "dist\index.html"))) { throw "Pages index file missing." }
+          if (-not (Test-Path (Join-Path $PWD "dist\compiler\main.js"))) { throw "WASM compiler entry missing from Pages output." }
+          if (-not (Test-Path (Join-Path $PWD "dist\payload\Installer-Payload.zip"))) { throw "Installer payload missing from Pages output." }
+          $banner = Join-Path $PWD "dist\hybrid-banner.webp"
+          if (-not (Test-Path $banner)) { Write-Warning "Header image not found in online site; CSS fallback remains visible." }
+          New-Item -ItemType File -Force -Path (Join-Path $PWD "dist\.nojekyll") | Out-Null
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: installer/OnlineInstaller/dist
+
+  deploy:
+    name: Deploy the single online installer page
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: \${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
