@@ -66,6 +66,12 @@ async function chooseFolder(){
       if(file.name.toLowerCase()!=="savagewind.exe"){
         throw new Error("Lütfen SavageWind.exe dosyasını seç.");
       }
+      state.directory=null;
+      state.checks=null;
+      state.backupRoot=null;
+      ui.install.disabled=true;
+      ui.restore.hidden=true;
+      ui.restore.disabled=true;
       state.selectedExecutable={handle,size:file.size,lastModified:file.lastModified};
       ui.folder.textContent=file.name;
       ui.status.textContent="EXE seçildi. Şimdi bulunduğu klasör için yazma izni ver.";
