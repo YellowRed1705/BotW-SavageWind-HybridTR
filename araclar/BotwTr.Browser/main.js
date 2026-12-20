@@ -1,4 +1,4 @@
-import { dotnet } from "./wwwroot/_framework/dotnet.js";
+import { dotnet } from "./_framework/dotnet.js";
 
 const { getAssemblyExports, getConfig, runMain } = await dotnet.create();
 const config = getConfig();
