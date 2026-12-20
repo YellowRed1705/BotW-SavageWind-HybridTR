@@ -5,7 +5,7 @@
 *{box-sizing:border-box} body{margin:0;min-width:320px;background:radial-gradient(ellipse at 48% -10%,rgba(34,107,104,.25),transparent 46rem),linear-gradient(180deg,#071b20,#061519)}
 button{font:inherit;cursor:pointer}button:disabled{cursor:not-allowed;opacity:.48}
 #app{max-width:1500px;width:calc(100% - 44px);margin:18px auto 28px}
-.hero{position:relative;height:clamp(172px,17vw,238px);min-height:172px;border:1px solid rgba(216,184,117,.36);border-radius:19px;overflow:hidden;background:#08232c url("../hybrid-banner.webp") center 45%/cover no-repeat;box-shadow:0 14px 45px rgba(0,0,0,.22)}
+.hero{position:relative;height:clamp(172px,17vw,238px);min-height:172px;border:1px solid rgba(216,184,117,.36);border-radius:19px;overflow:hidden;background:#08232c;box-shadow:0 14px 45px rgba(0,0,0,.22)}
 .hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;display:block}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,18,24,.12),rgba(2,18,24,.1) 48%,rgba(2,18,24,.26)),linear-gradient(0deg,rgba(3,16,22,.48),transparent 60%)}
 .hero-tools{position:absolute;right:14px;top:13px;z-index:2}.version{border:1px solid rgba(226,215,185,.25);border-radius:11px;background:rgba(4,18,23,.72);backdrop-filter:blur(12px);color:#f1dfb8;font-size:10px;font-weight:800;letter-spacing:.13em;padding:11px 13px}
 .hero-copy{position:absolute;z-index:1;left:clamp(20px,4vw,54px);bottom:22px;text-shadow:0 2px 14px rgba(0,0,0,.8)}.eyebrow,.step{display:block;color:#e3c98f;font-size:10px;font-weight:800;letter-spacing:.15em}
