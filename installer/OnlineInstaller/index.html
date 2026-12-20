@@ -27,21 +27,22 @@
         <div class="section-rule"></div>
         <section class="game-section">
           <div class="section-heading">
-            <div><span class="eyebrow">OYUN KLASÖRÜ</span><strong id="game-status">Henüz seçilmedi</strong></div>
-            <button class="button button-secondary" id="choose-folder">Oyun klasörünü bul</button>
+            <div><span class="eyebrow">OYUNU BUL</span><strong id="game-status">Henüz aranmadı</strong></div>
+            <button class="button button-secondary" id="choose-folder">Savage Wind'i otomatik bul</button>
           </div>
           <div class="saved-location" id="saved-location" hidden>
-            <span><strong>Son kullanılan konum</strong><small id="saved-folder-name"></small></span>
-            <button class="button button-secondary" id="reconnect-folder">Bu konumu kullan</button>
+            <span><strong>Son taranan konum</strong><small id="saved-folder-name"></small></span>
+            <button class="button button-secondary" id="reconnect-folder">Tekrar tara</button>
           </div>
-          <div class="folder-display"><span class="folder-mark" aria-hidden="true">⌖</span><span id="folder-name">Henüz bir klasör seçilmedi</span></div>
+          <div class="folder-display"><span class="folder-mark" aria-hidden="true">⌖</span><span id="folder-name">Henüz arama yapılmadı</span></div>
+          <p class="scan-note">Oyunun bulunduğu diski veya oyun kütüphanesini seç. Klasörünü ben arayayım.</p>
           <div class="check-list" id="game-checks" hidden>
             <div class="check-item pending"><span></span><span>savagewind.exe</span><small>Bekleniyor</small></div>
             <div class="check-item pending"><span></span><span>extracted/exefs/main</span><small>Bekleniyor</small></div>
             <div class="check-item pending"><span></span><span>Bootup_EUen.pack</span><small>Bekleniyor</small></div>
             <div class="check-item pending"><span></span><span>ResourceSizeTable</span><small>Bekleniyor</small></div>
           </div>
-          <button class="text-button" id="recheck-folder" hidden disabled>Dosyaları yeniden kontrol et</button>
+          <button class="text-button" id="recheck-folder" hidden disabled>Tekrar kontrol et</button>
         </section>
         <section class="install-section">
           <button class="button button-primary" id="install" disabled>YAMAYI KUR</button>
