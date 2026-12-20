@@ -58,9 +58,9 @@ jobs:
         run: |
           dotnet publish araclar/BotwTr.Browser/BotwTr.Browser.csproj --configuration Release --output artifacts/compiler
           if ($LASTEXITCODE -ne 0) { throw "BotwTr WebAssembly publish failed." }
-          if (-not (Test-Path artifacts/compiler/main.js)) { throw "Compiler main.js missing." }
-          if (-not (Test-Path artifacts/compiler/_framework/dotnet.js)) { throw "WebAssembly runtime missing." }
-          $wasm = @(Get-ChildItem artifacts/compiler -Recurse -File -Filter "*.wasm")
+          if (-not (Test-Path artifacts/compiler/wwwroot/main.js)) { throw "Compiler main.js missing." }
+          if (-not (Test-Path artifacts/compiler/wwwroot/_framework/dotnet.js)) { throw "WebAssembly runtime missing." }
+          $wasm = @(Get-ChildItem artifacts/compiler/wwwroot -Recurse -File -Filter "*.wasm")
           if ($wasm.Count -eq 0) { throw "No WebAssembly runtime or compiler module was emitted." }
           Write-Host "Published WebAssembly modules:"
           $wasm | ForEach-Object { Write-Host $_.FullName }

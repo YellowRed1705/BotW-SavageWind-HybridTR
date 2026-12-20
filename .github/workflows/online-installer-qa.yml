@@ -40,10 +40,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test -s artifacts/botwtr-browser/index.html
-          test -s artifacts/botwtr-browser/main.js
-          test -s artifacts/botwtr-browser/_framework/dotnet.js
-          wasm_files="$(find artifacts/botwtr-browser -type f -name '*.wasm' -print)"
+          test -s artifacts/botwtr-browser/wwwroot/index.html
+          test -s artifacts/botwtr-browser/wwwroot/main.js
+          test -s artifacts/botwtr-browser/wwwroot/_framework/dotnet.js
+          wasm_files="$(find artifacts/botwtr-browser/wwwroot -type f -name '*.wasm' -print)"
           test -n "$wasm_files"
           echo "WebAssembly modules:"
           printf '%s\n' "$wasm_files"
@@ -55,6 +55,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: BotwTr-WebAssembly-Compiler
-          path: artifacts/botwtr-browser
+          path: artifacts/botwtr-browser/wwwroot
           if-no-files-found: warn
           retention-days: 14
