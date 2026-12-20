@@ -755,7 +755,7 @@ internal sealed class MainForm : Form
         SetBusy(true, "RecompLauncher kütüphaneleri ve Windows oyun konumları taranıyor...");
         try
         {
-            var found = await Task.Run(GameLocator.FindCandidates);
+            var found = await Task.Run(() => GameLocator.FindCandidates());
             if (found.Count == 0)
             {
                 Log("Doğrulanmış kurulum bulunamadı. Recomp Library, Games, kullanıcı klasörleri, Steam kütüphaneleri, Windows kısayolları ve kayıtlı uygulama yolları tarandı.");
