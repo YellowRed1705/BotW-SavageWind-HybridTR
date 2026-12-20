@@ -1,17 +1,24 @@
 @echo off
 setlocal
-title BotW 1.9.0 (Savage Wind 0.7.1+) - Kaynaktan Turkce Yama Kurulumu (v1.3.0)
-pushd "%~dp0"
-echo ======================================================================
-echo   The Legend of Zelda: Breath of the Wild (1.9.0 / Savage Wind 0.7.1+)
-echo             %%100 Turkce Yama Kaynaktan Kurulum (v1.3.0)
-echo               Turkce Yerellestirme: Yusuf Talha Alisan
-echo                 https://github.com/YusufAlisan53
-echo ======================================================================
+title BotW-SavageWind-HybridTR - Guncel Kurulum
 echo.
-echo Acilan pencerede savagewind.exe dosyasini secin...
+echo ================================================================
+echo   BotW-SavageWind-HybridTR
+echo ================================================================
 echo.
-powershell -NoProfile -STA -Command "Add-Type -AssemblyName System.Windows.Forms; $src = (Get-Location).Path; $d = New-Object System.Windows.Forms.OpenFileDialog; $d.Title = 'savagewind.exe dosyasini secin'; $d.Filter = 'Savage Wind (savagewind.exe)|savagewind.exe|Tum Dosyalar (*.*)|*.*'; if ($d.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { Write-Host '[IPTAL] Klasor secilmedi. Kurulum iptal edildi.'; exit 1 } $sw = Split-Path -Parent $d.FileName; $exe = Join-Path $sw 'savagewind.exe'; $extRomfs = Join-Path $sw 'extracted\romfs'; $euPack = Join-Path $extRomfs 'Pack\Bootup_EUen.pack'; $usPack = Join-Path $extRomfs 'Pack\Bootup_USen.pack'; $rstb = Join-Path $extRomfs 'System\Resource\ResourceSizeTable.product.srsizetable'; if (-not (Test-Path $euPack)) { Write-Host ('[HATA] Bootup_EUen.pack bulunamadi: ' + $euPack); Write-Host 'Once Savage Wind icinden oyun dosyalarini cikarin.'; exit 1 } $modRomfs = Join-Path $sw 'mods\BotW-Turkce-Yama\romfs'; New-Item -ItemType Directory -Force -Path $modRomfs | Out-Null; foreach ($lf in @('en.txt','tr.txt')) { $lp = Join-Path (Join-Path $sw 'lang') $lf; if (Test-Path $lp) { $first = (Get-Content -Path $lp -TotalCount 1 -ErrorAction SilentlyContinue); if ($first -like '# Savage Wind Recomp - Turkish Menu Language Pack*') { Remove-Item $lp -Force } } } Write-Host '[1/3] Oyun metinleri yerel olarak derleniyor (EUen + USen)...'; $botwtr = Join-Path $src 'araclar\bin\BotwTr.exe'; $trDir = Join-Path $src 'metin\tr'; & $botwtr build $euPack $trDir $modRomfs --rstb $rstb --ignore-missing; if ($LASTEXITCODE -ne 0) { Write-Host '[HATA] EUen derleme hatasi.'; exit 1 } if (Test-Path $usPack) { & $botwtr build $usPack $trDir $modRomfs --rstb $rstb --ignore-missing; } $sysDir = Join-Path $modRomfs 'System'; if (Test-Path $sysDir) { Remove-Item $sysDir -Recurse -Force } Write-Host '[2/3] Savage Wind Mod Yoneticisi (mods.txt) etkinlestiriliyor...'; $modsTxt = Join-Path $sw 'mods.txt'; $utf8NoBom = New-Object System.Text.UTF8Encoding($false); if (-not (Test-Path $modsTxt)) { $lines = @('# Format: 1 <id> (enabled) or 0 <id> (disabled), top = highest priority (#1)', '1 BotW-Turkce-Yama') } else { $raw = [System.IO.File]::ReadAllText($modsTxt, $utf8NoBom); $lines = @($raw -split '\r?\n'); while ($lines.Count -gt 0 -and $lines[$lines.Count - 1] -eq '') { $lines = @($lines[0..($lines.Count - 2)]) } $found = $false; for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\s*[01]\s+BotW-Turkce-Yama\s*$') { $lines[$i] = '1 BotW-Turkce-Yama'; $found = $true; break } } if (-not $found) { $lines += '1 BotW-Turkce-Yama' } } [System.IO.File]::WriteAllText($modsTxt, (($lines -join [Environment]::NewLine) + [Environment]::NewLine), $utf8NoBom); Write-Host '[3/3] Resmi yerlesik Turkce Savage Wind menusu etkinlestiriliyor (SAVAGEWIND_MENU_LANG=tr)...'; Push-Location $sw; try { & $exe launch-options set SAVAGEWIND_MENU_LANG tr | Out-Null; $ok = ($LASTEXITCODE -eq 0) } catch { $ok = $false } Pop-Location; if (-not $ok) { $flagsFile = Join-Path $sw 'launch-flags.txt'; $fl = @(); if (Test-Path $flagsFile) { $fl = @(([System.IO.File]::ReadAllText($flagsFile, $utf8NoBom)) -split '\r?\n' | Where-Object { $_ -ne '' -and $_ -notmatch '^\s*SAVAGEWIND_MENU_LANG=' }) } $fl += 'SAVAGEWIND_MENU_LANG=tr'; [System.IO.File]::WriteAllText($flagsFile, (($fl -join [Environment]::NewLine) + [Environment]::NewLine), $utf8NoBom) } Write-Host ''; Write-Host '======================================================================'; Write-Host '  KURULUM BASARIYLA TAMAMLANDI!'; Write-Host ('  - Mod klasoru : ' + $modRomfs); Write-Host '  - Dil destegi : EUen + USen hazir (ek dil ayari gerekmez!)'; Write-Host '  - PC menusu   : Resmi yerlesik Turkce (SAVAGEWIND_MENU_LANG=tr)'; Write-Host ''; Write-Host '  Turkce Yerellestirme: Yusuf Talha Alisan'; Write-Host '  GitHub: https://github.com/YusufAlisan53/BotW-SavageWind-Turkce'; Write-Host '  X     : https://x.com/benyudufbey'; Write-Host '======================================================================';"
-popd
+echo Bu dosya eski kaynak tabanli kurulum yontemine aittir.
+echo Guncel kurulum icin tek dosyali resmi installer kullanilmalidir.
 echo.
-pause
+echo En son Beta surumu:
+echo https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases
+echo.
+echo Installer dosyasi:
+echo BotW-SavageWind-HybridTR-Setup.exe
+echo.
+echo Bu eski betik oyun dosyalarini veya mod ayarlarini degistirmez.
+echo.
+choice /C YN /N /M "Release sayfasini tarayicida acmak ister misiniz? [Y/N] "
+if errorlevel 2 goto :end
+start "" "https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases"
+:end
+endlocal

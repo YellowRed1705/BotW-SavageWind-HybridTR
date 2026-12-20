@@ -1,16 +1,44 @@
 name: Hata bildirimi
-description: Yamayla ilgili bir sorun bildir.
+description: Yamayla veya kurulum aracıyla ilgili bir sorun bildir.
 title: "[Hata] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: "Lütfen yalnızca sorunla ilgili bilgileri paylaşın. Kişisel dosya veya hesap bilgisi eklemeyin."
+      value: "Lütfen yalnızca sorunla ilgili bilgileri paylaşın. Kişisel dosya veya hesap bilgisi eklemeyin; günlükleri paylaşmadan önce kullanıcı adınızı ve özel yolları gizleyin."
+  - type: input
+    id: installer_version
+    attributes:
+      label: Kurulum aracı sürümü
+      placeholder: "Örn. v0.1.0-beta.6"
+    validations:
+      required: true
   - type: input
     id: game_version
     attributes:
       label: Savage Wind ve oyun sürümü
       placeholder: "Örn. Savage Wind 0.7.1 / BOTW 1.9.0"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows sürümü
+      placeholder: "Örn. Windows 11 24H2 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Sorunun oluştuğu aşama
+      options:
+        - Oyun bulma
+        - Kaynak doğrulama / kurulum
+        - Oyun içi metin veya font
+        - Geri alma / kaldırma
+        - Güncelleme
+        - Oyunu başlatma
+        - Diğer
     validations:
       required: true
   - type: dropdown
@@ -21,19 +49,20 @@ body:
         - Hibrit Türkçe
         - Orijinal Türkçe
         - İngilizce
+        - Henüz kurulum yapamadım
     validations:
       required: true
   - type: textarea
     id: description
     attributes:
       label: Sorun
-      description: Ne oldu? Nasıl tekrar edilebilir?
+      description: Ne oldu? Nasıl tekrar edilebilir? Beklenen davranış neydi?
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
       label: İsteğe bağlı hata kaydı
-      description: Yalnızca sorunu teşhis etmek için gereken bölümü paylaşın.
+      description: Yalnızca sorunu teşhis etmek için gereken bölümü paylaşın. Kişisel yolları, kullanıcı adlarını veya özel bilgileri gizleyin.
     validations:
       required: false

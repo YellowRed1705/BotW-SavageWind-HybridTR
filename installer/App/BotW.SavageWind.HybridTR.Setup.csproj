@@ -11,7 +11,7 @@
     <AssemblyName>BotW-SavageWind-HybridTR-Setup</AssemblyName>
     <RootNamespace>BotW.SavageWind.HybridTR.Setup</RootNamespace>
     <Version>0.1.0</Version>
-    <InformationalVersion>0.1.0-beta.6</InformationalVersion>
+    <InformationalVersion>0.1.0-beta.8</InformationalVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <UpdateRepositoryOwner Condition="'$(UpdateRepositoryOwner)' == ''">YellowRed1705</UpdateRepositoryOwner>
     <AssemblyVersion>0.1.0.0</AssemblyVersion>
@@ -25,6 +25,8 @@
     <DebugSymbols>false</DebugSymbols>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="BotW.SavageWind.HybridTR.Setup.Tests" />
+    <InternalsVisibleTo Include="HybridTR.Server" />
     <EmbeddedResource Include="..\Payload\Installer-Payload.zip" LogicalName="BotW.SavageWind.HybridTR.Payload.zip" />
     <EmbeddedResource Include="..\Vendor\BotwTr.dll" LogicalName="BotW.SavageWind.HybridTR.BotwTr.dll" />
     <EmbeddedResource Include="Updater\Apply-Update.ps1" LogicalName="BotW.SavageWind.HybridTR.Setup.Updater.Apply-Update.ps1" />

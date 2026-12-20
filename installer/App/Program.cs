@@ -746,6 +746,8 @@ internal sealed class MainForm : Form
     private void RefreshInstallAvailability()
     {
         _installButton.Enabled = !_busy && _selectedExe is not null;
+        _restoreButton.Enabled = !_busy && _selectedExe is not null
+            && InstallerEngine.HasExistingStandaloneInstall(_selectedExe);
     }
 
     private async Task DetectGameAsync()
@@ -753,7 +755,7 @@ internal sealed class MainForm : Form
         SetBusy(true, "RecompLauncher kütüphaneleri ve Windows oyun konumları taranıyor...");
         try
         {
-            var found = await Task.Run(GameLocator.FindCandidates);
+            var found = await Task.Run(() => GameLocator.FindCandidates());
             if (found.Count == 0)
             {
                 Log("Doğrulanmış kurulum bulunamadı. Recomp Library, Games, kullanıcı klasörleri, Steam kütüphaneleri, Windows kısayolları ve kayıtlı uygulama yolları tarandı.");
@@ -804,33 +806,50 @@ internal sealed class MainForm : Form
     private async Task InstallAsync()
     {
         if (_busy) return;
+        bool tr = _language == UiLanguage.Turkish;
         string? target = _selectedExe;
-        if (string.IsNullOrWhiteSpace(target)) { MessageBox.Show(this, "Önce SavageWind oyun klasörünü seçin."); return; }
+        if (string.IsNullOrWhiteSpace(target))
+        {
+            MessageBox.Show(this, tr ? "Önce SavageWind oyun klasörünü seçin." : "Select a SavageWind game folder first.");
+            return;
+        }
         if (!GameLocator.Validate(target, out var reason))
         {
-            MessageBox.Show(this, reason, "Kurulum doğrulanamadı", MessageBoxButtons.OK, MessageBoxIcon.Warning); return;
+            MessageBox.Show(this, reason, tr ? "Kurulum doğrulanamadı" : "Installation could not be verified", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            return;
         }
-        string summary = "Orijinal Türkçe mod ve Hibrit mod Savage Wind klasörüne kurulacak. Mevcut mod klasörleri ve mods.txt güvenli biçimde yedeklenecek.";
-        if (MessageBox.Show(this, summary + "\n\nDevam edilsin mi?", "Kurulum özeti", MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes) return;
-        SetBusy(true, "Kaynaklar doğrulanıyor ve hibrit paketler hazırlanıyor...");
+
+        string gameRoot = Path.GetDirectoryName(Path.GetFullPath(target))!;
+        string summary = tr
+            ? "Orijinal Türkçe mod ve Hibrit mod yalnızca seçili Savage Wind klasörüne kurulacak. Mevcut modlar ve mods.txt güvenli biçimde yedeklenecek.\n\nHedef: " + gameRoot
+            : "The Original Turkish and Hybrid mods will be installed only to the selected Savage Wind folder. Existing mods and mods.txt will be backed up.\n\nTarget: " + gameRoot;
+        if (MessageBox.Show(this, summary + (tr ? "\n\nDevam edilsin mi?" : "\n\nContinue?"),
+            tr ? "Kurulum özeti" : "Installation summary", MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes)
+            return;
+
+        SetBusy(true, tr ? "Kaynaklar doğrulanıyor ve hibrit paketler hazırlanıyor..." : "Verifying sources and preparing hybrid packs...");
         _progress.Value = 5;
         try
         {
-            var result = await Task.Run(() => InstallerEngine.Install(target, _launcherLanguage.SelectedIndex == 0, p => BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))), m => BeginInvoke(new Action(() => Log(m)))));
+            var result = await Task.Run(() => InstallerEngine.Install(target, _launcherLanguage.SelectedIndex == 0,
+                p => BeginInvoke(new Action(() => _progress.Value = Math.Clamp(p, 0, 100))),
+                m => BeginInvoke(new Action(() => Log(m)))));
             _progress.Value = 100;
             Log(result.Message);
             if (result.Success)
             {
-                try { CreateStartMenuShortcut(); Log("Başlat Menüsü kısayolu oluşturuldu."); }
-                catch (Exception shortcutError) { Log("Başlat Menüsü kısayolu oluşturulamadı: " + shortcutError.Message); }
+                try { CreateStartMenuShortcut(); Log(tr ? "Başlat Menüsü kısayolu oluşturuldu." : "Start Menu shortcut created."); }
+                catch (Exception shortcutError) { Log((tr ? "Başlat Menüsü kısayolu oluşturulamadı: " : "Could not create Start Menu shortcut: ") + shortcutError.Message); }
             }
-            SetStatus(result.Success ? "İşlem tamamlandı." : "İşlem tamamlanamadı.");
-            MessageBox.Show(this, result.Message, result.Success ? "Tamamlandı" : "Hata", MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
+            SetStatus(result.Success ? (tr ? "İşlem tamamlandı." : "Operation completed.") : (tr ? "İşlem tamamlanamadı." : "Operation failed."));
+            MessageBox.Show(this, result.Message, result.Success ? (tr ? "Tamamlandı" : "Completed") : (tr ? "Hata" : "Error"),
+                MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
         }
         catch (Exception ex)
         {
-            Log(ex.ToString()); SetStatus("Kurulum başarısız.");
-            MessageBox.Show(this, ex.Message, "Kurulum hatası", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            Log(ex.ToString());
+            SetStatus(tr ? "Kurulum başarısız." : "Installation failed.");
+            MessageBox.Show(this, ex.Message, tr ? "Kurulum hatası" : "Installation error", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
         finally { SetBusy(false); }
     }
@@ -838,15 +857,52 @@ internal sealed class MainForm : Form
     private async Task RestoreAsync()
     {
         if (_busy) return;
-        if (MessageBox.Show(this, "Son kurulum geri alınacak. Önceki mod klasörleri geri yüklenecek; mevcut kurulum kopyası yedekte tutulacak. Devam edilsin mi?", "Geri alma", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
-        SetBusy(true, "Önceki kurulum geri yükleniyor...");
+        bool tr = _language == UiLanguage.Turkish;
+        string? target = _selectedExe;
+        if (string.IsNullOrWhiteSpace(target))
+        {
+            MessageBox.Show(this,
+                tr ? "Önce geri alınacak SavageWind kurulumunu seçin." : "Select the SavageWind installation to restore first.",
+                tr ? "Geri alma" : "Restore", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            return;
+        }
+        if (!GameLocator.Validate(target, out string reason))
+        {
+            MessageBox.Show(this, reason,
+                tr ? "SavageWind kurulumu doğrulanamadı" : "SavageWind installation could not be verified",
+                MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            return;
+        }
+        if (!InstallerEngine.HasExistingStandaloneInstall(target))
+        {
+            MessageBox.Show(this,
+                tr ? "Seçili SavageWind kurulumu için geri alınabilecek bir yama kaydı bulunamadı." : "No patch installation record was found for the selected SavageWind folder.",
+                tr ? "Geri alma" : "Restore", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            return;
+        }
+
+        string gameRoot = Path.GetDirectoryName(Path.GetFullPath(target))!;
+        string summary = tr
+            ? "Yalnızca seçili SavageWind kurulumu geri alınacak. Önceki mod klasörleri ve mods.txt geri yüklenecek; mevcut kurulum kopyası yedekte tutulacak.\n\nHedef: " + gameRoot
+            : "Only the selected SavageWind installation will be restored. Previous mod folders and mods.txt will be restored; the current installation will be kept in the backup.\n\nTarget: " + gameRoot;
+        if (MessageBox.Show(this, summary + (tr ? "\n\nDevam edilsin mi?" : "\n\nContinue?"),
+            tr ? "Geri alma özeti" : "Restore summary", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
+            return;
+
+        SetBusy(true, tr ? "Önceki kurulum geri yükleniyor..." : "Restoring the previous installation...");
         try
         {
-            var result = await Task.Run(InstallerEngine.RestoreLast);
-            Log(result.Message); SetStatus(result.Success ? "Geri alma tamamlandı." : "Geri alma tamamlanamadı.");
-            MessageBox.Show(this, result.Message, result.Success ? "Geri alma" : "Hata", MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
+            var result = await Task.Run(() => InstallerEngine.RestoreLast(target));
+            Log(result.Message);
+            SetStatus(result.Success ? (tr ? "Geri alma tamamlandı." : "Restore completed.") : (tr ? "Geri alma tamamlanamadı." : "Restore failed."));
+            MessageBox.Show(this, result.Message, result.Success ? (tr ? "Geri alma" : "Restore") : (tr ? "Hata" : "Error"),
+                MessageBoxButtons.OK, result.Success ? MessageBoxIcon.Information : MessageBoxIcon.Error);
         }
-        catch (Exception ex) { Log(ex.ToString()); MessageBox.Show(this, ex.Message, "Geri alma hatası", MessageBoxButtons.OK, MessageBoxIcon.Error); }
+        catch (Exception ex)
+        {
+            Log(ex.ToString());
+            MessageBox.Show(this, ex.Message, tr ? "Geri alma hatası" : "Restore error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
         finally { SetBusy(false); }
     }
 
@@ -1020,7 +1076,7 @@ internal sealed class MainForm : Form
     }
 }
 
-internal sealed record OperationResult(bool Success, string Message);
+internal sealed record OperationResult(bool Success, string Message, object? Data = null);
 internal sealed record AppPreferences(string? LastGameExe, int UiLanguage, int LauncherLanguage);
 
 internal static class GameLocator
@@ -1053,13 +1109,33 @@ internal static class GameLocator
         catch (Exception ex) { reason = "Klasör doğrulanamadı: " + ex.Message; return false; }
     }
 
-    public static List<string> FindCandidates()
+    public static List<string> FindCandidates(string? preferredExe = null, Action<string>? progressLog = null, Action<int>? progress = null)
     {
         var results = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
         var visitedDirectories = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var recompLibraries = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         int scannedDirectoryCount = 0;
-        const int globalDirectoryLimit = 18000;
+        const int globalDirectoryLimit = 5200;
+
+        List<string> OrderedResults() => results
+            .OrderByDescending(x => x.Value)
+            .ThenBy(x => x.Key, StringComparer.OrdinalIgnoreCase)
+            .Select(x => x.Key)
+            .ToList();
+
+        void Stage(string message, int value)
+        {
+            progressLog?.Invoke(message);
+            progress?.Invoke(value);
+        }
+
+        // Reuse the user's last verified location before touching any disk.
+        if (!string.IsNullOrWhiteSpace(preferredExe) && Validate(preferredExe, out _))
+        {
+            string remembered = Path.GetFullPath(preferredExe);
+            Stage("Önceden seçilen SavageWind kurulumu doğrulandı.", 100);
+            return new List<string> { remembered };
+        }
 
         void AddExe(string? exePath, int sourceScore = 0)
         {
@@ -1098,11 +1174,12 @@ internal static class GameLocator
 
         void SearchTree(string? root, int maxDepth, int maxDirectories, int score)
         {
-            if (string.IsNullOrWhiteSpace(root) || !Directory.Exists(root) || scannedDirectoryCount >= globalDirectoryLimit) return;
+            if (string.IsNullOrWhiteSpace(root) || !Directory.Exists(root) || scannedDirectoryCount >= globalDirectoryLimit || results.Count > 0) return;
+            progressLog?.Invoke("Klasör taranıyor: " + root);
             var queue = new Queue<(string Path, int Depth)>();
             queue.Enqueue((root, 0));
             int localCount = 0;
-            while (queue.Count > 0 && localCount < maxDirectories && scannedDirectoryCount < globalDirectoryLimit)
+            while (queue.Count > 0 && localCount < maxDirectories && scannedDirectoryCount < globalDirectoryLimit && results.Count == 0)
             {
                 var item = queue.Dequeue();
                 string path;
@@ -1112,7 +1189,9 @@ internal static class GameLocator
                 localCount++;
                 scannedDirectoryCount++;
                 AddExe(Path.Combine(path, "savagewind.exe"), score - item.Depth * 2);
-                if (item.Depth >= maxDepth) continue;
+                if (scannedDirectoryCount % 24 == 0)
+                    progress?.Invoke(Math.Clamp(24 + scannedDirectoryCount * 56 / globalDirectoryLimit, 24, 80));
+                if (results.Count > 0 || item.Depth >= maxDepth) continue;
                 try
                 {
                     foreach (string child in Directory.EnumerateDirectories(path, "*", SearchOption.TopDirectoryOnly))
@@ -1129,6 +1208,7 @@ internal static class GameLocator
             }
         }
 
+        Stage("Kayıtlı Windows oyun konumları kontrol ediliyor.", 6);
         // 1. Windows App Paths registration, if the portable build has been registered.
         foreach (RegistryHive hive in new[] { RegistryHive.CurrentUser, RegistryHive.LocalMachine })
         foreach (RegistryView view in new[] { RegistryView.Registry64, RegistryView.Registry32 })
@@ -1142,6 +1222,13 @@ internal static class GameLocator
             catch { }
         }
 
+        if (results.Count > 0)
+        {
+            Stage("Kayıtlı SavageWind yolu bulundu.", 100);
+            return OrderedResults();
+        }
+
+        Stage("RecompLauncher kitaplığı kontrol ediliyor.", 13);
         // 2. The user's RecompLauncher library.json is the authoritative location list.
         // RecompLauncher stores library_dir, library_dirs and installed-game paths here.
         string recompData = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "com.recomplauncher.app");
@@ -1192,7 +1279,14 @@ internal static class GameLocator
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or System.Security.SecurityException) { }
         }
 
+        if (results.Count > 0)
+        {
+            Stage("RecompLauncher içinde SavageWind bulundu.", 100);
+            return OrderedResults();
+        }
+
         // 3. Windows shortcuts made by Savage Wind or RecompLauncher.
+        Stage("Masaüstü ve Başlat menüsü kısayolları kontrol ediliyor.", 20);
         foreach (string shortcutRoot in new[]
         {
             Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory),
@@ -1200,7 +1294,16 @@ internal static class GameLocator
             Environment.GetFolderPath(Environment.SpecialFolder.StartMenu),
             Environment.GetFolderPath(Environment.SpecialFolder.CommonStartMenu)
         }.Where(x => !string.IsNullOrWhiteSpace(x)).Distinct(StringComparer.OrdinalIgnoreCase))
+        {
             ScanShortcuts(shortcutRoot, AddExe);
+            if (results.Count > 0) break;
+        }
+
+        if (results.Count > 0)
+        {
+            Stage("Kısayoldaki SavageWind kurulumu doğrulandı.", 100);
+            return OrderedResults();
+        }
 
         // 4. Default RecompLauncher library and common portable extraction folders.
         string profile = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
@@ -1227,32 +1330,59 @@ internal static class GameLocator
             @"D:\Games", @"D:\Game", @"D:\Emulation", @"D:\Emulators", @"D:\Portable", @"D:\Tools", @"D:\SavageWind", @"D:\SavageWindRecomp",
             @"E:\Games", @"E:\Game", @"E:\Emulation", @"E:\Emulators", @"E:\Portable", @"E:\Tools", @"E:\SavageWind", @"E:\SavageWindRecomp"
         };
+        Stage("Bilinen Recomp oyun klasörleri taranıyor.", 27);
         foreach (string library in recompLibraries.ToArray())
-            SearchTree(library, 7, 3200, 190);
+        {
+            SearchTree(library, 6, 1000, 190);
+            if (results.Count > 0) break;
+        }
+        if (results.Count > 0)
+        {
+            Stage("SavageWind, Recomp kitaplığında bulundu.", 100);
+            return OrderedResults();
+        }
+
+        Stage("Yaygın oyun klasörleri kontrol ediliyor.", 38);
         foreach (string searchRoot in searchRoots.Distinct(StringComparer.OrdinalIgnoreCase))
         {
-            int depth = searchRoot.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 6 : 4;
-            SearchTree(searchRoot, depth, 1500, 100);
+            int depth = searchRoot.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 5 : 3;
+            SearchTree(searchRoot, depth, depth >= 5 ? 700 : 420, 100);
+            if (results.Count > 0) break;
+        }
+        if (results.Count > 0)
+        {
+            Stage("SavageWind, bilinen oyun klasörlerinde bulundu.", 100);
+            return OrderedResults();
         }
 
         // 5. Other fixed disks: scan only named game/library folders, never an entire drive.
+        Stage("Diğer yerel disklerde bilinen klasörler kontrol ediliyor.", 64);
         foreach (DriveInfo drive in DriveInfo.GetDrives())
         {
             try
             {
-                if (!drive.IsReady || (drive.DriveType != DriveType.Fixed && drive.DriveType != DriveType.Removable)) continue;
+                // Avoid removable drives: they can be slow, sleeping or disconnected.
+                if (!drive.IsReady || drive.DriveType != DriveType.Fixed) continue;
                 string root = drive.RootDirectory.FullName;
                 foreach (string folderName in new[] { "Recomp Library", "RecompLibrary", "Recomp", "Games", "Game", "Emulation", "Emulators", "Portable", "Game Installs", "Downloads", "Tools", "XboxGames", "SavageWind", "SavageWindRecomp", "Savage Wind" })
                 {
                     string searchRoot = Path.Combine(root, folderName);
                     if (!Directory.Exists(searchRoot)) continue;
-                    SearchTree(searchRoot, folderName.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 7 : 4, 2600, 85);
+                    SearchTree(searchRoot, folderName.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 6 : 3, 420, 85);
+                    if (results.Count > 0) break;
                 }
+                if (results.Count > 0) break;
             }
             catch { }
         }
+        if (results.Count > 0)
+        {
+            Stage("SavageWind diğer yerel disklerde bulundu.", 100);
+            return OrderedResults();
+        }
 
         // 6. Steam libraries listed in libraryfolders.vdf.
+        Stage("Steam oyun kitaplıkları kontrol ediliyor.", 82);
         var steamRoots = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         string pf86 = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
         string pf = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
@@ -1276,7 +1406,7 @@ internal static class GameLocator
         {
             try
             {
-                if (drive.IsReady && (drive.DriveType == DriveType.Fixed || drive.DriveType == DriveType.Removable))
+                if (drive.IsReady && drive.DriveType == DriveType.Fixed)
                 {
                     string steam = Path.Combine(drive.RootDirectory.FullName, "SteamLibrary");
                     if (Directory.Exists(steam)) steamRoots.Add(steam);
@@ -1286,7 +1416,8 @@ internal static class GameLocator
         }
         foreach (string steamRoot in steamRoots.ToArray())
         {
-            SearchTree(Path.Combine(steamRoot, "steamapps", "common"), 4, 2200, 70);
+            SearchTree(Path.Combine(steamRoot, "steamapps", "common"), 3, 500, 70);
+            if (results.Count > 0) break;
             string vdf = Path.Combine(steamRoot, "steamapps", "libraryfolders.vdf");
             try
             {
@@ -1295,13 +1426,16 @@ internal static class GameLocator
                 foreach (Match match in Regex.Matches(text, "\\\"path\\\"\\s*\\\"(?<path>(?:\\\\\\\\.|[^\\\"])*?)\\\"", RegexOptions.IgnoreCase))
                 {
                     string library = match.Groups["path"].Value.Replace("\\\\", "\\");
-                    SearchTree(Path.Combine(library, "steamapps", "common"), 4, 2200, 70);
+                    SearchTree(Path.Combine(library, "steamapps", "common"), 3, 500, 70);
+                    if (results.Count > 0) break;
                 }
             }
             catch { }
         }
 
-        return results.OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.OrdinalIgnoreCase).Select(x => x.Key).ToList();
+        progressLog?.Invoke("Tarama tamamlandı. " + results.Count + " geçerli SavageWind kurulumu bulundu.");
+        progress?.Invoke(100);
+        return OrderedResults();
     }
 
     private static string JsonString(JsonElement element, string property)
@@ -1337,7 +1471,7 @@ internal static class GameLocator
             var queue = new Queue<(string Path, int Depth)>();
             queue.Enqueue((root, 0));
             int count = 0;
-            while (queue.Count > 0 && count < 600)
+            while (queue.Count > 0 && count < 240)
             {
                 var item = queue.Dequeue();
                 count++;
@@ -1394,14 +1528,32 @@ internal static class InstallerEngine
         try
         {
             if (!GameLocator.Validate(gameExe, out _)) return false;
-            string statePath = StatePath();
-            if (!File.Exists(statePath)) return false;
-            var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions);
             string root = Path.GetDirectoryName(Path.GetFullPath(gameExe))!;
-            return state is not null && string.Equals(Path.GetFullPath(state.GameRoot), root, StringComparison.OrdinalIgnoreCase)
-                && Directory.Exists(state.BackupRoot)
-                && Directory.Exists(Path.Combine(root, "mods", OriginalMod))
-                && Directory.Exists(Path.Combine(root, "mods", HybridMod));
+            string statePath = ResolveStatePathForGame(root, migrateLegacy: false);
+            if (!File.Exists(statePath)) return false;
+            AssertNoReparseIfExists(statePath);
+            var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions);
+            return state is not null
+                && string.Equals(Path.GetFullPath(state.GameRoot), root, StringComparison.OrdinalIgnoreCase)
+                && IsSafeBackupRoot(root, state.BackupRoot);
+        }
+        catch { return false; }
+    }
+
+    internal static bool IsSafeBackupRoot(string gameRoot, string backupRoot)
+    {
+        try
+        {
+            string root = Path.GetFullPath(gameRoot);
+            string expectedBase = Path.GetFullPath(Path.Combine(root, "backups", Product)) + Path.DirectorySeparatorChar;
+            string backup = Path.GetFullPath(backupRoot);
+            if (!backup.StartsWith(expectedBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(backup))
+                return false;
+
+            AssertNoReparse(backup, root);
+            string manifest = Path.Combine(backup, "backup-manifest.json");
+            AssertNoReparseIfExists(manifest);
+            return File.Exists(manifest);
         }
         catch { return false; }
     }
@@ -1498,7 +1650,7 @@ internal static class InstallerEngine
                 string modsTxt = Path.Combine(targetRoot, "mods.txt");
                 AssertNoReparseIfExists(modsTxt);
                 string backupRoot = CreateBackup(targetRoot, modsTxt, launcherTurkish, log);
-                string statePath = StatePath();
+                string statePath = ResolveStatePathForGame(targetRoot, migrateLegacy: true);
                 string previousStateBackup = Path.Combine(backupRoot, "install-state.previous.json");
                 bool previousStateExisted = File.Exists(statePath);
                 if (previousStateExisted)
@@ -1515,7 +1667,7 @@ internal static class InstallerEngine
                 }
                 catch
                 {
-                    if (previousStateExisted && File.Exists(previousStateBackup)) File.Copy(previousStateBackup, statePath, true);
+                    if (previousStateExisted && File.Exists(previousStateBackup)) RestoreInstallStateSnapshot(statePath, previousStateBackup);
                     else if (File.Exists(statePath)) File.Delete(statePath);
                     throw;
                 }
@@ -1535,28 +1687,42 @@ internal static class InstallerEngine
         }
     }
 
-    public static OperationResult RestoreLast()
+    public static OperationResult RestoreLast(string gameExe)
     {
-        string statePath = StatePath();
-        if (!File.Exists(statePath)) return new OperationResult(false, "Geri alınacak bir kurulum kaydı bulunamadı.");
+        if (!GameLocator.Validate(gameExe, out string validationMessage))
+            return new OperationResult(false, "Seçili SavageWind kurulumu doğrulanamadı; hiçbir dosya değiştirilmedi. " + validationMessage);
+        string selectedGameRoot = Path.GetDirectoryName(Path.GetFullPath(gameExe))!;
+        string statePath = ResolveStatePathForGame(selectedGameRoot, migrateLegacy: true);
+        if (!File.Exists(statePath)) return new OperationResult(false, "Seçili SavageWind kurulumu için geri alınacak bir kurulum kaydı bulunamadı.");
+        AssertNoReparseIfExists(statePath);
         var state = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(statePath), JsonOptions) ?? throw new InvalidDataException("Kurulum kaydı okunamadı.");
-        if (!GameLocator.Validate(Path.Combine(state.GameRoot, "savagewind.exe"), out _)) return new OperationResult(false, "Kayıtlı SavageWind kurulumu doğrulanamadı; hiçbir dosya değiştirilmedi.");
+        if (!string.Equals(Path.GetFullPath(state.GameRoot), selectedGameRoot, StringComparison.OrdinalIgnoreCase))
+            return new OperationResult(false, "Kurulum kaydı seçili SavageWind klasörüyle eşleşmiyor; hiçbir dosya değiştirilmedi.");
         string expectedBackupBase = Path.GetFullPath(Path.Combine(state.GameRoot, "backups", Product)) + Path.DirectorySeparatorChar;
-        if (!Path.GetFullPath(state.BackupRoot).StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(state.BackupRoot)) return new OperationResult(false, "Yedek yolu güvenli değil veya bulunamadı; hiçbir dosya değiştirilmedi.");
-        if ((File.GetAttributes(state.BackupRoot) & FileAttributes.ReparsePoint) != 0) return new OperationResult(false, "Yedek klasörü bağlantı noktası; hiçbir dosya değiştirilmedi.");
-        var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(state.BackupRoot, "backup-manifest.json")), JsonOptions) ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
+        string backupFullPath = Path.GetFullPath(state.BackupRoot);
+        if (!backupFullPath.StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase) || !Directory.Exists(backupFullPath)) return new OperationResult(false, "Yedek yolu güvenli değil veya bulunamadı; hiçbir dosya değiştirilmedi.");
+        // Check every existing parent between the game root and backup folder.
+        // Checking only the final directory would miss a junction in an ancestor.
+        AssertNoReparse(backupFullPath, state.GameRoot);
+        string backupManifestPath = Path.Combine(backupFullPath, "backup-manifest.json");
+        AssertNoReparseIfExists(backupManifestPath);
+        var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(backupManifestPath), JsonOptions) ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
         string previousStateBackupPath = Path.Combine(state.BackupRoot, "install-state.previous.json");
+        AssertNoReparseIfExists(previousStateBackupPath);
         InstallState? previousInstallState = null;
         if (File.Exists(previousStateBackupPath))
         {
             previousInstallState = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(previousStateBackupPath), JsonOptions)
                 ?? throw new InvalidDataException("Önceki kurulum kaydı okunamadı; hiçbir dosya değiştirilmedi.");
             string previousBackupRoot = Path.GetFullPath(previousInstallState.BackupRoot);
+            string previousManifestPath = Path.Combine(previousBackupRoot, "backup-manifest.json");
             if (!string.Equals(Path.GetFullPath(previousInstallState.GameRoot), Path.GetFullPath(state.GameRoot), StringComparison.OrdinalIgnoreCase)
                 || !previousBackupRoot.StartsWith(expectedBackupBase, StringComparison.OrdinalIgnoreCase)
                 || !Directory.Exists(previousBackupRoot)
-                || !File.Exists(Path.Combine(previousBackupRoot, "backup-manifest.json")))
+                || !File.Exists(previousManifestPath))
                 throw new InvalidDataException("Önceki kurulum kaydı güvenli biçimde doğrulanamadı; hiçbir dosya değiştirilmedi.");
+            AssertNoReparse(previousBackupRoot, state.GameRoot);
+            AssertNoReparseIfExists(previousManifestPath);
         }
         string modsDir = Path.Combine(state.GameRoot, "mods");
         if (Directory.Exists(modsDir) && (File.GetAttributes(modsDir) & FileAttributes.ReparsePoint) != 0) return new OperationResult(false, "mods klasörü bağlantı noktası; hiçbir dosya değiştirilmedi.");
@@ -1571,6 +1737,8 @@ internal static class InstallerEngine
         Directory.CreateDirectory(modsDir);
         string? modsTxtRollback = null;
         string modsTxtPath = Path.Combine(state.GameRoot, "mods.txt");
+        AssertNoReparseIfExists(modsTxtPath);
+        AssertNoReparseIfExists(Path.Combine(state.BackupRoot, "mods.txt"));
         bool hadModsTxtBeforeRestore = File.Exists(modsTxtPath);
         if (hadModsTxtBeforeRestore)
         {
@@ -1579,6 +1747,13 @@ internal static class InstallerEngine
         }
         string preservedRoot = Path.Combine(state.BackupRoot, "Current-Before-Restore-" + Guid.NewGuid().ToString("N"));
         string failedRoot = Path.Combine(state.BackupRoot, "Failed-Restore-" + Guid.NewGuid().ToString("N"));
+        object? launcherEnvBeforeRestore = null;
+        bool launcherEnvExistedBeforeRestore = false;
+        using (var environmentKey = Registry.CurrentUser.OpenSubKey("Environment", writable: false))
+        {
+            launcherEnvBeforeRestore = environmentKey?.GetValue("SAVAGEWIND_MENU_LANG", null, RegistryValueOptions.DoNotExpandEnvironmentNames);
+            launcherEnvExistedBeforeRestore = launcherEnvBeforeRestore is not null;
+        }
         try
         {
             foreach (string name in new[] { OriginalMod, HybridMod })
@@ -1604,12 +1779,12 @@ internal static class InstallerEngine
                 }
                 if (restoreTemp is not null) Directory.Move(restoreTemp, live);
             }
-            RestorePreviousModLines(modsTxtPath, manifest);
+            RestorePreviousModLines(modsTxtPath, manifest, state.BackupRoot);
             RestoreLauncherLanguage(manifest);
             // Keep the previous install record when this was an update/reinstall,
             // so the user can roll back one installation generation at a time.
             if (previousInstallState is not null)
-                File.Copy(previousStateBackupPath, statePath, true);
+                RestoreInstallStateSnapshot(statePath, previousStateBackupPath);
             else
                 File.Delete(statePath);
             return new OperationResult(true, "Önceki mod klasörleri geri yüklendi. Güncel kurulum kopyası yedekte Current-Before-Restore altında saklandı.\n\nYedek: " + state.BackupRoot);
@@ -1628,9 +1803,11 @@ internal static class InstallerEngine
                 }
                 if (Directory.Exists(preserved) && !Directory.Exists(live)) Directory.Move(preserved, live);
             }
-            if (modsTxtRollback is not null && File.Exists(modsTxtRollback)) File.Copy(modsTxtRollback, modsTxtPath, true);
-            else if (!hadModsTxtBeforeRestore && File.Exists(modsTxtPath)) File.Delete(modsTxtPath);
-            try { RestoreLauncherLanguage(manifest); } catch { }
+            if (modsTxtRollback is not null && File.Exists(modsTxtRollback))
+                RestoreFileSnapshotAtomically(modsTxtPath, modsTxtRollback, "mods.txt");
+            else if (!hadModsTxtBeforeRestore && File.Exists(modsTxtPath))
+                File.Delete(modsTxtPath);
+            try { RestoreLauncherLanguage(launcherEnvExistedBeforeRestore, launcherEnvBeforeRestore?.ToString()); } catch { }
             throw;
         }
     }
@@ -1681,6 +1858,37 @@ internal static class InstallerEngine
         return root;
     }
 
+    internal static void ValidateManifestPathSet(IEnumerable<string> manifestPaths, IEnumerable<string> actualPaths, string label)
+    {
+        static string Normalize(string path) => path.Replace('\\', '/');
+        var listed = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (string rawPath in manifestPaths)
+        {
+            string path = Normalize(rawPath);
+            if (string.IsNullOrWhiteSpace(path))
+                throw new InvalidDataException($"{label} manifestinde boş dosya yolu var.");
+            if (!listed.Add(path))
+                throw new InvalidDataException($"{label} manifestinde yinelenen dosya yolu var: {path}");
+        }
+
+        string[] actualList = actualPaths.Select(Normalize).ToArray();
+        var actual = new HashSet<string>(actualList, StringComparer.OrdinalIgnoreCase);
+        if (actual.Count != actualList.Length || !listed.SetEquals(actual))
+            throw new InvalidDataException($"{label} manifestindeki dosya listesi gerçek JSON dosyalarıyla birebir eşleşmiyor.");
+    }
+
+    private static string NormalizeAndValidateRelativePath(string relative, string label)
+    {
+        string normalized = relative.Replace('\\', '/');
+        if (string.IsNullOrWhiteSpace(normalized)
+            || normalized.StartsWith("/", StringComparison.Ordinal)
+            || normalized.Contains(':')
+            || Path.IsPathRooted(normalized)
+            || normalized.Split('/').Any(segment => segment.Length == 0 || segment is "." or ".."))
+            throw new InvalidDataException($"{label} içinde güvenli olmayan göreli yol: {relative}");
+        return normalized;
+    }
+
     private static void ValidateOriginalSource(string sourceText, string metadata, Action<string> log)
     {
         string contextPath = Path.Combine(metadata, "SOURCE-INFO.json");
@@ -1690,24 +1898,30 @@ internal static class InstallerEngine
         int count = context.RootElement.GetProperty("source_file_count").GetInt32();
         if (commit != "06654862829f7b9947f6dcbea3aed3cd5b1b75f9" || count != 1060)
             throw new InvalidDataException("Orijinal Türkçe kaynak sürümü beklenen v1.3.0 kaynağı değil.");
+
         int verified = 0;
+        var manifestPaths = new List<string>();
         foreach (var row in ReadCsv(File.ReadAllText(treePath, Encoding.UTF8)).Skip(1))
         {
             if (row.Count < 4) continue;
-            string relative = row[0].Replace('/', Path.DirectorySeparatorChar);
-            if (relative.Contains("..") || Path.IsPathRooted(relative)) throw new InvalidDataException("Orijinal kaynak manifestinde geçersiz yol.");
-            string file = Path.GetFullPath(Path.Combine(sourceText, relative));
+            string relative = NormalizeAndValidateRelativePath(row[0], "Orijinal kaynak manifesti");
+            string file = Path.GetFullPath(Path.Combine(sourceText, relative.Replace('/', Path.DirectorySeparatorChar)));
             if (!file.StartsWith(Path.GetFullPath(sourceText) + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("Orijinal kaynak yolu kök dışına çıkıyor.");
             if (!File.Exists(file)) throw new FileNotFoundException("Orijinal Türkçe kaynak dosyası eksik: " + relative);
             var info = new FileInfo(file);
-            if (info.Length != long.Parse(row[1])) throw new InvalidDataException("Orijinal kaynak boyutu uyuşmuyor: " + relative);
+            if (info.Length != long.Parse(row[1], System.Globalization.CultureInfo.InvariantCulture)) throw new InvalidDataException("Orijinal kaynak boyutu uyuşmuyor: " + relative);
             string hash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(file))).ToLowerInvariant();
             if (!hash.Equals(row[2], StringComparison.OrdinalIgnoreCase) || row[3] != commit) throw new InvalidDataException("Orijinal kaynak hash/commit uyuşmuyor: " + relative);
             using var json = JsonDocument.Parse(File.ReadAllText(file, Encoding.UTF8));
             if (!json.RootElement.TryGetProperty("entries", out var entries) || entries.ValueKind != JsonValueKind.Array) throw new InvalidDataException("Orijinal JSON entries yapısı geçersiz: " + relative);
+            manifestPaths.Add(relative);
             verified++;
         }
-        if (verified != 1060 || Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories).Length != 1060)
+
+        string[] actualPaths = Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories)
+            .Select(path => Path.GetRelativePath(sourceText, path).Replace('\\', '/')).ToArray();
+        ValidateManifestPathSet(manifestPaths, actualPaths, "Orijinal Türkçe kaynak");
+        if (verified != 1060 || actualPaths.Length != 1060)
             throw new InvalidDataException($"Orijinal Türkçe kaynak doğrulaması eksik: {verified}/1060.");
         log("Orijinal Türkçe kaynakları doğrulandı: 1.060/1.060.");
     }
@@ -1724,24 +1938,30 @@ internal static class InstallerEngine
         string expectedManifestHash = root.GetProperty("integrity").GetProperty("candidate_tree_manifest_sha256").GetString() ?? "";
         if (commit != "06654862829f7b9947f6dcbea3aed3cd5b1b75f9" || count != 1060 || manifestHash != expectedManifestHash)
             throw new InvalidDataException("Hibrit kaynak manifesti beklenen sürümle uyuşmuyor.");
+
         int verified = 0;
+        var manifestPaths = new List<string>();
         foreach (var row in ReadCsv(File.ReadAllText(treePath, Encoding.UTF8)).Skip(1))
         {
             if (row.Count < 4) continue;
-            string relative = row[0].Replace('/', Path.DirectorySeparatorChar);
-            if (relative.Contains("..") || Path.IsPathRooted(relative)) throw new InvalidDataException("Kaynak manifestinde geçersiz yol.");
-            string path = Path.GetFullPath(Path.Combine(sourceText, relative));
+            string relative = NormalizeAndValidateRelativePath(row[0], "Hibrit kaynak manifesti");
+            string path = Path.GetFullPath(Path.Combine(sourceText, relative.Replace('/', Path.DirectorySeparatorChar)));
             if (!path.StartsWith(Path.GetFullPath(sourceText) + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("Kaynak yolu kök dışına çıkıyor.");
             if (!File.Exists(path)) throw new FileNotFoundException("Hibrit kaynak dosyası eksik: " + relative);
             var fi = new FileInfo(path);
-            if (fi.Length != long.Parse(row[1])) throw new InvalidDataException("Kaynak boyutu uyuşmuyor: " + relative);
+            if (fi.Length != long.Parse(row[1], System.Globalization.CultureInfo.InvariantCulture)) throw new InvalidDataException("Kaynak boyutu uyuşmuyor: " + relative);
             string hash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant();
             if (!hash.Equals(row[2], StringComparison.OrdinalIgnoreCase) || row[3] != commit) throw new InvalidDataException("Kaynak hash/commit uyuşmuyor: " + relative);
+            manifestPaths.Add(relative);
             verified++;
         }
-        if (verified != 1060) throw new InvalidDataException($"Hibrit kaynak doğrulaması eksik: {verified}/1060.");
-        int actualJson = Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories).Length;
-        if (actualJson != 1060) throw new InvalidDataException("Kaynak klasöründe manifest dışı veya eksik JSON bulundu.");
+
+        string[] actualPaths = Directory.GetFiles(sourceText, "*.json", SearchOption.AllDirectories)
+            .Select(path => Path.GetRelativePath(sourceText, path).Replace('\\', '/')).ToArray();
+        ValidateManifestPathSet(manifestPaths, actualPaths, "Hibrit kaynak");
+        if (verified != 1060 || actualPaths.Length != 1060)
+            throw new InvalidDataException($"Hibrit kaynak doğrulaması eksik: {verified}/1060.");
+
         VerifyTask07Patches(sourceText, Path.Combine(metadata, "TASK07-RECORD-PATCH.csv"));
         log("Hibrit çeviri kaynakları doğrulandı: 1.060/1.060.");
     }
@@ -1750,12 +1970,18 @@ internal static class InstallerEngine
     {
         var rows = ReadCsv(File.ReadAllText(csvPath, Encoding.UTF8)).Skip(1).ToList();
         if (rows.Count != 168) throw new InvalidDataException("Task07 onaylı terim listesi 168 satır değil.");
+        string sourceRoot = Path.GetFullPath(sourceText) + Path.DirectorySeparatorChar;
+        var seenRecords = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var row in rows)
         {
             if (row.Count < 7) throw new InvalidDataException("Task07 CSV kaydı bozuk.");
-            string relative = row[2].Replace('/', Path.DirectorySeparatorChar);
+            string relative = NormalizeAndValidateRelativePath(row[2], "Task07 onaylı terim listesi");
             string label = row[3]; string sourceEn = row[4]; string approvedTr = row[6];
-            string file = Path.Combine(sourceText, relative);
+            if (string.IsNullOrWhiteSpace(label) || !seenRecords.Add(relative + "\0" + label))
+                throw new InvalidDataException("Task07 onaylı terim listesinde boş veya yinelenen kayıt var.");
+            string file = Path.GetFullPath(Path.Combine(sourceText, relative.Replace('/', Path.DirectorySeparatorChar)));
+            if (!file.StartsWith(sourceRoot, StringComparison.OrdinalIgnoreCase) || !File.Exists(file))
+                throw new InvalidDataException("Task07 kaynak yolu bulunamadı veya kaynak kökünün dışında: " + relative);
             using var doc = JsonDocument.Parse(File.ReadAllText(file, Encoding.UTF8));
             var match = doc.RootElement.GetProperty("entries").EnumerateArray().Where(e => e.GetProperty("label").GetString() == label).ToArray();
             if (match.Length != 1 || match[0].GetProperty("en").GetString() != sourceEn || match[0].GetProperty("tr").GetString() != approvedTr)
@@ -1925,6 +2151,8 @@ internal static class InstallerEngine
         Directory.CreateDirectory(baseRoot);
         string backup = Path.Combine(baseRoot, DateTime.UtcNow.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(backup);
+        try
+        {
         string mods = Path.Combine(gameRoot, "mods");
         bool originalExists = Directory.Exists(Path.Combine(mods, OriginalMod));
         bool hybridExists = Directory.Exists(Path.Combine(mods, HybridMod));
@@ -1962,6 +2190,14 @@ internal static class InstallerEngine
         File.WriteAllText(Path.Combine(backup, "backup-manifest.json"), JsonSerializer.Serialize(manifest, JsonOptions), new UTF8Encoding(false));
         log("Mevcut iki modun tam kopyası ve mods.txt yedeklendi; hash doğrulaması tamamlandı.");
         return backup;
+        }
+        catch
+        {
+            // A failed snapshot is never a usable rollback point. Remove its
+            // partial contents so the next attempt starts from a clean backup.
+            TryDeleteDirectory(backup);
+            throw;
+        }
     }
 
     private static void ApplyStandaloneTransaction(string gameRoot, string stageOriginal, string stageHybrid, string modsTxt, string backupRoot, bool launcherTurkish, Action<string> log)
@@ -1992,50 +2228,112 @@ internal static class InstallerEngine
                 output.Add(line);
             }
             string temp = modsTxt + ".new." + Guid.NewGuid().ToString("N");
-            File.WriteAllText(temp, string.Join(Environment.NewLine, output) + Environment.NewLine, new UTF8Encoding(false));
-            if (File.Exists(modsTxt)) File.Replace(temp, modsTxt, null); else File.Move(temp, modsTxt);
+            try
+            {
+                File.WriteAllText(temp, string.Join(Environment.NewLine, output) + Environment.NewLine, new UTF8Encoding(false));
+                if (File.Exists(modsTxt)) File.Replace(temp, modsTxt, null); else File.Move(temp, modsTxt);
+            }
+            finally
+            {
+                if (File.Exists(temp)) File.Delete(temp);
+            }
             SetLauncherLanguage(launcherTurkish);
             ValidateInstalledMods(gameRoot);
             log("mods.txt ve kurulu modlar doğrulandı; Hibrit mod birinci öncelikte.");
         }
-        catch
+        catch (Exception installationError)
         {
+            var rollbackErrors = new List<Exception>();
             string failedRoot = Path.Combine(backupRoot, "Failed-Install");
             foreach (string name in names.Reverse())
             {
                 string live = Path.Combine(mods, name);
                 string previous = Path.Combine(liveSnapshot, name);
-                if (Directory.Exists(live))
+                try
                 {
-                    string failed = Path.Combine(failedRoot, name);
-                    Directory.CreateDirectory(Path.GetDirectoryName(failed)!);
-                    if (!Directory.Exists(failed)) Directory.Move(live, failed);
+                    if (Directory.Exists(live))
+                    {
+                        string failed = Path.Combine(failedRoot, name);
+                        Directory.CreateDirectory(Path.GetDirectoryName(failed)!);
+                        if (!Directory.Exists(failed)) Directory.Move(live, failed);
+                    }
+                    if (Directory.Exists(previous) && !Directory.Exists(live)) Directory.Move(previous, live);
                 }
-                if (Directory.Exists(previous) && !Directory.Exists(live)) Directory.Move(previous, live);
+                catch (Exception ex)
+                {
+                    rollbackErrors.Add(new IOException("Kurulum geri alınırken mod klasörü kurtarılamadı: " + name, ex));
+                }
             }
-            string backupModsTxt = Path.Combine(backupRoot, "mods.txt");
-            var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)!;
-            if (manifest.ModsTxtExisted && File.Exists(backupModsTxt)) File.Copy(backupModsTxt, modsTxt, true);
-            else if (!manifest.ModsTxtExisted && File.Exists(modsTxt)) File.Delete(modsTxt);
-            RestoreLauncherLanguage(manifest);
+
+            try
+            {
+                var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)
+                    ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
+                RestorePreviousModLines(modsTxt, manifest, backupRoot);
+            }
+            catch (Exception ex)
+            {
+                rollbackErrors.Add(new IOException("Önceki mods.txt geri yüklenemedi.", ex));
+            }
+
+            try
+            {
+                var manifest = JsonSerializer.Deserialize<BackupManifest>(File.ReadAllText(Path.Combine(backupRoot, "backup-manifest.json")), JsonOptions)
+                    ?? throw new InvalidDataException("Yedek manifesti okunamadı.");
+                RestoreLauncherLanguage(manifest);
+            }
+            catch (Exception ex)
+            {
+                rollbackErrors.Add(new IOException("SavageWind menü dili önceki değerine döndürülemedi.", ex));
+            }
+
+            if (rollbackErrors.Count > 0)
+            {
+                rollbackErrors.Insert(0, installationError);
+                throw new AggregateException(
+                    "Kurulum başarısız oldu; geri alma sırasında da hata oluştu. Oyun klasörünü ve yedekleri kontrol edin.",
+                    rollbackErrors);
+            }
             throw;
         }
     }
 
-    private static void RestorePreviousModLines(string modsTxt, BackupManifest manifest)
+    private static void RestorePreviousModLines(string modsTxt, BackupManifest manifest, string backupRoot)
     {
-        var current = File.Exists(modsTxt) ? File.ReadAllLines(modsTxt, Encoding.UTF8).ToList() : new List<string>();
-        current.RemoveAll(line => Regex.IsMatch(line, @"^\s*[01]\s+(BotW-Hybrid-Localization|BotW-Turkce-Yama)\s*$", RegexOptions.IgnoreCase));
-        // The most reliable source is the full backup kept in the active install record.
-        string? backupRoot = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(StatePath()), JsonOptions)?.BackupRoot;
-        if (backupRoot is not null && File.Exists(Path.Combine(backupRoot, "mods.txt")))
+        RestorePreviousModList(modsTxt, backupRoot, manifest.ModsTxtExisted);
+    }
+
+    // Restore the complete snapshot, not just the project's two entries. This
+    // preserves the user's exact mod order, comments, blank lines, encoding and
+    // line endings from before installation.
+    internal static void RestorePreviousModList(string modsTxt, string backupRoot, bool modsTxtExisted)
+    {
+        AssertNoReparseIfExists(modsTxt);
+        string backupModsTxt = Path.Combine(backupRoot, "mods.txt");
+        if (modsTxtExisted)
         {
-            var oldLines = File.ReadAllLines(Path.Combine(backupRoot, "mods.txt"), Encoding.UTF8);
-            var oldOwned = oldLines.Where(line => Regex.IsMatch(line, @"^\s*[01]\s+(BotW-Hybrid-Localization|BotW-Turkce-Yama)\s*$", RegexOptions.IgnoreCase)).ToList();
-            current.InsertRange(0, oldOwned);
+            AssertNoReparseIfExists(backupModsTxt);
+            if (!File.Exists(backupModsTxt))
+                throw new FileNotFoundException("Önceki mods.txt yedeği bulunamadı; mevcut dosya değiştirilmedi.", backupModsTxt);
+
+            string parent = Path.GetDirectoryName(Path.GetFullPath(modsTxt))!;
+            Directory.CreateDirectory(parent);
+            string temp = Path.Combine(parent, "." + Path.GetFileName(modsTxt) + ".restore-" + Guid.NewGuid().ToString("N"));
+            try
+            {
+                File.Copy(backupModsTxt, temp, overwrite: false);
+                if (File.Exists(modsTxt)) File.Replace(temp, modsTxt, null);
+                else File.Move(temp, modsTxt);
+            }
+            finally
+            {
+                if (File.Exists(temp)) File.Delete(temp);
+            }
         }
-        if (current.Count == 0 && !manifest.ModsTxtExisted) { if (File.Exists(modsTxt)) File.Delete(modsTxt); }
-        else File.WriteAllText(modsTxt, string.Join(Environment.NewLine, current) + Environment.NewLine, new UTF8Encoding(false));
+        else if (File.Exists(modsTxt))
+        {
+            File.Delete(modsTxt);
+        }
     }
 
     private static void SetLauncherLanguage(bool turkish)
@@ -2046,10 +2344,13 @@ internal static class InstallerEngine
         BroadcastEnvironmentChange();
     }
 
-    private static void RestoreLauncherLanguage(BackupManifest manifest)
+    private static void RestoreLauncherLanguage(BackupManifest manifest) =>
+        RestoreLauncherLanguage(manifest.LauncherEnvExisted, manifest.LauncherEnvValue);
+
+    private static void RestoreLauncherLanguage(bool existed, string? value)
     {
         using var key = Registry.CurrentUser.CreateSubKey("Environment", writable: true);
-        if (manifest.LauncherEnvExisted) key.SetValue("SAVAGEWIND_MENU_LANG", manifest.LauncherEnvValue ?? "", RegistryValueKind.String);
+        if (existed) key.SetValue("SAVAGEWIND_MENU_LANG", value ?? "", RegistryValueKind.String);
         else key.DeleteValue("SAVAGEWIND_MENU_LANG", false);
         BroadcastEnvironmentChange();
     }
@@ -2063,10 +2364,104 @@ internal static class InstallerEngine
 
     private static void SaveInstallState(string gameRoot, string backupRoot)
     {
-        string dir = Path.GetDirectoryName(StatePath())!; Directory.CreateDirectory(dir);
-        File.WriteAllText(StatePath(), JsonSerializer.Serialize(new InstallState(gameRoot, backupRoot), JsonOptions), new UTF8Encoding(false));
+        string statePath = StatePath(gameRoot);
+        string dir = Path.GetDirectoryName(statePath)!;
+        Directory.CreateDirectory(dir);
+        string temp = statePath + ".tmp-" + Guid.NewGuid().ToString("N");
+        try
+        {
+            File.WriteAllText(temp, JsonSerializer.Serialize(new InstallState(gameRoot, backupRoot), JsonOptions), new UTF8Encoding(false));
+            if (File.Exists(statePath)) File.Replace(temp, statePath, null);
+            else File.Move(temp, statePath);
+        }
+        finally
+        {
+            if (File.Exists(temp)) File.Delete(temp);
+        }
     }
-    private static string StatePath() => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Product, "install-state.json");
+
+    internal static void RestoreInstallStateSnapshot(string statePath, string backupStatePath) =>
+        RestoreFileSnapshotAtomically(statePath, backupStatePath, "kurulum kaydı");
+
+    private static void RestoreFileSnapshotAtomically(string targetPath, string snapshotPath, string label)
+    {
+        AssertNoReparseIfExists(targetPath);
+        AssertNoReparseIfExists(snapshotPath);
+        if (!File.Exists(snapshotPath))
+            throw new FileNotFoundException($"Önceki {label} yedeği bulunamadı; mevcut dosya değiştirilmedi.", snapshotPath);
+
+        string parent = Path.GetDirectoryName(Path.GetFullPath(targetPath))!;
+        Directory.CreateDirectory(parent);
+        string temp = Path.Combine(parent, "." + Path.GetFileName(targetPath) + ".restore-" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            File.Copy(snapshotPath, temp, overwrite: false);
+            string snapshotHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(snapshotPath))).ToLowerInvariant();
+            string tempHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(temp))).ToLowerInvariant();
+            if (!snapshotHash.Equals(tempHash, StringComparison.Ordinal))
+                throw new IOException($"Önceki {label} kopyası doğrulanamadı; mevcut dosya değiştirilmedi.");
+
+            if (File.Exists(targetPath)) File.Replace(temp, targetPath, null);
+            else File.Move(temp, targetPath);
+        }
+        finally
+        {
+            if (File.Exists(temp)) File.Delete(temp);
+        }
+    }
+
+    internal static string StatePath(string gameRoot)
+    {
+        string normalizedRoot = Path.GetFullPath(gameRoot)
+            .TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)
+            .ToUpperInvariant();
+        string key = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(normalizedRoot))).ToLowerInvariant();
+        return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Product, "Installs", key + ".json");
+    }
+
+    private static string LegacyStatePath() =>
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Product, "install-state.json");
+
+    private static string ResolveStatePathForGame(string gameRoot, bool migrateLegacy)
+    {
+        string statePath = StatePath(gameRoot);
+        if (File.Exists(statePath))
+        {
+            AssertNoReparseIfExists(statePath);
+            return statePath;
+        }
+
+        string legacyPath = LegacyStatePath();
+        if (!File.Exists(legacyPath)) return statePath;
+        AssertNoReparseIfExists(legacyPath);
+        var legacyState = JsonSerializer.Deserialize<InstallState>(File.ReadAllText(legacyPath), JsonOptions);
+        if (legacyState is null
+            || !string.Equals(Path.GetFullPath(legacyState.GameRoot), Path.GetFullPath(gameRoot), StringComparison.OrdinalIgnoreCase))
+            return statePath;
+
+        // Beta 6 stored one global state file. Migrate it only when its recorded
+        // game root matches the selected installation; never attach it to another game.
+        if (!migrateLegacy) return legacyPath;
+
+        string directory = Path.GetDirectoryName(statePath)!;
+        Directory.CreateDirectory(directory);
+        string temp = statePath + ".migration-" + Guid.NewGuid().ToString("N");
+        try
+        {
+            File.Copy(legacyPath, temp, overwrite: false);
+            string sourceHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(legacyPath))).ToLowerInvariant();
+            string copyHash = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(temp))).ToLowerInvariant();
+            if (!sourceHash.Equals(copyHash, StringComparison.Ordinal))
+                throw new IOException("Önceki Beta 6 kurulum kaydı taşınırken doğrulanamadı.");
+            File.Move(temp, statePath);
+            try { File.Delete(legacyPath); } catch { }
+            return statePath;
+        }
+        finally
+        {
+            if (File.Exists(temp)) File.Delete(temp);
+        }
+    }
 
     private static void WriteModMetadata(string modRoot, string version, string description)
     {
@@ -2082,19 +2477,45 @@ internal static class InstallerEngine
         File.WriteAllText(Path.Combine(modRoot, "info.json"), JsonSerializer.Serialize(info, JsonOptions), new UTF8Encoding(false));
     }
 
-    private static string DirectoryTreeHash(string root)
+    internal static string DirectoryTreeHash(string root)
     {
-        if (!Directory.Exists(root) || (File.GetAttributes(root) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("Klasör normal bir dizin değil: " + root);
-        foreach (string dir in Directory.GetDirectories(root, "*", SearchOption.AllDirectories))
-            if ((File.GetAttributes(dir) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("Klasörde junction/symlink var: " + dir);
-        using var sha = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
-        foreach (string file in Directory.GetFiles(root, "*", SearchOption.AllDirectories).OrderBy(x => Path.GetRelativePath(root, x), StringComparer.OrdinalIgnoreCase))
+        if (!Directory.Exists(root) || (File.GetAttributes(root) & FileAttributes.ReparsePoint) != 0)
+            throw new InvalidDataException("Klasör normal bir dizin değil: " + root);
+
+        // Walk one directory at a time. Recursive SearchOption enumeration can
+        // descend into a junction before the caller gets a chance to reject it.
+        var pending = new Stack<DirectoryInfo>();
+        var files = new List<FileInfo>();
+        pending.Push(new DirectoryInfo(root));
+        while (pending.Count > 0)
         {
-            if ((File.GetAttributes(file) & FileAttributes.ReparsePoint) != 0) throw new InvalidDataException("Dosya reparse point: " + file);
-            string relative = Path.GetRelativePath(root, file).Replace('\\', '/');
+            DirectoryInfo current = pending.Pop();
+            if (!current.Exists || (current.Attributes & FileAttributes.ReparsePoint) != 0)
+                throw new InvalidDataException("Klasörde junction/symlink var: " + current.FullName);
+
+            foreach (FileInfo file in current.GetFiles())
+            {
+                if ((file.Attributes & FileAttributes.ReparsePoint) != 0)
+                    throw new InvalidDataException("Dosya reparse point: " + file.FullName);
+                files.Add(file);
+            }
+
+            foreach (DirectoryInfo directory in current.GetDirectories())
+            {
+                if ((directory.Attributes & FileAttributes.ReparsePoint) != 0)
+                    throw new InvalidDataException("Klasörde junction/symlink var: " + directory.FullName);
+                pending.Push(directory);
+            }
+        }
+
+        // Keep the existing hash format for compatibility with Beta 6 backups.
+        using var sha = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        foreach (FileInfo file in files.OrderBy(x => Path.GetRelativePath(root, x.FullName), StringComparer.OrdinalIgnoreCase))
+        {
+            string relative = Path.GetRelativePath(root, file.FullName).Replace('\\', '/');
             byte[] name = Encoding.UTF8.GetBytes(relative + "\0");
             sha.AppendData(name);
-            using var stream = File.OpenRead(file);
+            using var stream = file.OpenRead();
             byte[] buffer = new byte[1024 * 128]; int read;
             while ((read = stream.Read(buffer, 0, buffer.Length)) > 0) sha.AppendData(buffer, 0, read);
         }

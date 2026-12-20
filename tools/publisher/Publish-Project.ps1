@@ -2,7 +2,7 @@
 param(
     [ValidateSet('Initialize','Release','All')]
     [string]$Mode = 'Initialize',
-    [string]$Version = 'v0.1.0-beta.6'
+    [string]$Version = 'v0.1.0-beta.7'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -434,7 +434,7 @@ function Commit-And-Push([string]$Gh, [string]$Target, [string]$Owner, [string]$
     Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'config','user.name',$displayName) | Out-Null
     Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'config','user.email',$email) | Out-Null
 
-    Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'add','--','README.md','PROJECT-INFO.json','installer','tools/publisher','.github/ISSUE_TEMPLATE','docs') | Out-Null
+    Invoke-Native -File $git -CliArgs @('-C',$RepoDir,'add','--','README.md','PROJECT-INFO.json','kurulum.bat','ceviri_raporu.md','installer','tools/publisher','.github/ISSUE_TEMPLATE','.github/workflows','docs') | Out-Null
     & $git -C $RepoDir diff --cached --quiet
     $diffCode = $LASTEXITCODE
     if ($diffCode -eq 1) {
@@ -466,6 +466,14 @@ function Publish-Beta([string]$Gh, [string]$Target, [string]$RepoDir, [string]$O
     Write-Step 'Tek dosyali Windows installer derleniyor'
     & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $buildScript -UpdateRepositoryOwner $Owner -Version $Version
     if ($LASTEXITCODE -ne 0) { Fail 'Installer derlemesi basarisiz. GitHub kaynak deposu korunuyor; Release olusturulmadi.' }
+
+    $browserBuildScript = Join-Path $RepoDir 'installer\Build\Build-BrowserPackage.ps1'
+    if (-not (Test-Path -LiteralPath $browserBuildScript)) { Fail "Browser package build scripti yok: $browserBuildScript" }
+    Write-Step 'Modern browser paketi ve self-update dosyalari hazirlaniyor'
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $browserBuildScript -RepoDir $RepoDir -Version $Version
+    if ($LASTEXITCODE -ne 0) { Fail 'Browser paketi derlenemedi. GitHub Release olusturulmadi.' }
+    $browserZip = Join-Path $RepoDir 'installer\dist-browser\BotW-SavageWind-HybridTR-Browser.zip'
+    if (-not (Test-Path -LiteralPath $browserZip -PathType Leaf)) { Fail 'Browser ZIP cikisi bulunamadi. Release olusturulmadi.' }
 
     $dist = Join-Path $RepoDir 'installer\dist'
     $exe = Join-Path $dist 'BotW-SavageWind-HybridTR-Setup.exe'
@@ -541,7 +549,7 @@ function Publish-Beta([string]$Gh, [string]$Target, [string]$RepoDir, [string]$O
     }
 
     Write-Step "Beta Release olusturuluyor: $Version"
-    Invoke-Native -File $Gh -CliArgs @('release','create',$Version,$exe,$hashFile,'--repo',$Target,'--title',"$projectTitle $Version",'--notes-file',$notes,'--prerelease','--verify-tag') | Out-Null
+    Invoke-Native -File $Gh -CliArgs @('release','create',$Version,$exe,$browserZip,$hashFile,'--repo',$Target,'--title',"$projectTitle $Version",'--notes-file',$notes,'--prerelease','--verify-tag') | Out-Null
 
     $viewResult = Invoke-NativeCapture -File $Gh -CliArgs @('release','view',$Version,'--repo',$Target,'--json','tagName,isPrerelease,assets,url')
     if ($viewResult.ExitCode -ne 0) {
@@ -554,10 +562,10 @@ function Publish-Beta([string]$Gh, [string]$Target, [string]$RepoDir, [string]$O
     if ([string]$releaseInfo.tagName -cne $Version) { Fail 'GitHub Release tag bilgisi beklenen surumle eslesmiyor.' }
     if (-not [bool]$releaseInfo.isPrerelease) { Fail 'GitHub Release prerelease olarak isaretlenmemis.' }
     $assetNames = @($releaseInfo.assets | ForEach-Object { [string]$_.name })
-    if ($assetNames -notcontains 'BotW-SavageWind-HybridTR-Setup.exe' -or $assetNames -notcontains 'SHA256.txt') {
-        Fail 'Release olustu ancak beklenen EXE/SHA256 dosyalarinin ikisi de yuklenmis gorunmuyor.'
+    if ($assetNames -notcontains 'BotW-SavageWind-HybridTR-Setup.exe' -or $assetNames -notcontains 'BotW-SavageWind-HybridTR-Browser.zip' -or $assetNames -notcontains 'SHA256.txt') {
+        Fail 'Release olustu ancak EXE, Browser ZIP ve SHA256 dosyalarinin tamami yuklenmis gorunmuyor.'
     }
-    Write-Ok "Beta yayini ve iki dosya dogrulandi: https://github.com/$Target/releases/tag/$Version"
+    Write-Ok "Beta yayini ve uc varlik dogrulandi: https://github.com/$Target/releases/tag/$Version"
 }
 
 try {

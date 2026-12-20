@@ -1,18 +1,29 @@
 # Tek tıkla yayınlama
 
-Windows'ta `tools/publisher/Run-Publisher.cmd` dosyasını çalıştır. Araç GitHub oturumunu kontrol eder; kaynak depoyu gerçek fork olarak hesabında hazırlar; proje kaynaklarını gönderir; tek dosyalı installer'ı derler; SHA-256 dosyasını üretir ve Beta Release'i açar.
+Windows'ta `tools/publisher/Run-Publisher.cmd` dosyasını çalıştır. Araç GitHub oturumunu kontrol eder; kaynak depoyu hesabında gerçek fork olarak doğrular; proje kaynaklarını gönderir; tek dosyalı Windows installer'ı derler; SHA-256 dosyasını üretir ve Beta Release'i açar.
 
 İlk kullanımda tarayıcı üzerinden bir kez GitHub girişi gerekir. Eksik Git, GitHub CLI ve .NET 10 SDK WinGet ile kurulur.
 
-Araç mevcut ve farklı bir depoyu değiştirmez. Yayımlanmış Release tag ve dosyalarına dokunmaz. Kesintili bir denemeden kalmış, henüz Release'e dönüşmemiş tag yalnızca güncel main commit'inin atasıysa güvenli şekilde ileri taşınabilir. Bir doğrulama başarısız olursa işlem durur.
+## Güvenlik kontrolleri
 
+- Mevcut ve farklı bir depo değiştirilmez.
+- Yayımlanmış Release tag'lerine ve dosyalarına dokunulmaz.
+- Yarım kalmış, henüz Release'e dönüşmemiş tag yalnızca mevcut `main` commit'inin atasıysa güvenli biçimde ileri taşınabilir.
+- Oyun paketleri ve iç içe kaynak arşivleri dağıtım payload'ına giremez.
+- Orijinal kaynak sürümü ve derleyici binary'si sabit upstream kimlikleriyle doğrulanır.
+- EXE ve SHA-256 dosyası Release oluşturulmadan önce karşılaştırılır; yayın sonrası tag, prerelease durumu ve dosyalar yeniden doğrulanır.
 
-Release kontrolü, mevcut olmayan Release durumunu hata saymayan GitHub CLI API listelemesiyle yapılır. Yayın sonrası tag, prerelease durumu ve EXE/SHA256 dosyaları tekrar doğrulanır.
+Herhangi bir doğrulama başarısız olursa yayın durur. Var olan bir Release veya onun varlıkları otomatik olarak değiştirilmez.
 
+## Otomatik kalite kontrolü
 
+`.github/workflows/ci.yml` iki platformlu QA çalıştırır:
 
+- Ubuntu: BotwTr xUnit birim testleri.
+- Windows: kaynak payload doğrulaması, installer derlemesi, rollback regression testleri, EXE türü/mimarisi ve SHA-256 kontrolü.
 
-Beta 5 targets Savage Wind standalone installations only. SWMM+ / UKMM export has been removed from the Windows application.
+CI çıktısı doğrulanmış EXE ve checksum dosyasını kısa süreli artifact olarak saklar; kendiliğinden Release yayımlamaz.
 
+**Mevcut beta:** `v0.1.0-beta.6`
 
-Beta 5 UI profile: full-width responsive page, two compact owner-drawn dark language selectors on one row, medium rectangular buttons, and a collapsed technical log.
+Beta 6'nın kaynak düzeyindeki son düzeltmeleri ve gerçek Windows/oyun ortamı testleri ayrı değerlendirilmelidir. CI'nin başarılı olması oyun içi QA'nın tamamlandığı anlamına gelmez.
