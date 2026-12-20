@@ -84,7 +84,7 @@ const PRIORITY_DIRS=["savage wind","savagewind","games","steam library","steamli
 async function findGameFolder(searchRoot){
  setBusy(true);
  try{
- state.searchRoot=searchRoot;state.directory=null;state.checks=null;state.backupRoot=null;
+ state.searchRoot=searchRoot;state.savedDirectory=null;state.directory=null;state.checks=null;state.backupRoot=null;
  ui.install.disabled=true;ui.restore.hidden=true;ui.checks.hidden=true;
  ui.folder.textContent=(searchRoot.name||"Seçilen konum")+" içinde aranıyor…";
  ui.status.textContent="Savage Wind aranıyor";
