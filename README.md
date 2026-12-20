@@ -1,81 +1,64 @@
-# The Legend of Zelda: Breath of the Wild – Savage Wind Hybrid Türkçe Yama
+<p align="center">
+  <img src="assets/SavageWind_Hybrid_TR_README_Header.webp" alt="Savage Wind Hibrit Türkçe Yama" width="100%">
+</p>
 
-Savage Wind PC için orijinal Türkçe çeviriyi ve hibrit düzenlemeyi tek bir Windows kurulum aracında sunan, ücretsiz ve topluluk odaklı bir projedir.
+# Savage Wind Hibrit Türkçe Yama
 
-> **Beta yazılımı:** Kurulum aracını kullanmadan önce aşağıdaki destek koşullarını ve yedekleme notlarını okuyun.
+The Legend of Zelda: Breath of the Wild – Savage Wind PC sürümü için hazırlanan hibrit Türkçe yama ve Windows kurulum aracı.
 
+**Orijinal Türkçe çeviri:** Yusuf Talha Alişan. Bazı oyun terimleri ve özel isimlerin İngilizce asıllarına döndürülmesinde yapay zekâ desteğinden yararlanılmıştır.
 
-## Translation Experience & Knowledge Base
+<details>
+<summary>Kurulum ve destek bilgileri</summary>
 
-Bu depo, BOTW/Savage Wind yama çalışmasının yanında gelecekteki oyun yerelleştirme projelerinde de kullanılabilecek yeniden kullanılabilir bir deneyim ve yöntem paketi içerir.
+## İndir ve çalıştır
 
-**Yeni bir oyun çeviri projesi için başlangıç noktası:** [Translation Experience & Knowledge Base](docs/translation-experience/README.md)
+[**Beta sürümlerini aç**](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases)
 
-Paket; AI Master Prompt, evrensel iş akışı, terminoloji ve yerelleştirme yöntemleri, mühendislik/güvenlik ilkeleri, QA ve yayın kontrol listeleri, BOTW vaka çalışması ve yeniden kullanılabilir şablonları kapsar. Yeni bir projede önce bu klasörün README dosyasını, ardından 00 ve 01 numaralı belgeleri okuyun.
+Tarayıcı arayüzlü sürümde Release sayfasından <code>BotW-SavageWind-HybridTR-Browser.zip</code> dosyasını indirin. ZIP'i tamamen bir klasöre çıkarın ve kökteki **00 Hibrit Yamayı Kur.bat** dosyasına çift tıklayın. Uygulama varsayılan tarayıcınızda açılır.
 
-> Yöntemler yeniden kullanılabilir; BOTW/Savage Wind'e özgü terimler, ID'ler, yollar, hash'ler, mod yükleyici varsayımları ve kurulum ayrıntıları yeni projeye doğrulanmadan aktarılmamalıdır.
+Klasörün içinde yalnızca başlatıcı BAT dosyası ve <code>HybridTR</code> klasörü bulunur. Sunucu yalnızca <code>127.0.0.1</code> üzerinde çalışır; genel ağa açılmaz.
 
+Release sayfasında ayrıca <code>BotW-SavageWind-HybridTR-Setup.exe</code> ve <code>SHA256.txt</code> dosyaları bulunur. SHA-256 doğrulaması için:
 
-## İndir
+<pre>Get-FileHash .\BotW-SavageWind-HybridTR-Browser.zip -Algorithm SHA256
+Get-FileHash .\BotW-SavageWind-HybridTR-Setup.exe -Algorithm SHA256</pre>
 
-[**Beta sürümlerini ve kurulum dosyasını aç**](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases)
+## Arayüz
 
-Release sayfasında `BotW-SavageWind-HybridTR-Setup.exe` ve `SHA256.txt` dosyaları birlikte yayımlanır. İndirdiğiniz EXE'nin SHA-256 değerini, aynı Release içindeki dosyayla karşılaştırın.
+Ana ekranda oyun klasörünü seçin ve büyük **YAMAYI KUR** düğmesini kullanın. Geri yükleme, uygulama güncellemeleri ve önceki sürüme dönme seçenekleri **Gelişmiş seçenekler** altında bulunur.
+
+- Arayüz dili: Türkçe / English.
+- Oyun menü dili: Türkçe / İngilizce.
+- Oyun klasörü: otomatik bulma veya <code>savagewind.exe</code> dosyasını elle seçme.
+- İşlem takibi: gerçek yüzde, adım bilgisi ve isteğe bağlı günlük ayrıntıları.
+
+Yüzde bilgisi bulunmayan kontrollerde sahte rakam gösterilmez; hareketli bekleme çubuğu kullanılır.
 
 ## Desteklenen kurulum
 
-- **Windows Savage Wind standalone** kurulumları.
-- Oyun klasöründe geçerli `savagewind.exe`, çıkarılmış oyun dosyaları ve gerekli kaynak paketleri bulunmalıdır.
-- Kurucu, RecompLauncher kayıtları, Windows kısayolları, kayıt defteri, yaygın oyun klasörleri ve Steam kitaplıklarından sınırlı bir arama yapar. Bütün diskleri baştan sona taramaz.
-- Birden fazla geçerli kurulum bulunursa doğru oyun klasörünü listeden seçebilirsiniz; otomatik bulunamazsa `savagewind.exe` dosyasını kendiniz seçebilirsiniz.
+Bu beta, Windows üzerinde Savage Wind standalone kurulumunu hedefler. Oyun klasöründe geçerli <code>savagewind.exe</code> ve gerekli çıkarılmış oyun dosyaları bulunmalıdır. Otomatik bulucu sınırlı sayıda kayıtlı ve yaygın konumu kontrol eder; tüm diskleri baştan sona taramaz. Bulamazsa <code>savagewind.exe</code> dosyasını elle seçin.
 
-**Desteklenmeyenler:** SWMM+ / UKMM dışa aktarımı bu beta kapsamına dahil değildir. Nintendo oyun dosyaları, oyun arşivleri veya derlenmiş oyun paketleri bu depoda ya da kurulum EXE'sinde dağıtılmaz.
+SWMM+ / UKMM yönetimi bu tarayıcı kurulum sürümünün kapsamına dahil değildir. Oyun arşivleri, Nintendo oyun dosyaları veya derlenmiş oyun paketleri bu depoda ya da kurulum paketinde dağıtılmaz.
 
-## Dil seçenekleri
+## Yedekleme ve geri alma
 
-Kurulum aracı şu seçenekleri sunar:
+Kurulum öncesinde değiştirilecek proje dosyaları, modlar ve ayarlar için yedekleme yapılır. Geri yükleme işlemine başlamadan önce arayüzde gösterilen oyun yolunu mutlaka kontrol edin. Oyunun düzgün çalıştığını doğrulamadan yedekleri silmeyin.
 
-- **Hibrit Türkçe:** Hibrit düzenleme etkin.
-- **Orijinal Türkçe:** Orijinal çeviri etkin, hibrit düzenleme kapalı.
-- **İngilizce:** Her iki Türkçe mod da devre dışı.
+Başlangıç hatası tanılamaları varsayılan olarak <code>%LOCALAPPDATA%\BotW-SavageWind-HybridTR\Logs\startup-errors.log</code> konumuna yazılır.
 
-Savage Wind arayüz dili ile kurulum aracının arayüz dili birbirinden bağımsız seçilebilir.
+## Test durumu ve hata bildirimi
 
-**Not:** Savage Wind arayüz dili `SAVAGEWIND_MENU_LANG` adlı Windows kullanıcı ortam değişkeniyle ayarlanır. Bu tercih seçili oyun klasörüne değil, mevcut Windows kullanıcı hesabına aittir; aynı hesapta başlatılan diğer Savage Wind kurulumlarını da etkileyebilir. Bir kurulumun geri alınması bu ortak değeri o kurulumdan önceki kayda döndürdüğü için diğer örneklerin menü dili de değişebilir.
+GitHub Actions arayüz derlemesini, kurulum motoru regresyon testlerini, yerel sunucu oturum doğrulamasını, düzgün kapanmayı ve ZIP paket yapısını kontrol eder. Bu kontroller gerçek bir Savage Wind oyun klasöründe yama kurulduğunu veya oyun içinde test edildiğini göstermez. İlk gerçek kurulumu mümkünse oyun klasörünün bir kopyasında deneyin.
 
-## Kurulum
+Sorun yaşarsanız yaptığınız işlemi, seçili oyun yolunu ve hata günlüğünü [GitHub Issues](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/issues) üzerinden paylaşın. Özel dosya yollarını göndermeden önce kişisel klasör adlarını gizleyin.
 
-1. [Beta Release listesini](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/releases) açın.
-2. `BotW-SavageWind-HybridTR-Setup.exe` dosyasını indirin.
-3. Aynı sürümdeki `SHA256.txt` ile indirdiğiniz dosyanın bütünlüğünü doğrulayın. PowerShell'de `Get-FileHash .\BotW-SavageWind-HybridTR-Setup.exe -Algorithm SHA256` komutuyla yerel hash'i görebilirsiniz.
-4. EXE'yi çalıştırın ve bulunan Savage Wind kurulumunu kontrol edin.
-5. İstediğiniz dil seçeneğini belirleyip kurulum adımlarını izleyin.
+## Çeviri deneyim paketi
 
-Kurulum aracı kendi paketindeki metin kaynaklarını, sizin bilgisayarınızdaki oyun dosyalarından mod üretmek için kullanır. Oyun paketleri indirme veya dağıtım yoluyla sağlanmaz.
+[Translation Experience & Knowledge Base](docs/translation-experience/README.md), gelecekteki oyun yerelleştirme projeleri için yeniden kullanılabilir prompt, iş akışı, QA ve mühendislik yöntemlerini içerir. BOTW/Savage Wind'e özgü terimler, ID'ler, yollar ve teknik varsayımlar yeni projeye ayrıca doğrulanmadan taşınmamalıdır.
 
-## Yedekleme ve kaldırma
+## Lisans ve kaynak
 
-Kurulum aracı değiştireceği mevcut proje modlarını, `mods.txt` ayarını ve Savage Wind arayüz dili tercihlerini yedeklemeyi ve son kurulumu geri almayı destekler. Geri alma işlemini başlatmadan önce ekrandaki hedef oyun yolunu mutlaka kontrol edin.
+Çeviri metinleri ve türev düzenlemeler, kaynak projede belirtilen **CC BY-NC-SA 4.0** koşulları çerçevesinde paylaşılır. Orijinal <code>BotwTr</code> araçları MIT lisanslıdır. Yeni HybridTR kurulum aracı ve yayınlayıcı kodu için ayrıca lisans belirtilmemiştir; bu kodun MIT kapsamında olduğunu varsaymayın. Ayrıntılar için [üçüncü taraf bildirimlerine](installer/THIRD-PARTY-NOTICES.md) bakın.
 
-Oyun klasörünüzdeki yedekleri kendiniz silmediğiniz sürece saklayın. Beklenmeyen bir hata olursa kurulum aracındaki ayrıntılı günlüğü açın. Başlangıç hatası tanılamaları varsayılan olarak şu konuma yazılır:
-
-`%LOCALAPPDATA%\BotW-SavageWind-HybridTR\Logs\startup-errors.log`
-
-## Bilinen sınırlar ve hata bildirimi
-
-- Bu bir beta sürümüdür; farklı Windows ölçeklerinde, oyun kurulumlarında ve mod kombinasyonlarında gerçek kullanıcı testi önemlidir.
-- Otomatik oyun bulucu sınırlı arama yapar. Bulamadığı bir kurulumu elle seçebilirsiniz.
-- Kurulum veya geri alma sırasında hata oluşursa oyun klasörünü, seçtiğiniz dil modunu ve hata günlüğünü belirterek [GitHub Issues](https://github.com/YellowRed1705/BotW-SavageWind-HybridTR/issues) üzerinden bildirin.
-- Sorunu yeniden üretmek için gereken adımları ve varsa ekran görüntüsünü ekleyin. Kişisel dosya yollarınızı paylaşmadan önce kullanıcı adınızı veya özel klasör adlarınızı gizleyin.
-
-## Teşekkür ve kaynak
-
-Orijinal Türkçe çeviri ve emeği için **Yusuf Talha Alişan'a** teşekkür ederim:
-
-https://github.com/YusufAlisan53/BotW-SavageWind-Turkce
-
-Orijinal kaynak sürümü ve lisans bilgileri kurulum paketindeki üçüncü taraf bildirimlerinde belirtilir. Bazı oyun terimleri ve özel isimlerin İngilizce asıllarına döndürülmesinde yapay zekâ desteğinden yararlanılmıştır.
-
-## Lisans
-
-Çeviri metinleri ve türev düzenlemeler, kaynak projede belirtilen **CC BY-NC-SA 4.0** koşulları çerçevesinde paylaşılır. Orijinal `BotwTr` araçları MIT lisanslıdır. Yeni HybridTR installer ve publisher kodu için henüz ayrı bir lisans tanımlanmamıştır; bu kodun MIT kapsamında olduğunu varsaymayın. Ayrıntılar için [lisans ve üçüncü taraf bildirimlerine](installer/THIRD-PARTY-NOTICES.md) bakın.
+</details>

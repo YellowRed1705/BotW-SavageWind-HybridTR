@@ -28,7 +28,7 @@ jobs:
       - name: Prepare verified installer payload and compiler
         shell: powershell
         run: |
-          & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.6
+          & .\installer\Build\Build-Windows.ps1 -UpdateRepositoryOwner YellowRed1705 -Version v0.1.0-beta.7
           if ($LASTEXITCODE -ne 0) { throw "Payload preparation failed: $LASTEXITCODE" }
       - name: Build browser frontend
         shell: powershell
@@ -46,7 +46,7 @@ jobs:
       - name: Publish self-contained browser backend
         shell: powershell
         run: |
-          dotnet publish installer/Browser.Server/HybridTR.Server.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:PublishTrimmed=false -p:InformationalVersion=0.1.0-beta.6-browser.1 --output installer/dist-browser/HybridTR
+          dotnet publish installer/Browser.Server/HybridTR.Server.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:PublishTrimmed=false -p:InformationalVersion=0.1.0-beta.7-browser.1 --output installer/dist-browser/HybridTR
           if ($LASTEXITCODE -ne 0) { throw "Browser backend publish failed." }
       - name: Assemble clean two-item package
         shell: powershell
@@ -62,7 +62,7 @@ jobs:
           Copy-Item -LiteralPath $launchers[0].FullName -Destination $package
           Copy-Item -LiteralPath "installer\README_BROWSER_TR.txt" -Destination (Join-Path $app "README_TR.txt")
           $version = [ordered]@{
-            version = "0.1.0-beta.6-browser.1"
+            version = "0.1.0-beta.7-browser.1"
             channel = "beta"
             build = "${{ github.run_number }}"
             commit = "${{ github.sha }}"
