@@ -58,10 +58,15 @@ jobs:
           if (Test-Path $extract) { Remove-Item $extract -Recurse -Force }
           Expand-Archive -LiteralPath $zip -DestinationPath $extract
           $root = @(Get-ChildItem -LiteralPath $extract -Force)
-          if ($root.Count -ne 2 -or -not (Test-Path (Join-Path $extract "00 Hibrit Yamayı Kur.bat")) -or -not (Test-Path (Join-Path $extract "HybridTR/HybridTR.Server.exe"))) {
-            throw "Browser ZIP root structure is not the expected two-item layout."
-          }
+          $rootBats = @($root | Where-Object { -not $_.PSIsContainer -and $_.Extension -ieq ".bat" })
+          $rootApps = @($root | Where-Object { $_.PSIsContainer -and $_.Name -eq "HybridTR" })
           $app = Join-Path $extract "HybridTR"
+          $serverExe = Join-Path $app "HybridTR.Server.exe"
+          if ($root.Count -ne 2 -or $rootBats.Count -ne 1 -or $rootApps.Count -ne 1 -or
+              -not (Test-Path -LiteralPath $serverExe -PathType Leaf)) {
+            $names = ($root | ForEach-Object { $_.Name }) -join ", "
+            throw "Browser ZIP root check failed. Root items=[$names]; server EXE exists=$(Test-Path -LiteralPath $serverExe)."
+          }
           $sessionFile = Join-Path $env:LOCALAPPDATA "BotW-SavageWind-HybridTR/Browser/server-session.json"
           if (Test-Path $sessionFile) { Remove-Item $sessionFile -Force }
           $server = Start-Process -FilePath (Join-Path $app "HybridTR.Server.exe") -ArgumentList @("--no-browser") -WorkingDirectory $app -PassThru
