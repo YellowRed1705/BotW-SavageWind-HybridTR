@@ -114,6 +114,31 @@ jobs:
         with:
           name: BotwTr-Installer-Payload
           path: installer/OnlineInstaller/public/payload
+      - name: Verify payload manifest and every source entry
+        shell: bash
+        run: |
+          python - <<'PY'
+          import csv, io, zipfile
+          from pathlib import Path
+
+          archive = Path("installer/OnlineInstaller/public/payload/Installer-Payload.zip")
+          if not archive.is_file():
+              raise SystemExit("Installer-Payload.zip is missing")
+          with zipfile.ZipFile(archive) as zf:
+              normalized = {name.replace("\\", "/"): name for name in zf.namelist()}
+              manifest = next((name for name in normalized if name.endswith("/PAYLOAD-MANIFEST.csv") or name == "PAYLOAD-MANIFEST.csv"), None)
+              if manifest is None:
+                  raise SystemExit("PAYLOAD-MANIFEST.csv is missing from the installer payload")
+              with zf.open(normalized[manifest]) as stream:
+                  rows = list(csv.reader(io.TextIOWrapper(stream, encoding="utf-8-sig", newline="")))
+              if len(rows) - 1 < 2100:
+                  raise SystemExit(f"Payload manifest is incomplete: {len(rows)-1} entries")
+              root = manifest[:-len("PAYLOAD-MANIFEST.csv")]
+              missing = [row[0] for row in rows[1:] if len(row) >= 1 and (root + row[0]).replace("\\", "/") not in normalized]
+              if missing:
+                  raise SystemExit("Manifest references missing ZIP entries: " + ", ".join(missing[:10]))
+              print(f"Verified {len(rows)-1} payload files using {manifest}")
+          PY
 
       - name: Add installer images
         run: |

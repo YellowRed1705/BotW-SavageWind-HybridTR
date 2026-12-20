@@ -182,7 +182,7 @@ async function loadPayload(){
   const response=await fetch("./payload/Installer-Payload.zip",{cache:"force-cache"});if(!response.ok)throw new Error("Kaynak paketi indirilemedi: HTTP "+response.status);
   const zip=new Uint8Array(await response.arrayBuffer());if(zip.length<100000)throw new Error("Kaynak paketi beklenenden küçük.");
   progress(7,"Kaynaklar açılıyor","Kaynak dosyaları belleğe alınıyor…");
-  const entries=unzipSync(zip),manifest=Object.keys(entries).find(p=>p.endsWith("/PAYLOAD-MANIFEST.csv")||p==="PAYLOAD-MANIFEST.csv");if(!manifest)throw new Error("PAYLOAD-MANIFEST.csv bulunamadı.");
+  const rawEntries=unzipSync(zip),entries=Object.fromEntries(Object.entries(rawEntries).map(([path,bytes])=>[path.replaceAll("\\","/"),bytes])),manifest=Object.keys(entries).find(p=>p.endsWith("/PAYLOAD-MANIFEST.csv")||p==="PAYLOAD-MANIFEST.csv");if(!manifest)throw new Error("PAYLOAD-MANIFEST.csv bulunamadı.");
   const root=manifest.slice(0,-"PAYLOAD-MANIFEST.csv".length),rows=parseCsv(strFromU8(entries[manifest])).slice(1).filter(x=>x.length>=3&&x[0]);if(rows.length<2100)throw new Error("Payload manifesti eksik: "+rows.length+" dosya.");
   for(let i=0;i<rows.length;i++){if(i%100===0)progress(7+Math.round(i/rows.length*4),"Kaynaklar doğrulanıyor","SHA-256 kontrolü: "+(i+1)+"/"+rows.length);const [rel,size,hash]=rows[i],f=entries[root+safePath(rel)];if(!f||f.length!==Number(size)||await sha256(f)!==hash.toLowerCase())throw new Error("Payload dosyası doğrulanamadı: "+rel);}
   await verifySources(entries,root);progress(12,"Kaynaklar hazır","1.060 + 1.060 çeviri dosyası ve onaylı terimler doğrulandı.");return{entries,root};
