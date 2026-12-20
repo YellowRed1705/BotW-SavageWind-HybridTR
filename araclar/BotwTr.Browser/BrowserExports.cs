@@ -20,6 +20,7 @@ public static partial class BrowserExports
         string packBase64,
         string[] translationJson,
         string rstbBase64,
-        string packFileName) =>
-        BrowserCompiler.BuildPackBase64(packBase64, translationJson, rstbBase64, packFileName);
+        string packFileName,
+        bool ignoreMissing) =>
+        BrowserCompiler.BuildPackBase64(packBase64, translationJson, rstbBase64, packFileName, ignoreMissing);
 }

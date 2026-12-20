@@ -60,7 +60,8 @@ public static class BrowserCompiler
         string packBase64,
         string[] translationJson,
         string rstbBase64,
-        string packFileName)
+        string packFileName,
+        bool ignoreMissing)
     {
         ArgumentNullException.ThrowIfNull(translationJson);
         if (string.IsNullOrWhiteSpace(packFileName) ||
@@ -86,6 +87,8 @@ public static class BrowserCompiler
 
             if (!inner.Files.Any(x => x.Name == item.File))
             {
+                if (!ignoreMissing)
+                    throw new InvalidDataException($"Oyun paketinde kaynak dosya bulunamadı: {item.File}");
                 skippedFiles++;
                 continue;
             }
@@ -100,12 +103,14 @@ public static class BrowserCompiler
                 if (string.IsNullOrEmpty(entry.Tr)) continue;
                 if (!byLabel.TryGetValue(entry.Label, out int index))
                 {
+                    if (!ignoreMissing)
+                        throw new InvalidDataException($"Oyun paketinde kaynak etiketi bulunamadı: {item.File} [{entry.Label}]");
                     skippedLabels++;
                     continue;
                 }
 
                 string source = message.Texts[index];
-                if (string.IsNullOrEmpty(entry.En) && !string.IsNullOrEmpty(source))
+                if (ignoreMissing && string.IsNullOrEmpty(entry.En) && !string.IsNullOrEmpty(source))
                 {
                     skippedLabels++;
                     continue;
