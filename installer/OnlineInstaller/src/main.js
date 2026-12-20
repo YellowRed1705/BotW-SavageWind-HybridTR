@@ -1,7 +1,7 @@
 import { unzipSync, strFromU8 } from "fflate";
 
 const $ = (selector) => document.querySelector(selector);
-const state = { directory:null, checks:null, running:false, backupRoot:null };
+const state = { directory:null, checks:null, running:false, backupRoot:null, selectedExecutable:null };
 const ui = {
   choose:$("#choose-folder"), install:$("#install"), restore:$("#restore"),
   status:$("#game-status"), folder:$("#folder-name"), notice:$("#browser-notice"),
@@ -21,7 +21,7 @@ function setBusy(value){
   ui.install.disabled=value||!state.checks?.valid;
   ui.restore.disabled=value||!state.backupRoot;
 }
-function supported(){return window.isSecureContext&&typeof window.showDirectoryPicker==="function"&&!!crypto?.subtle?.digest;}
+function supported(){return window.isSecureContext&&typeof window.showOpenFilePicker==="function"&&typeof window.showDirectoryPicker==="function"&&!!crypto?.subtle?.digest;}
 function safePath(path){const p=String(path).replaceAll("\\","/");if(!p||p.startsWith("/")||p.includes(":")||p.split("/").some(x=>!x||x==="."||x===".."))throw new Error("Güvenli olmayan dosya yolu: "+path);return p;}
 async function dirAt(root,path,create=false){let current=root;for(const part of safePath(path).split("/"))current=await current.getDirectoryHandle(part,{create});return current;}
 async function fileAt(root,path){const bits=safePath(path).split("/");const name=bits.pop();const parent=bits.length?await dirAt(root,bits.join("/")):root;return parent.getFileHandle(name);}
@@ -55,11 +55,48 @@ async function chooseFolder(){
   if(!supported()||state.running)return;
   ui.choose.disabled=true;
   try{
-    const root=await showDirectoryPicker({mode:"readwrite",id:"savage-wind-game-folder"});
+    if(!state.selectedExecutable){
+      const [handle]=await window.showOpenFilePicker({
+        id:"savage-wind-executable",
+        multiple:false,
+        types:[{description:"Savage Wind executable",accept:{"application/octet-stream":[".exe"]}}],
+        excludeAcceptAllOption:true
+      });
+      const file=await handle.getFile();
+      if(file.name.toLowerCase()!=="savagewind.exe"){
+        throw new Error("Lütfen SavageWind.exe dosyasını seç.");
+      }
+      state.directory=null;
+      state.checks=null;
+      state.backupRoot=null;
+      ui.install.disabled=true;
+      ui.restore.hidden=true;
+      ui.restore.disabled=true;
+      state.selectedExecutable={handle,size:file.size,lastModified:file.lastModified};
+      ui.folder.textContent=file.name;
+      ui.status.textContent="EXE seçildi. Şimdi bulunduğu klasör için yazma izni ver.";
+      ui.status.classList.remove("ready","invalid");
+      ui.choose.textContent="Aynı klasörü seç ve izin ver";
+      return;
+    }
+
+    const root=await window.showDirectoryPicker({
+      mode:"readwrite",
+      id:"savage-wind-game-folder"
+    });
+    const selected=state.selectedExecutable;
+    const actualHandle=await root.getFileHandle("savagewind.exe");
+    const actual=await actualHandle.getFile();
+    if(actual.size!==selected.size||actual.lastModified!==selected.lastModified){
+      throw new Error("Seçtiğin SavageWind.exe dosyasının bulunduğu klasörü seçmelisin.");
+    }
+
+    state.selectedExecutable=null;
+    ui.choose.textContent="SavageWind.exe dosyasını değiştir";
     await folderCheck(root);
   }catch(error){
     if(error?.name!=="AbortError"){
-      ui.status.textContent=error?.message||"Klasör seçilemedi.";
+      ui.status.textContent=error?.message||"Dosya seçilemedi.";
       ui.status.classList.add("invalid");
     }
   }finally{
