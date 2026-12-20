@@ -28,9 +28,9 @@ if (!compiler) {
   throw new Error("BotwTr WebAssembly exports were not found in the loaded assembly.");
 }
 
+await runMain();
 globalThis.botwTrWasm = compiler;
 globalThis.botwTrWasmExit = (code = 0) => runtime.exit(code);
 globalThis.dispatchEvent(new CustomEvent("botwtr-wasm-ready", {
   detail: { version: compiler.GetVersion() }
 }));
-await runMain();
