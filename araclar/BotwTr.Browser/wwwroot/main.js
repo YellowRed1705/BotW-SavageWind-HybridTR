@@ -4,6 +4,8 @@ const runtime = await dotnet
   .withDiagnosticTracing(false)
   .create();
 
+globalThis.botwTrWasmExit = (code = 0) => runtime.exit(code);
+
 const { getAssemblyExports, getConfig, runMain } = runtime;
 const config = getConfig();
 const assembly = await getAssemblyExports(config.mainAssemblyName);
@@ -30,7 +32,6 @@ if (!compiler) {
 
 await runMain();
 globalThis.botwTrWasm = compiler;
-globalThis.botwTrWasmExit = (code = 0) => runtime.exit(code);
 globalThis.dispatchEvent(new CustomEvent("botwtr-wasm-ready", {
   detail: { version: compiler.GetVersion() }
 }));
