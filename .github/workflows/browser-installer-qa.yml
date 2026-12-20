@@ -70,6 +70,7 @@ jobs:
           $version | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $app "Version.json") -Encoding UTF8
           if (-not (Test-Path -LiteralPath (Join-Path $app "HybridTR.Server.exe") -PathType Leaf)) { throw "Server EXE missing." }
           if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\index.html") -PathType Leaf)) { throw "Browser UI missing." }
+          if (-not (Test-Path -LiteralPath (Join-Path $app "wwwroot\hybrid-banner.webp") -PathType Leaf)) { throw "HybridTR header banner missing." }
           if (-not (Test-Path -LiteralPath (Join-Path $app "Updater\Apply-Browser-Update.ps1") -PathType Leaf)) { throw "Self-update helper missing." }
           $items = @(Get-ChildItem -LiteralPath $package -Force)
           $batchFiles = @($items | Where-Object { -not $_.PSIsContainer -and $_.Extension -ieq ".bat" })
@@ -143,6 +144,10 @@ jobs:
             if ($page.StatusCode -ne 200 -or $page.Content -notmatch "HybridTR") {
               throw "Browser UI static files were not served correctly."
             }
+            $banner = Invoke-WebRequest -Uri ($baseUrl + "/hybrid-banner.webp") -UseBasicParsing
+            if ($banner.StatusCode -ne 200 -or $banner.RawContentLength -lt 5000) {
+              throw "The panoramic header image was not served correctly."
+            }
 
             try {
               Invoke-WebRequest -Uri ($baseUrl + "/api/status") -UseBasicParsing | Out-Null
@@ -155,6 +160,19 @@ jobs:
             $headers = @{ "X-HybridTR-Session" = $token }
             $status = Invoke-RestMethod -Uri ($baseUrl + "/api/status") -Headers $headers
             if ([string]::IsNullOrWhiteSpace([string]$status.version)) { throw "Authenticated status response is incomplete." }
+
+            $detectStart = Invoke-WebRequest -Uri ($baseUrl + "/api/games/detect") -Headers $headers -UseBasicParsing
+            if ($detectStart.StatusCode -ne 202) { throw "Game detection did not start as an asynchronous operation." }
+            $detectOperation = $detectStart.Content | ConvertFrom-Json
+            $detectDone = $false
+            for ($attempt = 0; $attempt -lt 100; $attempt++) {
+              $latest = Invoke-RestMethod -Uri ($baseUrl + "/api/operations/" + $detectOperation.id) -Headers $headers
+              if (-not $latest.running) { $detectDone = $true; break }
+              Start-Sleep -Milliseconds 250
+            }
+            if (-not $detectDone -or $latest.kind -ne "detect" -or $null -eq $latest.data.candidates) {
+              throw "Asynchronous game detection did not return its result payload."
+            }
 
             Invoke-RestMethod -Uri ($baseUrl + "/api/exit") -Method Post -Headers $headers -ContentType "application/json" -Body "{}" | Out-Null
             Wait-Process -Id $process.Id -Timeout 15

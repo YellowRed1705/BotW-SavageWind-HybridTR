@@ -3,7 +3,16 @@ import { createRoot } from "react-dom/client";
 import "./style.css";
 
 type Status = { version: string; selectedGameExe: string | null; launcherTurkish: boolean; uiLanguage: string; gameValid: boolean; canRestorePatch: boolean; canRollbackApp: boolean };
-type Operation = { id: string; kind: string; running: boolean; success: boolean | null; progress: number; message: string; logs: string[] };
+type Operation = {
+  id: string;
+  kind: string;
+  running: boolean;
+  success: boolean | null;
+  progress: number | null;
+  message: string;
+  logs: string[];
+  data?: { candidates?: string[]; selectedGameExe?: string | null; message?: string };
+};
 type UpdateInfo = { available: boolean; currentVersion: string; latestTag: string | null; releaseNotes: string; message: string; canRollback: boolean };
 const SESSION = new URLSearchParams(window.location.search).get("session") ?? "";
 
@@ -42,7 +51,8 @@ const copy = {
     checkingUpdates:"Güncellemeler kontrol ediliyor", updatingApp:"Uygulama güncelleniyor",
     done:"Tamamlandı", showDetails:"Ayrıntıları göster", hideDetails:"Ayrıntıları gizle",
     detecting:"Oyun kurulumları aranıyor…", validating:"Oyun klasörü doğrulanıyor…", selecting:"Oyun klasörü seçiliyor…",
-    close:"Kapat",
+    close:"Kapat", closeLabel:"Kapat",
+    closeAfterInstall:"Kurulum tamamlandı. Uygulamayı kapatmak ve arka plan sunucusunu sonlandırmak için sağ üstteki Kapat düğmesine basın.",
     confirmInstall:"Hibrit Türkçe yama seçilen oyun klasörüne kurulacak. Mevcut modlar ve ayarlar yedeklenecek. Devam edilsin mi?",
     confirmRestore:"Seçilen oyun klasöründeki mevcut yama geri alınacak. Devam edilsin mi?",
     confirmUpdate:"Yeni uygulama sürümü indirilecek. Önce mevcut sürüm yedeklenecek. Devam edilsin mi?",
@@ -73,7 +83,8 @@ const copy = {
     checkingUpdates:"Checking for updates", updatingApp:"Updating the application",
     done:"Completed", showDetails:"Show details", hideDetails:"Hide details",
     detecting:"Searching for game installations…", validating:"Validating game folder…", selecting:"Selecting game folder…",
-    close:"Exit",
+    close:"Exit", closeLabel:"Close",
+    closeAfterInstall:"Installation is complete. Click Close in the top-right corner to close the app window and stop its background server.",
     confirmInstall:"The Hybrid Turkish patch will be installed in the selected game folder. Existing mods and settings will be backed up. Continue?",
     confirmRestore:"The current patch in the selected game folder will be restored. Continue?",
     confirmUpdate:"The new application version will be downloaded. The current version will be backed up first. Continue?",
@@ -98,6 +109,8 @@ function App() {
   const [checking, setChecking] = useState(false);
   const [updating, setUpdating] = useState(false);
   const [showLogs, setShowLogs] = useState(false);
+  const [closeHint, setCloseHint] = useState(false);
+  const [closing, setClosing] = useState(false);
   const [message, setMessage] = useState("");
   const t = copy[language];
   const selectedGame = status?.selectedGameExe ?? null;
@@ -140,13 +153,32 @@ function App() {
   };
 
   const detectGames = async () => {
-    setBusy(true); setOperation(null); setShowLogs(false); setMessage(t.searching); setCandidates([]);
+    setBusy(true); setCloseHint(false); setOperation(null); setShowLogs(false); setMessage(t.searching); setCandidates([]);
     try {
-      const result = await api<{ candidates:string[]; message:string }>("/api/games/detect");
-      setCandidates(result.candidates); setMessage(result.message); await refreshStatus();
+      const initial = await api<Operation>("/api/games/detect");
+      setOperation(initial);
+      const poll = async () => {
+        try {
+          const latest = await api<Operation>("/api/operations/" + initial.id);
+          setOperation(latest);
+          if (latest.running) {
+            window.setTimeout(poll, 260);
+          } else {
+            setCandidates(latest.data?.candidates ?? []);
+            setMessage(latest.data?.message ?? latest.message);
+            setBusy(false);
+            await refreshStatus();
+          }
+        } catch (error) {
+          setBusy(false);
+          setMessage(error instanceof Error ? error.message : String(error));
+        }
+      };
+      window.setTimeout(poll, 180);
     } catch (error) {
+      setBusy(false);
       setMessage(error instanceof Error ? error.message : String(error));
-    } finally { setBusy(false); }
+    }
   };
 
   const selectGame = async (exePath: string) => {
@@ -171,7 +203,7 @@ function App() {
 
   const runOperation = async (kind: "install" | "restore") => {
     if (!window.confirm(kind === "install" ? t.confirmInstall : t.confirmRestore)) return;
-    setBusy(true); setOperation(null); setShowLogs(false); setMessage(kind === "install" ? t.installing : t.restoring);
+    setBusy(true); setCloseHint(false); setOperation(null); setShowLogs(false); setMessage(kind === "install" ? t.installing : t.restoring);
     try {
       const initial = await api<Operation>("/api/" + kind, {
         method:"POST",
@@ -185,7 +217,9 @@ function App() {
           if (latest.running) window.setTimeout(poll, 350);
           else {
             setBusy(false);
-            setMessage(latest.success ? (kind === "install" ? t.installSuccess : t.restoreSuccess) : (latest.message || t.failed));
+            const succeeded = latest.success === true;
+            setCloseHint(kind === "install" && succeeded);
+            setMessage(succeeded ? (kind === "install" ? t.installSuccess : t.restoreSuccess) : (latest.message || t.failed));
             await refreshStatus();
           }
         } catch (error) {
@@ -235,31 +269,42 @@ function App() {
   };
 
   const exitApp = async () => {
-    if (!window.confirm(t.confirmExit)) return;
+    if (busy || updating || closing) return;
+    setClosing(true);
     setMessage(t.closing);
-    try { await api("/api/exit", { method:"POST", body:"{}" }); }
-    catch (error) { setMessage(error instanceof Error ? error.message : String(error)); }
+    try {
+      await api("/api/exit", { method:"POST", body:"{}" });
+      // The app-mode window is script-openable; the C# host also closes its isolated process.
+      window.close();
+    } catch (error) {
+      setClosing(false);
+      setMessage(error instanceof Error ? error.message : String(error));
+    }
   };
 
   const logs = operation?.logs ?? [];
+  const progressValue = operation?.progress ?? null;
 
   return (
     <main className="app-shell">
-      <header className="topbar">
-        <a className="brand" href="#" aria-label="BotW-SavageWind-HybridTR">
-          <img className="brand-emblem" src="/brand-emblem.webp" alt="BotW-SavageWind-HybridTR" />
-          <span className="brand-copy">
-            <strong>BotW-SavageWind-HybridTR</strong>
-            <small>The Legend of Zelda: Breath of the Wild Savage Wind Hybrid Türkçe Yama</small>
-          </span>
-        </a>
-        <div className="topbar-actions">
+      <header className="hero-header">
+        <img className="hero-banner" src="/hybrid-banner.webp" alt="The Legend of Zelda: Breath of the Wild – Savage Wind Hibrit Türkçe Yama" />
+        <div className="hero-actions">
           <span className="version-pill">{status?.version ?? "BETA"}</span>
           <div className="language-switch" role="group" aria-label="Interface language">
             <button className={language === "tr" ? "active" : ""} onClick={() => savePreferences("tr", launcherTurkish)} aria-label="Türkçe" aria-pressed={language === "tr"} title="Türkçe"><TurkeyFlagIcon /></button>
             <button className={language === "en" ? "active" : ""} onClick={() => savePreferences("en", launcherTurkish)} aria-label="English" aria-pressed={language === "en"} title="English"><UnitedStatesFlagIcon /></button>
           </div>
-          <button className="exit-button" onClick={exitApp} title={t.close}><PowerIcon /></button>
+          <button
+            className={"exit-button" + (closeHint ? " is-guided" : "")}
+            onClick={exitApp}
+            disabled={busy || updating || closing}
+            aria-label={t.close}
+            title={t.close}
+          >
+            <PowerIcon />
+            {closeHint && <span>{t.closeLabel}</span>}
+          </button>
         </div>
       </header>
 
@@ -312,17 +357,24 @@ function App() {
               <div className="activity-heading">
                 <div>
                   <span className="activity-kicker">{t.operation}</span>
-                  <h2>{operation ? (operation.kind === "restore" ? t.restoring : t.installing) : checking ? t.checkingUpdates : updating ? t.updatingApp : busy ? (message || t.working) : t.working}</h2>
+                  <h2>{operation ? (operation.kind === "detect" ? t.detecting : operation.kind === "restore" ? t.restoring : t.installing) : checking ? t.checkingUpdates : updating ? t.updatingApp : busy ? (message || t.working) : t.working}</h2>
                 </div>
-                {operation?.kind === "install" && (operation.progress > 0 || operation.success === true)
-                  ? <strong className="activity-percent">{operation.progress}%</strong>
+                {progressValue !== null && operation?.running
+                  ? <strong className="activity-percent">{progressValue}%</strong>
                   : operation?.success === true
                     ? <strong className="activity-done">{t.done}</strong>
                     : <span className="activity-pulse" aria-hidden="true" />}
               </div>
               <p className="activity-step">{operation?.message || (checking ? t.checkingUpdates : message || (updating ? t.updatingApp : t.working))}</p>
-              <div role="progressbar" aria-label={t.progress} aria-valuemin={0} aria-valuemax={100} aria-valuenow={operation?.kind === "install" ? operation.progress : undefined} className={"progress-track" + (operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? "" : operation?.success === true ? " is-complete" : " is-indeterminate")}>
-                <span style={operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? { width:operation.progress + "%" } : operation?.success === true ? { width:"100%" } : undefined} />
+              <div
+                role="progressbar"
+                aria-label={t.progress}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={progressValue ?? undefined}
+                className={"progress-track" + (progressValue === null && operation?.running ? " is-indeterminate" : operation?.success === true ? " is-complete" : "")}
+              >
+                <span style={progressValue !== null ? { width:progressValue + "%" } : operation?.success === true ? { width:"100%" } : undefined} />
               </div>
               {operation && logs.length > 0 && (
                 <button className="log-toggle" onClick={() => setShowLogs(!showLogs)} aria-expanded={showLogs}>
@@ -330,6 +382,15 @@ function App() {
                 </button>
               )}
               {showLogs && operation && <div className="log-window">{logs.map((line, index) => <div key={index}>{line}</div>)}</div>}
+              {closeHint && operation?.kind === "install" && operation.success === true && (
+                <div className="finish-guide">
+                  <span className="finish-guide-icon"><PowerIcon /></span>
+                  <div>
+                    <strong>{language === "tr" ? "Kurulum tamamlandı" : "Installation complete"}</strong>
+                    <p>{t.closeAfterInstall}</p>
+                  </div>
+                </div>
+              )}
             </>
           ) : <p className="feedback-message">{message}</p>}
         </section>

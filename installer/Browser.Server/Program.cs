@@ -130,23 +130,33 @@ internal static class BrowserServerProgram
             });
         });
 
-        app.MapGet("/api/games/detect", async (BrowserSettingsStore store) =>
+        app.MapGet("/api/games/detect", (BrowserSettingsStore store, OperationManager manager) =>
         {
-            var candidates = await Task.Run(GameLocator.FindCandidates);
-            if (candidates.Count == 1)
-                store.Save(store.Load() with { LastGameExe = candidates[0] });
-
-            return Results.Ok(new
+            var preferredExe = store.Load().LastGameExe;
+            var operation = manager.TryStart("detect", (progress, log) =>
             {
-                candidates,
-                selectedGameExe = candidates.Count == 1 ? candidates[0] : store.Load().LastGameExe,
-                message = candidates.Count switch
+                log("Hızlı oyun bulma işlemi başlatıldı.");
+                var candidates = GameLocator.FindCandidates(preferredExe, log, progress);
+                if (candidates.Count == 1)
+                    store.Save(store.Load() with { LastGameExe = candidates[0] });
+
+                string message = candidates.Count switch
                 {
                     0 => "Doğrulanmış SavageWind kurulumu bulunamadı. Gözat ile savagewind.exe dosyasını seçin.",
                     1 => "SavageWind kurulumu bulundu ve doğrulandı.",
                     _ => candidates.Count + " geçerli SavageWind kurulumu bulundu. Kullanacağınız klasörü seçin."
-                }
-            });
+                };
+                return new OperationResult(true, message, new
+                {
+                    candidates,
+                    selectedGameExe = candidates.Count == 1 ? candidates[0] : store.Load().LastGameExe,
+                    message
+                });
+            }, out string? error);
+
+            return operation is null
+                ? Results.Conflict(new { message = error ?? "Başka bir işlem devam ediyor." })
+                : Results.Accepted("/api/operations/" + operation.Id, operation.Snapshot());
         });
 
         app.MapPost("/api/games/select", (SelectGameRequest request, BrowserSettingsStore store) =>
@@ -294,14 +304,18 @@ internal static class BrowserServerProgram
             return Results.Ok(new { message = "Önceki uygulama sürümü geri yükleniyor." });
         });
 
-        app.MapPost("/api/exit", (IHostApplicationLifetime lifetime) =>
+        app.MapPost("/api/exit", (IHostApplicationLifetime lifetime, OperationManager manager) =>
         {
+            if (manager.IsRunning)
+                return Results.Conflict(new { message = "Bir işlem devam ederken uygulama kapatılamaz." });
+
             _ = Task.Run(async () =>
             {
-                await Task.Delay(300);
+                await Task.Delay(650);
+                await BrowserHost.CloseAsync();
                 lifetime.StopApplication();
             });
-            return Results.Ok(new { message = "Hibrit Yama uygulaması kapatılıyor." });
+            return Results.Ok(new { message = "Tarayıcı penceresi ve yerel sunucu kapatılıyor." });
         });
 
         app.MapFallbackToFile("index.html");
@@ -321,7 +335,8 @@ internal static class BrowserServerProgram
         {
             try
             {
-                Process.Start(new ProcessStartInfo(launchUrl) { UseShellExecute = true });
+                Process? browserProcess = BrowserHost.Launch(launchUrl);
+                BrowserHost.MonitorClose(browserProcess, app.Lifetime);
             }
             catch (Exception ex)
             {
@@ -376,7 +391,7 @@ internal static class BrowserServerProgram
         {
             string? url = BrowserSession.Load();
             if (url is not null)
-                Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
+                BrowserHost.Launch(url);
         }
         catch (Exception ex)
         {
@@ -470,7 +485,7 @@ internal static class BrowserSession
         var root = doc.RootElement;
         if (!root.TryGetProperty("pid", out var pidElement) || !pidElement.TryGetInt32(out int pid))
             return null;
-        try { using var process = Process.GetProcessById(pid); }
+        try { using var process = Process.GetProcessById(pid); if (process.HasExited) return null; }
         catch { return null; }
         return root.TryGetProperty("url", out var urlElement) ? urlElement.GetString() : null;
     }
@@ -478,6 +493,122 @@ internal static class BrowserSession
     public static void Delete()
     {
         try { if (File.Exists(BrowserPaths.SessionFile)) File.Delete(BrowserPaths.SessionFile); } catch { }
+    }
+}
+
+internal static class BrowserHost
+{
+    private static readonly object Sync = new();
+    private static Process? _managedProcess;
+
+    public static Process? Launch(string url)
+    {
+        string? browserPath = FindBrowser();
+        if (browserPath is null)
+        {
+            // Fallback for unusual Windows installations without Edge or Chrome.
+            Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
+            return null;
+        }
+
+        string profile = Path.Combine(BrowserPaths.DataDirectory, "ManagedBrowserProfile");
+        Directory.CreateDirectory(profile);
+        var start = new ProcessStartInfo(browserPath)
+        {
+            UseShellExecute = false,
+            WorkingDirectory = Path.GetDirectoryName(browserPath)!
+        };
+        start.ArgumentList.Add("--app=" + url);
+        start.ArgumentList.Add("--user-data-dir=" + profile);
+        start.ArgumentList.Add("--no-first-run");
+        start.ArgumentList.Add("--no-default-browser-check");
+        start.ArgumentList.Add("--disable-background-mode");
+
+        var process = Process.Start(start)
+            ?? throw new InvalidOperationException("Ayrı uygulama penceresi başlatılamadı.");
+        lock (Sync) _managedProcess = process;
+        return process;
+    }
+
+    public static void MonitorClose(Process? process, IHostApplicationLifetime lifetime)
+    {
+        if (process is null) return;
+        _ = Task.Run(async () =>
+        {
+            try
+            {
+                await process.WaitForExitAsync();
+                if (!lifetime.ApplicationStopping.IsCancellationRequested)
+                    lifetime.StopApplication();
+            }
+            catch (ObjectDisposedException) { }
+            catch (InvalidOperationException) { }
+        });
+    }
+
+    public static async Task CloseAsync()
+    {
+        Process? process;
+        lock (Sync) process = _managedProcess;
+        if (process is null) return;
+
+        try
+        {
+            if (process.HasExited) return;
+            try { process.CloseMainWindow(); } catch { }
+
+            using var graceful = new CancellationTokenSource(TimeSpan.FromSeconds(2));
+            try { await process.WaitForExitAsync(graceful.Token); }
+            catch (OperationCanceledException) { }
+
+            if (!process.HasExited)
+            {
+                // A dedicated profile isolates this process tree from the user's regular browser.
+                process.Kill(entireProcessTree: true);
+                using var forced = new CancellationTokenSource(TimeSpan.FromSeconds(3));
+                try { await process.WaitForExitAsync(forced.Token); }
+                catch (OperationCanceledException) { }
+            }
+        }
+        catch (InvalidOperationException) { }
+        catch (System.ComponentModel.Win32Exception ex)
+        {
+            try
+            {
+                Directory.CreateDirectory(BrowserPaths.LogDirectory);
+                File.AppendAllText(Path.Combine(BrowserPaths.LogDirectory, "browser-server.log"),
+                    "[" + DateTime.Now.ToString("s") + "] Tarayıcı kapatılamadı: " + ex.Message + Environment.NewLine,
+                    Encoding.UTF8);
+            }
+            catch { }
+        }
+        finally
+        {
+            lock (Sync)
+            {
+                if (ReferenceEquals(_managedProcess, process))
+                    _managedProcess = null;
+            }
+        }
+    }
+
+    private static string? FindBrowser()
+    {
+        string[] roots =
+        {
+            Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86),
+            Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData)
+        };
+        string[] relativePaths =
+        {
+            Path.Combine("Microsoft", "Edge", "Application", "msedge.exe"),
+            Path.Combine("Google", "Chrome", "Application", "chrome.exe")
+        };
+        return roots
+            .Where(root => !string.IsNullOrWhiteSpace(root))
+            .SelectMany(root => relativePaths.Select(relative => Path.Combine(root, relative)))
+            .FirstOrDefault(File.Exists);
     }
 }
 
@@ -515,6 +646,7 @@ internal sealed class OperationManager
             try
             {
                 var result = action(state.SetProgress, state.AppendLog);
+                state.SetData(result.Data);
                 state.Complete(result.Success, result.Message);
             }
             catch (Exception ex)
@@ -541,6 +673,8 @@ internal sealed class OperationState
     private bool _running = true;
     private bool? _success;
     private int _progress;
+    private bool _progressReported;
+    private object? _data;
     private string _message = "İşlem başlatıldı.";
     private DateTimeOffset? _finishedUtc;
 
@@ -549,7 +683,13 @@ internal sealed class OperationState
         Id = Guid.NewGuid().ToString("N");
         Kind = kind;
         CreatedUtc = DateTimeOffset.UtcNow;
-        AppendLog(kind == "install" ? "Kurulum işlemi başlatıldı." : "Geri alma işlemi başlatıldı.");
+        AppendLog(kind switch
+        {
+            "install" => "Kurulum işlemi başlatıldı.",
+            "restore" => "Yama geri alma işlemi başlatıldı.",
+            "detect" => "Oyun taraması başlatıldı.",
+            _ => "İşlem başlatıldı."
+        });
     }
 
     public string Id { get; }
@@ -558,7 +698,16 @@ internal sealed class OperationState
 
     public void SetProgress(int progress)
     {
-        lock (_sync) _progress = Math.Clamp(progress, 0, 100);
+        lock (_sync)
+        {
+            _progressReported = true;
+            _progress = Math.Clamp(progress, 0, 100);
+        }
+    }
+
+    public void SetData(object? data)
+    {
+        lock (_sync) _data = data;
     }
 
     public void AppendLog(string message)
@@ -578,7 +727,7 @@ internal sealed class OperationState
         {
             _running = false;
             _success = success;
-            _progress = success ? 100 : _progress;
+            if (success && _progressReported) _progress = 100;
             _message = message;
             _finishedUtc = DateTimeOffset.UtcNow;
             _logs.Add("[" + DateTime.Now.ToString("HH:mm:ss") + "] " + message);
@@ -595,8 +744,9 @@ internal sealed class OperationState
                 kind = Kind,
                 running = _running,
                 success = _success,
-                progress = _progress,
+                progress = _progressReported ? _progress : (int?)null,
                 message = _message,
+                data = _data,
                 logs = _logs.ToArray(),
                 createdUtc = CreatedUtc,
                 finishedUtc = _finishedUtc

@@ -77,6 +77,7 @@ $versionInfo | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $ap
 
 if (-not (Test-Path -LiteralPath (Join-Path $appRoot 'HybridTR.Server.exe') -PathType Leaf)) { throw 'Browser server EXE publish cikisinda bulunamadi.' }
 if (-not (Test-Path -LiteralPath (Join-Path $appRoot 'wwwroot\index.html') -PathType Leaf)) { throw 'Browser arayuzu publish cikisinda bulunamadi.' }
+if (-not (Test-Path -LiteralPath (Join-Path $appRoot 'wwwroot\hybrid-banner.webp') -PathType Leaf)) { throw 'HybridTR header banner publish cikisinda bulunamadi.' }
 if (-not (Test-Path -LiteralPath (Join-Path $appRoot 'Updater\Apply-Browser-Update.ps1') -PathType Leaf)) { throw 'Self-update yardimci betigi publish cikisinda bulunamadi.' }
 
 $rootItems = @(Get-ChildItem -LiteralPath $packageRoot -Force)

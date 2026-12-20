@@ -1076,7 +1076,7 @@ internal sealed class MainForm : Form
     }
 }
 
-internal sealed record OperationResult(bool Success, string Message);
+internal sealed record OperationResult(bool Success, string Message, object? Data = null);
 internal sealed record AppPreferences(string? LastGameExe, int UiLanguage, int LauncherLanguage);
 
 internal static class GameLocator
@@ -1109,13 +1109,33 @@ internal static class GameLocator
         catch (Exception ex) { reason = "Klasör doğrulanamadı: " + ex.Message; return false; }
     }
 
-    public static List<string> FindCandidates()
+    public static List<string> FindCandidates(string? preferredExe = null, Action<string>? progressLog = null, Action<int>? progress = null)
     {
         var results = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
         var visitedDirectories = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var recompLibraries = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         int scannedDirectoryCount = 0;
-        const int globalDirectoryLimit = 18000;
+        const int globalDirectoryLimit = 5200;
+
+        List<string> OrderedResults() => results
+            .OrderByDescending(x => x.Value)
+            .ThenBy(x => x.Key, StringComparer.OrdinalIgnoreCase)
+            .Select(x => x.Key)
+            .ToList();
+
+        void Stage(string message, int value)
+        {
+            progressLog?.Invoke(message);
+            progress?.Invoke(value);
+        }
+
+        // Reuse the user's last verified location before touching any disk.
+        if (!string.IsNullOrWhiteSpace(preferredExe) && Validate(preferredExe, out _))
+        {
+            string remembered = Path.GetFullPath(preferredExe);
+            Stage("Önceden seçilen SavageWind kurulumu doğrulandı.", 100);
+            return new List<string> { remembered };
+        }
 
         void AddExe(string? exePath, int sourceScore = 0)
         {
@@ -1154,11 +1174,12 @@ internal static class GameLocator
 
         void SearchTree(string? root, int maxDepth, int maxDirectories, int score)
         {
-            if (string.IsNullOrWhiteSpace(root) || !Directory.Exists(root) || scannedDirectoryCount >= globalDirectoryLimit) return;
+            if (string.IsNullOrWhiteSpace(root) || !Directory.Exists(root) || scannedDirectoryCount >= globalDirectoryLimit || results.Count > 0) return;
+            progressLog?.Invoke("Klasör taranıyor: " + root);
             var queue = new Queue<(string Path, int Depth)>();
             queue.Enqueue((root, 0));
             int localCount = 0;
-            while (queue.Count > 0 && localCount < maxDirectories && scannedDirectoryCount < globalDirectoryLimit)
+            while (queue.Count > 0 && localCount < maxDirectories && scannedDirectoryCount < globalDirectoryLimit && results.Count == 0)
             {
                 var item = queue.Dequeue();
                 string path;
@@ -1168,7 +1189,9 @@ internal static class GameLocator
                 localCount++;
                 scannedDirectoryCount++;
                 AddExe(Path.Combine(path, "savagewind.exe"), score - item.Depth * 2);
-                if (item.Depth >= maxDepth) continue;
+                if (scannedDirectoryCount % 24 == 0)
+                    progress?.Invoke(Math.Clamp(24 + scannedDirectoryCount * 56 / globalDirectoryLimit, 24, 80));
+                if (results.Count > 0 || item.Depth >= maxDepth) continue;
                 try
                 {
                     foreach (string child in Directory.EnumerateDirectories(path, "*", SearchOption.TopDirectoryOnly))
@@ -1185,6 +1208,7 @@ internal static class GameLocator
             }
         }
 
+        Stage("Kayıtlı Windows oyun konumları kontrol ediliyor.", 6);
         // 1. Windows App Paths registration, if the portable build has been registered.
         foreach (RegistryHive hive in new[] { RegistryHive.CurrentUser, RegistryHive.LocalMachine })
         foreach (RegistryView view in new[] { RegistryView.Registry64, RegistryView.Registry32 })
@@ -1198,6 +1222,13 @@ internal static class GameLocator
             catch { }
         }
 
+        if (results.Count > 0)
+        {
+            Stage("Kayıtlı SavageWind yolu bulundu.", 100);
+            return OrderedResults();
+        }
+
+        Stage("RecompLauncher kitaplığı kontrol ediliyor.", 13);
         // 2. The user's RecompLauncher library.json is the authoritative location list.
         // RecompLauncher stores library_dir, library_dirs and installed-game paths here.
         string recompData = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "com.recomplauncher.app");
@@ -1248,7 +1279,14 @@ internal static class GameLocator
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or System.Security.SecurityException) { }
         }
 
+        if (results.Count > 0)
+        {
+            Stage("RecompLauncher içinde SavageWind bulundu.", 100);
+            return OrderedResults();
+        }
+
         // 3. Windows shortcuts made by Savage Wind or RecompLauncher.
+        Stage("Masaüstü ve Başlat menüsü kısayolları kontrol ediliyor.", 20);
         foreach (string shortcutRoot in new[]
         {
             Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory),
@@ -1256,7 +1294,16 @@ internal static class GameLocator
             Environment.GetFolderPath(Environment.SpecialFolder.StartMenu),
             Environment.GetFolderPath(Environment.SpecialFolder.CommonStartMenu)
         }.Where(x => !string.IsNullOrWhiteSpace(x)).Distinct(StringComparer.OrdinalIgnoreCase))
+        {
             ScanShortcuts(shortcutRoot, AddExe);
+            if (results.Count > 0) break;
+        }
+
+        if (results.Count > 0)
+        {
+            Stage("Kısayoldaki SavageWind kurulumu doğrulandı.", 100);
+            return OrderedResults();
+        }
 
         // 4. Default RecompLauncher library and common portable extraction folders.
         string profile = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
@@ -1283,32 +1330,59 @@ internal static class GameLocator
             @"D:\Games", @"D:\Game", @"D:\Emulation", @"D:\Emulators", @"D:\Portable", @"D:\Tools", @"D:\SavageWind", @"D:\SavageWindRecomp",
             @"E:\Games", @"E:\Game", @"E:\Emulation", @"E:\Emulators", @"E:\Portable", @"E:\Tools", @"E:\SavageWind", @"E:\SavageWindRecomp"
         };
+        Stage("Bilinen Recomp oyun klasörleri taranıyor.", 27);
         foreach (string library in recompLibraries.ToArray())
-            SearchTree(library, 7, 3200, 190);
+        {
+            SearchTree(library, 6, 1000, 190);
+            if (results.Count > 0) break;
+        }
+        if (results.Count > 0)
+        {
+            Stage("SavageWind, Recomp kitaplığında bulundu.", 100);
+            return OrderedResults();
+        }
+
+        Stage("Yaygın oyun klasörleri kontrol ediliyor.", 38);
         foreach (string searchRoot in searchRoots.Distinct(StringComparer.OrdinalIgnoreCase))
         {
-            int depth = searchRoot.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 6 : 4;
-            SearchTree(searchRoot, depth, 1500, 100);
+            int depth = searchRoot.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 5 : 3;
+            SearchTree(searchRoot, depth, depth >= 5 ? 700 : 420, 100);
+            if (results.Count > 0) break;
+        }
+        if (results.Count > 0)
+        {
+            Stage("SavageWind, bilinen oyun klasörlerinde bulundu.", 100);
+            return OrderedResults();
         }
 
         // 5. Other fixed disks: scan only named game/library folders, never an entire drive.
+        Stage("Diğer yerel disklerde bilinen klasörler kontrol ediliyor.", 64);
         foreach (DriveInfo drive in DriveInfo.GetDrives())
         {
             try
             {
-                if (!drive.IsReady || (drive.DriveType != DriveType.Fixed && drive.DriveType != DriveType.Removable)) continue;
+                // Avoid removable drives: they can be slow, sleeping or disconnected.
+                if (!drive.IsReady || drive.DriveType != DriveType.Fixed) continue;
                 string root = drive.RootDirectory.FullName;
                 foreach (string folderName in new[] { "Recomp Library", "RecompLibrary", "Recomp", "Games", "Game", "Emulation", "Emulators", "Portable", "Game Installs", "Downloads", "Tools", "XboxGames", "SavageWind", "SavageWindRecomp", "Savage Wind" })
                 {
                     string searchRoot = Path.Combine(root, folderName);
                     if (!Directory.Exists(searchRoot)) continue;
-                    SearchTree(searchRoot, folderName.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 7 : 4, 2600, 85);
+                    SearchTree(searchRoot, folderName.Contains("Recomp", StringComparison.OrdinalIgnoreCase) ? 6 : 3, 420, 85);
+                    if (results.Count > 0) break;
                 }
+                if (results.Count > 0) break;
             }
             catch { }
         }
+        if (results.Count > 0)
+        {
+            Stage("SavageWind diğer yerel disklerde bulundu.", 100);
+            return OrderedResults();
+        }
 
         // 6. Steam libraries listed in libraryfolders.vdf.
+        Stage("Steam oyun kitaplıkları kontrol ediliyor.", 82);
         var steamRoots = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         string pf86 = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
         string pf = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
@@ -1332,7 +1406,7 @@ internal static class GameLocator
         {
             try
             {
-                if (drive.IsReady && (drive.DriveType == DriveType.Fixed || drive.DriveType == DriveType.Removable))
+                if (drive.IsReady && drive.DriveType == DriveType.Fixed)
                 {
                     string steam = Path.Combine(drive.RootDirectory.FullName, "SteamLibrary");
                     if (Directory.Exists(steam)) steamRoots.Add(steam);
@@ -1342,7 +1416,8 @@ internal static class GameLocator
         }
         foreach (string steamRoot in steamRoots.ToArray())
         {
-            SearchTree(Path.Combine(steamRoot, "steamapps", "common"), 4, 2200, 70);
+            SearchTree(Path.Combine(steamRoot, "steamapps", "common"), 3, 500, 70);
+            if (results.Count > 0) break;
             string vdf = Path.Combine(steamRoot, "steamapps", "libraryfolders.vdf");
             try
             {
@@ -1351,13 +1426,16 @@ internal static class GameLocator
                 foreach (Match match in Regex.Matches(text, "\\\"path\\\"\\s*\\\"(?<path>(?:\\\\\\\\.|[^\\\"])*?)\\\"", RegexOptions.IgnoreCase))
                 {
                     string library = match.Groups["path"].Value.Replace("\\\\", "\\");
-                    SearchTree(Path.Combine(library, "steamapps", "common"), 4, 2200, 70);
+                    SearchTree(Path.Combine(library, "steamapps", "common"), 3, 500, 70);
+                    if (results.Count > 0) break;
                 }
             }
             catch { }
         }
 
-        return results.OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.OrdinalIgnoreCase).Select(x => x.Key).ToList();
+        progressLog?.Invoke("Tarama tamamlandı. " + results.Count + " geçerli SavageWind kurulumu bulundu.");
+        progress?.Invoke(100);
+        return OrderedResults();
     }
 
     private static string JsonString(JsonElement element, string property)
@@ -1393,7 +1471,7 @@ internal static class GameLocator
             var queue = new Queue<(string Path, int Depth)>();
             queue.Enqueue((root, 0));
             int count = 0;
-            while (queue.Count > 0 && count < 600)
+            while (queue.Count > 0 && count < 240)
             {
                 var item = queue.Dequeue();
                 count++;
