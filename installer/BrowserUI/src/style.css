@@ -455,7 +455,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
   animation: progress-sweep 1.15s cubic-bezier(.45,0,.55,1) infinite;
 }
 .progress-track.is-complete span { width: 100%; }
-.activity-card.is-failed .progress-track span { width: 0 !important; animation: none; }
+.activity-card.is-failed .progress-track.is-indeterminate span { width: 0 !important; animation: none; }
+.activity-card.is-failed .progress-track:not(.is-indeterminate) span { background: linear-gradient(90deg, #a85f56, #dc927f); box-shadow: 0 0 14px rgba(220, 146, 127, .22); animation: none; }
 .activity-card.is-failed .activity-heading h2 { color: #edb0a3; }
 .activity-card.is-failed .activity-step { color: #e1b2a8; }
 .activity-card.is-success .activity-heading h2 { color: #b5edc5; }
