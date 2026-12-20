@@ -3,7 +3,7 @@
 Bu sürüm, tarayıcı tabanlı kurulum arayüzünü ve oyun bulma deneyimini geliştirir.
 
 ## Yenilikler
-- Uygulama ana ekranına büyük, panoramik Savage Wind Hibrit Türkçe Yama header görseli eklendi.
+- Uygulama ana ekranına büyük, panoramik Savage Wind Hibrit Türkçe Yama üst başlık görseli eklendi.
 - Oyun bulma işlemi artık arka planda çalışır; tarama aşaması, güncel işlem ve ilerleme göstergesi canlı olarak görüntülenir.
 - Önceden doğrulanmış oyun klasörü ilk sırada kontrol edilir. RecompLauncher kayıtları, Windows kısayolları ve bilinen oyun klasörleri önceliklendirilir.
 - Derin klasör taraması sınırlandırıldı; geçerli SavageWind kurulumu bulunduğunda gereksiz tarama durdurulur. Çıkarılabilir disklerde bekleme yaşanmaması için bu diskler otomatik taramaya dahil edilmez.
