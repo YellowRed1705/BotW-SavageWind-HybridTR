@@ -189,3 +189,13 @@ ui.recheck.addEventListener("click",async()=>{if(!state.directory)return;setBusy
 ui.install.addEventListener("click",install);ui.restore.addEventListener("click",restore);
 if(!supported()){ui.notice.hidden=false;ui.choose.disabled=true;ui.install.disabled=true;ui.notice.querySelector("p").textContent="Güncel masaüstü Chrome veya Edge ve HTTPS gerekir. Firefox, Safari ve mobil tarayıcılar bu ilk beta sürümünde desteklenmiyor.";}
 if(!globalThis.botwTrWasm)log("WASM derleyicisi sayfa açılırken başlatılıyor…");
+
+const wasmHostScript=document.createElement("script");
+wasmHostScript.type="module";
+wasmHostScript.src=new URL("../compiler/main.js",import.meta.url).href;
+wasmHostScript.addEventListener("error",()=>{
+ const error=new Error("WebAssembly derleyici dosyaları yüklenemedi. Sayfayı yenileyin veya daha sonra tekrar deneyin.");
+ globalThis.__botwTrCompilerError=error;
+ window.dispatchEvent(new CustomEvent("botwtr-wasm-error",{detail:error}));
+},{once:true});
+document.head.append(wasmHostScript);
