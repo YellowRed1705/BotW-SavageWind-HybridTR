@@ -439,12 +439,13 @@ sealed class Rstb
     public byte[] OrigFile = Array.Empty<byte>();
     uint ncrc, nname;
 
-    public static Rstb Load(string path)
+    public static Rstb Load(string path) => Load(File.ReadAllBytes(path));
+
+    public static Rstb Load(byte[] fileBytes)
     {
-        var f = File.ReadAllBytes(path);
-        var d = Yaz0.Decompress(f);
+        var d = Yaz0.Decompress(fileBytes);
         if (B.Magic(d, 0, 4) != "RSTB") throw new InvalidDataException("RSTB degil");
-        return new Rstb { OrigFile = f, Data = d, ncrc = B.U32(d, 4), nname = B.U32(d, 8) };
+        return new Rstb { OrigFile = fileBytes, Data = d, ncrc = B.U32(d, 4), nname = B.U32(d, 8) };
     }
 
     // Boyut alaninin konumu; yoksa -1 (oyun boyutu dosyadan alir)
