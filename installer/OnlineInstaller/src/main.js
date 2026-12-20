@@ -75,9 +75,7 @@ function getCompiler(){
   if(!compilerPromise){
     compilerPromise=new Promise((resolve,reject)=>{
       let settled=false;
-      let timeoutId;
       const cleanup=()=>{
-        if(timeoutId)clearTimeout(timeoutId);
         removeEventListener("botwtr-wasm-ready",ready);
         removeEventListener("botwtr-wasm-error",fail);
         compilerScript?.removeEventListener("error",scriptError);
@@ -90,7 +88,6 @@ function getCompiler(){
       const ready=()=>finish(globalThis.botwTrWasm?null:new Error("WebAssembly derleyicisi başlatılamadı."),globalThis.botwTrWasm);
       const fail=e=>finish(e.detail||e.error||new Error("WebAssembly derleyicisi başlatılamadı."));
       const scriptError=()=>fail({detail:new Error("WebAssembly dosyaları yüklenemedi.")});
-      timeoutId=setTimeout(()=>finish(new Error("WebAssembly yükleme zaman aşımına uğradı.")),60000);
       addEventListener("botwtr-wasm-ready",ready,{once:true});
       addEventListener("botwtr-wasm-error",fail,{once:true});
       compilerScript=document.createElement("script");
