@@ -182,7 +182,7 @@ function App() {
         try {
           const latest = await api<Operation>("/api/operations/" + initial.id);
           setOperation(latest);
-          if (latest.running) window.setTimeout(poll, 650);
+          if (latest.running) window.setTimeout(poll, 350);
           else {
             setBusy(false);
             setMessage(latest.success ? (kind === "install" ? t.installSuccess : t.restoreSuccess) : (latest.message || t.failed));
@@ -247,7 +247,7 @@ function App() {
     <main className="app-shell">
       <header className="topbar">
         <a className="brand" href="#" aria-label="BotW-SavageWind-HybridTR">
-          <img className="brand-emblem" src="/assets/project-emblem.svg" alt="" />
+          <img className="brand-emblem" src="/brand-emblem.webp" alt="BotW-SavageWind-HybridTR" />
           <span className="brand-copy">
             <strong>BotW-SavageWind-HybridTR</strong>
             <small>The Legend of Zelda: Breath of the Wild Savage Wind Hybrid Türkçe Yama</small>
@@ -321,7 +321,7 @@ function App() {
                     : <span className="activity-pulse" aria-hidden="true" />}
               </div>
               <p className="activity-step">{operation?.message || (checking ? t.checkingUpdates : message || (updating ? t.updatingApp : t.working))}</p>
-              <div className={"progress-track" + (operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? "" : operation?.success === true ? " is-complete" : " is-indeterminate")}>
+              <div role="progressbar" aria-label={t.progress} aria-valuemin={0} aria-valuemax={100} aria-valuenow={operation?.kind === "install" ? operation.progress : undefined} className={"progress-track" + (operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? "" : operation?.success === true ? " is-complete" : " is-indeterminate")}>
                 <span style={operation?.kind === "install" && (operation.progress > 0 || operation.success === true) ? { width:operation.progress + "%" } : operation?.success === true ? { width:"100%" } : undefined} />
               </div>
               {operation && logs.length > 0 && (
