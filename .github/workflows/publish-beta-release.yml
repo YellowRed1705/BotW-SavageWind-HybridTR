@@ -133,14 +133,14 @@ jobs:
           }
       - name: Publish GitHub Beta Release
         env:
-          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         shell: powershell
         run: |
           gh release create "$env:RELEASE_VERSION" "./installer/dist/BotW-SavageWind-HybridTR-Setup.exe" "./installer/dist-browser/BotW-SavageWind-HybridTR-Browser.zip" "./installer/dist/SHA256.txt" --repo "$env:GITHUB_REPOSITORY" --title "Savage Wind Hibrit Türkçe Yama $env:RELEASE_VERSION" --notes-file "./docs/RELEASE-NOTES-beta.7.md" --prerelease --target "$env:RELEASE_SOURCE_REF"
           if ($LASTEXITCODE -ne 0) { throw "GitHub Release creation failed: $LASTEXITCODE" }
       - name: Confirm published assets
         env:
-          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         shell: powershell
         run: |
           $release = gh release view "$env:RELEASE_VERSION" --repo "$env:GITHUB_REPOSITORY" --json isPrerelease,assets
